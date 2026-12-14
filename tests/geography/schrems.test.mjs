@@ -52,7 +52,7 @@ test('Schrems renders seven-language SSR landing pages with eight nearest destin
 })
 
 test('Schrems relation shard contains eight locale-valid nearest destinations',()=>{
- for(const lang of languages){assert.equal(relations.locales[lang].length,8,lang);assert.equal(new Set(relations.locales[lang].map(x=>x.id)).size,8,lang)}
+ for(const lang of languages){assert.equal(relations.locales[lang].length,8,lang);assert.equal(new Set(relations.locales[lang].map(x=>x.id)).size,8,lang);assert.equal(relations.locales[lang][0].id,'at-gmuend',lang+': nearest destination')}
 })
 
 test('Schrems hero image attribution and licence are complete',()=>{
