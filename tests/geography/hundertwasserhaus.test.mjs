@@ -5,7 +5,7 @@ import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-hundertwasserhaus.json" with {type:"json"};
 import {onRequestGet} from "../../functions/[lang]/places/austria/hundertwasserhaus.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
-import viennaRoute from "../../functions/[lang]/places/austria/vienna.js";
+import {onRequestGet as onViennaRequestGet} from "../../functions/[lang]/places/austria/vienna.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/hundertwasserhaus",destination=registry.destinations.find(d=>d.id==="at-hundertwasserhaus");
 const names={"cs":"Hundertwasserhaus","de":"Hundertwasserhaus","en":"Hundertwasser House","es":"Casa Hundertwasser","fr":"Maison Hundertwasser","it":"Casa Hundertwasser","nl":"Hundertwasserhuis"};
@@ -28,7 +28,7 @@ test("Hundertwasserhaus receives eight nearest Vienna landmark peers",()=>{
  for(const lang of locales){const peers=shard.locales[lang];assert.equal(peers.length,8,lang+" peer count");assert.ok(peers.every(p=>group.some(d=>d.id===p.id)&&p.id!=="at-hundertwasserhaus"),lang+" local-only peers");assert.equal(new Set(peers.map(p=>p.id)).size,8,lang+" no duplicates");assert.deepEqual(peers.map(p=>p.distance_km),[...peers.map(p=>p.distance_km)].sort((a,b)=>a-b),lang+" nearest-first");}
 });
 test("Vienna hub displays the new landmark with its credited thumbnail",async()=>{
- const response=await viennaRoute.onRequestGet({params:{lang:"en"}});assert.equal(response.status,200);const html=await response.text();
+ const response=await onViennaRequestGet({params:{lang:"en"}});assert.equal(response.status,200);const html=await response.text();
  const wrapped=await onRequest({request:new Request("https://europe-explorer.org/en/places/austria/vienna"),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});const output=await wrapped.text();
  assert.ok(output.includes('href="/en'+route+'"'));assert.ok(output.includes("Wien_-_Hundertwasserhaus.jpg"));assert.ok(output.includes("Fred Romero"));assert.ok(output.includes("CC BY 2.0"));
 });
