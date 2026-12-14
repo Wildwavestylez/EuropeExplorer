@@ -1,5 +1,5 @@
 {
-  "registry_version": 633,
+  "registry_version": 634,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21692,7 +21692,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v okrese Košice-okolie, Košický kraj, v údolí Bodvy na styku Košické kotliny a Slovenského krasu. První písemná zmínka 1255; obchodní privilegia ve 14. století podpořila rozvoj trhu a řemesel, zejména obuvnictví. Ve sklepích se skladovalo víno a ovoce. Kostel Ducha svatého stojí na místě chrámu doloženého před rokem 1290; gotická stavba vznikla v 15. století. Reformovaný kostel na náměstí pochází z roku 1773, věž byla dokončena 1789. Dřevěná replika Szojkovy brány připomíná požár z roku 1795; kaple sv. Rocha připomíná oběti cholery z roku 1831. Město je východiskem do Slovenského krasu. Reprezentativní bod města: 48.613889, 21.001389 podle Slovakia.travel; mapový výřez historického centra u kostela Ducha svatého: 48.614561, 21.001342, zoom 16. Hlavní fotografie: kostel Ducha svatého; Rauenstein, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.moldava.sk/mesto/dejiny-mesta/ ; https://www.moldava.sk/mesto/pamiatky/rimsko-katolicky-kostol/ ; https://www.moldava.sk/mesto/pamiatky/kostol-reformovanej-cirkvi/ ; https://slovakia.travel/en/moldava-nad-bodvou ; https://commons.wikimedia.org/wiki/File:Moldava_nad_Bodvou,_kostol_svätého_Ducha.jpg"
+    },
+    {
+      "id": "sk-dobsina",
+      "name": "Dobšiná",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dobsina",
+      "source_file": "functions/[lang]/places/slovakia/dobsina.js",
+      "coordinates": {
+        "lat": 48.82073,
+        "lon": 20.36988
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobšiná",
+        "de": "Dobšiná",
+        "en": "Dobšiná",
+        "es": "Dobšiná",
+        "fr": "Dobšiná",
+        "it": "Dobšiná",
+        "nl": "Dobšiná"
+      },
+      "aliases": [
+        "Dobšiná",
+        "Dobsina",
+        "Dobschau",
+        "Dobšiná, Slovakia",
+        "Dobšiná, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Rožňava, Košický kraj, v údolí Dobšinského potoka na jižním okraji Slovenského ráje a ve Slovenském rudohorí. Městská práva získala roku 1326, tržní privilegium 1417. Historický rozvoj určilo dobývání železných a měděných rud, později kobaltovo-niklových rud vyvážených do Anglie; město mělo hamry, hutě a vysoké pece a bylo významným centrem uherského železářství. Roku 1584 město vyplenil osmanský vpád. Evangelický kostel má středověké jádro z 15. století a fresky včetně vyobrazení Hildegardy z Bingenu. Dobšinská ledová jeskyně byla objevena Eugenem Ruffínyim roku 1870; od roku 2000 je součástí světového dědictví UNESCO Caves of Aggtelek Karst and Slovak Karst. Reprezentativní souřadnice města: 48.82073,20.36988 (GeoNames); mapový výřez historického centra u evangelického kostela: 48.819519,20.363870, zoom 16. Hlavní fotografie: evangelický kostel; IDD5000, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://dobsina.sk/en/about-dobsina ; https://dobsina.sk/en/history ; https://dobsina.sk/en/landmarks ; https://dobsina.sk/en/visiting-dobsina ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d7e6c993-4e4f-46f9-95cd-e101202d0cda ; https://www.geonames.org/724893 ; https://commons.wikimedia.org/wiki/File:Dobsina_-_Evanjelicky_kostol_-_2023.jpg"
     }
   ],
-  "version": 552
+  "version": 553
 }
