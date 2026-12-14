@@ -388,6 +388,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/aggtelek-slovak-karst.js', slug: '/places/slovakia/aggtelek-slovak-karst', name: 'Jeskyně Aggteleckého krasu a Slovenského krasu', lat: '48.58', lon: '20.51', mapLat: '48.58', mapLon: '20.51', entityType: 'Place' },
   { file: 'slovakia/vihorlatsky-prales.js', slug: '/places/slovakia/vihorlatsky-prales', name: 'Vihorlatský prales – UNESCO', lat: '48.916', lon: '22.185', mapLat: '48.916', mapLon: '22.185', entityType: 'Place' },
   { file: 'slovakia/dreveny-chram-ruska-bystra.js', slug: '/places/slovakia/dreveny-chram-ruska-bystra', name: 'Dřevěný chrám sv. Mikuláše v Ruské Bystrej', lat: '48.856944', lon: '22.296389', mapLat: '48.856944', mapLon: '22.296389', entityType: 'TouristAttraction' },
+  { file: 'slovakia/krasna-horka.js', slug: '/places/slovakia/krasna-horka', name: 'Hrad Krásna Hôrka', lat: '48.658742', lon: '20.602911', mapLat: '48.658742', mapLon: '20.602911', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
