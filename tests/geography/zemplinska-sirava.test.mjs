@@ -43,6 +43,8 @@ test('Zemplínska Šírava is a standalone global natural destination, not a cit
  assert.equal(d.deployment_verified,false)
  assert.deepEqual(d.coordinates,{lat:48.787222,lon:22.011389})
  assert.deepEqual(d.supported_languages,SUPPORTED_DESTINATION_LOCALES)
+ assert.ok(d.editorial_notes.includes('slovakia.travel')&&d.editorial_notes.includes('svp.sk'), 'official destination and water-management sources are recorded')
+ assert.ok(d.editorial_notes.includes('CC BY 3.0')&&d.editorial_notes.includes('jaronizner'), 'hero photo attribution and licence are recorded')
  const region=regions.regions.find(item=>item.id==='sk-kosice-region')
  assert.ok(region.destination_ids.includes(d.id))
 })
