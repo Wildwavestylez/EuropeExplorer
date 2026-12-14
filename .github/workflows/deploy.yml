@@ -71,7 +71,7 @@ jobs:
           import { execFileSync } from 'node:child_process'
 
           const read = path => JSON.parse(fs.readFileSync(path, 'utf8'))
-          const setIncremental = value => fs.appendFileSync(process.env.GITHUB_OUTPUT, 'incremental=' + value + '\\n')
+          const setIncremental = value => fs.appendFileSync(process.env.GITHUB_OUTPUT, 'incremental=' + value + '\n')
           const registry = read('data/geography/registry.json')
           const spatial = read('data/geography/spatial/manifest.json')
           const sourceIndex = read('data/geography/spatial/source-index/manifest.json')
