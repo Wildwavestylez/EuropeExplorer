@@ -236,7 +236,7 @@ První společně potvrzené destinace v pořadí výroby:
 219. Michalovce — HOTOVO
 220. Rožňava — HOTOVO
 221. Sobrance — HOTOVO
-222. Spišská Nová Ves
+222. Spišská Nová Ves — HOTOVO
 223. Trebišov
 224. Moldava nad Bodvou
 225. Dobšiná
