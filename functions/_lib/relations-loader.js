@@ -19,6 +19,7 @@ const loaders = {
   "at-korneuburg": () => import("../../data/geography/relations/at-korneuburg.json", { assert: { type: "json" } }),
   "at-krems-an-der-donau": () => import("../../data/geography/relations/at-krems-an-der-donau.json", { assert: { type: "json" } }),
   "at-lilienfeld": () => import("../../data/geography/relations/at-lilienfeld.json", { assert: { type: "json" } }),
+  "at-mannersdorf-am-leithagebirge": () => import("../../data/geography/relations/at-mannersdorf-am-leithagebirge.json", { assert: { type: "json" } }),
   "at-melk": () => import("../../data/geography/relations/at-melk.json", { assert: { type: "json" } }),
   "at-mistelbach": () => import("../../data/geography/relations/at-mistelbach.json", { assert: { type: "json" } }),
   "at-moedling": () => import("../../data/geography/relations/at-moedling.json", { assert: { type: "json" } }),
