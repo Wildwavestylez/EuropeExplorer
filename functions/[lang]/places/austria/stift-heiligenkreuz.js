@@ -1,6 +1,7 @@
 import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 
+// Standalone abbey landmark: intentionally independent of the municipality node.
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/stift-heiligenkreuz'
 const DESTINATION_ID = 'at-stift-heiligenkreuz'
