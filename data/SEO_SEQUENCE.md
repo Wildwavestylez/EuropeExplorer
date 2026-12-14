@@ -301,7 +301,7 @@ První společně potvrzené destinace v pořadí výroby:
 284. Fischamend — HOTOVO
 285. Mannersdorf am Leithagebirge — HOTOVO
 286. Římské město Carnuntum — HOTOVO
-287. Deutsch-Wagram
+287. Deutsch-Wagram — HOTOVO
 288. Groß-Enzersdorf
 289. Marchegg
 290. Strasshof an der Nordbahn
