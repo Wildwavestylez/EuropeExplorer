@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-litschau",
+      "name": "Litschau",
+      "route": "/places/austria/litschau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.944339,
+        "lon": 15.045639
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litschau",
+        "de": "Litschau",
+        "en": "Litschau",
+        "es": "Litschau",
+        "fr": "Litschau",
+        "it": "Litschau",
+        "nl": "Litschau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-melk",
       "name": "Melk",
       "route": "/places/austria/melk",
