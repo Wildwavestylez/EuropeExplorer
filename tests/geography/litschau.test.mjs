@@ -31,3 +31,5 @@ test('Litschau hero image attribution and licence are complete',()=>{
 })
 
 // Keep the Litschau focused SSR contract in the same CI change set as its registry activation.
+
+// Registry timestamps follow the date-only schema contract.
