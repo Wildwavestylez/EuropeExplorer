@@ -1,5 +1,5 @@
 {
-  "registry_version": 721,
+  "registry_version": 722,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -1496,6 +1496,53 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-tulln-an-der-donau",
+      "name": "Tulln an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/tulln-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/tulln-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.331151,
+        "lon": 16.053163
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tulln an der Donau",
+        "de": "Tulln an der Donau",
+        "en": "Tulln an der Donau",
+        "es": "Tulln an der Donau",
+        "fr": "Tulln an der Donau",
+        "it": "Tulln an der Donau",
+        "nl": "Tulln an der Donau"
+      },
+      "aliases": [
+        "Tulln",
+        "Tulln an der Donau",
+        "Tulln, Lower Austria",
+        "Tulln, Niederösterreich",
+        "Tulln, Austria",
+        "Tulln an der Donau, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku na Dunaji. Městská historie uvádí římský jezdecký tábor Comagena v 1. století n. l.; název Tullina je písemně doložen roku 859 a městská práva byla udělena roku 1270. Město je rodištěm malíře Egona Schieleho, narozeného 12. června 1890 v bytě svého otce, přednosty železniční stanice. Reprezentativní bod: Rathausplatz 48.331151,16.053163; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Tulln - Römerturm.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.tulln.at/erleben/stadt-kultur/tullns-bewegte-geschichte ; https://www.tulln.at/erleben/footer/tulln-fuer/kulturliebhaber ; https://www.tulln.at/en/experience/the-danube-promenade-1 ; https://commons.wikimedia.org/wiki/File:Tulln_-_R%C3%B6merturm.JPG .",
+      "created_from": "SEO_SEQUENCE.md item 269",
+      "discovery_scope": "global"
     },
     {
       "id": "at-vienna",
