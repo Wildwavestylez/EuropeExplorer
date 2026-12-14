@@ -8,6 +8,7 @@ const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url),
 const registry = readJson("../../data/geography/registry.json");
 const registrySchema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
+const relations = readJson("../../data/geography/relations/at-krems-an-der-donau.json");
 const regionsSchema = readJson("../../data/geography/regions.schema.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const source = readFileSync(new URL("../../functions/[lang]/places/austria/krems-an-der-donau.js", import.meta.url), "utf8");
@@ -29,3 +30,5 @@ test("Krems an der Donau renders seven-language SSR landing pages with eight nea
  }
 });
 test("Krems hero photo metadata is complete and verified",()=>{assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Krems_an_der_Donau,_Steiner_Tor_(3).jpg'"));assert.ok(source.includes("author: 'Palickap'"));assert.ok(source.includes("license: 'CC BY-SA 4.0'"));assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'"));assert.ok(source.includes('loading="eager"'));assert.ok(source.includes("object-fit:contain"));assert.ok(source.includes("Steiner Tor"));});
+
+test("Melk is included in Krems nearest-eight network after the new city was added",()=>{for(const lang of languages){const melk=relations.locales[lang].find(item=>item.id==="at-melk");assert.ok(melk,lang+": Melk missing from Krems nearest eight");assert.equal(melk.distance_km,28,lang+": distance to Melk");}});
