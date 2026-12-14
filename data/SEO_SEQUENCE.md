@@ -234,7 +234,7 @@ První společně potvrzené destinace v pořadí výroby:
 217. Duklianske bojiště a památník — HOTOVO
 218. Gelnica — HOTOVO
 219. Michalovce — HOTOVO
-220. Rožňava
+220. Rožňava — HOTOVO
 221. Sobrance
 222. Spišská Nová Ves
 223. Trebišov
