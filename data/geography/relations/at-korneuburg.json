@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-korneuburg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "de": [
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Nikolsburg",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "en": [
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "es": [
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "it": [
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ]
+  }
+}

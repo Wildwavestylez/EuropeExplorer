@@ -132,6 +132,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-korneuburg",
+      "name": "Korneuburg",
+      "route": "/places/austria/korneuburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.34392,
+        "lon": 16.33377
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Korneuburg",
+        "de": "Korneuburg",
+        "en": "Korneuburg",
+        "es": "Korneuburg",
+        "fr": "Korneuburg",
+        "it": "Korneuburg",
+        "nl": "Korneuburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vienna",
       "name": "Vienna",
       "route": "/places/austria/vienna",
