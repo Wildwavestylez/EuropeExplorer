@@ -1,5 +1,5 @@
 {
-  "registry_version": 724,
+  "registry_version": 725,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23910,6 +23910,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
       "created_from": "SEO_SEQUENCE.md item 271",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-zwettl",
+      "name": "Zwettl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/zwettl",
+      "source_file": "functions/[lang]/places/austria/zwettl.js",
+      "coordinates": {
+        "lat": 48.60456,
+        "lon": 15.1668
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zwettl",
+        "de": "Zwettl",
+        "en": "Zwettl",
+        "es": "Zwettl",
+        "fr": "Zwettl",
+        "it": "Zwettl",
+        "nl": "Zwettl"
+      },
+      "aliases": [
+        "Zwettl",
+        "Zwettl-Niederösterreich",
+        "Zwettl, Lower Austria",
+        "Zwettl in the Waldviertel",
+        "Stadt Zwettl"
+      ],
+      "editorial_notes": "Historické město ve Waldviertelu na soutoku Kampu a Zwettlu. Název Zwettl je doložen roku 1139 v zakládací listině kláštera; městská práva udělil vévoda Leopold VI. dne 28. 12. 1200. Opevnění vznikalo od první poloviny 13. století; dochovalo se přibližně 917 m hradeb se šesti věžemi. Barokní Trojiční sloup na Dreifaltigkeitsplatz vytvořil roku 1727 Kaspar Högl. Stift Zwettl je součástí městského příběhu a je zahrnut do této stránky, nikoli jako samostatná SEO destinace: cisterciácký klášter založil Hadmar I. z Kuenringu roku 1138, první kostel byl vysvěcen 1159; klášter leží asi 3 km severozápadně v údolí Kamp. Dochovaný areál zahrnuje románské a gotické části, gotický ambit, barokní knihovnu a výraznou věž. Reprezentativní bod města: Dreifaltigkeitsplatz 48.60456,15.1668; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, soubor Zwettl - Stift (a).JPG, 4400×2530, CC BY 4.0. Zdroje: město Zwettl https://www.zwettl.gv.at/Aus_der_Chronik_von_Zwettl_15 ; https://www.zwettl.gv.at/Dreifaltigkeitssaeule ; https://www.zwettl.gv.at/Stadtgeschichte_3 ; Stift Zwettl https://www.stift-zwettl.at/kloster-und-pfarren/geschichte/ ; https://www.stift-zwettl.at/informationen-en/ ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr:d0f60139-2399-40d1-8afa-3c510a90b448/Zwettl_Stift_Denkmalanlage.pdf ; photo https://commons.wikimedia.org/wiki/File:Zwettl_-_Stift_(a).JPG. Stift Zwettl je vyprávěn jako hlavní součást příběhu města; samostatný landmark route se nevytváří.",
+      "created_from": "SEO_SEQUENCE.md item 272",
       "discovery_scope": "global"
     }
   ],
