@@ -312,7 +312,7 @@ První společně potvrzené destinace v pořadí výroby:
 295. Litschau — HOTOVO
 296. Schrems — HOTOVO
 297. Weitra — HOTOVO
-298. Retz
+298. Retz — HOTOVO
 299. Hardegg
 300. Pulkau
 301. Eggenburg
