@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-herliansky-gejzir",
+      "name": "Herliansky gejzír",
+      "route": "/places/slovakia/herliansky-gejzir",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.800833,
+        "lon": 21.478056
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herlianský gejzír",
+        "de": "Geysir von Herľany",
+        "en": "Herľany Geyser",
+        "es": "Géiser de Herľany",
+        "fr": "Geyser de Herľany",
+        "it": "Geyser di Herľany",
+        "nl": "Geiser van Herľany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-hrad-jasenov",
       "name": "Hrad Jasenov",
       "route": "/places/slovakia/hrad-jasenov",
