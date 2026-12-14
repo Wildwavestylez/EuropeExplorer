@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-gross-enzersdorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Římské město Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Römerstadt Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Roman City of Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ciudad romana de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ville romaine de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Città romana di Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Romeinse stad Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ]
+  }
+}
