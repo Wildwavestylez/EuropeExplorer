@@ -29,3 +29,5 @@ test('Litschau renders seven-language SSR landing pages with eight nearest desti
 test('Litschau hero image attribution and licence are complete',()=>{
  assert.ok(source.includes('File:Litschau_-_altes_Schloss.JPG'));assert.ok(source.includes("author: 'C.Stadler/Bwag'"));assert.ok(source.includes("license: 'CC BY-SA 4.0'"));assert.ok(source.includes('https://creativecommons.org/licenses/by-sa/4.0/'));assert.ok(source.includes('width="6100" height="3430"'));assert.ok(source.includes('object-fit:contain'))
 })
+
+// Keep the Litschau focused SSR contract in the same CI change set as its registry activation.
