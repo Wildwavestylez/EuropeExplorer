@@ -285,7 +285,7 @@ První společně potvrzené destinace v pořadí výroby:
 268. Scheibbs — HOTOVO
 269. Tulln an der Donau — HOTOVO
 270. Waidhofen an der Thaya — HOTOVO
-271. Wiener Neustadt
+271. Wiener Neustadt — HOTOVO
 272. Zwettl
 273. Waidhofen an der Ybbs
 274. Haag
