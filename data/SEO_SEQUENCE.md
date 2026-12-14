@@ -1158,4 +1158,20 @@ První společně potvrzené destinace v pořadí výroby:
 1141. Pullach im Isartal – obec v údolí Isaru s historickými sídelními částmi a výraznou přírodní krajinou
 1142. Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim
 1143. München – samostatné bavorské zemské hlavní město a významná evropská metropole s historickým centrem, mimořádným kulturním dědictvím a rozsáhlou nabídkou městských památek
+1144. Marienplatz a Neues Rathaus – historické srdce Mnichova s novou radnicí, slavnou zvonkohrou a Mariensäule
+1145. Frauenkirche – ikonická pozdně gotická katedrála s charakteristickými dvojvěžemi, symbolem mnichovského panoramatu
+1146. Alter Peter – kostel sv. Petra, jeden z nejstarších chrámů města s vyhlídkovou věží nad historickým centrem
+1147. Münchner Residenz a Hofgarten – bývalá panovnická rezidence Wittelsbachů s reprezentačními sály, pokladnicí a historickou zahradou
+1148. Viktualienmarkt – tradiční mnichovský trh v historickém centru s dlouhou gastronomickou a společenskou tradicí
+1149. Odeonsplatz, Theatinerkirche a Feldherrnhalle – monumentální náměstí s výraznou barokní architekturou a významnou historií
+1150. Asamkirche – mimořádně zdobný barokní kostel, jedna z nejvýraznějších sakrálních památek Mnichova
+1151. Schloss Nymphenburg a zámecký park – rozsáhlá barokní rezidence bavorských panovníků s historickými pavilony a zahradami
+1152. Englischer Garten – rozsáhlý městský park s ikonickými místy Eisbachwelle, Monopteros a Chinesischer Turm
+1153. Olympiapark a Olympiastadion – areál olympijských her 1972 s charakteristickou architekturou, sportovní historií a veřejným parkem
+1154. Königsplatz – monumentální klasicistní náměstí obklopené významnými kulturními institucemi a antikizující architekturou
+1155. Bavaria a Ruhmeshalle – monumentální socha Bavorska a sousední síň slávy nad prostranstvím Theresienwiese
+1156. Deutsches Museum – významné muzeum vědy a techniky s rozsáhlými expozicemi na ostrově v řece Isar
+1157. Kunstareal München – významná muzejní a kulturní čtvrť s Pinakotheken, Lenbachhausem, Museum Brandhorst a dalšími institucemi
+1158. Bayerisches Nationalmuseum – významné muzeum evropského a bavorského umění, řemesel a kulturních dějin
+1159. NS-Dokumentationszentrum München – veřejná dokumentační a vzdělávací instituce věnovaná dějinám nacismu a roli Mnichova
 <!-- SEQUENCE_END -->
