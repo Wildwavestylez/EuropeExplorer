@@ -497,3 +497,19 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
     }
   })
 }
+
+if (!requested || requested.includes('*') || requested.includes('/places/austria/laa-an-der-thaya')) {
+  test('Laa an der Thaya localized stories and castle photo attribution satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/austria/laa-an-der-thaya.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Laa an der Thaya page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Burganlage_130537_in_A-2136_Laa_an_der_Thaya.jpg'), 'Laa castle hero photo is present for ' + locale)
+      assert.ok(html.includes('Robert Heilinger'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Laa an der Thaya', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+}

@@ -1,5 +1,5 @@
 {
-  "registry_version": 797,
+  "registry_version": 798,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26537,6 +26537,53 @@
       ],
       "editorial_notes": "Tržní obec a významné mariánské poutní místo na vyvýšené terase nad Dunajem v krajině Nibelungengau. Poutní tradice se váže k dubu a vyprávění o uzdravení pastýře Thomase Pachmanna roku 1633; základní kámen poutního kostela byl položen 1660 a bazilika vysvěcena 1724. Na stavbě se podíleli Georg Gerstenbrand, Carlo Lurago a Jakob Prandtauer; kopuli navrhl Prandtauer. Interiér zdobí fresky Antonia Beduzziho a oltářní obrazy Martina Johanna Schmidta (Kremser Schmidt). Reprezentativní mapový bod: poutní bazilika a historické jádro, 48.22547,15.15839, zoom 17. Hero fotografie: Maria Taferl - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.maria-taferl.gv.at/Maria_Taferl_1 ; https://www.mariataferl.at/Tourismus/Sehenswuerdigkeiten/Basilika ; https://www.basilika.at/info/baugeschichte/index.html ; https://commons.wikimedia.org/wiki/File:Maria_Taferl_-_Ortsansicht.JPG",
       "created_from": "SEO_SEQUENCE.md item 326",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-laa-an-der-thaya",
+      "name": "Laa an der Thaya",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/laa-an-der-thaya",
+      "source_file": "functions/[lang]/places/austria/laa-an-der-thaya.js",
+      "coordinates": {
+        "lat": 48.72096,
+        "lon": 16.38521
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Laa an der Thaya",
+        "de": "Laa an der Thaya",
+        "en": "Laa an der Thaya",
+        "es": "Laa an der Thaya",
+        "fr": "Laa an der Thaya",
+        "it": "Laa an der Thaya",
+        "nl": "Laa an der Thaya"
+      },
+      "aliases": [
+        "Laa an der Thaya",
+        "Laa",
+        "Laa an der Thaya Austria",
+        "Laa an der Thaya Lower Austria",
+        "Láva nad Dyjí",
+        "Laa an der Thaya Weinviertel"
+      ],
+      "editorial_notes": "Město v okrese Mistelbach v Dolním Rakousku, poblíž české hranice, v oblasti Weinviertel. Osada doložena roku 1150; ve 13. století opevněna za Babenberků a Leopolda VI. Historické centrum má pravidelný půdorys a velký Stadtplatz. Hrad Laa ze 13. století, Butterfassturm (pozdně gotická přestavba kolem 1500), zbytky městských hradeb a Reckturm. Nová radnice od Paula Pranga z let 1898–1899 v historizujícím stylu. Městské právo k vaření piva doloženo roku 1454. Reprezentativní mapový bod: Rathaus/Stadtplatz, 48.72096,16.38521, zoom 17. Hero fotografie: Burganlage 130537 in A-2136 Laa an der Thaya.jpg, Robert Heilinger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.laa.at/Leben_Wohnen/Interessantes_Wissenswertes/Geschichte ; https://www.laa.at/de/Sehenswuerdigkeiten ; https://www.laa.at/Freizeit_Kultur/Kultur/Burg_Laa/Burg-Geschichte_in_Zahlen ; https://www.laa.at/Willkommen_in_der_Burg_Laa_1 ; https://commons.wikimedia.org/wiki/File:Burganlage_130537_in_A-2136_Laa_an_der_Thaya.jpg",
+      "created_from": "SEO_SEQUENCE.md item 327",
       "discovery_scope": "global"
     }
   ],
