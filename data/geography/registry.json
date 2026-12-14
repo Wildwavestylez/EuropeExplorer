@@ -1,5 +1,5 @@
 {
-  "registry_version": 737,
+  "registry_version": 738,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -24285,7 +24285,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, ve Vídeňské pánvi; reprezentativní bod Rathausplatz 47.962430,16.399633, mapový zoom 16. Osídlení je doloženo roku 1120 jako Iberrichesdorf (Gedächtnis des Landes). Vodní zámek má doložené počátky v polovině 13. století; po středověkých konfliktech byl obnoven jako renesanční zámecký areál (oficiální historie Schloss Ebreichsdorf). Textilní manufaktury vznikaly v 18. století, roku 1837 zde byla zřízena bavlnářská přádelna. Radnice je adaptovanou tovární budovou z roku 1902, původně továrnou na prýmky a stuhy; zachovala si turbínovou technologii. Ebreichsdorf byl tržní obcí od roku 1912 a městem od roku 2001. Weigelsdorf je známý sklářským uměním a muzeem Gläserne Burg; Heimatmuseum v Unterwaltersdorfu připomíná textilní minulost. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/ebreichsdorf/ ; https://www.schloss-ebreichsdorf.at/geschichte/ ; https://www.ebreichsdorf.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://4ebreichsdorf.at/rathaus/ ; fotografie Herzi Pinki, Wikimedia Commons, Ebreichsdorf Castle 01.jpg, CC BY-SA 3.0 AT: https://commons.wikimedia.org/wiki/File:Ebreichsdorf_Castle_01.jpg. SEO route is a standalone city landing page; no parent hub is assigned.",
       "created_from": "SEO_SEQUENCE.md item 279"
+    },
+    {
+      "id": "at-traiskirchen",
+      "name": "Traiskirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/traiskirchen",
+      "source_file": "functions/[lang]/places/austria/traiskirchen.js",
+      "coordinates": {
+        "lat": 48.01359,
+        "lon": 16.29541
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traiskirchen",
+        "de": "Traiskirchen",
+        "en": "Traiskirchen",
+        "es": "Traiskirchen",
+        "fr": "Traiskirchen",
+        "it": "Traiskirchen",
+        "nl": "Traiskirchen"
+      },
+      "aliases": [
+        "Traiskirchen",
+        "Traiskirchen, Lower Austria",
+        "Traiskirchen, Niederösterreich",
+        "Traiskirchen, Austria",
+        "Stadtgemeinde Traiskirchen",
+        "Traiskirchen Hauptplatz",
+        "Traiskirchen Stadtzentrum"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Baden na západním okraji Vídeňské pánve, reprezentativní bod Rathaus/Hauptplatz 48.013590,16.295410, mapový zoom 16. První písemná zmínka 1113, tržní právo 1319, povýšení na město 1927. Farnost Traiskirchen doložena 1082; kostel sv. Markéty byl po zničení opevněného kostelního areálu roku 1683 přestavěn v letech 1753–1755 podle návrhu Matthiase Gerla a vysvěcen 1774. Morový sloup na hlavním náměstí připomíná epidemii 1713 a byl vztyčen 1722. Vinařská tradice Thermenregionu, zejména odrůdy Rotgipfler a Zierfandler. Průmyslový rozvoj: přádelna česané příze v Möllersdorfu od 1824; Semperit založen 1897 a uzavřen 2002. V bývalých továrních budovách sídlí Muzeum Traiskirchen; město má také Tramway Museum s 27 historickými vozy a Franz-Kroller-Sternwarte, nejstarší veřejnou hvězdárnu Dolního Rakouska (otevřena 1967). Zdroje: https://traiskirchen.gv.at/portrait-traiskirchen/daten-fakten/ ; https://traiskirchen.gv.at/suche/pfarrkirche-st-margaretha/ ; https://traiskirchen.gv.at/kultur/ ; https://www.niederoesterreich.at/gemeinde/traiskirchen ; https://www.noemuseen.at/museum/detail/franz-kroller-sternwarte-traiskirchen/ ; fotografie C.Stadler/Bwag, Wikimedia Commons, Traiskirchen Kirche.JPG, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Traiskirchen_Kirche.JPG. Samostatná globální městská stránka, bez parent uzlu.",
+      "created_from": "SEO_SEQUENCE.md item 280"
     }
   ],
-  "version": 702
+  "version": 703
 }
