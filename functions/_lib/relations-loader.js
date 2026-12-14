@@ -402,6 +402,7 @@ const loaders = {
   "sk-senica": () => import("../../data/geography/relations/sk-senica.json", { assert: { type: "json" } }),
   "sk-skalica": () => import("../../data/geography/relations/sk-skalica.json", { assert: { type: "json" } }),
   "sk-slnava": () => import("../../data/geography/relations/sk-slnava.json", { assert: { type: "json" } }),
+  "sk-slovensky-raj": () => import("../../data/geography/relations/sk-slovensky-raj.json", { assert: { type: "json" } }),
   "sk-smolenice": () => import("../../data/geography/relations/sk-smolenice.json", { assert: { type: "json" } }),
   "sk-snina": () => import("../../data/geography/relations/sk-snina.json", { assert: { type: "json" } }),
   "sk-sobrance": () => import("../../data/geography/relations/sk-sobrance.json", { assert: { type: "json" } }),
