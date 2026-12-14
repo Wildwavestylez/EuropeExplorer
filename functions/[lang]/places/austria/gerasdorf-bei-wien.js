@@ -1,4 +1,4 @@
-// Shared SSR contract entry: seven localized Gerasdorf bei Wien variants. The map opens on the historic centre and the parish church of Saints Peter and Paul.
+// Shared SSR contract: this route is checked in all seven locales by destination-page-contract.test.mjs. The map opens on the historic centre and the parish church of Saints Peter and Paul.
 import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
