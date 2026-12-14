@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-dobsina",
+      "name": "Dobšiná",
+      "route": "/places/slovakia/dobsina",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.82073,
+        "lon": 20.36988
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobšiná",
+        "de": "Dobšiná",
+        "en": "Dobšiná",
+        "es": "Dobšiná",
+        "fr": "Dobšiná",
+        "it": "Dobšiná",
+        "nl": "Dobšiná"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-gelnica",
       "name": "Gelnica",
       "route": "/places/slovakia/gelnica",
