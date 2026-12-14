@@ -46,7 +46,7 @@ test('Retz renders seven-language SSR landing pages with eight nearest destinati
   assert.ok(html.includes('href="/'+lang+'/places/austria"'),lang+': country breadcrumb')
   assert.ok(html.includes('href="/'+lang+'/places/austria/lower-austria"'),lang+': region breadcrumb')
   assert.ok(html.includes('Retz'),lang+': destination name')
-  assert.ok(html.includes('1305'),lang+': brewing privilege')
+  assert.ok(html.includes('1305'),lang+': town history')
   assert.ok(html.includes('CC BY-SA 4.0'),lang+': photo license')
   assert.ok(sitemap.includes('https://europe-explorer.org/'+lang+'/places/austria/retz'),lang+': sitemap entry')
   const match=html.match(/<p class="story-text">([\s\S]*?)<\/p>/);assert.ok(match,lang+': story')
@@ -62,7 +62,7 @@ test('Retz relation shard contains eight locale-valid nearest destinations',()=>
 })
 
 test('Retz hero image attribution and licence are complete',()=>{
- assert.ok(source.includes('File:Retz_-_Schloss.JPG'))
+ assert.ok(source.includes('File:Retz_-_Hauptplatz_(1).JPG'))
  assert.ok(source.includes("author: 'C.Stadler/Bwag'"))
  assert.ok(source.includes("license: 'CC BY-SA 4.0'"))
  assert.ok(source.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
