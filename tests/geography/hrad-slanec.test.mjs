@@ -46,7 +46,7 @@ test("Hrad Slanec renders a complete seven-locale landmark page in the Trebišov
     const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)?.[1];
     assert.ok(story && story.length >= 700 && story.length <= 800, lang + " story length " + (story?.length || 0));
     assert.ok(html.includes(photo), lang + " verified Hrad Slanec photograph");
-    assert.ok(html.includes("Honza Groh (Jagro)") && html.includes("CC BY-SA 3.0"), lang + " photo attribution and licence");
+    assert.ok(html.includes("Adenin") && html.includes("CC BY-SA 3.0"), lang + " photo attribution and licence");
     assert.ok(html.includes("creativecommons.org/licenses/by-sa/3.0/"), lang + " photo licence URL");
     assert.ok(html.includes("slanec.sk/hrad-slanec.html"), lang + " municipal history link");
     assert.ok(html.includes("https://www.hradslanec.sk/"), lang + " restoration association link");
@@ -82,6 +82,7 @@ test("Hrad Slanec is listed by its Trebišov hub and has no invented local peers
     assert.ok(hub.includes(headings[lang]), lang + " localized Trebišov landmark hub heading");
     assert.ok(hub.includes('href="/' + lang + '/places/slovakia/hrad-slanec"'), lang + " Trebišov hub lists Hrad Slanec");
     assert.ok(hub.includes(photo), lang + " Trebišov hub card reuses the castle's verified photo");
+    assert.ok(hub.includes("Adenin") && hub.includes("CC BY-SA 3.0") && hub.includes("creativecommons.org/licenses/by-sa/3.0/"), lang + " Trebišov hub card displays photo credit and licence");
     const member = await localLandmarkDiscoveryHtml(lang, "sk-hrad-slanec");
     assert.ok(member.includes('href="/' + lang + '/places/slovakia/trebisov"'), lang + " landmark has a separate parent-city link");
     assert.doesNotMatch(member, /destination-discovery/);
