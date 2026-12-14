@@ -283,13 +283,13 @@ export async function onRequestGet({ params }) {
   const canonical = SITE + '/' + lang + SLUG
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
-  const breadcrumb = '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + escapeHtml(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">Deutsch-Wagram</span></nav>'
+  const breadcrumb = '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + escapeHtml(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">Marchegg</span></nav>'
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Deutsch-Wagram', containedInPlace: { '@type': 'AdministrativeArea', name: t.region }, description: t.description, url: canonical },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Marchegg', containedInPlace: { '@type': 'AdministrativeArea', name: t.region }, description: t.description, url: canonical },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + COUNTRY_PATH },
       { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + REGION_PATH },
-      { '@type': 'ListItem', position: 3, name: 'Deutsch-Wagram', item: canonical }
+      { '@type': 'ListItem', position: 3, name: 'Marchegg', item: canonical }
     ] }
   ]
   const relations = await getDestinationRelations(DESTINATION_ID)
