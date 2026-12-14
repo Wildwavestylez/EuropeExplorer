@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' assert { type: 'json' }
 import regions from '../../data/geography/regions.json' assert { type: 'json' }
+import destinationPhotos from '../../data/geography/destination-photos.json' assert { type: 'json' }
 import page from '../../functions/_data/slovensky-tokaj-page.json' assert { type: 'json' }
 import { onRequestGet } from '../../functions/[lang]/places/slovakia/slovensky-tokaj.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
@@ -13,6 +14,8 @@ const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'
 
 test('Slovenský Tokaj renders seven localized SSR pages to the shared contract',async()=>{
  assert.ok(contract)
+ assert.equal(destinationPhotos.photos[page.id]?.src,page.photo.src,'Tokaj hero image is available to destination navigation cards')
+ assert.equal(destinationPhotos.photos[page.id]?.author,'Igor.vizner','Tokaj photo author is preserved in generated index')
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
   const response=await onRequestGet({params:{lang:locale}})
   assert.equal(response.status,200,locale)
