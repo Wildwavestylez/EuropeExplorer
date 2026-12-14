@@ -1233,4 +1233,20 @@ První společně potvrzené destinace v pořadí výroby:
 1216. Bergen – horská obec a důležité nástupní místo do oblasti Hochfellnu
 1217. Kloster Seeon – historický benediktinský klášterní areál na ostrově v jezeře Seeoner See
 1218. Burg Stein an der Traun – mimořádný hradní komplex s částmi vytesanými do skalního masivu
+1219. Weilheim in Oberbayern – okresní město s historickým Marienplatzem, městskými branami a zachovalým centrem
+1220. Schongau – středověké město nad Lechem s dochovanými hradbami a historickými branami
+1221. Penzberg – město s výraznou hornickou historií a průmyslovým dědictvím
+1222. Peißenberg – historické hornické městečko spojené s těžbou uhlí a průmyslovou minulostí
+1223. Peiting – významné sídlo v Pfaffenwinkelu s historickými kořeny a regionální identitou
+1224. Steingaden – historická klášterní obec a důležité centrum kulturní krajiny Pfaffenwinkel
+1225. Bernried am Starnberger See – historická obec u jezera s klášterní minulostí a kulturním zázemím
+1226. Iffeldorf – obec u známé jezerní krajiny Osterseen
+1227. Wessobrunn – historická klášterní obec spojená s významnou bavorskou štukatérskou tradicí
+1228. Polling – historická klášterní obec s významným kostelem a barokním kulturním dědictvím
+1229. Rottenbuch – historická obec s bývalým augustiniánským klášterem a významným kostelem
+1230. Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO
+1231. Kloster Wessobrunn – historický klášterní areál s barokním prelátstvím a významnou uměleckou tradicí
+1232. Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem
+1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou
+1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury
 <!-- SEQUENCE_END -->
