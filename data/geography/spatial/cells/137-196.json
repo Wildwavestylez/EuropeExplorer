@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-196",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "at-neunkirchen",
+      "name": "Neunkirchen",
+      "route": "/places/austria/neunkirchen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.72151,
+        "lon": 16.08031
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neunkirchen",
+        "de": "Neunkirchen",
+        "en": "Neunkirchen",
+        "es": "Neunkirchen",
+        "fr": "Neunkirchen",
+        "it": "Neunkirchen",
+        "nl": "Neunkirchen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

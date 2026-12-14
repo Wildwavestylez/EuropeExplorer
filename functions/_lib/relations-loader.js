@@ -15,6 +15,7 @@ const loaders = {
   "at-melk": () => import("../../data/geography/relations/at-melk.json", { assert: { type: "json" } }),
   "at-mistelbach": () => import("../../data/geography/relations/at-mistelbach.json", { assert: { type: "json" } }),
   "at-moedling": () => import("../../data/geography/relations/at-moedling.json", { assert: { type: "json" } }),
+  "at-neunkirchen": () => import("../../data/geography/relations/at-neunkirchen.json", { assert: { type: "json" } }),
   "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),
