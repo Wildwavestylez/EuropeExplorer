@@ -1,4 +1,4 @@
-// Shared SSR contract: seven localized Geras variants.
+// Shared SSR contract: seven localized Geras variants. The map opens on the abbey at the heart of the town.
 import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
