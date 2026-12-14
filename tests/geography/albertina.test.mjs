@@ -14,7 +14,7 @@ test("Albertina has seven complete localized SSR pages",async()=>{
   const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:names[lang],lat:"48.204577",lon:"16.369066",entityType:"Museum"}),[],lang+" page contract");
   const story=html.split('<section class="story"')[1].split("</p>")[0].split("<p>").pop();assert.ok(story.length>=700&&story.length<=800,lang+" story length "+story.length);
-  assert.ok(html.includes("AlbertinaPresse"),lang+" photo author");assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo license");assert.ok(html.includes("https://www.albertina.at/en/"),lang+" official link");assert.ok(html.includes("https://www.albertina.at/en/visit/tickets/"),lang+" ticket link");
+  assert.ok(html.includes("AlbertinaPresse"),lang+" photo author");assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo license");assert.ok(html.includes('width="3736" height="2953"'),lang+" full uncropped hero image dimensions");assert.ok(html.includes("https://www.albertina.at/en/"),lang+" official link");assert.ok(html.includes("https://www.albertina.at/en/visit/tickets/"),lang+" ticket link");
   const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});const page=await rendered.text();
   assert.match(page,/id="destination-local-landmarks"/,lang+" local landmark navigation");assert.ok(page.includes('href="/'+lang+'/places/austria/vienna"'),lang+" parent Vienna link");assert.doesNotMatch(page,/id="destination-discovery"/,lang+" excluded from global graph");
  }
