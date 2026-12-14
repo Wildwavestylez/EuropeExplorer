@@ -46,7 +46,7 @@ test("Amstetten is registered as a global Lower Austrian city destination", () =
   assert.ok(region.destination_ids.includes("at-amstetten"));
 });
 
-test("Amstetten renders complete seven-language SSR landing pages with a verified hero image", async () => {
+test("Amstetten renders seven-language SSR landing pages with eight nearest destinations after geography regeneration", async () => {
   for (const language of languages) {
     const response = await amstettenRequest({ params: { lang: language } });
     assert.equal(response.status, 200, language);
