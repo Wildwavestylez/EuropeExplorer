@@ -1,7 +1,7 @@
 import page from "../../../_data/slovensky-tokaj-page.json" assert { type: "json" };
 import { renderSlovakiaCityPage } from "../../../_lib/slovakia-city-page.js";
 
-// Parsed by the shared destination-photo index generator; keep metadata aligned with page.photo.
+// The shared photo-index generator reads this verified PHOTO record for destination cards; keep it aligned with page.photo.
 const PHOTO = {
   src: "https://upload.wikimedia.org/wikipedia/commons/2/26/Vineyards_in_Slovakian_Tokaj.jpg",
   filePage: "https://commons.wikimedia.org/wiki/File:Vineyards_in_Slovakian_Tokaj.jpg",
