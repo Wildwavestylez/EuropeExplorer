@@ -70,6 +70,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-ganserndorf",
+      "name": "Gänserndorf",
+      "route": "/places/austria/gaenserndorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.34009,
+        "lon": 16.71695
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gänserndorf",
+        "de": "Gänserndorf",
+        "en": "Gänserndorf",
+        "es": "Gänserndorf",
+        "fr": "Gänserndorf",
+        "it": "Gänserndorf",
+        "nl": "Gänserndorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vienna",
       "name": "Vienna",
       "route": "/places/austria/vienna",
