@@ -45,6 +45,6 @@ test("Musikverein has seven localized SSR pages and Vienna landmark membership",
   const output=await rendered.text();
   assert.match(output,/id="destination-local-landmarks"/,lang+" local landmark navigation");
   assert.ok(output.includes('href="/'+lang+'/places/austria/vienna"'),lang+" parent city link");
-  assert.ok(output.includes("Golden Hall")||output.includes("Goldener Saal")||output.includes("Salle dorée")||output.includes("Sala d’Oro")||output.includes("Gouden Zaal")||output.includes("Salón Dorado"),lang+" landmark content");
+  assert.ok(output.includes("Zlatý sál")||output.includes("Golden Hall")||output.includes("Goldener Saal")||output.includes("Salle dorée")||output.includes("Sala d’Oro")||output.includes("Gouden Zaal")||output.includes("Salón Dorado"),lang+" landmark content");
  }
 });
