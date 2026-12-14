@@ -1,7 +1,9 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org'
-const ID='sk-vihorlatsky-prales' // UNESCO component name: Vihorlat; the hero image shows the wider protected landscape, not the reserve core.
+const ID='sk-vihorlatsky-prales'
+// UNESCO component name: Vihorlat. The hero image shows the wider protected landscape, not the reserve core.
+// Parts of the nature reserve lie in the Valaškovce military district and are closed to the public.
 const SLUG='/places/slovakia/vihorlatsky-prales'
 const CENTER={"lat":"48.916","lon":"22.185","zoom":"12"}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
