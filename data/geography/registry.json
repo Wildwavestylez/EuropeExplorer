@@ -1,5 +1,5 @@
 {
-  "registry_version": 706,
+  "registry_version": 707,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23263,6 +23263,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní město v severozápadním Waldviertelu na hranici s Českem. Název souvisí se soutokem Lainsitz a Braunaubach (Gemünde). Hadmar II. von Kuenring založil hradní a pohraniční sídlo kolem roku 1200; městský status je doložen roku 1311. Historický Stadtplatz má středověký půdorys, renesanční radnici z 16. století a sgrafitové domy. Franz-Josefs-Bahn proměnila Gmünd v železniční uzel. Po první světové válce připadlo nádraží a část zázemí Československu a vznikly České Velenice; hranice se znovu otevřela v roce 1989. Reprezentativní bod: Stadtplatz 48.77289,14.98548, zoom 16. Hero fotografie: Gderwrit, Wikimedia Commons, Stadtplatz und Altes Rathaus Gmünd.jpg, CC BY 4.0. Zdroje: https://www.gmuend.at/de/Tourismus ; https://www.gmuend.at/de/Chronologie ; https://www.gmuend.at/de/Stadtplatz_5 ; https://www.bda.gv.at/dam/jcr%3A523949b4-28d9-47c5-a693-6daf97e968b3/Gmuend_Stadtzentrum_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Stadtplatz_und_Altes_Rathaus_Gmünd.jpg .",
       "created_from": "SEO_SEQUENCE.md item 257",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-hollabrunn",
+      "name": "Hollabrunn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hollabrunn",
+      "source_file": "functions/[lang]/places/austria/hollabrunn.js",
+      "coordinates": {
+        "lat": 48.56182,
+        "lon": 16.07911
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hollabrunn",
+        "de": "Hollabrunn",
+        "en": "Hollabrunn",
+        "es": "Hollabrunn",
+        "fr": "Hollabrunn",
+        "it": "Hollabrunn",
+        "nl": "Hollabrunn"
+      },
+      "aliases": [
+        "Hollabrunn",
+        "Oberhollabrunn",
+        "Hollabrunn, Lower Austria",
+        "Hollabrunn, Niederösterreich",
+        "Hollabrunn, Austria"
+      ],
+      "editorial_notes": "Městská destinace a okresní centrum v západním Weinviertelu, v údolí Göllersbachu. Počátky osídlení dnešního města spadají do první poloviny 11. století; dvě původně samostatná sídelní jádra podél cest na Vídeň a Znojmo spojila kostelní vyvýšenina s farním kostelem sv. Ulricha a tržištěm Hauptplatz. První písemná zmínka z roku 1135 uvádí podobu Holerbrunen a darování zdejších vinic bavorskému klášteru. Weinbau zůstává významnou součástí identity regionu. Hauptplatz tvoří zdobené měšťanské a secesní domy, radnice s věžičkou, mariánský morový sloup z roku 1681 a Florianibrunnen z roku 1862. Farní kostel sv. Ulricha má původ ve 12. století a byl výrazně přestavěn ve 14. století. Hollabrunn získal městská práva roku 1908; železniční spojení od roku 1871 a funkce okresního centra podpořily jeho růst. Alte Hofmühle dnes hostí městské muzeum. Bitva u Hollabrunnu a Schöngrabernu roku 1805 se objevuje v Tolstého románu Vojna a mír. Reprezentativní bod: Hauptplatz/Rathaus, 48.56182,16.07911, zoom 16. Hero fotografie: GuentherZ, Wikimedia Commons, GuentherZ 2011-05-18 0054 Hollabrunn Hauptplatz Rathaus.jpg, CC BY 3.0. Zdroje: https://www.hollabrunn.gv.at/?dok_id=40498&kat=2126 ; https://www.hollabrunn.gv.at/?kat=2120 ; https://www.weinviertel.at/gemeinde/hollabrunn ; https://commons.wikimedia.org/wiki/File:GuentherZ_2011-05-18_0054_Hollabrunn_Hauptplatz_Rathaus.jpg. Map deep link: 48.56182,16.07911, zoom 16; the hero photograph depicts the historic town hall on the main square.",
+      "created_from": "SEO_SEQUENCE.md item 258",
       "discovery_scope": "global"
     }
   ],

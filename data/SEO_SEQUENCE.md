@@ -1100,5 +1100,3 @@ První společně potvrzené destinace v pořadí výroby:
 1083. Jesenwang – historická obec s poutním kostelem sv. Willibalda a tradičním jezdeckým svátkem Willibaldsritt
 1084. Kloster Fürstenfeld – bývalý cisterciácký klášter s mimořádným barokním kostelem Nanebevzetí Panny Marie a významným kulturním areálem
 <!-- SEQUENCE_END -->
-
-<!-- CI checkpoint for the next SEO production item; no sequence entry changed. -->
