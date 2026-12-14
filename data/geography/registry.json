@@ -1,5 +1,5 @@
 {
-  "registry_version": 765,
+  "registry_version": 766,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25379,6 +25379,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku. Historické Drosendorf leží na skalním ostrohu nad meandrem Dyje (Thaya). Opevněné tržní sídlo zde podle města vzniklo mezi lety 1170 a 1200 z podnětu hrabat z Pernegg; kamenný městský okruh byl vybudován ve 13. století a dodnes uzavírá staré město v délce přibližně 1 750 m. Oficiální městský web jej označuje za jediné plně uzavřené městské opevnění v Rakousku. Roku 1278 město šestnáct dní odolávalo vojsku Přemysla Otakara II. v konfliktu s Rudolfem Habsburským. Promenády Sommerpromenade a Winterpromenade vedou podél hradeb a nabízejí výhledy do údolí Dyje. Reprezentativní bod historického centra: 48.868000, 15.621300; mapový výřez zoom 16. Hero fotografie: Duke of W4, Stadtmauer Drosendorf Südseite 2013 II.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.drosendorf.gv.at/Leben_in_Drosendorf-Zissersdorf/Stadtmauer ; https://www.drosendorf.at/Stadtmauer ; https://www.drosendorf.at/Tourismus_Freizeit/Drosendorf/Stadtmauerstadt_Drosendorf ; https://www.drosendorf.at/Rathaus_1 ; https://commons.wikimedia.org/wiki/File:Stadtmauer_Drosendorf_S%C3%BCdseite_2013_II.jpg.",
       "created_from": "SEO_SEQUENCE.md item 302",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-geras",
+      "name": "Geras",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/geras",
+      "source_file": "functions/[lang]/places/austria/geras.js",
+      "coordinates": {
+        "lat": 48.798194,
+        "lon": 15.673869
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geras",
+        "de": "Geras",
+        "en": "Geras",
+        "es": "Geras",
+        "fr": "Geras",
+        "it": "Geras",
+        "nl": "Geras"
+      },
+      "aliases": [
+        "Geras",
+        "Stadtgemeinde Geras",
+        "Geras, Niederösterreich",
+        "Geras, Lower Austria",
+        "Geras, Waldviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v severní části Waldviertelu. Místní dějiny jsou úzce spojeny s premonstrátským klášterem, který roku 1153 založil Ulrich z Perneggu. Klášter se stal duchovním a hospodářským centrem okolí; starší části areálu mají románské kořeny a barokní Nová budova z 18. století je spojena s architektem Josefem Munggenastem a freskami Paula Trogra. Klášterní bylinková zahrada je spojena s působením bylinkáře Hermanna Weidingera. Přírodní park Geras byl založen rozhodnutím z roku 1967 a otevřen roku 1968; turistický portál Dolního Rakouska uvádí rozlohu 132 ha. Reprezentativní mapový bod Stift Geras: 48.798194, 15.673869; zoom 16. Hero fotografie: Karl Gruber, Geras 0953.jpg, Wikimedia Commons, CC BY 3.0 AT. Zdroje: https://www.geras.gv.at/system/web/zusatzseite.aspx?design=cssgraphicmode&detailonr=191421379&menuonr=225076336 ; https://www.lower-austria.info/municipality/geras ; https://www.naturpark-geras.at/en/history-npg ; https://erdteilallegorien.univie.ac.at/orte/geras-pb-horn?language=de ; https://commons.wikimedia.org/wiki/File:Geras_0953.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 303",
       "discovery_scope": "global"
     }
   ],
