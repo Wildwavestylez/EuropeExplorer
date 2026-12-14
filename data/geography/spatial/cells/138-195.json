@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-scheibbs",
+      "name": "Scheibbs",
+      "route": "/places/austria/scheibbs",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.00564,
+        "lon": 15.16757
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Scheibbs",
+        "de": "Scheibbs",
+        "en": "Scheibbs",
+        "es": "Scheibbs",
+        "fr": "Scheibbs",
+        "it": "Scheibbs",
+        "nl": "Scheibbs"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-st-poelten",
       "name": "St. Pölten",
       "route": "/places/austria/st-poelten",
