@@ -10,6 +10,7 @@ const loaders = {
   "at-carnuntum": () => import("../../data/geography/relations/at-carnuntum.json", { assert: { type: "json" } }),
   "at-deutsch-wagram": () => import("../../data/geography/relations/at-deutsch-wagram.json", { assert: { type: "json" } }),
   "at-ebreichsdorf": () => import("../../data/geography/relations/at-ebreichsdorf.json", { assert: { type: "json" } }),
+  "at-eggenburg": () => import("../../data/geography/relations/at-eggenburg.json", { assert: { type: "json" } }),
   "at-fischamend": () => import("../../data/geography/relations/at-fischamend.json", { assert: { type: "json" } }),
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),
   "at-gmuend": () => import("../../data/geography/relations/at-gmuend.json", { assert: { type: "json" } }),

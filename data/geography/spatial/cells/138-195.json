@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-eggenburg",
+      "name": "Eggenburg",
+      "route": "/places/austria/eggenburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.64313,
+        "lon": 15.81631
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eggenburg",
+        "de": "Eggenburg",
+        "en": "Eggenburg",
+        "es": "Eggenburg",
+        "fr": "Eggenburg",
+        "it": "Eggenburg",
+        "nl": "Eggenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hardegg",
       "name": "Hardegg",
       "route": "/places/austria/hardegg",
