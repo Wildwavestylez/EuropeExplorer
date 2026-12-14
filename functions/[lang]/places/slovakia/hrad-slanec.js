@@ -11,7 +11,7 @@ const COUNTRY = { cs: "Slovensko", de: "Slowakei", en: "Slovakia", es: "Eslovaqu
 const PHOTO = {
   src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hrad_Slanec.jpg/1280px-Hrad_Slanec.jpg",
   filePage: "https://commons.wikimedia.org/wiki/File:Hrad_Slanec.jpg",
-  author: "Honza Groh (Jagro)",
+  author: "Adenin",
   license: "CC BY-SA 3.0",
   licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
   width: 1280,
