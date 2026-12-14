@@ -26,7 +26,7 @@ test("Lower Austria is a registered administrative regional guide", () => {
   assert.equal(region.source_file, "functions/[lang]/places/austria/lower-austria.js");
   assert.deepEqual(region.country_codes, ["AT"]);
   assert.deepEqual(region.supported_languages, languages);
-  assert.deepEqual(region.destination_ids, []);
+  assert.deepEqual(region.destination_ids, ["at-amstetten"]);
   assert.deepEqual(region.map_scope.country_codes, ["AT"]);
 });
 
