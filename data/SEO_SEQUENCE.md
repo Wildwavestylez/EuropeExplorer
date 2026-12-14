@@ -316,7 +316,7 @@ První společně potvrzené destinace v pořadí výroby:
 299. Hardegg — HOTOVO
 300. Pulkau — HOTOVO
 301. Eggenburg — HOTOVO
-302. Drosendorf-Zissersdorf
+302. Drosendorf-Zissersdorf — HOTOVO
 303. Geras
 304. Gars am Kamp
 305. Stockerau
