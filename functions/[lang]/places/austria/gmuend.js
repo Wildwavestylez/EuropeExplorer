@@ -5,7 +5,7 @@ import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/gmuend'
 const DESTINATION_ID = 'at-gmuend'
-const CENTER = { lat: '48.77289', lon: '14.98548', zoom: '16' }
+const CENTER = { lat: '48.772891', lon: '14.985475', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Stadtplatz_und_Altes_Rathaus_Gm%C3%BCnd.jpg?width=1600',

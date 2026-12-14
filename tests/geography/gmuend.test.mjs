@@ -37,7 +37,7 @@ test("Gmünd is registered as a global Lower Austrian city destination", () => {
   assert.equal(destination.deployment_verified, false);
   assert.equal(destination.route, "/places/austria/gmuend");
   assert.equal(destination.source_file, "functions/[lang]/places/austria/gmuend.js");
-  assert.deepEqual(destination.coordinates, { lat: 48.77289, lon: 14.98548 });
+  assert.deepEqual(destination.coordinates, { lat: 48.772891, lon: 14.985475 });
   assert.equal(destination.parent_id, null);
   assert.deepEqual(destination.supported_languages, languages);
 
@@ -58,7 +58,7 @@ test("Gmünd renders seven-language SSR landing pages with eight nearest destina
     for (const locale of languages) assert.ok(html.includes('hreflang="' + locale + '"'), language + ": alternate " + locale);
     assert.ok(html.includes('href="/' + language + '/places/austria"'), language + ": country breadcrumb");
     assert.ok(html.includes('href="/' + language + '/places/austria/lower-austria"'), language + ": region breadcrumb");
-    assert.ok(html.includes('view=map&amp;country=AT&amp;lat=48.77289&amp;lon=14.98548&amp;zoom=16&amp;lang=' + language), language + ": map deep link");
+    assert.ok(html.includes('view=map&amp;country=AT&amp;lat=48.772891&amp;lon=14.985475&amp;zoom=16&amp;lang=' + language), language + ": map deep link");
     assert.ok(html.includes('type="application/ld+json"'), language + ": structured data");
     assert.ok(html.includes('"@type":"City"'), language + ": City schema");
     assert.ok(html.includes('"@type":"BreadcrumbList"'), language + ": breadcrumb schema");
