@@ -3,6 +3,7 @@
 const loaders = {
   "at-albertina": () => import("../../data/geography/local-relations/at-albertina.json", { assert: { type: "json" } }),
   "at-belvedere": () => import("../../data/geography/local-relations/at-belvedere.json", { assert: { type: "json" } }),
+  "at-eckartsau": () => import("../../data/geography/local-relations/at-eckartsau.json", { assert: { type: "json" } }),
   "at-hofburg": () => import("../../data/geography/local-relations/at-hofburg.json", { assert: { type: "json" } }),
   "at-hundertwasserhaus": () => import("../../data/geography/local-relations/at-hundertwasserhaus.json", { assert: { type: "json" } }),
   "at-karlskirche": () => import("../../data/geography/local-relations/at-karlskirche.json", { assert: { type: "json" } }),
