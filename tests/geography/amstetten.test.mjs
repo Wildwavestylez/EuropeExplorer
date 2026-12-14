@@ -33,8 +33,8 @@ test("Amstetten is registered as a global Lower Austrian city destination", () =
   assert.equal(destination.significance_tier, "tier_2");
   assert.equal(destination.discovery_scope, "global");
   assert.equal(destination.record_status, "active");
-  assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.publication_status, "published");
+  assert.equal(destination.deployment_verified, true);
   assert.equal(destination.route, "/places/austria/amstetten");
   assert.equal(destination.source_file, "functions/[lang]/places/austria/amstetten.js");
   assert.deepEqual(destination.coordinates, { lat: 48.12298, lon: 14.87121 });
