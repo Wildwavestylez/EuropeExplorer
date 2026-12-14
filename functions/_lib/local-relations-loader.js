@@ -55,6 +55,7 @@ const loaders = {
   "sk-lubovniansky-hrad-a-skanzen": () => import("../../data/geography/local-relations/sk-lubovniansky-hrad-a-skanzen.json", { assert: { type: "json" } }),
   "sk-lupciansky-hrad": () => import("../../data/geography/local-relations/sk-lupciansky-hrad.json", { assert: { type: "json" } }),
   "sk-nitriansky-hrad": () => import("../../data/geography/local-relations/sk-nitriansky-hrad.json", { assert: { type: "json" } }),
+  "sk-premonstratsky-klaster-jasov": () => import("../../data/geography/local-relations/sk-premonstratsky-klaster-jasov.json", { assert: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { assert: { type: "json" } }),
 };
 
