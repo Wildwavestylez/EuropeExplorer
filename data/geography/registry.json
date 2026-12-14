@@ -1,5 +1,5 @@
 {
-  "registry_version": 623,
+  "registry_version": 624,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21414,6 +21414,52 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v Hnilecké dolině na Spiši, v Košickém kraji. Městská práva udělil Béla IV. roku 1264; město se rozvíjelo jako středověké královské hornické centrum. Středověké hornictví těžilo měď, zlato, stříbro, rtuť, olovo a železnou rudu; vlastní gelnické horní právo bylo roku 1327 nahrazeno právem štiavnickým. Reprezentativní místa: Banícke námestie s bývalou radnicí z roku 1802 (dnes Banícke múzeum, otevřené roku 1963), gotický kostel Nanebevzetí Panny Marie, zříceniny Gelnického hradu na Zámčisku, evangelický kostel a kamenný most přes Hnilec z let 1837–1845. V 19. století proslula výroba hřebíků a řetězů. Reprezentativní souřadnice města podle Slovakia.travel: 48.851667, 20.933889. Hlavní fotografie: bývalá radnice / Banícke múzeum; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.gelnica.sk/-historia-a-pamiatky.html ; https://www.gelnica.sk/prechadzky-pamiatkami-mesta.html ; https://slovakia.travel/en/gelnica ; https://commons.wikimedia.org/wiki/File:Gelnica_Rathaus_Main_building-1.jpg"
+    },
+    {
+      "id": "sk-michalovce",
+      "name": "Michalovce",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/michalovce",
+      "source_file": "functions/[lang]/places/slovakia/michalovce.js",
+      "coordinates": {
+        "lat": 48.755833,
+        "lon": 21.918333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Michalovce",
+        "de": "Michalovce",
+        "en": "Michalovce",
+        "es": "Michalovce",
+        "fr": "Michalovce",
+        "it": "Michalovce",
+        "nl": "Michalovce"
+      },
+      "aliases": [
+        "Michalovce",
+        "Michalovce, Slovakia",
+        "Michalovce, Slovensko",
+        "Nagymihály",
+        "Grossmichel"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace na řece Laborec v Dolním Zemplíně, Košickém kraji. První známá písemná zmínka z roku 1244 dokládá již existující sídlo a centrum šlechtického panství, nikoli datum založení; v 15. století se Michalovce staly nejvýznamnějším tržním střediskem východoslovenské nížiny. Hlavní městskou dominantou je kaštieľ Sztárayů na místě někdejšího vodního hradu; gotické jádro prošlo renesančními, barokními a klasicistními přestavbami a od roku 1957 v něm sídlí Zemplínske múzeum. Významná kulturní událost: Michalovská synoda roku 1865, které se zúčastnilo 16 ortodoxních rabínů a 8 zástupců. Město je vstupní branou k Zemplínské šíravě a Vihorlatu. Reprezentativní městské souřadnice podle Slovakia.travel: 48.755833,21.918333; mapový výřez u kaštieľu: 48.757222,21.925278, zoom 16. Hlavní fotografie: kaštieľ Sztárayů / Zemplínské muzeum; ZemplinTemplar, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.michalovce.sk/sk/aktualita/780-vyrocie-prvej-pisomnej-zmienky ; https://www.michalovce.sk/sk/clanok/historia-mesta ; https://www.michalovce.sk/sk/aktualita/vyznamne-vyrocia-mesta-v-roku-2025 ; https://slovakia.travel/en/michalovce ; https://slovakia.travel/en/the-manor-house-michalovce ; https://commons.wikimedia.org/wiki/File:Szt%C3%A1ray_mansion,_Michalovce_-_view_from_the_south,_from_the_open_main_gate,_after_the_2010s_reconstruction,_autumn_(November_2022).jpg"
     }
   ],
   "version": 552
