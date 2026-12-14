@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-sobrance",
+      "name": "Sobrance",
+      "route": "/places/slovakia/sobrance",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7447,
+        "lon": 22.1807
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sobrance",
+        "de": "Sobrance",
+        "en": "Sobrance",
+        "es": "Sobrance",
+        "fr": "Sobrance",
+        "it": "Sobrance",
+        "nl": "Sobrance"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

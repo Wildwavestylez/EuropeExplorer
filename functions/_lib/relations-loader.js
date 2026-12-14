@@ -400,6 +400,7 @@ const loaders = {
   "sk-slnava": () => import("../../data/geography/relations/sk-slnava.json", { assert: { type: "json" } }),
   "sk-smolenice": () => import("../../data/geography/relations/sk-smolenice.json", { assert: { type: "json" } }),
   "sk-snina": () => import("../../data/geography/relations/sk-snina.json", { assert: { type: "json" } }),
+  "sk-sobrance": () => import("../../data/geography/relations/sk-sobrance.json", { assert: { type: "json" } }),
   "sk-spania-dolina": () => import("../../data/geography/relations/sk-spania-dolina.json", { assert: { type: "json" } }),
   "sk-spisska-bela": () => import("../../data/geography/relations/sk-spisska-bela.json", { assert: { type: "json" } }),
   "sk-spisska-stara-ves": () => import("../../data/geography/relations/sk-spisska-stara-ves.json", { assert: { type: "json" } }),

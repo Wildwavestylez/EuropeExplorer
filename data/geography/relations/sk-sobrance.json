@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-sobrance",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-michalovce",
+        "name": "Michalovce",
+        "route": "/places/slovakia/michalovce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-hrad-jasenov",
+        "name": "Hrad Jasenov",
+        "route": "/places/slovakia/hrad-jasenov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-snina",
+        "name": "Snina",
+        "route": "/places/slovakia/snina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-humenne",
+        "name": "Humenné",
+        "route": "/places/slovakia/humenne",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-dreveny-chram-topola",
+        "name": "Dřevěný chrám v Topoli",
+        "route": "/places/slovakia/dreveny-chram-topola",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-poloniny-karpatske-bukove-pralesy",
+        "name": "Poloniny a Karpatské bukové pralesy",
+        "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Opálové bane Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 56
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-michalovce",
+        "name": "Michalovce",
+        "route": "/places/slovakia/michalovce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-hrad-jasenov",
+        "name": "Burg Jasenov",
+        "route": "/places/slovakia/hrad-jasenov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-snina",
+        "name": "Snina",
+        "route": "/places/slovakia/snina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-humenne",
+        "name": "Humenné",
+        "route": "/places/slovakia/humenne",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-dreveny-chram-topola",
+        "name": "Holzkirche von Topoľa",
+        "route": "/places/slovakia/dreveny-chram-topola",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-poloniny-karpatske-bukove-pralesy",
+        "name": "Poloniny und die Karpaten-Buchenurwälder",
+        "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Opalbergwerk Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 56
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-michalovce",
+        "name": "Michalovce",
+        "route": "/places/slovakia/michalovce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-hrad-jasenov",
+        "name": "Jasenov Castle",
+        "route": "/places/slovakia/hrad-jasenov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-snina",
+        "name": "Snina",
+        "route": "/places/slovakia/snina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-humenne",
+        "name": "Humenné",
+        "route": "/places/slovakia/humenne",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-dreveny-chram-topola",
+        "name": "Wooden Church of Topoľa",
+        "route": "/places/slovakia/dreveny-chram-topola",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-poloniny-karpatske-bukove-pralesy",
+        "name": "Poloniny and the Carpathian Beech Forests",
+        "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Dubník Opal Mines",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 56
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-michalovce",
+        "name": "Michalovce",
+        "route": "/places/slovakia/michalovce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-hrad-jasenov",
+        "name": "Castillo de Jasenov",
+        "route": "/places/slovakia/hrad-jasenov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-snina",
+        "name": "Snina",
+        "route": "/places/slovakia/snina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-humenne",
+        "name": "Humenné",
+        "route": "/places/slovakia/humenne",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-dreveny-chram-topola",
+        "name": "Iglesia de madera de Topoľa",
+        "route": "/places/slovakia/dreveny-chram-topola",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-poloniny-karpatske-bukove-pralesy",
+        "name": "Poloniny y los hayedos primarios de los Cárpatos",
+        "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Minas de ópalo de Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 56
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-michalovce",
+        "name": "Michalovce",
+        "route": "/places/slovakia/michalovce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-hrad-jasenov",
+        "name": "Château de Jasenov",
+        "route": "/places/slovakia/hrad-jasenov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-snina",
+        "name": "Snina",
+        "route": "/places/slovakia/snina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-humenne",
+        "name": "Humenné",
+        "route": "/places/slovakia/humenne",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-dreveny-chram-topola",
+        "name": "Église en bois de Topoľa",
+        "route": "/places/slovakia/dreveny-chram-topola",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-poloniny-karpatske-bukove-pralesy",
+        "name": "Poloniny et les hêtraies primaires des Carpates",
+        "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Mines d’opale de Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 56
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-michalovce",
+        "name": "Michalovce",
+        "route": "/places/slovakia/michalovce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-hrad-jasenov",
+        "name": "Castello di Jasenov",
+        "route": "/places/slovakia/hrad-jasenov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-snina",
+        "name": "Snina",
+        "route": "/places/slovakia/snina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-humenne",
+        "name": "Humenné",
+        "route": "/places/slovakia/humenne",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-dreveny-chram-topola",
+        "name": "Chiesa lignea di Topoľa",
+        "route": "/places/slovakia/dreveny-chram-topola",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-poloniny-karpatske-bukove-pralesy",
+        "name": "Poloniny e le faggete primarie dei Carpazi",
+        "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Miniere di opale di Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 56
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-michalovce",
+        "name": "Michalovce",
+        "route": "/places/slovakia/michalovce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-hrad-jasenov",
+        "name": "Kasteel Jasenov",
+        "route": "/places/slovakia/hrad-jasenov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-snina",
+        "name": "Snina",
+        "route": "/places/slovakia/snina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-humenne",
+        "name": "Humenné",
+        "route": "/places/slovakia/humenne",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-dreveny-chram-topola",
+        "name": "Houten kerk van Topoľa",
+        "route": "/places/slovakia/dreveny-chram-topola",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-poloniny-karpatske-bukove-pralesy",
+        "name": "Poloniny en de oeroude Karpatische beukenbossen",
+        "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Opalenmijnen van Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 56
+      }
+    ]
+  }
+}
