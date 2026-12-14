@@ -17,7 +17,7 @@ test("Ötschergräben has seven localized SSR pages and local nature-cluster mem
   const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:names[lang],lat:"47.844479",lon:"15.251282",entityType:"TouristAttraction"}),[],lang+" page contract");
   const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
-  assert.ok(html.includes("Haeferl"),lang+" photo author");assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo licence");assert.ok(html.includes('width="6000" height="4000"'),lang+" natural image dimensions");
+  assert.ok(html.includes("Haeferl"),lang+" photo author");assert.ok(html.includes("https://commons.wikimedia.org/wiki/File:Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg"),lang+" original photo file page");assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo licence");assert.ok(html.includes('width="6000" height="4000"'),lang+" natural image dimensions");
   assert.ok(html.includes("https://www.naturpark-oetscher.at/die-oetschergraeben"),lang+" official nature park source");
   assert.ok(html.includes("view=map")&&html.includes("lat=47.844479")&&html.includes("lon=15.251282")&&html.includes("zoom=15"),lang+" map deep link");
   const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
