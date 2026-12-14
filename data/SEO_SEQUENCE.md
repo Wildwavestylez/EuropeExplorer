@@ -303,7 +303,7 @@ První společně potvrzené destinace v pořadí výroby:
 286. Římské město Carnuntum — HOTOVO
 287. Deutsch-Wagram — HOTOVO
 288. Groß-Enzersdorf — HOTOVO
-289. Marchegg
+289. Marchegg — HOTOVO
 290. Strasshof an der Nordbahn
 291. Zistersdorf
 292. Zámek Schloss Hof
