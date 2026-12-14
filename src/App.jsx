@@ -282,7 +282,7 @@ export default function App() {
       if (!response.ok) {
         throw new Error(payload.error || 'Report submission failed.')
       }
-      setReportResult((reportCopy[lang] || reportCopy.en).success); setReportMessage('')
+      setReportResult((reportCopy[lang] || reportCopy.en).success); setReportMessage(''); window.umami?.track('problem_report_submitted', { category: reportCategory, language: lang })
     } catch (error) {
       setReportError((reportCopy[lang] || reportCopy.en).error)
       console.error('[Europe Explorer] report submission failed:',error)
@@ -427,6 +427,7 @@ export default function App() {
     setIntroMessage(lang === 'cs' ? 'Čekám na povolení polohy…' : lang === 'de' ? 'Warte auf die Standortfreigabe…' : lang === 'nl' ? 'Wachten op toestemming voor je locatie…' : 'Waiting for location permission…')
     navigator.geolocation.getCurrentPosition(position => {
       if (requestId !== selectionRequestRef.current) return
+      window.umami?.track('nearby_discovery_started', { language: lang })
       setMapStart([position.coords.latitude, position.coords.longitude])
       setSelected(null); setSelectedFact(null); setActiveMode('location')
       setIntroMessage('')
@@ -504,6 +505,7 @@ export default function App() {
       }
 
       void recordSearchAnalytics(term)
+      window.umami?.track('place_search', { query_length: term.length, language: lang })
       const [lon, lat] = coordinates.map(Number)
       setMapStart([lat, lon])
       setSelected(null)
@@ -527,6 +529,7 @@ export default function App() {
       if (requestId !== selectionRequestRef.current) return
       setSelected(discovery.place)
       setSelectedFact(discovery.fact)
+      window.umami?.track('random_discovery_opened', { country: discovery.place?.country_code || 'unknown', language: lang })
       setRandomFocusPoint(discovery.focus)
       setActiveMode('place')
       setFactSheetExpanded(false)
@@ -595,18 +598,18 @@ export default function App() {
       <a className="brand" href="#" onClick={event => { event.preventDefault(); setActiveMode(''); setSelected(null); setSelectedFact(null); setFactSheetOpen(false) }}><span className="brand-mark"><Compass size={20} /></span><span>EUROPE<span className="brand-light">EXPLORER</span></span></a>
       <div className="top-actions">
         <span className="live-dot" /><span className="top-caption">{u.tagline}</span>
-        <div className="language-switch">{LANGS.map(l => <button key={l.id} className={lang === l.id ? "active" : ""} onClick={() => setLang(l.id)}>{l.label}</button>)}</div><button className="menu-toggle" onClick={() => setMenuOpen(v => !v)} aria-label={menuOpen ? u.closeMenu : u.openMenu} aria-expanded={menuOpen}>{menuOpen ? <X size={19} /> : <Menu size={19} />}<span>{({cs:"MENU",de:"MENÜ",en:"MENU",es:"MENÚ",fr:"MENU",it:"MENU",nl:"MENU"})[lang] || "MENU"}</span></button>
+        <div className="language-switch">{LANGS.map(l => <button key={l.id} className={lang === l.id ? "active" : ""} data-umami-event="language_changed" data-umami-event-language={l.id} onClick={() => setLang(l.id)}>{l.label}</button>)}</div><button className="menu-toggle" data-umami-event="menu_toggled" onClick={() => setMenuOpen(v => !v)} aria-label={menuOpen ? u.closeMenu : u.openMenu} aria-expanded={menuOpen}>{menuOpen ? <X size={19} /> : <Menu size={19} />}<span>{({cs:"MENU",de:"MENÜ",en:"MENU",es:"MENÚ",fr:"MENU",it:"MENU",nl:"MENU"})[lang] || "MENU"}</span></button>
       </div>
     </header>
     {menuOpen && <div className="explorer-menu">
-      <div className="explorer-menu-languages">{LANGS.map(l => <button key={l.id} className={lang === l.id ? 'active' : ''} onClick={() => setLang(l.id)}>{l.label}</button>)}</div>
+      <div className="explorer-menu-languages">{LANGS.map(l => <button key={l.id} className={lang === l.id ? 'active' : ''} data-umami-event="language_changed" data-umami-event-language={l.id} onClick={() => setLang(l.id)}>{l.label}</button>)}</div>
       <div className="explorer-menu-actions">
-        <button className="welcome-option" onClick={() => { setMenuOpen(false); startWithLocation() }}><span className="welcome-icon"><MapPin size={20}/></span><span><strong>{lang === 'cs' ? 'Moje aktuální poloha' : lang === 'de' ? 'Mein aktueller Standort' : lang === 'nl' ? 'Mijn huidige locatie' : 'My current location'}</strong><small>{lang === 'cs' ? 'Objevuj zajímavosti v okolí' : lang === 'de' ? 'Entdecke Sehenswürdigkeiten in deiner Nähe' : lang === 'nl' ? 'Ontdek bijzondere plekken in de buurt' : 'Discover highlights nearby'}</small></span><ArrowUpRight size={17}/></button>
+        <button className="welcome-option" data-umami-event="nearby_discovery_started" onClick={() => { setMenuOpen(false); startWithLocation() }}><span className="welcome-icon"><MapPin size={20}/></span><span><strong>{lang === 'cs' ? 'Moje aktuální poloha' : lang === 'de' ? 'Mein aktueller Standort' : lang === 'nl' ? 'Mijn huidige locatie' : 'My current location'}</strong><small>{lang === 'cs' ? 'Objevuj zajímavosti v okolí' : lang === 'de' ? 'Entdecke Sehenswürdigkeiten in deiner Nähe' : lang === 'nl' ? 'Ontdek bijzondere plekken in de buurt' : 'Discover highlights nearby'}</small></span><ArrowUpRight size={17}/></button>
         <form className="welcome-option welcome-search" onSubmit={event => { setMenuOpen(false); searchIntroPlace(event) }}><span className="welcome-icon"><Search size={20}/></span><span className="welcome-search-fields"><strong>{lang === 'cs' ? 'Vyhledat místo' : lang === 'de' ? 'Ort suchen' : lang === 'nl' ? 'Zoek een plaats' : 'Search for a place'}</strong><input value={introSearch} onChange={event => setIntroSearch(event.target.value)} placeholder={lang === 'cs' ? 'Město, obec nebo PSČ…' : lang === 'de' ? 'Stadt, Ort oder Postleitzahl…' : lang === 'nl' ? 'Stad, dorp of postcode…' : 'City, town or postal code…'} /></span><button type="submit" aria-label={lang === 'de' ? 'Suchen' : lang === 'nl' ? 'Zoeken' : 'Search'}><ArrowUpRight size={17}/></button></form>
-        <button className="welcome-option" onClick={() => { setMenuOpen(false); openAreaPicker() }}><span className="welcome-icon"><Globe2 size={20}/></span><span><strong>{lang === 'cs' ? 'Vybrat oblast' : lang === 'de' ? 'Gebiet auswählen' : lang === 'nl' ? 'Kies een gebied' : 'Choose an area'}</strong><small>{({cs:'Země a regionální průvodci',de:'Länder und regionale Reiseführer',en:'Countries and regional guides',es:'Países y guías regionales',fr:'Pays et guides régionaux',it:'Paesi e guide regionali',nl:'Landen en regionale gidsen'})[lang] || 'Countries and regional guides'}</small></span><ArrowUpRight size={17}/></button>
-        <button className="welcome-option welcome-real" onClick={() => { setMenuOpen(false); startExplorer() }}><span className="welcome-icon"><Compass size={21}/></span><span><strong>Real Explorer</strong><small>{lang === 'cs' ? 'Nech se překvapit náhodným objevem' : lang === 'de' ? 'Lass dich von einer zufälligen Entdeckung überraschen' : lang === 'nl' ? 'Laat je verrassen door een willekeurige ontdekking' : 'Let a random discovery surprise you'}</small></span><ArrowUpRight size={17}/></button>
+        <button className="welcome-option" data-umami-event="country_picker_opened" onClick={() => { setMenuOpen(false); openAreaPicker() }}><span className="welcome-icon"><Globe2 size={20}/></span><span><strong>{lang === 'cs' ? 'Vybrat oblast' : lang === 'de' ? 'Gebiet auswählen' : lang === 'nl' ? 'Kies een gebied' : 'Choose an area'}</strong><small>{({cs:'Země a regionální průvodci',de:'Länder und regionale Reiseführer',en:'Countries and regional guides',es:'Países y guías regionales',fr:'Pays et guides régionaux',it:'Paesi e guide regionali',nl:'Landen en regionale gidsen'})[lang] || 'Countries and regional guides'}</small></span><ArrowUpRight size={17}/></button>
+        <button className="welcome-option welcome-real" data-umami-event="random_discovery_started" onClick={() => { setMenuOpen(false); startExplorer() }}><span className="welcome-icon"><Compass size={21}/></span><span><strong>Real Explorer</strong><small>{lang === 'cs' ? 'Nech se překvapit náhodným objevem' : lang === 'de' ? 'Lass dich von einer zufälligen Entdeckung überraschen' : lang === 'nl' ? 'Laat je verrassen door een willekeurige ontdekking' : 'Let a random discovery surprise you'}</small></span><ArrowUpRight size={17}/></button>
         <button className="welcome-option" onClick={() => { setAboutOpen(true); setMenuOpen(false) }}><span className="welcome-icon"><Info size={20}/></span><span><strong>{({cs:'O projektu',de:'Über das Projekt',en:'About',es:'Sobre el proyecto',fr:'À propos',it:'Il progetto',nl:'Over het project'})[lang] || 'About'}</strong><small>{({cs:'Příběh Europe Explorer',de:'Die Geschichte von Europe Explorer',en:'The story behind Europe Explorer',es:'La historia de Europe Explorer',fr:'L’histoire de Europe Explorer',it:'La storia di Europe Explorer',nl:'Het verhaal achter Europe Explorer'})[lang] || 'The story behind Europe Explorer'}</small></span><ArrowUpRight size={17}/></button>
-        <button className="report-menu-button" onClick={openReport}><Bug size={17}/><span>{(reportCopy[lang] || reportCopy.en).button}</span><ArrowUpRight size={16}/></button>
+        <button className="report-menu-button" data-umami-event="problem_report_opened" onClick={openReport}><Bug size={17}/><span>{(reportCopy[lang] || reportCopy.en).button}</span><ArrowUpRight size={16}/></button>
       </div>
     </div>}
 
@@ -617,10 +620,10 @@ export default function App() {
         <p>{lang === 'cs' ? 'Objevuj zajímavá místa, příběhy a skrytá zákoutí Evropy.' : lang === 'de' ? 'Entdecke besondere Orte, lokale Geschichten und verborgene Winkel Europas.' : lang === 'nl' ? 'Ontdek bijzondere plekken, lokale verhalen en verborgen hoekjes van Europa.' : 'Discover remarkable places, local stories and hidden corners of Europe.'}</p>
       </div>
       <div className="welcome-options">
-        <button className="welcome-option" onClick={startWithLocation}><span className="welcome-icon"><MapPin size={21}/></span><span><strong>{lang === 'cs' ? 'Moje aktuální poloha' : lang === 'de' ? 'Mein aktueller Standort' : lang === 'nl' ? 'Mijn huidige locatie' : 'My current location'}</strong><small>{lang === 'cs' ? 'Objevuj zajímavosti v okolí' : lang === 'de' ? 'Entdecke Sehenswürdigkeiten in deiner Nähe' : lang === 'nl' ? 'Ontdek bijzondere plekken in de buurt' : 'Discover highlights nearby'}</small></span><ArrowUpRight size={18}/></button>
+        <button className="welcome-option" data-umami-event="nearby_discovery_started" onClick={startWithLocation}><span className="welcome-icon"><MapPin size={21}/></span><span><strong>{lang === 'cs' ? 'Moje aktuální poloha' : lang === 'de' ? 'Mein aktueller Standort' : lang === 'nl' ? 'Mijn huidige locatie' : 'My current location'}</strong><small>{lang === 'cs' ? 'Objevuj zajímavosti v okolí' : lang === 'de' ? 'Entdecke Sehenswürdigkeiten in deiner Nähe' : lang === 'nl' ? 'Ontdek bijzondere plekken in de buurt' : 'Discover highlights nearby'}</small></span><ArrowUpRight size={18}/></button>
         <form className="welcome-option welcome-search" onSubmit={searchIntroPlace}><span className="welcome-icon"><Search size={21}/></span><span className="welcome-search-fields"><strong>{lang === 'cs' ? 'Vyhledat místo' : lang === 'de' ? 'Ort suchen' : lang === 'nl' ? 'Zoek een plaats' : 'Search for a place'}</strong><input value={introSearch} onChange={e => setIntroSearch(e.target.value)} placeholder={lang === 'cs' ? 'Město, obec nebo PSČ…' : lang === 'de' ? 'Stadt, Ort oder Postleitzahl…' : lang === 'nl' ? 'Stad, dorp of postcode…' : 'City, town or postal code…'} /></span><button type="submit" aria-label={lang === 'de' ? 'Suchen' : lang === 'nl' ? 'Zoeken' : 'Search'}><ArrowUpRight size={18}/></button></form>
-        <button className="welcome-option" onClick={openAreaPicker}><span className="welcome-icon"><Globe2 size={21}/></span><span><strong>{lang === 'cs' ? 'Vybrat oblast' : lang === 'de' ? 'Gebiet auswählen' : lang === 'nl' ? 'Kies een gebied' : 'Choose an area'}</strong><small>{({cs:'Země a regionální průvodci',de:'Länder und regionale Reiseführer',en:'Countries and regional guides',es:'Países y guías regionales',fr:'Pays et guides régionaux',it:'Paesi e guide regionali',nl:'Landen en regionale gidsen'})[lang] || 'Countries and regional guides'}</small></span><ArrowUpRight size={18}/></button>
-        <button className="welcome-option welcome-real" onClick={startExplorer}><span className="welcome-icon"><Compass size={22}/></span><span><strong>Real Explorer</strong><small>{lang === 'cs' ? 'Nech se překvapit náhodným objevem' : lang === 'de' ? 'Lass dich von einer zufälligen Entdeckung überraschen' : lang === 'nl' ? 'Laat je verrassen door een willekeurige ontdekking' : 'Let a random discovery surprise you'}</small></span><ArrowUpRight size={18}/></button>
+        <button className="welcome-option" data-umami-event="country_picker_opened" onClick={openAreaPicker}><span className="welcome-icon"><Globe2 size={21}/></span><span><strong>{lang === 'cs' ? 'Vybrat oblast' : lang === 'de' ? 'Gebiet auswählen' : lang === 'nl' ? 'Kies een gebied' : 'Choose an area'}</strong><small>{({cs:'Země a regionální průvodci',de:'Länder und regionale Reiseführer',en:'Countries and regional guides',es:'Países y guías regionales',fr:'Pays et guides régionaux',it:'Paesi e guide regionali',nl:'Landen en regionale gidsen'})[lang] || 'Countries and regional guides'}</small></span><ArrowUpRight size={18}/></button>
+        <button className="welcome-option welcome-real" data-umami-event="random_discovery_started" onClick={startExplorer}><span className="welcome-icon"><Compass size={22}/></span><span><strong>Real Explorer</strong><small>{lang === 'cs' ? 'Nech se překvapit náhodným objevem' : lang === 'de' ? 'Lass dich von einer zufälligen Entdeckung überraschen' : lang === 'nl' ? 'Laat je verrassen door een willekeurige ontdekking' : 'Let a random discovery surprise you'}</small></span><ArrowUpRight size={18}/></button>
       </div>
       {introMessage && <p className="welcome-message" role="status">{introMessage}</p>}
       <div className="welcome-foot"><span><i/> {lang === 'cs' ? 'EVROPA ČEKÁ NA OBJEVENÍ' : lang === 'de' ? 'EUROPA WARTET DARAUF, ENTDECKT ZU WERDEN' : lang === 'nl' ? 'EUROPA WACHT OM ONTDEKT TE WORDEN' : 'EUROPE IS WAITING TO BE DISCOVERED'}</span><span>01 — 04</span></div>
@@ -641,7 +644,7 @@ export default function App() {
             {loading && <div className="state-message"><LoaderCircle className="spin" size={20} />{t.loading}</div>}
             {error && <div className="error-message">{error}</div>}
             {!loading && !error && filtered.length === 0 && <div className="state-message">{t.empty}</div>}
-            {filtered.map(p => <button key={p.id} className={'place-row ' + (selected?.id === p.id ? 'selected' : '')} onClick={() => { handlePlaceSelect(p); setPlacesOpen(false) }}>
+            {filtered.map(p => <button key={p.id} className={'place-row ' + (selected?.id === p.id ? 'selected' : '')} data-umami-event="postal_area_selected" data-umami-event-country={p.country_code} onClick={() => { handlePlaceSelect(p); setPlacesOpen(false) }}>
               <span className="place-marker"><MapPin size={17} /></span><span className="place-info"><strong>{p.city || p.postal_code}</strong><small>{[p.postal_code, p.region, p.district].filter(Boolean).join(' · ')}</small></span><ArrowUpRight size={15} className="row-arrow" />
             </button>)}
           </div>
@@ -697,7 +700,7 @@ export default function App() {
         <h2 id="area-picker-title">{lang === 'cs' ? 'Vyber si zemi a začni objevovat.' : lang === 'de' ? 'Wähle ein Land und beginne deine Entdeckung.' : lang === 'nl' ? 'Kies een land en ga op ontdekking.' : lang === 'fr' ? 'Choisissez un pays et partez à la découverte.' : lang === 'it' ? 'Scegli un paese e inizia a esplorare.' : lang === 'es' ? 'Elige un país y empieza a descubrir.' : 'Choose a country and start exploring.'}</h2>
         <p>{lang === 'cs' ? 'Otevři obsahového průvodce zemí. Najdeš v něm regiony, města, příběhy a cestu do interaktivní mapy.' : lang === 'de' ? 'Öffne den Länderführer mit Regionen, Städten, Geschichten und dem Zugang zur interaktiven Karte.' : lang === 'nl' ? 'Open een landengids met regio’s, steden, verhalen en een route naar de interactieve kaart.' : lang === 'fr' ? 'Consultez un guide avec ses régions, ses villes, ses récits et un accès à la carte interactive.' : lang === 'it' ? 'Apri una guida con regioni, città, storie e accesso alla mappa interattiva.' : lang === 'es' ? 'Abre una guía con regiones, ciudades, historias y acceso al mapa interactivo.' : 'Open a country guide with regions, cities, stories and a way into the interactive map.'}</p>
         {countryGuides.length > 0 ? <div className="country-guide-list">
-          {countryGuides.map(record => <a className="country-guide-card" key={record.country_code} href={'/' + lang + record.route} onClick={() => setAreaPickerOpen(false)}>
+          {countryGuides.map(record => <a className="country-guide-card" key={record.country_code} href={'/' + lang + record.route} data-umami-event="country_guide_opened" data-umami-event-country={record.country_code} onClick={() => setAreaPickerOpen(false)}>
             <span className="country-guide-flag" aria-hidden="true">{record.country_code === 'CZ' ? '🇨🇿' : record.country_code === 'DE' ? '🇩🇪' : record.country_code === 'SK' ? '🇸🇰' : record.country_code === 'IT' ? '🇮🇹' : record.country_code === 'FR' ? '🇫🇷' : record.country_code === 'NL' ? '🇳🇱' : '🌍'}</span>
             <span className="country-guide-copy"><strong>{record.localized_names[lang]}</strong><small>{record.localized_descriptions?.[lang] || ''}</small></span>
             <ArrowUpRight size={19} aria-hidden="true"/>
@@ -731,7 +734,7 @@ export default function App() {
           <label>{(reportCopy[lang]||reportCopy.en).message}<textarea required minLength={10} maxLength={4000} rows={5} value={reportMessage} onChange={e=>setReportMessage(e.target.value)} placeholder={(reportCopy[lang]||reportCopy.en).messageHint}/></label>
           <label className="report-honeypot" aria-hidden="true">Website<input tabIndex={-1} autoComplete="off" value={reportWebsite} onChange={e=>setReportWebsite(e.target.value)}/></label>
           {reportError && <p className="report-error" role="alert">{reportError}</p>}
-          <div className="report-actions"><button type="button" className="report-cancel" onClick={()=>setReportOpen(false)} disabled={reportSending}>{(reportCopy[lang]||reportCopy.en).cancel}</button><button type="submit" className="report-submit" disabled={reportSending||reportMessage.trim().length<10}><Send size={15}/>{reportSending?(reportCopy[lang]||reportCopy.en).sending:(reportCopy[lang]||reportCopy.en).send}</button></div>
+          <div className="report-actions"><button type="button" className="report-cancel" onClick={()=>setReportOpen(false)} disabled={reportSending}>{(reportCopy[lang]||reportCopy.en).cancel}</button><button type="submit" className="report-submit" data-umami-event="problem_report_submit_clicked" disabled={reportSending||reportMessage.trim().length<10}><Send size={15}/>{reportSending?(reportCopy[lang]||reportCopy.en).sending:(reportCopy[lang]||reportCopy.en).send}</button></div>
         </form>}
       </section>
     </div>}
