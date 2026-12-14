@@ -1089,4 +1089,14 @@ První společně potvrzené destinace v pořadí výroby:
 1072. Nandlstadt – historické tržní městečko v oblasti Hallertau, spojené s tradičním pěstováním chmele
 1073. Allershausen – významná obec v západní části okresu Freising s historickým centrem a polohou na důležitých dopravních trasách
 1074. Schloss Hohenkammer – renesanční vodní zámek ze 16. století, významná historická památka obce Hohenkammer
+1075. Fürstenfeldbruck – okresní město s historickým centrem na řece Amper a významným kulturním dědictvím bývalého kláštera Fürstenfeld
+1076. Germering – velké město na západním okraji Mnichova s archeologickým dědictvím, muzeem a moderním kulturním životem
+1077. Olching – město na řece Amper s historickými částmi, rekreační krajinou a výraznou místní tradicí
+1078. Puchheim – město s historickou částí Puchheim-Ort a moderním centrem Puchheim-Bahnhof
+1079. Maisach – významná obec s tradičním bavorským charakterem, pivovarnickou historií a venkovskými sídly
+1080. Gröbenzell – hustě osídlená obec na okraji Mnichova s vlastní kulturní identitou a příměstským charakterem
+1081. Mammendorf – významná obec západní části okresu s historickým jádrem a železničním spojením
+1082. Grafrath – historická obec v údolí Amperu známá poutním kostelem sv. Rassa a okolní přírodní krajinou
+1083. Jesenwang – historická obec s poutním kostelem sv. Willibalda a tradičním jezdeckým svátkem Willibaldsritt
+1084. Kloster Fürstenfeld – bývalý cisterciácký klášter s mimořádným barokním kostelem Nanebevzetí Panny Marie a významným kulturním areálem
 <!-- SEQUENCE_END -->
