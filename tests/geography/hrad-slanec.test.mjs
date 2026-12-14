@@ -48,7 +48,7 @@ test("Hrad Slanec renders a complete seven-locale landmark page in the Trebišov
     assert.ok(html.includes(photo), lang + " verified Hrad Slanec photograph");
     assert.ok(html.includes("Honza Groh (Jagro)") && html.includes("CC BY-SA 3.0"), lang + " photo attribution and licence");
     assert.ok(html.includes("creativecommons.org/licenses/by-sa/3.0/"), lang + " photo licence URL");
-    assert.ok(html.includes("slaneс.sk/hrad-slanec.html") || html.includes("slanec.sk/hrad-slanec.html"), lang + " municipal history link");
+    assert.ok(html.includes("slanec.sk/hrad-slanec.html"), lang + " municipal history link");
     assert.ok(html.includes("https://www.hradslanec.sk/"), lang + " restoration association link");
     assert.ok(html.includes('href="/' + lang + '/places/slovakia/trebisov"'), lang + " parent city link");
     assert.ok(html.includes("view=map") && html.includes("country=SK") && html.includes("lat=48.637255") && html.includes("lon=21.470663") && html.includes("zoom=16"), lang + " map deep link");
