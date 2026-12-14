@@ -261,7 +261,7 @@ První společně potvrzené destinace v pořadí výroby:
 244. Albertina — HOTOVO
 245. Vídeňský Prater a obří ruské kolo — HOTOVO
 246. Španělská dvorní jezdecká škola — HOTOVO
-247. MuseumsQuartier
+247. MuseumsQuartier — HOTOVO
 248. Karlskirche (Kostel sv. Karla Boromejského)
 249. Hundertwasserhaus
 250. Musikverein
