@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-geras",
+      "name": "Geras",
+      "route": "/places/austria/geras",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.798194,
+        "lon": 15.673869
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geras",
+        "de": "Geras",
+        "en": "Geras",
+        "es": "Geras",
+        "fr": "Geras",
+        "it": "Geras",
+        "nl": "Geras"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hardegg",
       "name": "Hardegg",
       "route": "/places/austria/hardegg",
