@@ -2,6 +2,7 @@
 // Literal imports allow Vite/Cloudflare to include each shard in the Functions bundle.
 const loaders = {
   "at-amstetten": () => import("../../data/geography/relations/at-amstetten.json", { assert: { type: "json" } }),
+  "at-baden": () => import("../../data/geography/relations/at-baden.json", { assert: { type: "json" } }),
   "at-graz": () => import("../../data/geography/relations/at-graz.json", { assert: { type: "json" } }),
   "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),

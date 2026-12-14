@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-baden",
+      "name": "Baden",
+      "route": "/places/austria/baden",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.01018,
+        "lon": 16.23207
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden",
+        "de": "Baden bei Wien",
+        "en": "Baden bei Vienna",
+        "es": "Baden bei Viena",
+        "fr": "Baden près de Vienne",
+        "it": "Baden presso Vienna",
+        "nl": "Baden bij Wenen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vienna",
       "name": "Vienna",
       "route": "/places/austria/vienna",

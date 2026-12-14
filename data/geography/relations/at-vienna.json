@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "sk-stupava",
         "name": "Stupava",
         "route": "/places/slovakia/stupava",
@@ -57,17 +65,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 71
-      },
-      {
-        "id": "cz-breclav",
-        "name": "Břeclav",
-        "route": "/places/czechia/breclav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 72
       }
     ],
     "de": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
       {
         "id": "sk-stupava",
         "name": "Stupava",
@@ -123,18 +131,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 71
-      },
-      {
-        "id": "cz-breclav",
-        "name": "Lundenburg",
-        "route": "/places/czechia/breclav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 72
       }
     ],
     "en": [
       {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "sk-stupava",
         "name": "Stupava",
         "route": "/places/slovakia/stupava",
@@ -189,18 +197,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 71
-      },
-      {
-        "id": "cz-breclav",
-        "name": "Břeclav",
-        "route": "/places/czechia/breclav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 72
       }
     ],
     "es": [
       {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "sk-stupava",
         "name": "Stupava",
         "route": "/places/slovakia/stupava",
@@ -255,18 +263,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 71
-      },
-      {
-        "id": "cz-breclav",
-        "name": "Břeclav",
-        "route": "/places/czechia/breclav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 72
       }
     ],
     "fr": [
       {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "sk-stupava",
         "name": "Stupava",
         "route": "/places/slovakia/stupava",
@@ -321,18 +329,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 71
-      },
-      {
-        "id": "cz-breclav",
-        "name": "Břeclav",
-        "route": "/places/czechia/breclav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 72
       }
     ],
     "it": [
       {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "sk-stupava",
         "name": "Stupava",
         "route": "/places/slovakia/stupava",
@@ -387,18 +395,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 71
-      },
-      {
-        "id": "cz-breclav",
-        "name": "Břeclav",
-        "route": "/places/czechia/breclav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 72
       }
     ],
     "nl": [
       {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "sk-stupava",
         "name": "Stupava",
         "route": "/places/slovakia/stupava",
@@ -453,14 +461,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 71
-      },
-      {
-        "id": "cz-breclav",
-        "name": "Břeclav",
-        "route": "/places/czechia/breclav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 72
       }
     ]
   }
