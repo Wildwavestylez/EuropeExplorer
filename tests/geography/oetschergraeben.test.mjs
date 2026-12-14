@@ -34,8 +34,8 @@ test("Mitterbach city page lists Ötschergräben with its verified photo",async(
   const response=await getMitterbachPage({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();
   assert.match(html,/id="destination-local-landmarks"/,lang+" parent hub local nature section");
   assert.ok(html.includes('href="/'+lang+route+'"'),lang+" parent hub destination link");
-  assert.ok(html.includes("1280px-Naturpark_"),lang+" parent hub destination thumbnail");
-  assert.ok(html.includes("Haeferl"),lang+" parent hub photo attribution");
+  assert.ok(html.includes("Haeferl"),lang+" parent hub photo attribution: "+html.slice(html.indexOf("destination-local-landmarks"),html.indexOf("destination-local-landmarks")+1800));
+  assert.ok(html.includes("1280px-Naturpark_"),lang+" parent hub destination thumbnail: "+html.slice(html.indexOf("destination-local-landmarks"),html.indexOf("destination-local-landmarks")+1800));
  }
 });
 test("Ötschergräben is present in all seven sitemap locales",()=>{
