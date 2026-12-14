@@ -50,6 +50,7 @@ const loaders = {
   "sk-hrad-reviste": () => import("../../data/geography/local-relations/sk-hrad-reviste.json", { assert: { type: "json" } }),
   "sk-hronsek": () => import("../../data/geography/local-relations/sk-hronsek.json", { assert: { type: "json" } }),
   "sk-kezmarsky-hrad": () => import("../../data/geography/local-relations/sk-kezmarsky-hrad.json", { assert: { type: "json" } }),
+  "sk-krasna-horka": () => import("../../data/geography/local-relations/sk-krasna-horka.json", { assert: { type: "json" } }),
   "sk-lubovniansky-hrad-a-skanzen": () => import("../../data/geography/local-relations/sk-lubovniansky-hrad-a-skanzen.json", { assert: { type: "json" } }),
   "sk-lupciansky-hrad": () => import("../../data/geography/local-relations/sk-lupciansky-hrad.json", { assert: { type: "json" } }),
   "sk-nitriansky-hrad": () => import("../../data/geography/local-relations/sk-nitriansky-hrad.json", { assert: { type: "json" } }),
