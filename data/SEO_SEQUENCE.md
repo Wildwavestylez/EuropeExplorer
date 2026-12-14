@@ -1400,4 +1400,20 @@ První společně potvrzené destinace v pořadí výroby:
 1383. Alte Kapelle – samostatná SEO podstránka Regensburgu
 1384. Dreieinigkeitskirche – samostatná SEO podstránka Regensburgu
 1385. document Niedermünster – samostatná SEO podstránka Regensburgu
+1386. Hemau – historické město na náhorní plošině Bavorského Jury s tradičním centrem a sakrálními památkami
+1387. Neutraubling – město s poválečným příběhem osídlení a proměnou někdejšího letištního prostoru
+1388. Wörth an der Donau – historické město nad Dunajem s výrazným zámeckým areálem
+1389. Donaustauf – historický trh pod Walhallou, se zříceninou středověkého hradu a významnou polohou nad Dunajem
+1390. Kallmünz – malebné historické městečko na soutoku Naabu a Vilsu s hradní dominantou
+1391. Laaber – historický trh v údolí Schwarze Laber s hradní zříceninou
+1392. Regenstauf – historický trh na řece Regen se Schlossbergem a vyhlídkovou věží
+1393. Walhalla – monumentální klasicistní síň slávy nad Dunajem, vybudovaná bavorským králem Ludvíkem I.
+1394. Burg Wolfsegg – výjimečně zachovalý středověký hrad s příběhy šlechtických rodů a místními pověstmi
+1395. Burgruine Donaustauf – rozsáhlá středověká hradní zřícenina na kopci nad Dunajem
+1396. Burgruine Kallmünz – hradní zřícenina nad soutokem Naabu a Vilsu s výraznou středověkou a válečnou historií
+1397. Kloster Pielenhofen – bývalý cisterciácký klášter s výrazným barokním kostelem a duchovní historií
+1398. Burgruine Brennberg – středověký hrad na žulovém návrší spojený s dějinami rodu Brennbergerů
+1399. Schloss Wörth an der Donau – historický zámecký komplex nad Dunajem s kořeny ve středověkém hradě
+1400. Höllbachtal – Die Hölle – divoké chráněné údolí s mohutnými žulovými balvany, lesem a potokem
+1401. Kloster Frauenzell – bývalé benediktinské opatství s barokním kostelem a historií klášterního života
 <!-- SEQUENCE_END -->
