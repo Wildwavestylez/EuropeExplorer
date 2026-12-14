@@ -1,5 +1,5 @@
 {
-  "registry_version": 778,
+  "registry_version": 779,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25954,6 +25954,52 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-hainfeld",
+      "name": "Hainfeld",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hainfeld",
+      "source_file": "functions/[lang]/places/austria/hainfeld.js",
+      "coordinates": {
+        "lat": 48.03475,
+        "lon": 15.77316
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hainfeld",
+        "de": "Hainfeld",
+        "en": "Hainfeld",
+        "es": "Hainfeld",
+        "fr": "Hainfeld",
+        "it": "Hainfeld",
+        "nl": "Hainfeld"
+      },
+      "aliases": [
+        "Hainfeld",
+        "Hainfeld, Austria",
+        "Hainfeld, Lower Austria",
+        "Hainfeld, Niederösterreich",
+        "Hainfeld im Gölsental"
+      ],
+      "editorial_notes": "Městská destinace v okrese Lilienfeld v Dolním Rakousku, v údolí Gölsen. První písemná zmínka o názvu Hainfeld je z roku 1122; roku 1180 je v městské historii připomínán jako trh. Železářství a výroba kos se promítly do znaku uděleného Rudolfem II. roku 1583. V hostinci Zehetner se na přelomu let 1888/1889 konal pod vedením Victora Adlera sjednocovací sjezd rakouské sociální demokracie. Městská práva získal Hainfeld roku 1928. Na konci druhé světové války bylo město těžce poničeno; poškozena byla radnice v bývalé budově spořitelny a zanikl městský archiv. V roce 2014 vzniklo HAINFELD|MUSEUM a kulturní trasa Kulturmeile s 25 interaktivními zastaveními. Rathaus byl postaven v letech 1906/1907. Reprezentativní bod 48.034750,15.773160 odpovídá radnici na Hauptstraße 5 / hlavnímu náměstí; mapový výřez zoom 16. Hero fotografie: Herzi Pinki, Rathaus Hainfeld 02.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://hainfeld.gv.at/Geschichte_1 ; https://www.hainfeld.gv.at/rathaus ; https://www.hainfeld.gv.at/hainfeldmuseum ; https://www.hainfeld.gv.at/Unser_Hainfeld/Freizeit_Tourismus/Sehenswuerdigkeiten ; https://www.niederoesterreich.at/gemeinde/hainfeld ; https://commons.wikimedia.org/wiki/File:Rathaus_Hainfeld_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 315"
     }
   ],
   "version": 709
