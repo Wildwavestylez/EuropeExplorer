@@ -1,5 +1,5 @@
 {
-  "registry_version": 699,
+  "registry_version": 700,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23167,6 +23167,55 @@
       ],
       "editorial_notes": "Městská destinace v Dolním Rakousku na řece Leitha, historicky na hranici mezi Dolními Rakousy a Uhrami. Místo je doloženo roku 1074 jako Ascherichsbrugge, městský status je doložen roku 1239. Kolem roku 1200 vzniklo plánovitě opevněné sídlo; městské zdroje uvádějí, že se dochovalo přibližně 80 % fortifikačního systému. Schloss Prugg vznikl ve 12. století jako pevnost; od roku 1625 patřil rodině Harrachů. Barokní přestavba je spojena s Johannem Lukas von Hildebrandtem, v letech 1854–1858 jej Edward Buckton Lamb upravil v romantickém tudorovském stylu. Přilehlý Harrachpark je anglický krajinářský park. Hlavní náměstí má barokní kostel Nejsvětější Trojice, mariánský sloup a historické kašny. Reprezentativní bod je na Hauptplatz 48.02605,16.77935, zoom 16; fotografie zámku zachycuje objekt na 48.02552,16.78266. Hero foto: C.Stadler/Bwag, Wikimedia Commons, soubor Bruck an der Leitha - Schloss Prugg (3).JPG, CC BY-SA 4.0. Zdroje: město Bruck an der Leitha https://www.bruck-leitha.gv.at/Historisches_2 ; https://www.bruck-leitha.gv.at/Unsere_Stadt ; https://www.bruck-leitha.gv.at/Sehenswuerdigkeiten ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bruck_an_der_Leitha_-_Schloss_Prugg_(3).JPG .",
       "created_from": "SEO_SEQUENCE.md item 255",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-ganserndorf",
+      "name": "Gänserndorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gaenserndorf",
+      "source_file": "functions/[lang]/places/austria/gaenserndorf.js",
+      "coordinates": {
+        "lat": 48.34009,
+        "lon": 16.71695
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gänserndorf",
+        "de": "Gänserndorf",
+        "en": "Gänserndorf",
+        "es": "Gänserndorf",
+        "fr": "Gänserndorf",
+        "it": "Gänserndorf",
+        "nl": "Gänserndorf"
+      },
+      "aliases": [
+        "Gänserndorf",
+        "Gaenserndorf",
+        "Gänserndorf, Lower Austria",
+        "Gänserndorf, Niederösterreich",
+        "Gänserndorf, Austria",
+        "Gänserndorf, Österreich",
+        "Unter-Gänserndorf",
+        "Unter Gänserndorf im Marchfeld"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v Dolním Rakousku, v krajině Marchfeld. Obec je poprvé doložena 10. února 1115 jako Genstribindorf; výklad názvu se spojuje s chovem hus, ale městská kronika připouští i osobní jméno. Železniční stanice na Kaiser-Ferdinand-Nordbahn byla otevřena roku 1838, týdenní trh získal tržní právo roku 1853 a městská práva byla udělena roku 1958. Dnešní radnice sídlí v někdejším Edelhofu s jádrem ze 16. století; obec budovu získala roku 1924 a přestavěla ji v roce 1925. K místní identitě patří umělecké sloupy (Stadt der Säulen) a Landschaftspark, renaturalizované území o rozloze 83 000 m² založené roku 2006 s husím rybníkem a pěšími cestami. Reprezentativní mapový bod: Rathaus Gänserndorf 48.34009,16.71695, zoom 16. Hero fotografie: Manuela Gößnitzer, Wikimedia Commons, Gänserndorf,Rathaus.JPG, CC BY-SA 4.0. Zdroje: https://www.gaenserndorf.at/historisches/ ; https://www.gaenserndorf.at/chronik/ ; https://www.gaenserndorf.at/landschaftspark/ ; https://www.gaenserndorf.at/ ; https://commons.wikimedia.org/wiki/File:G%C3%A4nserndorf%2CRathaus.JPG .",
+      "created_from": "SEO_SEQUENCE.md item 256",
       "discovery_scope": "global"
     }
   ],
