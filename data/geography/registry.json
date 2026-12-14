@@ -1,5 +1,5 @@
 {
-  "registry_version": 714,
+  "registry_version": 715,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23538,7 +23538,53 @@
       ],
       "editorial_notes": "Významné město Dolního Rakouska na Dunaji, doložené roku 831 jako Medilica. Na někdejším babenberském hradním návrší vzniklo benediktinské opatství; markrabě Leopold II. je předal mnichům roku 1089 a komunita zde od té doby žije nepřetržitě. Barokní přestavba areálu začala po roce 1701 podle plánů Jakoba Prandtauera. K nejvýznamnějším prostorům patří klášterní kostel a knihovna s přibližně 100 000 svazky, 1 800 rukopisy a 750 prvotisky. Melk získal statut města roku 1898. Leží na západním vstupu do Wachau, kulturní krajiny mezi Melkem a Kremží zapsané na seznam UNESCO roku 2000. Reprezentativní bod opatství 48.228196,15.330514, mapový výřez zoom 16. Hero fotografie: Tournasol7, Melk Abbey (6).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.melk.gv.at/de/Tourismus/Ueber_Melk/Melk_Historisch ; https://www.stiftmelk.at/en/monastery-order/history/ ; https://www.stiftmelk.at/en/library-collections/melk-abbey-library/ ; https://whc.unesco.org/en/list/970 ; https://commons.wikimedia.org/wiki/File:Melk_Abbey_(6).jpg",
       "created_from": "SEO_SEQUENCE.md item 263"
+    },
+    {
+      "id": "at-mistelbach",
+      "name": "Mistelbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mistelbach",
+      "source_file": "functions/[lang]/places/austria/mistelbach.js",
+      "coordinates": {
+        "lat": 48.569372,
+        "lon": 16.572342
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mistelbach",
+        "de": "Mistelbach",
+        "en": "Mistelbach",
+        "es": "Mistelbach",
+        "fr": "Mistelbach",
+        "it": "Mistelbach",
+        "nl": "Mistelbach"
+      },
+      "aliases": [
+        "Mistelbach",
+        "Mistelbach an der Zaya",
+        "Mistelbach, Austria",
+        "Mistelbach, Lower Austria",
+        "Mistelbach, Niederösterreich"
+      ],
+      "editorial_notes": "Významné okresní město ve východním Weinviertelu. První písemná zmínka z roku 1130; tržní privilegium získalo 1372 a statut města 5. června 1874. Roku 1868 se stalo okresním sídlem, železnice dokončená 1869 podpořila další rozvoj. Dominantou historického centra je pozdně gotický trojlodní kostel sv. Martina na Kirchenbergu, jehož dnešní stavba pochází přibližně z let 1480–1500; nedaleko stojí románský karner kolem roku 1200. Hlavní náměstí zdobí sloup Nejsvětější Trojice z roku 1680. Barnabitské kolegium uchovává barokní výmalbu a knihovní sál; Barockschlössl z počátku 18. století má historický vinný lis. Současnou kulturní nabídku reprezentují MAMUZ a nitsch museum. Reprezentativní bod Hauptplatz 48.569372,16.572342, mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Mistelbach.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mistelbach.at/shops-gastro-tourismus/geschichte/ ; https://www.mistelbach.at/shops-gastro-tourismus/sehenswuerdigkeiten/ ; https://www.mistelbach.at/politik-buergerservice/amt-ansprechpartner/zahlen-daten-fakten/ ; https://www.mistelbach.at/shops-gastro-tourismus/stadtfuehrungen/ ; https://commons.wikimedia.org/wiki/File:Mistelbach.JPG",
+      "created_from": "SEO_SEQUENCE.md item 264"
     }
   ],
-  "version": 694
+  "version": 695
 }
