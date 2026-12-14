@@ -1,5 +1,5 @@
 {
-  "registry_version": 769,
+  "registry_version": 770,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25565,6 +25565,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Korneuburg na severním okraji Vídně. Městská obec má pět částí: Gerasdorf, Seyring, Kapellerfeld, Oberlisse a Föhrenhain. Gerasdorf je písemně doložen kolem roku 1200 jako Gerhartesdorf, Seyring roku 1240. Zámek Seyring získal dnešní klasicistní podobu koncem 18. století. Gerasdorf bylo roku 1938 připojeno k Vídni, roku 1954 se vrátilo do Dolního Rakouska a 1. ledna 1972 se spojilo se Seyringem. Tržní obec od roku 1992, město od roku 1999. Marchfeldkanal protéká městským územím v délce přibližně 5 km a podél něj vedou pěší a cyklistické trasy. Reprezentativní mapový bod: farní kostel sv. Petra a Pavla, 48.294840, 16.471380; zoom 17. Hero fotografie: C.Stadler/Bwag, Gerasdorf bei Wien - Kirche hll. Petrus und Paulus (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Geschichte/Chronik ; https://www.gerasdorf-wien.gv.at/Chronik ; https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Statistik_Zahlen_Fakten ; https://www.erzdioezese-wien.at/Gerasdorf-Wien ; https://commons.wikimedia.org/wiki/File:Gerasdorf_bei_Wien_-_Kirche_hll._Petrus_und_Paulus_%282%29.JPG.",
       "created_from": "SEO_SEQUENCE.md item 306",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-leobendorf",
+      "name": "Leobendorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/leobendorf",
+      "source_file": "functions/[lang]/places/austria/leobendorf.js",
+      "coordinates": {
+        "lat": 48.37742,
+        "lon": 16.31984
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leobendorf",
+        "de": "Leobendorf",
+        "en": "Leobendorf",
+        "es": "Leobendorf",
+        "fr": "Leobendorf",
+        "it": "Leobendorf",
+        "nl": "Leobendorf"
+      },
+      "aliases": [
+        "Leobendorf",
+        "Marktgemeinde Leobendorf",
+        "Leobendorf, Niederösterreich",
+        "Leobendorf, Lower Austria",
+        "Leobendorf, Weinviertel",
+        "Burg Kreuzenstein",
+        "Kreuzenstein Castle",
+        "Leobendorf-Burg Kreuzenstein"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Korneuburg v Dolním Rakousku, severně od Vídně. Historie sídla sahá do 12. století; škola je doložena roku 1544. Středověký hrad Kreuzenstein byl roku 1645 zničen švédskými vojsky. Panství přešlo roku 1702 na rod Wilczek; hrabě Johann Nepomuk Wilczek nechal v letech 1874–1906 vybudovat dnešní romantický hrad a muzeum s historickými stavebními prvky z různých evropských sídel. Obec tvoří Leobendorf, Tresdorf, Oberrohrbach a Unterrohrbach; spojení proběhlo roku 1981 a tržní status byl udělen roku 1983. Farní kostel sv. Marka uchovává gotické fresky ze 14. století a pozdně gotickou madonu. Reprezentativní bod historického centra: 48.377420,16.319840; mapový výřez se zaměřuje na hrad Kreuzenstein: 48.379165,16.309054, zoom 15. Hero fotografie: C.Stadler/Bwag, Leobendorf - Burg Kreuzenstein (4).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.leobendorf.gv.at/Geschichte_der_Marktgemeinde_Leobendorf_1 ; https://www.leobendorf.gv.at/Unsere_Gemeinde/Tourismus/Sehenswuerdigkeiten ; https://burgkreuzenstein.com/ ; https://www.niederoesterreich.at/gemeinde/leobendorf ; https://mapcarta.com/17890970 ; https://commons.wikimedia.org/wiki/File:Leobendorf_-_Burg_Kreuzenstein_%284%29.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 307",
       "discovery_scope": "global"
     }
   ],
