@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-voeslau",
+      "name": "Bad Vöslau",
+      "route": "/places/austria/bad-voeslau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.965385,
+        "lon": 16.215195
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Vöslau",
+        "de": "Bad Vöslau",
+        "en": "Bad Vöslau",
+        "es": "Bad Vöslau",
+        "fr": "Bad Vöslau",
+        "it": "Bad Vöslau",
+        "nl": "Bad Vöslau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-neunkirchen",
       "name": "Neunkirchen",
       "route": "/places/austria/neunkirchen",
