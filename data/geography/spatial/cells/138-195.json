@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-retz",
+      "name": "Retz",
+      "route": "/places/austria/retz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7571,
+        "lon": 15.9515
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Retz",
+        "de": "Retz",
+        "en": "Retz",
+        "es": "Retz",
+        "fr": "Retz",
+        "it": "Retz",
+        "nl": "Retz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-scheibbs",
       "name": "Scheibbs",
       "route": "/places/austria/scheibbs",
