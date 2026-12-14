@@ -1,5 +1,5 @@
 {
-  "registry_version": 761,
+  "registry_version": 762,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -953,6 +953,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Bruck an der Leitha v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Hauptplatz 48.147520,16.941030; mapový zoom 16. Počátky města jsou spojeny s hradem Heimenburg na Schlossbergu; tradičně uváděný rok založení je 1050. Ve 13. století vzniklo mimořádné opevnění: přibližně 2,5 km hradeb, patnáct věží a tři městské brány. Wienertor bylo postaveno kolem 1230/40 a později zvýšeno o obranná patra; Ungartor je nejstarší bránou. Město utrpělo těžký útok roku 1683. Hainburg leží mezi Vídní a Bratislavou u Dunaje a v blízkosti národního parku Donau-Auen; smlouva o jeho založení byla podepsána na Schlossbergu 27. 10. 1996. Hero fotografie: Dguendel, Hainburg an der Donau, Wienerstraße und Wiener Tor.jpg, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.hainburg-donau.gv.at/Mittelalterstadt_Hainburg_a_d_Donau ; https://www.hainburg-donau.gv.at/Gastronomie_Tourismus/Gastronomie_Tourismus/Sehenswuerdigkeiten ; https://stadtmauerstaedte.at/stadt/hainburg/ ; https://www.donau.com/ausflug-freizeit/mittelalterstadt-hainburg ; https://commons.wikimedia.org/wiki/File:Hainburg_an_der_Donau,_Wienerstraße_und_Wiener_Tor.jpg.",
       "created_from": "SEO_SEQUENCE.md item 282"
+    },
+    {
+      "id": "at-hardegg",
+      "name": "Hardegg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hardegg",
+      "source_file": "functions/[lang]/places/austria/hardegg.js",
+      "coordinates": {
+        "lat": 48.8535,
+        "lon": 15.85743
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hardegg",
+        "de": "Hardegg",
+        "en": "Hardegg",
+        "es": "Hardegg",
+        "fr": "Hardegg",
+        "it": "Hardegg",
+        "nl": "Hardegg"
+      },
+      "aliases": [
+        "Hardegg",
+        "Hardegg, Niederösterreich",
+        "Hardegg, Lower Austria",
+        "Hardegg, Austria",
+        "Stadtgemeinde Hardegg",
+        "Hardegg Stadt",
+        "Hardegg an der Thaya",
+        "Hardegg Nationalpark Thayatal"
+      ],
+      "editorial_notes": "Samostatná městská destinace (nikoli stránka samotného hradu) v údolí Dyje/Thaya na hranici Rakouska a Česka. Městský web uvádí osídlení hradního návrší dřevěnou pevností již v 10. století, první písemnou zmínku o Hardeggu roku 1145 a první doložené uvedení jako města roku 1290. Zemětřesení a požár roku 1764 poškodily město a hrad; obnova hradu začala roku 1878, nebyla však dokončena v původním rozsahu. Pěší a cyklistický most do Vranova nad Dyjí byl po období železné opony znovu otevřen roku 1990. Národní park Thayatal byl otevřen roku 2000; Hardegg je uváděn jako nejmenší město Rakouska. Hrad je v soukromém vlastnictví a přístup veřejnosti je omezený. Reprezentativní bod 48.8535,15.85743 u hradního areálu; mapový výřez zahrnuje hrad, historické jádro a údolí Dyje, zoom 16. Hero fotografie: C.Stadler/Bwag, Hardegg - Burg (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.hardegg.gv.at/Hardegg ; https://www.hardegg.gv.at/Freizeit_Tourismus/Sehenswuerdigkeiten/Burg_Hardegg ; https://www.np-thayatal.at/en/pages/town-of-hardegg-464.aspx ; https://commons.wikimedia.org/wiki/File:Hardegg_-_Burg_(2).JPG.",
+      "created_from": "SEO_SEQUENCE.md item 299",
+      "discovery_scope": "global"
     },
     {
       "id": "at-heidenreichstein",
