@@ -1,5 +1,5 @@
 {
-  "registry_version": 657,
+  "registry_version": 658,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22312,6 +22312,54 @@
       ],
       "discovery_scope": "global",
       "editorial_notes": "Samostatná přírodní destinace – vápencová soutěska severně od obce Zádiel v Národním parku Slovenský kras. Oficiální turistické GPS N48°38'1'' E20°49'17'' (48.633611, 20.821389). Blatný potok vytvořil přibližně 2 200 m dlouhou tiesňavu, hloubka soutěsky dosahuje přibližně 300 m a nejužší místa mají kolem 10 m. Výraznou dominantou je 105 m vysoká Cukrová homoľa. Mikroklimatická a vegetační inverze propojuje karpatské druhy v chladném dně s teplomilnými panonskými druhy na svazích. Ochrana území začala v roce 1954; podle nové zonace účinné od 1. 1. 2024 byla původní NPR zrušena a území přešlo do zóny A s pátým, nejvyšším stupněm ochrany. Naučný chodník prochází soutěskou a vrací se přes okraj Zádielské planiny; NP Slovenský kras uvádí přibližně čtyřhodinový okruh. Hero fotografie: Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.npslovenskykras.sk/objavujte-caro-zadielskej-tiesnavy-srdca-prirody-slovenskeho-krasu/ ; https://slovakia.travel/zadielska-tiesnava-slovensky-kras ; https://slovakia.travel/en/instructive-path-zadielska-tiesnava-slovensky-kras ; https://commons.wikimedia.org/wiki/File:Z%C3%A1dielsk%C3%A1_ties%C5%88ava_%2808%29.jpg"
+    },
+    {
+      "id": "sk-zemplinska-sirava",
+      "name": "Zemplínska šírava",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zemplinska-sirava",
+      "source_file": "functions/[lang]/places/slovakia/zemplinska-sirava.js",
+      "coordinates": {
+        "lat": 48.787222,
+        "lon": 22.011389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zemplínská šírava",
+        "de": "Zemplínska Šírava",
+        "en": "Zemplínska Šírava",
+        "es": "Zemplínska Šírava",
+        "fr": "Zemplínska Šírava",
+        "it": "Zemplínska Šírava",
+        "nl": "Zemplínska Šírava"
+      },
+      "aliases": [
+        "Zemplínska šírava",
+        "Zemplínska Šírava",
+        "Zemplínska Sĺňava",
+        "Východoslovenské more",
+        "Slovenské more",
+        "Zemplin Dam",
+        "Zemplin Reservoir"
+      ],
+      "editorial_notes": "Samostatná přírodní a rekreační destinace – vodní nádrž pod jižními svahy Vihorlatu, nikoli město ani podstránka Michalovců. Nádrž vznikala v letech 1961–1965 a do užívání byla slavnostně předána 12. 8. 1966; původně sloužila protipovodňové ochraně, závlahám a průmyslovému zásobování vodou, později se stala významnou rekreační oblastí. Plocha hladiny při maximální provozní úrovni dosahuje 32,9 km². Severní pobřeží tvoří rekreační střediska Hôrka, Kaluža, Medvedia hora, Kamenec a Paľkov. Východní mělčí část má ornitologický význam a je chráněným územím. Reprezentativní bod 48.787222,22.011389 odpovídá oficiálně uváděné poloze u Kaluže; mapový výřez zoom 12 pokrývá nádrž a pobřežní střediska. Hero fotografie: jaronizner, Wikimedia Commons, CC BY 3.0. Zdroje: https://slovakia.travel/en/zemplinska-sirava ; https://www.svp.sk/vyznamne-vodne-stavby/zemplinska-sirava/ ; https://zemplinskasirava.sk/historia/ ; https://commons.wikimedia.org/wiki/File:Zempl%C3%ADnska_%C5%A0%C3%ADrava_-_hr%C3%A1dza,_poh%C4%BEad_na_Vihorlat._-_panoramio.jpg",
+      "created_from": "natural_destination_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 559
