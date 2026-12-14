@@ -250,7 +250,7 @@ První společně potvrzené destinace v pořadí výroby:
 233. Premonstrátský klášter v Jasově — HOTOVO
 234. Turnianský hrad — HOTOVO
 235. Hrad Slanec — HOTOVO
-236. Slovenský ráj
+236. Slovenský ráj — HOTOVO
 237. Zádielska tiesňava
 238. Zemplínska šírava
 239. Slovenský Tokaj
