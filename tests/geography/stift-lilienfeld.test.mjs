@@ -1,3 +1,4 @@
+// Lilienfeld Abbey belongs to the local Lilienfeld landmark graph, never the global city graph.
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
