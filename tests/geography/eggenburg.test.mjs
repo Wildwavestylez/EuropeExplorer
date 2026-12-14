@@ -1,3 +1,4 @@
+// Focused regression verification for the seven localized Eggenburg destination routes.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
