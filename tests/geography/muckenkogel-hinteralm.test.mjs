@@ -88,6 +88,7 @@ test("Muckenkogel and Hinteralm have eight nearest global destinations in every 
     const items = relations.locales[locale];
     assert.equal(items.length, 8, locale + " exactly eight nearest destinations");
     assert.ok(!items.some(item => item.id === id), locale + " excludes itself");
+    assert.ok(items.every(item => item.route.startsWith("/places/")), locale + " uses implemented destination routes");
     assert.equal(new Set(items.map(item => item.id)).size, 8, locale + " has no duplicate neighbours");
     assert.deepEqual(items.map(item => item.distance_km), items.map(item => item.distance_km).slice().sort((a, b) => a - b), locale + " sorted by distance");
   }
