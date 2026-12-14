@@ -40,6 +40,7 @@ test("Lower Austria renders a complete localized regional guide in all seven lan
     assert.ok(html.includes('hreflang="x-default"'), language + ": x-default");
     for (const locale of languages) assert.ok(html.includes('hreflang="' + locale + '"'), language + ": alternate " + locale);
     assert.ok(html.includes('href="/' + language + '/places/austria"'), language + ": country breadcrumb");
+    assert.ok(html.includes('href="/' + language + '/places/austria/amstetten"'), language + ": Amstetten destination link");
     assert.ok(html.includes('view=map&amp;country=AT&amp;lat=48.2&amp;lon=15.9&amp;zoom=7&amp;lang=' + language), language + ": map deep link");
     assert.ok(html.includes('type="application/ld+json"'), language + ": structured data");
     assert.ok(html.includes('"@type":"AdministrativeArea"'), language + ": administrative area schema");
