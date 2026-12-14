@@ -1,7 +1,7 @@
 {
-  "registry_version": 757,
+  "registry_version": 758,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-14T00:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -24997,7 +24997,54 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-litschau",
+      "name": "Litschau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/litschau",
+      "source_file": "functions/[lang]/places/austria/litschau.js",
+      "coordinates": {
+        "lat": 48.944339,
+        "lon": 15.045639
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litschau",
+        "de": "Litschau",
+        "en": "Litschau",
+        "es": "Litschau",
+        "fr": "Litschau",
+        "it": "Litschau",
+        "nl": "Litschau"
+      },
+      "aliases": [
+        "Litschau",
+        "Litschau, Niederösterreich",
+        "Litschau, Lower Austria",
+        "Litschau, Austria",
+        "Litschau, Waldviertel",
+        "Litschau, Waldviertel, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace a nejsevernější město Rakouska v horním Waldviertelu, nikoli podstránka zámku ani jezera Herrensee. Hradní osada vzniklá jako pohraniční opěrný bod na středověké cestě do Čech je poprvé písemně doložena roku 1215; první urkundliche Stadtnennung pochází z 9. 7. 1386. Zámecký areál má středověké jádro s okrouhlou věží; fortifikace se uvádí již roku 1260, zámek je soukromým sídlem rodiny Seilern-Aspang a není veřejně přístupný. Nový zámek byl vybudován v 18. století. Litschau je spojeno s Kasparem Schrammelem (1811–1896), otcem hudebníků bratří Schrammelů; Schrammel.Klang.Festival a divadelní festival Hin & Weg se konají v kulturním prostředí Herrensee. Herrenseetheater stojí u jezera a pořádá koncerty a představení. Město má od roku 2007 status Luftkurort. Reprezentativní bod historického centra/Stadtplatz 48.944339,15.045639; mapový výřez zoom 16. Hero fotografie starého zámku Litschau, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/litschau/ ; https://www.gedaechtnisdeslandes.at/chronik/chronik/erste-urkundliche-stadtnennung-von-litschau/ ; https://www.litschau.at/Kultur_Tourismus/Schloss_Litschau ; https://www.litschau.at/Kultur_Tourismus/Luftkurort ; https://www.litschau.at/Kultur_Tourismus/Herrenseetheater ; https://www.litschau.at/Schrammel_Klang_Festival_7 ; https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 295",
+      "discovery_scope": "global"
     }
   ],
-  "version": 704
+  "version": 705
 }
