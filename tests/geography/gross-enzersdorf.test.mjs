@@ -28,7 +28,7 @@ test('Groß-Enzersdorf is registered as an independent seven-language Austrian c
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.supported_languages, locales)
-  assert.deepEqual(destination.coordinates, { lat: 48.29664, lon: 16.55707 })
+  assert.deepEqual(destination.coordinates, { lat: 48.2025, lon: 16.550556 })
 })
 
 test('Groß-Enzersdorf has localized SSR content, map framing and editorial stories in all seven locales', async () => {
@@ -46,12 +46,12 @@ test('Groß-Enzersdorf has localized SSR content, map framing and editorial stor
 
 test('Groß-Enzersdorf hero photograph has reusable attribution and destination metadata', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
-  assert.ok(html.includes('Groß-Enzersdorf_-_Kirche_%282%29.JPG'))
+  assert.ok(html.includes('GrEnzersdorf_Wienertor.JPG'))
   assert.ok(html.includes('Photo: Clemens Mosch'))
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('width="4000" height="3000"'))
   assert.ok(photos.photos[id])
-  assert.equal(photos.photos[id].filePage, 'https://commons.wikimedia.org/wiki/File:Groß-Enzersdorf_-_Kirche_(2).JPG')
+  assert.equal(photos.photos[id].filePage, 'https://commons.wikimedia.org/wiki/File:GrEnzersdorf_Wienertor.JPG')
   assert.equal(photos.photos[id].author, 'Clemens Mosch')
   assert.equal(photos.photos[id].license, 'CC BY-SA 4.0')
   assert.equal(photos.photos[id].licenseUrl, 'https://creativecommons.org/licenses/by-sa/4.0/')
