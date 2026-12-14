@@ -7,6 +7,7 @@ const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'at-haag'
 const slug = '/places/austria/haag'
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
+const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-haag.json', import.meta.url), 'utf8'))
 const photos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
@@ -28,6 +29,7 @@ test('Haag is registered as an active seven-language Austrian city', () => {
   assert.deepEqual(destination.supported_languages, locales)
   assert.deepEqual(destination.coordinates, { lat: 48.1122, lon: 14.56502 })
   assert.ok(destination.aliases.includes('Stadt Haag'))
+  assert.ok(regions.regions.find(item => item.id === 'at-lower-austria').destination_ids.includes(id))
 })
 
 test('Haag has localized SSR content, map framing and editorial stories in all seven locales', async () => {
