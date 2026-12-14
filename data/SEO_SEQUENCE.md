@@ -1331,4 +1331,10 @@ První společně potvrzené destinace v pořadí výroby:
 1314. Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa
 1315. Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu
 1316. Straubing – samostatné historické město na Dunaji s významným středověkým centrem, městskou věží a bohatým kulturním dědictvím
+1317. Bogen – největší město okresu Straubing-Bogen, historické centrum a významná poloha nad Dunajem
+1318. Geiselhöring – historické město v úrodné oblasti Gäuboden s tradičním centrem a sakrálními památkami
+1319. Mallersdorf-Pfaffenberg – historický tržní celek s výraznou klášterní dominantou a kulturním dědictvím
+1320. Sankt Englmar – horská obec v Bavorském lese s výraznou krajinou a připravenou návazností na místní turistickou stezku
+1321. Wallfahrtskirche Bogenberg – významný poutní kostel na výrazném návrší nad Dunajem s dlouhou mariánskou tradicí
+1322. Klosterkirche Oberalteich – monumentální barokní klášterní kostel bývalého benediktinského opatství u Bogenu
 <!-- SEQUENCE_END -->
