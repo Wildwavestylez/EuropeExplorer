@@ -72,7 +72,7 @@ test("Amstetten renders complete seven-language SSR landing pages with a verifie
     const story = visibleText(storyMatch[1]);
     assert.ok(story.length >= 700 && story.length <= 800, language + ": story length was " + story.length);
 
-    assert.equal((html.match(/class="related-item"/g) || []).length, 8, language + ": exactly eight global nearest destinations");
+    assert.equal((html.match(/class="related-item"/g) || []).length, 8, language + ": exactly eight global nearest destinations from the regenerated shard");
     assert.ok(html.includes('id="related-title"'), language + ": nearest-eight section");
     assert.ok(!html.includes("postal code") && !html.includes("Postleitzahl"), language + ": no postal-area content");
   }
