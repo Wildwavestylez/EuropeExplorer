@@ -16,7 +16,7 @@ export async function onRequestGet({params}){
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+"/"+code+SLUG+'">').join("\n");
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+"</a>").join("");
  const jsonLd=[
-  {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Schloss Hof","Schloss Hof Estate","Palace of Prince Eugene"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:48.21389,longitude:16.93726},address:{"@type":"PostalAddress","addressLocality":"Engelhartstetten","addressRegion":"Lower Austria","addressCountry":"AT"}},
+  {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Schloss Hof","Schloss Hof Estate","Palace of Prince Eugene"],containedInPlace:{"@type":"AdministrativeArea",name:"Engelhartstetten"},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:48.21389,longitude:16.93726},address:{"@type":"PostalAddress","addressLocality":"Engelhartstetten","addressRegion":"Lower Austria","addressCountry":"AT"}},
   {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
    {"@type":"ListItem",position:1,name:t.country,item:SITE+"/"+lang+"/places/austria"},
    {"@type":"ListItem",position:2,name:PARENT_CITY[lang],item:SITE+"/"+lang+"/places/austria/marchegg"},
