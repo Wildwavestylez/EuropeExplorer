@@ -442,6 +442,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-poechlarn",
+      "name": "Pöchlarn",
+      "route": "/places/austria/poechlarn",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2133,
+        "lon": 15.2075
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pöchlarn",
+        "de": "Pöchlarn",
+        "en": "Pöchlarn",
+        "es": "Pöchlarn",
+        "fr": "Pöchlarn",
+        "it": "Pöchlarn",
+        "nl": "Pöchlarn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-pulkau",
       "name": "Pulkau",
       "route": "/places/austria/pulkau",
