@@ -67,11 +67,14 @@ test("Krásna Hôrka renders seven localized landmark pages with current closure
 test("Krásna Hôrka is indexed by Rožňava and isolated in its own local landmark group",async()=>{
  const loaded=await getLocalLandmarkRelations("sk-krasna-horka");
  assert.deepEqual(loaded,localRelations.locales);
- for(const lang of locales)assert.deepEqual(localRelations.locales[lang],[],lang+": no other eligible Rožňava landmark peer yet");
+ for(const lang of locales)assert.deepEqual(localRelations.locales[lang].map(item=>item.id),["sk-kastiel-betliar"],lang+": Betliar is the nearest eligible Rožňava landmark peer");
  const hub=await localLandmarkDiscoveryHtml("cs","sk-roznava");
  assert.ok(hub.includes('href="/cs/places/slovakia/krasna-horka"'),"Rožňava hub lists Krásna Hôrka");
  assert.ok(hub.includes(photo),"Rožňava landmark card uses the verified castle photograph");
+ assert.ok(hub.includes('href="/cs/places/slovakia/kastiel-betliar"'),"Rožňava hub lists Betliar");
+ assert.ok(hub.includes("https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Betliar%2C_ka%C5%A1tie%C4%BE_%281%29.jpg/960px-Betliar%2C_ka%C5%A1tie%C4%BE_%281%29.jpg"),"Rožňava Betliar card uses its verified photograph");
  const member=await localLandmarkDiscoveryHtml("cs","sk-krasna-horka");
  assert.ok(member.includes('href="/cs/places/slovakia/roznava"'),"castle page has a separate parent-city link");
  assert.ok(member.includes('id="destination-local-landmarks"'),"castle page renders its local discovery section");
+ assert.ok(member.includes('href="/cs/places/slovakia/kastiel-betliar"'),"castle page links to Betliar as its nearest local landmark");
 });
