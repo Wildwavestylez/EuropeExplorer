@@ -1286,4 +1286,13 @@ První společně potvrzené destinace v pořadí výroby:
 1269. Langquaid – historické tržní městečko s dochovaným centrem a regionálním významem
 1270. Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem
 1271. Römerkastell Abusina v Einingu – pozůstatky římského pohraničního kastelu, součást světového dědictví UNESCO Dunajský limes
+1272. Rottenburg an der Laaber – historické město s tradičním centrem a regionálním významem
+1273. Vilsbiburg – historické město na řece Vils s městským centrem a poutní tradicí
+1274. Geisenhausen – historické tržní městečko s výrazným kostelem sv. Martina
+1275. Velden – historické tržní městečko v údolí Vils s tradičním náměstím
+1276. Pfeffenhausen – historické tržní městečko v oblasti Hallertau
+1277. Ergoldsbach – významný historický trh mezi Landshutem a Regensburgem
+1278. Essenbach – významné sídlo v údolí Isaru s historickými kořeny
+1279. Schloss Kronwinkl – historický hradní a zámecký areál nad údolím Isaru u obce Eching
+1280. Wallfahrtskirche Mariä Himmelfahrt Heiligenbrunn – významné poutní místo s barokním kostelem a dlouhou tradicí
 <!-- SEQUENCE_END -->
