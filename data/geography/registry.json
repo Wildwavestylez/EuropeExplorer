@@ -1,5 +1,5 @@
 {
-  "registry_version": 712,
+  "registry_version": 713,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23447,6 +23447,50 @@
       ],
       "editorial_notes": "Významné statutární město na Dunaji a vstupní brána do Wachau. Krems poprvé písemně doložen roku 995, sousední Stein roku 1072. V letech 1130–1190 zde fungovala první babenberská mincovna v Rakousku, razící Kremser Pfennig; společné městské právo pro Krems a Stein doloženo roku 1305. Gozzoburg je městský palác zhruba z roku 1250. Steiner Tor, postavená v 15. století, je jedinou dochovanou ze čtyř původních bran; střední věž byla barokně upravena roku 1756. Historická centra Kremsu a Steinu byla roku 2000 zahrnuta do UNESCO světového dědictví kulturní krajiny Wachau. Současná Kunstmeile a vinařská tradice. Reprezentativní bod Steiner Tor 48.409840,15.596460, mapový výřez zoom 16. Hero fotografie: Palickap, Krems an der Donau, Steiner Tor (3).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.krems.at/kultur/kremskultur/stadtgeschichte ; https://www.krems.info/kultur-entdecken ; https://www.niederoesterreich.at/gemeinde/krems ; https://commons.wikimedia.org/wiki/File:Krems_an_der_Donau,_Steiner_Tor_(3).jpg",
       "created_from": "SEO_SEQUENCE.md item 261"
+    },
+    {
+      "id": "at-lilienfeld",
+      "name": "Lilienfeld",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lilienfeld",
+      "source_file": "functions/[lang]/places/austria/lilienfeld.js",
+      "coordinates": {
+        "lat": 48.01267,
+        "lon": 15.59851
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lilienfeld",
+        "de": "Lilienfeld",
+        "en": "Lilienfeld",
+        "es": "Lilienfeld",
+        "fr": "Lilienfeld",
+        "it": "Lilienfeld",
+        "nl": "Lilienfeld"
+      },
+      "aliases": [
+        "Lilienfeld",
+        "Lilienfeld, Lower Austria",
+        "Lilienfeld, Niederösterreich"
+      ],
+      "editorial_notes": "Významné okresní město v údolí Traisen, jehož vývoj zásadně ovlivnilo cisterciácké opatství založené roku 1202 babenberským vévodou Leopoldem VI. Klášterní bazilika je 83 m dlouhá a patří k největším kostelům Dolního Rakouska. Ve středověkém skriptoriu vznikl rukopis Concordantiae caritatis opata Ulricha z Lilienfeldu. Pečeť potvrzovací listiny z roku 1230 je prvním oficiálním dokladem rakouského Bindenschildu. Tržní osada Marktl doložena kolem 1390; Lilienfeld získal právo městyse 1854 a statut města 1974. Reprezentativní bod klášterního areálu 48.012670,15.598510, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Lilienfeld Stiftskomplex.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.lilienfeld.at/Lilienfeld_und_seine_Geschichte ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://commons.wikimedia.org/wiki/File:Lilienfeld_Stiftskomplex.JPG",
+      "created_from": "SEO_SEQUENCE.md item 262"
     }
   ],
   "version": 694
