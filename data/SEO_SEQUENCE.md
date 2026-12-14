@@ -314,7 +314,7 @@ První společně potvrzené destinace v pořadí výroby:
 297. Weitra — HOTOVO
 298. Retz — HOTOVO
 299. Hardegg — HOTOVO
-300. Pulkau
+300. Pulkau — HOTOVO
 301. Eggenburg
 302. Drosendorf-Zissersdorf
 303. Geras
