@@ -1,5 +1,5 @@
 {
-  "registry_version": 669,
+  "registry_version": 670,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -203,8 +203,8 @@
       "type": "museum",
       "significance_tier": "tier_1",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/austria/kunsthistorisches-museum",
       "source_file": "functions/[lang]/places/austria/kunsthistorisches-museum.js",
@@ -241,7 +241,7 @@
         "Musée d’Histoire de l’art de Vienne",
         "Museo di Storia dell’Arte di Vienna"
       ],
-      "editorial_notes": "Samostatná muzejní památková stránka ve vídeňském lokálním clusteru landmarks; není novou městskou ani regionální stránkou a nepatří do globální evropské sítě. Muzeum vzniklo pro veřejné vystavení habsburských sbírek; stavba podle plánů Gottfrieda Sempera a Carla von Hasenauera probíhala 1871–1891 a muzeum bylo otevřeno roku 1891. Sbírky zahrnují egyptské a antické umění, Kunstkammer a obrazárnu; významný je soubor děl Pietera Bruegela staršího. Výzdobu hlavního schodiště tvoří mimo jiné malby Hanse Makarta, Mihálye Munkácsyho a Gustava Klimta. Reprezentativní bod odpovídá poloze muzejní budovy na Maria-Theresien-Platz; mapový výřez zoom 17. Hero fotografie: Arquus, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/kunsthistorisches-museum-350470 ; https://www.khm.at/en/artworks/venetianisches-quattrocento-959835 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/First-District-Vienna/Kunsthistorisches-Museum.html ; https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_Front.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks.",
+      "editorial_notes": "Samostatná muzejní památková stránka ve vídeňském lokálním clusteru landmarks; není novou městskou ani regionální stránkou a nepatří do globální evropské sítě. Muzeum vzniklo pro veřejné vystavení habsburských sbírek; stavba podle plánů Gottfrieda Sempera a Carla von Hasenauera probíhala 1871–1891 a muzeum bylo otevřeno roku 1891. Sbírky zahrnují egyptské a antické umění, Kunstkammer a obrazárnu; významný je soubor děl Pietera Bruegela staršího. Výzdobu hlavního schodiště tvoří mimo jiné malby Hanse Makarta, Mihálye Munkácsyho a Gustava Klimta. Reprezentativní bod odpovídá poloze muzejní budovy na Maria-Theresien-Platz; mapový výřez zoom 17. Hero fotografie: Arquus, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/kunsthistorisches-museum-350470 ; https://www.khm.at/en/artworks/venetianisches-quattrocento-959835 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/First-District-Vienna/Kunsthistorisches-Museum.html ; https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_Front.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 93fe39cf-8e16-409f-8779-62da96d3bd6d, commit 78855879d96cd9c245cc1385dca3a1684dfb79f6, všechny fáze success.",
       "created_from": "SEO_SEQUENCE.md item 243",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
