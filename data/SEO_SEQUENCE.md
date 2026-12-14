@@ -268,7 +268,7 @@ První společně potvrzené destinace v pořadí výroby:
 251. Vídeňská radnice (Rathaus) — HOTOVO
 252. Dolní Rakousko – regionální rozcestník — HOTOVO
 253. Amstetten — HOTOVO
-254. Baden
+254. Baden — HOTOVO
 255. Bruck an der Leitha
 256. Gänserndorf
 257. Gmünd
