@@ -435,6 +435,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/berndorf.js', slug: '/places/austria/berndorf', name: 'Berndorf', lat: '47.94278', lon: '16.10361', mapLat: '47.94534', mapLon: '16.10981', entityType: 'City' },
   { file: 'austria/ebreichsdorf.js', slug: '/places/austria/ebreichsdorf', name: 'Ebreichsdorf', lat: '47.962430', lon: '16.399633', mapLat: '47.962430', mapLon: '16.399633', entityType: 'City' },
   { file: 'austria/traiskirchen.js', slug: '/places/austria/traiskirchen', name: 'Traiskirchen', lat: '48.013590', lon: '16.295410', mapLat: '48.013590', mapLon: '16.295410', entityType: 'City' },
+  { file: 'austria/hainburg-an-der-donau.js', slug: '/places/austria/hainburg-an-der-donau', name: 'Hainburg an der Donau', lat: '48.147520', lon: '16.941030', mapLat: '48.147520', mapLon: '16.941030', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {

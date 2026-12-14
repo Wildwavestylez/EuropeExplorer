@@ -1,5 +1,5 @@
 {
-  "registry_version": 741,
+  "registry_version": 742,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -24050,6 +24050,55 @@
       "editorial_notes": "Historické město ve Waldviertelu na soutoku Kampu a Zwettlu. Název Zwettl je doložen roku 1139 v zakládací listině kláštera; městská práva udělil vévoda Leopold VI. dne 28. 12. 1200. Opevnění vznikalo od první poloviny 13. století; dochovalo se přibližně 917 m hradeb se šesti věžemi. Barokní Trojiční sloup na Dreifaltigkeitsplatz vytvořil roku 1727 Kaspar Högl. Stift Zwettl je součástí městského příběhu a je zahrnut do této stránky, nikoli jako samostatná SEO destinace: cisterciácký klášter založil Hadmar I. z Kuenringu roku 1138, první kostel byl vysvěcen 1159; klášter leží asi 3 km severozápadně v údolí Kamp. Dochovaný areál zahrnuje románské a gotické části, gotický ambit, barokní knihovnu a výraznou věž. Reprezentativní bod města: Dreifaltigkeitsplatz 48.60456,15.1668; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, soubor Zwettl - Stift (a).JPG, 4400×2530, CC BY 4.0. Zdroje: město Zwettl https://www.zwettl.gv.at/Aus_der_Chronik_von_Zwettl_15 ; https://www.zwettl.gv.at/Dreifaltigkeitssaeule ; https://www.zwettl.gv.at/Stadtgeschichte_3 ; Stift Zwettl https://www.stift-zwettl.at/kloster-und-pfarren/geschichte/ ; https://www.stift-zwettl.at/informationen-en/ ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr:d0f60139-2399-40d1-8afa-3c510a90b448/Zwettl_Stift_Denkmalanlage.pdf ; photo https://commons.wikimedia.org/wiki/File:Zwettl_-_Stift_(a).JPG. Stift Zwettl je vyprávěn jako hlavní součást příběhu města; samostatný landmark route se nevytváří.",
       "created_from": "SEO_SEQUENCE.md item 272",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-hainburg-an-der-donau",
+      "name": "Hainburg an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hainburg-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/hainburg-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.14752,
+        "lon": 16.94103
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hainburg an der Donau",
+        "de": "Hainburg an der Donau",
+        "en": "Hainburg an der Donau",
+        "es": "Hainburg an der Donau",
+        "fr": "Hainburg an der Donau",
+        "it": "Hainburg an der Donau",
+        "nl": "Hainburg an der Donau"
+      },
+      "aliases": [
+        "Hainburg an der Donau",
+        "Hainburg an der Donau, Austria",
+        "Hainburg, Lower Austria",
+        "Hainburg, Niederösterreich",
+        "Stadtgemeinde Hainburg an der Donau",
+        "Hainburg Hauptplatz",
+        "Hainburg Wienertor",
+        "Hainburg Donau"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Bruck an der Leitha v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Hauptplatz 48.147520,16.941030; mapový zoom 16. Počátky města jsou spojeny s hradem Heimenburg na Schlossbergu; tradičně uváděný rok založení je 1050. Ve 13. století vzniklo mimořádné opevnění: přibližně 2,5 km hradeb, patnáct věží a tři městské brány. Wienertor bylo postaveno kolem 1230/40 a později zvýšeno o obranná patra; Ungartor je nejstarší bránou. Město utrpělo těžký útok roku 1683. Hainburg leží mezi Vídní a Bratislavou u Dunaje a v blízkosti národního parku Donau-Auen; smlouva o jeho založení byla podepsána na Schlossbergu 27. 10. 1996. Hero fotografie: Dguendel, Hainburg an der Donau, Wienerstraße und Wiener Tor.jpg, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.hainburg-donau.gv.at/Mittelalterstadt_Hainburg_a_d_Donau ; https://www.hainburg-donau.gv.at/Gastronomie_Tourismus/Gastronomie_Tourismus/Sehenswuerdigkeiten ; https://stadtmauerstaedte.at/stadt/hainburg/ ; https://www.donau.com/ausflug-freizeit/mittelalterstadt-hainburg ; https://commons.wikimedia.org/wiki/File:Hainburg_an_der_Donau,_Wienerstraße_und_Wiener_Tor.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 282"
     },
     {
       "id": "at-haag",
