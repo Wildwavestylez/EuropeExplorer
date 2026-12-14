@@ -1,5 +1,5 @@
 {
-  "registry_version": 736,
+  "registry_version": 737,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -24237,7 +24237,54 @@
         "Kruppstadt Berndorf"
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, v údolí Triestingu. Místní název Perindorf je písemně doložen roku 1133. Město se v 19. století proměnilo díky kovozpracujícímu průmyslu; továrna na kovové zboží vznikla roku 1843 a pod vedením Arthura Kruppa se rozvinula v mezinárodně významný podnik. Průmyslový rozvoj formoval dělnické čtvrti, školy, kostely a divadlo. Stadttheater navrhli Hermann Helmer a Ferdinand Fellner; stavba probíhala 1897–1898 a slavnostní otevření se konalo 27. 9. 1899. Výraznou dominantou města je Margaretenkirche (1910–1917, Ludwig Baumann). Berndorfer Stilklassen tvoří dvanáct školních tříd zařízených v různých historických stylech; krupp stadt museum dokumentuje dějiny průmyslu a rodiny Kruppů. Guglzipf nabízí lesní stezky a vyhlídky nad údolím. Reprezentativní bod města 47.94278,16.10361; hero map view je zaměřen na divadlo a historické jádro. Zdroje: Stadtgemeinde Berndorf – Geschichte https://www.berndorf.gv.at/Rathaus/Wissenswertes/Geschichte ; Sehenswürdigkeiten https://www.berndorf.gv.at/Tourismus_Freizeit/Kultur_Tourismus/Sonstiges_Sehenswertes ; Berndorfer Stilklassen https://www.berndorf.gv.at/Berndorfer_Stilklassen_3 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/berndorf ; Wikimedia Commons – Stadttheater Berndorf, C.Stadler/Bwag, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Berndorf_-_Stadttheater_(b).JPG."
+    },
+    {
+      "id": "at-ebreichsdorf",
+      "name": "Ebreichsdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ebreichsdorf",
+      "source_file": "functions/[lang]/places/austria/ebreichsdorf.js",
+      "coordinates": {
+        "lat": 47.96243,
+        "lon": 16.399633
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ebreichsdorf",
+        "de": "Ebreichsdorf",
+        "en": "Ebreichsdorf",
+        "es": "Ebreichsdorf",
+        "fr": "Ebreichsdorf",
+        "it": "Ebreichsdorf",
+        "nl": "Ebreichsdorf"
+      },
+      "aliases": [
+        "Ebreichsdorf",
+        "Ebreichsdorf, Lower Austria",
+        "Ebreichsdorf, Niederösterreich",
+        "Ebreichsdorf, Austria",
+        "Ebreichsdorf im Wiener Becken",
+        "Stadtgemeinde Ebreichsdorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, ve Vídeňské pánvi; reprezentativní bod Rathausplatz 47.962430,16.399633, mapový zoom 16. Osídlení je doloženo roku 1120 jako Iberrichesdorf (Gedächtnis des Landes). Vodní zámek má doložené počátky v polovině 13. století; po středověkých konfliktech byl obnoven jako renesanční zámecký areál (oficiální historie Schloss Ebreichsdorf). Textilní manufaktury vznikaly v 18. století, roku 1837 zde byla zřízena bavlnářská přádelna. Radnice je adaptovanou tovární budovou z roku 1902, původně továrnou na prýmky a stuhy; zachovala si turbínovou technologii. Ebreichsdorf byl tržní obcí od roku 1912 a městem od roku 2001. Weigelsdorf je známý sklářským uměním a muzeem Gläserne Burg; Heimatmuseum v Unterwaltersdorfu připomíná textilní minulost. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/ebreichsdorf/ ; https://www.schloss-ebreichsdorf.at/geschichte/ ; https://www.ebreichsdorf.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://4ebreichsdorf.at/rathaus/ ; fotografie Herzi Pinki, Wikimedia Commons, Ebreichsdorf Castle 01.jpg, CC BY-SA 3.0 AT: https://commons.wikimedia.org/wiki/File:Ebreichsdorf_Castle_01.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 279"
     }
   ],
-  "version": 701
+  "version": 702
 }
