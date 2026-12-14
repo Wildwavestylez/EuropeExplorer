@@ -317,7 +317,7 @@ První společně potvrzené destinace v pořadí výroby:
 300. Pulkau — HOTOVO
 301. Eggenburg — HOTOVO
 302. Drosendorf-Zissersdorf — HOTOVO
-303. Geras
+303. Geras — HOTOVO
 304. Gars am Kamp
 305. Stockerau
 306. Gerasdorf bei Wien
