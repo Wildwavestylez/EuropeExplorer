@@ -65,7 +65,7 @@ test('Eggenburg renders seven localized SSR pages satisfying the shared page con
     assert.ok(html.includes('hreflang="x-default"'), locale + ': x-default alternate')
     for (const language of languages) assert.ok(html.includes('hreflang="' + language + '"'), locale + ': alternate ' + language)
     assert.ok(html.includes('1277'), locale + ': town rights')
-    assert.ok(html.includes('22 million') || html.includes('22 Millionen') || html.includes('22 millones') || html.includes('22 millions') || html.includes('22 milioni') || html.includes('22 miljoen'), locale + ': ancient sea story')
+    assert.ok(html.includes('22 million') || html.includes('22 miliony') || html.includes('22 Millionen') || html.includes('22 millones') || html.includes('22 millions') || html.includes('22 milioni') || html.includes('22 miljoen'), locale + ': ancient sea story')
     assert.ok(html.includes('CC BY-SA 3.0 AT'), locale + ': photo licence')
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/austria/eggenburg'), locale + ': sitemap entry')
     const match = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
