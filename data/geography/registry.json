@@ -1,5 +1,5 @@
 {
-  "registry_version": 763,
+  "registry_version": 764,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25285,6 +25285,54 @@
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-eggenburg",
+      "name": "Eggenburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eggenburg",
+      "source_file": "functions/[lang]/places/austria/eggenburg.js",
+      "coordinates": {
+        "lat": 48.64313,
+        "lon": 15.81631
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pulkau",
+        "de": "Pulkau",
+        "en": "Pulkau",
+        "es": "Pulkau",
+        "fr": "Pulkau",
+        "it": "Pulkau",
+        "nl": "Pulkau"
+      },
+      "aliases": [
+        "Eggenburg",
+        "Eggenburg, Niederösterreich",
+        "Eggenburg, Lower Austria",
+        "Eggenburg, Austria",
+        "Eggenburg, Waldviertel",
+        "Stadtgemeinde Eggenburg",
+        "Eggenburg Stadtmauerstadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v severozápadním Dolním Rakousku, na historické obchodní cestě. Písemné zmínky o sídle pocházejí přibližně z roku 1140; Rudolf Habsburský 13. srpna 1277 potvrdil městská práva, která podle města existovala již dříve. Téměř dva kilometry dlouhé městské opevnění bylo dokončeno kolem roku 1400; dochovaný systém zahrnuje hradby, parkány, bašty a brány. Hlavní náměstí Hauptplatz je charakteristické svou rozlohou, měšťanskými domy, pranýřem, kašnami a komplexem Grätzl z 15. století. Farní kostel sv. Štěpána má románské východní věže z 12. století, raně gotický chór ze 14. století a pozdně gotickou loď z let 1491–1515; vedle kostela stojí karner ze 13. století. Krahuletzovo muzeum uchovává sbírky geologie, paleontologie a archeologie; před přibližně 22 miliony let zdejší oblast pokrývalo moře. Reprezentativní mapový bod Hauptplatz 48.64313,15.81631; mapový výřez zoom 16. Hero fotografie: Haeferl, Eggenburg - Pfarrkirche hl Stephanus und Stadtmauer.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.eggenburg.gv.at/Geschichte ; https://www.eggenburg.gv.at/Stadtmauer ; https://www.eggenburg.gv.at/Hauptplatz ; https://www.eggenburg.gv.at/Pfarrkirche_St_Stephan ; https://www.krahuletzmuseum.at/ausstellungen/ ; https://www.krahuletzmuseum.at/en/2018/11/26/fossils-witnesses-of-life/ ; https://commons.wikimedia.org/wiki/File:Eggenburg_-_Pfarrkirche_hl_Stephanus_und_Stadtmauer.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 301",
       "discovery_scope": "global"
     }
   ],
