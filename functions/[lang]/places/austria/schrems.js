@@ -68,7 +68,7 @@ const LANGS = {
     "distance": "ca.",
     "back": "Zurück nach Niederösterreich",
     "tag": "ENTDECKERKARTE",
-    "story": "Schrems liegt im nördlichen Waldviertel, einer Landschaft aus Granit, Wäldern und Mooren. Der Ortsname erscheint 1179 als Schremelize in einer Urkunde und könnte auf eine slawische Bezeichnung des Braunau-Baches zurückgehen. Das Granitgestein gab der Stadt den Beinamen Granitstadt und prägte das Steinmetzhandwerk. 1582 erhielt der Markt von Kaiser Rudolf II. ein Wappen; das Schloss Schrems entstand 1635. Der Torfabbau veränderte später die Moore, heute werden Teile der Landschaft renaturiert. Der Naturpark Hochmoor macht das Gebiet mit Wanderwegen und der Aussichtsplattform Himmelsleiter erlebbar. Von oben reicht der Blick über Moorflächen und Wasserstellen. Das Besucherzentrum UnterWasserReich vermittelt die Tierwelt der Waldviertler Teiche. Das Kunstmuseum Waldviertel ergänzt das kulturelle Leben."
+    "story": "Schrems liegt im nördlichen Waldviertel, einer Landschaft aus Granit, Wäldern und Mooren. Der Ortsname erscheint 1179 als Schremelize in einer Urkunde und könnte auf eine slawische Bezeichnung des Braunau-Baches zurückgehen. Das Granitgestein gab der Stadt den Beinamen Granitstadt und prägte das Steinmetzhandwerk. 1582 erhielt der Markt von Kaiser Rudolf II. ein Wappen; das Schloss Schrems entstand 1635. Der Torfabbau veränderte später die Moore, heute werden Teile der Landschaft renaturiert. Der Naturpark Hochmoor macht das Gebiet mit Wanderwegen und der Aussichtsplattform Himmelsleiter erlebbar. Das Besucherzentrum UnterWasserReich vermittelt die Tierwelt der Waldviertler Teiche. Das Kunstmuseum Waldviertel ergänzt das kulturelle Leben."
   },
   "en": {
     "locale": "en_AT",
@@ -116,7 +116,7 @@ const LANGS = {
     "distance": "aprox.",
     "back": "Volver a Baja Austria",
     "tag": "MAPA DE DESCUBRIMIENTO",
-    "story": "Schrems se encuentra en el norte de Waldviertel, una región de granito, bosques y humedales. El nombre aparece en un documento de 1179 como Schremelize y quizá proceda de una denominación eslava del arroyo Braunau. El granito dio a la localidad el apodo de Granitstadt y sostuvo durante generaciones el trabajo de la piedra. En 1582, el emperador Rodolfo II concedió un escudo al mercado; el castillo de Schrems se construyó en 1635. La extracción de turba transformó después las zonas pantanosas y hoy se restauran partes de este paisaje. El parque natural Hochmoor permite recorrer los humedales por senderos y subir a la plataforma Himmelsleiter, con vistas sobre turberas y lagunas. El centro UnterWasserReich explica la vida de los estanques de Waldviertel. El Kunstmuseum Waldviertel aporta vida cultural."
+    "story": "Schrems se encuentra en el norte de Waldviertel, una región de granito, bosques y humedales. El nombre aparece en un documento de 1179 como Schremelize y quizá proceda de una denominación eslava del arroyo Braunau. El granito dio a la localidad el apodo de Granitstadt y sostuvo durante generaciones el trabajo de la piedra. En 1582, el emperador Rodolfo II concedió un escudo al mercado; el castillo de Schrems se construyó en 1635. La extracción de turba transformó después las zonas pantanosas y hoy se restauran partes de este paisaje. El parque natural Hochmoor permite recorrer los humedales por senderos y subir a la plataforma Himmelsleiter, con vistas sobre turberas y lagunas. El Kunstmuseum Waldviertel aporta vida cultural."
   },
   "fr": {
     "locale": "fr_AT",
@@ -164,7 +164,7 @@ const LANGS = {
     "distance": "circa",
     "back": "Torna in Bassa Austria",
     "tag": "MAPPA DELLE SCOPERTE",
-    "story": "Schrems si trova nel nord del Waldviertel, in un paesaggio di granito, boschi e zone umide. Il nome compare in un documento del 1179 nella forma Schremelize e potrebbe derivare da una denominazione slava del torrente Braunau. Il granito ha dato alla città il soprannome Granitstadt e ha sostenuto per generazioni la lavorazione della pietra. Nel 1582 l’imperatore Rodolfo II concesse uno stemma al mercato; il castello di Schrems fu costruito nel 1635. L’estrazione della torba ha poi modificato le paludi, oggi in parte oggetto di interventi di rinaturalizzazione. Il parco naturale Hochmoor presenta questo ambiente con sentieri e la piattaforma panoramica Himmelsleiter, affacciata su torbiere e stagni. Il centro UnterWasserReich racconta la vita degli stagni del Waldviertel. Il Kunstmuseum Waldviertel arricchisce la vita culturale."
+    "story": "Schrems si trova nel nord del Waldviertel, in un paesaggio di granito, boschi e zone umide. Il nome compare in un documento del 1179 nella forma Schremelize e potrebbe derivare da una denominazione slava del torrente Braunau. Il granito ha dato alla città il soprannome Granitstadt e ha sostenuto per generazioni la lavorazione della pietra. Nel 1582 il mercato ottenne uno stemma; il castello fu costruito nel 1635. L’estrazione della torba ha poi modificato le paludi, oggi in parte oggetto di interventi di rinaturalizzazione. Il parco naturale Hochmoor presenta questo ambiente con sentieri e la piattaforma panoramica Himmelsleiter, affacciata su torbiere e stagni. Il centro UnterWasserReich racconta la vita degli stagni del Waldviertel. Il Kunstmuseum Waldviertel arricchisce la vita culturale."
   },
   "nl": {
     "locale": "nl_AT",
