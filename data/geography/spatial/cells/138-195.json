@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-lilienfeld",
+      "name": "Lilienfeld",
+      "route": "/places/austria/lilienfeld",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.01267,
+        "lon": 15.59851
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lilienfeld",
+        "de": "Lilienfeld",
+        "en": "Lilienfeld",
+        "es": "Lilienfeld",
+        "fr": "Lilienfeld",
+        "it": "Lilienfeld",
+        "nl": "Lilienfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hrad-bitov",
       "name": "Hrad Bítov",
       "route": "/places/czechia/hrad-bitov",
