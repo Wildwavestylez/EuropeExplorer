@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-musikverein.json" with {type:"json"};
 import {onRequestGet} from "../../functions/[lang]/places/austria/musikverein.js";
@@ -8,6 +9,7 @@ import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 
 const locales=["cs","de","en","es","fr","it","nl"];
 const route="/places/austria/musikverein";
+const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
 const destination=registry.destinations.find(d=>d.id==="at-musikverein");
 const names={
  cs:"Musikverein",de:"Wiener Musikverein",en:"Vienna Musikverein",
@@ -18,12 +20,15 @@ const names={
 test("Musikverein has seven localized SSR pages and Vienna landmark membership",async()=>{
  assert.ok(destination);
  assert.equal(destination.type,"landmark");
+ assert.equal(destination.publication_status,"published");
+ assert.equal(destination.deployment_verified,true);
  assert.equal(destination.parent_id,"at-vienna");
  assert.equal(destination.discovery_scope,"local_cluster");
  assert.equal(destination.local_discovery_mode,"nearest_eight");
  assert.equal(destination.local_discovery_group,"landmarks");
  assert.deepEqual(destination.coordinates,{lat:48.20049,lon:16.37274});
  assert.deepEqual(destination.supported_languages,locales);
+ for(const lang of locales) assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+route),lang+" sitemap entry");
  assert.equal(shard.destination_id,"at-musikverein");
  for(const lang of locales){
   assert.ok(Array.isArray(shard.locales[lang]),lang+" local nearest-eight list");
