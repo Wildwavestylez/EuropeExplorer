@@ -1,5 +1,5 @@
 {
-  "registry_version": 764,
+  "registry_version": 765,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25333,6 +25333,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Horn v severozápadním Dolním Rakousku, na historické obchodní cestě. Písemné zmínky o sídle pocházejí přibližně z roku 1140; Rudolf Habsburský 13. srpna 1277 potvrdil městská práva, která podle města existovala již dříve. Téměř dva kilometry dlouhé městské opevnění bylo dokončeno kolem roku 1400; dochovaný systém zahrnuje hradby, parkány, bašty a brány. Hlavní náměstí Hauptplatz je charakteristické svou rozlohou, měšťanskými domy, pranýřem, kašnami a komplexem Grätzl z 15. století. Farní kostel sv. Štěpána má románské východní věže z 12. století, raně gotický chór ze 14. století a pozdně gotickou loď z let 1491–1515; vedle kostela stojí karner ze 13. století. Krahuletzovo muzeum uchovává sbírky geologie, paleontologie a archeologie; před přibližně 22 miliony let zdejší oblast pokrývalo moře. Reprezentativní mapový bod Hauptplatz 48.64313,15.81631; mapový výřez zoom 16. Hero fotografie: Haeferl, Eggenburg - Pfarrkirche hl Stephanus und Stadtmauer.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.eggenburg.gv.at/Geschichte ; https://www.eggenburg.gv.at/Stadtmauer ; https://www.eggenburg.gv.at/Hauptplatz ; https://www.eggenburg.gv.at/Pfarrkirche_St_Stephan ; https://www.krahuletzmuseum.at/ausstellungen/ ; https://www.krahuletzmuseum.at/en/2018/11/26/fossils-witnesses-of-life/ ; https://commons.wikimedia.org/wiki/File:Eggenburg_-_Pfarrkirche_hl_Stephanus_und_Stadtmauer.jpg.",
       "created_from": "SEO_SEQUENCE.md item 301",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-drosendorf-zissersdorf",
+      "name": "Drosendorf-Zissersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/drosendorf-zissersdorf",
+      "source_file": "functions/[lang]/places/austria/drosendorf-zissersdorf.js",
+      "coordinates": {
+        "lat": 48.868,
+        "lon": 15.6213
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Drosendorf-Zissersdorf",
+        "de": "Drosendorf-Zissersdorf",
+        "en": "Drosendorf-Zissersdorf",
+        "es": "Drosendorf-Zissersdorf",
+        "fr": "Drosendorf-Zissersdorf",
+        "it": "Drosendorf-Zissersdorf",
+        "nl": "Drosendorf-Zissersdorf"
+      },
+      "aliases": [
+        "Drosendorf-Zissersdorf",
+        "Drosendorf",
+        "Drosendorf Stadt",
+        "Drosendorf an der Thaya",
+        "Stadtgemeinde Drosendorf-Zissersdorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku. Historické Drosendorf leží na skalním ostrohu nad meandrem Dyje (Thaya). Opevněné tržní sídlo zde podle města vzniklo mezi lety 1170 a 1200 z podnětu hrabat z Pernegg; kamenný městský okruh byl vybudován ve 13. století a dodnes uzavírá staré město v délce přibližně 1 750 m. Oficiální městský web jej označuje za jediné plně uzavřené městské opevnění v Rakousku. Roku 1278 město šestnáct dní odolávalo vojsku Přemysla Otakara II. v konfliktu s Rudolfem Habsburským. Promenády Sommerpromenade a Winterpromenade vedou podél hradeb a nabízejí výhledy do údolí Dyje. Reprezentativní bod historického centra: 48.868000, 15.621300; mapový výřez zoom 16. Hero fotografie: Duke of W4, Stadtmauer Drosendorf Südseite 2013 II.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.drosendorf.gv.at/Leben_in_Drosendorf-Zissersdorf/Stadtmauer ; https://www.drosendorf.at/Stadtmauer ; https://www.drosendorf.at/Tourismus_Freizeit/Drosendorf/Stadtmauerstadt_Drosendorf ; https://www.drosendorf.at/Rathaus_1 ; https://commons.wikimedia.org/wiki/File:Stadtmauer_Drosendorf_S%C3%BCdseite_2013_II.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 302",
       "discovery_scope": "global"
     }
   ],
