@@ -40,6 +40,7 @@ test('Gelnica is a global city destination in the Košice Region', () => {
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
+  assert.ok(destination.aliases.includes('Gölnicbánya'))
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.ok(region.destination_ids.includes(destination.id))
 })
