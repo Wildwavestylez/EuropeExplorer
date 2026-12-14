@@ -19,7 +19,7 @@ test('Zemplínska Šírava renders seven localized SSR pages to the shared contr
   const html=await response.text()
   assert.deepEqual(inspectDestinationHtml(html,{...contract,locale}),[],locale+' shared destination page contract')
   assert.ok(html.includes('id="destination-discovery"'),locale+' global nearest-eight discovery')
-  assert.ok(html.includes('class="destination-discovery-card"'),locale+' generated discovery cards')
+  assert.equal((html.match(/class="destination-discovery-card"/g)||[]).length,8,locale+' exactly eight generated global nearest destinations')
   assert.ok(html.includes('jaronizner')&&html.includes('CC BY 3.0'),locale+' verified image credit and licence')
   assert.ok(html.includes('country=SK')&&html.includes('lat=48.787222')&&html.includes('lon=22.011389')&&html.includes('zoom=12'),locale+' map deep link')
   assert.ok(page.stories[locale].length>=700&&page.stories[locale].length<=800,locale+' editorial story length: '+page.stories[locale].length)
