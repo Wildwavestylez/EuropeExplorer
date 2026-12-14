@@ -326,7 +326,7 @@ První společně potvrzené destinace v pořadí výroby:
 309. Weißenkirchen in der Wachau — HOTOVO
 310. Mautern an der Donau — HOTOVO
 311. Spitz an der Donau — HOTOVO
-312. Wachau – kulturní krajina UNESCO
+312. Wachau – kulturní krajina UNESCO — HOTOVO
 313. Stift Göttweig
 314. Schloss Grafenegg
 315. Hainfeld
