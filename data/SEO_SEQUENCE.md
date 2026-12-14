@@ -256,7 +256,7 @@ První společně potvrzené destinace v pořadí výroby:
 239. Slovenský Tokaj — HOTOVO
 240. Herliansky gejzír — HOTOVO
 241. Morské oko — HOTOVO
-242. Vídeňská státní opera
+242. Vídeňská státní opera — HOTOVO
 243. Uměleckohistorické muzeum (Kunsthistorisches Museum)
 244. Albertina
 245. Vídeňský Prater a obří ruské kolo
