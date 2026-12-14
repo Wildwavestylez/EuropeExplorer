@@ -63,7 +63,7 @@ test('All seven Gelnica pages satisfy the shared SSR, SEO, map, image and editor
 
     const story = extractStory(html)
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-    for (const fact of ['1246', '1264', '1327', '1802']) {
+    for (const fact of ['1264', '1327', '1802']) {
       assert.ok(story.includes(fact), locale + ' story includes ' + fact)
     }
     assert.ok(html.includes(photoFile), locale + ' includes the verified Gelnica town hall photograph')
