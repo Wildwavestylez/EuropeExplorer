@@ -24,7 +24,6 @@ function escapeHtml(value = '') {
 }
 
 const LANGS = {
-  const LANGS = {
   "cs": {
     "locale": "cs_AT",
     "region": "Dolní Rakousko",
@@ -256,7 +255,9 @@ const LANGS = {
     },
     "story": "Marchegg werd rond 1260 gesticht als koningsstad door Přemysl Ottokar II, om de noordoostelijke grens van zijn Oostenrijkse gebieden te beschermen. De middeleeuwse stad kreeg een verdedigingsmuur van ongeveer drie kilometer met drie poorten; delen van de muren en torens zijn nog te zien. Het kasteel begon rond 1268 als waterburcht en werd later een barokke residentie van de Hongaarse familie Pálffy. De restauratie voor de Neder-Oostenrijkse Landesausstellung van 2022 bracht historische vertrekken opnieuw tot leven. Achter het kasteelpark liggen de ooibossen van de Untere Marchauen. Oude eiken bieden nestplaatsen aan de grootste kolonie van Midden-Europa van witte ooievaars die in bomen broeden. Marchegg verbindt zo een middeleeuws grensverhaal met een moerasgebied aan de Slowaakse grens."
   }
-}lang) {
+}
+
+function mapUrl(lang) {
   const params = new URLSearchParams({ view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang })
   return '/?' + params.toString()
 }
