@@ -291,7 +291,7 @@ První společně potvrzené destinace v pořadí výroby:
 274. Haag — HOTOVO
 275. St. Valentin — HOTOVO
 276. Bazilika Sonntagberg — HOTOVO
-277. Bad Vöslau
+277. Bad Vöslau — HOTOVO
 278. Berndorf
 279. Ebreichsdorf
 280. Traiskirchen
