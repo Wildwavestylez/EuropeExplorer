@@ -597,6 +597,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-zistersdorf",
+      "name": "Zistersdorf",
+      "route": "/places/austria/zistersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.545458,
+        "lon": 16.763361
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zistersdorf",
+        "de": "Zistersdorf",
+        "en": "Zistersdorf",
+        "es": "Zistersdorf",
+        "fr": "Zistersdorf",
+        "it": "Zistersdorf",
+        "nl": "Zistersdorf"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
       "id": "cz-breclav",
       "name": "Břeclav",
       "route": "/places/czechia/breclav",
