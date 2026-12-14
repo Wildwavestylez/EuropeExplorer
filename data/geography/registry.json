@@ -1,5 +1,5 @@
 {
-  "registry_version": 773,
+  "registry_version": 774,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25716,6 +25716,53 @@
       ],
       "editorial_notes": "Tradiční vinařská obec v srdci Wachau na Dunaji. Místo je doloženo roku 1258 jako Liechtenchyrchen v souvislosti s Alberem z Kuenringu. Dominantou je opevněný kostel Nanebevzetí Panny Marie; stavba má středověké jádro, hlavní věž byla dokončena roku 1502 a měla obrannou funkci. Pod kostelem stojí Teisenhoferhof, gotický objekt doložený roku 1335, rozšířený Heinrichem Teisenhoferem v letech 1439–1465 a později přestavěný v renesančním stylu. Obec zahrnuje Joching, Wösendorf a St. Michael; vinařství a ryzlink patří k místní identitě. Wachau je součástí světového dědictví UNESCO od roku 2000. Reprezentativní bod: kostel 48.398070,15.470230, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Weißenkirchen in der Wachau - Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 3.0 at. Zdroje: https://www.weissenkirchen-wachau.at/ueber-weissenkirchen/herz-der-wachau/wissenswertes ; https://www.weissenkirchen-wachau.at/teisenhoferhof/infos-anreise/geschichtliches ; https://www.weissenkirchen-wachau.at/en/heart-of-the-wachau/heart-of-the-wachau/villages ; https://whc.unesco.org/en/list/970 ; https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenkirchen_in_der_Wachau_-_Pfarrkirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 309"
+    },
+    {
+      "id": "at-mautern-an-der-donau",
+      "name": "Mautern an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mautern-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/mautern-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.394356,
+        "lon": 15.574785
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mautern an der Donau",
+        "de": "Mautern an der Donau",
+        "en": "Mautern an der Donau",
+        "es": "Mautern an der Donau",
+        "fr": "Mautern an der Donau",
+        "it": "Mautern an der Donau",
+        "nl": "Mautern an der Donau"
+      },
+      "aliases": [
+        "Mautern an der Donau",
+        "Mautern",
+        "Favianis",
+        "Mautern, Wachau",
+        "Mautern, Lower Austria",
+        "Mautern, Niederösterreich"
+      ],
+      "editorial_notes": "Město na pravém břehu Dunaje naproti Steinu a Kremži. V 1. století n. l. zde vznikl římský vojenský tábor Favianis; v pozdní antice byly jeho obranné zdi doplněny podkovovitou a vějířovou věží, části západního opevnění se dochovaly v dnešní městské zástavbě. Favianis je od roku 2021 součástí UNESCO světového dědictví Dunajský limes. Město je spojeno se sv. Severinem z Norika, který zde založil klášter a zemřel roku 482. Farní kostel sv. Štěpána má gotický původ, barokně upraven byl Carlem Antoniem Carlone v letech 1695–1696; čtrnáct obrazů křížové cesty vytvořil Martin Johann Schmidt (Kremser Schmidt). Most Stein–Mautern je ocelová příhradová konstrukce dokončená roku 1895. Reprezentativní bod: západní zeď římského kastela / Hufeisenturm, 48.394356,15.574785; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Mautern an der Donau - Kastell Favianis, Westmauer.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://mautern-donau.gv.at/Kultur/Geschichtlicher_Ueberblick ; https://mautern-donau.gv.at/Roemische_Befestigungsanlagen_des_Kastells_Favianis_Mautern ; https://www.mautern-donau.gv.at/Pfarrkirche_St_Stephan ; https://mautern-donau.gv.at/Tourismus/Weltkulturerbe ; https://commons.wikimedia.org/wiki/File:Mautern_an_der_Donau_-_Kastell_Favianis,_Westmauer.JPG",
+      "created_from": "SEO_SEQUENCE.md item 310"
     }
   ],
   "version": 709

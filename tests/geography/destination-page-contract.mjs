@@ -457,6 +457,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/gerasdorf-bei-wien.js', slug: '/places/austria/gerasdorf-bei-wien', name: 'Gerasdorf bei Wien', lat: '48.294840', lon: '16.471380', mapLat: '48.294840', mapLon: '16.471380', entityType: 'City' },
   { file: 'austria/leobendorf.js', slug: '/places/austria/leobendorf', name: 'Leobendorf', lat: '48.377420', lon: '16.319840', mapLat: '48.379165', mapLon: '16.309054', entityType: 'City' },
   { file: 'austria/durnstein.js', slug: '/places/austria/durnstein', name: 'Dürnstein', lat: '48.395320', lon: '15.519230', mapLat: '48.395320', mapLon: '15.519230', entityType: 'City' },
+  { file: 'austria/mautern-an-der-donau.js', slug: '/places/austria/mautern-an-der-donau', name: 'Mautern an der Donau', lat: '48.394356', lon: '15.574785', mapLat: '48.394356', mapLon: '15.574785', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
