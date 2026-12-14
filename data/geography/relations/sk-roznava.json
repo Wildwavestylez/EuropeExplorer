@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-roznava",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránská planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spišský hrad a Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationalpark Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Zipser Burg und Zipser Kapitel",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránska Planina National Park",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spiš Castle and Spiš Chapter",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parque nacional Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castillo de Spiš y Capítulo de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parc national de Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Château de Spiš et Chapitre de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parco nazionale di Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castello di Spiš e Capitolo di Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationaal park Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Burcht van Spiš en Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      }
+    ]
+  }
+}

@@ -387,6 +387,7 @@ const loaders = {
   "sk-revuca": () => import("../../data/geography/relations/sk-revuca.json", { assert: { type: "json" } }),
   "sk-rimavska-sobota": () => import("../../data/geography/relations/sk-rimavska-sobota.json", { assert: { type: "json" } }),
   "sk-rohace-rohacske-plesa": () => import("../../data/geography/relations/sk-rohace-rohacske-plesa.json", { assert: { type: "json" } }),
+  "sk-roznava": () => import("../../data/geography/relations/sk-roznava.json", { assert: { type: "json" } }),
   "sk-ruzomberok": () => import("../../data/geography/relations/sk-ruzomberok.json", { assert: { type: "json" } }),
   "sk-sabinov": () => import("../../data/geography/relations/sk-sabinov.json", { assert: { type: "json" } }),
   "sk-sahy": () => import("../../data/geography/relations/sk-sahy.json", { assert: { type: "json" } }),
