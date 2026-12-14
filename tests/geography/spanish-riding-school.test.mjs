@@ -30,7 +30,7 @@ test("Spanish Riding School has seven localized SSR pages and a verified hero im
   const html=await response.text();
   const failures=inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:destination.localized_names[lang],lat:"48.207129",lon:"16.366898",entityType:"TouristAttraction"});
   assert.deepEqual(failures,[],lang+" page contract: "+failures.join(", "));
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story,lang+" editorial story exists");
   assert.ok(story.length>=700&&story.length<=800,lang+" story length "+story.length);
   assert.ok(html.includes("Jebulon"),lang+" photo author");
