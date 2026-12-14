@@ -283,7 +283,7 @@ První společně potvrzené destinace v pořadí výroby:
 266. Neunkirchen — HOTOVO
 267. St. Pölten — HOTOVO
 268. Scheibbs — HOTOVO
-269. Tulln an der Donau
+269. Tulln an der Donau — HOTOVO
 270. Waidhofen an der Thaya
 271. Wiener Neustadt
 272. Zwettl
