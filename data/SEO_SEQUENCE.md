@@ -289,7 +289,7 @@ První společně potvrzené destinace v pořadí výroby:
 272. Zwettl — HOTOVO
 273. Waidhofen an der Ybbs — HOTOVO
 274. Haag — HOTOVO
-275. St. Valentin
+275. St. Valentin — HOTOVO
 276. Bazilika Sonntagberg
 277. Bad Vöslau
 278. Berndorf
