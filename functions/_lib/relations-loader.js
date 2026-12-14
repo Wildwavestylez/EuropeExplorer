@@ -434,6 +434,7 @@ const loaders = {
   "sk-velky-krtis": () => import("../../data/geography/relations/sk-velky-krtis.json", { assert: { type: "json" } }),
   "sk-velky-meder": () => import("../../data/geography/relations/sk-velky-meder.json", { assert: { type: "json" } }),
   "sk-viglassky-zamok": () => import("../../data/geography/relations/sk-viglassky-zamok.json", { assert: { type: "json" } }),
+  "sk-vihorlatsky-prales": () => import("../../data/geography/relations/sk-vihorlatsky-prales.json", { assert: { type: "json" } }),
   "sk-vodne-dielo-gabcikovo": () => import("../../data/geography/relations/sk-vodne-dielo-gabcikovo.json", { assert: { type: "json" } }),
   "sk-vranov-nad-toplou": () => import("../../data/geography/relations/sk-vranov-nad-toplou.json", { assert: { type: "json" } }),
   "sk-vrutky": () => import("../../data/geography/relations/sk-vrutky.json", { assert: { type: "json" } }),
