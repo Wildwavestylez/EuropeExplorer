@@ -16,7 +16,7 @@ test("Schloss Grafenegg has seven localized SSR pages and local landmark members
   const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:names[lang],lat:"48.4286325",lon:"15.7463439",entityType:"TouristAttraction"}),[],lang+" page contract");
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.match(new RegExp('<section class="story"[^>]*><article><h2[^>]*>.*?</h2><p>(.*?)</p>'))?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
   assert.ok(html.includes("Uoaei1"),lang+" photo author");
   assert.ok(html.includes('width="5905" height="3937"'),lang+" full uncropped hero dimensions");
