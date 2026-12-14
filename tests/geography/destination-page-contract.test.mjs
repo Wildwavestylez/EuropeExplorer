@@ -489,9 +489,10 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
       assert.ok(html.includes('Maria_Taferl_-_Ortsansicht.JPG'), 'Maria Taferl hero photo is present for ' + locale)
       assert.ok(html.includes('C.Stadler/Bwag'), 'photo author attribution is present for ' + locale)
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
-      const match = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
-      assert.ok(match, 'Maria Taferl editorial story is present for ' + locale)
-      const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      const storyStart = html.indexOf('<p class="story-text">')
+      const storyEnd = html.indexOf('</p>', storyStart)
+      assert.ok(storyStart >= 0 && storyEnd > storyStart, 'Maria Taferl editorial story is present for ' + locale)
+      const story = html.slice(storyStart + '<p class="story-text">'.length, storyEnd).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
       assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
     }
   })
