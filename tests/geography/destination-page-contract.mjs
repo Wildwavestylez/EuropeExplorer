@@ -443,6 +443,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/deutsch-wagram.js', slug: '/places/austria/deutsch-wagram', name: 'Deutsch-Wagram', lat: '48.296640', lon: '16.557070', mapLat: '48.296640', mapLon: '16.557070', entityType: 'City' },
   { file: 'austria/gross-enzersdorf.js', slug: '/places/austria/gross-enzersdorf', name: 'Groß-Enzersdorf', lat: '48.202500', lon: '16.550556', mapLat: '48.202500', mapLon: '16.550556', entityType: 'City' },
   { file: 'austria/marchegg.js', slug: '/places/austria/marchegg', name: 'Marchegg', lat: '48.281730', lon: '16.906690', mapLat: '48.281730', mapLon: '16.906690', entityType: 'City' },
+  { file: 'austria/strasshof-an-der-nordbahn.js', slug: '/places/austria/strasshof-an-der-nordbahn', name: 'Strasshof an der Nordbahn', lat: '48.325990', lon: '16.671540', mapLat: '48.325990', mapLon: '16.671540', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
