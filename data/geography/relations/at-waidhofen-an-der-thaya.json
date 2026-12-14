@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-waidhofen-an-der-thaya",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Hrad Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Hrad Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Burg Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Schloss Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-telc",
+        "name": "Teltsch",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Bítov Castle",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Vranov nad Dyjí Castle",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Castillo de Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Castillo de Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Château de Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Château de Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Castello di Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Castello di Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Kasteel Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Kasteel Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ]
+  }
+}

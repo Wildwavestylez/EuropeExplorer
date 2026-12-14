@@ -21,6 +21,7 @@ const loaders = {
   "at-st-poelten": () => import("../../data/geography/relations/at-st-poelten.json", { assert: { type: "json" } }),
   "at-tulln-an-der-donau": () => import("../../data/geography/relations/at-tulln-an-der-donau.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
+  "at-waidhofen-an-der-thaya": () => import("../../data/geography/relations/at-waidhofen-an-der-thaya.json", { assert: { type: "json" } }),
   "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),
   "cz-as": () => import("../../data/geography/relations/cz-as.json", { assert: { type: "json" } }),
   "cz-batuv-kanal": () => import("../../data/geography/relations/cz-batuv-kanal.json", { assert: { type: "json" } }),
