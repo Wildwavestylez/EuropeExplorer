@@ -8,6 +8,7 @@ const loaders = {
   "at-berndorf": () => import("../../data/geography/relations/at-berndorf.json", { assert: { type: "json" } }),
   "at-bruck-an-der-leitha": () => import("../../data/geography/relations/at-bruck-an-der-leitha.json", { assert: { type: "json" } }),
   "at-carnuntum": () => import("../../data/geography/relations/at-carnuntum.json", { assert: { type: "json" } }),
+  "at-deutsch-wagram": () => import("../../data/geography/relations/at-deutsch-wagram.json", { assert: { type: "json" } }),
   "at-ebreichsdorf": () => import("../../data/geography/relations/at-ebreichsdorf.json", { assert: { type: "json" } }),
   "at-fischamend": () => import("../../data/geography/relations/at-fischamend.json", { assert: { type: "json" } }),
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),

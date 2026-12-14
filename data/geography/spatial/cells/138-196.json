@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-deutsch-wagram",
+      "name": "Deutsch-Wagram",
+      "route": "/places/austria/deutsch-wagram",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.29664,
+        "lon": 16.55707
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Deutsch-Wagram",
+        "de": "Deutsch-Wagram",
+        "en": "Deutsch-Wagram",
+        "es": "Deutsch-Wagram",
+        "fr": "Deutsch-Wagram",
+        "it": "Deutsch-Wagram",
+        "nl": "Deutsch-Wagram"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-fischamend",
       "name": "Fischamend",
       "route": "/places/austria/fischamend",
