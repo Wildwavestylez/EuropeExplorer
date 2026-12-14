@@ -1,5 +1,5 @@
 {
-  "registry_version": 619,
+  "registry_version": 620,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21367,6 +21367,52 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "svidnik-landmarks"
+    },
+    {
+      "id": "sk-gelnica",
+      "name": "Gelnica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/gelnica",
+      "source_file": "functions/[lang]/places/slovakia/gelnica.js",
+      "coordinates": {
+        "lat": 48.851667,
+        "lon": 20.933889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gelnica",
+        "de": "Gelnica",
+        "en": "Gelnica",
+        "es": "Gelnica",
+        "fr": "Gelnica",
+        "it": "Gelnica",
+        "nl": "Gelnica"
+      },
+      "aliases": [
+        "Gelnica",
+        "Gelnica, Slovakia",
+        "Gelnica, Slovensko",
+        "Göllnitz",
+        "Gylnychbanya"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v Hnilecké dolině na Spiši, v Košickém kraji. První písemná zmínka 1246; městská práva udělil Béla IV. roku 1264. Středověké hornictví těžilo měď, zlato, stříbro, rtuť, olovo a železnou rudu; vlastní gelnické horní právo bylo roku 1327 nahrazeno právem štiavnickým. Reprezentativní místa: Banícke námestie s bývalou radnicí z roku 1802 (dnes Banícke múzeum, otevřené roku 1963), gotický kostel Nanebevzetí Panny Marie, zříceniny Gelnického hradu na Zámčisku, evangelický kostel a kamenný most přes Hnilec z let 1837–1845. V 19. století proslula výroba hřebíků a řetězů. Reprezentativní souřadnice města podle Slovakia.travel: 48.851667, 20.933889. Hlavní fotografie: bývalá radnice / Banícke múzeum; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.gelnica.sk/-historia-a-pamiatky.html ; https://www.gelnica.sk/prechadzky-pamiatkami-mesta.html ; https://slovakia.travel/en/gelnica ; https://commons.wikimedia.org/wiki/File:Gelnica_Rathaus_Main_building-1.jpg"
     }
   ],
   "version": 552
