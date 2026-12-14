@@ -26,7 +26,7 @@ test("Lower Austria is a registered administrative regional guide", () => {
   assert.equal(region.source_file, "functions/[lang]/places/austria/lower-austria.js");
   assert.deepEqual(region.country_codes, ["AT"]);
   assert.deepEqual(region.supported_languages, languages);
-  assert.deepEqual(region.destination_ids, ["at-amstetten"]);
+  assert.deepEqual(region.destination_ids, ["at-amstetten", "at-baden", "at-bruck-an-der-leitha", "at-ganserndorf", "at-gmuend", "at-hollabrunn", "at-horn", "at-korneuburg", "at-krems-an-der-donau", "at-lilienfeld", "at-melk", "at-neunkirchen"]);
   assert.deepEqual(region.map_scope.country_codes, ["AT"]);
 });
 
@@ -41,6 +41,7 @@ test("Lower Austria renders a complete localized regional guide in all seven lan
     for (const locale of languages) assert.ok(html.includes('hreflang="' + locale + '"'), language + ": alternate " + locale);
     assert.ok(html.includes('href="/' + language + '/places/austria"'), language + ": country breadcrumb");
     assert.ok(html.includes('href="/' + language + '/places/austria/amstetten"'), language + ": Amstetten destination link");
+    assert.ok(html.includes('href="/' + language + '/places/austria/neunkirchen"'), language + ": Neunkirchen destination link");
     assert.ok(html.includes('view=map&amp;country=AT&amp;lat=48.2&amp;lon=15.9&amp;zoom=7&amp;lang=' + language), language + ": map deep link");
     assert.ok(html.includes('type="application/ld+json"'), language + ": structured data");
     assert.ok(html.includes('"@type":"AdministrativeArea"'), language + ": administrative area schema");

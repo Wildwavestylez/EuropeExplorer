@@ -7,7 +7,7 @@ const SLUG = '/places/austria/neunkirchen'
 const DESTINATION_ID = 'at-neunkirchen'
 const CENTER = { lat: '47.721510', lon: '16.080310', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-// Neunkirchen city landing page: seven localized SSR variants and map deep link.
+// Neunkirchen destination: localized SSR, verified church photography and the seven-locale map contract.
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/7/74/Parish_Church_Neunkirchen_Lower_Austria_from_SE_on_2014-03-08.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Parish_Church_Neunkirchen_Lower_Austria_from_SE_on_2014-03-08.jpg',
