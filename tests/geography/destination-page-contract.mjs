@@ -407,6 +407,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/spanish-riding-school.js', slug: '/places/austria/spanish-riding-school', name: 'Španělská dvorní jezdecká škola', lat: '48.207129', lon: '16.366898', mapLat: '48.207129', mapLon: '16.366898', entityType: 'TouristAttraction' },
   { file: 'austria/museumsquartier.js', slug: '/places/austria/museumsquartier', name: 'MuseumsQuartier', lat: '48.20358', lon: '16.35808', mapLat: '48.20358', mapLon: '16.35808', entityType: 'TouristAttraction' },
   { file: 'austria/hundertwasserhaus.js', slug: '/places/austria/hundertwasserhaus', name: 'Hundertwasserhaus', lat: '48.20742', lon: '16.39407', mapLat: '48.20742', mapLon: '16.39407', entityType: 'TouristAttraction' },
+  { file: 'austria/rathaus.js', slug: '/places/austria/rathaus', name: 'Vienna City Hall', lat: '48.210833', lon: '16.356944', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {

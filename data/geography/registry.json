@@ -1,5 +1,5 @@
 {
-  "registry_version": 687,
+  "registry_version": 688,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22984,8 +22984,8 @@
       "type": "landmark",
       "significance_tier": "tier_1",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/austria/rathaus",
       "source_file": "functions/[lang]/places/austria/rathaus.js",
@@ -23023,12 +23023,12 @@
         "Rathausplatz 1",
         "Rathausmann"
       ],
-      "editorial_notes": "Samostatná vídeňská památková landing page v lokálním landmark clusteru pod at-vienna; není novou městskou stránkou ani součástí globální evropské discovery sítě. Vídeňská radnice byla postavena v letech 1872–1883 podle návrhu architekta Friedricha von Schmidta v novogotickém stylu. Hlavní věž měří 97,9 m; s Rathausmannem 103,3 m. Rathausmann je železná postava praporečníka, která se stala symbolem Vídně. Budova je sídlem městské správy a místem politického života, ale hostí také plesy a slavnostní akce. Před ní leží Rathausplatz a Rathauspark, využívané pro trhy, festivaly a sezónní akce. Veřejné prohlídky jsou bezplatné, obvykle v němčině; termíny a rezervace je třeba ověřit na oficiálním webu. Reprezentativní bod 48.210833,16.356944, Rathausplatz 1, 1010 Wien; mapový zoom 17. Hero fotografie: Slyronit, Wikimedia Commons, CC BY-SA 4.0, soubor Wiener Rathaus, Vienna.jpg. Zdroje: https://www.wien.gv.at/en/administration/city-hall ; https://www.wien.gv.at/rathaus/zahlen-fakten ; https://www.wien.gv.at/rathaus/fuehrung-infos-anmeldung ; https://www.wien.gv.at/rathaus/online-fuehrung-rathausturm-rathausmann ; https://www.wien.info/en/see-do/sights-from-a-to-z/city-hall-343230 ; https://commons.wikimedia.org/wiki/File:Wiener_Rathaus,_Vienna.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Sedm jazykových SSR verzí má samostatný editorialní příběh v rozsahu 700–800 znaků.",
+      "editorial_notes": "Samostatná vídeňská památková landing page v lokálním landmark clusteru pod at-vienna; není novou městskou stránkou ani součástí globální evropské discovery sítě. Vídeňská radnice byla postavena v letech 1872–1883 podle návrhu architekta Friedricha von Schmidta v novogotickém stylu. Hlavní věž měří 97,9 m; s Rathausmannem 103,3 m. Rathausmann je železná postava praporečníka, která se stala symbolem Vídně. Budova je sídlem městské správy a místem politického života, ale hostí také plesy a slavnostní akce. Před ní leží Rathausplatz a Rathauspark, využívané pro trhy, festivaly a sezónní akce. Veřejné prohlídky jsou bezplatné, obvykle v němčině; termíny a rezervace je třeba ověřit na oficiálním webu. Reprezentativní bod 48.210833,16.356944, Rathausplatz 1, 1010 Wien; mapový zoom 17. Hero fotografie: Slyronit, Wikimedia Commons, CC BY-SA 4.0, soubor Wiener Rathaus, Vienna.jpg. Zdroje: https://www.wien.gv.at/en/administration/city-hall ; https://www.wien.gv.at/rathaus/zahlen-fakten ; https://www.wien.gv.at/rathaus/fuehrung-infos-anmeldung ; https://www.wien.gv.at/rathaus/online-fuehrung-rathausturm-rathausmann ; https://www.wien.info/en/see-do/sights-from-a-to-z/city-hall-343230 ; https://commons.wikimedia.org/wiki/File:Wiener_Rathaus,_Vienna.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Sedm jazykových SSR verzí má samostatný editorialní příběh v rozsahu 700–800 znaků. Zdrojová stránka, lokální nearest-eight shard a produkční deployment byly ověřeny.",
       "created_from": "SEO_SEQUENCE.md item 251",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
     }
   ],
-  "version": 688
+  "version": 689
 }

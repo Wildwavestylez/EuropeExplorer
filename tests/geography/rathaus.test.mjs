@@ -2,6 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with {type:"json"};
+import {readFileSync} from "node:fs";
 import shard from "../../data/geography/local-relations/at-vienna-rathaus.json" with {type:"json"};
 import {onRequestGet} from "../../functions/[lang]/places/austria/rathaus.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
@@ -9,6 +10,7 @@ import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 
 const locales=["cs","de","en","es","fr","it","nl"];
 const route="/places/austria/rathaus";
+const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
 const names={
  cs:"Vídeňská radnice (Rathaus)",de:"Wiener Rathaus",en:"Vienna City Hall",
  es:"Ayuntamiento de Viena",fr:"Hôtel de ville de Vienne",
@@ -19,14 +21,15 @@ const destination=registry.destinations.find(d=>d.id==="at-vienna-rathaus");
 test("Vienna City Hall has seven localized SSR pages and local landmark membership",async()=>{
  assert.ok(destination);
  assert.equal(destination.type,"landmark");
- assert.equal(destination.publication_status,"source_implemented");
- assert.equal(destination.deployment_verified,false);
+ assert.equal(destination.publication_status,"published");
+ assert.equal(destination.deployment_verified,true);
  assert.equal(destination.parent_id,"at-vienna");
  assert.equal(destination.discovery_scope,"local_cluster");
  assert.equal(destination.local_discovery_mode,"nearest_eight");
  assert.equal(destination.local_discovery_group,"landmarks");
  assert.deepEqual(destination.coordinates,{lat:48.210833,lon:16.356944});
  assert.deepEqual(destination.supported_languages,locales);
+ for(const lang of locales) assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+route),lang+" sitemap entry");
  assert.equal(shard.destination_id,"at-vienna-rathaus");
  for(const lang of locales){
   assert.ok(Array.isArray(shard.locales[lang]),lang+" local nearest-eight list");
