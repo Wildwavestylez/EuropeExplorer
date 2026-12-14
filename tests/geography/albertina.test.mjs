@@ -9,7 +9,7 @@ import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/albertina",destination=registry.destinations.find(d=>d.id==="at-albertina");
 test("Albertina has seven complete localized SSR pages",async()=>{
  assert.ok(destination);assert.equal(destination.type,"museum");assert.equal(destination.parent_id,"at-vienna");assert.equal(destination.discovery_scope,"local_cluster");assert.equal(destination.local_discovery_mode,"nearest_eight");assert.equal(destination.local_discovery_group,"landmarks");assert.deepEqual(destination.coordinates,{lat:48.204577,lon:16.369066});assert.deepEqual(destination.supported_languages,locales);
- const names={"cs":"Uměleckohistorické muzeum","de":"Albertina","en":"Albertina","es":"Museo de Historia del Arte","fr":"Musée d’Histoire de l’art","it":"Museo di Storia dell’Arte","nl":"Albertina"};
+ const names={"cs":"Albertina","de":"Albertina","en":"Albertina","es":"Albertina","fr":"Albertina","it":"Albertina","nl":"Albertina"};
  for(const lang of locales){
   const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:names[lang],lat:"48.204577",lon:"16.369066",entityType:"Museum"}),[],lang+" page contract");
