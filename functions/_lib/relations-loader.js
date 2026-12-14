@@ -14,6 +14,7 @@ const loaders = {
   "at-eggenburg": () => import("../../data/geography/relations/at-eggenburg.json", { assert: { type: "json" } }),
   "at-fischamend": () => import("../../data/geography/relations/at-fischamend.json", { assert: { type: "json" } }),
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),
+  "at-gars-am-kamp": () => import("../../data/geography/relations/at-gars-am-kamp.json", { assert: { type: "json" } }),
   "at-geras": () => import("../../data/geography/relations/at-geras.json", { assert: { type: "json" } }),
   "at-gmuend": () => import("../../data/geography/relations/at-gmuend.json", { assert: { type: "json" } }),
   "at-graz": () => import("../../data/geography/relations/at-graz.json", { assert: { type: "json" } }),
