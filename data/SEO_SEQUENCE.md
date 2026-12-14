@@ -1387,4 +1387,5 @@ První společně potvrzené destinace v pořadí výroby:
 1370. Kloster Speinshart – významný barokní klášterní areál s mimořádným klášterním kostelem
 1371. KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti
 1372. Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou
+1373. Regensburg – hlavní městská landing page historického města na Dunaji, s římským dědictvím, středověkým centrem a dvojím UNESCO
 <!-- SEQUENCE_END -->
