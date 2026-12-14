@@ -1,5 +1,5 @@
 {
-  "registry_version": 507,
+  "registry_version": 508,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -1580,6 +1580,62 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "parent_region_id": "cz-north-bohemia"
+    },
+    {
+      "id": "at-lower-austria",
+      "name": "Lower Austria",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Rakousko",
+        "de": "Niederösterreich",
+        "en": "Lower Austria",
+        "es": "Baja Austria",
+        "fr": "Basse-Autriche",
+        "it": "Bassa Austria",
+        "nl": "Neder-Oostenrijk"
+      },
+      "aliases": [
+        "Niederösterreich",
+        "Lower Austria",
+        "Dolní Rakousko",
+        "Baja Austria",
+        "Basse-Autriche",
+        "Bassa Austria",
+        "Neder-Oostenrijk"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          14.45,
+          47.45,
+          17.15,
+          49.05
+        ]
+      },
+      "editorial_notes": "Největší rakouská spolková země podle rozlohy (přibližně 19 180 km²), s hlavním městem Sankt Pölten od roku 1986. Zahrnuje 20 politických okresů a 573 obcí. Tradiční historicko-geografické krajiny tvoří Waldviertel, Weinviertel, Mostviertel a Industrieviertel; turistická organizace používá šest návštěvnických oblastí včetně Dunajského Dolního Rakouska, Vídeňského lesa a Vídeňských Alp. Regionální stránka výslovně odlišuje tradiční krajinné členění od turistických oblastí a od správních jednotek.",
+      "created_from": "austria_regional_hub",
+      "route": "/places/austria/lower-austria",
+      "source_file": "functions/[lang]/places/austria/lower-austria.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     }
   ]
 }
