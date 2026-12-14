@@ -1,5 +1,5 @@
 {
-  "registry_version": 675,
+  "registry_version": 676,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22678,8 +22678,8 @@
       "type": "landmark",
       "significance_tier": "tier_1",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/austria/prater",
       "source_file": "functions/[lang]/places/austria/prater.js",
@@ -22717,7 +22717,7 @@
         "Prater Wien",
         "Vienna Prater Amusement Park"
       ],
-      "editorial_notes": "Samostatná vídeňská návštěvnická oblast a památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. Prater byl původně císařským loveckým územím; Josef II. jej zpřístupnil veřejnosti 7. dubna 1766. Roku 1873 se zde konala vídeňská světová výstava. Obří ruské kolo bylo postaveno roku 1897 k padesátému výročí vlády Františka Josefa I.; výška 64,75 m, původně 30 kabin. Za druhé světové války těžce poškozeno, po obnově znovu uvedeno do provozu roku 1947 s 15 kabinami. Reprezentativní bod 48.21665,16.39589, Riesenradplatz 1, 1020 Wien; mapa zoom 16. Hero fotografie: Karl Döringer, Wikimedia Commons, CC BY-SA 4.0, soubor Prater.jpg, rozměry 4000×3000. Ověřené zdroje: https://www.praterwien.com/en/prater/geschichte/ ; https://www.praterwien.com/en/attractions/details/vienna-giant-ferris-wheel ; https://www.wien.info/en/see-do/prater/giant-ferris-wheel-fun-facts-347044 ; https://www.wien.info/en/see-do/prater ; https://wienerriesenrad.com/en/history/ ; https://commons.wikimedia.org/wiki/File:Prater.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks.",
+      "editorial_notes": "Samostatná vídeňská návštěvnická oblast a památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. Prater byl původně císařským loveckým územím; Josef II. jej zpřístupnil veřejnosti 7. dubna 1766. Roku 1873 se zde konala vídeňská světová výstava. Obří ruské kolo bylo postaveno roku 1897 k padesátému výročí vlády Františka Josefa I.; výška 64,75 m, původně 30 kabin. Za druhé světové války těžce poškozeno, po obnově znovu uvedeno do provozu roku 1947 s 15 kabinami. Reprezentativní bod 48.21665,16.39589, Riesenradplatz 1, 1020 Wien; mapa zoom 16. Hero fotografie: Karl Döringer, Wikimedia Commons, CC BY-SA 4.0, soubor Prater.jpg, rozměry 4000×3000. Ověřené zdroje: https://www.praterwien.com/en/prater/geschichte/ ; https://www.praterwien.com/en/attractions/details/vienna-giant-ferris-wheel ; https://www.wien.info/en/see-do/prater/giant-ferris-wheel-fun-facts-347044 ; https://www.wien.info/en/see-do/prater ; https://wienerriesenrad.com/en/history/ ; https://commons.wikimedia.org/wiki/File:Prater.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 99f14e3a-0a4f-4b11-8a2b-33444741468a, commit 4d996ce74e369151145ac786f216b9064e07fc9b, všechny fáze success.",
       "created_from": "SEO_SEQUENCE.md item 245",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
