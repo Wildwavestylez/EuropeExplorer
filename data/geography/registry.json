@@ -1,5 +1,5 @@
 {
-  "registry_version": 775,
+  "registry_version": 776,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25810,6 +25810,54 @@
       ],
       "editorial_notes": "Historická vinařská obec na levém břehu Dunaje v srdci Wachau. Území je doloženo roku 830, název „ad Spizzun“ roku 865 a tržní právo roku 1347. Dominantou je 314 m vysoký Tausendeimerberg s terasovými vinicemi. Pozdně gotický farní kostel sv. Mořice stojí v historickém centru. Zřícenina Hinterhaus na skalním hřebeni je poprvé zmiňována roku 1243. Spitz je součástí kulturní krajiny Wachau zapsané na seznamu UNESCO roku 2000. Reprezentativní bod: farní kostel sv. Mořice, 48.365910, 15.414440; mapový výřez zoom 16. Hero fotografie: Spitz an der Donau - Ortszentrum.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.spitz-wachau.com/sehenswertes ; https://www.spitz-wachau.com/Geschichte_der_Marktgemeinde_Spitz_2 ; https://www.spitz-wachau.com/sehenswertes/ruine-hinterhaus ; https://www.spitz-wachau.com/sehenswertes/1000-eimerberg ; https://www.donau.com/en/infrastructure/spitz-an-der-donau ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:Spitz_an_der_Donau_-_Ortszentrum.JPG",
       "created_from": "SEO_SEQUENCE.md item 311",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-wachau-cultural-landscape",
+      "name": "Wachau – kulturní krajina UNESCO",
+      "country_code": "AT",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wachau-cultural-landscape",
+      "source_file": "functions/[lang]/places/austria/wachau-cultural-landscape.js",
+      "coordinates": {
+        "lat": 48.36444444,
+        "lon": 15.43416667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wachau – kulturní krajina UNESCO",
+        "de": "Wachau – Kulturlandschaft und UNESCO-Welterbe",
+        "en": "Wachau – UNESCO Cultural Landscape",
+        "es": "Wachau – paisaje cultural de la UNESCO",
+        "fr": "Wachau – paysage culturel UNESCO",
+        "it": "Wachau – paesaggio culturale UNESCO",
+        "nl": "Wachau – UNESCO-cultuurlandschap"
+      },
+      "aliases": [
+        "Wachau",
+        "Wachau Cultural Landscape",
+        "Kulturlandschaft Wachau",
+        "Wachau UNESCO World Heritage",
+        "Wachau UNESCO World Heritage Site",
+        "Wachau Austria",
+        "Wachau cultural landscape UNESCO"
+      ],
+      "editorial_notes": "Samostatná kulturní krajina světového dědictví UNESCO na přibližně 36 km dlouhém úseku Dunaje mezi Melkem a Kremží v Dolním Rakousku. Zapsána roku 2000 podle kritérií (ii) a (iv); menší změna hranic byla schválena roku 2024. UNESCO uvádí plochu památky 18 462 ha a ochranné zóny 2 837 ha. Rakouská komise UNESCO uvádí 15 obcí. Krajinu charakterizují skalnaté svahy, terasové vinice, meruňkové sady, historická sídla, hrady, zříceniny a kláštery; od raného středověku se rozvíjelo zemědělské využití svahů. Reprezentativní bod podle UNESCO: 48.36444444,15.43416667; mapový výřez 10 pro celý úsek údolí. Hero foto: Wachau (2).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://whc.unesco.org/en/list/970/ ; https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/wachau ; https://whc.unesco.org/document/221269 ; https://commons.wikimedia.org/wiki/File:Wachau_(2).JPG",
+      "created_from": "SEO_SEQUENCE.md item 312",
       "discovery_scope": "global"
     }
   ],

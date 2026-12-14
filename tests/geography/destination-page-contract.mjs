@@ -459,6 +459,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/durnstein.js', slug: '/places/austria/durnstein', name: 'Dürnstein', lat: '48.395320', lon: '15.519230', mapLat: '48.395320', mapLon: '15.519230', entityType: 'City' },
   { file: 'austria/mautern-an-der-donau.js', slug: '/places/austria/mautern-an-der-donau', name: 'Mautern an der Donau', lat: '48.394356', lon: '15.574785', mapLat: '48.394356', mapLon: '15.574785', entityType: 'City' },
   { file: 'austria/spitz-an-der-donau.js', slug: '/places/austria/spitz-an-der-donau', name: 'Spitz an der Donau', lat: '48.365910', lon: '15.414440', mapLat: '48.365910', mapLon: '15.414440', entityType: 'City' },
+  { file: 'austria/wachau-cultural-landscape.js', slug: '/places/austria/wachau-cultural-landscape', name: 'Wachau – kulturní krajina UNESCO', lat: '48.36444444', lon: '15.43416667', mapLat: '48.36444444', mapLon: '15.43416667', entityType: 'Place' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
