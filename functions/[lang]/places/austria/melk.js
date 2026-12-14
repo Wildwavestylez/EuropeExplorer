@@ -3,13 +3,13 @@ import destinationPhotoIndex from '../../../../data/geography/destination-photos
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/austria/lilienfeld'
+const SLUG = '/places/austria/melk'
 const DESTINATION_ID = 'at-melk'
 const CENTER = { lat: '48.228196', lon: '15.330514', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Melk_Stiftskomplex.JPG?width=1800',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Melk_Stiftskomplex.JPG',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Melk_Abbey_(6).jpg?width=1800',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Melk_Abbey_(6).jpg',
   author: 'Tournasol7',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
