@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-moedling",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "de": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "en": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "es": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "it": [
+      {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ]
+  }
+}

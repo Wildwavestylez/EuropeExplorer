@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-moedling",
+      "name": "Mödling",
+      "route": "/places/austria/moedling",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.085533,
+        "lon": 16.281657
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mödling",
+        "de": "Mödling",
+        "en": "Mödling",
+        "es": "Mödling",
+        "fr": "Mödling",
+        "it": "Mödling",
+        "nl": "Mödling"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vienna",
       "name": "Vienna",
       "route": "/places/austria/vienna",
