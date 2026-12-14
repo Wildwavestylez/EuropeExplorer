@@ -7,6 +7,7 @@ const SLUG = '/places/austria/mistelbach'
 const DESTINATION_ID = 'at-mistelbach'
 const CENTER = { lat: '48.569372', lon: '16.572342', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
+// Mistelbach city landing page: seven localized SSR variants and map deep link.
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mistelbach.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Mistelbach.JPG',
