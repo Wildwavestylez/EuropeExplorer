@@ -45,6 +45,7 @@ const loaders = {
   "at-scheibbs": () => import("../../data/geography/relations/at-scheibbs.json", { assert: { type: "json" } }),
   "at-schrems": () => import("../../data/geography/relations/at-schrems.json", { assert: { type: "json" } }),
   "at-schwechat": () => import("../../data/geography/relations/at-schwechat.json", { assert: { type: "json" } }),
+  "at-spitz-an-der-donau": () => import("../../data/geography/relations/at-spitz-an-der-donau.json", { assert: { type: "json" } }),
   "at-st-poelten": () => import("../../data/geography/relations/at-st-poelten.json", { assert: { type: "json" } }),
   "at-st-valentin": () => import("../../data/geography/relations/at-st-valentin.json", { assert: { type: "json" } }),
   "at-stift-heiligenkreuz": () => import("../../data/geography/relations/at-stift-heiligenkreuz.json", { assert: { type: "json" } }),
