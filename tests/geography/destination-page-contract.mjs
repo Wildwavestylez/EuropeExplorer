@@ -408,6 +408,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/museumsquartier.js', slug: '/places/austria/museumsquartier', name: 'MuseumsQuartier', lat: '48.20358', lon: '16.35808', mapLat: '48.20358', mapLon: '16.35808', entityType: 'TouristAttraction' },
   { file: 'austria/hundertwasserhaus.js', slug: '/places/austria/hundertwasserhaus', name: 'Hundertwasserhaus', lat: '48.20742', lon: '16.39407', mapLat: '48.20742', mapLon: '16.39407', entityType: 'TouristAttraction' },
   { file: 'austria/rathaus.js', slug: '/places/austria/rathaus', name: 'Vienna City Hall', lat: '48.210833', lon: '16.356944', entityType: 'TouristAttraction' },
+  { file: 'austria/amstetten.js', slug: '/places/austria/amstetten', name: 'Amstetten', lat: '48.12298', lon: '14.87121', mapLat: '48.12298', mapLon: '14.87121', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
@@ -415,8 +416,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || [  { file: 'austria/amstetten.js', slug: '/places/austria/amstetten', name: 'Amstetten', lat: '48.12298', lon: '14.87121', mapLat: '48.12298', mapLon: '14.87121', entityType: 'City' },
-]).length
+  const count = (pattern) => (html.match(pattern) || []).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
