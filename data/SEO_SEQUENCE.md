@@ -322,7 +322,7 @@ První společně potvrzené destinace v pořadí výroby:
 305. Stockerau — HOTOVO
 306. Gerasdorf bei Wien — HOTOVO
 307. Leobendorf – Burg Kreuzenstein — HOTOVO
-308. Dürnstein
+308. Dürnstein — HOTOVO
 309. Weißenkirchen in der Wachau
 310. Mautern an der Donau
 311. Spitz an der Donau
