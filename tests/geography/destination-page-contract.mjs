@@ -409,6 +409,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/hundertwasserhaus.js', slug: '/places/austria/hundertwasserhaus', name: 'Hundertwasserhaus', lat: '48.20742', lon: '16.39407', mapLat: '48.20742', mapLon: '16.39407', entityType: 'TouristAttraction' },
   { file: 'austria/rathaus.js', slug: '/places/austria/rathaus', name: 'Vienna City Hall', lat: '48.210833', lon: '16.356944', entityType: 'TouristAttraction' },
   { file: 'austria/amstetten.js', slug: '/places/austria/amstetten', name: 'Amstetten', lat: '48.12298', lon: '14.87121', mapLat: '48.12298', mapLon: '14.87121', entityType: 'City' },
+  { file: 'austria/baden.js', slug: '/places/austria/baden', name: 'Baden', lat: '48.01018', lon: '16.23207', mapLat: '48.01018', mapLon: '16.23207', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
