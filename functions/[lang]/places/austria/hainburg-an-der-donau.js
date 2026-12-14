@@ -43,7 +43,7 @@ const LANGS = {
     "relatedHeading": "Pokračujte v objevování Evropy",
     "relatedIntro": "Osm nejbližších dalších destinací podle přímé vzdálenosti, bez ohledu na hranice regionů a států.",
     "landmarksHeading": "Památky a místa Hainburg an der Donauu",
-    "landmarksIntro": "Samostatné průvodce významnými místy města budeme přidávat postupně.",
+    "landmarksIntro": "Prozkoumejte samostatné průvodce po významných památkách a místech Hainburgu a okolí.",
     "emptyLandmarks": "Samostatné stránky památek Hainburg an der Donauu zatím připravujeme.",
     "story": "Hainburg leží na Dunaji mezi Vídní a Bratislavou, kde se říční krajina setkává s Hainburskými vrchy. Počátky města jsou spojeny s hradem Heimenburg na Schlossbergu; tradičním rokem založení je 1050, kdy měl císař Jindřich III. nařídit stavbu pevnosti. Ve 13. století se Hainburg proměnil v důležité opevněné město. Dochované hradby měří přibližně 2,5 kilometru a zahrnují patnáct věží a tři brány. Nejvýraznější z nich, Wienertor, patří k nejpůsobivějším středověkým branám střední Evropy. Historické jádro doplňují Ungartor, menší Fischertor, farní kostel sv. Filipa a Jakuba i uličky kolem Hauptplatzu. Útok roku 1683 zanechal v dějinách města tragickou stopu. Dnes Hainburg spojuje polohu mezi dvěma hlavními městy s krajinou Dunajských luhů a výhledy z Braunsbergu.",
     "typeLabels": {
@@ -76,7 +76,7 @@ const LANGS = {
     "relatedHeading": "Europa weiter entdecken",
     "relatedIntro": "Die acht nächstgelegenen weiteren Ziele nach Luftlinienentfernung, unabhängig von Regions- und Staatsgrenzen.",
     "landmarksHeading": "Sehenswürdigkeiten in Hainburg an der Donau",
-    "landmarksIntro": "Eigene Führer zu wichtigen Orten der Stadt werden schrittweise ergänzt.",
+    "landmarksIntro": "Entdecken Sie eigene Führer zu bedeutenden Sehenswürdigkeiten und historischen Orten in Hainburg und Umgebung.",
     "emptyLandmarks": "Eigene Seiten zu den Sehenswürdigkeiten von Hainburg an der Donau sind in Vorbereitung.",
     "story": "Hainburg liegt an der Donau zwischen Wien und Bratislava, am Übergang zur Landschaft der Hainburger Berge. Die Anfänge sind mit der Heimenburg auf dem Schlossberg verbunden; als Gründungsjahr gilt traditionell 1050. Im 13. Jahrhundert wurde Hainburg zu einer bedeutenden befestigten Stadt. Die erhaltene Stadtmauer ist rund 2,5 Kilometer lang und umfasst fünfzehn Türme sowie drei Stadttore. Besonders eindrucksvoll ist das Wienertor, eines der markantesten mittelalterlichen Stadttore Mitteleuropas. Zum historischen Zentrum gehören auch das Ungartor, das kleinere Fischertor und die Pfarrkirche St. Philipp und Jakob. Der Angriff von 1683 hinterließ eine tragische Spur. Heute verbindet Hainburg seine Lage zwischen zwei Hauptstädten mit den Auen der Donau und den Ausblicken vom Braunsberg.",
     "typeLabels": {
@@ -109,7 +109,7 @@ const LANGS = {
     "relatedHeading": "Keep exploring Europe",
     "relatedIntro": "The eight nearest other destinations by straight-line distance, regardless of regional or national borders.",
     "landmarksHeading": "Landmarks and places in Hainburg an der Donau",
-    "landmarksIntro": "Dedicated guides to the town’s notable places will be added over time.",
+    "landmarksIntro": "Explore dedicated guides to Hainburg’s notable landmarks and historic places nearby.",
     "emptyLandmarks": "Dedicated landmark pages for Hainburg an der Donau are being prepared.",
     "story": "Hainburg stands on the Danube between Vienna and Bratislava, where the river landscape meets the Hainburg Hills. Its origins are linked to Heimenburg Castle on Schlossberg; 1050 is traditionally given as its founding year. In the thirteenth century Hainburg became an important fortified town. Its surviving walls extend for about 2.5 kilometres and include fifteen towers and three gates. The most imposing is the Wienertor, one of Central Europe’s most striking medieval town gates. The historic centre also features the Ungartor, the smaller Fischertor and the parish church of Saints Philip and James. The attack of 1683 left a tragic mark on local history. Today Hainburg’s position between two capitals is complemented by the Danube-Auen wetlands and the views from Braunsberg.",
     "typeLabels": {
@@ -142,7 +142,7 @@ const LANGS = {
     "relatedHeading": "Sigue descubriendo Europa",
     "relatedIntro": "Los ocho destinos más cercanos en línea recta, sin importar las fronteras regionales o nacionales.",
     "landmarksHeading": "Monumentos y lugares de Hainburg an der Donau",
-    "landmarksIntro": "Añadiremos progresivamente guías independientes de los lugares más destacados.",
+    "landmarksIntro": "Descubre guías independientes de los monumentos y lugares históricos más destacados de Hainburg y sus alrededores.",
     "emptyLandmarks": "Estamos preparando páginas independientes sobre los monumentos de Hainburg an der Donau.",
     "story": "Hainburg se encuentra junto al Danubio, entre Viena y Bratislava, al pie de las colinas de Hainburg. Sus orígenes están ligados al castillo de Heimenburg, en el Schlossberg; tradicionalmente se señala 1050 como año fundacional. En el siglo XIII se convirtió en una importante ciudad amurallada. Sus murallas conservadas miden unos 2,5 kilómetros e incluyen quince torres y tres puertas. La más imponente es la Wienertor, una de las puertas medievales más notables de Europa central. El centro histórico también conserva la Ungartor, la pequeña Fischertor y la iglesia parroquial de San Felipe y Santiago. El ataque de 1683 dejó una huella trágica en la historia local. Hoy Hainburg combina su posición entre dos capitales con los humedales del Danubio y las vistas desde el Braunsberg.",
     "typeLabels": {
@@ -175,7 +175,7 @@ const LANGS = {
     "relatedHeading": "Continuez à découvrir l’Europe",
     "relatedIntro": "Les huit destinations les plus proches à vol d’oiseau, sans tenir compte des frontières régionales ou nationales.",
     "landmarksHeading": "Monuments et lieux de Hainburg an der Donau",
-    "landmarksIntro": "Des guides dédiés aux lieux importants de la ville seront ajoutés progressivement.",
+    "landmarksIntro": "Découvrez des guides consacrés aux monuments et lieux historiques de Hainburg et de ses environs.",
     "emptyLandmarks": "Les pages consacrées aux monuments de Hainburg an der Donau sont en préparation.",
     "story": "Hainburg se trouve sur le Danube, entre Vienne et Bratislava, près des collines. Ses origines sont liées au château de Heimenburg, sur le Schlossberg ; 1050 est traditionnellement retenu comme date de fondation. Au XIIIe siècle, Hainburg devint une importante ville fortifiée. Ses remparts conservés s’étendent sur environ 2,5 kilomètres et comptent quinze tours et trois portes. La plus imposante, le Wienertor, est l’une des portes médiévales les plus remarquables d’Europe centrale. Le centre historique comprend aussi l’Ungartor, le plus petit Fischertor et l’église Saints-Philippe-et-Jacques. L’attaque de 1683 a laissé une trace tragique dans l’histoire locale. Aujourd’hui, Hainburg associe sa situation entre deux capitales aux plaines alluviales du Danube et aux panoramas du Braunsberg.",
     "typeLabels": {
@@ -208,7 +208,7 @@ const LANGS = {
     "relatedHeading": "Continua a scoprire l’Europa",
     "relatedIntro": "Le otto destinazioni più vicine in linea d’aria, indipendentemente dai confini regionali e nazionali.",
     "landmarksHeading": "Monumenti e luoghi di Hainburg an der Donau",
-    "landmarksIntro": "Le guide dedicate ai luoghi più importanti della città saranno aggiunte gradualmente.",
+    "landmarksIntro": "Scopri guide dedicate ai monumenti e ai luoghi storici di Hainburg e dintorni.",
     "emptyLandmarks": "Le pagine dedicate ai monumenti di Hainburg an der Donau sono in preparazione.",
     "story": "Hainburg sorge sul Danubio tra Vienna e Bratislava, ai piedi delle colline di Hainburg. Le origini sono legate al castello di Heimenburg sullo Schlossberg; il 1050 è tradizionalmente indicato come anno di fondazione. Nel XIII secolo Hainburg divenne un’importante città fortificata. Le mura conservate si estendono per circa 2,5 chilometri e comprendono quindici torri e tre porte. La più imponente è la Wienertor, una delle porte medievali più notevoli dell’Europa centrale. Il centro storico comprende anche l’Ungartor, la più piccola Fischertor, la chiesa dei Santi Filippo e Giacomo e le vie intorno all’Hauptplatz. L’attacco del 1683 lasciò una traccia tragica nella storia locale. Oggi Hainburg unisce la posizione tra due capitali ai paesaggi golenali del Danubio e ai panorami dal Braunsberg.",
     "typeLabels": {
@@ -241,7 +241,7 @@ const LANGS = {
     "relatedHeading": "Ontdek verder in Europa",
     "relatedIntro": "De acht dichtstbijzijnde andere bestemmingen op basis van hemelsbrede afstand, ongeacht regionale of landsgrenzen.",
     "landmarksHeading": "Bezienswaardigheden in Hainburg an der Donau",
-    "landmarksIntro": "Speciale gidsen voor belangrijke plekken in de stad worden geleidelijk toegevoegd.",
+    "landmarksIntro": "Ontdek speciale gidsen voor bijzondere bezienswaardigheden en historische plekken in en rond Hainburg.",
     "emptyLandmarks": "Speciale pagina’s over bezienswaardigheden in Hainburg an der Donau zijn in voorbereiding.",
     "story": "Hainburg ligt aan de Donau tussen Wenen en Bratislava, aan de voet van de heuvels van Hainburg. De oorsprong is verbonden met de burcht Heimenburg op de Schlossberg; 1050 geldt traditioneel als stichtingsjaar. In de dertiende eeuw groeide Hainburg uit tot een belangrijke ommuurde stad. De bewaard gebleven stadsmuur is ongeveer 2,5 kilometer lang en omvat vijftien torens en drie stadspoorten. De indrukwekkendste is de Wienertor, een van de opvallendste middeleeuwse poorten van Midden-Europa. Tot het historische centrum behoren ook de Ungartor, de kleinere Fischertor en de parochiekerk van de heiligen Filippus en Jakobus. De aanval van 1683 liet een tragisch spoor na. Hainburg verbindt zijn ligging tussen twee hoofdsteden met de uiterwaarden van de Donau en de uitzichten vanaf de Braunsberg.",
     "typeLabels": {
@@ -304,7 +304,7 @@ export async function onRequestGet({ params }) {
     return '<article class="landmark-item">' + card + credit + '</article>'
   }).join('')
   const landmarkSection = landmarks.length
-    ? '<section class="landmarks" aria-labelledby="landmarks-title"><h2 id="landmarks-title">' + escapeHtml(t.landmarksHeading) + '</h2><p>' + escapeHtml(t.landmarksIntro) + '</p><div class="landmark-grid">' + landmarkCards + '</div></section>'
+    ? '<section id="destination-local-landmarks" class="landmarks" aria-labelledby="landmarks-title"><h2 id="landmarks-title">' + escapeHtml(t.landmarksHeading) + '</h2><p>' + escapeHtml(t.landmarksIntro) + '</p><div class="landmark-grid">' + landmarkCards + '</div></section>'
     : ''
 
   const html = `<!doctype html>
