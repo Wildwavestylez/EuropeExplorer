@@ -270,7 +270,7 @@ První společně potvrzené destinace v pořadí výroby:
 253. Amstetten — HOTOVO
 254. Baden — HOTOVO
 255. Bruck an der Leitha — HOTOVO
-256. Gänserndorf
+256. Gänserndorf — HOTOVO
 257. Gmünd
 258. Hollabrunn
 259. Horn
