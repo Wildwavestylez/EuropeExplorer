@@ -1,5 +1,5 @@
 {
-  "registry_version": 631,
+  "registry_version": 632,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21645,6 +21645,52 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v jižním Zemplíně, Košický kraj. První písemná zmínka 1254; město získalo omezená městská práva roku 1439. Středověké centrum souviselo s hradem Parič, jehož ruiny jsou v historickém městském parku. Csákyové hrad roku 1786 rozebrali a kámen použili při stavbě blízkého kaštieľa; Andrássyové jej zdědili roku 1838. Park se upravoval od poslední třetiny 18. století. Dominantou je novogotické mauzoleum Júliuse Andrássyho z roku 1893 podle návrhu Arthura Meininga; Andrássy byl prvním ministerským předsedou Uherska v letech 1867–1871. Trebišov je centrem jižního Zemplína a leží v širším zázemí Tokajské vinařské oblasti. Oficiální GPS města: 48.6325,21.7125; mapový výřez historického parku a mauzolea: 48.6221,21.7266, zoom 16. Hlavní fotografie: mauzoleum Júliuse Andrássyho; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.trebisov.sk/historia ; https://www.trebisov.sk/mestsky-park ; https://www.trebisov.sk/mauzoleum-grofa-juliusa-andrassyho ; https://slovakia.travel/en/trebisov ; https://commons.wikimedia.org/wiki/File:Trebisov_Andrassyovsky_kastiel_(Mausoleum)-04.JPG"
+    },
+    {
+      "id": "sk-moldava-nad-bodvou",
+      "name": "Moldava nad Bodvou",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/moldava-nad-bodvou",
+      "source_file": "functions/[lang]/places/slovakia/moldava-nad-bodvou.js",
+      "coordinates": {
+        "lat": 48.613889,
+        "lon": 21.001389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moldava nad Bodvou",
+        "de": "Moldava nad Bodvou",
+        "en": "Moldava nad Bodvou",
+        "es": "Moldava nad Bodvou",
+        "fr": "Moldava nad Bodvou",
+        "it": "Moldava nad Bodvou",
+        "nl": "Moldava nad Bodvou"
+      },
+      "aliases": [
+        "Moldava nad Bodvou",
+        "Moldava",
+        "Szepsi",
+        "Moldau an der Bodwa",
+        "Moldava nad Bodvou, Slovakia"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Košice-okolie, Košický kraj, v údolí Bodvy na styku Košické kotliny a Slovenského krasu. První písemná zmínka 1255; obchodní privilegia ve 14. století podpořila rozvoj trhu a řemesel, zejména obuvnictví. Ve sklepích se skladovalo víno a ovoce. Kostel Ducha svatého stojí na místě chrámu doloženého před rokem 1290; gotická stavba vznikla v 15. století. Reformovaný kostel na náměstí pochází z roku 1773, věž byla dokončena 1789. Dřevěná replika Szojkovy brány připomíná požár z roku 1795; kaple sv. Rocha připomíná oběti cholery z roku 1831. Město je východiskem do Slovenského krasu. Reprezentativní bod města: 48.613889, 21.001389 podle Slovakia.travel; mapový výřez historického centra u kostela Ducha svatého: 48.614561, 21.001342, zoom 16. Hlavní fotografie: kostel Ducha svatého; Rauenstein, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.moldava.sk/mesto/dejiny-mesta/ ; https://www.moldava.sk/mesto/pamiatky/rimsko-katolicky-kostol/ ; https://www.moldava.sk/mesto/pamiatky/kostol-reformovanej-cirkvi/ ; https://slovakia.travel/en/moldava-nad-bodvou ; https://commons.wikimedia.org/wiki/File:Moldava_nad_Bodvou,_kostol_svätého_Ducha.jpg"
     }
   ],
   "version": 552
