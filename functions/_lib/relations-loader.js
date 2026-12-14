@@ -8,6 +8,7 @@ const loaders = {
   "at-gmuend": () => import("../../data/geography/relations/at-gmuend.json", { assert: { type: "json" } }),
   "at-graz": () => import("../../data/geography/relations/at-graz.json", { assert: { type: "json" } }),
   "at-hollabrunn": () => import("../../data/geography/relations/at-hollabrunn.json", { assert: { type: "json" } }),
+  "at-horn": () => import("../../data/geography/relations/at-horn.json", { assert: { type: "json" } }),
   "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),

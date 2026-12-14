@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-horn",
+      "name": "Horn",
+      "route": "/places/austria/horn",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.663573,
+        "lon": 15.6563
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horn",
+        "de": "Horn",
+        "en": "Horn",
+        "es": "Horn",
+        "fr": "Horn",
+        "it": "Horn",
+        "nl": "Horn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hrad-bitov",
       "name": "Hrad Bítov",
       "route": "/places/czechia/hrad-bitov",
