@@ -1356,4 +1356,5 @@ První společně potvrzené destinace v pořadí výroby:
 1339. Falkenstein – historický trh s výrazným hradem a zámeckým parkem s žulovými skalními útvary
 1340. Neukirchen beim Heiligen Blut – historické pohraniční poutní městečko s mariánskou poutní tradicí
 1341. Marienmünster Chammünster – významný historický kostelní areál s gotickým kostelem a raně středověkými kořeny
+1342. Biertor Cham – dochovaná středověká městská brána Chamu s příběhem proměny z Burgtoru na pivovarskou bránu a dramatickým poškozením v roce 1742
 <!-- SEQUENCE_END -->
