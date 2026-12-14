@@ -14,6 +14,7 @@ const regionsSchema = readJson('../../data/geography/regions.schema.json')
 const relations = readJson('../../data/geography/relations/at-weitra.json')
 const languages = ['cs','de','en','es','fr','it','nl']
 const source = readFileSync(new URL('../../functions/[lang]/places/austria/weitra.js', import.meta.url), 'utf8')
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const contractPage = CURRENT_DESTINATION_PAGES.find(page => page.slug === '/places/austria/weitra')
 function visibleText(value) { return value.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>') }
 
@@ -47,6 +48,7 @@ test('Weitra renders seven-language SSR landing pages with eight nearest destina
   assert.ok(html.includes('Weitra'),lang+': destination name')
   assert.ok(html.includes('1321'),lang+': brewing privilege')
   assert.ok(html.includes('CC BY 4.0'),lang+': photo license')
+  assert.ok(sitemap.includes('https://europe-explorer.org/'+lang+'/places/austria/weitra'),lang+': sitemap entry')
   const match=html.match(/<p class="story-text">([\s\S]*?)<\/p>/);assert.ok(match,lang+': story')
   const story=visibleText(match[1]);assert.ok(story.length>=700&&story.length<=800,lang+': story length '+story.length)
   assert.equal((html.match(/class="related-item"/g)||[]).length,8,lang+': exactly eight global nearest destinations')
