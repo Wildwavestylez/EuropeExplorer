@@ -92,6 +92,7 @@ const LANDMARK_PHOTOS={"sk-duklianske-bojiste":{src:"https://upload.wikimedia.or
   "sk-nitra": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nitriansky_hrad.jpg/1280px-Nitriansky_hrad.jpg", alt: "Nitra Castle above the historic city" },
   "sk-nitriansky-hrad": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nitriansky_hrad_1.jpg/1280px-Nitriansky_hrad_1.jpg", alt: "Main gate and Marian column at Nitra Castle" },
   "sk-hrad-gymes": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Zr%C3%BAcanina_hradu_G%C3%BDme%C5%A1_1.jpg/1280px-Zr%C3%BAcanina_hradu_G%C3%BDme%C5%A1_1.jpg", alt: "Stone towers and walls of Gýmeš Castle ruins" },
+"sk-dreveny-chram-ruska-bystra":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ruska_Bystra_wooden_church.jpg/960px-Ruska_Bystra_wooden_church.jpg",alt:"Wooden Greek Catholic Church of St Nicholas in Ruská Bystrá"},
 };
 const SVIDNIK_LANDMARK_COPY={
 cs:{hubTitle:"Objevujte památky Svidníku",hubIntro:"Samostatní průvodci po památnících a historických místech severovýchodního Slovenska.",memberTitle:"Další památky spojené se Svidníkem",memberIntro:"Pokračujte k dalším památkám místního clusteru nebo se vraťte na hlavního průvodce Svidníkem.",parent:"Zpět na průvodce Svidníkem",label:"Památka"},
