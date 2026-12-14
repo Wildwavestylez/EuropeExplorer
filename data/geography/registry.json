@@ -1,5 +1,5 @@
 {
-  "registry_version": 784,
+  "registry_version": 785,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -26197,6 +26197,56 @@
       ],
       "editorial_notes": "Samostatná památková landing page pro cisterciácké opatství v Lilienfeldu; není to druhá městská stránka. Založeno roku 1202 babenberským vévodou Leopoldem VI.; mniši přišli z Heiligenkreuzu. Bazilika je dlouhá 83 m a patří k největším kostelům Dolního Rakouska. Ve skriptoriu vznikl kolem roku 1340 rukopis Concordantiae caritatis spojený s opatem Ulrichem z Lilienfeldu. Knihovna z 18. století uchovává desítky tisíc svazků, 119 prvotisků a 226 rukopisů. Reprezentativní bod 48.012944,15.598833 odpovídá areálu opatství, potvrzený také metadaty fotografie na Wikimedia Commons; mapový zoom 17. Mateřské město a lokální památkový cluster: Lilienfeld (at-lilienfeld), skupina landmarks. Hero fotografie: Carsten Steger, Aerial image of Lilienfeld Abbey (view from the southwest).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lilienfeld_Abbey_(view_from_the_southwest).jpg",
       "created_from": "SEO_SEQUENCE.md item 319"
+    },
+    {
+      "id": "at-oetschergraeben",
+      "name": "Ötschergräben",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/oetschergraeben",
+      "source_file": "functions/[lang]/places/austria/oetschergraeben.js",
+      "coordinates": {
+        "lat": 47.844479,
+        "lon": 15.251282
+      },
+      "parent_id": "at-mitterbach-am-erlaufsee",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "nature",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ötschergräben",
+        "de": "Ötschergräben",
+        "en": "Ötschergräben",
+        "es": "Gargantas del Ötscher",
+        "fr": "Gorges de l’Ötscher",
+        "it": "Gole dell’Ötscher",
+        "nl": "Ötschergräben"
+      },
+      "aliases": [
+        "Ötschergräben",
+        "Die Ötschergräben",
+        "Ötscher Gorge",
+        "Ötscher Canyons",
+        "Gorges de l’Ötscher",
+        "Gole dell’Ötscher",
+        "Ötscherklamm"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace v přírodním parku Ötscher-Tormäuer. Soutěsky vznikaly působením Ötscherbachu a Erlaufu po tisíciletí; charakteristické jsou vápencové stěny, peřeje, lávky a vodopády Lassingfall, Mirafall a Schleierfall. Historické stezky navazují na práci dřevorubců a plavení dřeva. Hlavní přístup vede z Wienerbrucku od Ötscher-Basis; trasa může pokračovat k Mitterbachu, odkud je možné využít Mariazellerbahn. Reprezentativní bod 47.844479,15.251282 v prostoru soutěsek je doložen geolokací fotografie Ötscherbachu; mapový zoom 15. Hero foto: Haeferl, Naturpark Ötscher-Tormäuer - Ötscherbach - 02.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.naturpark-oetscher.at/die-oetschergraeben ; https://www.mostviertel.at/en/excursions/oetschergraeben ; https://www.mariazell.at/sommer/wandern/wanderwege/otschergraben/ ; https://commons.wikimedia.org/wiki/File:Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 320"
     }
   ],
   "version": 710
