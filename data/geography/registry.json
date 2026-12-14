@@ -1,5 +1,5 @@
 {
-  "registry_version": 723,
+  "registry_version": 724,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23865,7 +23865,53 @@
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, správní centrum stejnojmenného okresu ve Waldviertelu. Městská kronika města uvádí první písemnou zmínku roku 1171 a městská práva přibližně roku 1230; turistický portál Waldviertel popisuje trojúhelníkový půdorys historického jádra a zachované opevnění dlouhé přibližně 3 km, místy až 2 m silné. Barokní farní kostel Nanebevzetí Panny Marie se začal stavět roku 1713 kolem starší gotické stavby. Reprezentativní bod: Hauptplatz 48.814886,15.286512; mapový výřez zoom 16. Hlavní fotografie: Woodguy, WT Hauptplatz.jpg, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://waidhofen-thaya.at/bildung-und-kultur/stadtchronik ; https://www.waldviertel.at/ausflug-freizeit/stadtmauerstadt-waidhofen-an-der-thaya ; https://waidhofen-thaya.at/sites/stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:WT_Hauptplatz.jpg .",
       "created_from": "SEO_SEQUENCE.md item 270",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-wiener-neustadt",
+      "name": "Wiener Neustadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wiener-neustadt",
+      "source_file": "functions/[lang]/places/austria/wiener-neustadt.js",
+      "coordinates": {
+        "lat": 47.81504,
+        "lon": 16.24284
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wiener Neustadt",
+        "de": "Wiener Neustadt",
+        "en": "Wiener Neustadt",
+        "es": "Wiener Neustadt",
+        "fr": "Wiener Neustadt",
+        "it": "Wiener Neustadt",
+        "nl": "Wiener Neustadt"
+      },
+      "aliases": [
+        "Wiener Neustadt",
+        "Neustadt an der Wien",
+        "Wiener Neustadt, Lower Austria",
+        "Wiener Neustadt, Niederösterreich",
+        "Wiener Neustadt, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
+      "created_from": "SEO_SEQUENCE.md item 271",
+      "discovery_scope": "global"
     }
   ],
-  "version": 700
+  "version": 701
 }
