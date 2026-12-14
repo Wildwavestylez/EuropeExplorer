@@ -419,7 +419,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || []).length
+  const count = (pattern) => (html.match(pattern) || [  { file: 'austria/gmuend.js', slug: '/places/austria/gmuend', name: 'Gmünd', lat: '48.77289', lon: '14.98548', mapLat: '48.77289', mapLon: '14.98548', entityType: 'City' },
+]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')

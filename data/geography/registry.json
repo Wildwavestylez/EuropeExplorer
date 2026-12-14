@@ -1,5 +1,5 @@
 {
-  "registry_version": 702,
+  "registry_version": 703,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23216,6 +23216,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní město v Dolním Rakousku, v krajině Marchfeld. Obec je poprvé doložena 10. února 1115 jako Genstribindorf; Husa je heraldickým zvířetem a symbolem města; její živé i umělecké podoby se objevují ve veřejném prostoru i v krajinném parku. Železniční stanice na Kaiser-Ferdinand-Nordbahn byla otevřena roku 1838, týdenní trh získal tržní právo roku 1853 a městská práva byla udělena roku 1958. Dnešní radnice sídlí v někdejším Edelhofu s jádrem přibližně z roku 1650; obec budovu získala roku 1924 a přestavěla ji v roce 1925. K místní identitě patří umělecké sloupy (Stadt der Säulen) a Landschaftspark, renaturalizované území o rozloze 83 000 m² založené roku 2006 s husím rybníkem a pěšími cestami. Reprezentativní mapový bod: Rathaus Gänserndorf 48.34009,16.71695, zoom 16. Hero fotografie: © Manuela Gößnitzer, Wikimedia Commons, Gänserndorf,Rathaus.JPG, CC BY-SA 4.0. Zdroje: https://www.gaenserndorf.at/historisches/ ; https://www.gaenserndorf.at/chronik/ ; https://www.gaenserndorf.at/landschaftspark/ ; https://www.gaenserndorf.at/ ; https://www.gaenserndorf.at/wp-content/uploads/2025/09/20220615_EAW_Bestand_Rathaus_Gsdf_GESAMT_unterzeichnet_komprimiert.pdf ; https://commons.wikimedia.org/wiki/File:G%C3%A4nserndorf%2CRathaus.JPG .",
       "created_from": "SEO_SEQUENCE.md item 256",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gmuend",
+      "name": "Gmünd",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gmuend",
+      "source_file": "functions/[lang]/places/austria/gmuend.js",
+      "coordinates": {
+        "lat": 48.77289,
+        "lon": 14.98548
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gmünd",
+        "de": "Gmünd",
+        "en": "Gmünd",
+        "es": "Gmünd",
+        "fr": "Gmünd",
+        "it": "Gmünd",
+        "nl": "Gmünd"
+      },
+      "aliases": [
+        "Gmünd",
+        "Gmünd in Niederösterreich",
+        "Gmünd, Lower Austria",
+        "Gmünd, Austria",
+        "Gmünd an der Lainsitz",
+        "Gmünd bei České Velenice"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v severozápadním Waldviertelu na hranici s Českem. Název souvisí se soutokem Lainsitz a Braunaubach (Gemünde). Hadmar II. von Kuenring založil hradní a pohraniční sídlo kolem roku 1200; městský status je doložen roku 1311. Historický Stadtplatz má středověký půdorys, renesanční radnici z 16. století a sgrafitové domy. Franz-Josefs-Bahn proměnila Gmünd v železniční uzel. Po první světové válce připadlo nádraží a část zázemí Československu a vznikly České Velenice; hranice se znovu otevřela v roce 1989. Reprezentativní bod: Stadtplatz 48.77289,14.98548, zoom 16. Hero fotografie: Gderwrit, Wikimedia Commons, Stadtplatz und Altes Rathaus Gmünd.jpg, CC BY 4.0. Zdroje: https://www.gmuend.at/de/Tourismus ; https://www.gmuend.at/de/Chronologie ; https://www.gmuend.at/de/Stadtplatz_5 ; https://www.bda.gv.at/dam/jcr%3A523949b4-28d9-47c5-a693-6daf97e968b3/Gmuend_Stadtzentrum_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Stadtplatz_und_Altes_Rathaus_Gmünd.jpg .",
+      "created_from": "SEO_SEQUENCE.md item 257",
       "discovery_scope": "global"
     }
   ],
