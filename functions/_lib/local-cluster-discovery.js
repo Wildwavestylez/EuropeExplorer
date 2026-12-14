@@ -28,7 +28,7 @@ export function localClusterDiscoveryHtml(lang,id){
  items=items.filter(d=>d.id!==current.id&&d.supported_languages.includes(lang));
  if(!items.length)return "";
  const cards=items.map(d=>{
-  const photo=LANDMARK_PHOTOS[d.id];
+  const photo=localLandmarkPhoto(d.id);
   const image=photo?'<span class="destination-local-card-media"><img src="'+esc(photo.src)+'" alt="" loading="lazy" decoding="async"></span>':"";
   return '<a class="destination-local-card" href="/'+lang+esc(d.route)+'"><span class="destination-local-card-copy"><strong>'+esc(name(d,lang))+'</strong><span>'+esc(d.discovery_scope==="local_cluster"?(TYPE[lang]?.[d.type]||d.type):t.hubLabel)+'</span></span>'+image+'</a>';
  }).join("");
@@ -116,6 +116,7 @@ nl:{hubTitle:"Ontdek de bezienswaardigheden van Svidník",hubIntro:"Speciale gid
  "at-vienna-state-opera":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Exterior_of_Vienna_State_Opera_House.jpg?width=1600",alt:"Vienna State Opera on the Ringstrasse",credit:"Yair Haklai",filePage:"https://commons.wikimedia.org/wiki/File:Exterior_of_Vienna_State_Opera_House.jpg",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
  ,"at-oetschergraeben":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg/1280px-Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",alt:"The Ötscherbach flowing through the rocky Ötschergräben gorge",credit:"Haeferl",filePage:"https://commons.wikimedia.org/wiki/File:Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 };
+export function localLandmarkPhoto(id){return LANDMARK_PHOTOS[id]||null;}
 const MITTERBACH_NATURE_COPY={
 cs:{hubTitle:"Objevujte přírodní místa v okolí Mitterbachu",hubIntro:"Samostatní průvodci po soutěskách, jezerech a dalších přírodních místech pod Ötscherem.",memberTitle:"Další přírodní místa v okolí Mitterbachu",memberIntro:"Pokračujte k dalším přírodním cílům v okolí nebo se vraťte na průvodce Mitterbachem.",parent:"Zpět na průvodce Mitterbachem",label:"Přírodní místo"},
 de:{hubTitle:"Naturziele rund um Mitterbach entdecken",hubIntro:"Eigene Reiseführer zu Schluchten, Seen und weiteren Naturorten am Ötscher.",memberTitle:"Weitere Naturziele rund um Mitterbach",memberIntro:"Entdecken Sie weitere Naturziele in der Umgebung oder kehren Sie zum Mitterbach-Reiseführer zurück.",parent:"Zurück zum Mitterbach-Reiseführer",label:"Naturziel"},
@@ -284,7 +285,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
   }).slice(0,8).map(link=>sourceRegistry.destinations.find(d=>d.id===link.id));
  }
  const card=(d,label,extra="")=>{
-  const photo=LANDMARK_PHOTOS[d.id];
+  const photo=localLandmarkPhoto(d.id);
   const image=photo?'<span class="destination-local-card-media"><img src="'+esc(photo.src)+'" alt="" loading="lazy" decoding="async"></span>':"";
   const credit=photo?.credit?'<span class="destination-local-photo-credit">Photo: '+esc(photo.credit)+' · <a href="'+esc(photo.filePage)+'" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="'+esc(photo.licenseUrl)+'" target="_blank" rel="license noopener noreferrer">'+esc(photo.license)+'</a></span>':"";
   return '<div class="destination-local-card-shell"><a class="destination-local-card destination-local-landmark-card '+extra+'" href="/'+lang+esc(d.route)+'"><span class="destination-local-card-copy"><strong>'+esc(name(d,lang))+'</strong><span>'+esc(label)+'</span></span>'+image+'</a>'+credit+'</div>';
