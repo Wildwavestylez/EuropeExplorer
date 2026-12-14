@@ -266,7 +266,7 @@ První společně potvrzené destinace v pořadí výroby:
 249. Hundertwasserhaus — HOTOVO
 250. Musikverein — HOTOVO
 251. Vídeňská radnice (Rathaus) — HOTOVO
-252. Dolní Rakousko – regionální rozcestník
+252. Dolní Rakousko – regionální rozcestník — HOTOVO
 253. Amstetten
 254. Baden
 255. Bruck an der Leitha
