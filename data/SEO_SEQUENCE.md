@@ -309,7 +309,7 @@ První společně potvrzené destinace v pořadí výroby:
 292. Zámek Schloss Hof — HOTOVO
 293. Zámek Eckartsau — HOTOVO
 294. Heidenreichstein — HOTOVO
-295. Litschau
+295. Litschau — HOTOVO
 296. Schrems
 297. Weitra
 298. Retz
