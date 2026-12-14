@@ -1,5 +1,5 @@
 {
-  "registry_version": 688,
+  "registry_version": 689,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23028,6 +23028,49 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-amstetten",
+      "name": "Amstetten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/amstetten",
+      "source_file": "functions/[lang]/places/austria/amstetten.js",
+      "coordinates": {
+        "lat": 48.12298,
+        "lon": 14.87121
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Amstetten",
+        "de": "Amstetten",
+        "en": "Amstetten",
+        "es": "Amstetten",
+        "fr": "Amstetten",
+        "it": "Amstetten",
+        "nl": "Amstetten"
+      },
+      "aliases": [
+        "Amstetten",
+        "Stadtgemeinde Amstetten",
+        "Amstetten in Niederösterreich"
+      ],
+      "editorial_notes": "Historické tržní město v jihozápadním Dolním Rakousku a regionální centrum Mostviertelu. Farnost sv. Štěpána vznikla v 11. století; tržní právo potvrdil král Rudolf roku 1276. Železniční spojení Westbahn (1858) a Kronprinz-Rudolf-Bahn (1872) urychlilo růst; po požáru roku 1877 získalo Amstetten roku 1897 městská práva. Charakteristickými stavbami jsou radnice z roku 1898 a vodárenská věž z roku 1908. Součástí dnešní obce je Ulmerfeld s hradem, jehož výstavba začala na konci 12. století.",
+      "created_from": "city_landing_page"
     }
   ],
   "version": 689
