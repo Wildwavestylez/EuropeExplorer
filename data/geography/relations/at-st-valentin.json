@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-st-valentin",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 70
+      }
+    ],
+    "de": [
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 70
+      }
+    ],
+    "en": [
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 70
+      }
+    ],
+    "es": [
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 70
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 70
+      }
+    ],
+    "it": [
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 70
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 70
+      }
+    ]
+  }
+}
