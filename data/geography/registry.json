@@ -1,5 +1,5 @@
 {
-  "registry_version": 718,
+  "registry_version": 719,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23631,7 +23631,53 @@
       ],
       "editorial_notes": "Významné okresní město a sídlo okresu Mödling v Dolním Rakousku na okraji Wienerwaldu, jižně od Vídně. První písemná zmínka pochází z 8. září 903 a uvádí podobu jména Medilihha. Ve 12. století bylo sídlem vedlejší větve Babenberků a významným obchodním a řemeslným centrem. Městská práva získalo 18. listopadu 1875. Dominantou historického centra je pozdně gotický trojlodní kostel sv. Otmara (St. Othmar), stavěný v letech 1454–1523; sousední románský karner je nejstarší dochovanou stavbou města. Ludwig van Beethoven pobýval v Mödlingu v letech 1818–1820 a pracoval zde mimo jiné na Missa solemnis. Arnold Schönberg žil v Bernhardgasse 6 v letech 1918–1925 a zde rozvíjel dvanáctitónovou kompoziční metodu. Reprezentativní mapový bod: historické centrum 48.085533,16.281657, zoom 17. Hero fotografie: C.Stadler/Bwag, Mödling - St.-Othmar-Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.moedling.at/Erste_urkundliche_Erwaehnung_Moedlings ; https://www.moedling.at/Pfarrkirche_St_Othmar ; https://www.moedling.at/Beethovenhaus_Hafnerhaus ; https://www.moedling.at/Schoenberg-Haus_Gedenkstock_15 ; https://commons.wikimedia.org/wiki/File:M%C3%B6dling_-_St.-Othmar-Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 265"
+    },
+    {
+      "id": "at-neunkirchen",
+      "name": "Neunkirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/neunkirchen",
+      "source_file": "functions/[lang]/places/austria/neunkirchen.js",
+      "coordinates": {
+        "lat": 47.72151,
+        "lon": 16.08031
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neunkirchen",
+        "de": "Neunkirchen",
+        "en": "Neunkirchen",
+        "es": "Neunkirchen",
+        "fr": "Neunkirchen",
+        "it": "Neunkirchen",
+        "nl": "Neunkirchen"
+      },
+      "aliases": [
+        "Neunkirchen",
+        "Neunkirchen, Austria",
+        "Neunkirchen, Lower Austria",
+        "Neunkirchen, Niederösterreich",
+        "Neunkirchen (Niederösterreich)"
+      ],
+      "editorial_notes": "Významné okresní město v jižním Dolním Rakousku, na okraji Steinfeldu u vstupu řeky Schwarzy do roviny. Archeologické nálezy dokládají osídlení od doby bronzové; v období přibližně 30–400 n. l. zde existovala rozsáhlá římská osada na Blätterstraße, důležité trase mezi Podunajím a alpskými zeměmi. První písemná zmínka pochází ze 17. prosince 1094 a vztahuje se k benediktinskému klášteru ve Vornbachu; název se podle městské historie vyvinul z „bei der niuwen kirchen“ (u nového kostela). Tržní a mincovní právo bylo potvrzeno roku 1136. Dominantou historického jádra je farní kostel Nanebevzetí Panny Marie (Mariae Himmelfahrt), s románskými pozůstatky z 13. století, raně gotickou trojlodní bazilikou ze 14. století a gotickým chórem z první poloviny 15. století; interiér má významné rokokové vybavení. Historický Hauptplatz zahrnuje renesanční měšťanské domy, gotickou kašnu a sloup Nejsvětější Trojice z roku 1725. Při požáru roku 1752 byly kostel a klášter téměř jedinými nepoškozenými stavbami. Neunkirchen získal městská práva 17. srpna 1920. Reprezentativní mapový bod: kostel Nanebevzetí 47.721510,16.080310, zoom 16. Hero fotografie: Robert F. Tobler, Parish Church Neunkirchen Lower Austria from SE on 2014-03-08.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.neunkirchen.gv.at/Geschichte ; https://www.neunkirchen.gv.at/Freizeit/Tourismus/Kulturparcours ; https://www.neunkirchen.gv.at/11_Roemisch-katholische_Pfarrkirche_Mariae_Himmelfahrt ; https://www.neunkirchen.gv.at/Freizeit/Tourismus ; https://commons.wikimedia.org/wiki/File:Parish_Church_Neunkirchen_Lower_Austria_from_SE_on_2014-03-08.jpg",
+      "created_from": "SEO_SEQUENCE.md item 266"
     }
   ],
-  "version": 698
+  "version": 699
 }
