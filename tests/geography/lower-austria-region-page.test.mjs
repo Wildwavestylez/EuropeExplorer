@@ -21,6 +21,8 @@ test("Lower Austria is a registered administrative regional guide", () => {
   assert.equal(region.name, "Lower Austria");
   assert.equal(region.type, "administrative");
   assert.equal(region.route, "/places/austria/lower-austria");
+  assert.equal(region.publication_status, "published");
+  assert.equal(region.deployment_verified, true);
   assert.equal(region.source_file, "functions/[lang]/places/austria/lower-austria.js");
   assert.deepEqual(region.country_codes, ["AT"]);
   assert.deepEqual(region.supported_languages, languages);
