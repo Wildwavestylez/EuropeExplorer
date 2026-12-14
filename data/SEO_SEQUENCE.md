@@ -1300,4 +1300,6 @@ První společně potvrzené destinace v pořadí výroby:
 1283. Passau – Dom St. Stephan – monumentální barokní katedrála v historickém centru města, proslulá mimořádnými chrámovými varhanami
 1284. Passau – Veste Oberhaus – rozsáhlá středověká pevnost na Georgsbergu nad Dunajem s muzeem a panoramatickým výhledem na město
 1285. Passau – Dreiflüsseeck – ikonické místo soutoku Dunaje, Innu a Ilzu
+1286. Passau – Altes Rathaus – historická radnice s věží, freskami a povodňovými značkami na nábřeží Dunaje
+1287. Passau – Wallfahrtskirche Mariahilf – významný poutní kostel a klášterní areál nad údolím Innu s krytým poutním schodištěm
 <!-- SEQUENCE_END -->
