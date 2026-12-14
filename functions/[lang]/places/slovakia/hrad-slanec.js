@@ -15,7 +15,7 @@ const PHOTO = {
   license: "CC BY-SA 3.0",
   licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
   width: 1280,
-  height: 1706
+  height: 956
 };
 const T = {
   cs: {
