@@ -508,7 +508,10 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
       assert.ok(html.includes('Burganlage_130537_in_A-2136_Laa_an_der_Thaya.jpg'), 'Laa castle hero photo is present for ' + locale)
       assert.ok(html.includes('Robert Heilinger'), 'photo author attribution is present for ' + locale)
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
-      const story = extractStory(html, 'Laa an der Thaya', locale)
+      const storyStart = html.indexOf('<p class="story-text">')
+      const storyEnd = html.indexOf('</p>', storyStart)
+      assert.ok(storyStart >= 0 && storyEnd > storyStart, 'Laa an der Thaya editorial story is present for ' + locale)
+      const story = html.slice(storyStart + '<p class="story-text">'.length, storyEnd).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
       assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
     }
   })
