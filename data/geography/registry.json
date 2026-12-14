@@ -1,5 +1,5 @@
 {
-  "registry_version": 713,
+  "registry_version": 714,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23492,6 +23492,51 @@
       ],
       "editorial_notes": "Významné okresní město v údolí Traisen, jehož vývoj zásadně ovlivnilo cisterciácké opatství založené roku 1202 babenberským vévodou Leopoldem VI. Klášterní bazilika je 83 m dlouhá a patří k největším kostelům Dolního Rakouska. Ve středověkém skriptoriu vznikl rukopis Concordantiae caritatis opata Ulricha z Lilienfeldu. Pečeť potvrzovací listiny z roku 1230 je prvním oficiálním dokladem rakouského Bindenschildu. Tržní osada Marktl doložena kolem 1390; Lilienfeld získal právo městyse 1854 a statut města 1974. Reprezentativní bod klášterního areálu 48.012670,15.598510, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Lilienfeld Stiftskomplex.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.lilienfeld.at/Lilienfeld_und_seine_Geschichte ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://commons.wikimedia.org/wiki/File:Lilienfeld_Stiftskomplex.JPG",
       "created_from": "SEO_SEQUENCE.md item 262"
+    },
+    {
+      "id": "at-melk",
+      "name": "Melk",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/melk",
+      "source_file": "functions/[lang]/places/austria/melk.js",
+      "coordinates": {
+        "lat": 48.228196,
+        "lon": 15.330514
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Melk",
+        "de": "Melk",
+        "en": "Melk",
+        "es": "Melk",
+        "fr": "Melk",
+        "it": "Melk",
+        "nl": "Melk"
+      },
+      "aliases": [
+        "Melk",
+        "Melk, Austria",
+        "Melk, Lower Austria",
+        "Melk, Niederösterreich"
+      ],
+      "editorial_notes": "Významné město Dolního Rakouska na Dunaji, doložené roku 831 jako Medilica. Na někdejším babenberském hradním návrší vzniklo benediktinské opatství; markrabě Leopold II. je předal mnichům roku 1089 a komunita zde od té doby žije nepřetržitě. Barokní přestavba areálu začala po roce 1701 podle plánů Jakoba Prandtauera. K nejvýznamnějším prostorům patří klášterní kostel a knihovna s přibližně 100 000 svazky, 1 800 rukopisy a 750 prvotisky. Melk získal statut města roku 1898. Leží na západním vstupu do Wachau, kulturní krajiny mezi Melkem a Kremží zapsané na seznam UNESCO roku 2000. Reprezentativní bod opatství 48.228196,15.330514, mapový výřez zoom 16. Hero fotografie: Tournasol7, Melk Abbey (6).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.melk.gv.at/de/Tourismus/Ueber_Melk/Melk_Historisch ; https://www.stiftmelk.at/en/monastery-order/history/ ; https://www.stiftmelk.at/en/library-collections/melk-abbey-library/ ; https://whc.unesco.org/en/list/970 ; https://commons.wikimedia.org/wiki/File:Melk_Abbey_(6).jpg",
+      "created_from": "SEO_SEQUENCE.md item 263"
     }
   ],
   "version": 694
