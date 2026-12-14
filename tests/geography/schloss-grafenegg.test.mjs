@@ -21,7 +21,7 @@ test("Schloss Grafenegg has seven localized SSR pages and local landmark members
   assert.ok(html.includes("Uoaei1"),lang+" photo author");
   assert.ok(html.includes('width="5905" height="3937"'),lang+" full uncropped hero dimensions");
   assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo license");
-  assert.ok(html.includes("https://www.grafenegg.com/de/schloss"),lang+" official source");
+  assert.ok(html.includes(lang==="en"?"https://www.grafenegg.com/en/castle":"https://www.grafenegg.com/de/schloss"),lang+" official source");
   assert.ok(html.includes("view=map")&&html.includes("lat=48.4286325")&&html.includes("lon=15.7463439")&&html.includes("zoom=16"),lang+" map deep link");
   assert.ok(html.includes('href="/'+lang+'/places/austria/krems-an-der-donau"'),lang+" parent city link");
   assert.ok(html.includes('href="/'+lang+'/places/austria/stift-goettweig"'),lang+" nearest local landmark link");
