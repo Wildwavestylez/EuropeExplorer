@@ -253,7 +253,7 @@ První společně potvrzené destinace v pořadí výroby:
 236. Slovenský ráj — HOTOVO
 237. Zádielska tiesňava — HOTOVO
 238. Zemplínska šírava — HOTOVO
-239. Slovenský Tokaj
+239. Slovenský Tokaj — HOTOVO
 240. Herliansky gejzír
 241. Morské oko
 242. Vídeňská státní opera
