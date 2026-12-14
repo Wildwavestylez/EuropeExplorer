@@ -1375,4 +1375,16 @@ První společně potvrzené destinace v pořadí výroby:
 1358. Burg Parsberg – dochovaný hradní a zámecký areál, připomínající dějiny rytířského rodu Parsbergů a tvořící dominantu města
 1359. Wallfahrtskirche Maria Heil der Kranken am Habsberg – rokokový poutní kostel z 18. století na výrazném návrší s dlouhou poutní tradicí a výhledy do krajiny
 1360. Ludwig-Donau-Main-Kanal – historická vodní cesta z 19. století s dochovanými plavebními komorami a technickými památkami mezi Dunajem a Mohanem
+1361. Neustadt an der Waldnaab – okresní město s historickým centrem, Lobkowiczkým zámkem a barokní zahradou
+1362. Vohenstrauß – historické město s renesančním zámkem Friedrichsburg a dochovaným městským jádrem
+1363. Windischeschenbach – historické město u údolí Waldnaabtal s výraznou místní částí Neuhaus
+1364. Pleystein – historické město s poutním kostelem na mimořádném křemencovém vrchu Kreuzberg
+1365. Grafenwöhr – historické město s výraznou vojenskou historií a charakteristickou vodárenskou věží
+1366. Eschenbach in der Oberpfalz – historické město s tradičním centrem u rybniční krajiny Großer Rußweiher
+1367. Neustadt am Kulm – malé historické město pod výrazným vulkanickým vrchem Rauher Kulm
+1368. Pressath – historické město v západní části okresu s tradičním městským centrem
+1369. Leuchtenberg – historický trh s dominantní hradní zříceninou Burg Leuchtenberg
+1370. Kloster Speinshart – významný barokní klášterní areál s mimořádným klášterním kostelem
+1371. KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti
+1372. Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou
 <!-- SEQUENCE_END -->
