@@ -1,5 +1,5 @@
 {
-  "registry_version": 634,
+  "registry_version": 635,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21738,7 +21738,54 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v okrese Rožňava, Košický kraj, v údolí Dobšinského potoka na jižním okraji Slovenského ráje a ve Slovenském rudohorí. Městská práva získala roku 1326, tržní privilegium 1417. Historický rozvoj určilo dobývání železných a měděných rud, později kobaltovo-niklových rud vyvážených do Anglie; město mělo hamry, hutě a vysoké pece a bylo významným centrem uherského železářství. Roku 1584 město vyplenil osmanský vpád. Evangelický kostel má středověké jádro z 15. století a fresky včetně vyobrazení Hildegardy z Bingenu. Dobšinská ledová jeskyně byla objevena Eugenem Ruffínyim roku 1870; od roku 2000 je součástí světového dědictví UNESCO Caves of Aggtelek Karst and Slovak Karst. Reprezentativní souřadnice města: 48.82073,20.36988 (GeoNames); mapový výřez historického centra u evangelického kostela: 48.819519,20.363870, zoom 16. Hlavní fotografie: evangelický kostel; IDD5000, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://dobsina.sk/en/about-dobsina ; https://dobsina.sk/en/history ; https://dobsina.sk/en/landmarks ; https://dobsina.sk/en/visiting-dobsina ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d7e6c993-4e4f-46f9-95cd-e101202d0cda ; https://www.geonames.org/724893 ; https://commons.wikimedia.org/wiki/File:Dobsina_-_Evanjelicky_kostol_-_2023.jpg"
+    },
+    {
+      "id": "sk-velke-kapusany",
+      "name": "Veľké Kapušany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/velke-kapusany",
+      "source_file": "functions/[lang]/places/slovakia/velke-kapusany.js",
+      "coordinates": {
+        "lat": 48.55197,
+        "lon": 22.08036
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veľké Kapušany",
+        "de": "Veľké Kapušany",
+        "en": "Veľké Kapušany",
+        "es": "Veľké Kapušany",
+        "fr": "Veľké Kapušany",
+        "it": "Veľké Kapušany",
+        "nl": "Veľké Kapušany"
+      },
+      "aliases": [
+        "Veľké Kapušany",
+        "Velke Kapusany",
+        "Nagykapos",
+        "Nagy-Kapos",
+        "Veľké Kapušany, Slovakia",
+        "Veľké Kapušany, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Michalovce, Košický kraj, v historickém regionu Použie na Východoslovenské nížině mezi řekami Uh, Latorica a Laborec. První důvěryhodná písemná zmínka o sídle Copus pochází z roku 1214. Název souvisí s maďarským kapu (brána). Roku 1274 získala větší část tržní právo, ve 14. století se zde konala zasedání Užské stolice, roku 1420 je doloženo označení oppidum a roku 1430 povýšení na město. Město má pestré slovenské, maďarské a rusínské dědictví. V centru stojí reformovaný kostel z konce 18. století (oficiální web města uvádí 1784; odborný památkový přehled 1787) a klasicistní kostel sv. Šimona a Judy z roku 1807. Jižní část města zasahuje do CHKO Latorica; centrální část chráněného území byla roku 1993 zařazena mezi mezinárodně významné mokřady Ramsar. Reprezentativní souřadnice města 48.55197,22.08036 (GeoNames populated place). Mapový výřez 48.5535,22.0728, zoom 15, zvolený tak, aby zahrnul reformovaný kostel i hlavní historickou oblast. Hlavní fotografie: reformovaný kostel ve Veľkých Kapušanoch; Abbalazs, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vkapusany.sk/o-meste-0.html ; https://www.vkapusany.sk/historia-0/ll/0/sm/0/.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_0a1d8110-3301-4b7e-afe5-a057a2578b83 ; https://www.geonames.org/723265/ve-k-kapu-any.html ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kalvinsky-kostol ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kostol-sv-simona-a-judu ; https://commons.wikimedia.org/wiki/File:Reformed_church_in_Veľké_Kapušany_(Michalovce_District)_01.jpg"
     }
   ],
-  "version": 553
+  "version": 554
 }
