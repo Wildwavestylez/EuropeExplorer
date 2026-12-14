@@ -296,7 +296,7 @@ První společně potvrzené destinace v pořadí výroby:
 279. Ebreichsdorf — HOTOVO
 280. Traiskirchen — HOTOVO
 281. Klášter Heiligenkreuz — HOTOVO
-282. Hainburg an der Donau
+282. Hainburg an der Donau — HOTOVO
 283. Schwechat
 284. Fischamend
 285. Mannersdorf am Leithagebirge
