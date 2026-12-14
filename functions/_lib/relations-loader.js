@@ -5,6 +5,7 @@ const loaders = {
   "at-baden": () => import("../../data/geography/relations/at-baden.json", { assert: { type: "json" } }),
   "at-bruck-an-der-leitha": () => import("../../data/geography/relations/at-bruck-an-der-leitha.json", { assert: { type: "json" } }),
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),
+  "at-gmuend": () => import("../../data/geography/relations/at-gmuend.json", { assert: { type: "json" } }),
   "at-graz": () => import("../../data/geography/relations/at-graz.json", { assert: { type: "json" } }),
   "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
