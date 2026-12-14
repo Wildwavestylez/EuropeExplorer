@@ -4,6 +4,7 @@ const CENTER = { lat: "48.20327", lon: "16.36921", zoom: "17" };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {"cs":"Rakousko","de":"Österreich","en":"Austria","es":"Austria","fr":"Autriche","it":"Austria","nl":"Oostenrijk"};
 const CITY = {"cs":"Vídeňská státní opera","de":"Wiener Staatsoper","en":"Vienna State Opera","es":"Ópera Estatal de Viena","fr":"Opéra d’État de Vienne","it":"Opera di Stato di Vienna","nl":"Weense Staatsopera"};
+const PARENT_CITY = {"cs":"Vídeň","de":"Wien","en":"Vienna","es":"Viena","fr":"Vienne","it":"Vienna","nl":"Wenen"};
 const PHOTO = {
   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Exterior_of_Vienna_State_Opera_House.jpg?width=1600",
   "filePage": "https://commons.wikimedia.org/wiki/File:Exterior_of_Vienna_State_Opera_House.jpg",
@@ -179,10 +180,10 @@ export async function onRequestGet({ params }) {
     (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>'
   ).join("");
   const jsonLd = [
-    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Wiener Staatsoper","Vienna State Opera","Vienna Court Opera","Wiener Hofoper"],containedInPlace:{"@type":"City",name:parent[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:48.20327,longitude:16.36921},address:{"@type":"PostalAddress",streetAddress:"Opernring 2",postalCode:"1010",addressLocality:"Vienna",addressCountry:"AT"}},
+    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Wiener Staatsoper","Vienna State Opera","Vienna Court Opera","Wiener Hofoper"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:48.20327,longitude:16.36921},address:{"@type":"PostalAddress",streetAddress:"Opernring 2",postalCode:"1010",addressLocality:"Vienna",addressCountry:"AT"}},
     {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
       {"@type":"ListItem",position:1,name:COUNTRY[lang],item:SITE+"/"+lang+"/places/austria"},
-      {"@type":"ListItem",position:2,name:parent[lang],item:SITE+"/"+lang+"/places/austria/vienna"},
+      {"@type":"ListItem",position:2,name:PARENT_CITY[lang],item:SITE+"/"+lang+"/places/austria/vienna"},
       {"@type":"ListItem",position:3,name:CITY[lang],item:canonical}
     ]}
   ];
@@ -204,10 +205,11 @@ export async function onRequestGet({ params }) {
     '<body><div class="shell">',
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
     '<main>',
-    '<section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/austria">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + '/places/austria/vienna">' + escapeHtml(parent[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + escapeHtml(CITY[lang]) + '</span></nav>',
+    '<section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/austria">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + '/places/austria/vienna">' + escapeHtml(PARENT_CITY[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + escapeHtml(CITY[lang]) + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>' + escapeHtml(CITY[lang]) + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang).replace(/&/g, '&amp;') + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
     '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1280" height="960" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">' + PHOTO.author + ' / Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
+    '<section class="visit" style="padding:34px clamp(24px,12vw,190px) 48px;background:#142437;border-top:1px solid #293b4c"><div style="max-width:900px;margin:auto"><h2 style="font:700 26px Manrope,sans-serif;color:#f4f1e9">' + escapeHtml(t.visitTitle) + '</h2><p style="color:#b8c5cd;line-height:1.8">' + escapeHtml(t.visitText) + '</p><p><a style="color:#f1c08d;margin-right:18px" href="https://www.wiener-staatsoper.at/en/" target="_blank" rel="noopener noreferrer">' + escapeHtml(t.officialLabel) + ' ↗</a><a style="color:#f1c08d" href="https://www.wiener-staatsoper.at/en/guided-tours/" target="_blank" rel="noopener noreferrer">' + escapeHtml(t.tourLabel) + ' ↗</a></p></div></section>',
     '</main>',
     '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/' + lang + '/places/austria/vienna">' + escapeHtml(t.back) + ' ↗</a></footer>',
     '</div></body></html>'
