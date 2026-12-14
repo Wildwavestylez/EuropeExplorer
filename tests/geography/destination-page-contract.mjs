@@ -462,6 +462,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/wachau-cultural-landscape.js', slug: '/places/austria/wachau-cultural-landscape', name: 'Wachau – kulturní krajina UNESCO', lat: '48.36444444', lon: '15.43416667', mapLat: '48.36444444', mapLon: '15.43416667', entityType: 'Place' },
   { file: 'austria/schloss-grafenegg.js', slug: '/places/austria/schloss-grafenegg', name: 'Grafenegg Castle', lat: '48.4286325', lon: '15.7463439', mapLat: '48.4286325', mapLon: '15.7463439', entityType: 'TouristAttraction' },  { file: 'austria/hainfeld.js', slug: '/places/austria/hainfeld', name: 'Hainfeld', lat: '48.034750', lon: '15.773160', mapLat: '48.034750', mapLon: '15.773160', entityType: 'City' },
   { file: 'austria/traisen.js', slug: '/places/austria/traisen', name: 'Traisen', lat: '48.041360', lon: '15.609190', mapLat: '48.041360', mapLon: '15.609190', entityType: 'City' },
+  { file: 'austria/mitterbach-am-erlaufsee.js', slug: '/places/austria/mitterbach-am-erlaufsee', name: 'Mitterbach am Erlaufsee', lat: '47.814730', lon: '15.295740', mapLat: '47.814730', mapLon: '15.295740', entityType: 'City' },
 
 ])
 
