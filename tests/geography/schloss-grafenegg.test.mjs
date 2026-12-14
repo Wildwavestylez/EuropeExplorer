@@ -5,6 +5,7 @@ import registry from "../../data/geography/registry.json" with {type:"json"};
 
 import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
 import {onRequestGet} from "../../functions/[lang]/places/austria/schloss-grafenegg.js";
+import {onRequestGet as kremsRequest} from "../../functions/[lang]/places/austria/krems-an-der-donau.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
@@ -51,4 +52,16 @@ test("Grafenegg local relation shard is registered and correctly ranked",async()
 test("Grafenegg is in all seven sitemap locales",()=>{
  const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
  for(const lang of locales)assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+route),lang+" sitemap");
+});
+
+test("Krems hub renders Grafenegg and Göttweig landmark cards with credited photos",async()=>{
+ for(const lang of locales){
+  const response=await kremsRequest({params:{lang}});assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes('href="/'+lang+route+'"'),lang+" Grafenegg hub link");
+  assert.ok(html.includes("Grafenegg_Schloss_20160819_01.jpg"),lang+" Grafenegg card image");
+  assert.ok(html.includes("Uoaei1"),lang+" Grafenegg card credit");
+  assert.ok(html.includes('href="/'+lang+'/places/austria/stift-goettweig"'),lang+" Göttweig hub link");
+  assert.ok(html.includes("Aerial_image_of_the_G%C3%B6ttweig_Abbey"),lang+" Göttweig card image");
+ }
 });

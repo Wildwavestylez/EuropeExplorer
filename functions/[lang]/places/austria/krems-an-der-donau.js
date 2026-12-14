@@ -1,6 +1,5 @@
-import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
-import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
+import { localLandmarkDiscoveryHtml } from '../../../_lib/local-cluster-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/krems-an-der-donau'
@@ -294,17 +293,7 @@ export async function onRequestGet({ params }) {
   const relations = await getDestinationRelations(DESTINATION_ID)
   const related = relations?.[lang] || []
   const relatedCards = renderRelatedCards(related, lang, t)
-  const landmarks = destinationRegistry.destinations.filter(item => item.parent_id === DESTINATION_ID && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status) && item.route && item.supported_languages?.includes(lang))
-  const landmarkCards = landmarks.map(item => {
-    const photo = destinationPhotoIndex.photos?.[item.id]
-    const name = escapeHtml(item.localized_names?.[lang] || item.name)
-    const card = '<a class="landmark-card" href="/' + lang + escapeHtml(item.route) + '"><span class="landmark-name">' + name + ' <span aria-hidden="true">↗</span></span>' + (photo ? '<img src="' + escapeHtml(photo.src) + '" alt="" loading="lazy" decoding="async" width="160" height="112">' : '') + '</a>'
-    const credit = photo ? '<span class="landmark-credit">Photo: ' + escapeHtml(photo.author) + ' · <a href="' + escapeHtml(photo.filePage) + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + escapeHtml(photo.licenseUrl) + '" target="_blank" rel="license noopener noreferrer">' + escapeHtml(photo.license) + '</a></span>' : ''
-    return '<article class="landmark-item">' + card + credit + '</article>'
-  }).join('')
-  const landmarkSection = landmarks.length
-    ? '<section class="landmarks" aria-labelledby="landmarks-title"><h2 id="landmarks-title">' + escapeHtml(t.landmarksHeading) + '</h2><p>' + escapeHtml(t.landmarksIntro) + '</p><div class="landmark-grid">' + landmarkCards + '</div></section>'
-    : ''
+  const landmarkSection = await localLandmarkDiscoveryHtml(lang, DESTINATION_ID)
 
   const html = `<!doctype html>
 <html lang="${lang}">
