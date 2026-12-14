@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-stockerau",
+      "name": "Stockerau",
+      "route": "/places/austria/stockerau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3861,
+        "lon": 16.2113
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stockerau",
+        "de": "Stockerau",
+        "en": "Stockerau",
+        "es": "Stockerau",
+        "fr": "Stockerau",
+        "it": "Stockerau",
+        "nl": "Stockerau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-strasshof-an-der-nordbahn",
       "name": "Strasshof an der Nordbahn",
       "route": "/places/austria/strasshof-an-der-nordbahn",
