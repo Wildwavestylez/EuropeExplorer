@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-stift-heiligenkreuz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ]
+  }
+}
