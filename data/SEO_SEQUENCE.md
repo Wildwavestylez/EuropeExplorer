@@ -282,7 +282,7 @@ První společně potvrzené destinace v pořadí výroby:
 265. Mödling — HOTOVO
 266. Neunkirchen — HOTOVO
 267. St. Pölten — HOTOVO
-268. Scheibbs
+268. Scheibbs — HOTOVO
 269. Tulln an der Donau
 270. Waidhofen an der Thaya
 271. Wiener Neustadt
