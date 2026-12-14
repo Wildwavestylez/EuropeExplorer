@@ -1416,4 +1416,22 @@ První společně potvrzené destinace v pořadí výroby:
 1399. Schloss Wörth an der Donau – historický zámecký komplex nad Dunajem s kořeny ve středověkém hradě
 1400. Höllbachtal – Die Hölle – divoké chráněné údolí s mohutnými žulovými balvany, lesem a potokem
 1401. Kloster Frauenzell – bývalé benediktinské opatství s barokním kostelem a historií klášterního života
+1402. Burglengenfeld – historické město nad Naabou s výrazným hradem a zachovalým městským jádrem
+1403. Maxhütte-Haidhof – město s průmyslovou historií spojenou s někdejší železárnou Maxhütte
+1404. Nabburg – mimořádně zachovalé středověké město s hradbami, branami a gotickým kostelem
+1405. Neunburg vorm Wald – historické město s městským opevněním, hradem a kulturní tradicí
+1406. Nittenau – historické město na řece Regen s vazbami na okolní hrady a říční krajinu
+1407. Oberviechtach – historické město spojené s hornickou minulostí a tradicí těžby zlata
+1408. Pfreimd – historické město na soutoku řek Pfreimd a Naab s významnými sakrálními památkami
+1409. Schönsee – historické pohraniční město v krajině Hornofalckého lesa
+1410. Schwandorf – Große Kreisstadt s historickým centrem, Blasturmem a dědictvím hornictví a průmyslu
+1411. Teublitz – historické město na jihu okresu s tradičním centrem a zámeckým dědictvím
+1412. Bruck in der Oberpfalz – historický trh v údolí řeky, s tradičním centrem a regionální historií
+1413. Schwarzenfeld – historický trh na řece Naab s významnými sakrálními památkami
+1414. Oberpfälzer Freilandmuseum Neusath-Perschen – muzeum v přírodě představující historickou venkovskou architekturu a život Horní Falce
+1415. Burg Haus Murach – středověký hradní areál nad krajinou u Oberviechtachu
+1416. Burg Stockenfels – romantická hradní zřícenina nad údolím řeky Regen, opředená pověstmi
+1417. Burg Trausnitz im Tal – historický hradní areál v údolí řeky Pfreimd
+1418. Historische Felsenkeller Schwandorf – rozsáhlý historický systém podzemních sklepů spojený s pivovarnictvím a skladováním
+1419. Schloss Guteneck – historický zámecký areál s gotickými kořeny a pozdějšími stavebními úpravami
 <!-- SEQUENCE_END -->
