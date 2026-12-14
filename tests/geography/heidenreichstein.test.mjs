@@ -69,6 +69,8 @@ test('Heidenreichstein has eight generated nearest destinations and seven sitema
   assert.ok(relations)
   for (const locale of locales) {
     assert.equal(relations[locale].length, 8, locale + ': exactly eight nearest destinations')
+    assert.equal(new Set(relations[locale].map(item => item.id)).size, 8, locale + ': nearest destinations are unique')
+    assert.ok(!relations[locale].some(item => item.id === id), locale + ': current city is excluded from its own nearest list')
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ': sitemap entry')
   }
 })
