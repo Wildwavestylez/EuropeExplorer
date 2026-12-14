@@ -1,5 +1,5 @@
 {
-  "registry_version": 745,
+  "registry_version": 746,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -24573,6 +24573,56 @@
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-carnuntum",
+      "name": "Římské město Carnuntum",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/carnuntum",
+      "source_file": "functions/[lang]/places/austria/carnuntum.js",
+      "coordinates": {
+        "lat": 48.113188,
+        "lon": 16.861547
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Římské město Carnuntum",
+        "de": "Römerstadt Carnuntum",
+        "en": "Roman City of Carnuntum",
+        "es": "Ciudad romana de Carnuntum",
+        "fr": "Ville romaine de Carnuntum",
+        "it": "Città romana di Carnuntum",
+        "nl": "Romeinse stad Carnuntum"
+      },
+      "aliases": [
+        "Carnuntum",
+        "Römerstadt Carnuntum",
+        "Roman City of Carnuntum",
+        "Archaeological Park Carnuntum",
+        "Archäologischer Park Carnuntum",
+        "Ciudad romana de Carnuntum",
+        "Ville romaine de Carnuntum",
+        "Città romana di Carnuntum",
+        "Romeinse stad Carnuntum"
+      ],
+      "editorial_notes": "Samostatná archeologická a historická památková destinace bez mateřského uzlu obce Petronell-Carnuntum či Bad Deutsch-Altenburg; zůstává samostatnou destinací v globální evropské discovery síti. Carnuntum vzniklo jako římské vojenské stanoviště na dunajské hranici na počátku 1. století; zimní tábor je spojován s císařem Tiberiem. Z vojenského zázemí vyrostlo významné město na křižovatce Dunajského limitu a Jantarové stezky. Císař Marcus Aurelius zde pobýval ve 2. století; roku 308 se zde konala významná konference císařů. Archeologická krajina leží mezi Petronell-Carnuntum a Bad Deutsch-Altenburg. Římská městská čtvrť obsahuje vědecky podložené rekonstrukce domů, vily a lázní na původním místě; dalšími výraznými památkami jsou civilní a vojenský amfiteátr a pozdně antické Heidentor. Reprezentativní bod 48.113188,16.861547 odpovídá římské městské čtvrti a návštěvnickému areálu na Hauptstraße 1A; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Petronell - Freilichtmuseum.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.carnuntum.at/cs/roman_quarter ; https://www.carnuntum.at/en/archaeologische-sehenswuerdigkeiten ; https://www.carnuntum.at/en/gettingthere ; https://www.austria.info/en-us/locations/roman-city-carnuntum/ ; https://commons.wikimedia.org/wiki/File:Petronell_-_Freilichtmuseum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 286",
       "discovery_scope": "global"
     }
   ],
