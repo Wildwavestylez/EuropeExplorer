@@ -7,6 +7,7 @@ import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-lo
 import {onRequestGet} from "../../functions/[lang]/places/austria/stift-goettweig.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
+import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/stift-goettweig",destination=registry.destinations.find(d=>d.id==="at-stift-goettweig");
 const names={cs:"Klášter Göttweig",de:"Stift Göttweig",en:"Göttweig Abbey",es:"Abadía de Göttweig",fr:"Abbaye de Göttweig",it:"Abbazia di Göttweig",nl:"Abdij Göttweig"};
 test("Göttweig Abbey has seven localized SSR pages and local landmark membership",async()=>{
