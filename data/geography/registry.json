@@ -1,5 +1,5 @@
 {
-  "registry_version": 635,
+  "registry_version": 636,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21785,7 +21785,55 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v okrese Michalovce, Košický kraj, v historickém regionu Použie na Východoslovenské nížině mezi řekami Uh, Latorica a Laborec. První důvěryhodná písemná zmínka o sídle Copus pochází z roku 1214. Název souvisí s maďarským kapu (brána). Roku 1274 získala městská privilegia včetně svobodné volby rychtáře a plné soudní pravomoci, ve 14. století se zde konala zasedání Užské stolice, roku 1420 je doloženo označení oppidum a roku 1430 povýšení na město. Město má pestré slovenské, maďarské a rusínské dědictví. V centru stojí reformovaný kostel z konce 18. století (oficiální web města uvádí 1784; odborný památkový přehled 1787) a klasicistní kostel sv. Šimona a Judy z roku 1807. Jižní část města zasahuje do CHKO Latorica; centrální část chráněného území byla roku 1993 zařazena mezi mezinárodně významné mokřady Ramsar. Reprezentativní souřadnice města 48.55197,22.08036 (GeoNames populated place). Mapový výřez 48.5535,22.0728, zoom 15, zvolený tak, aby zahrnul reformovaný kostel i hlavní historickou oblast. Hlavní fotografie: reformovaný kostel ve Veľkých Kapušanoch; Abbalazs, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vkapusany.sk/o-meste-0.html ; https://www.vkapusany.sk/historia-0/ll/0/sm/0/.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_0a1d8110-3301-4b7e-afe5-a057a2578b83 ; https://www.geonames.org/723265/ve-k-kapu-any.html ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kalvinsky-kostol ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kostol-sv-simona-a-judu ; https://commons.wikimedia.org/wiki/File:Reformed_church_in_Veľké_Kapušany_(Michalovce_District)_01.jpg Doplňkový pramen k výsadám z roku 1274: https://www.vkapusany.sk/download_file_f.php?id=1767938#page=17."
+    },
+    {
+      "id": "sk-cierna-nad-tisou",
+      "name": "Čierna nad Tisou",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/cierna-nad-tisou",
+      "source_file": "functions/[lang]/places/slovakia/cierna-nad-tisou.js",
+      "coordinates": {
+        "lat": 48.4187995,
+        "lon": 22.0866839
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čierna nad Tisou",
+        "de": "Čierna nad Tisou",
+        "en": "Čierna nad Tisou",
+        "es": "Čierna nad Tisou",
+        "fr": "Čierna nad Tisou",
+        "it": "Čierna nad Tisou",
+        "nl": "Čierna nad Tisou"
+      },
+      "aliases": [
+        "Čierna nad Tisou",
+        "Cierna nad Tisou",
+        "Čierna",
+        "Csernő",
+        "Tiszacsernyő",
+        "Čierna nad Tisou, Slovakia",
+        "Čierna nad Tisou, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Trebišov, Košický kraj, v jihovýchodním cípu Východoslovenské nížiny poblíž trojmezí Slovenska, Ukrajiny a Maďarska. Samotné moderní město vzniklo roku 1946 jako železniční překladiště pro výměnu zboží mezi Československem a Sovětským svazem; městský status získalo v roce 1968. V roce 1947 sehrálo překladiště významnou roli při přepravě obilí během velkého sucha, později se zde překládala ropa, stroje a hnojiva. Ve dnech 29. července až 1. srpna 1968 se zde konala zásadní jednání československého a sovětského vedení, známá jako jednání v Čierné nad Tisou. V katastru města jsou doloženy archeologické nálezy ze starší doby bronzové, halštatské žárové hroby a pohřebiště s jezdeckými hroby z 9.–10. století. Reprezentativní souřadnice města 48.4187995,22.0866839 (OMA/OSM centroid). Mapový výřez 48.4194086,22.0878628, zoom 15, zaměřený na železniční stanici a historické jádro. Hlavní fotografie: staniční budova v Čiernej nad Tisou; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ciernanadtisou.sk/historia ; https://www.ciernanadtisou.sk/sucasnost ; https://www.ciernanadtisou.sk/dokumenty/phsr2021.pdf ; https://www.zsr.sk/sluzby-verejnosti/pre-cestujucich/zoznam-stanic?id=138602 ; https://hpb.univie.ac.at/themendossiers-zur-historisch-politischen-bildung/1968-prag/fachwissenschaftlicher-teil/die-politische-entwicklung/ ; https://commons.wikimedia.org/wiki/File:Čierna_nad_Tisou,Železniční_stanice.jpg"
     }
   ],
-  "version": 554
+  "version": 555
 }
