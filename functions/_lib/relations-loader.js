@@ -48,6 +48,7 @@ const loaders = {
   "at-muckenkogel-hinteralm": () => import("../../data/geography/relations/at-muckenkogel-hinteralm.json", { assert: { type: "json" } }),
   "at-neunkirchen": () => import("../../data/geography/relations/at-neunkirchen.json", { assert: { type: "json" } }),
   "at-poechlarn": () => import("../../data/geography/relations/at-poechlarn.json", { assert: { type: "json" } }),
+  "at-poysdorf": () => import("../../data/geography/relations/at-poysdorf.json", { assert: { type: "json" } }),
   "at-pulkau": () => import("../../data/geography/relations/at-pulkau.json", { assert: { type: "json" } }),
   "at-retz": () => import("../../data/geography/relations/at-retz.json", { assert: { type: "json" } }),
   "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),

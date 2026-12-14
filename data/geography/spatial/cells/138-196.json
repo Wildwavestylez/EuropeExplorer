@@ -504,6 +504,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-poysdorf",
+      "name": "Poysdorf",
+      "route": "/places/austria/poysdorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.66902,
+        "lon": 16.62958
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poysdorf",
+        "de": "Poysdorf",
+        "en": "Poysdorf",
+        "es": "Poysdorf",
+        "fr": "Poysdorf",
+        "it": "Poysdorf",
+        "nl": "Poysdorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-schwechat",
       "name": "Schwechat",
       "route": "/places/austria/schwechat",
