@@ -1,5 +1,5 @@
 {
-  "registry_version": 795,
+  "registry_version": 796,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26489,6 +26489,53 @@
       ],
       "editorial_notes": "Historické město v okrese Melk na pravém břehu Dunaje, v krajině Nibelungengau. V římské době zde stálo opevněné Arelape u ústí Erlaufu; území daroval roku 832 Ludvík Němec řezenskému biskupství a jméno Bechlare je doloženo roku 1043. Město je tradičně ztotožňováno s Bechelaren z Písně o Nibelunzích, sídlem markraběte Rüdigera. V 16. století prosperovalo obchodem se železem a vínem; požár roku 1766 zničil velkou část města. Roku 1886 se zde narodil Oskar Kokoschka. Reprezentativní mapový bod: historické centrum s farním kostelem, 48.2133,15.2075, zoom 16. Hero fotografie: Pöchlarn an der Donau.jpg, Stadtgemeinde Pöchlarn, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.poechlarn.at/Stadtgeschichte ; https://www.poechlarn.at/Buergerservice/Wissenswertes ; https://www.niederoesterreich.at/gemeinde/poechlarn ; https://www.poechlarn.at/Oskar_Kokoschka_Geburtshaus ; https://commons.wikimedia.org/wiki/File:P%C3%B6chlarn_an_der_Donau.jpg",
       "created_from": "SEO_SEQUENCE.md item 325",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-maria-taferl",
+      "name": "Maria Taferl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-taferl",
+      "source_file": "functions/[lang]/places/austria/maria-taferl.js",
+      "coordinates": {
+        "lat": 48.22547,
+        "lon": 15.15839
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Taferl",
+        "de": "Maria Taferl",
+        "en": "Maria Taferl",
+        "es": "Maria Taferl",
+        "fr": "Maria Taferl",
+        "it": "Maria Taferl",
+        "nl": "Maria Taferl"
+      },
+      "aliases": [
+        "Maria Taferl",
+        "Wallfahrtsort Maria Taferl",
+        "Maria Taferl pilgrimage basilica",
+        "Wallfahrtsbasilika Maria Taferl",
+        "Maria Taferl, Lower Austria",
+        "Maria Taferl, Niederösterreich"
+      ],
+      "editorial_notes": "Tržní obec a významné mariánské poutní místo na vyvýšené terase nad Dunajem v krajině Nibelungengau. Poutní tradice se váže k dubu a vyprávění o uzdravení pastýře Thomase Pachmanna roku 1633; základní kámen poutního kostela byl položen 1660 a bazilika vysvěcena 1724. Na stavbě se podíleli Georg Gerstenbrand, Carlo Lurago a Jakob Prandtauer; kopuli navrhl Prandtauer. Interiér zdobí fresky Antonia Beduzziho a oltářní obrazy Martina Johanna Schmidta (Kremser Schmidt). Reprezentativní mapový bod: poutní bazilika a historické jádro, 48.22547,15.15839, zoom 17. Hero fotografie: Maria Taferl - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.maria-taferl.gv.at/Maria_Taferl_1 ; https://www.mariataferl.at/Tourismus/Sehenswuerdigkeiten/Basilika ; https://www.basilika.at/info/baugeschichte/index.html ; https://commons.wikimedia.org/wiki/File:Maria_Taferl_-_Ortsansicht.JPG",
+      "created_from": "SEO_SEQUENCE.md item 326",
       "discovery_scope": "global"
     }
   ],
