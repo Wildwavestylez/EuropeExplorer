@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-zwettl",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      }
+    ]
+  }
+}

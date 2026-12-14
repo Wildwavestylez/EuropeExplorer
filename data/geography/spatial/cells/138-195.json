@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-zwettl",
+      "name": "Zwettl",
+      "route": "/places/austria/zwettl",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.60456,
+        "lon": 15.1668
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zwettl",
+        "de": "Zwettl",
+        "en": "Zwettl",
+        "es": "Zwettl",
+        "fr": "Zwettl",
+        "it": "Zwettl",
+        "nl": "Zwettl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hrad-bitov",
       "name": "Hrad Bítov",
       "route": "/places/czechia/hrad-bitov",

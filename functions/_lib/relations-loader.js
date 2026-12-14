@@ -23,6 +23,7 @@ const loaders = {
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "at-waidhofen-an-der-thaya": () => import("../../data/geography/relations/at-waidhofen-an-der-thaya.json", { assert: { type: "json" } }),
   "at-wiener-neustadt": () => import("../../data/geography/relations/at-wiener-neustadt.json", { assert: { type: "json" } }),
+  "at-zwettl": () => import("../../data/geography/relations/at-zwettl.json", { assert: { type: "json" } }),
   "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),
   "cz-as": () => import("../../data/geography/relations/cz-as.json", { assert: { type: "json" } }),
   "cz-batuv-kanal": () => import("../../data/geography/relations/cz-batuv-kanal.json", { assert: { type: "json" } }),
