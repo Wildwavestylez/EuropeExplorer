@@ -1302,4 +1302,14 @@ První společně potvrzené destinace v pořadí výroby:
 1285. Passau – Dreiflüsseeck – ikonické místo soutoku Dunaje, Innu a Ilzu
 1286. Passau – Altes Rathaus – historická radnice s věží, freskami a povodňovými značkami na nábřeží Dunaje
 1287. Passau – Wallfahrtskirche Mariahilf – významný poutní kostel a klášterní areál nad údolím Innu s krytým poutním schodištěm
+1288. Vilshofen an der Donau – největší město okresu Passau, historické centrum na Dunaji a významná poloha na soutoku Vilsu a Dunaje
+1289. Pocking – významné město v jižní části okresu s historickým centrem a regionální identitou oblasti Rottal
+1290. Hauzenberg – město v Bavorském lese s žulovou historií, tradičním centrem a charakteristickou krajinou
+1291. Bad Griesbach im Rottal – historické město v oblasti Rottal s lázeňskou tradicí a venkovským kulturním zázemím
+1292. Fürstenzell – historické tržní městečko s výrazným bývalým cisterciáckým klášterním areálem a barokním dědictvím
+1293. Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra
+1294. Tittling – historické tržní městečko v Bavorském lese s tradičním centrem a regionální historií
+1295. Hutthurm – historické tržní městečko severně od Pasova s tradičním centrem a významem pro okolní venkovskou oblast
+1296. Aldersbach – historické tržní městečko s bývalým cisterciáckým Kloster Aldersbach a mimořádnou barokní Asamkirche
+1297. Kößlarn – historické tržní městečko s mimořádně zachovalou opevněnou Kirchenburg Kößlarn a poutní tradicí
 <!-- SEQUENCE_END -->
