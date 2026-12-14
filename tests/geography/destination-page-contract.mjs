@@ -22,6 +22,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/lilienfeld.js', slug: '/places/austria/lilienfeld', name: 'Lilienfeld', lat: '48.012670', lon: '15.598510', mapLat: '48.012670', mapLon: '15.598510', entityType: 'City' },
   { file: 'austria/krems-an-der-donau.js', slug: '/places/austria/krems-an-der-donau', name: 'Krems an der Donau', lat: '48.409840', lon: '15.596460', mapLat: '48.409840', mapLon: '15.596460', entityType: 'City' },
   { file: 'austria/korneuburg.js', slug: '/places/austria/korneuburg', name: 'Korneuburg', lat: '48.343920', lon: '16.333770', mapLat: '48.343920', mapLon: '16.333770', entityType: 'City' },
+  // Standalone abbey landmark; deliberately has no parent town node.
+  { file: 'austria/stift-heiligenkreuz.js', slug: '/places/austria/stift-heiligenkreuz', name: 'Klášter Heiligenkreuz', lat: '48.055100', lon: '16.131220', mapLat: '48.055100', mapLon: '16.131220', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-jasenov.js', slug: '/places/slovakia/hrad-jasenov', name: 'Hrad Jasenov', lat: '48.891081', lon: '21.910617', mapLat: '48.891081', mapLon: '21.910617', entityType: 'TouristAttraction' },
   { file: 'slovakia/kezmarsky-hrad.js', slug: '/places/slovakia/kezmarsky-hrad', name: 'Kežmarský hrad', lat: '49.139836', lon: '20.433114', mapLat: '49.139836', mapLon: '20.433114', entityType: 'TouristAttraction' },
   { file: 'slovakia/sarissky-hrad.js', slug: '/places/slovakia/sarissky-hrad', name: 'Šarišský hrad', lat: '49.051389', lon: '21.176389', mapLat: '49.051389', mapLon: '21.176389', entityType: 'TouristAttraction' },
