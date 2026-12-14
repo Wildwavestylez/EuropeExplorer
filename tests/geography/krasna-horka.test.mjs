@@ -1,3 +1,4 @@
+// Re-run after CI generated the isolated Krásna Hôrka landmark relation shard.
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
