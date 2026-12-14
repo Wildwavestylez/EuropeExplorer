@@ -1,5 +1,5 @@
 {
-  "registry_version": 659,
+  "registry_version": 660,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22320,8 +22320,8 @@
       "type": "natural_place",
       "significance_tier": "tier_2",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/slovakia/zemplinska-sirava",
       "source_file": "functions/[lang]/places/slovakia/zemplinska-sirava.js",
@@ -22357,7 +22357,7 @@
         "Zemplin Dam",
         "Zemplin Reservoir"
       ],
-      "editorial_notes": "Samostatná přírodní a rekreační destinace – vodní nádrž pod jižními svahy Vihorlatu, nikoli město ani podstránka Michalovců. Nádrž vznikala v letech 1961–1965 a do užívání byla slavnostně předána 12. 8. 1966; původně sloužila protipovodňové ochraně, závlahám a průmyslovému zásobování vodou, později se stala významnou rekreační oblastí. Plocha hladiny při maximální provozní úrovni dosahuje 32,9 km². Severní pobřeží tvoří rekreační střediska Hôrka, Kaluža, Medvedia hora, Kamenec a Paľkov. Východní mělčí část má ornitologický význam a je chráněným územím. Reprezentativní bod 48.787222,22.011389 odpovídá oficiálně uváděné poloze u Kaluže; mapový výřez zoom 12 pokrývá nádrž a pobřežní střediska. Hero fotografie: jaronizner, Wikimedia Commons, CC BY 3.0. Zdroje: https://slovakia.travel/en/zemplinska-sirava ; https://www.svp.sk/vyznamne-vodne-stavby/zemplinska-sirava/ ; https://zemplinskasirava.sk/historia/ ; https://commons.wikimedia.org/wiki/File:Zempl%C3%ADnska_%C5%A0%C3%ADrava_-_hr%C3%A1dza,_poh%C4%BEad_na_Vihorlat._-_panoramio.jpg Mapový výřez je záměrně širší (zoom 12), aby ukázal celý vodní útvar a pobřežní rekreační zázemí, nikoli pouze obec Kaluža.",
+      "editorial_notes": "Samostatná přírodní a rekreační destinace – vodní nádrž pod jižními svahy Vihorlatu, nikoli město ani podstránka Michalovců. Nádrž vznikala v letech 1961–1965 a do užívání byla slavnostně předána 12. 8. 1966; původně sloužila protipovodňové ochraně, závlahám a průmyslovému zásobování vodou, později se stala významnou rekreační oblastí. Plocha hladiny při maximální provozní úrovni dosahuje 32,9 km². Severní pobřeží tvoří rekreační střediska Hôrka, Kaluža, Medvedia hora, Kamenec a Paľkov. Východní mělčí část má ornitologický význam a je chráněným územím. Reprezentativní bod 48.787222,22.011389 odpovídá oficiálně uváděné poloze u Kaluže; mapový výřez zoom 12 pokrývá nádrž a pobřežní střediska. Hero fotografie: jaronizner, Wikimedia Commons, CC BY 3.0. Zdroje: https://slovakia.travel/en/zemplinska-sirava ; https://www.svp.sk/vyznamne-vodne-stavby/zemplinska-sirava/ ; https://zemplinskasirava.sk/historia/ ; https://commons.wikimedia.org/wiki/File:Zempl%C3%ADnska_%C5%A0%C3%ADrava_-_hr%C3%A1dza,_poh%C4%BEad_na_Vihorlat._-_panoramio.jpg Mapový výřez je záměrně širší (zoom 12), aby ukázal celý vodní útvar a pobřežní rekreační zázemí, nikoli pouze obec Kaluža. Cloudflare Pages production deployment 73bc5464-a0b9-47bb-a947-d04e9e4ad0bd verified via API on 2026-12-14 for commit e6a510d4acc67a3cf8f3d8009307fd346b47c06d; public route not independently HTTP-checked from this environment.",
       "created_from": "natural_destination_landing_page",
       "discovery_scope": "global"
     }
