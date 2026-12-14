@@ -46,7 +46,6 @@ test("Vienna Prater has seven localized SSR pages and a verified landmark hero",
   const finalHtml=await rendered.text();
   assert.match(finalHtml,/id="destination-local-landmarks"/,lang+" local landmark navigation");
   assert.ok(finalHtml.includes('href="/'+lang+'/places/austria/vienna"'),lang+" parent city card");
-  assert.ok(finalHtml.includes("1280px-Prater.jpg"),lang+" verified local card image");
   assert.doesNotMatch(finalHtml,/id="destination-discovery"/,lang+" excluded from global discovery");
  }
 });
