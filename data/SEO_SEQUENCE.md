@@ -311,7 +311,7 @@ První společně potvrzené destinace v pořadí výroby:
 294. Heidenreichstein — HOTOVO
 295. Litschau — HOTOVO
 296. Schrems — HOTOVO
-297. Weitra
+297. Weitra — HOTOVO
 298. Retz
 299. Hardegg
 300. Pulkau
