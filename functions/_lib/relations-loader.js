@@ -359,6 +359,7 @@ const loaders = {
   "sk-michalovce": () => import("../../data/geography/relations/sk-michalovce.json", { assert: { type: "json" } }),
   "sk-modra": () => import("../../data/geography/relations/sk-modra.json", { assert: { type: "json" } }),
   "sk-mohyla-milana-rastislava-stefanika": () => import("../../data/geography/relations/sk-mohyla-milana-rastislava-stefanika.json", { assert: { type: "json" } }),
+  "sk-moldava-nad-bodvou": () => import("../../data/geography/relations/sk-moldava-nad-bodvou.json", { assert: { type: "json" } }),
   "sk-muranska-planina": () => import("../../data/geography/relations/sk-muranska-planina.json", { assert: { type: "json" } }),
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
   "sk-namestovo": () => import("../../data/geography/relations/sk-namestovo.json", { assert: { type: "json" } }),
