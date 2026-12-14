@@ -44,7 +44,7 @@ const LANGS ={
     "distance": "přibližně",
     "back": "Zpět na Dolní Rakousko",
     "tag": "MAPA OBJEVŮ",
-    "story": "Litschau leží v horním Waldviertelu u české hranice, na staré cestě do Čech. Hradní osada vzniklá jako pohraniční opěrný bod je doložena roku 1215; jako město se připomíná roku 1386. Nad historickým jádrem stojí zámecký areál s mohutnou okrouhlou věží, připomínkou středověké obranné úlohy sídla. Zámek je soukromým obydlím a není běžně přístupný, jeho silueta však patří k charakteristickým znakům města. U jezera Herrensee vedou pěší cesty lesnatou krajinou. Na břehu stojí Herrenseetheater, kde se konají koncerty a představení. V létě sem přivádějí návštěvníky festivaly Schrammel.Klang a Hin & Weg. S Litschau je spojen také Kaspar Schrammel, otec hudebníků proslulých vídeňskou Schrammelmusik."
+    "story": "Litschau leží v horním Waldviertelu u české hranice, na staré cestě do Čech. Hradní osada vzniklá jako pohraniční opěrný bod je doložena roku 1215; jako město se připomíná roku 1386. Nad historickým jádrem stojí zámecký areál s mohutnou okrouhlou věží, připomínkou středověké obranné úlohy sídla. Zámek je soukromým obydlím a není běžně přístupný, jeho silueta však patří k charakteristickým znakům města. U jezera Herrensee vedou pěší cesty lesnatou krajinou. Na břehu stojí Herrenseetheater, kde se konají koncerty a představení. V létě sem přivádějí návštěvníky festivaly Schrammel.Klang a Hin & Weg. S Litschau je spojen také Kaspar Schrammel, otec hudebníků proslulých vídeňskou Schrammelmusik a jejími kořeny."
   },
   "de": {
     "locale": "de_AT",
