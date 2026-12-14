@@ -23,8 +23,8 @@ test("Hrad Slanec renders a complete seven-locale landmark page in the Trebišov
   assert.equal(destination.local_discovery_group, "landmarks");
   assert.equal(destination.route, "/places/slovakia/hrad-slanec");
   assert.deepEqual(destination.coordinates, { lat: 48.637255, lon: 21.470663 });
-  assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.publication_status, "published");
+  assert.equal(destination.deployment_verified, true);
   assert.deepEqual(destination.supported_languages, locales);
 
   for (const lang of locales) {
