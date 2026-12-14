@@ -9,6 +9,7 @@ const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url),
 const registry = readJson("../../data/geography/registry.json");
 const registrySchema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
+const relations = readJson("../../data/geography/relations/at-amstetten.json");
 const regionsSchema = readJson("../../data/geography/regions.schema.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const source = readFileSync(new URL("../../functions/[lang]/places/austria/amstetten.js", import.meta.url), "utf8");
@@ -86,3 +87,5 @@ test("Amstetten photo metadata is complete and the public source uses the docume
   assert.ok(source.includes("loading=\"eager\""));
   assert.ok(source.includes("object-fit:contain"));
 });
+
+test("Melk is included in Amstetten nearest-eight network after the new city was added",()=>{for(const lang of languages){const melk=relations.locales[lang].find(item=>item.id==="at-melk");assert.ok(melk,lang+": Melk missing from Amstetten nearest eight");assert.equal(melk.distance_km,36,lang+": distance to Melk");}});
