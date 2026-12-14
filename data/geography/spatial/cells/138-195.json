@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-hardegg",
+      "name": "Hardegg",
+      "route": "/places/austria/hardegg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8535,
+        "lon": 15.85743
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hardegg",
+        "de": "Hardegg",
+        "en": "Hardegg",
+        "es": "Hardegg",
+        "fr": "Hardegg",
+        "it": "Hardegg",
+        "nl": "Hardegg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-heidenreichstein",
       "name": "Heidenreichstein",
       "route": "/places/austria/heidenreichstein",
