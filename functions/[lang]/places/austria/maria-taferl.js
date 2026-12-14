@@ -53,7 +53,7 @@ const LANGS = const LANGS = {
       "museum": "Muzeum",
       "other": "Místo k objevování"
     },
-    "story": "Maria Taferl leží na hřebeni nad Dunajem v krajině Nibelungengau. Příběh poutního místa se začal psát u starého dubu, k němuž se váže vyprávění o uzdravení pastýře Thomase Pachmanna roku 1633. Zprávy o dalších milostných událostech přiváděly na kopec poutníky. Základní kámen kostela byl položen roku 1660 a stavba trvala přes šest desetiletí; vysvěcen byl v roce 1724. Na podobě chrámu se podíleli Georg Gerstenbrand, Carlo Lurago a Jakob Prandtauer, autor kopule. Interiér zdobí fresky Antonia Beduzziho a oltářní obrazy Martina Johanna Schmidta, zvaného Kremser Schmidt. Kolem svatyně vyrostla obec s hostinci pro poutníky. Dnes bazilika, její pokladnice a výhledy do dunajského údolí připomínají, jak se z lesnatého kopce stalo významné poutní místo Dolního Rakouska."
+    "story": "Maria Taferl leží na vyvýšeném hřebeni nad Dunajem v krajině Nibelungengau. Příběh poutního místa se začal psát u starého dubu, k němuž se váže vyprávění o uzdravení pastýře Thomase Pachmanna roku 1633. Zprávy o dalších milostných událostech přiváděly na kopec poutníky. Základní kámen kostela byl položen roku 1660 a stavba trvala přes šest desetiletí; vysvěcen byl v roce 1724. Na podobě chrámu se podíleli Georg Gerstenbrand, Carlo Lurago a Jakob Prandtauer, autor kopule. Interiér zdobí fresky Antonia Beduzziho a oltářní obrazy Martina Johanna Schmidta, zvaného Kremser Schmidt. Kolem svatyně vyrostla obec s hostinci pro poutníky. Dnes bazilika, její pokladnice a výhledy do dunajského údolí připomínají, jak se z lesnatého kopce stalo významné poutní místo Dolního Rakouska."
   },
   "de": {
     "locale": "de_AT",
