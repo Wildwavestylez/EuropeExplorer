@@ -28,6 +28,7 @@ const loaders = {
   "at-horn": () => import("../../data/geography/relations/at-horn.json", { assert: { type: "json" } }),
   "at-korneuburg": () => import("../../data/geography/relations/at-korneuburg.json", { assert: { type: "json" } }),
   "at-krems-an-der-donau": () => import("../../data/geography/relations/at-krems-an-der-donau.json", { assert: { type: "json" } }),
+  "at-leobendorf": () => import("../../data/geography/relations/at-leobendorf.json", { assert: { type: "json" } }),
   "at-lilienfeld": () => import("../../data/geography/relations/at-lilienfeld.json", { assert: { type: "json" } }),
   "at-litschau": () => import("../../data/geography/relations/at-litschau.json", { assert: { type: "json" } }),
   "at-mannersdorf-am-leithagebirge": () => import("../../data/geography/relations/at-mannersdorf-am-leithagebirge.json", { assert: { type: "json" } }),

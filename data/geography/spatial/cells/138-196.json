@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-leobendorf",
+      "name": "Leobendorf",
+      "route": "/places/austria/leobendorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.37742,
+        "lon": 16.31984
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leobendorf",
+        "de": "Leobendorf",
+        "en": "Leobendorf",
+        "es": "Leobendorf",
+        "fr": "Leobendorf",
+        "it": "Leobendorf",
+        "nl": "Leobendorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-marchegg",
       "name": "Marchegg",
       "route": "/places/austria/marchegg",
