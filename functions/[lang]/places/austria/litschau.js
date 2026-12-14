@@ -21,7 +21,7 @@ function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
 
-const LANGS = {
+const LANGS ={
   "cs": {
     "locale": "cs_AT",
     "country": "Rakousko",
@@ -44,7 +44,7 @@ const LANGS = {
     "distance": "přibližně",
     "back": "Zpět na Dolní Rakousko",
     "tag": "MAPA OBJEVŮ",
-    "story": "Litschau leží v horním Waldviertelu u české hranice, na staré cestě do Čech. Hradní osada vzniklá jako pohraniční opěrný bod je doložena roku 1215; jako město se připomíná poprvé roku 1386. Nad historickým jádrem stojí zámecký areál s mohutnou okrouhlou věží, připomínkou středověké obranné úlohy sídla. Zámek je soukromým obydlím a není běžně přístupný, jeho silueta však patří k charakteristickým znakům města. Jinou tvář ukazuje Herrensee s lesnatými břehy a pěšími cestami. U jezera stojí Herrenseetheater, dějiště koncertů a divadelních představení. V létě sem přivádějí návštěvníky festivaly Schrammel.Klang a Hin & Weg. S Litschau je spojen také Kaspar Schrammel, otec hudebníků proslulých vídeňskou Schrammelmusik. Pohraniční minulost tu sousedí s hudební tradicí a klidnou krajinou severního Waldviertelu."
+    "story": "Litschau leží v horním Waldviertelu u české hranice, na staré cestě do Čech. Hradní osada vzniklá jako pohraniční opěrný bod je doložena roku 1215; jako město se připomíná roku 1386. Nad historickým jádrem stojí zámecký areál s mohutnou okrouhlou věží, připomínkou středověké obranné úlohy sídla. Zámek je soukromým obydlím a není běžně přístupný, jeho silueta však patří k charakteristickým znakům města. U jezera Herrensee vedou pěší cesty lesnatou krajinou. Na břehu stojí Herrenseetheater, kde se konají koncerty a představení. V létě sem přivádějí návštěvníky festivaly Schrammel.Klang a Hin & Weg. S Litschau je spojen také Kaspar Schrammel, otec hudebníků proslulých vídeňskou Schrammelmusik."
   },
   "de": {
     "locale": "de_AT",
@@ -68,7 +68,7 @@ const LANGS = {
     "distance": "ca.",
     "back": "Zurück nach Niederösterreich",
     "tag": "ENTDECKERKARTE",
-    "story": "Litschau liegt im oberen Waldviertel nahe der tschechischen Grenze an einer alten Route nach Böhmen. Eine als Grenzbefestigung angelegte Burgsiedlung ist 1215 belegt; als Stadt wird Litschau erstmals 1386 genannt. Über dem Ortskern erhebt sich das Schloss mit seinem runden Bergfried, einem Zeugnis mittelalterlicher Wehrgeschichte. Es ist privater Wohnsitz und nicht öffentlich zugänglich, prägt aber weiterhin die Silhouette. Am Herrensee führen Uferwege durch eine Landschaft aus Wasser und Wald. Direkt am See liegt das Herrenseetheater für Konzerte und Aufführungen. Im Sommer bringen das Schrammel.Klang.Festival und das Theaterfestival Hin & Weg Musik und Schauspiel in diese Naturkulisse. Mit Litschau verbunden ist auch Kaspar Schrammel, der Vater der später berühmten Schrammel-Brüder. So treffen in Österreichs nördlichster Stadt Grenzgeschichte, Musiktradition und die stille Landschaft des Waldviertels aufeinander."
+    "story": "Litschau liegt im oberen Waldviertel nahe der tschechischen Grenze an einer alten Route nach Böhmen. Eine als Grenzbefestigung angelegte Burgsiedlung ist 1215 belegt; als Stadt wird Litschau erstmals 1386 genannt. Über dem Ortskern erhebt sich das Schloss mit seinem runden Bergfried, einem Zeugnis mittelalterlicher Wehrgeschichte. Es ist privater Wohnsitz und nicht öffentlich zugänglich, prägt aber weiterhin die Silhouette. Am Herrensee führen Uferwege durch Wald und Wasserlandschaft. Das Herrenseetheater am See bietet Konzerte und Aufführungen. Im Sommer bringen das Schrammel.Klang.Festival und das Theaterfestival Hin & Weg Musik und Schauspiel in diese Naturkulisse. Mit Litschau verbunden ist auch Kaspar Schrammel, Vater der später berühmten Schrammel-Brüder."
   },
   "en": {
     "locale": "en_AT",
@@ -92,7 +92,7 @@ const LANGS = {
     "distance": "approx.",
     "back": "Back to Lower Austria",
     "tag": "DISCOVERY MAP",
-    "story": "Litschau lies in the upper Waldviertel, close to the Czech border on an old route into Bohemia. A fortified frontier settlement is documented in 1215; Litschau is first named as a town in 1386. Above the historic centre rises the castle complex, recognised by its round keep and medieval origins. It remains a private residence, not generally open to visitors, yet its silhouette defines the town. Around the Herrensee, paths follow the water through woods and quiet shores. The lakeside Herrenseetheater hosts concerts and performances. In summer, the Schrammel.Klang.Festival and Hin & Weg theatre festival bring music and stage art into this natural setting. Litschau is also linked with Kaspar Schrammel, father of the musicians whose name became associated with Viennese Schrammel music. Here, borderland history, cultural life and the calm scenery of the northern Waldviertel meet."
+    "story": "Litschau lies in the upper Waldviertel, close to the Czech border on an old route into Bohemia. A fortified frontier settlement is documented in 1215; Litschau is first named as a town in 1386. Above the historic centre rises the castle complex, recognised by its round keep and medieval origins. It remains a private residence and is not generally open to visitors, yet its silhouette defines the town. Paths around the Herrensee follow the water through woods and quiet shores. The lakeside Herrenseetheater hosts concerts and performances. In summer, the Schrammel.Klang.Festival and Hin & Weg theatre festival bring music and stage art into this natural setting. Litschau is also linked with Kaspar Schrammel, father of the musicians associated with Viennese Schrammel music."
   },
   "es": {
     "locale": "es_AT",
@@ -116,7 +116,7 @@ const LANGS = {
     "distance": "aprox.",
     "back": "Volver a Baja Austria",
     "tag": "MAPA DE DESCUBRIMIENTOS",
-    "story": "Litschau se encuentra en el alto Waldviertel, junto a la frontera checa y una antigua ruta hacia Bohemia. Un asentamiento fortificado como puesto fronterizo aparece documentado en 1215; Litschau figura como ciudad por primera vez en 1386. Sobre el centro histórico se alza el castillo, reconocible por su torreón circular y sus raíces medievales. Sigue siendo una residencia privada, no abierta habitualmente al público, pero su silueta define la localidad. Junto al Herrensee, los senderos bordean el agua entre bosques y orillas tranquilas. A orillas del lago se encuentra el Herrenseetheater, escenario de conciertos y representaciones. En verano, el Schrammel.Klang.Festival y el festival teatral Hin & Weg llevan música y teatro a este entorno natural. Litschau también está vinculada a Kaspar Schrammel, padre de los músicos asociados con la Schrammelmusik vienesa. Aquí conviven la historia fronteriza, la cultura y la naturaleza del norte del Waldviertel."
+    "story": "Litschau se encuentra en el alto Waldviertel, junto a la frontera checa y una antigua ruta hacia Bohemia. Un asentamiento fortificado como puesto fronterizo aparece documentado en 1215; Litschau figura como ciudad por primera vez en 1386. Sobre el centro histórico se alza el castillo, reconocible por su torreón circular y sus raíces medievales. Sigue siendo una residencia privada y no está abierto habitualmente al público, pero su silueta define la localidad. Junto al Herrensee, los senderos bordean el agua entre bosques y orillas tranquilas. El Herrenseetheater acoge conciertos y representaciones. En verano, el Schrammel.Klang.Festival y el festival Hin & Weg llevan música y teatro a este entorno. Litschau también está vinculada a Kaspar Schrammel, padre de los músicos de la Schrammelmusik vienesa."
   },
   "fr": {
     "locale": "fr_AT",
@@ -140,7 +140,7 @@ const LANGS = {
     "distance": "env.",
     "back": "Retour en Basse-Autriche",
     "tag": "CARTE DE DÉCOUVERTE",
-    "story": "Litschau se situe dans le haut Waldviertel, près de la frontière tchèque et d’un ancien itinéraire vers la Bohême. Un habitat fortifié conçu comme poste frontière est attesté dès 1215 ; Litschau est mentionnée comme ville en 1386. Au-dessus du centre historique se dresse le château, reconnaissable à son donjon rond et à ses origines médiévales. Il reste une résidence privée, non librement accessible, mais sa silhouette marque la ville. Autour du Herrensee, des chemins longent l’eau entre bois et rives paisibles. Le Herrenseetheater, près du lac, accueille concerts et spectacles. En été, le Schrammel.Klang.Festival et le festival Hin & Weg apportent musique et arts de la scène dans ce décor naturel. Litschau est aussi liée à Kaspar Schrammel, père des musiciens associés à la Schrammelmusik viennoise. La ville réunit mémoire frontalière, vie culturelle et nature tranquille du nord du Waldviertel."
+    "story": "Litschau se situe dans le haut Waldviertel, près de la frontière tchèque et d’un ancien itinéraire vers la Bohême. Un habitat fortifié conçu comme poste frontière est attesté dès 1215 ; Litschau est mentionnée comme ville en 1386. Au-dessus du centre historique se dresse le château, reconnaissable à son donjon rond et à ses origines médiévales. Il reste une résidence privée et n’est pas librement accessible, mais sa silhouette marque la ville. Autour du Herrensee, des chemins longent l’eau entre bois et rives paisibles. Le Herrenseetheater accueille concerts et spectacles. En été, le Schrammel.Klang.Festival et le festival Hin & Weg apportent musique et théâtre dans ce décor. Litschau est aussi liée à Kaspar Schrammel, père des musiciens de la Schrammelmusik viennoise."
   },
   "it": {
     "locale": "it_AT",
@@ -164,7 +164,7 @@ const LANGS = {
     "distance": "circa",
     "back": "Torna in Bassa Austria",
     "tag": "MAPPA DELLE SCOPERTE",
-    "story": "Litschau si trova nell’alto Waldviertel, vicino al confine ceco e a un’antica via verso la Boemia. Un insediamento fortificato di frontiera è documentato dal 1215; Litschau è menzionata come città nel 1386. Sopra il centro storico sorge il castello, riconoscibile per il torrione circolare e le origini medievali. È una residenza privata, non normalmente aperta al pubblico, ma caratterizza il profilo della città. Intorno all’Herrensee, sentieri costeggiano l’acqua tra boschi e rive tranquille. Sulle sponde si trova l’Herrenseetheater, sede di concerti e spettacoli. In estate, lo Schrammel.Klang.Festival e il festival Hin & Weg portano musica e teatro in questo paesaggio. Litschau è legata anche a Kaspar Schrammel, padre dei musicisti associati alla Schrammelmusik viennese. Qui si incontrano storia di confine, cultura e natura del Waldviertel settentrionale."
+    "story": "Litschau si trova nell’alto Waldviertel, vicino al confine ceco e a un’antica via verso la Boemia. Un insediamento fortificato di frontiera è documentato dal 1215; Litschau è menzionata come città nel 1386. Sopra il centro storico sorge il castello, riconoscibile per il torrione circolare e le origini medievali. È una residenza privata e non è normalmente aperto al pubblico, ma caratterizza il profilo della città. Intorno all’Herrensee, sentieri costeggiano l’acqua tra boschi e rive tranquille. L’Herrenseetheater ospita concerti e spettacoli. In estate, lo Schrammel.Klang.Festival e il festival Hin & Weg portano musica e teatro in questo paesaggio. Litschau è legata anche a Kaspar Schrammel, padre dei musicisti della Schrammelmusik viennese."
   },
   "nl": {
     "locale": "nl_AT",
@@ -188,7 +188,7 @@ const LANGS = {
     "distance": "ca.",
     "back": "Terug naar Neder-Oostenrijk",
     "tag": "ONTDEKKINGSKAART",
-    "story": "Litschau ligt in het noordelijke Waldviertel, vlak bij de Tsjechische grens en een oude route naar Bohemen. Een versterkte nederzetting als grenspost wordt al in 1215 vermeld; in 1386 wordt Litschau voor het eerst als stad genoemd. Boven het historische centrum staat het kasteelcomplex met zijn ronde toren en middeleeuwse oorsprong. Het is een privéwoning en niet vrij toegankelijk, maar bepaalt het silhouet van de plaats. Rond de Herrensee lopen wandelpaden langs het water door bossen en rustige oevers. Aan het meer ligt het Herrenseetheater voor concerten en voorstellingen. In de zomer brengen het Schrammel.Klang.Festival en het theaterfestival Hin & Weg muziek en toneel naar deze omgeving. Ook Kaspar Schrammel is met Litschau verbonden: hij was de vader van de musici die hun naam gaven aan de Weense Schrammelmuziek. Zo komen grensgeschiedenis, cultuur en natuur van het noordelijke Waldviertel samen."
+    "story": "Litschau ligt in het noordelijke Waldviertel, vlak bij de Tsjechische grens en een oude route naar Bohemen. Een versterkte nederzetting als grenspost wordt al in 1215 vermeld; in 1386 wordt Litschau voor het eerst als stad genoemd. Boven het historische centrum staat het kasteelcomplex met zijn ronde toren en middeleeuwse oorsprong. Het is een privéwoning en niet vrij toegankelijk, maar bepaalt het silhouet van de plaats. Rond de Herrensee lopen wandelpaden langs het water door bossen en rustige oevers. Het Herrenseetheater aan het meer biedt concerten en voorstellingen. In de zomer brengen het Schrammel.Klang.Festival en het theaterfestival Hin & Weg muziek en toneel naar deze omgeving. Ook Kaspar Schrammel is met Litschau verbonden, als vader van de musici achter de Weense Schrammelmuziek."
   }
 }
 
