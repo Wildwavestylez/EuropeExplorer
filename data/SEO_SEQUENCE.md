@@ -252,7 +252,7 @@ První společně potvrzené destinace v pořadí výroby:
 235. Hrad Slanec — HOTOVO
 236. Slovenský ráj — HOTOVO
 237. Zádielska tiesňava — HOTOVO
-238. Zemplínska šírava
+238. Zemplínska šírava — HOTOVO
 239. Slovenský Tokaj
 240. Herliansky gejzír
 241. Morské oko
