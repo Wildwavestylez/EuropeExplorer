@@ -1295,4 +1295,6 @@ První společně potvrzené destinace v pořadí výroby:
 1278. Essenbach – významné sídlo v údolí Isaru s historickými kořeny
 1279. Schloss Kronwinkl – historický hradní a zámecký areál nad údolím Isaru u obce Eching
 1280. Wallfahrtskirche Mariä Himmelfahrt Heiligenbrunn – významné poutní místo s barokním kostelem a dlouhou tradicí
+1281. Landshut – historické město na Isaru a správní centrum Dolního Bavorska
+1282. Passau – historické město na soutoku Dunaje, Innu a Ilzu, známé barokním centrem a dómem sv. Štěpána
 <!-- SEQUENCE_END -->
