@@ -44,6 +44,7 @@ test('Heidenreichstein renders localized SSR content, historic-centre map framin
     assert.ok(html.includes('lat=48.865800&amp;lon=15.122400&amp;zoom=16'), locale + ': historic-centre map framing')
     assert.ok(html.includes('hreflang="' + locale + '"'), locale + ': localized alternate route')
     assert.ok(html.includes('class="map-support"'), locale + ': map support copy')
+    assert.equal((html.match(/class="cta"/g) || []).length, 1, locale + ': exactly one primary map CTA')
     assert.ok(html.includes('class="crumb"'), locale + ': visible breadcrumb')
     assert.ok(html.includes('rel="canonical"'), locale + ': canonical URL')
     assert.ok(html.includes('application/ld+json'), locale + ': structured data')
