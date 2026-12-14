@@ -240,7 +240,7 @@ První společně potvrzené destinace v pořadí výroby:
 223. Trebišov — HOTOVO
 224. Moldava nad Bodvou — HOTOVO
 225. Dobšiná — HOTOVO
-226. Veľké Kapušany
+226. Veľké Kapušany — HOTOVO
 227. Čierna nad Tisou
 228. Jeskyně Aggteleckého a Slovenského krasu – společná destinace UNESCO
 229. Vihorlatský prales – UNESCO
