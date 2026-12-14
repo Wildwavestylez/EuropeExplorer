@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/lilienfeld.js', slug: '/places/austria/lilienfeld', name: 'Lilienfeld', lat: '48.012670', lon: '15.598510', mapLat: '48.012670', mapLon: '15.598510', entityType: 'City' },
   { file: 'austria/krems-an-der-donau.js', slug: '/places/austria/krems-an-der-donau', name: 'Krems an der Donau', lat: '48.409840', lon: '15.596460', mapLat: '48.409840', mapLon: '15.596460', entityType: 'City' },
   { file: 'austria/korneuburg.js', slug: '/places/austria/korneuburg', name: 'Korneuburg', lat: '48.343920', lon: '16.333770', mapLat: '48.343920', mapLon: '16.333770', entityType: 'City' },
   { file: 'slovakia/hrad-jasenov.js', slug: '/places/slovakia/hrad-jasenov', name: 'Hrad Jasenov', lat: '48.891081', lon: '21.910617', mapLat: '48.891081', mapLon: '21.910617', entityType: 'TouristAttraction' },
