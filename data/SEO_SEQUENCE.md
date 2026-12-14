@@ -1157,4 +1157,5 @@ První společně potvrzené destinace v pořadí výroby:
 1140. Oberschleißheim – historické sídlo s mimořádným zámeckým komplexem a významnou leteckou historií
 1141. Pullach im Isartal – obec v údolí Isaru s historickými sídelními částmi a výraznou přírodní krajinou
 1142. Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim
+1143. München – samostatné bavorské zemské hlavní město a významná evropská metropole s historickým centrem, mimořádným kulturním dědictvím a rozsáhlou nabídkou městských památek
 <!-- SEQUENCE_END -->
