@@ -1,5 +1,5 @@
 {
-  "registry_version": 670,
+  "registry_version": 671,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22618,6 +22618,57 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-albertina",
+      "name": "Albertina",
+      "country_code": "AT",
+      "type": "museum",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/albertina",
+      "source_file": "functions/[lang]/places/austria/albertina.js",
+      "coordinates": {
+        "lat": 48.204577,
+        "lon": 16.369066
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albertina",
+        "de": "Albertina",
+        "en": "Albertina",
+        "es": "Albertina",
+        "fr": "Albertina",
+        "it": "Albertina",
+        "nl": "Albertina"
+      },
+      "aliases": [
+        "Albertina",
+        "Albertina Museum",
+        "Albertina Vienna",
+        "Palais Erzherzog Albrecht",
+        "Palais Albertina",
+        "Albertina Museum Wien",
+        "Albertina Museum Vienna",
+        "Albertina de Viena"
+      ],
+      "editorial_notes": "Samostatná muzejní stránka ve vídeňském lokálním clusteru landmarks; není novou městskou stránkou a nepatří do globální evropské discovery sítě. Grafická sbírka vznikala od roku 1776 díky vévodovi Albertovi Sasko-Těšínskému a jeho manželce Marii Kristině. Palác stojí na někdejší augustiniánské baště; rezidence byla v 19. století upravována a po smrti zakladatele přešla do habsburského majetku. Dnes propojuje historické reprezentační sály s výstavami od renesance po současnost. K ikonickým dílům patří Dürerův Zajíc, kresby Michelangela, grafiky Rembrandta a díla Moneta, Picassa a Schieleho. Reprezentativní bod 48.204577,16.369066 odpovídá poloze paláce Albertinaplatz 1; mapový výřez zoom 17. Hero fotografie: AlbertinaPresse, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.albertina.at/en/organization/profile/ ; https://www.albertina.info/en/research/drawing-print/history/ ; https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/albertina-338608 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/Imperial-Palace-Vienna/Albertina.html ; https://commons.wikimedia.org/wiki/File:Au%C3%9Fenansicht_der_Albertina_Wien.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks.",
+      "created_from": "SEO_SEQUENCE.md item 244",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 560
