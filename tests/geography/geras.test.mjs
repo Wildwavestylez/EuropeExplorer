@@ -11,6 +11,7 @@ const registry = readJson('../../data/geography/registry.json')
 const registrySchema = readJson('../../data/geography/registry.schema.json')
 const regions = readJson('../../data/geography/regions.json')
 const regionsSchema = readJson('../../data/geography/regions.schema.json')
+const relations = readJson('../../data/geography/relations/at-geras.json')
 const page = {
   file: 'austria/geras.js',
   slug: '/places/austria/geras',
@@ -40,6 +41,16 @@ test('Geras is registered as a global Lower Austrian city with valid registry da
   assert.ok(regions.regions.find(region => region.id === 'at-lower-austria').destination_ids.includes('at-geras'))
 })
 
+test('Geras nearest-eight relation shard contains eight ordered destinations in every locale', () => {
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const items = relations.locales[locale]
+    assert.equal(items.length, 8, locale + ' has exactly eight nearest destinations')
+    assert.equal(new Set(items.map(item => item.id)).size, 8, locale + ' relation IDs are unique')
+    assert.ok(items.every(item => item.id !== 'at-geras'), locale + ' excludes Geras itself')
+    assert.deepEqual(items.map(item => item.distance_km), [...items].map(item => item.distance_km).sort((a, b) => a - b), locale + ' relations are distance ordered')
+  }
+})
+
 test('Geras renders the shared destination contract and researched story in all seven locales', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
@@ -51,6 +62,7 @@ test('Geras renders the shared destination contract and researched story in all 
     assert.ok(html.includes('Karl Gruber'), locale + ' photograph attribution is present')
     assert.ok(html.includes('CC BY 3.0 AT'), locale + ' photo licence is present')
     assert.ok(html.includes('lat=48.798194') && html.includes('lon=15.673869') && html.includes('zoom=16'), locale + ' map deep link targets the abbey')
+    assert.equal((html.match(/class="related-card"/g) || []).length, 8, locale + ' renders all eight nearest destinations')
     const match = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
     assert.ok(match, locale + ' editorial story is rendered')
     const story = visibleText(match[1])
