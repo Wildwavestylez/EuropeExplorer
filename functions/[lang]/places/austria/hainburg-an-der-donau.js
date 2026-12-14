@@ -295,7 +295,7 @@ export async function onRequestGet({ params }) {
   const relations = await getDestinationRelations(DESTINATION_ID)
   const related = relations?.[lang] || []
   const relatedCards = renderRelatedCards(related, lang, t)
-  const landmarks = destinationRegistry.destinations.filter(item => item.parent_id === DESTINATION_ID && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status) && item.route && item.supported_languages?.includes(lang))
+  const landmarks = destinationRegistry.destinations.filter(item => item.parent_id === DESTINATION_ID && item.discovery_scope !== 'local_cluster' && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status) && item.route && item.supported_languages?.includes(lang))
   const landmarkCards = landmarks.map(item => {
     const photo = destinationPhotoIndex.photos?.[item.id]
     const name = escapeHtml(item.localized_names?.[lang] || item.name)
@@ -304,7 +304,7 @@ export async function onRequestGet({ params }) {
     return '<article class="landmark-item">' + card + credit + '</article>'
   }).join('')
   const landmarkSection = landmarks.length
-    ? '<section id="destination-local-landmarks" class="landmarks" aria-labelledby="landmarks-title"><h2 id="landmarks-title">' + escapeHtml(t.landmarksHeading) + '</h2><p>' + escapeHtml(t.landmarksIntro) + '</p><div class="landmark-grid">' + landmarkCards + '</div></section>'
+    ? '<section class="landmarks" aria-labelledby="landmarks-title"><h2 id="landmarks-title">' + escapeHtml(t.landmarksHeading) + '</h2><p>' + escapeHtml(t.landmarksIntro) + '</p><div class="landmark-grid">' + landmarkCards + '</div></section>'
     : ''
 
   const html = `<!doctype html>
