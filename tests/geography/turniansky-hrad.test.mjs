@@ -26,7 +26,7 @@ test("Turniansky Castle has seven localized SSR pages in the Moldava nad Bodvou 
   assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:destination.localized_names[lang],lat:"48.610970",lon:"20.874540",entityType:"TouristAttraction"}),[],lang+" page contract");
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
   assert.ok(html.includes("Ladislav Luppa")&&html.includes("CC BY-SA 4.0"),lang+" verified photo attribution");
   assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+" photo licence URL");
