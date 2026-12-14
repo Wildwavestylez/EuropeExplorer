@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-carnuntum",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}
