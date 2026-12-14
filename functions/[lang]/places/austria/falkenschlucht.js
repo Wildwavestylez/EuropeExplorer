@@ -1,6 +1,7 @@
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/falkenschlucht'
 const DESTINATION_ID = 'at-falkenschlucht'
+// Türnitz has no registered destination page, so this nature site remains in the global discovery graph.
 const CENTER = { lat: '47.863360', lon: '15.443998', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const CITY = {
