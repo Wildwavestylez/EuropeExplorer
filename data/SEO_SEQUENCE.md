@@ -320,7 +320,7 @@ První společně potvrzené destinace v pořadí výroby:
 303. Geras — HOTOVO
 304. Gars am Kamp — HOTOVO
 305. Stockerau — HOTOVO
-306. Gerasdorf bei Wien
+306. Gerasdorf bei Wien — HOTOVO
 307. Leobendorf – Burg Kreuzenstein
 308. Dürnstein
 309. Weißenkirchen in der Wachau
