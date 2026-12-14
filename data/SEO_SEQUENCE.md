@@ -262,7 +262,7 @@ První společně potvrzené destinace v pořadí výroby:
 245. Vídeňský Prater a obří ruské kolo — HOTOVO
 246. Španělská dvorní jezdecká škola — HOTOVO
 247. MuseumsQuartier — HOTOVO
-248. Karlskirche (Kostel sv. Karla Boromejského)
+248. Karlskirche (Kostel sv. Karla Boromejského) — HOTOVO
 249. Hundertwasserhaus
 250. Musikverein
 251. Vídeňská radnice (Rathaus)
