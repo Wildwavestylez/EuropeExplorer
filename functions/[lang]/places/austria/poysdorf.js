@@ -9,8 +9,8 @@ const CENTER = { lat: '48.66902', lon: '16.62958', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Poysdorf city landing page: seven localized SSR variants and map deep link.
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Poysdorf.JPG',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Poysdorf.JPG',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/6/6a/Poysdorf_-_Kirche_%283%29.JPG',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Poysdorf_-_Kirche_%283%29.JPG',
   author: 'C.Stadler/Bwag',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
@@ -78,7 +78,7 @@ const LANGS = {
     "landmarksHeading": "Sehenswürdigkeiten und Orte in Poysdorf",
     "landmarksIntro": "Eigene Führer zu den wichtigsten Orten der Stadt werden schrittweise ergänzt.",
     "emptyLandmarks": "Eigenständige Seiten zu Poysdorfs Sehenswürdigkeiten sind in Vorbereitung.",
-    "story": "Poysdorf liegt im nördlichen Weinviertel, wo sanfte Hügel, Felder und Weingärten eine typische Landschaft Niederösterreichs formen. Archäologische Funde belegen eine frühe Besiedlung des Poybachtals; der Ort selbst wurde 1194 erstmals schriftlich erwähnt. Der Weinbau ist hier keine moderne touristische Erfindung: Er ist seit dem frühen 14. Jahrhundert belegt, und die Riede Hermannschachern wurde bereits 1338 urkundlich genannt. Der Weinhandel brachte Wohlstand; am 4. Mai 1582 erhob Kaiser Rudolf II. Poysdorf zum Markt. 1923 erhielt der Ort das Stadtrecht. Über dem historischen Zentrum steht die frühbarocke Pfarrkirche St. Johannes der Täufer, die zwischen 1629 und 1635 errichtet und 1640 geweiht wurde. Unterhalb der Kirche ziehen sich Kellergassen mit Presshäusern und gewölbten Weinkellern durch den Ort. Heute erzählen das Vino Versum und die WEIN+TRAUBEN Welt von der langen Weinbaugeschichte und ihrer lebendigen Gegenwart.",
+    "story": "Poysdorf liegt im nördlichen Weinviertel, wo sanfte Hügel, Felder und Weingärten eine typische Landschaft Niederösterreichs formen. Archäologische Funde belegen eine frühe Besiedlung des Poybachtals; schriftlich erscheint der Ort erstmals 1194. Weinbau ist seit dem frühen 14. Jahrhundert nachgewiesen, die Riede Hermannschachern bereits 1338 erwähnt. Der Weinhandel brachte Wohlstand: 1582 erhob Kaiser Rudolf II. Poysdorf zum Markt, 1923 erhielt es das Stadtrecht. Über dem Zentrum steht die frühbarocke Pfarrkirche St. Johannes der Täufer, erbaut 1629 bis 1635 und 1640 geweiht. Darunter verlaufen Kellergassen mit alten Presshäusern und gewölbten Weinkellern. Das Vino Versum und die WEIN+TRAUBEN Welt machen die lange Weinbaugeschichte heute erlebbar.",
     "typeLabels": {
       "city": "Stadt",
       "landmark": "Sehenswürdigkeit",
@@ -111,7 +111,7 @@ const LANGS = {
     "landmarksHeading": "Landmarks and places in Poysdorf",
     "landmarksIntro": "Dedicated guides to the town’s most significant places will be added progressively.",
     "emptyLandmarks": "Dedicated pages for Poysdorf’s landmarks are being prepared.",
-    "story": "Poysdorf lies in the northern Weinviertel, where gentle slopes, fields and vineyards form one of Lower Austria’s characteristic landscapes. Archaeological finds point to settlement in the Poybach valley in prehistoric times, while the town itself first appears in written records in 1194. Viticulture is no recent tourism invention here: grape growing is documented from the early fourteenth century, and the Hermannschachern vineyard site was recorded as early as 1338. Wine trading brought prosperity, and Emperor Rudolf II granted Poysdorf market rights in 1582. The town received its municipal charter in 1923. Its historic centre is watched over by the early Baroque parish church of St John the Baptist, built between 1629 and 1635 and consecrated in 1640. Below the church, traditional cellar lanes thread between old press houses and vaulted wine cellars. Today, Vino Versum and the WEIN+TRAUBEN World interpret this long viticultural heritage, connecting historic craft with contemporary wine culture.",
+    "story": "Poysdorf lies in the northern Weinviertel, where gentle hills, fields and vineyards shape Lower Austria’s landscape. Archaeological finds point to early settlement in the Poybach valley; the town is first mentioned in written records in 1194. Viticulture is documented from the early fourteenth century, and the Hermannschachern vineyard site in 1338. Wine trading brought prosperity: Emperor Rudolf II granted market rights in 1582, and Poysdorf became a town in 1923. Its historic centre is watched over by the early Baroque parish church of St John the Baptist, built between 1629 and 1635 and consecrated in 1640. Below it, traditional cellar lanes run between old press houses and vaulted wine cellars. Vino Versum and the WEIN+TRAUBEN World bring this long wine-growing heritage to life today.",
     "typeLabels": {
       "city": "Town",
       "landmark": "Landmark",
@@ -144,7 +144,7 @@ const LANGS = {
     "landmarksHeading": "Monumentos y lugares de Poysdorf",
     "landmarksIntro": "Las guías independientes de los lugares más importantes de la ciudad se incorporarán progresivamente.",
     "emptyLandmarks": "Estamos preparando páginas específicas sobre los monumentos de Poysdorf.",
-    "story": "Poysdorf se encuentra en el norte del Weinviertel, donde suaves colinas, campos y viñedos componen uno de los paisajes característicos de Baja Austria. Los hallazgos arqueológicos muestran que el valle del Poybach estuvo habitado desde la prehistoria; la localidad aparece por primera vez en documentos en 1194. La viticultura no es aquí una invención turística reciente: está documentada desde comienzos del siglo XIV y la parcela Hermannschachern ya se menciona en 1338. El comercio del vino aportó prosperidad y el emperador Rodolfo II concedió a Poysdorf derechos de mercado en 1582. En 1923 obtuvo el título de ciudad. El centro histórico está dominado por la iglesia barroca temprana de San Juan Bautista, construida entre 1629 y 1635 y consagrada en 1640. Bajo la iglesia se extienden calles de bodegas tradicionales, con antiguas prensas y sótanos abovedados. Hoy, Vino Versum y el espacio WEIN+TRAUBEN cuentan esta larga relación con la vid y el vino.",
+    "story": "Poysdorf se encuentra en el norte del Weinviertel, donde suaves colinas, campos y viñedos forman un paisaje típico de Baja Austria. Los hallazgos arqueológicos muestran un antiguo poblamiento del valle del Poybach; la localidad aparece por primera vez en documentos en 1194. La viticultura está documentada desde comienzos del siglo XIV y la parcela Hermannschachern ya se menciona en 1338. El comercio del vino aportó prosperidad: Rodolfo II concedió derechos de mercado en 1582 y Poysdorf obtuvo el título de ciudad en 1923. El centro está dominado por la iglesia barroca temprana de San Juan Bautista, construida entre 1629 y 1635 y consagrada en 1640. A sus pies se extienden calles de bodegas con antiguas prensas y sótanos abovedados. Vino Versum y WEIN+TRAUBEN mantienen viva esta tradición.",
     "typeLabels": {
       "city": "Ciudad",
       "landmark": "Monumento",
@@ -177,7 +177,7 @@ const LANGS = {
     "landmarksHeading": "Monuments et lieux de Poysdorf",
     "landmarksIntro": "Des guides dédiés aux principaux lieux de la ville seront ajoutés progressivement.",
     "emptyLandmarks": "Les pages consacrées aux monuments de Poysdorf sont en préparation.",
-    "story": "Poysdorf se trouve dans le nord du Weinviertel, où collines douces, champs et vignobles composent un paysage typique de la Basse-Autriche. Des découvertes archéologiques attestent une occupation ancienne de la vallée du Poybach ; le village est mentionné pour la première fois par écrit en 1194. La viticulture n’y est pas une invention touristique récente : elle est documentée depuis le début du XIVe siècle, et le vignoble Hermannschachern apparaît dans les archives dès 1338. Le commerce du vin apporte la prospérité et l’empereur Rodolphe II accorde à Poysdorf le statut de marché en 1582. La localité devient une ville en 1923. Le centre historique est dominé par l’église baroque Saint-Jean-Baptiste, construite entre 1629 et 1635 et consacrée en 1640. En contrebas, les ruelles de caves alignent anciens pressoirs et celliers voûtés. Aujourd’hui, le Vino Versum et l’espace WEIN+TRAUBEN racontent cette longue histoire viticole et sa continuité contemporaine.",
+    "story": "Poysdorf se trouve dans le nord du Weinviertel, où collines douces, champs et vignobles composent un paysage de Basse-Autriche. Des découvertes archéologiques attestent une occupation ancienne de la vallée du Poybach ; le village est mentionné pour la première fois en 1194. La viticulture y est documentée depuis le début du XIVe siècle, et le vignoble Hermannschachern dès 1338. Le commerce du vin apporte la prospérité : en 1582, l’empereur Rodolphe II accorde à Poysdorf le statut de marché ; la localité devient une ville en 1923. Le centre est dominé par l’église baroque Saint-Jean-Baptiste, construite de 1629 à 1635 et consacrée en 1640. En contrebas, les ruelles de caves alignent anciens pressoirs et celliers voûtés. Le Vino Versum et l’espace WEIN+TRAUBEN perpétuent cette tradition.",
     "typeLabels": {
       "city": "Ville",
       "landmark": "Monument",
@@ -210,7 +210,7 @@ const LANGS = {
     "landmarksHeading": "Monumenti e luoghi di Poysdorf",
     "landmarksIntro": "Le guide dedicate ai luoghi più importanti della città saranno aggiunte progressivamente.",
     "emptyLandmarks": "Le pagine dedicate ai monumenti di Poysdorf sono in preparazione.",
-    "story": "Poysdorf si trova nel Weinviertel settentrionale, dove dolci colline, campi e vigneti disegnano un paesaggio tipico della Bassa Austria. I ritrovamenti archeologici attestano insediamenti preistorici nella valle del Poybach; la località compare per la prima volta nei documenti nel 1194. La viticoltura non è qui una recente invenzione turistica: è documentata dall’inizio del XIV secolo e il vigneto Hermannschachern è citato già nel 1338. Il commercio del vino portò prosperità e nel 1582 l’imperatore Rodolfo II concesse a Poysdorf i diritti di mercato. Nel 1923 il centro ottenne il titolo di città. Il nucleo storico è dominato dalla chiesa primo-barocca di San Giovanni Battista, costruita tra il 1629 e il 1635 e consacrata nel 1640. Ai piedi della chiesa si snodano le antiche vie delle cantine, tra torchi e locali voltati. Oggi il Vino Versum e il mondo WEIN+TRAUBEN raccontano questa lunga tradizione e il suo legame con la cultura contemporanea.",
+    "story": "Poysdorf si trova nel Weinviertel settentrionale, dove dolci colline, campi e vigneti disegnano un paesaggio tipico della Bassa Austria. I ritrovamenti archeologici attestano insediamenti antichi nella valle del Poybach; la località compare per la prima volta nei documenti nel 1194. La viticoltura è documentata dall’inizio del XIV secolo e il vigneto Hermannschachern è citato già nel 1338. Il commercio del vino portò prosperità: nel 1582 Rodolfo II concesse i diritti di mercato e nel 1923 Poysdorf ottenne il titolo di città. Il centro storico è dominato dalla chiesa primo-barocca di San Giovanni Battista, costruita tra il 1629 e il 1635 e consacrata nel 1640. Ai suoi piedi si snodano antiche vie delle cantine, tra torchi e locali voltati. Il Vino Versum racconta questa tradizione.",
     "typeLabels": {
       "city": "Città",
       "landmark": "Monumento",
@@ -243,7 +243,7 @@ const LANGS = {
     "landmarksHeading": "Bezienswaardigheden en plekken in Poysdorf",
     "landmarksIntro": "Eigen gidsen voor de belangrijkste plekken van de stad worden geleidelijk toegevoegd.",
     "emptyLandmarks": "De afzonderlijke pagina’s over de bezienswaardigheden van Poysdorf worden voorbereid.",
-    "story": "Poysdorf ligt in het noordelijke Weinviertel, waar zachte heuvels, akkers en wijngaarden samen een typisch landschap van Neder-Oostenrijk vormen. Archeologische vondsten wijzen op prehistorische bewoning van het Poybachtal; de plaats zelf wordt voor het eerst schriftelijk vermeld in 1194. Wijnbouw is hier geen moderne toeristische uitvinding: de teelt is vanaf het begin van de veertiende eeuw gedocumenteerd en de wijngaard Hermannschachern wordt al in 1338 genoemd. De wijnhandel bracht welvaart; in 1582 verleende keizer Rudolf II Poysdorf marktrechten. In 1923 kreeg de plaats stadsrechten. Boven het historische centrum staat de vroegbarokke parochiekerk van Johannes de Doper, gebouwd tussen 1629 en 1635 en ingewijd in 1640. Beneden de kerk lopen traditionele kelderstraatjes langs oude pershuizen en gewelfde wijnkelders. Vandaag vertellen Vino Versum en de WEIN+TRAUBEN-wereld over deze lange wijnbouwgeschiedenis en haar levendige voortzetting.",
+    "story": "Poysdorf ligt in het noordelijke Weinviertel, waar heuvels, akkers en wijngaarden het landschap van Neder-Oostenrijk vormen. Archeologische vondsten wijzen op vroege bewoning van het Poybachtal; de plaats wordt voor het eerst vermeld in 1194. Wijnbouw is vanaf het begin van de veertiende eeuw gedocumenteerd en de wijngaard Hermannschachern al in 1338 genoemd. De wijnhandel bracht welvaart: in 1582 verleende keizer Rudolf II marktrechten en in 1923 kreeg Poysdorf stadsrechten. Boven het centrum staat de vroegbarokke parochiekerk van Johannes de Doper, gebouwd tussen 1629 en 1635 en ingewijd in 1640. Beneden lopen kelderstraatjes langs oude pershuizen en gewelfde wijnkelders. Vino Versum en de WEIN+TRAUBEN-wereld vertellen het verhaal van deze wijntraditie.",
     "typeLabels": {
       "city": "Stad",
       "landmark": "Bezienswaardigheid",
@@ -254,7 +254,8 @@ const LANGS = {
       "other": "Plek om te ontdekken"
     }
   }
-};function mapUrl(lang) {
+};
+function mapUrl(lang) {
   const params = new URLSearchParams({ view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang })
   return '/?' + params.toString()
 }
