@@ -1249,4 +1249,16 @@ První společně potvrzené destinace v pořadí výroby:
 1232. Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem
 1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou
 1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury
+1235. Deggendorf – okresní město s historickým centrem, radnicí, městskými hradbami a významnými kostely
+1236. Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí
+1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu
+1238. Hengersberg – historické tržní městečko s poutními kostely na Frauenbergu a Rohrbergu
+1239. Metten – historické sídlo spojené s významným benediktinským klášterem
+1240. Niederalteich – historická klášterní obec na Dunaji s výraznou kulturní a duchovní tradicí
+1241. Winzer – historické tržní městečko nad Dunajem s pozůstatky středověkého hradu
+1242. Benediktinerabtei Metten – významný benediktinský klášter s barokním kostelem a proslulou knihovnou
+1243. Abtei Niederaltaich – historický benediktinský klášter s mimořádným významem pro regionální dějiny
+1244. Asambasilika Altenmarkt – mimořádný barokní kostel bratří Asamů, jedna z nejvýraznějších sakrálních památek Dolního Bavorska
+1245. Schloss Egg – středověký vodní hrad přestavěný v romantickém novogotickém stylu
+1246. Museum Quintana a římské dědictví Künzingu – archeologické muzeum a lokalita římského vicu, součást světového dědictví UNESCO Dunajský limes
 <!-- SEQUENCE_END -->
