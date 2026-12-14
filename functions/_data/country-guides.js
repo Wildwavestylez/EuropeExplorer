@@ -252,7 +252,8 @@ export const COUNTRY_GUIDES = {
                       "fr": "Saint-Pölten, la vallée danubienne de la Wachau, vignobles, plateaux boisés et abbayes historiques.",
                       "it": "Sankt Pölten, la valle danubiana della Wachau, vigneti, altopiani boscosi e abbazie storiche.",
                       "nl": "Sankt Pölten, het Donaudal van de Wachau, wijngebieden, bosrijke hooglanden en historische abdijen."
-                }
+                },
+                "route": "/places/austria/lower-austria"
           },
           {
                 "names": {
