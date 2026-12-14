@@ -18,7 +18,7 @@ export async function renderSlovakiaCityPage({params,page}){
   {"@type":"ListItem",position:3,name:page.name,item:canonical}
  ];
  const jsonLd=[
-  {"@context":"https://schema.org","@type":"City",name:page.name,alternateName:page.aliases,description:t.description,url:canonical,containedInPlace:{"@type":"AdministrativeArea",name:page.regionNames[lang]},geo:{"@type":"GeoCoordinates",latitude:Number(page.lat),longitude:Number(page.lon)},image:page.photo.src},
+  {"@context":"https://schema.org","@type":page.schemaType||"City",name:page.name,alternateName:page.aliases,description:t.description,url:canonical,containedInPlace:{"@type":"AdministrativeArea",name:page.regionNames[lang]},geo:{"@type":"GeoCoordinates",latitude:Number(page.lat),longitude:Number(page.lon)},image:page.photo.src},
   {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:breadcrumbItems}
  ];
  const discovery=await destinationDiscoveryHtml(lang,page.id);
