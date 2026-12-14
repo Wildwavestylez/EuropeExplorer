@@ -1,5 +1,5 @@
 {
-  "registry_version": 742,
+  "registry_version": 743,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -242,6 +242,52 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-basilika-sonntagberg",
+      "name": "Basilika Sonntagberg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/basilika-sonntagberg",
+      "source_file": "functions/[lang]/places/austria/basilika-sonntagberg.js",
+      "coordinates": {
+        "lat": 47.99626,
+        "lon": 14.76262
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bazilika Sonntagberg",
+        "de": "Basilika Sonntagberg",
+        "en": "Sonntagberg Basilica",
+        "es": "Basílica de Sonntagberg",
+        "fr": "Basilique de Sonntagberg",
+        "it": "Basilica di Sonntagberg",
+        "nl": "Basiliek Sonntagberg"
+      },
+      "aliases": [
+        "Basilika Sonntagberg",
+        "Wallfahrtsbasilika Sonntagberg",
+        "Wallfahrtskirche zur Heiligsten Dreifaltigkeit und zum Erzengel Michael",
+        "Sonntagberg Pilgrimage Basilica",
+        "Sonntagberg Basilica",
+        "Pilgrimage Basilica of the Holy Trinity Sonntagberg"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřského uzlu; není městskou stránkou a není přiřazena k Amstettenu. Poutní tradice od kaple založené roku 1440 opatem Benediktem I. ze Seitenstettenu; pozdně gotický kostel z roku 1490. Současná barokní bazilika vznikla 1706–1732 podle Jakoba Prandtauera a Josefa Munggenasta; fresky Daniela Grana z let 1738–1743. Gnadenbild Nejsvětější Trojice z roku 1614; papež Pavel VI. povýšil kostel na basilica minor roku 1964. Reprezentativní bod 47.996260,14.762620 (souřadnice objektu uvedené u licencované letecké fotografie Arcomonte26); mapový zoom 17. Hero fotografie: Arcomonte26, Wallfahrtsbasilika zur Hl. Dreifaltigkeit, Luftbild.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.sonntagberg.at/geschichte/ ; https://www.sonntagberg.at/wallfahrtsgeschichte-basilika-sonntagberg/ ; https://www.bda.gv.at/dam/jcr:8a0acdd4-185a-461f-8d4b-f4d924b61bae/Sonntagberg_Basilika_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Wallfahrtsbasilika_zur_Hl._Dreifaltigkeit,_Luftbild.JPG",
+      "created_from": "SEO_SEQUENCE.md item 276"
+    },
+    {
       "id": "at-belvedere",
       "name": "Belvedere",
       "country_code": "AT",
@@ -293,6 +339,52 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-berndorf",
+      "name": "Berndorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/berndorf",
+      "source_file": "functions/[lang]/places/austria/berndorf.js",
+      "coordinates": {
+        "lat": 47.94278,
+        "lon": 16.10361
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Berndorf",
+        "de": "Berndorf",
+        "en": "Berndorf",
+        "es": "Berndorf",
+        "fr": "Berndorf",
+        "it": "Berndorf",
+        "nl": "Berndorf"
+      },
+      "aliases": [
+        "Berndorf",
+        "Berndorf, Lower Austria",
+        "Berndorf, Niederösterreich",
+        "Berndorf im Triestingtal",
+        "Berndorf, Austria",
+        "Kruppstadt Berndorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, v údolí Triestingu. Místní název Perindorf je písemně doložen roku 1133. Město se v 19. století proměnilo díky kovozpracujícímu průmyslu; továrna na kovové zboží vznikla roku 1843 a pod vedením Arthura Kruppa se rozvinula v mezinárodně významný podnik. Průmyslový rozvoj formoval dělnické čtvrti, školy, kostely a divadlo. Stadttheater navrhli Hermann Helmer a Ferdinand Fellner; stavba probíhala 1897–1898 a slavnostní otevření se konalo 27. 9. 1899. Výraznou dominantou města je Margaretenkirche (1910–1917, Ludwig Baumann). Berndorfer Stilklassen tvoří dvanáct školních tříd zařízených v různých historických stylech; krupp stadt museum dokumentuje dějiny průmyslu a rodiny Kruppů. Guglzipf nabízí lesní stezky a vyhlídky nad údolím. Reprezentativní bod města 47.94278,16.10361; hero map view je zaměřen na divadlo a historické jádro. Zdroje: Stadtgemeinde Berndorf – Geschichte https://www.berndorf.gv.at/Rathaus/Wissenswertes/Geschichte ; Sehenswürdigkeiten https://www.berndorf.gv.at/Tourismus_Freizeit/Kultur_Tourismus/Sonstiges_Sehenswertes ; Berndorfer Stilklassen https://www.berndorf.gv.at/Berndorfer_Stilklassen_3 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/berndorf ; Wikimedia Commons – Stadttheater Berndorf, C.Stadler/Bwag, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Berndorf_-_Stadttheater_(b).JPG."
+    },
+    {
       "id": "at-bruck-an-der-leitha",
       "name": "Bruck an der Leitha",
       "country_code": "AT",
@@ -338,6 +430,54 @@
       "editorial_notes": "Městská destinace v Dolním Rakousku na řece Leitha, historicky na hranici mezi Dolními Rakousy a Uhrami. Místo je doloženo roku 1074 jako Ascherichsbrugge, městský status je doložen roku 1239. Kolem roku 1200 vzniklo plánovitě opevněné sídlo; městské zdroje uvádějí, že se dochovalo přibližně 80 % fortifikačního systému. Schloss Prugg vznikl ve 12. století jako pevnost; od roku 1625 patřil rodině Harrachů. Barokní přestavba je spojena s Johannem Lukas von Hildebrandtem, v letech 1854–1858 jej Edward Buckton Lamb upravil v romantickém tudorovském stylu. Přilehlý Harrachpark je anglický krajinářský park. Hlavní náměstí má barokní kostel Nejsvětější Trojice, mariánský sloup a historické kašny. Reprezentativní bod je na Hauptplatz 48.02605,16.77935, zoom 16; fotografie zámku zachycuje objekt na 48.02552,16.78266. Hero foto: C.Stadler/Bwag, Wikimedia Commons, soubor Bruck an der Leitha - Schloss Prugg (3).JPG, CC BY-SA 4.0. Zdroje: město Bruck an der Leitha https://www.bruck-leitha.gv.at/Historisches_2 ; https://www.bruck-leitha.gv.at/Unsere_Stadt ; https://www.bruck-leitha.gv.at/Sehenswuerdigkeiten ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bruck_an_der_Leitha_-_Schloss_Prugg_(3).JPG .",
       "created_from": "SEO_SEQUENCE.md item 255",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-ebreichsdorf",
+      "name": "Ebreichsdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ebreichsdorf",
+      "source_file": "functions/[lang]/places/austria/ebreichsdorf.js",
+      "coordinates": {
+        "lat": 47.96243,
+        "lon": 16.399633
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ebreichsdorf",
+        "de": "Ebreichsdorf",
+        "en": "Ebreichsdorf",
+        "es": "Ebreichsdorf",
+        "fr": "Ebreichsdorf",
+        "it": "Ebreichsdorf",
+        "nl": "Ebreichsdorf"
+      },
+      "aliases": [
+        "Ebreichsdorf",
+        "Ebreichsdorf, Lower Austria",
+        "Ebreichsdorf, Niederösterreich",
+        "Ebreichsdorf, Austria",
+        "Ebreichsdorf im Wiener Becken",
+        "Stadtgemeinde Ebreichsdorf",
+        "Ebreichsdorf Stadtzentrum"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, ve Vídeňské pánvi; reprezentativní bod Rathausplatz 47.962430,16.399633, mapový zoom 16. Osídlení je doloženo roku 1120 jako Iberrichesdorf (Gedächtnis des Landes). Vodní zámek má doložené počátky v polovině 13. století; po středověkých konfliktech byl obnoven jako renesanční zámecký areál (oficiální historie Schloss Ebreichsdorf). Textilní manufaktury vznikaly v 18. století, roku 1837 zde byla zřízena bavlnářská přádelna. Radnice je adaptovanou tovární budovou z roku 1902, původně továrnou na prýmky a stuhy; zachovala si turbínovou technologii. Ebreichsdorf byl tržní obcí od roku 1912 a městem od roku 2001. Weigelsdorf je známý sklářským uměním a muzeem Gläserne Burg; Heimatmuseum v Unterwaltersdorfu připomíná textilní minulost. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/ebreichsdorf/ ; https://www.schloss-ebreichsdorf.at/geschichte/ ; https://www.ebreichsdorf.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://4ebreichsdorf.at/rathaus/ ; fotografie Herzi Pinki, Wikimedia Commons, Ebreichsdorf Castle 01.jpg, CC BY-SA 3.0 AT: https://commons.wikimedia.org/wiki/File:Ebreichsdorf_Castle_01.jpg. SEO route is a standalone city landing page; no parent hub is assigned.",
+      "created_from": "SEO_SEQUENCE.md item 279"
     },
     {
       "id": "at-ganserndorf",
@@ -478,6 +618,103 @@
         "Graz, Steiermark"
       ],
       "editorial_notes": "Štýrské hlavní město poprvé písemně doložené roku 1128/29; název vychází ze slovanského Gradec („malý hrad“) a odkazuje na rané opevnění na Schlossbergu. Městská práva získalo roku 1230. V 15. století bylo rezidenčním městem císaře Fridricha III.; univerzita byla založena roku 1585 a Johannes Kepler zde působil v letech 1594–1599. Při demolici pevnosti roku 1809 obyvatelé vykoupili zachování Uhrturmu a zvonové věže. Historické centrum je na seznamu UNESCO od roku 1999; areál byl roku 2010 rozšířen o Schloss Eggenberg. Reprezentativní bod a mapový výřez míří na Hauptplatz a historické centrum; hlavní hero fotografie zachycuje Uhrturm na Schlossbergu."
+    },
+    {
+      "id": "at-haag",
+      "name": "Haag",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/haag",
+      "source_file": "functions/[lang]/places/austria/haag.js",
+      "coordinates": {
+        "lat": 48.1122,
+        "lon": 14.56502
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haag",
+        "de": "Haag",
+        "en": "Haag",
+        "es": "Haag",
+        "fr": "Haag",
+        "it": "Haag",
+        "nl": "Haag"
+      },
+      "aliases": [
+        "Haag",
+        "Stadt Haag",
+        "Haag, Austria",
+        "Haag, Lower Austria",
+        "Haag, Niederösterreich",
+        "Haag im Mostviertel",
+        "Haag bei Amstetten"
+      ],
+      "editorial_notes": "Významné město Mostviertelu v okrese Amstetten, jehož historické centrum charakterizuje pozdně gotický opevněný kostel sv. Michaela na Hauptplatz. Městská práva získalo roku 1932. Zámek Salaberg je poprvé doložen roku 1282; středověký hrad byl přestavěn na renesanční sídlo a v 17. a na počátku 18. století rozšířen. Krajinář Eduard Petzold navrhl zámecký park ve druhé polovině 19. století; dnešní Tierpark Stadt Haag zabírá 33 hektarů a byl otevřen roku 1973. Reprezentativní bod 48.112200, 14.565020; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Haag (Niederösterreich) - Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/haag/ ; https://www.haag.gv.at/Sehenswuerdigkeiten_2 ; https://www.haag.gv.at/Schloss_Salaberg ; https://www.haag.gv.at/Tierpark ; https://commons.wikimedia.org/wiki/File:Haag_(Nieder%C3%B6sterreich)_-_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 274"
+    },
+    {
+      "id": "at-hainburg-an-der-donau",
+      "name": "Hainburg an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hainburg-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/hainburg-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.14752,
+        "lon": 16.94103
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hainburg an der Donau",
+        "de": "Hainburg an der Donau",
+        "en": "Hainburg an der Donau",
+        "es": "Hainburg an der Donau",
+        "fr": "Hainburg an der Donau",
+        "it": "Hainburg an der Donau",
+        "nl": "Hainburg an der Donau"
+      },
+      "aliases": [
+        "Hainburg an der Donau",
+        "Hainburg an der Donau, Austria",
+        "Hainburg, Lower Austria",
+        "Hainburg, Niederösterreich",
+        "Stadtgemeinde Hainburg an der Donau",
+        "Hainburg Hauptplatz",
+        "Hainburg Wienertor",
+        "Hainburg Donau"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Bruck an der Leitha v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Hauptplatz 48.147520,16.941030; mapový zoom 16. Počátky města jsou spojeny s hradem Heimenburg na Schlossbergu; tradičně uváděný rok založení je 1050. Ve 13. století vzniklo mimořádné opevnění: přibližně 2,5 km hradeb, patnáct věží a tři městské brány. Wienertor bylo postaveno kolem 1230/40 a později zvýšeno o obranná patra; Ungartor je nejstarší bránou. Město utrpělo těžký útok roku 1683. Hainburg leží mezi Vídní a Bratislavou u Dunaje a v blízkosti národního parku Donau-Auen; smlouva o jeho založení byla podepsána na Schlossbergu 27. 10. 1996. Hero fotografie: Dguendel, Hainburg an der Donau, Wienerstraße und Wiener Tor.jpg, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.hainburg-donau.gv.at/Mittelalterstadt_Hainburg_a_d_Donau ; https://www.hainburg-donau.gv.at/Gastronomie_Tourismus/Gastronomie_Tourismus/Sehenswuerdigkeiten ; https://stadtmauerstaedte.at/stadt/hainburg/ ; https://www.donau.com/ausflug-freizeit/mittelalterstadt-hainburg ; https://commons.wikimedia.org/wiki/File:Hainburg_an_der_Donau,_Wienerstraße_und_Wiener_Tor.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 282"
     },
     {
       "id": "at-hofburg",
@@ -1391,6 +1628,55 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-schwechat",
+      "name": "Schwechat",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schwechat",
+      "source_file": "functions/[lang]/places/austria/schwechat.js",
+      "coordinates": {
+        "lat": 48.14033,
+        "lon": 16.47727
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwechat",
+        "de": "Schwechat",
+        "en": "Schwechat",
+        "es": "Schwechat",
+        "fr": "Schwechat",
+        "it": "Schwechat",
+        "nl": "Schwechat"
+      },
+      "aliases": [
+        "Schwechat",
+        "Stadtgemeinde Schwechat",
+        "Schwechat, Lower Austria",
+        "Schwechat, Niederösterreich",
+        "Schwechat Austria",
+        "Schwechat Hauptplatz",
+        "Klein-Schwechat",
+        "Ala Nova"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Hauptplatz 48.140330,16.477270; mapový výřez zoom 16. Římské jezdecké kastelum Ala Nova stálo na území dnešního Schwechatu; město bylo poprvé písemně zmíněno jako trh roku 1334. Franz Anton Dreher získal místní pivovar na konci 18. století; jeho syn Anton Dreher starší převedl výrobu na spodně kvašený ležák v roce 1840. Zámek Rothmühle v Rannersdorfu je doložen od 13. století; Mozart zde pobýval roku 1773 a od roku 1973 se zde konají Nestroyovy hry. Schwechat získal městská práva roku 1922, v roce 1938 byl připojen k Vídni a samostatnost obnovil roku 1954. Hero fotografie: C.Stadler/Bwag, Schwechat - Hauptplatz.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schwechat.gv.at/Geschichte ; https://www.schwechat.gv.at/Schwechats_Geschichte ; https://www.schwechat.gv.at/Das_Brauhausviertel ; https://www.schwechat.gv.at/Schloss_Rothmuehle_Geschichte ; https://commons.wikimedia.org/wiki/File:Schwechat_-_Hauptplatz.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 283",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-spanish-riding-school",
       "name": "Spanish Riding School",
       "country_code": "AT",
@@ -1493,6 +1779,53 @@
       "created_from": "SEO_SEQUENCE.md item 267"
     },
     {
+      "id": "at-st-valentin",
+      "name": "St. Valentin",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/st-valentin",
+      "source_file": "functions/[lang]/places/austria/st-valentin.js",
+      "coordinates": {
+        "lat": 48.17497,
+        "lon": 14.53315
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Valentin",
+        "de": "St. Valentin",
+        "en": "St. Valentin",
+        "es": "St. Valentin",
+        "fr": "St. Valentin",
+        "it": "St. Valentin",
+        "nl": "St. Valentin"
+      },
+      "aliases": [
+        "St. Valentin",
+        "Sankt Valentin",
+        "St Valentin",
+        "Sankt Valentin (Niederösterreich)",
+        "St. Valentin, Austria",
+        "St. Valentin, Lower Austria"
+      ],
+      "editorial_notes": "Město na západním okraji Mostviertelu v okrese Amstetten, mezi Dunajem a Enží poblíž hranice Horního Rakouska. Obec je písemně doložena na konci 12. století. Dominantou centra je pozdně gotický farní kostel sv. Valentina, jehož dnešní podoba vznikala přibližně v letech 1476–1522. Železniční stanice byla napojena na starou Westbahn roku 1858 a město se vyvinulo v důležitý železniční uzel; městská práva získalo 24. března 1983. Geschichtliches Museum der Stadt St. Valentin prezentuje archeologii regionu, včetně ženského hrobu z halštatské kultury s mimořádnou opaskovou soupravou zhruba z roku 650 př. n. l. Reprezentativní bod historického centra: 48.174970, 14.533150; mapový výřez zoom 17. Hero fotografie: Hans Koberger, letecký snímek farního kostela, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/st-valentin ; https://www.mostviertel.at/gemeinde/st-valentin ; https://www.mostviertel.at/infrastruktur/bahnhof-st-valentin ; https://www.noemuseen.at/museum/detail/geschichtliches-museum-der-stadt-st-valentin-1/ ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_hl._Valentin_St._Valentin_-_DJI_0084_(2).jpg",
+      "created_from": "SEO_SEQUENCE.md item 275"
+    },
+    {
       "id": "at-stephansdom",
       "name": "St. Stephen’s Cathedral",
       "country_code": "AT",
@@ -1543,6 +1876,103 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-stift-heiligenkreuz",
+      "name": "Klášter Heiligenkreuz",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-heiligenkreuz",
+      "source_file": "functions/[lang]/places/austria/stift-heiligenkreuz.js",
+      "coordinates": {
+        "lat": 48.0551,
+        "lon": 16.13122
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter Heiligenkreuz",
+        "de": "Stift Heiligenkreuz",
+        "en": "Heiligenkreuz Abbey",
+        "es": "Abadía de Heiligenkreuz",
+        "fr": "Abbaye de Heiligenkreuz",
+        "it": "Abbazia di Heiligenkreuz",
+        "nl": "Abdij Heiligenkreuz"
+      },
+      "aliases": [
+        "Stift Heiligenkreuz",
+        "Kloster Heiligenkreuz",
+        "Zisterzienserabtei Stift Heiligenkreuz",
+        "Heiligenkreuz Abbey",
+        "Abbey of Heiligenkreuz",
+        "Abbaye de Heiligenkreuz",
+        "Abbazia di Heiligenkreuz",
+        "Abdij Heiligenkreuz"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce Heiligenkreuz a bez přiřazení k jinému městu; globální discovery. Cisterciácký klášter založil roku 1133 babenberský markrabě Leopold III. na přání syna Oty; relikvii svatého Kříže daroval Leopold V. roku 1188. Románský kostel byl vysvěcen 1187, raně gotický ambit vznikal ve 13. století, halový chór a studniční dům byly dokončeny 1295. Kapitulní síň je pohřebištěm posledního babenberského vévody Fridricha II. Bojovného (†1246). Areál získal barokní podobu v 17.–18. století, klášter zůstává živou cisterciáckou komunitou. Reprezentativní bod 48.055100,16.131220 podle objektových souřadnic fotografie C.Stadler/Bwag; mapový zoom 17. Hero fotografie: C.Stadler/Bwag, Heiligenkreuz - Stift, Luftaufnahme.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-heiligenkreuz.org/geschichte-und-spiritualitaet/geschichte-von-heiligenkreuz/ ; https://www.stift-heiligenkreuz.org/sehenswuerdigkeiten/rundgang-durchs-kloster/ ; https://www.stift-heiligenkreuz.org/besichtigung-fuehrungen/english/ ; https://www.bda.gv.at/dam/jcr:2e5d669a-09a6-4675-bc1d-c0a6922c4a49/Heiligenkreuz_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Heiligenkreuz_-_Stift,_Luftaufnahme.JPG",
+      "created_from": "SEO_SEQUENCE.md item 281",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-traiskirchen",
+      "name": "Traiskirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/traiskirchen",
+      "source_file": "functions/[lang]/places/austria/traiskirchen.js",
+      "coordinates": {
+        "lat": 48.01359,
+        "lon": 16.29541
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traiskirchen",
+        "de": "Traiskirchen",
+        "en": "Traiskirchen",
+        "es": "Traiskirchen",
+        "fr": "Traiskirchen",
+        "it": "Traiskirchen",
+        "nl": "Traiskirchen"
+      },
+      "aliases": [
+        "Traiskirchen",
+        "Traiskirchen, Lower Austria",
+        "Traiskirchen, Niederösterreich",
+        "Traiskirchen, Austria",
+        "Stadtgemeinde Traiskirchen",
+        "Traiskirchen Hauptplatz",
+        "Traiskirchen Stadtzentrum"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Baden na západním okraji Vídeňské pánve, reprezentativní bod Rathaus/Hauptplatz 48.013590,16.295410, mapový zoom 16. První písemná zmínka 1113, tržní právo 1319, povýšení na město 1927. Farnost Traiskirchen doložena 1082; kostel sv. Markéty byl po zničení opevněného kostelního areálu roku 1683 přestavěn v letech 1753–1755 podle návrhu Matthiase Gerla a vysvěcen 1774. Morový sloup na hlavním náměstí připomíná epidemii 1713 a byl vztyčen 1722. Vinařská tradice Thermenregionu, zejména odrůdy Rotgipfler a Zierfandler. Průmyslový rozvoj: přádelna česané příze v Möllersdorfu od 1824; Semperit založen 1897 a uzavřen 2002. V bývalých továrních budovách sídlí Muzeum Traiskirchen; město má také Tramway Museum s 27 historickými vozy a Franz-Kroller-Sternwarte, nejstarší veřejnou hvězdárnu Dolního Rakouska (otevřena 1967). Zdroje: https://traiskirchen.gv.at/portrait-traiskirchen/daten-fakten/ ; https://traiskirchen.gv.at/suche/pfarrkirche-st-margaretha/ ; https://traiskirchen.gv.at/kultur/ ; https://www.niederoesterreich.at/gemeinde/traiskirchen ; https://www.noemuseen.at/museum/detail/franz-kroller-sternwarte-traiskirchen/ ; fotografie C.Stadler/Bwag, Wikimedia Commons, Traiskirchen Kirche.JPG, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Traiskirchen_Kirche.JPG. Samostatná globální městská stránka, bez parent uzlu.",
+      "created_from": "SEO_SEQUENCE.md item 280"
     },
     {
       "id": "at-tulln-an-der-donau",
@@ -1737,6 +2167,190 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-waidhofen-an-der-thaya",
+      "name": "Waidhofen an der Thaya",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/waidhofen-an-der-thaya",
+      "source_file": "functions/[lang]/places/austria/waidhofen-an-der-thaya.js",
+      "coordinates": {
+        "lat": 48.814886,
+        "lon": 15.286512
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waidhofen an der Thaya",
+        "de": "Waidhofen an der Thaya",
+        "en": "Waidhofen an der Thaya",
+        "es": "Waidhofen an der Thaya",
+        "fr": "Waidhofen an der Thaya",
+        "it": "Waidhofen an der Thaya",
+        "nl": "Waidhofen an der Thaya"
+      },
+      "aliases": [
+        "Waidhofen",
+        "Waidhofen/Thaya",
+        "Waidhofen an der Thaya, Lower Austria",
+        "Waidhofen an der Thaya, Niederösterreich",
+        "Waidhofen an der Thaya, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, správní centrum stejnojmenného okresu ve Waldviertelu. Městská kronika města uvádí první písemnou zmínku roku 1171 a městská práva přibližně roku 1230; turistický portál Waldviertel popisuje trojúhelníkový půdorys historického jádra a zachované opevnění dlouhé přibližně 3 km, místy až 2 m silné. Barokní farní kostel Nanebevzetí Panny Marie se začal stavět roku 1713 kolem starší gotické stavby. Reprezentativní bod: Hauptplatz 48.814886,15.286512; mapový výřez zoom 16. Hlavní fotografie: Woodguy, WT Hauptplatz.jpg, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://waidhofen-thaya.at/bildung-und-kultur/stadtchronik ; https://www.waldviertel.at/ausflug-freizeit/stadtmauerstadt-waidhofen-an-der-thaya ; https://waidhofen-thaya.at/sites/stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:WT_Hauptplatz.jpg .",
+      "created_from": "SEO_SEQUENCE.md item 270",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-waidhofen-an-der-ybbs",
+      "name": "Waidhofen an der Ybbs",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/waidhofen-an-der-ybbs",
+      "source_file": "functions/[lang]/places/austria/waidhofen-an-der-ybbs.js",
+      "coordinates": {
+        "lat": 47.96,
+        "lon": 14.77453
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waidhofen an der Ybbs",
+        "de": "Waidhofen an der Ybbs",
+        "en": "Waidhofen an der Ybbs",
+        "es": "Waidhofen an der Ybbs",
+        "fr": "Waidhofen an der Ybbs",
+        "it": "Waidhofen an der Ybbs",
+        "nl": "Waidhofen an der Ybbs"
+      },
+      "aliases": [
+        "Waidhofen an der Ybbs",
+        "Waidhofen/Ybbs",
+        "Waidhofen Ybbs",
+        "Waidhofen an der Ybbs, Lower Austria",
+        "Waidhofen an der Ybbs, Niederösterreich",
+        "Waidhofen an der Ybbs, Austria"
+      ],
+      "editorial_notes": "Samostatná statutární městská destinace v Mostviertelu v Dolním Rakousku. První písemná zmínka pochází z roku 1186; sídlo vzniklo na skalnatém ostrohu u soutoku Ybbs a Schwarzbach. Kolem roku 1400 nechal biskup Berthold von Wehingen město opevnit; dochované městské věže připomínají středověké obranné jádro. Město prosperovalo z obchodu se železem z oblasti Erzbergu a proslulo výrobou nožů. Stadtturm pochází přibližně ze 13. století a byl rozšířen roku 1535. Schloss Rothschild koupil baron Albert von Rothschild roku 1875; moderní přestavbu s výrazným skleněným kubem navrhl architekt Hans Hollein pro dolnorakouskou zemskou výstavu 2007. Ybbs historicky oddělovala Waidhofen od Zellu; obě části byly sloučeny roku 1972. Reprezentativní bod a mapový výřez: historické centrum u zámku Rothschild, 47.960000,14.774530, zoom 16. Hero fotografie: C.Stadler/Bwag, Waidhofen an der Ybbs (2).JPG, 4724×2669, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://waidhofen.at/stadtgeschichte ; https://waidhofen.at/sehenswertes ; https://waidhofen.at/historische-gebaeude ; https://waidhofen.at/historische-tuerme ; https://www.niederoesterreich.at/gemeinde/waidhofenybbs ; https://commons.wikimedia.org/wiki/File:Waidhofen_an_der_Ybbs_(2).JPG."
+    },
+    {
+      "id": "at-wiener-neustadt",
+      "name": "Wiener Neustadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wiener-neustadt",
+      "source_file": "functions/[lang]/places/austria/wiener-neustadt.js",
+      "coordinates": {
+        "lat": 47.81504,
+        "lon": 16.24284
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wiener Neustadt",
+        "de": "Wiener Neustadt",
+        "en": "Wiener Neustadt",
+        "es": "Wiener Neustadt",
+        "fr": "Wiener Neustadt",
+        "it": "Wiener Neustadt",
+        "nl": "Wiener Neustadt"
+      },
+      "aliases": [
+        "Wiener Neustadt",
+        "Neustadt an der Wien",
+        "Wiener Neustadt, Lower Austria",
+        "Wiener Neustadt, Niederösterreich",
+        "Wiener Neustadt, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
+      "created_from": "SEO_SEQUENCE.md item 271",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-zwettl",
+      "name": "Zwettl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/zwettl",
+      "source_file": "functions/[lang]/places/austria/zwettl.js",
+      "coordinates": {
+        "lat": 48.60456,
+        "lon": 15.1668
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zwettl",
+        "de": "Zwettl",
+        "en": "Zwettl",
+        "es": "Zwettl",
+        "fr": "Zwettl",
+        "it": "Zwettl",
+        "nl": "Zwettl"
+      },
+      "aliases": [
+        "Zwettl",
+        "Zwettl-Niederösterreich",
+        "Zwettl, Lower Austria",
+        "Zwettl in the Waldviertel",
+        "Stadt Zwettl",
+        "Zwettl (Niederösterreich)"
+      ],
+      "editorial_notes": "Historické město ve Waldviertelu na soutoku Kampu a Zwettlu. Název Zwettl je doložen roku 1139 v zakládací listině kláštera; městská práva udělil vévoda Leopold VI. dne 28. 12. 1200. Opevnění vznikalo od první poloviny 13. století; dochovalo se přibližně 917 m hradeb se šesti věžemi. Barokní Trojiční sloup na Dreifaltigkeitsplatz vytvořil roku 1727 Kaspar Högl. Stift Zwettl je součástí městského příběhu a je zahrnut do této stránky, nikoli jako samostatná SEO destinace: cisterciácký klášter založil Hadmar I. z Kuenringu roku 1138, první kostel byl vysvěcen 1159; klášter leží asi 3 km severozápadně v údolí Kamp. Dochovaný areál zahrnuje románské a gotické části, gotický ambit, barokní knihovnu a výraznou věž. Reprezentativní bod města: Dreifaltigkeitsplatz 48.60456,15.1668; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, soubor Zwettl - Stift (a).JPG, 4400×2530, CC BY 4.0. Zdroje: město Zwettl https://www.zwettl.gv.at/Aus_der_Chronik_von_Zwettl_15 ; https://www.zwettl.gv.at/Dreifaltigkeitssaeule ; https://www.zwettl.gv.at/Stadtgeschichte_3 ; Stift Zwettl https://www.stift-zwettl.at/kloster-und-pfarren/geschichte/ ; https://www.stift-zwettl.at/informationen-en/ ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr:d0f60139-2399-40d1-8afa-3c510a90b448/Zwettl_Stift_Denkmalanlage.pdf ; photo https://commons.wikimedia.org/wiki/File:Zwettl_-_Stift_(a).JPG. Stift Zwettl je vyprávěn jako hlavní součást příběhu města; samostatný landmark route se nevytváří.",
+      "created_from": "SEO_SEQUENCE.md item 272",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-adrspasske-skaly",
@@ -23866,571 +24480,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-waidhofen-an-der-thaya",
-      "name": "Waidhofen an der Thaya",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/waidhofen-an-der-thaya",
-      "source_file": "functions/[lang]/places/austria/waidhofen-an-der-thaya.js",
-      "coordinates": {
-        "lat": 48.814886,
-        "lon": 15.286512
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Waidhofen an der Thaya",
-        "de": "Waidhofen an der Thaya",
-        "en": "Waidhofen an der Thaya",
-        "es": "Waidhofen an der Thaya",
-        "fr": "Waidhofen an der Thaya",
-        "it": "Waidhofen an der Thaya",
-        "nl": "Waidhofen an der Thaya"
-      },
-      "aliases": [
-        "Waidhofen",
-        "Waidhofen/Thaya",
-        "Waidhofen an der Thaya, Lower Austria",
-        "Waidhofen an der Thaya, Niederösterreich",
-        "Waidhofen an der Thaya, Austria"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, správní centrum stejnojmenného okresu ve Waldviertelu. Městská kronika města uvádí první písemnou zmínku roku 1171 a městská práva přibližně roku 1230; turistický portál Waldviertel popisuje trojúhelníkový půdorys historického jádra a zachované opevnění dlouhé přibližně 3 km, místy až 2 m silné. Barokní farní kostel Nanebevzetí Panny Marie se začal stavět roku 1713 kolem starší gotické stavby. Reprezentativní bod: Hauptplatz 48.814886,15.286512; mapový výřez zoom 16. Hlavní fotografie: Woodguy, WT Hauptplatz.jpg, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://waidhofen-thaya.at/bildung-und-kultur/stadtchronik ; https://www.waldviertel.at/ausflug-freizeit/stadtmauerstadt-waidhofen-an-der-thaya ; https://waidhofen-thaya.at/sites/stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:WT_Hauptplatz.jpg .",
-      "created_from": "SEO_SEQUENCE.md item 270",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-waidhofen-an-der-ybbs",
-      "name": "Waidhofen an der Ybbs",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/waidhofen-an-der-ybbs",
-      "source_file": "functions/[lang]/places/austria/waidhofen-an-der-ybbs.js",
-      "coordinates": {
-        "lat": 47.96,
-        "lon": 14.77453
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Waidhofen an der Ybbs",
-        "de": "Waidhofen an der Ybbs",
-        "en": "Waidhofen an der Ybbs",
-        "es": "Waidhofen an der Ybbs",
-        "fr": "Waidhofen an der Ybbs",
-        "it": "Waidhofen an der Ybbs",
-        "nl": "Waidhofen an der Ybbs"
-      },
-      "aliases": [
-        "Waidhofen an der Ybbs",
-        "Waidhofen/Ybbs",
-        "Waidhofen Ybbs",
-        "Waidhofen an der Ybbs, Lower Austria",
-        "Waidhofen an der Ybbs, Niederösterreich",
-        "Waidhofen an der Ybbs, Austria"
-      ],
-      "editorial_notes": "Samostatná statutární městská destinace v Mostviertelu v Dolním Rakousku. První písemná zmínka pochází z roku 1186; sídlo vzniklo na skalnatém ostrohu u soutoku Ybbs a Schwarzbach. Kolem roku 1400 nechal biskup Berthold von Wehingen město opevnit; dochované městské věže připomínají středověké obranné jádro. Město prosperovalo z obchodu se železem z oblasti Erzbergu a proslulo výrobou nožů. Stadtturm pochází přibližně ze 13. století a byl rozšířen roku 1535. Schloss Rothschild koupil baron Albert von Rothschild roku 1875; moderní přestavbu s výrazným skleněným kubem navrhl architekt Hans Hollein pro dolnorakouskou zemskou výstavu 2007. Ybbs historicky oddělovala Waidhofen od Zellu; obě části byly sloučeny roku 1972. Reprezentativní bod a mapový výřez: historické centrum u zámku Rothschild, 47.960000,14.774530, zoom 16. Hero fotografie: C.Stadler/Bwag, Waidhofen an der Ybbs (2).JPG, 4724×2669, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://waidhofen.at/stadtgeschichte ; https://waidhofen.at/sehenswertes ; https://waidhofen.at/historische-gebaeude ; https://waidhofen.at/historische-tuerme ; https://www.niederoesterreich.at/gemeinde/waidhofenybbs ; https://commons.wikimedia.org/wiki/File:Waidhofen_an_der_Ybbs_(2).JPG."
-    },
-    {
-      "id": "at-wiener-neustadt",
-      "name": "Wiener Neustadt",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/wiener-neustadt",
-      "source_file": "functions/[lang]/places/austria/wiener-neustadt.js",
-      "coordinates": {
-        "lat": 47.81504,
-        "lon": 16.24284
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wiener Neustadt",
-        "de": "Wiener Neustadt",
-        "en": "Wiener Neustadt",
-        "es": "Wiener Neustadt",
-        "fr": "Wiener Neustadt",
-        "it": "Wiener Neustadt",
-        "nl": "Wiener Neustadt"
-      },
-      "aliases": [
-        "Wiener Neustadt",
-        "Neustadt an der Wien",
-        "Wiener Neustadt, Lower Austria",
-        "Wiener Neustadt, Niederösterreich",
-        "Wiener Neustadt, Austria"
-      ],
-      "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
-      "created_from": "SEO_SEQUENCE.md item 271",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-zwettl",
-      "name": "Zwettl",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/zwettl",
-      "source_file": "functions/[lang]/places/austria/zwettl.js",
-      "coordinates": {
-        "lat": 48.60456,
-        "lon": 15.1668
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zwettl",
-        "de": "Zwettl",
-        "en": "Zwettl",
-        "es": "Zwettl",
-        "fr": "Zwettl",
-        "it": "Zwettl",
-        "nl": "Zwettl"
-      },
-      "aliases": [
-        "Zwettl",
-        "Zwettl-Niederösterreich",
-        "Zwettl, Lower Austria",
-        "Zwettl in the Waldviertel",
-        "Stadt Zwettl",
-        "Zwettl (Niederösterreich)"
-      ],
-      "editorial_notes": "Historické město ve Waldviertelu na soutoku Kampu a Zwettlu. Název Zwettl je doložen roku 1139 v zakládací listině kláštera; městská práva udělil vévoda Leopold VI. dne 28. 12. 1200. Opevnění vznikalo od první poloviny 13. století; dochovalo se přibližně 917 m hradeb se šesti věžemi. Barokní Trojiční sloup na Dreifaltigkeitsplatz vytvořil roku 1727 Kaspar Högl. Stift Zwettl je součástí městského příběhu a je zahrnut do této stránky, nikoli jako samostatná SEO destinace: cisterciácký klášter založil Hadmar I. z Kuenringu roku 1138, první kostel byl vysvěcen 1159; klášter leží asi 3 km severozápadně v údolí Kamp. Dochovaný areál zahrnuje románské a gotické části, gotický ambit, barokní knihovnu a výraznou věž. Reprezentativní bod města: Dreifaltigkeitsplatz 48.60456,15.1668; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, soubor Zwettl - Stift (a).JPG, 4400×2530, CC BY 4.0. Zdroje: město Zwettl https://www.zwettl.gv.at/Aus_der_Chronik_von_Zwettl_15 ; https://www.zwettl.gv.at/Dreifaltigkeitssaeule ; https://www.zwettl.gv.at/Stadtgeschichte_3 ; Stift Zwettl https://www.stift-zwettl.at/kloster-und-pfarren/geschichte/ ; https://www.stift-zwettl.at/informationen-en/ ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr:d0f60139-2399-40d1-8afa-3c510a90b448/Zwettl_Stift_Denkmalanlage.pdf ; photo https://commons.wikimedia.org/wiki/File:Zwettl_-_Stift_(a).JPG. Stift Zwettl je vyprávěn jako hlavní součást příběhu města; samostatný landmark route se nevytváří.",
-      "created_from": "SEO_SEQUENCE.md item 272",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-hainburg-an-der-donau",
-      "name": "Hainburg an der Donau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/hainburg-an-der-donau",
-      "source_file": "functions/[lang]/places/austria/hainburg-an-der-donau.js",
-      "coordinates": {
-        "lat": 48.14752,
-        "lon": 16.94103
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hainburg an der Donau",
-        "de": "Hainburg an der Donau",
-        "en": "Hainburg an der Donau",
-        "es": "Hainburg an der Donau",
-        "fr": "Hainburg an der Donau",
-        "it": "Hainburg an der Donau",
-        "nl": "Hainburg an der Donau"
-      },
-      "aliases": [
-        "Hainburg an der Donau",
-        "Hainburg an der Donau, Austria",
-        "Hainburg, Lower Austria",
-        "Hainburg, Niederösterreich",
-        "Stadtgemeinde Hainburg an der Donau",
-        "Hainburg Hauptplatz",
-        "Hainburg Wienertor",
-        "Hainburg Donau"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Bruck an der Leitha v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Hauptplatz 48.147520,16.941030; mapový zoom 16. Počátky města jsou spojeny s hradem Heimenburg na Schlossbergu; tradičně uváděný rok založení je 1050. Ve 13. století vzniklo mimořádné opevnění: přibližně 2,5 km hradeb, patnáct věží a tři městské brány. Wienertor bylo postaveno kolem 1230/40 a později zvýšeno o obranná patra; Ungartor je nejstarší bránou. Město utrpělo těžký útok roku 1683. Hainburg leží mezi Vídní a Bratislavou u Dunaje a v blízkosti národního parku Donau-Auen; smlouva o jeho založení byla podepsána na Schlossbergu 27. 10. 1996. Hero fotografie: Dguendel, Hainburg an der Donau, Wienerstraße und Wiener Tor.jpg, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.hainburg-donau.gv.at/Mittelalterstadt_Hainburg_a_d_Donau ; https://www.hainburg-donau.gv.at/Gastronomie_Tourismus/Gastronomie_Tourismus/Sehenswuerdigkeiten ; https://stadtmauerstaedte.at/stadt/hainburg/ ; https://www.donau.com/ausflug-freizeit/mittelalterstadt-hainburg ; https://commons.wikimedia.org/wiki/File:Hainburg_an_der_Donau,_Wienerstraße_und_Wiener_Tor.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 282"
-    },
-    {
-      "id": "at-haag",
-      "name": "Haag",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/haag",
-      "source_file": "functions/[lang]/places/austria/haag.js",
-      "coordinates": {
-        "lat": 48.1122,
-        "lon": 14.56502
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Haag",
-        "de": "Haag",
-        "en": "Haag",
-        "es": "Haag",
-        "fr": "Haag",
-        "it": "Haag",
-        "nl": "Haag"
-      },
-      "aliases": [
-        "Haag",
-        "Stadt Haag",
-        "Haag, Austria",
-        "Haag, Lower Austria",
-        "Haag, Niederösterreich",
-        "Haag im Mostviertel",
-        "Haag bei Amstetten"
-      ],
-      "editorial_notes": "Významné město Mostviertelu v okrese Amstetten, jehož historické centrum charakterizuje pozdně gotický opevněný kostel sv. Michaela na Hauptplatz. Městská práva získalo roku 1932. Zámek Salaberg je poprvé doložen roku 1282; středověký hrad byl přestavěn na renesanční sídlo a v 17. a na počátku 18. století rozšířen. Krajinář Eduard Petzold navrhl zámecký park ve druhé polovině 19. století; dnešní Tierpark Stadt Haag zabírá 33 hektarů a byl otevřen roku 1973. Reprezentativní bod 48.112200, 14.565020; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Haag (Niederösterreich) - Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/haag/ ; https://www.haag.gv.at/Sehenswuerdigkeiten_2 ; https://www.haag.gv.at/Schloss_Salaberg ; https://www.haag.gv.at/Tierpark ; https://commons.wikimedia.org/wiki/File:Haag_(Nieder%C3%B6sterreich)_-_Kirche.JPG",
-      "created_from": "SEO_SEQUENCE.md item 274"
-    },
-    {
-      "id": "at-stift-heiligenkreuz",
-      "name": "Klášter Heiligenkreuz",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/stift-heiligenkreuz",
-      "source_file": "functions/[lang]/places/austria/stift-heiligenkreuz.js",
-      "coordinates": {
-        "lat": 48.0551,
-        "lon": 16.13122
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Klášter Heiligenkreuz",
-        "de": "Stift Heiligenkreuz",
-        "en": "Heiligenkreuz Abbey",
-        "es": "Abadía de Heiligenkreuz",
-        "fr": "Abbaye de Heiligenkreuz",
-        "it": "Abbazia di Heiligenkreuz",
-        "nl": "Abdij Heiligenkreuz"
-      },
-      "aliases": [
-        "Stift Heiligenkreuz",
-        "Kloster Heiligenkreuz",
-        "Zisterzienserabtei Stift Heiligenkreuz",
-        "Heiligenkreuz Abbey",
-        "Abbey of Heiligenkreuz",
-        "Abbaye de Heiligenkreuz",
-        "Abbazia di Heiligenkreuz",
-        "Abdij Heiligenkreuz"
-      ],
-      "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce Heiligenkreuz a bez přiřazení k jinému městu; globální discovery. Cisterciácký klášter založil roku 1133 babenberský markrabě Leopold III. na přání syna Oty; relikvii svatého Kříže daroval Leopold V. roku 1188. Románský kostel byl vysvěcen 1187, raně gotický ambit vznikal ve 13. století, halový chór a studniční dům byly dokončeny 1295. Kapitulní síň je pohřebištěm posledního babenberského vévody Fridricha II. Bojovného (†1246). Areál získal barokní podobu v 17.–18. století, klášter zůstává živou cisterciáckou komunitou. Reprezentativní bod 48.055100,16.131220 podle objektových souřadnic fotografie C.Stadler/Bwag; mapový zoom 17. Hero fotografie: C.Stadler/Bwag, Heiligenkreuz - Stift, Luftaufnahme.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-heiligenkreuz.org/geschichte-und-spiritualitaet/geschichte-von-heiligenkreuz/ ; https://www.stift-heiligenkreuz.org/sehenswuerdigkeiten/rundgang-durchs-kloster/ ; https://www.stift-heiligenkreuz.org/besichtigung-fuehrungen/english/ ; https://www.bda.gv.at/dam/jcr:2e5d669a-09a6-4675-bc1d-c0a6922c4a49/Heiligenkreuz_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Heiligenkreuz_-_Stift,_Luftaufnahme.JPG",
-      "created_from": "SEO_SEQUENCE.md item 281",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-st-valentin",
-      "name": "St. Valentin",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/st-valentin",
-      "source_file": "functions/[lang]/places/austria/st-valentin.js",
-      "coordinates": {
-        "lat": 48.17497,
-        "lon": 14.53315
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "St. Valentin",
-        "de": "St. Valentin",
-        "en": "St. Valentin",
-        "es": "St. Valentin",
-        "fr": "St. Valentin",
-        "it": "St. Valentin",
-        "nl": "St. Valentin"
-      },
-      "aliases": [
-        "St. Valentin",
-        "Sankt Valentin",
-        "St Valentin",
-        "Sankt Valentin (Niederösterreich)",
-        "St. Valentin, Austria",
-        "St. Valentin, Lower Austria"
-      ],
-      "editorial_notes": "Město na západním okraji Mostviertelu v okrese Amstetten, mezi Dunajem a Enží poblíž hranice Horního Rakouska. Obec je písemně doložena na konci 12. století. Dominantou centra je pozdně gotický farní kostel sv. Valentina, jehož dnešní podoba vznikala přibližně v letech 1476–1522. Železniční stanice byla napojena na starou Westbahn roku 1858 a město se vyvinulo v důležitý železniční uzel; městská práva získalo 24. března 1983. Geschichtliches Museum der Stadt St. Valentin prezentuje archeologii regionu, včetně ženského hrobu z halštatské kultury s mimořádnou opaskovou soupravou zhruba z roku 650 př. n. l. Reprezentativní bod historického centra: 48.174970, 14.533150; mapový výřez zoom 17. Hero fotografie: Hans Koberger, letecký snímek farního kostela, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/st-valentin ; https://www.mostviertel.at/gemeinde/st-valentin ; https://www.mostviertel.at/infrastruktur/bahnhof-st-valentin ; https://www.noemuseen.at/museum/detail/geschichtliches-museum-der-stadt-st-valentin-1/ ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_hl._Valentin_St._Valentin_-_DJI_0084_(2).jpg",
-      "created_from": "SEO_SEQUENCE.md item 275"
-    },
-    {
-      "id": "at-basilika-sonntagberg",
-      "name": "Basilika Sonntagberg",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/basilika-sonntagberg",
-      "source_file": "functions/[lang]/places/austria/basilika-sonntagberg.js",
-      "coordinates": {
-        "lat": 47.99626,
-        "lon": 14.76262
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bazilika Sonntagberg",
-        "de": "Basilika Sonntagberg",
-        "en": "Sonntagberg Basilica",
-        "es": "Basílica de Sonntagberg",
-        "fr": "Basilique de Sonntagberg",
-        "it": "Basilica di Sonntagberg",
-        "nl": "Basiliek Sonntagberg"
-      },
-      "aliases": [
-        "Basilika Sonntagberg",
-        "Wallfahrtsbasilika Sonntagberg",
-        "Wallfahrtskirche zur Heiligsten Dreifaltigkeit und zum Erzengel Michael",
-        "Sonntagberg Pilgrimage Basilica",
-        "Sonntagberg Basilica",
-        "Pilgrimage Basilica of the Holy Trinity Sonntagberg"
-      ],
-      "editorial_notes": "Samostatná landmark destinace bez mateřského uzlu; není městskou stránkou a není přiřazena k Amstettenu. Poutní tradice od kaple založené roku 1440 opatem Benediktem I. ze Seitenstettenu; pozdně gotický kostel z roku 1490. Současná barokní bazilika vznikla 1706–1732 podle Jakoba Prandtauera a Josefa Munggenasta; fresky Daniela Grana z let 1738–1743. Gnadenbild Nejsvětější Trojice z roku 1614; papež Pavel VI. povýšil kostel na basilica minor roku 1964. Reprezentativní bod 47.996260,14.762620 (souřadnice objektu uvedené u licencované letecké fotografie Arcomonte26); mapový zoom 17. Hero fotografie: Arcomonte26, Wallfahrtsbasilika zur Hl. Dreifaltigkeit, Luftbild.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.sonntagberg.at/geschichte/ ; https://www.sonntagberg.at/wallfahrtsgeschichte-basilika-sonntagberg/ ; https://www.bda.gv.at/dam/jcr:8a0acdd4-185a-461f-8d4b-f4d924b61bae/Sonntagberg_Basilika_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Wallfahrtsbasilika_zur_Hl._Dreifaltigkeit,_Luftbild.JPG",
-      "created_from": "SEO_SEQUENCE.md item 276"
-    },
-    {
-      "id": "at-berndorf",
-      "name": "Berndorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/berndorf",
-      "source_file": "functions/[lang]/places/austria/berndorf.js",
-      "coordinates": {
-        "lat": 47.94278,
-        "lon": 16.10361
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Berndorf",
-        "de": "Berndorf",
-        "en": "Berndorf",
-        "es": "Berndorf",
-        "fr": "Berndorf",
-        "it": "Berndorf",
-        "nl": "Berndorf"
-      },
-      "aliases": [
-        "Berndorf",
-        "Berndorf, Lower Austria",
-        "Berndorf, Niederösterreich",
-        "Berndorf im Triestingtal",
-        "Berndorf, Austria",
-        "Kruppstadt Berndorf"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, v údolí Triestingu. Místní název Perindorf je písemně doložen roku 1133. Město se v 19. století proměnilo díky kovozpracujícímu průmyslu; továrna na kovové zboží vznikla roku 1843 a pod vedením Arthura Kruppa se rozvinula v mezinárodně významný podnik. Průmyslový rozvoj formoval dělnické čtvrti, školy, kostely a divadlo. Stadttheater navrhli Hermann Helmer a Ferdinand Fellner; stavba probíhala 1897–1898 a slavnostní otevření se konalo 27. 9. 1899. Výraznou dominantou města je Margaretenkirche (1910–1917, Ludwig Baumann). Berndorfer Stilklassen tvoří dvanáct školních tříd zařízených v různých historických stylech; krupp stadt museum dokumentuje dějiny průmyslu a rodiny Kruppů. Guglzipf nabízí lesní stezky a vyhlídky nad údolím. Reprezentativní bod města 47.94278,16.10361; hero map view je zaměřen na divadlo a historické jádro. Zdroje: Stadtgemeinde Berndorf – Geschichte https://www.berndorf.gv.at/Rathaus/Wissenswertes/Geschichte ; Sehenswürdigkeiten https://www.berndorf.gv.at/Tourismus_Freizeit/Kultur_Tourismus/Sonstiges_Sehenswertes ; Berndorfer Stilklassen https://www.berndorf.gv.at/Berndorfer_Stilklassen_3 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/berndorf ; Wikimedia Commons – Stadttheater Berndorf, C.Stadler/Bwag, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Berndorf_-_Stadttheater_(b).JPG."
-    },
-    {
-      "id": "at-ebreichsdorf",
-      "name": "Ebreichsdorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ebreichsdorf",
-      "source_file": "functions/[lang]/places/austria/ebreichsdorf.js",
-      "coordinates": {
-        "lat": 47.96243,
-        "lon": 16.399633
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ebreichsdorf",
-        "de": "Ebreichsdorf",
-        "en": "Ebreichsdorf",
-        "es": "Ebreichsdorf",
-        "fr": "Ebreichsdorf",
-        "it": "Ebreichsdorf",
-        "nl": "Ebreichsdorf"
-      },
-      "aliases": [
-        "Ebreichsdorf",
-        "Ebreichsdorf, Lower Austria",
-        "Ebreichsdorf, Niederösterreich",
-        "Ebreichsdorf, Austria",
-        "Ebreichsdorf im Wiener Becken",
-        "Stadtgemeinde Ebreichsdorf",
-        "Ebreichsdorf Stadtzentrum"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, ve Vídeňské pánvi; reprezentativní bod Rathausplatz 47.962430,16.399633, mapový zoom 16. Osídlení je doloženo roku 1120 jako Iberrichesdorf (Gedächtnis des Landes). Vodní zámek má doložené počátky v polovině 13. století; po středověkých konfliktech byl obnoven jako renesanční zámecký areál (oficiální historie Schloss Ebreichsdorf). Textilní manufaktury vznikaly v 18. století, roku 1837 zde byla zřízena bavlnářská přádelna. Radnice je adaptovanou tovární budovou z roku 1902, původně továrnou na prýmky a stuhy; zachovala si turbínovou technologii. Ebreichsdorf byl tržní obcí od roku 1912 a městem od roku 2001. Weigelsdorf je známý sklářským uměním a muzeem Gläserne Burg; Heimatmuseum v Unterwaltersdorfu připomíná textilní minulost. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/ebreichsdorf/ ; https://www.schloss-ebreichsdorf.at/geschichte/ ; https://www.ebreichsdorf.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://4ebreichsdorf.at/rathaus/ ; fotografie Herzi Pinki, Wikimedia Commons, Ebreichsdorf Castle 01.jpg, CC BY-SA 3.0 AT: https://commons.wikimedia.org/wiki/File:Ebreichsdorf_Castle_01.jpg. SEO route is a standalone city landing page; no parent hub is assigned.",
-      "created_from": "SEO_SEQUENCE.md item 279"
-    },
-    {
-      "id": "at-traiskirchen",
-      "name": "Traiskirchen",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/traiskirchen",
-      "source_file": "functions/[lang]/places/austria/traiskirchen.js",
-      "coordinates": {
-        "lat": 48.01359,
-        "lon": 16.29541
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Traiskirchen",
-        "de": "Traiskirchen",
-        "en": "Traiskirchen",
-        "es": "Traiskirchen",
-        "fr": "Traiskirchen",
-        "it": "Traiskirchen",
-        "nl": "Traiskirchen"
-      },
-      "aliases": [
-        "Traiskirchen",
-        "Traiskirchen, Lower Austria",
-        "Traiskirchen, Niederösterreich",
-        "Traiskirchen, Austria",
-        "Stadtgemeinde Traiskirchen",
-        "Traiskirchen Hauptplatz",
-        "Traiskirchen Stadtzentrum"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Baden na západním okraji Vídeňské pánve, reprezentativní bod Rathaus/Hauptplatz 48.013590,16.295410, mapový zoom 16. První písemná zmínka 1113, tržní právo 1319, povýšení na město 1927. Farnost Traiskirchen doložena 1082; kostel sv. Markéty byl po zničení opevněného kostelního areálu roku 1683 přestavěn v letech 1753–1755 podle návrhu Matthiase Gerla a vysvěcen 1774. Morový sloup na hlavním náměstí připomíná epidemii 1713 a byl vztyčen 1722. Vinařská tradice Thermenregionu, zejména odrůdy Rotgipfler a Zierfandler. Průmyslový rozvoj: přádelna česané příze v Möllersdorfu od 1824; Semperit založen 1897 a uzavřen 2002. V bývalých továrních budovách sídlí Muzeum Traiskirchen; město má také Tramway Museum s 27 historickými vozy a Franz-Kroller-Sternwarte, nejstarší veřejnou hvězdárnu Dolního Rakouska (otevřena 1967). Zdroje: https://traiskirchen.gv.at/portrait-traiskirchen/daten-fakten/ ; https://traiskirchen.gv.at/suche/pfarrkirche-st-margaretha/ ; https://traiskirchen.gv.at/kultur/ ; https://www.niederoesterreich.at/gemeinde/traiskirchen ; https://www.noemuseen.at/museum/detail/franz-kroller-sternwarte-traiskirchen/ ; fotografie C.Stadler/Bwag, Wikimedia Commons, Traiskirchen Kirche.JPG, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Traiskirchen_Kirche.JPG. Samostatná globální městská stránka, bez parent uzlu.",
-      "created_from": "SEO_SEQUENCE.md item 280"
     }
   ],
   "version": 703
