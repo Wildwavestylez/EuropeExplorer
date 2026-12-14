@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-pulkau",
+      "name": "Pulkau",
+      "route": "/places/austria/pulkau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7058,
+        "lon": 15.8594
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pulkau",
+        "de": "Pulkau",
+        "en": "Pulkau",
+        "es": "Pulkau",
+        "fr": "Pulkau",
+        "it": "Pulkau",
+        "nl": "Pulkau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-retz",
       "name": "Retz",
       "route": "/places/austria/retz",

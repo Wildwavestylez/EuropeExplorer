@@ -31,6 +31,7 @@ const loaders = {
   "at-mistelbach": () => import("../../data/geography/relations/at-mistelbach.json", { assert: { type: "json" } }),
   "at-moedling": () => import("../../data/geography/relations/at-moedling.json", { assert: { type: "json" } }),
   "at-neunkirchen": () => import("../../data/geography/relations/at-neunkirchen.json", { assert: { type: "json" } }),
+  "at-pulkau": () => import("../../data/geography/relations/at-pulkau.json", { assert: { type: "json" } }),
   "at-retz": () => import("../../data/geography/relations/at-retz.json", { assert: { type: "json" } }),
   "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),
   "at-scheibbs": () => import("../../data/geography/relations/at-scheibbs.json", { assert: { type: "json" } }),
