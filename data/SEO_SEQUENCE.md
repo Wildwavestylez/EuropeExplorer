@@ -1297,4 +1297,7 @@ První společně potvrzené destinace v pořadí výroby:
 1280. Wallfahrtskirche Mariä Himmelfahrt Heiligenbrunn – významné poutní místo s barokním kostelem a dlouhou tradicí
 1281. Landshut – historické město na Isaru a správní centrum Dolního Bavorska
 1282. Passau – historické město na soutoku Dunaje, Innu a Ilzu, známé barokním centrem a dómem sv. Štěpána
+1283. Passau – Dom St. Stephan – monumentální barokní katedrála v historickém centru města, proslulá mimořádnými chrámovými varhanami
+1284. Passau – Veste Oberhaus – rozsáhlá středověká pevnost na Georgsbergu nad Dunajem s muzeem a panoramatickým výhledem na město
+1285. Passau – Dreiflüsseeck – ikonické místo soutoku Dunaje, Innu a Ilzu
 <!-- SEQUENCE_END -->
