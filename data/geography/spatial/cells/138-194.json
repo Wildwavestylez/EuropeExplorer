@@ -70,6 +70,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-haag",
+      "name": "Haag",
+      "route": "/places/austria/haag",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1122,
+        "lon": 14.56502
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haag",
+        "de": "Haag",
+        "en": "Haag",
+        "es": "Haag",
+        "fr": "Haag",
+        "it": "Haag",
+        "nl": "Haag"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-ceske-budejovice",
       "name": "České Budějovice",
       "route": "/places/czechia/ceske-budejovice",

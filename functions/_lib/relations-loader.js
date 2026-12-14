@@ -7,6 +7,7 @@ const loaders = {
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),
   "at-gmuend": () => import("../../data/geography/relations/at-gmuend.json", { assert: { type: "json" } }),
   "at-graz": () => import("../../data/geography/relations/at-graz.json", { assert: { type: "json" } }),
+  "at-haag": () => import("../../data/geography/relations/at-haag.json", { assert: { type: "json" } }),
   "at-hollabrunn": () => import("../../data/geography/relations/at-hollabrunn.json", { assert: { type: "json" } }),
   "at-horn": () => import("../../data/geography/relations/at-horn.json", { assert: { type: "json" } }),
   "at-korneuburg": () => import("../../data/geography/relations/at-korneuburg.json", { assert: { type: "json" } }),
