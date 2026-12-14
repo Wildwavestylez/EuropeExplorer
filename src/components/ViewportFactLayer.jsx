@@ -87,6 +87,7 @@ function makeSeoDestinationMarker(destination, lang) {
     }
   )
   marker.on('click', () => {
+    window.umami?.track('seo_destination_opened', { destination_type: destination.type || 'other', destination_id: destination.id, language: lang })
     window.location.assign('/' + lang + destination.route)
   })
   return marker
@@ -301,9 +302,11 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
       const marker = makeMarker(point, zoom, lang)
       marker.on('click', () => {
         if (point.is_cluster) {
+          window.umami?.track('map_cluster_clicked', { country: point.country_code, feature_count: point.feature_count })
           map.setView([point.lat, point.lon], Math.min(map.getMaxZoom(), map.getZoom() + 2), { animate: true })
           return
         }
+        window.umami?.track('map_marker_clicked', { country: point.country_code, category: point.map_category || point.category || 'unknown' })
         callbackRef.current?.({
           id: point.id || point.postal_id || point.country_code + ':' + point.postcode,
           country_code: point.country_code,
