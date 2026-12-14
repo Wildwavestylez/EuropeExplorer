@@ -1099,4 +1099,23 @@ První společně potvrzené destinace v pořadí výroby:
 1082. Grafrath – historická obec v údolí Amperu známá poutním kostelem sv. Rassa a okolní přírodní krajinou
 1083. Jesenwang – historická obec s poutním kostelem sv. Willibalda a tradičním jezdeckým svátkem Willibaldsritt
 1084. Kloster Fürstenfeld – bývalý cisterciácký klášter s mimořádným barokním kostelem Nanebevzetí Panny Marie a významným kulturním areálem
+1085. Garmisch-Partenkirchen – okresní město s historickými centry, olympijskou tradicí a polohou pod Zugspitze
+1086. Murnau am Staffelsee – historické městečko a kulturní centrum oblasti Blaues Land spojené se skupinou Der Blaue Reiter
+1087. Mittenwald – alpské městečko s malovanými fasádami, tradicí výroby houslí a horskou kulisou Karwendelu
+1088. Oberammergau – světoznámé městečko pašijových her, malovaných domů a tradiční řezbářské tvorby
+1089. Grainau – alpská obec pod Zugspitze a výchozí bod k jezeru Eibsee
+1090. Bad Kohlgrub – tradiční lázeňská obec v Ammergauských Alpách s horskou krajinou
+1091. Farchant – obec v údolí Loisach s historickým centrem a přístupem k alpským vodopádům
+1092. Uffing am Staffelsee – obec na břehu Staffelsee s tradičním centrem a jezerní krajinou
+1093. Seehausen am Staffelsee – historická obec u Staffelsee s ostrovní a jezerní krajinou
+1094. Krün – tradiční alpská obec v horním údolí Isaru, známá krajinou Buckelwiesen
+1095. Wallgau – horská obec s tradiční bavorskou architekturou a výhledy na Karwendel
+1096. Ohlstadt – historická obec na úpatí Alp mezi Murnau a údolím Loisach
+1097. Oberau – obec v údolí Loisach na historické dopravní trase mezi Garmischem a Ettalem
+1098. Schloss Linderhof – královský zámek Ludvíka II. s historickými zahradami, součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského
+1099. Königshaus am Schachen – horské královské sídlo Ludvíka II., součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského
+1100. Zugspitze – nejvyšší hora Německa a mimořádný vysokohorský turistický cíl v pohoří Wetterstein
+1101. Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou
+1102. Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach
+1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí
 <!-- SEQUENCE_END -->
