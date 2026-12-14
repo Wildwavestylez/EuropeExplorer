@@ -1,5 +1,5 @@
 {
-  "registry_version": 648,
+  "registry_version": 649,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22119,6 +22119,54 @@
       ],
       "editorial_notes": "Samostatná památková landing page pro premonstrátské opatství v Jasově, zařazená do lokálního památkového clusteru městského hubu Rožňava (sk-roznava). Podle oficiální historie obce se Premonstráti v Jasově usadili kolem roku 1170; nejstarší písemná zpráva o klášteře pochází z období kolem roku 1234 a král Béla IV. potvrdil jeho práva roku 1255. Středověký klášter byl v 15. století opevněn. Současný pozdně barokní komplex vznikl v polovině 18. století podle projektu spojovaného s Franzem Antonem Pilgramem; kostel sv. Jana Křtitele byl vysvěcen roku 1766. Knihovní sál o délce 19 metrů zdobí fresky Johanna Lucasa Krackera dokončené roku 1776. Historická knihovna uchovává téměř 100 000 svazků. Po zrušení řádu roku 1787 se premonstráti vrátili 1802; po zásahu režimu v roce 1950 získali klášter zpět roku 1990. Reprezentativní souřadnice: 48.682330,20.967240. Hero fotografie: Premonštrátsky kláštor, Jasov.jpg, Marekkacir, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.jasov.sk/zivot-v-obci/klastor-premonstratov ; https://opatstvojasov.sk/jasov/ ; https://opatstvojasov.sk/kniznica/ ; https://opatstvojasov.sk/prehliadky-kostola/ ; https://slovakia.travel/en/monastery-jasov ; https://commons.wikimedia.org/wiki/File:Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor,_Jasov.jpg Oficiální obecní historie: https://www.jasov.sk/premonstrati-v-jasove-a24-9.",
       "created_from": "SEO_SEQUENCE.md item 233",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-turniansky-hrad",
+      "name": "Turnianský hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/turniansky-hrad",
+      "source_file": "functions/[lang]/places/slovakia/turniansky-hrad.js",
+      "coordinates": {
+        "lat": 48.61097,
+        "lon": 20.87454
+      },
+      "parent_id": "sk-moldava-nad-bodvou",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turnianský hrad",
+        "de": "Burg Turňa",
+        "en": "Turňa Castle",
+        "es": "Castillo de Turňa",
+        "fr": "Château de Turňa",
+        "it": "Castello di Turňa",
+        "nl": "Kasteel Turňa"
+      },
+      "aliases": [
+        "Turniansky hrad",
+        "Turňa Castle",
+        "Torna vára",
+        "Burg Turňa",
+        "Turnianský hrad"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro zříceninu Turnianského hradu nad obcí Turňa nad Bodvou, v lokálním památkovém clusteru regionálního městského hubu Moldava nad Bodvou (nejbližší existující městská landing page; samotná obec Turňa nad Bodvou vlastní city page v registru nemá). Přesné počátky hradu nejsou doloženy; obecní historie uvádí, že starý hrad stál v Turni už roku 1243 a král Béla IV. zde pobýval roku 1255. Panství získali Tekusovci, později Tornayové. Turňa byla povýšena na město 1409 a na svobodné město se soudním sídlem 1476. Hrad obsadili Osmané 1652; roku 1685 jej císař Leopold I. nechal vyhodit do povětří. Požár roku 1848 zničil střechu zachovaných prostor; další škody způsobila druhá světová válka. Na vápencovém svahu roste endemit Onosma tornensis. Reprezentativní bod hradu: 48.610970,20.874540 (lokalizace chráněné památky na Wikimedia Commons; shodně přibližně Slovenské hrady). Hero fotografie: Turniansky hrad -a.jpg, Ladislav Luppa, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.turnanadbodvou.sk/zivot-v-obci/historia ; https://slovakia.travel/turniansky-hrad ; https://www.hrady.sk/turna ; https://commons.wikimedia.org/wiki/File:Turniansky_hrad_-a.jpg",
+      "created_from": "SEO_SEQUENCE.md item 234",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
