@@ -1330,4 +1330,5 @@ První společně potvrzené destinace v pořadí výroby:
 1313. Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy
 1314. Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa
 1315. Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu
+1316. Straubing – samostatné historické město na Dunaji s významným středověkým centrem, městskou věží a bohatým kulturním dědictvím
 <!-- SEQUENCE_END -->
