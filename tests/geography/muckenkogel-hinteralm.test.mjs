@@ -65,7 +65,7 @@ test("Muckenkogel and Hinteralm render seven localized pages that meet the desti
       [],
       locale + " page contract"
     );
-    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/);
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/);
     assert.ok(match, locale + " editorial story exists");
     const story = decode(match[1]);
     assert.ok(story.length >= 700 && story.length <= 800, locale + " story length " + story.length);
