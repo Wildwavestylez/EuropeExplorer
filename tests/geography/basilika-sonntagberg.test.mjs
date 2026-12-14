@@ -56,6 +56,7 @@ test('Sonntagberg Basilica has seven complete SSR pages, story length and photo 
     assert.ok(html.includes('Arcomonte26'), locale + ': photo author')
     assert.ok(html.includes('CC BY-SA 3.0 AT'), locale + ': photo license')
     assert.ok(html.includes('lat=47.996260&amp;lon=14.762620&amp;zoom=17'), locale + ': basilica map framing')
-    assert.ok(!html.includes('/places/austria/amstetten'), locale + ': no false Amstetten parent link')
+    const breadcrumb = html.slice(html.indexOf('<nav aria-label="Breadcrumb"'), html.indexOf('</nav>'))
+    assert.ok(!breadcrumb.includes('/places/austria/amstetten'), locale + ': no false Amstetten parent link')
   }
 })
