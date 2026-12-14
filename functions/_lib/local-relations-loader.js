@@ -43,6 +43,7 @@ const loaders = {
   "sk-bratislava-stara-radnica": () => import("../../data/geography/local-relations/sk-bratislava-stara-radnica.json", { assert: { type: "json" } }),
   "sk-bratislava-ufo": () => import("../../data/geography/local-relations/sk-bratislava-ufo.json", { assert: { type: "json" } }),
   "sk-bystrianska-jaskyna": () => import("../../data/geography/local-relations/sk-bystrianska-jaskyna.json", { assert: { type: "json" } }),
+  "sk-dreveny-chram-ruska-bystra": () => import("../../data/geography/local-relations/sk-dreveny-chram-ruska-bystra.json", { assert: { type: "json" } }),
   "sk-duklianske-bojiste": () => import("../../data/geography/local-relations/sk-duklianske-bojiste.json", { assert: { type: "json" } }),
   "sk-harmanecka-jaskyna": () => import("../../data/geography/local-relations/sk-harmanecka-jaskyna.json", { assert: { type: "json" } }),
   "sk-hrad-gymes": () => import("../../data/geography/local-relations/sk-hrad-gymes.json", { assert: { type: "json" } }),
