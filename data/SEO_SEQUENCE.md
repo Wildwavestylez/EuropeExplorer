@@ -330,7 +330,7 @@ První společně potvrzené destinace v pořadí výroby:
 313. Stift Göttweig — HOTOVO
 314. Schloss Grafenegg — HOTOVO
 315. Hainfeld — HOTOVO
-316. Traisen
+316. Traisen — HOTOVO
 317. Annaberg
 318. Mitterbach am Erlaufsee
 319. Zisterzienserstift Lilienfeld
