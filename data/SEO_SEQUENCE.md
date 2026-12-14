@@ -259,7 +259,7 @@ První společně potvrzené destinace v pořadí výroby:
 242. Vídeňská státní opera — HOTOVO
 243. Uměleckohistorické muzeum (Kunsthistorisches Museum) — HOTOVO
 244. Albertina — HOTOVO
-245. Vídeňský Prater a obří ruské kolo
+245. Vídeňský Prater a obří ruské kolo — HOTOVO
 246. Španělská dvorní jezdecká škola
 247. MuseumsQuartier
 248. Karlskirche (Kostel sv. Karla Boromejského)
