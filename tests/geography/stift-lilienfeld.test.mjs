@@ -4,6 +4,7 @@ import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-stift-lilienfeld.json" with {type:"json"};
 import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
+import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
 import {onRequestGet} from "../../functions/[lang]/places/austria/stift-lilienfeld.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
@@ -32,4 +33,8 @@ test("Lilienfeld city hub lists its abbey landmark with the verified photo",asyn
 });
 test("Lilienfeld Abbey is present in all seven sitemap locales",()=>{
  const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");for(const lang of locales)assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+route),lang+" sitemap");
+});
+
+test("Lilienfeld Abbey is excluded from the global European destination graph",async()=>{
+ assert.equal(await getDestinationRelations("at-stift-lilienfeld"),null);
 });
