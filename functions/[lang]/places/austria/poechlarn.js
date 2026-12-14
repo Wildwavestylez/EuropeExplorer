@@ -185,7 +185,7 @@ const LANGS = {
       "museum": "Musée",
       "other": "Lieu à découvrir"
     },
-    "story": "Le passé de Pöchlarn dépasse l’image paisible de cette ville au bord du Danube. À l’époque romaine, le fort d’Arelape fut établi près de l’embouchure de l’Erlauf pour protéger la frontière impériale. En 832, Louis le Germanique donna le territoire à l’évêché de Ratisbonne ; Bechlare apparaît dans les sources en 1043. Pöchlarn est traditionnellement associée à Bechelaren, demeure de Rüdiger dans la Chanson des Nibelungen. Au XVIe siècle, le commerce du fer de l’Erzberg et celui du vin apportèrent la prospérité. Un incendie détruisit une grande partie de la ville en 1766, dont l’église et le château. Aujourd’hui, la tour Welserturm, l’église et le château Renaissance témoignent du passé. Pöchlarn est aussi la ville natale d’Oskar Kokoschka, né ici en 1886 ; sa maison accueille des expositions."
+    "story": "Le passé de Pöchlarn dépasse l’image paisible de cette ville au bord du Danube. À l’époque romaine, le fort d’Arelape fut établi près de l’embouchure de l’Erlauf pour protéger la frontière impériale. En 832, Louis le Germanique donna le territoire à l’évêché de Ratisbonne ; Bechlare apparaît dans les sources en 1043. Pöchlarn est associée à Bechelaren, demeure de Rüdiger dans la Chanson des Nibelungen. Au XVIe siècle, le commerce du fer de l’Erzberg et celui du vin apportèrent la prospérité. Un incendie détruisit une grande partie de la ville en 1766, dont l’église et le château. Aujourd’hui, la tour Welserturm, l’église et le château Renaissance témoignent du passé. Pöchlarn est aussi la ville natale d’Oskar Kokoschka, né ici en 1886 ; sa maison accueille des expositions."
   },
   "it": {
     "locale": "it_AT",
