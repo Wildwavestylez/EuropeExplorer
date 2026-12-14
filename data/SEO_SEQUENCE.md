@@ -1388,4 +1388,16 @@ První společně potvrzené destinace v pořadí výroby:
 1371. KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti
 1372. Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou
 1373. Regensburg – hlavní městská landing page historického města na Dunaji, s římským dědictvím, středověkým centrem a dvojím UNESCO
+1374. Dom St. Peter – samostatná SEO podstránka Regensburgu
+1375. Steinerne Brücke – samostatná SEO podstránka Regensburgu
+1376. Porta Praetoria – samostatná SEO podstránka Regensburgu
+1377. Altes Rathaus und Reichssaal – samostatná SEO podstránka Regensburgu
+1378. Schloss St. Emmeram / Schloss Thurn und Taxis – samostatná SEO podstránka Regensburgu
+1379. Goliathhaus – samostatná SEO podstránka Regensburgu
+1380. document Neupfarrplatz – samostatná SEO podstránka Regensburgu
+1381. Schottenportal St. Jakob – samostatná SEO podstránka Regensburgu
+1382. Ostentor – samostatná SEO podstránka Regensburgu
+1383. Alte Kapelle – samostatná SEO podstránka Regensburgu
+1384. Dreieinigkeitskirche – samostatná SEO podstránka Regensburgu
+1385. document Niedermünster – samostatná SEO podstránka Regensburgu
 <!-- SEQUENCE_END -->
