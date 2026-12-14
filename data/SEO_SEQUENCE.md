@@ -305,7 +305,7 @@ První společně potvrzené destinace v pořadí výroby:
 288. Groß-Enzersdorf — HOTOVO
 289. Marchegg — HOTOVO
 290. Strasshof an der Nordbahn — HOTOVO
-291. Zistersdorf
+291. Zistersdorf — HOTOVO
 292. Zámek Schloss Hof
 293. Zámek Eckartsau
 294. Heidenreichstein
