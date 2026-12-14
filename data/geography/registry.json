@@ -1,5 +1,5 @@
 {
-  "registry_version": 760,
+  "registry_version": 761,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -1433,6 +1433,53 @@
       "created_from": "SEO_SEQUENCE.md item 262"
     },
     {
+      "id": "at-litschau",
+      "name": "Litschau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/litschau",
+      "source_file": "functions/[lang]/places/austria/litschau.js",
+      "coordinates": {
+        "lat": 48.944339,
+        "lon": 15.045639
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litschau",
+        "de": "Litschau",
+        "en": "Litschau",
+        "es": "Litschau",
+        "fr": "Litschau",
+        "it": "Litschau",
+        "nl": "Litschau"
+      },
+      "aliases": [
+        "Litschau",
+        "Litschau, Niederösterreich",
+        "Litschau, Lower Austria",
+        "Litschau, Austria",
+        "Litschau, Waldviertel",
+        "Litschau, Waldviertel, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace a nejsevernější město Rakouska v horním Waldviertelu, nikoli podstránka zámku ani jezera Herrensee. Hradní osada vzniklá jako pohraniční opěrný bod na středověké cestě do Čech je poprvé písemně doložena roku 1215; první urkundliche Stadtnennung pochází z 9. 7. 1386. Zámecký areál má středověké jádro s okrouhlou věží; fortifikace se uvádí již roku 1260, zámek je soukromým sídlem rodiny Seilern-Aspang a není veřejně přístupný. Nový zámek byl vybudován v 18. století. Litschau je spojeno s Kasparem Schrammelem (1811–1896), otcem hudebníků bratří Schrammelů; Schrammel.Klang.Festival a divadelní festival Hin & Weg se konají v kulturním prostředí Herrensee. Herrenseetheater stojí u jezera a pořádá koncerty a představení. Město má od roku 2007 status Luftkurort. Reprezentativní bod historického centra/Stadtplatz 48.944339,15.045639; mapový výřez zoom 16. Hero fotografie starého zámku Litschau, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/litschau/ ; https://www.gedaechtnisdeslandes.at/chronik/chronik/erste-urkundliche-stadtnennung-von-litschau/ ; https://www.litschau.at/Kultur_Tourismus/Schloss_Litschau ; https://www.litschau.at/Kultur_Tourismus/Luftkurort ; https://www.litschau.at/Kultur_Tourismus/Herrenseetheater ; https://www.litschau.at/Schrammel_Klang_Festival_7 ; https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Mapový výřez stránky je zaměřen na historický Stadtplatz.",
+      "created_from": "SEO_SEQUENCE.md item 295",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-mannersdorf-am-leithagebirge",
       "name": "Mannersdorf am Leithagebirge",
       "country_code": "AT",
@@ -1861,6 +1908,53 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-retz",
+      "name": "Retz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/retz",
+      "source_file": "functions/[lang]/places/austria/retz.js",
+      "coordinates": {
+        "lat": 48.7571,
+        "lon": 15.9515
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Retz",
+        "de": "Retz",
+        "en": "Retz",
+        "es": "Retz",
+        "fr": "Retz",
+        "it": "Retz",
+        "nl": "Retz"
+      },
+      "aliases": [
+        "Retz",
+        "Retz, Niederösterreich",
+        "Retz, Lower Austria",
+        "Retz, Austria",
+        "Retz, Weinviertel",
+        "Stadtgemeinde Retz"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v severním Weinviertelu, nikoli podstránka větrného mlýna ani vinných sklepů. Plánované opevněné město bylo založeno roku 1279 na křižovatce historických cest; dominantou je rozlehlý Hauptplatz s radnicí a vysokou věží, bývalými městskými branami, dominikánským klášterem a renesančními domy Verderberhaus a Sgraffitohaus. Město prosperovalo z obchodu s vínem; privilegium z roku 1458 potvrzovalo obchodní práva pro sůl, obilí a víno. Pod historickým centrem se nachází rozsáhlá síť vinných sklepů (Erlebniskeller). Retzer Windmühle: první Bockwindmühle byla postavena roku 1772 na Kalvarienbergu; Johann Bergmann koupil mlýn roku 1833 a přestavěl jej na kamennou holandskou věžovou mlýnici; mletí skončilo roku 1924, památková ochrana byla zajištěna roku 1928. Reprezentativní bod Hauptplatz 48.7571,15.9515; mapový výřez centrum 48.7571,15.9515, zoom 16. Hero fotografie: Alexander Hammer, Windmill in Retz.jpg, Wikimedia Commons, CC BY-SA 2.0. Zdroje: https://www.retz.gv.at/de/Geschichte ; https://www.retz.gv.at/de/Tourismus_und_Freizeit/Geschichte/Geschichte_der_Stadt ; https://www.retz.at/de/Tourismus_und_Freizeit/Geschichte/Die_Retzer_Windmuehlen ; https://www.retz.gv.at/de/Tourismus_und_Freizeit/Geschichte/Die_Keller_von_Retz ; https://www.niederoesterreich.at/orte-und-gemeinden/a-retz ; https://www.bda.gv.at/dam/jcr%3A953a9ef2-773a-48cc-9b21-d7959802e9c1/Retz_Altstadt_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Windmill_in_Retz.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 298",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-salzburg",
       "name": "Salzburg",
       "country_code": "AT",
@@ -2050,6 +2144,54 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-schrems",
+      "name": "Schrems",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schrems",
+      "source_file": "functions/[lang]/places/austria/schrems.js",
+      "coordinates": {
+        "lat": 48.7835,
+        "lon": 15.0685
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schrems",
+        "de": "Schrems",
+        "en": "Schrems",
+        "es": "Schrems",
+        "fr": "Schrems",
+        "it": "Schrems",
+        "nl": "Schrems"
+      },
+      "aliases": [
+        "Schrems",
+        "Schrems, Niederösterreich",
+        "Schrems, Lower Austria",
+        "Schrems, Austria",
+        "Schrems, Waldviertel",
+        "Granitstadt Schrems",
+        "Schrems, Granitstadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace v severním Waldviertelu, nikoli podstránka přírodního parku Hochmoor ani návštěvnického centra UnterWasserReich. Jméno Schremelize je písemně doloženo roku 1179 a může souviset se slovanským označením potoka Braunau. Žulové podloží dalo městu označení Granitstadt a po generace podporovalo kamenictví a průmysl tvrdého kamene. Roku 1582 udělil císař Rudolf II. trhu erb se dvěma propletenými korunovanými hady; zámek Schrems byl postaven roku 1635. Schrems získal městská práva roku 1936. Přírodní park Hochmoor představuje obnovovaná rašeliniště a mokřadní krajinu; Himmelsleiter je dřevěná vyhlídková věž dokončená roku 2002, s plošinou přibližně 18,4 m nad okolním terénem. UnterWasserReich je návštěvnické centrum věnované vodním a mokřadním ekosystémům. Kulturní charakter doplňuje Kunstmuseum Waldviertel a Waldviertler Hoftheater v Pürbachu. Reprezentativní bod: Hauptplatz 48.7835,15.0685, zoom 16. Hero fotografie: Falk2, J35 537 Hochmoor Schrems, Himmelsleiter.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schrems.at/-/historie ; https://www.schrems.at/Stadtamt/Buergerservice/destination-schrems ; https://www.niederoesterreich.at/gemeinde/schrems ; https://www.gedaechtnisdeslandes.at/orte/ort/schrems ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/schremser-hochmoor.html ; https://commons.wikimedia.org/wiki/File:J35_537_Hochmoor_Schrems,_Himmelsleiter.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 296",
+      "discovery_scope": "global"
     },
     {
       "id": "at-schwechat",
@@ -2731,6 +2873,54 @@
       "editorial_notes": "Samostatná statutární městská destinace v Mostviertelu v Dolním Rakousku. První písemná zmínka pochází z roku 1186; sídlo vzniklo na skalnatém ostrohu u soutoku Ybbs a Schwarzbach. Kolem roku 1400 nechal biskup Berthold von Wehingen město opevnit; dochované městské věže připomínají středověké obranné jádro. Město prosperovalo z obchodu se železem z oblasti Erzbergu a proslulo výrobou nožů. Stadtturm pochází přibližně ze 13. století a byl rozšířen roku 1535. Schloss Rothschild koupil baron Albert von Rothschild roku 1875; moderní přestavbu s výrazným skleněným kubem navrhl architekt Hans Hollein pro dolnorakouskou zemskou výstavu 2007. Ybbs historicky oddělovala Waidhofen od Zellu; obě části byly sloučeny roku 1972. Reprezentativní bod a mapový výřez: historické centrum u zámku Rothschild, 47.960000,14.774530, zoom 16. Hero fotografie: C.Stadler/Bwag, Waidhofen an der Ybbs (2).JPG, 4724×2669, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://waidhofen.at/stadtgeschichte ; https://waidhofen.at/sehenswertes ; https://waidhofen.at/historische-gebaeude ; https://waidhofen.at/historische-tuerme ; https://www.niederoesterreich.at/gemeinde/waidhofenybbs ; https://commons.wikimedia.org/wiki/File:Waidhofen_an_der_Ybbs_(2).JPG."
     },
     {
+      "id": "at-weitra",
+      "name": "Weitra",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weitra",
+      "source_file": "functions/[lang]/places/austria/weitra.js",
+      "coordinates": {
+        "lat": 48.7008,
+        "lon": 14.894
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weitra",
+        "de": "Weitra",
+        "en": "Weitra",
+        "es": "Weitra",
+        "fr": "Weitra",
+        "it": "Weitra",
+        "nl": "Weitra"
+      },
+      "aliases": [
+        "Weitra",
+        "Weitra, Niederösterreich",
+        "Weitra, Lower Austria",
+        "Weitra, Austria",
+        "Weitra, Waldviertel",
+        "Stadtgemeinde Weitra",
+        "Weitra Braustadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Gmünd v severním Waldviertelu, nikoli podstránka zámku. Hadmar II. z rodu Kuenringů nechal v letech 1201–1208 založit plánovanou hradní městskou osadu na žulovém návrší; středověký půdorys určuje široké trojúhelníkové náměstí mezi jižním hradem a farním kostelem na severu. Privilegium krále Fridricha Sličného z 26. května 1321 chránilo právo měšťanů vařit pivo a zakazovalo tuto činnost v okruhu jedné míle (přibližně 8 km); kolem roku 1645 zde působilo 33 měšťanských pivovarů, vedle městského a panského pivovaru. Wolf Rumpf nechal v letech 1590–1606 přestavět středověkou pevnost na renesanční zámek podle Pietra Ferrabosca. Výraznými prvky města jsou téměř zachované hradby, historická brána, sgrafitový dům a stará cisterna. Reprezentativní bod historického centra: Rathausplatz, 48.700800,14.894000; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Weitra - Schloss.JPG, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.weitra.gv.at/Meine_Stadt/Wissenswertes/Geschichte ; https://www.weitra.gv.at/Schloss_Weitra/Schloss/Geschichte/Schloss_Weitra ; https://www.weitra-tourismus.at/geschichte ; https://www.weitra-tourismus.at/biergeschichte ; https://commons.wikimedia.org/wiki/File:Weitra_-_Schloss.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 297",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-wiener-neustadt",
       "name": "Wiener Neustadt",
       "country_code": "AT",
@@ -2867,54 +3057,6 @@
       ],
       "editorial_notes": "Historické město ve Waldviertelu na soutoku Kampu a Zwettlu. Název Zwettl je doložen roku 1139 v zakládací listině kláštera; městská práva udělil vévoda Leopold VI. dne 28. 12. 1200. Opevnění vznikalo od první poloviny 13. století; dochovalo se přibližně 917 m hradeb se šesti věžemi. Barokní Trojiční sloup na Dreifaltigkeitsplatz vytvořil roku 1727 Kaspar Högl. Stift Zwettl je součástí městského příběhu a je zahrnut do této stránky, nikoli jako samostatná SEO destinace: cisterciácký klášter založil Hadmar I. z Kuenringu roku 1138, první kostel byl vysvěcen 1159; klášter leží asi 3 km severozápadně v údolí Kamp. Dochovaný areál zahrnuje románské a gotické části, gotický ambit, barokní knihovnu a výraznou věž. Reprezentativní bod města: Dreifaltigkeitsplatz 48.60456,15.1668; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, soubor Zwettl - Stift (a).JPG, 4400×2530, CC BY 4.0. Zdroje: město Zwettl https://www.zwettl.gv.at/Aus_der_Chronik_von_Zwettl_15 ; https://www.zwettl.gv.at/Dreifaltigkeitssaeule ; https://www.zwettl.gv.at/Stadtgeschichte_3 ; Stift Zwettl https://www.stift-zwettl.at/kloster-und-pfarren/geschichte/ ; https://www.stift-zwettl.at/informationen-en/ ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr:d0f60139-2399-40d1-8afa-3c510a90b448/Zwettl_Stift_Denkmalanlage.pdf ; photo https://commons.wikimedia.org/wiki/File:Zwettl_-_Stift_(a).JPG. Stift Zwettl je vyprávěn jako hlavní součást příběhu města; samostatný landmark route se nevytváří.",
       "created_from": "SEO_SEQUENCE.md item 272",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-weitra",
-      "name": "Weitra",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/weitra",
-      "source_file": "functions/[lang]/places/austria/weitra.js",
-      "coordinates": {
-        "lat": 48.7008,
-        "lon": 14.894
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weitra",
-        "de": "Weitra",
-        "en": "Weitra",
-        "es": "Weitra",
-        "fr": "Weitra",
-        "it": "Weitra",
-        "nl": "Weitra"
-      },
-      "aliases": [
-        "Weitra",
-        "Weitra, Niederösterreich",
-        "Weitra, Lower Austria",
-        "Weitra, Austria",
-        "Weitra, Waldviertel",
-        "Stadtgemeinde Weitra",
-        "Weitra Braustadt"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Gmünd v severním Waldviertelu, nikoli podstránka zámku. Hadmar II. z rodu Kuenringů nechal v letech 1201–1208 založit plánovanou hradní městskou osadu na žulovém návrší; středověký půdorys určuje široké trojúhelníkové náměstí mezi jižním hradem a farním kostelem na severu. Privilegium krále Fridricha Sličného z 26. května 1321 chránilo právo měšťanů vařit pivo a zakazovalo tuto činnost v okruhu jedné míle (přibližně 8 km); kolem roku 1645 zde působilo 33 měšťanských pivovarů, vedle městského a panského pivovaru. Wolf Rumpf nechal v letech 1590–1606 přestavět středověkou pevnost na renesanční zámek podle Pietra Ferrabosca. Výraznými prvky města jsou téměř zachované hradby, historická brána, sgrafitový dům a stará cisterna. Reprezentativní bod historického centra: Rathausplatz, 48.700800,14.894000; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Weitra - Schloss.JPG, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.weitra.gv.at/Meine_Stadt/Wissenswertes/Geschichte ; https://www.weitra.gv.at/Schloss_Weitra/Schloss/Geschichte/Schloss_Weitra ; https://www.weitra-tourismus.at/geschichte ; https://www.weitra-tourismus.at/biergeschichte ; https://commons.wikimedia.org/wiki/File:Weitra_-_Schloss.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 297",
       "discovery_scope": "global"
     },
     {
@@ -25044,101 +25186,6 @@
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-litschau",
-      "name": "Litschau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/litschau",
-      "source_file": "functions/[lang]/places/austria/litschau.js",
-      "coordinates": {
-        "lat": 48.944339,
-        "lon": 15.045639
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Litschau",
-        "de": "Litschau",
-        "en": "Litschau",
-        "es": "Litschau",
-        "fr": "Litschau",
-        "it": "Litschau",
-        "nl": "Litschau"
-      },
-      "aliases": [
-        "Litschau",
-        "Litschau, Niederösterreich",
-        "Litschau, Lower Austria",
-        "Litschau, Austria",
-        "Litschau, Waldviertel",
-        "Litschau, Waldviertel, Austria"
-      ],
-      "editorial_notes": "Samostatná městská destinace a nejsevernější město Rakouska v horním Waldviertelu, nikoli podstránka zámku ani jezera Herrensee. Hradní osada vzniklá jako pohraniční opěrný bod na středověké cestě do Čech je poprvé písemně doložena roku 1215; první urkundliche Stadtnennung pochází z 9. 7. 1386. Zámecký areál má středověké jádro s okrouhlou věží; fortifikace se uvádí již roku 1260, zámek je soukromým sídlem rodiny Seilern-Aspang a není veřejně přístupný. Nový zámek byl vybudován v 18. století. Litschau je spojeno s Kasparem Schrammelem (1811–1896), otcem hudebníků bratří Schrammelů; Schrammel.Klang.Festival a divadelní festival Hin & Weg se konají v kulturním prostředí Herrensee. Herrenseetheater stojí u jezera a pořádá koncerty a představení. Město má od roku 2007 status Luftkurort. Reprezentativní bod historického centra/Stadtplatz 48.944339,15.045639; mapový výřez zoom 16. Hero fotografie starého zámku Litschau, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/litschau/ ; https://www.gedaechtnisdeslandes.at/chronik/chronik/erste-urkundliche-stadtnennung-von-litschau/ ; https://www.litschau.at/Kultur_Tourismus/Schloss_Litschau ; https://www.litschau.at/Kultur_Tourismus/Luftkurort ; https://www.litschau.at/Kultur_Tourismus/Herrenseetheater ; https://www.litschau.at/Schrammel_Klang_Festival_7 ; https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Mapový výřez stránky je zaměřen na historický Stadtplatz.",
-      "created_from": "SEO_SEQUENCE.md item 295",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-schrems",
-      "name": "Schrems",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/schrems",
-      "source_file": "functions/[lang]/places/austria/schrems.js",
-      "coordinates": {
-        "lat": 48.7835,
-        "lon": 15.0685
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schrems",
-        "de": "Schrems",
-        "en": "Schrems",
-        "es": "Schrems",
-        "fr": "Schrems",
-        "it": "Schrems",
-        "nl": "Schrems"
-      },
-      "aliases": [
-        "Schrems",
-        "Schrems, Niederösterreich",
-        "Schrems, Lower Austria",
-        "Schrems, Austria",
-        "Schrems, Waldviertel",
-        "Granitstadt Schrems",
-        "Schrems, Granitstadt"
-      ],
-      "editorial_notes": "Samostatná městská destinace v severním Waldviertelu, nikoli podstránka přírodního parku Hochmoor ani návštěvnického centra UnterWasserReich. Jméno Schremelize je písemně doloženo roku 1179 a může souviset se slovanským označením potoka Braunau. Žulové podloží dalo městu označení Granitstadt a po generace podporovalo kamenictví a průmysl tvrdého kamene. Roku 1582 udělil císař Rudolf II. trhu erb se dvěma propletenými korunovanými hady; zámek Schrems byl postaven roku 1635. Schrems získal městská práva roku 1936. Přírodní park Hochmoor představuje obnovovaná rašeliniště a mokřadní krajinu; Himmelsleiter je dřevěná vyhlídková věž dokončená roku 2002, s plošinou přibližně 18,4 m nad okolním terénem. UnterWasserReich je návštěvnické centrum věnované vodním a mokřadním ekosystémům. Kulturní charakter doplňuje Kunstmuseum Waldviertel a Waldviertler Hoftheater v Pürbachu. Reprezentativní bod: Hauptplatz 48.7835,15.0685, zoom 16. Hero fotografie: Falk2, J35 537 Hochmoor Schrems, Himmelsleiter.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schrems.at/-/historie ; https://www.schrems.at/Stadtamt/Buergerservice/destination-schrems ; https://www.niederoesterreich.at/gemeinde/schrems ; https://www.gedaechtnisdeslandes.at/orte/ort/schrems ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/schremser-hochmoor.html ; https://commons.wikimedia.org/wiki/File:J35_537_Hochmoor_Schrems,_Himmelsleiter.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 296",
       "discovery_scope": "global"
     }
   ],
