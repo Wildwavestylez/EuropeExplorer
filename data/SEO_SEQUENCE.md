@@ -1323,4 +1323,11 @@ První společně potvrzené destinace v pořadí výroby:
 1306. Schloss Mariakirchen – historický zámecký areál v Mariakirchen u Arnstorfu
 1307. Wasserschloss Schönau – historický vodní zámek s parkovým areálem v Schönau
 1308. Wallfahrtskirche Anzenberg – výrazný poutní kostel v malé venkovské lokalitě Anzenberg u Massingu
+1309. Regen – okresní město na řece Schwarzer Regen s historickým centrem a výraznou polohou v Bavorském lese
+1310. Zwiesel – historické sklářské město s tradičním centrem a kostelem sv. Mikuláše
+1311. Viechtach – historické město v údolí řeky Schwarzer Regen, známé také geologickou lokalitou Großer Pfahl
+1312. Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií
+1313. Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy
+1314. Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa
+1315. Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu
 <!-- SEQUENCE_END -->
