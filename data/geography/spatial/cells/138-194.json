@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-amstetten",
+      "name": "Amstetten",
+      "route": "/places/austria/amstetten",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.12298,
+        "lon": 14.87121
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Amstetten",
+        "de": "Amstetten",
+        "en": "Amstetten",
+        "es": "Amstetten",
+        "fr": "Amstetten",
+        "it": "Amstetten",
+        "nl": "Amstetten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-ceske-budejovice",
       "name": "České Budějovice",
       "route": "/places/czechia/ceske-budejovice",
