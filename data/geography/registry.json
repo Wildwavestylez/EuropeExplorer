@@ -1,7 +1,7 @@
 {
-  "registry_version": 792,
+  "registry_version": 793,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "supported_languages": [
     "cs",
     "de",
@@ -26395,6 +26395,53 @@
         "Kloster Hinteralpe"
       ],
       "editorial_notes": "Samostatná přírodní horská destinace tvořená vrcholy Muckenkogel (1 248 m) a Hinteralm (1 313 m) v Gutensteinských Alpách nad Lilienfeldem; discovery_scope global, nikoli lokální památkový cluster. Mathias Zdarsky zde 19. března 1905 uspořádal první Torlauf (slalomový závod) v historii alpského lyžování. Mathias-Zdarsky-Panoramaweg vede od horní stanice sedačkové lanovky přes Muckenkogel a Hinteralm a vrací se přes Klosteralm, přibližně 2,5 hodiny. Od horní stanice k Traisnerhütte na Hinteralm přibližně 45 minut pěšky; z Lilienfeldu asi 2,5 hodiny. Reprezentativní mapový střed 47.9762,15.6090 (mezi vrcholy), zoom 14. Hero fotografie: WA-Wien, MuckenkogelHinteralm.jpg, Wikimedia Commons, CC BY-SA 3.0; fotografie zachycuje Muckenkogel vlevo a Traisener Hinteralm vpravo ze západu. Zdroje: https://www.sessellift-lilienfeld.at/wandern ; https://www.lilienfeld.at/Wandern_im_waldreichsten_Bezirk ; https://www.mostviertel.at/ausflug-freizeit/hinteralm-gipfel ; https://www.mostviertel.at/ausflug-freizeit/zdarsky-berg-muckenkogel-gipfel ; https://traisnerhuette.naturfreunde.at/ ; https://commons.wikimedia.org/wiki/File:MuckenkogelHinteralm.jpg"
+    },
+    {
+      "id": "at-ybbs-an-der-donau",
+      "name": "Ybbs an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ybbs-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/ybbs-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.177373,
+        "lon": 15.084705
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ybbs an der Donau",
+        "de": "Ybbs an der Donau",
+        "en": "Ybbs an der Donau",
+        "es": "Ybbs an der Donau",
+        "fr": "Ybbs an der Donau",
+        "it": "Ybbs an der Donau",
+        "nl": "Ybbs an der Donau"
+      },
+      "aliases": [
+        "Ybbs an der Donau",
+        "Ybbs",
+        "Ybbs an der Donau, Lower Austria",
+        "Ybbs an der Donau, Niederösterreich",
+        "Ybbs, Austria",
+        "Ybbs an der Donau, Austria"
+      ],
+      "editorial_notes": "Samostatné historické město v okrese Melk v Dolním Rakousku na Dunaji. Středověké postavení vycházelo z obchodu, říční dopravy a výběru cla; roku 1274 je Ybbs doloženo mezi hlavními mýtními místy Dunaje a listina z roku 1317 je výslovně označuje za město. Historické jádro si zachovalo blízký kontakt s řekou; k reprezentativním stavbám patří gotický farní kostel dokončený roku 1512 a renesanční zámek. Elektrická tramvaj spojovala hlavní náměstí s nádražím v letech 1907–1953. Reprezentativní bod a mapový výřez: Hauptplatz, 48.177373,15.084705, zoom 17. Hero fotografie: Hauptplatz, Brunnen mit Prangermandl-Statue, Ybbs.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ybbs.gv.at/ybbs-die-stadt/leben-in-ybbs/stadtgeschichte-ybbs/ ; https://www.ybbs.gv.at/ybbs-die-stadt/historischer-ueberblick/ ; https://www.ybbs.gv.at/ybbs-die-stadt/tourismuskultur/ ; https://commons.wikimedia.org/wiki/File:Hauptplatz,_Brunnen_mit_Prangermandl-Statue,_Ybbs.jpg",
+      "created_from": "SEO_SEQUENCE.md item 324",
+      "discovery_scope": "global"
     }
   ],
   "version": 712
