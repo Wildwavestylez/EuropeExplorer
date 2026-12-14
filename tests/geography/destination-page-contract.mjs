@@ -17,6 +17,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/scheibbs.js', slug: '/places/austria/scheibbs', name: 'Scheibbs', lat: '48.005640', lon: '15.167570', mapLat: '48.005640', mapLon: '15.167570', entityType: 'City' },
   { file: 'austria/schwechat.js', slug: '/places/austria/schwechat', name: 'Schwechat', lat: '48.140330', lon: '16.477270', mapLat: '48.140330', mapLon: '16.477270', entityType: 'City' },
   { file: 'austria/fischamend.js', slug: '/places/austria/fischamend', name: 'Fischamend', lat: '48.118910', lon: '16.611170', mapLat: '48.118910', mapLon: '16.611170', entityType: 'City' },
+  { file: 'austria/mannersdorf-am-leithagebirge.js', slug: '/places/austria/mannersdorf-am-leithagebirge', name: 'Mannersdorf am Leithagebirge', lat: '47.974310', lon: '16.603940', mapLat: '47.974310', mapLon: '16.603940', entityType: 'City' },
   { file: 'austria/tulln-an-der-donau.js', slug: '/places/austria/tulln-an-der-donau', name: 'Tulln an der Donau', lat: '48.331151', lon: '16.053163', mapLat: '48.331151', mapLon: '16.053163', entityType: 'City' },
   { file: 'austria/waidhofen-an-der-thaya.js', slug: '/places/austria/waidhofen-an-der-thaya', name: 'Waidhofen an der Thaya', lat: '48.814886', lon: '15.286512', mapLat: '48.814886', mapLon: '15.286512', entityType: 'City' },
   { file: 'austria/waidhofen-an-der-ybbs.js', slug: '/places/austria/waidhofen-an-der-ybbs', name: 'Waidhofen an der Ybbs', lat: '47.960000', lon: '14.774530', mapLat: '47.960000', mapLon: '14.774530', entityType: 'City' },

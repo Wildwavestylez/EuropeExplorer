@@ -1,5 +1,5 @@
 {
-  "registry_version": 744,
+  "registry_version": 745,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -1194,6 +1194,52 @@
       ],
       "editorial_notes": "Významné okresní město v údolí Traisen, jehož vývoj zásadně ovlivnilo cisterciácké opatství založené roku 1202 babenberským vévodou Leopoldem VI. Klášterní bazilika je 83 m dlouhá a patří k největším kostelům Dolního Rakouska. Ve středověkém skriptoriu vznikl rukopis Concordantiae caritatis opata Ulricha z Lilienfeldu. Pečeť potvrzovací listiny z roku 1230 je prvním oficiálním dokladem rakouského Bindenschildu. Tržní osada Marktl doložena kolem 1390; Lilienfeld získal právo městyse 1854 a statut města 1974. Reprezentativní bod klášterního areálu 48.012670,15.598510, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Lilienfeld Stiftskomplex.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.lilienfeld.at/Lilienfeld_und_seine_Geschichte ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://commons.wikimedia.org/wiki/File:Lilienfeld_Stiftskomplex.JPG",
       "created_from": "SEO_SEQUENCE.md item 262"
+    },
+    {
+      "id": "at-mannersdorf-am-leithagebirge",
+      "name": "Mannersdorf am Leithagebirge",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mannersdorf-am-leithagebirge",
+      "source_file": "functions/[lang]/places/austria/mannersdorf-am-leithagebirge.js",
+      "coordinates": {
+        "lat": 47.97431,
+        "lon": 16.60394
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mannersdorf am Leithagebirge",
+        "de": "Mannersdorf am Leithagebirge",
+        "en": "Mannersdorf am Leithagebirge",
+        "es": "Mannersdorf am Leithagebirge",
+        "fr": "Mannersdorf am Leithagebirge",
+        "it": "Mannersdorf am Leithagebirge",
+        "nl": "Mannersdorf am Leithagebirge"
+      },
+      "aliases": [
+        "Mannersdorf am Leithagebirge",
+        "Mannersdorf",
+        "Mannersdorf/Leithagebirge",
+        "Mannersdorf am Leithagebirge, Lower Austria",
+        "Mannersdorf am Leithagebirge, Niederösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace bez mateřského uzlu; globální discovery scope. Město existuje přes 1000 let, tržní práva získalo před více než pěti stoletími a městská práva roku 1989. Zámek: šlechtický dvorec před 1500, sídlo panství Scharfeneck od 1555; v 18. století jej vlastnila Maria Karoline Fuchs, přítelkyně Marie Terezie, která Mannersdorf navštěvovala kvůli lázním. Lázeňská tradice od 1517. Naturpark Wüste: karmelitánská poustevna St. Anna založena 1644, zrušena 1783; vápenná pec BAXA otevřena 1893. Reprezentativní bod 47.974310,16.603940 odpovídá zámku Mannersdorf, mapový výřez zoom 16. Hero fotografie: bývalý klášterní kostel St. Anna v Naturpark Wüste, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mannersdorf-leithagebirge.gv.at/Wandern ; https://www.mannersdorf-leithagebirge.gv.at/SCHLOSS ; https://www.mannersdorf-leithagebirge.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://commons.wikimedia.org/wiki/File:Mannersdorf_am_Leithagebirge_-_ehem._Klosterkirche_St._Anna.JPG",
+      "created_from": "SEO_SEQUENCE.md item 285",
+      "discovery_scope": "global"
     },
     {
       "id": "at-melk",
