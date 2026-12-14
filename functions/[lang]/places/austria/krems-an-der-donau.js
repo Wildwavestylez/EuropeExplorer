@@ -1,3 +1,4 @@
+import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 import { localLandmarkDiscoveryHtml } from '../../../_lib/local-cluster-discovery.js'
 
