@@ -298,7 +298,7 @@ První společně potvrzené destinace v pořadí výroby:
 281. Klášter Heiligenkreuz — HOTOVO
 282. Hainburg an der Donau — HOTOVO
 283. Schwechat — HOTOVO
-284. Fischamend
+284. Fischamend — HOTOVO
 285. Mannersdorf am Leithagebirge
 286. Římské město Carnuntum
 287. Deutsch-Wagram
