@@ -1,5 +1,5 @@
 {
-  "registry_version": 771,
+  "registry_version": 772,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25667,6 +25667,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace na Dunaji v okrese Krems-Land v Dolním Rakousku, v srdci Wachau. Kuenringové zde ve 12. století vybudovali hrad; anglický král Richard I. Lví srdce zde byl vězněn v letech 1192–1193 na příkaz Leopolda V. Městská práva jsou doložena roku 1347, znak získal Dürnstein roku 1476. Hrad byl zničen švédskými vojsky roku 1645. Augustiniánský klášter vznikl roku 1410 u mariánské kaple založené roku 1372; barokní přestavba 1715–1733 vytvořila ikonickou modrobílou věž. Obec zahrnuje Dürnstein, Oberloiben a Unterloiben. Kulturní krajina Wachau je součástí UNESCO od roku 2000. Reprezentativní bod: 48.395320,15.519230, poloha klášterní věže; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Dürnstein - ehem. Augustinerchorherren-Stift, Turm.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.duernstein.at/en/about-duernstein/history ; https://www.duernstein.at/en/about-duernstein/the-ruin-of-duernstein ; https://www.stift-duernstein.at/en/ ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein_-_ehem._Augustinerchorherren-Stift%2C_Turm.JPG.",
       "created_from": "SEO_SEQUENCE.md item 308"
+    },
+    {
+      "id": "at-weissenkirchen-in-der-wachau",
+      "name": "Weißenkirchen in der Wachau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weissenkirchen-in-der-wachau",
+      "source_file": "functions/[lang]/places/austria/weissenkirchen-in-der-wachau.js",
+      "coordinates": {
+        "lat": 48.39807,
+        "lon": 15.47023
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weißenkirchen in der Wachau",
+        "de": "Weißenkirchen in der Wachau",
+        "en": "Weißenkirchen in der Wachau",
+        "es": "Weißenkirchen in der Wachau",
+        "fr": "Weißenkirchen in der Wachau",
+        "it": "Weißenkirchen in der Wachau",
+        "nl": "Weißenkirchen in der Wachau"
+      },
+      "aliases": [
+        "Weißenkirchen in der Wachau",
+        "Weißenkirchen",
+        "Weissenkirchen",
+        "Weissenkirchen an der Donau",
+        "Weißenkirchen, Wachau",
+        "Weißenkirchen, Lower Austria",
+        "Weißenkirchen, Niederösterreich"
+      ],
+      "editorial_notes": "Tradiční vinařská obec v srdci Wachau na Dunaji. Místo je doloženo roku 1258 jako Liechtenchyrchen v souvislosti s Alberem z Kuenringu. Dominantou je opevněný kostel Nanebevzetí Panny Marie; stavba má středověké jádro, hlavní věž byla dokončena roku 1502 a měla obrannou funkci. Pod kostelem stojí Teisenhoferhof, gotický objekt doložený roku 1335, rozšířený Heinrichem Teisenhoferem v letech 1439–1465 a později přestavěný v renesančním stylu. Obec zahrnuje Joching, Wösendorf a St. Michael; vinařství a ryzlink patří k místní identitě. Wachau je součástí světového dědictví UNESCO od roku 2000. Reprezentativní bod: kostel 48.398070,15.470230, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Weißenkirchen in der Wachau - Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 3.0 at. Zdroje: https://www.weissenkirchen-wachau.at/ueber-weissenkirchen/herz-der-wachau/wissenswertes ; https://www.weissenkirchen-wachau.at/teisenhoferhof/infos-anreise/geschichtliches ; https://www.weissenkirchen-wachau.at/en/heart-of-the-wachau/heart-of-the-wachau/villages ; https://whc.unesco.org/en/list/970 ; https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenkirchen_in_der_Wachau_-_Pfarrkirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 309"
     }
   ],
   "version": 709
