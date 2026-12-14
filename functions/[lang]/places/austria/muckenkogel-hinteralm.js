@@ -124,13 +124,13 @@ const LANGS = {
   nl: {
     locale: 'nl_AT', country: 'Oostenrijk', name: 'Muckenkogel en Hinteralm',
     title: 'Muckenkogel en Hinteralm – alpenweiden boven Lilienfeld | Europe Explorer',
-    description: 'Ontdek de Muckenkogel (1.248 m) en Hinteralm (1.313 m) in de Gutensteiner Alpen, met panoramapaden, berghutten en het verhaal van sk pionier Mathias Zdarsky.',
+    description: 'Ontdek de Muckenkogel (1.248 m) en Hinteralm (1.313 m) in de Gutensteiner Alpen, met panoramapaden, berghutten en het verhaal van skisportpionier Mathias Zdarsky.',
     kicker: 'Twee panoramische toppen boven Lilienfeld',
     lead: 'Boven het Traisental rijzen twee bergtoppen op, verbonden door alpenweiden, bospaden en een panoramische rondwandeling. Muckenkogel en Hinteralm combineren weidse uitzichten met de geschiedenis van het vroege alpineskiën.',
     support: 'Verken de toppen, berghutten, stoeltjeslift en wandelroutes rond Lilienfeld op de kaart van Europe Explorer.',
     cta: 'Ontdek Muckenkogel en Hinteralm op de kaart',
     storyTitle: 'Een berglandschap verbonden met het begin van het alpineskiën',
-    story: 'Muckenkogel en Hinteralm vormen een herkenbaar bergduo boven Lilienfeld in de Gutensteiner Alpen. De Muckenkogel is 1.248 meter hoog en de naburige Hinteralm bereikt 1.313 meter. De open alpenweiden behoren tot de mooiste uitzichtpunten van het district: bij helder weer reikt het zicht noordwaarts over het Donaugebied en zuidwaarts diep de Alpen in. De Muckenkogel is verbonden met sk pionier Mathias Zdarsky, die hier op 19 maart 1905 de eerste slalomwedstrijd uit de geschiedenis van het alpineskiën organiseerde. Een themapad met modellen van zijn uitvindingen en een panoramische wandelroute houden die geschiedenis levend. De rondwandeling begint bij het bergstation van de stoeltjeslift, loopt over beide toppen en keert via de Klosteralm terug. Op de weiden van de Hinteralm staat de traditionele Traisnerhütte. Gemarkeerde paden voeren door alpenweiden, bossen en langs watervallen en zijn geschikt voor wandelaars en mountainbikers.',
+    story: 'Muckenkogel en Hinteralm vormen een herkenbaar bergduo boven Lilienfeld in de Gutensteiner Alpen. De Muckenkogel is 1.248 meter hoog en de naburige Hinteralm bereikt 1.313 meter. De open alpenweiden behoren tot de mooiste uitzichtpunten van het district: bij helder weer reikt het zicht noordwaarts over het Donaugebied en zuidwaarts diep de Alpen in. De Muckenkogel is verbonden met skisportpionier Mathias Zdarsky, die hier op 19 maart 1905 de eerste slalomwedstrijd uit de geschiedenis van het alpineskiën organiseerde. Een themapad met modellen van zijn uitvindingen en een panoramische wandelroute houden die geschiedenis levend. De rondwandeling begint bij het bergstation van de stoeltjeslift, loopt over beide toppen en keert via de Klosteralm terug. Op de weiden van de Hinteralm staat de traditionele Traisnerhütte. Gemarkeerde paden voeren door alpenweiden, bossen en langs watervallen en zijn geschikt voor wandelaars en mountainbikers.',
     factLabel: 'Wist je dat?', fact: 'Mathias Zdarsky organiseerde op 19 maart 1905 op de Muckenkogel de eerste slalomwedstrijd in de geschiedenis van het alpineskiën.',
     imageAlt: 'Uitzicht vanuit het westen met de Muckenkogel links en het berggebied Hinteralm rechts.',
     visitTitle: 'Met de stoeltjeslift omhoog en te voet over de toppen',
@@ -151,7 +151,7 @@ export async function onRequestGet({ params }) {
 
   const t = LANGS[lang]
   const canonical = SITE + '/' + lang + SLUG
-  const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\\n')
+  const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const breadcrumb = '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(t.country) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + escapeHtml(t.name) + '</span></nav>'
   const jsonLd = [
