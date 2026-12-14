@@ -1119,4 +1119,17 @@ První společně potvrzené destinace v pořadí výroby:
 1102. Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach
 1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí
 1104. Ingolstadt – samostatné statutární město na Dunaji, významné historické centrum s dochovaným starým městem, pevnostním dědictvím a průmyslovou historií
+1105. Landsberg am Lech – okresní město s mimořádně zachovalým historickým centrem, městskými branami, radnicí a vodními díly na řece Lech
+1106. Dießen am Ammersee – historické tržní městečko s významným barokním Marienmünsterem, uměleckou tradicí a polohou u Ammersee
+1107. Kaufering – významné tržní městečko na řece Lech s historickým jádrem a důležitou polohou v aglomeraci Landsbergu
+1108. Utting am Ammersee – rekreační obec na západním břehu Ammersee s jezerní promenádou a kulturní tradicí
+1109. Schondorf am Ammersee – historická obec na západním břehu Ammersee s románským kostelem sv. Jakuba
+1110. Geltendorf – významná obec s historickými sídelními částmi a archeologickým dědictvím v podobě pravěké lokality Unfriedshausen
+1111. Penzing – významná obec v centrální části okresu s tradičním venkovským charakterem a historickými sídelními částmi
+1112. Denklingen – historická obec v oblasti Lechrain spojená s trasou Via Claudia Augusta a římským dědictvím
+1113. Fuchstal – obec tvořená částmi Leeder a Asch s historickým venkovským dědictvím oblasti Lechrain
+1114. Windach – významná obec východní části okresu s tradičním centrem mezi Landsbergem a Ammersee
+1115. UNESCO-Welterbe Prähistorische Pfahlbauten in Pestenacker und Unfriedshausen – dvě archeologické lokality v okrese, součást světového dědictví pravěkých kůlových staveb kolem Alp
+1116. Erzabtei Sankt Ottilien – významný benediktinský misijní klášter u Eresingu s rozsáhlým areálem a bazilikou
+1117. Wallfahrtskirche Vilgertshofen – významné barokní poutní místo s mimořádnou architekturou a uměleckou výzdobou
 <!-- SEQUENCE_END -->
