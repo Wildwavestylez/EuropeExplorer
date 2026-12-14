@@ -1,6 +1,5 @@
-import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
-import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
+import { localLandmarkDiscoveryHtml } from '../../../_lib/local-cluster-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/mitterbach-am-erlaufsee'
@@ -279,17 +278,7 @@ export async function onRequestGet({ params }) {
     ] }
   ]
   const discovery = await destinationDiscoveryHtml(lang, DESTINATION_ID)
-  const landmarks = destinationRegistry.destinations.filter(item => item.parent_id === DESTINATION_ID && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status) && item.route && item.supported_languages?.includes(lang))
-  const landmarkCards = landmarks.map(item => {
-    const photo = destinationPhotoIndex.photos?.[item.id]
-    const name = escapeHtml(item.localized_names?.[lang] || item.name)
-    const card = '<a class="landmark-card" href="/' + lang + escapeHtml(item.route) + '"><span class="landmark-name">' + name + ' <span aria-hidden="true">↗</span></span>' + (photo ? '<img src="' + escapeHtml(photo.src) + '" alt="" loading="lazy" decoding="async" width="160" height="112">' : '') + '</a>'
-    const credit = photo ? '<span class="landmark-credit">Photo: ' + escapeHtml(photo.author) + ' · <a href="' + escapeHtml(photo.filePage) + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + escapeHtml(photo.licenseUrl) + '" target="_blank" rel="license noopener noreferrer">' + escapeHtml(photo.license) + '</a></span>' : ''
-    return '<article class="landmark-item">' + card + credit + '</article>'
-  }).join('')
-  const landmarkSection = landmarks.length
-    ? '<section class="landmarks" aria-labelledby="landmarks-title"><h2 id="landmarks-title">' + escapeHtml(t.landmarksHeading) + '</h2><p>' + escapeHtml(t.landmarksIntro) + '</p><div class="landmark-grid">' + landmarkCards + '</div></section>'
-    : ''
+  const localLandmark = await localLandmarkDiscoveryHtml(lang, DESTINATION_ID)
 
   const html = `<!doctype html>
 <html lang="${lang}">
@@ -322,7 +311,7 @@ export async function onRequestGet({ params }) {
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="4597" height="3065" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p class="story-text">${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
-${landmarkSection}
+${localLandmark}
 ${discovery}
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(lang === 'cs' ? 'Zpět na Europe Explorer' : lang === 'de' ? 'Zurück zu Europe Explorer' : lang === 'en' ? 'Back to Europe Explorer' : lang === 'es' ? 'Volver a Europe Explorer' : lang === 'fr' ? 'Retour à Europe Explorer' : lang === 'it' ? 'Torna a Europe Explorer' : 'Terug naar Europe Explorer')} ↗</a></footer>
