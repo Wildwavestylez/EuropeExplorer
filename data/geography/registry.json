@@ -1,5 +1,5 @@
 {
-  "registry_version": 781,
+  "registry_version": 782,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -26097,6 +26097,56 @@
       ],
       "editorial_notes": "Samostatná městská destinace Annaberg v okrese Lilienfeld v Dolním Rakousku (nikoli Annaberg-Lungötz v Salcbursku ani Annaberg-Buchholz v Sasku). Obec leží v Mostviertelských Alpách a její historická identita je spjata s poutní cestou do Mariazellu. Kolem roku 1202 daroval Leopold V. Tannberg cisterciáckému klášteru v Lilienfeldu; kolem roku 1217 vznikla osada s kaplí sv. Anny, kaple byla rozšířena roku 1327 a Annaberg se stal farností roku 1380. Poutní kostel sv. Anny má gotický chór a skupinu Anny Samotřetí, tradičně připisovanou Jakobu Kaschauerovi a datovanou kolem roku 1440. V osadě Schmelz se v letech 1751–1807 těžilo stříbro. Mariazellerbahn byla otevřena roku 1907; turistiku podpořila také chata na Tirolerkogelu. Přírodní zázemí tvoří Ötscher-Tormäuer a Lassingfall. Reprezentativní mapový bod 47.871659,15.376866 odpovídá poutnímu kostelu sv. Anny v centru Annarotte; mapový výřez zoom 16. Hero fotografie: Haeferl, Annaberg - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.annaberg.gv.at/Annabergs_Geschichte ; https://www.annaberg.gv.at/Tourismus/Kirche_Religion/Kirchen/Wallfahrtskirche_Annaberg ; https://www.annaberg.gv.at/Sehenswertes ; https://noe.gv.at/noe/Annaberg.html ; https://commons.wikimedia.org/wiki/File:Annaberg_-_Ortsansicht.jpg",
       "created_from": "SEO_SEQUENCE.md item 317"
+    },
+    {
+      "id": "at-mitterbach-am-erlaufsee",
+      "name": "Mitterbach am Erlaufsee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mitterbach-am-erlaufsee",
+      "source_file": "functions/[lang]/places/austria/mitterbach-am-erlaufsee.js",
+      "coordinates": {
+        "lat": 47.81473,
+        "lon": 15.29574
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mitterbach am Erlaufsee",
+        "de": "Mitterbach am Erlaufsee",
+        "en": "Mitterbach am Erlaufsee",
+        "es": "Mitterbach am Erlaufsee",
+        "fr": "Mitterbach am Erlaufsee",
+        "it": "Mitterbach am Erlaufsee",
+        "nl": "Mitterbach am Erlaufsee"
+      },
+      "aliases": [
+        "Mitterbach am Erlaufsee",
+        "Mitterbach",
+        "Mitterbach-Seerotte",
+        "Mitterbach, Lower Austria",
+        "Mitterbach, Niederösterreich",
+        "Gemeinde Mitterbach am Erlaufsee",
+        "Mitterbach im Bezirk Lilienfeld",
+        "Mitterbach Mariazellerland",
+        "Mitterbach Gemeindealpe"
+      ],
+      "editorial_notes": "Samostatná městská destinace Mitterbach am Erlaufsee v okrese Lilienfeld v Dolním Rakousku, v sousedství štýrského Mariazellu. Obec leží v horské krajině pod Ötscherem; hlavní sídlo je v nadmořské výšce 789 m a obecní území má přibližně 67 km². Její výraznou kulturní identitou je evangelická farnost založená roku 1784 po tolerančním patentu Josefa II.; modlitebna byla vysvěcena o Vánocích 1785 a věž přibyla roku 1849. Předcházelo tomu osídlení evangelickými dřevorubci ze Salzkammergutu od poloviny 18. století. Hlavní přírodní dominanty tvoří Gemeindealpe (1 626 m), jezero Erlaufsee a přírodní park Ötscher-Tormäuer. Mitterbach obsluhuje Mariazellerbahn a funguje jako výchozí bod pro pěší a horské aktivity. Reprezentativní mapový bod 47.814730,15.295740 odpovídá centru obce u Gemeindeamtu; mapový výřez zoom 16. Hero fotografie: Haeferl, Mitterbach am Erlaufsee - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mitterbach.at/ ; https://www.mitterbach.gv.at/ ; https://www.evangmitterbach.at/?page_id=1744 ; https://www.niederoesterreich.at/ausflug-freizeit/evangelische-pfarrkirche-mitterbach ; https://www.mariazellerbahn.at/stationen ; https://commons.wikimedia.org/wiki/File:Mitterbach_am_Erlaufsee_-_Ortsansicht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 318"
     }
   ],
   "version": 710
