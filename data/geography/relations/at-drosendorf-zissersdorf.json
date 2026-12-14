@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-drosendorf-zissersdorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Hrad Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Hrad Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-pulkau",
+        "name": "Pulkau",
+        "route": "/places/austria/pulkau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Burg Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Schloss Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Mährisch-Budwitz",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-pulkau",
+        "name": "Pulkau",
+        "route": "/places/austria/pulkau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Bítov Castle",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Vranov nad Dyjí Castle",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-pulkau",
+        "name": "Pulkau",
+        "route": "/places/austria/pulkau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Castillo de Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Castillo de Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-pulkau",
+        "name": "Pulkau",
+        "route": "/places/austria/pulkau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Château de Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Château de Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-pulkau",
+        "name": "Pulkau",
+        "route": "/places/austria/pulkau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Castello di Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Castello di Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-pulkau",
+        "name": "Pulkau",
+        "route": "/places/austria/pulkau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-hrad-bitov",
+        "name": "Kasteel Bítov",
+        "route": "/places/czechia/hrad-bitov",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hrad-vranov-nad-dyji",
+        "name": "Kasteel Vranov nad Dyjí",
+        "route": "/places/czechia/hrad-vranov-nad-dyji",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-pulkau",
+        "name": "Pulkau",
+        "route": "/places/austria/pulkau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

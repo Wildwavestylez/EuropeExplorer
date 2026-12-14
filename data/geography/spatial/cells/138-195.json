@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-drosendorf-zissersdorf",
+      "name": "Drosendorf-Zissersdorf",
+      "route": "/places/austria/drosendorf-zissersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.868,
+        "lon": 15.6213
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Drosendorf-Zissersdorf",
+        "de": "Drosendorf-Zissersdorf",
+        "en": "Drosendorf-Zissersdorf",
+        "es": "Drosendorf-Zissersdorf",
+        "fr": "Drosendorf-Zissersdorf",
+        "it": "Drosendorf-Zissersdorf",
+        "nl": "Drosendorf-Zissersdorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-eggenburg",
       "name": "Eggenburg",
       "route": "/places/austria/eggenburg",

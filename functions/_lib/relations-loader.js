@@ -9,6 +9,7 @@ const loaders = {
   "at-bruck-an-der-leitha": () => import("../../data/geography/relations/at-bruck-an-der-leitha.json", { assert: { type: "json" } }),
   "at-carnuntum": () => import("../../data/geography/relations/at-carnuntum.json", { assert: { type: "json" } }),
   "at-deutsch-wagram": () => import("../../data/geography/relations/at-deutsch-wagram.json", { assert: { type: "json" } }),
+  "at-drosendorf-zissersdorf": () => import("../../data/geography/relations/at-drosendorf-zissersdorf.json", { assert: { type: "json" } }),
   "at-ebreichsdorf": () => import("../../data/geography/relations/at-ebreichsdorf.json", { assert: { type: "json" } }),
   "at-eggenburg": () => import("../../data/geography/relations/at-eggenburg.json", { assert: { type: "json" } }),
   "at-fischamend": () => import("../../data/geography/relations/at-fischamend.json", { assert: { type: "json" } }),
