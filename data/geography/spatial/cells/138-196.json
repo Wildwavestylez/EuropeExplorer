@@ -101,6 +101,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-hollabrunn",
+      "name": "Hollabrunn",
+      "route": "/places/austria/hollabrunn",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.56182,
+        "lon": 16.07911
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hollabrunn",
+        "de": "Hollabrunn",
+        "en": "Hollabrunn",
+        "es": "Hollabrunn",
+        "fr": "Hollabrunn",
+        "it": "Hollabrunn",
+        "nl": "Hollabrunn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vienna",
       "name": "Vienna",
       "route": "/places/austria/vienna",
