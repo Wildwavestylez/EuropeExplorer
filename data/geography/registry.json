@@ -1,5 +1,5 @@
 {
-  "registry_version": 676,
+  "registry_version": 677,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22722,7 +22722,59 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-spanish-riding-school",
+      "name": "Spanish Riding School",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "draft",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/spanish-riding-school",
+      "source_file": "functions/[lang]/places/austria/spanish-riding-school.js",
+      "coordinates": {
+        "lat": 48.207129,
+        "lon": 16.366898
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Španělská dvorní jezdecká škola",
+        "de": "Spanische Hofreitschule",
+        "en": "Spanish Riding School",
+        "es": "Escuela Española de Equitación",
+        "fr": "École espagnole d’équitation",
+        "it": "Scuola di equitazione spagnola",
+        "nl": "Spaanse Rijschool"
+      },
+      "aliases": [
+        "Spanische Hofreitschule",
+        "Spanish Riding School",
+        "Spanish Riding School Vienna",
+        "Escuela Española de Equitación",
+        "École espagnole d’équitation",
+        "Scuola di equitazione spagnola",
+        "Spaanse Rijschool",
+        "Lipizzaner",
+        "Winter Riding School Vienna"
+      ],
+      "editorial_notes": "Samostatná vídeňská památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. První písemná zmínka o jezdeckém cvičišti na dnešním Josefsplatz pochází z roku 1565; Stallburg vznikala ve stejné době. Jméno instituce odkazuje na španělské koně Habsburků, z jejichž chovu se vyvinuli lipicáni. Zimní jezdecká škola v Michaelertraktu byla postavena v letech 1729–1735 podle návrhu Johanna Bernharda Fischera von Erlach. Instituce se po přerušení vrátila do Hofburgu roku 1955; klasické jezdecké umění bylo roku 2015 zapsáno na seznam nehmotného kulturního dědictví UNESCO. Reprezentativní bod 48.207129,16.366898, Michaelerplatz 1, 1010 Wien; mapa zoom 17. Hero fotografie: Jebulon, Wikimedia Commons, CC0 1.0, soubor Detail Spanish Riding School wintermanege Vienna.jpg, 3075×2002. Zdroje: https://www.srs.at/en/about-us/geschichte ; https://www.srs.at/en/about-us/vienna/spanish-riding-school ; https://www.wien.info/en/art-culture/imperial-sights/spanish-riding-school-359386 ; https://ich.unesco.org/en/RL/classical-horsemanship-of-the-spanish-riding-school-01102 ; https://commons.wikimedia.org/wiki/File:Detail_Spanish_Riding_School_wintermanege_Vienna.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks.",
+      "created_from": "SEO_SEQUENCE.md item 246",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 560
+  "version": 677
 }
