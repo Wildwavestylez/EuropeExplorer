@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-wiener-neustadt",
+      "name": "Wiener Neustadt",
+      "route": "/places/austria/wiener-neustadt",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.81504,
+        "lon": 16.24284
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wiener Neustadt",
+        "de": "Wiener Neustadt",
+        "en": "Wiener Neustadt",
+        "es": "Wiener Neustadt",
+        "fr": "Wiener Neustadt",
+        "it": "Wiener Neustadt",
+        "nl": "Wiener Neustadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
