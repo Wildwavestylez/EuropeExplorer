@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-annaberg",
+      "name": "Annaberg",
+      "route": "/places/austria/annaberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.871659,
+        "lon": 15.376866
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Annaberg",
+        "de": "Annaberg",
+        "en": "Annaberg",
+        "es": "Annaberg",
+        "fr": "Annaberg",
+        "it": "Annaberg",
+        "nl": "Annaberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-graz",
       "name": "Graz",
       "route": "/places/austria/graz",
