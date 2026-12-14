@@ -239,7 +239,7 @@ První společně potvrzené destinace v pořadí výroby:
 222. Spišská Nová Ves — HOTOVO
 223. Trebišov — HOTOVO
 224. Moldava nad Bodvou — HOTOVO
-225. Dobšiná
+225. Dobšiná — HOTOVO
 226. Veľké Kapušany
 227. Čierna nad Tisou
 228. Jeskyně Aggteleckého a Slovenského krasu – společná destinace UNESCO
