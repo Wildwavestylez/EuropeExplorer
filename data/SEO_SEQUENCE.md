@@ -321,7 +321,7 @@ První společně potvrzené destinace v pořadí výroby:
 304. Gars am Kamp — HOTOVO
 305. Stockerau — HOTOVO
 306. Gerasdorf bei Wien — HOTOVO
-307. Leobendorf – Burg Kreuzenstein
+307. Leobendorf – Burg Kreuzenstein — HOTOVO
 308. Dürnstein
 309. Weißenkirchen in der Wachau
 310. Mautern an der Donau
