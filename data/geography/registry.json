@@ -1,5 +1,5 @@
 {
-  "registry_version": 639,
+  "registry_version": 640,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21880,6 +21880,52 @@
       ],
       "editorial_notes": "Samostatná přeshraniční přírodní destinace UNESCO na území Maďarska a Slovenska. Route je vedena pod Slovenskem podle produkční sekvence; stránka popisuje společný maďarsko-slovenský celek. Nejde o podstránku malého města ani lokální památku: parent_id null, discovery_scope global. Reprezentativní bod 48.58, 20.51 a mapový výřez zoom 9 zahrnují širší krasovou oblast včetně přeshraničního kontextu.",
       "created_from": "SEO_SEQUENCE.md item 228",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-vihorlatsky-prales",
+      "name": "Vihorlatský prales – UNESCO",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/vihorlatsky-prales",
+      "source_file": "functions/[lang]/places/slovakia/vihorlatsky-prales.js",
+      "coordinates": {
+        "lat": 48.916,
+        "lon": 22.185
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vihorlatský prales – UNESCO",
+        "de": "Urwald von Vihorlat – UNESCO",
+        "en": "Vihorlat Primeval Forest – UNESCO",
+        "es": "Bosque primario de Vihorlat – UNESCO",
+        "fr": "Forêt primaire de Vihorlat – UNESCO",
+        "it": "Foresta primaria di Vihorlat – UNESCO",
+        "nl": "Oerbos van Vihorlat – UNESCO"
+      },
+      "aliases": [
+        "Vihorlat",
+        "Vihorlat Primeval Forest",
+        "Vihorlatský prales",
+        "Vihorlat UNESCO beech forest",
+        "Vihorlat component of Ancient and Primeval Beech Forests"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace a slovenská komponenta přeshraničního statku UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe. Reprezentativní bod 48.916,22.185 odpovídá oficiálním souřadnicím komponenty Vihorlat v mapě UNESCO. Jádro přírodní rezervace není běžně přístupné veřejnosti; text návštěvníky směruje pouze k okolní krajině a značeným trasám. Nejde o podstránku města ani lokální památku: parent_id null, discovery_scope global. Hero fotografie zobrazuje jezero Morské oko a zalesněnou krajinu širšího chráněného území, nikoli samotné jádro pralesa.",
+      "created_from": "SEO_SEQUENCE.md item 229",
       "discovery_scope": "global"
     }
   ],
