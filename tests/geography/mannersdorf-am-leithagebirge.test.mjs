@@ -46,12 +46,12 @@ test('Mannersdorf am Leithagebirge has localized SSR content, map framing and ed
 
 test('Mannersdorf am Leithagebirge hero photograph has reusable attribution and destination metadata', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
-  assert.ok(html.includes('Mannersdorf am Leithagebirge_-_Stadtturm_%282%29.JPG'))
+  assert.ok(html.includes('Mannersdorf_am_Leithagebirge_-_ehem._Klosterkirche_St._Anna.JPG'))
   assert.ok(html.includes('Photo: C.Stadler/Bwag'))
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('width="4180" height="2787"'))
   assert.ok(photos.photos[id])
-  assert.equal(photos.photos[id].filePage, 'https://commons.wikimedia.org/wiki/File:Mannersdorf am Leithagebirge_-_Stadtturm_%282%29.JPG')
+  assert.equal(photos.photos[id].filePage, 'https://commons.wikimedia.org/wiki/File:Mannersdorf_am_Leithagebirge_-_ehem._Klosterkirche_St._Anna.JPG')
   assert.equal(photos.photos[id].author, 'C.Stadler/Bwag')
   assert.equal(photos.photos[id].license, 'CC BY-SA 4.0')
   assert.equal(photos.photos[id].licenseUrl, 'https://creativecommons.org/licenses/by-sa/4.0/')
