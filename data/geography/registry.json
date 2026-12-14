@@ -1,5 +1,5 @@
 {
-  "registry_version": 725,
+  "registry_version": 726,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23865,6 +23865,51 @@
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, správní centrum stejnojmenného okresu ve Waldviertelu. Městská kronika města uvádí první písemnou zmínku roku 1171 a městská práva přibližně roku 1230; turistický portál Waldviertel popisuje trojúhelníkový půdorys historického jádra a zachované opevnění dlouhé přibližně 3 km, místy až 2 m silné. Barokní farní kostel Nanebevzetí Panny Marie se začal stavět roku 1713 kolem starší gotické stavby. Reprezentativní bod: Hauptplatz 48.814886,15.286512; mapový výřez zoom 16. Hlavní fotografie: Woodguy, WT Hauptplatz.jpg, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://waidhofen-thaya.at/bildung-und-kultur/stadtchronik ; https://www.waldviertel.at/ausflug-freizeit/stadtmauerstadt-waidhofen-an-der-thaya ; https://waidhofen-thaya.at/sites/stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:WT_Hauptplatz.jpg .",
       "created_from": "SEO_SEQUENCE.md item 270",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-waidhofen-an-der-ybbs",
+      "name": "Waidhofen an der Ybbs",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/waidhofen-an-der-ybbs",
+      "source_file": "functions/[lang]/places/austria/waidhofen-an-der-ybbs.js",
+      "coordinates": {
+        "lat": 47.96,
+        "lon": 14.77453
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waidhofen an der Ybbs",
+        "de": "Waidhofen an der Ybbs",
+        "en": "Waidhofen an der Ybbs",
+        "es": "Waidhofen an der Ybbs",
+        "fr": "Waidhofen an der Ybbs",
+        "it": "Waidhofen an der Ybbs",
+        "nl": "Waidhofen an der Ybbs"
+      },
+      "aliases": [
+        "Waidhofen an der Ybbs",
+        "Waidhofen/Ybbs",
+        "Waidhofen Ybbs",
+        "Waidhofen an der Ybbs, Lower Austria",
+        "Waidhofen an der Ybbs, Niederösterreich",
+        "Waidhofen an der Ybbs, Austria"
+      ],
+      "editorial_notes": "Samostatná statutární městská destinace v Mostviertelu v Dolním Rakousku. První písemná zmínka pochází z roku 1186; sídlo vzniklo na skalnatém ostrohu u soutoku Ybbs a Schwarzbach. Kolem roku 1400 nechal biskup Berthold von Wehingen město opevnit; dochované městské věže připomínají středověké obranné jádro. Město prosperovalo z obchodu se železem z oblasti Erzbergu a proslulo výrobou nožů. Stadtturm pochází přibližně ze 13. století a byl rozšířen roku 1535. Schloss Rothschild koupil baron Albert von Rothschild roku 1875; moderní přestavbu s výrazným skleněným kubem navrhl architekt Hans Hollein pro dolnorakouskou zemskou výstavu 2007. Ybbs historicky oddělovala Waidhofen od Zellu; obě části byly sloučeny roku 1972. Reprezentativní bod a mapový výřez: historické centrum u zámku Rothschild, 47.960000,14.774530, zoom 16. Hero fotografie: C.Stadler/Bwag, Waidhofen an der Ybbs (2).JPG, 4724×2669, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://waidhofen.at/stadtgeschichte ; https://waidhofen.at/sehenswertes ; https://waidhofen.at/historische-gebaeude ; https://waidhofen.at/historische-tuerme ; https://www.niederoesterreich.at/gemeinde/waidhofenybbs ; https://commons.wikimedia.org/wiki/File:Waidhofen_an_der_Ybbs_(2).JPG."
     },
     {
       "id": "at-wiener-neustadt",
