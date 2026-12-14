@@ -1,5 +1,5 @@
 {
-  "registry_version": 626,
+  "registry_version": 627,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21504,6 +21504,51 @@
         "Rožňava, Slovakia"
       ],
       "editorial_notes": "Samostatná městská destinace v historickém Horním Gemeru, v údolí řeky Slané mezi Slovenským rudohorím a Slovenským krasem. První písemná zmínka pochází z roku 1291, městská privilegia získala roku 1382. Středověké hornické město těžilo zlato a stříbro, později také měď a železnou rudu; jeho název se odvozuje od mimořádně výnosné Rosnoubany. Charakteristické čtvercové Námestie baníkov dominuje renesanční strážní věž z let 1643–1654. Katedrála Nanebevzetí Panny Marie uchovává Rožňavskou Metercii, deskovou malbu z roku 1513 s jedinečnými výjevy důlní práce. Roku 1776 se Rožňava stala sídlem biskupství. Reprezentativní souřadnice města: 48.657222, 20.531944; mapový výřez historického centra: 48.662196, 20.532624, zoom 16. Hlavní fotografie: renesanční strážní věž; Margoz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.roznava.sk/historia-mesta ; https://slovakia.travel/en/roznava ; https://www.regiongemer.sk/en/explore/roznava/ ; https://commons.wikimedia.org/wiki/File:Rožňava_Town_Tower.jpg V letech 1706–1707 se zde krajinská rada svolaná Františkem II. Rákóczim usnesla na detronizaci Habsburků.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-sobrance",
+      "name": "Sobrance",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sobrance",
+      "source_file": "functions/[lang]/places/slovakia/sobrance.js",
+      "coordinates": {
+        "lat": 48.7447,
+        "lon": 22.1807
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sobrance",
+        "de": "Sobrance",
+        "en": "Sobrance",
+        "es": "Sobrance",
+        "fr": "Sobrance",
+        "it": "Sobrance",
+        "nl": "Sobrance"
+      },
+      "aliases": [
+        "Sobrance",
+        "Szobránc",
+        "Sobranec",
+        "Sobrance, Slovakia"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Zemplíně, na rozhraní Východoslovenské nížiny a Podvihorlatské pahorkatiny, nedaleko ukrajinské hranice. Reprezentativní bod města: 48.7447, 22.1807 (OSM place=town). Mapový výřez centra: Námestie slobody, 48.7463006, 22.1789641, zoom 17. Oficiální historie města (aktualizována 2. 12. 2025) označuje tradiční rok 1344 za nepodložený a uvádí první přímou písemnou zprávu z roku 1409; zpráva o konání trhů v Sobrancích pochází z roku 1411. Město vzniklo jako tržní osada na cestě mezi Michalovci a Užhorodem a patřilo k tibavskému panství. Výraznou současnou kulturní zajímavostí je Gitarové múzeum na Gorkého ulici; Janči Ferko otevřel první expozici roku 1996. Sobrance jsou správním centrem okresu a součástí Dolního Zemplína; krajina leží při přechodu nížiny k Vihorlatu a má vinařskou tradici. Hlavní fotografie: Námestie slobody; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.sobrance.sk/historia.html ; https://www.sobrance.sk/kontakty.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_bdf91905-1b7c-4eff-8ad3-e7b125b7771c ; https://gitarovemuzeum.wixsite.com/gitarovemuzeum/historia ; https://commons.wikimedia.org/wiki/File:Sobrance,_N%C3%A1mestie_slobody.jpg",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
