@@ -336,7 +336,7 @@ První společně potvrzené destinace v pořadí výroby:
 319. Zisterzienserstift Lilienfeld — HOTOVO
 320. Ötschergräben — HOTOVO
 321. Falkenschlucht — HOTOVO
-322. Erlaufsee
+322. Erlaufsee — HOTOVO
 323. Muckenkogel a Hinteralm
 324. Ybbs an der Donau
 325. Pöchlarn
