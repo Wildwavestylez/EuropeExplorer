@@ -4,6 +4,7 @@ const loaders = {
   "at-albertina": () => import("../../data/geography/local-relations/at-albertina.json", { assert: { type: "json" } }),
   "at-belvedere": () => import("../../data/geography/local-relations/at-belvedere.json", { assert: { type: "json" } }),
   "at-hofburg": () => import("../../data/geography/local-relations/at-hofburg.json", { assert: { type: "json" } }),
+  "at-karlskirche": () => import("../../data/geography/local-relations/at-karlskirche.json", { assert: { type: "json" } }),
   "at-kunsthistorisches-museum": () => import("../../data/geography/local-relations/at-kunsthistorisches-museum.json", { assert: { type: "json" } }),
   "at-museumsquartier": () => import("../../data/geography/local-relations/at-museumsquartier.json", { assert: { type: "json" } }),
   "at-prater": () => import("../../data/geography/local-relations/at-prater.json", { assert: { type: "json" } }),
