@@ -22,7 +22,7 @@ test('Vihorlat renders seven localized UNESCO pages with the verified protected-
   assert.ok(html.includes('view=map')&&html.includes('lat=48.916&')&&html.includes('lon=22.185&')&&html.includes('zoom=12'),locale+' UNESCO component map position')
   const story=html.split('<section class="story"')[1]?.split('<p>')[1]?.split('</p>')[0]||''
   assert.ok(story.length>=700&&story.length<=800,locale+' editorial story length '+story.length)
-  assert.ok(story.toLowerCase().includes(({cs:'není běžně přístupné',de:'nicht regulär zugänglich',en:'not generally open',es:'no está abierto al público',fr:'n’est pas accessible',it:'non è accessibile',nl:'niet toegankelijk'})[locale]),locale+' truthful access restriction')
+  assert.ok(story.toLowerCase().includes(({cs:'vojenském obvodu Valaškovce',de:'Militärgebiet Valaškovce',en:'Valaškovce military district',es:'campo militar de Valaškovce',fr:'terrain militaire de Valaškovce',it:'poligono militare di Valaškovce',nl:'militaire oefenterrein Valaškovce'})[locale]),locale+' truthful access restriction')
   assert.ok(html.includes('"@type":"Place"')&&html.includes('https://whc.unesco.org/en/list/1133/'),locale+' UNESCO structured data')
   assert.equal(sitemap.split('https://europe-explorer.org/'+locale+slug).length-1,1,locale+' sitemap URL')
  }
