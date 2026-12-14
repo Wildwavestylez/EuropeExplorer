@@ -8,9 +8,11 @@ import {getDestinationRelations} from "../../functions/_lib/relations-loader.js"
 import {onRequestGet} from "../../functions/[lang]/places/austria/oetschergraeben.js";
 import {onRequestGet as getMitterbachPage} from "../../functions/[lang]/places/austria/mitterbach-am-erlaufsee.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {localLandmarkPhoto} from "../../functions/_lib/local-cluster-discovery.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/oetschergraeben",destination=registry.destinations.find(d=>d.id==="at-oetschergraeben");
 const names={"cs":"Ötschergräben","de":"Ötschergräben","en":"Ötschergräben","es":"Ötschergräben","fr":"Gorges de l’Ötscher","it":"Gole dell’Ötscher","nl":"Ötschergräben"};
+test("Ötschergräben has a reusable local nature photo card",()=>{const photo=localLandmarkPhoto("at-oetschergraeben");assert.ok(photo);assert.ok(photo.src.includes("1280px-Naturpark_"));assert.equal(photo.credit,"Haeferl");assert.equal(photo.license,"CC BY-SA 4.0");});
 test("Ötschergräben has seven localized SSR pages and local nature-cluster membership",async()=>{
  assert.ok(destination);assert.equal(destination.type,"landmark");assert.equal(destination.parent_id,"at-mitterbach-am-erlaufsee");assert.equal(destination.discovery_scope,"local_cluster");assert.equal(destination.local_discovery_mode,"nearest_eight");assert.equal(destination.local_discovery_group,"nature");assert.deepEqual(destination.coordinates,{lat:47.844479,lon:15.251282});assert.deepEqual(destination.supported_languages,locales);
  for(const lang of locales){
