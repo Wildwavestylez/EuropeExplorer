@@ -306,7 +306,7 @@ První společně potvrzené destinace v pořadí výroby:
 289. Marchegg — HOTOVO
 290. Strasshof an der Nordbahn — HOTOVO
 291. Zistersdorf — HOTOVO
-292. Zámek Schloss Hof
+292. Zámek Schloss Hof — HOTOVO
 293. Zámek Eckartsau
 294. Heidenreichstein
 295. Litschau
