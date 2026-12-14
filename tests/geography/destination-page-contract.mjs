@@ -452,6 +452,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/strasshof-an-der-nordbahn.js', slug: '/places/austria/strasshof-an-der-nordbahn', name: 'Strasshof an der Nordbahn', lat: '48.325990', lon: '16.671540', mapLat: '48.325990', mapLon: '16.671540', entityType: 'City' },
   { file: 'austria/zistersdorf.js', slug: '/places/austria/zistersdorf', name: 'Zistersdorf', lat: '48.545458', lon: '16.763361', mapLat: '48.545458', mapLon: '16.763361', entityType: 'City' },
   { file: 'austria/geras.js', slug: '/places/austria/geras', name: 'Geras', lat: '48.798194', lon: '15.673869', mapLat: '48.798194', mapLon: '15.673869', entityType: 'City' },
+  { file: 'austria/gars-am-kamp.js', slug: '/places/austria/gars-am-kamp', name: 'Gars am Kamp', lat: '48.59462', lon: '15.65692', mapLat: '48.59462', mapLon: '15.65692', entityType: 'City' },
   { file: 'austria/drosendorf-zissersdorf.js', slug: '/places/austria/drosendorf-zissersdorf', name: 'Drosendorf-Zissersdorf', lat: '48.868000', lon: '15.621300', mapLat: '48.868000', mapLon: '15.621300', entityType: 'City' },
 ])
 

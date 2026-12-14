@@ -1,5 +1,5 @@
 {
-  "registry_version": 766,
+  "registry_version": 767,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25425,6 +25425,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v severní části Waldviertelu. Místní dějiny jsou úzce spojeny s premonstrátským klášterem, který roku 1153 založil Ulrich z Perneggu. Klášter se stal duchovním a hospodářským centrem okolí; starší části areálu mají románské kořeny a barokní Nová budova z 18. století je spojena s architektem Josefem Munggenastem a freskami Paula Trogra. Klášterní bylinková zahrada je spojena s působením bylinkáře Hermanna Weidingera. Přírodní park Geras byl založen rozhodnutím z roku 1967 a otevřen roku 1968; turistický portál Dolního Rakouska uvádí rozlohu 132 ha. Reprezentativní mapový bod Stift Geras: 48.798194, 15.673869; zoom 16. Hero fotografie: Karl Gruber, Geras 0953.jpg, Wikimedia Commons, CC BY 3.0 AT. Zdroje: https://www.geras.gv.at/system/web/zusatzseite.aspx?design=cssgraphicmode&detailonr=191421379&menuonr=225076336 ; https://www.lower-austria.info/municipality/geras ; https://www.naturpark-geras.at/en/history-npg ; https://erdteilallegorien.univie.ac.at/orte/geras-pb-horn?language=de ; https://commons.wikimedia.org/wiki/File:Geras_0953.jpg. Geras získal městský status 26. září 1928.",
       "created_from": "SEO_SEQUENCE.md item 303",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gars-am-kamp",
+      "name": "Gars am Kamp",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gars-am-kamp",
+      "source_file": "functions/[lang]/places/austria/gars-am-kamp.js",
+      "coordinates": {
+        "lat": 48.59462,
+        "lon": 15.65692
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gars am Kamp",
+        "de": "Gars am Kamp",
+        "en": "Gars am Kamp",
+        "es": "Gars am Kamp",
+        "fr": "Gars am Kamp",
+        "it": "Gars am Kamp",
+        "nl": "Gars am Kamp"
+      },
+      "aliases": [
+        "Gars am Kamp",
+        "Gars",
+        "Marktgemeinde Gars am Kamp",
+        "Gars am Kamp, Niederösterreich",
+        "Gars am Kamp, Lower Austria",
+        "Gars am Kamp, Waldviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v údolí řeky Kamp. Dominantou je hrad Gars v Thunau am Kamp, jedna z nejstarších hradních lokalit Rakouska, založená v 11. století. Babenberkové zde měli jedno ze svých sídel; obec uvádí pobyt Leopolda II. v letech 1075–1095. Hrad byl později přestavěn, po staletích chátrání se stal kulturním areálem a obnovená severní věž byla znovu zpřístupněna v roce 2017. Městečko je známé také jako historické letovisko: otevření Kamptalské dráhy roku 1889 usnadnilo příjezd hostů z Vídně, kolem roku 1900 patřil Gars k nejznámějším letním destinacím Dolního Rakouska a Kurpark byl otevřen roku 1908. S místem je spojen skladatel Franz von Suppè, který zde pracoval na operetě Boccaccio. Reprezentativní mapový bod centra: 48.59462,15.65692; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Gars am Kamp - Panorama.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gars.gv.at/GemeindeLeben/Gemeinde/Geschichte ; https://gars.gv.at/Burg_Gars ; https://www.gars.at/Service/Tourismus ; https://www.gars.at/GemeindeLeben/Freizeit/Kunst/Kultur/Museum ; https://commons.wikimedia.org/wiki/File:Gars_am_Kamp_-_Panorama.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 304",
       "discovery_scope": "global"
     }
   ],
