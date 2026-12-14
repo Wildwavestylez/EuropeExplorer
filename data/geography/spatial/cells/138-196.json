@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-marchegg",
+      "name": "Marchegg",
+      "route": "/places/austria/marchegg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.28173,
+        "lon": 16.90669
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marchegg",
+        "de": "Marchegg",
+        "en": "Marchegg",
+        "es": "Marchegg",
+        "fr": "Marchegg",
+        "it": "Marchegg",
+        "nl": "Marchegg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-mistelbach",
       "name": "Mistelbach",
       "route": "/places/austria/mistelbach",
