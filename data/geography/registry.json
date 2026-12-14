@@ -1,5 +1,5 @@
 {
-  "registry_version": 636,
+  "registry_version": 637,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21833,6 +21833,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v okrese Trebišov, Košický kraj, v jihovýchodním cípu Východoslovenské nížiny poblíž trojmezí Slovenska, Ukrajiny a Maďarska. Samotné moderní město vzniklo roku 1946 jako železniční překladiště pro výměnu zboží mezi Československem a Sovětským svazem; městský status získalo v roce 1968. V roce 1947 sehrálo překladiště významnou roli při přepravě obilí během velkého sucha, později se zde překládala ropa, stroje a hnojiva. Ve dnech 29. července až 1. srpna 1968 se zde konala zásadní jednání československého a sovětského vedení, známá jako jednání v Čierné nad Tisou. V katastru města jsou doloženy archeologické nálezy ze starší doby bronzové, halštatské žárové hroby a pohřebiště s jezdeckými hroby z 9.–10. století. Reprezentativní souřadnice města 48.4187995,22.0866839 (OMA/OSM centroid). Mapový výřez 48.4194086,22.0878628, zoom 15, zaměřený na železniční stanici a historické jádro. Hlavní fotografie: staniční budova v Čiernej nad Tisou; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ciernanadtisou.sk/historia ; https://www.ciernanadtisou.sk/sucasnost ; https://www.ciernanadtisou.sk/dokumenty/phsr2021.pdf ; https://www.zsr.sk/sluzby-verejnosti/pre-cestujucich/zoznam-stanic?id=138602 ; https://hpb.univie.ac.at/themendossiers-zur-historisch-politischen-bildung/1968-prag/fachwissenschaftlicher-teil/die-politische-entwicklung/ ; https://commons.wikimedia.org/wiki/File:Čierna_nad_Tisou,Železniční_stanice.jpg"
+    },
+    {
+      "id": "sk-aggtelek-slovak-karst",
+      "name": "Jeskyně Aggteleckého krasu a Slovenského krasu",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/aggtelek-slovak-karst",
+      "source_file": "functions/[lang]/places/slovakia/aggtelek-slovak-karst.js",
+      "coordinates": {
+        "lat": 48.58,
+        "lon": 20.51
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeskyně Aggteleckého krasu a Slovenského krasu",
+        "de": "Höhlen des Aggtelek- und Slowakischen Karsts",
+        "en": "Caves of Aggtelek Karst and Slovak Karst",
+        "es": "Cuevas del karst de Aggtelek y del karst eslovaco",
+        "fr": "Grottes du karst d’Aggtelek et du karst de Slovaquie",
+        "it": "Grotte del Carso di Aggtelek e del Carso Slovacco",
+        "nl": "Grotten van het Aggtelek-karst en de Slowaakse Karst"
+      },
+      "aliases": [
+        "Caves of Aggtelek Karst and Slovak Karst",
+        "Caves of Aggtelek and Slovak Karst",
+        "Aggteleki-karszt és a Szlovák-karszt barlangjai",
+        "Jaskyne Aggteleckého krasu a Slovenského krasu",
+        "Aggtelek Karst",
+        "Slovak Karst caves",
+        "UNESCO World Heritage Site 725"
+      ],
+      "editorial_notes": "Samostatná přeshraniční přírodní destinace UNESCO na území Maďarska a Slovenska. Route je vedena pod Slovenskem podle produkční sekvence; stránka popisuje společný maďarsko-slovenský celek. Nejde o podstránku malého města ani lokální památku: parent_id null, discovery_scope global. Reprezentativní bod 48.58, 20.51 a mapový výřez zoom 9 zahrnují širší krasovou oblast včetně přeshraničního kontextu.",
+      "created_from": "SEO_SEQUENCE.md item 228"
     }
   ],
   "version": 555
