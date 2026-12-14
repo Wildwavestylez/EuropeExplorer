@@ -269,7 +269,7 @@ První společně potvrzené destinace v pořadí výroby:
 252. Dolní Rakousko – regionální rozcestník — HOTOVO
 253. Amstetten — HOTOVO
 254. Baden — HOTOVO
-255. Bruck an der Leitha
+255. Bruck an der Leitha — HOTOVO
 256. Gänserndorf
 257. Gmünd
 258. Hollabrunn

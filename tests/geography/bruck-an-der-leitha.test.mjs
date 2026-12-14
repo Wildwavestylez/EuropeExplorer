@@ -32,8 +32,8 @@ test("Bruck an der Leitha is registered as a global Lower Austrian city", () => 
   assert.equal(destination.type, "city");
   assert.equal(destination.discovery_scope, "global");
   assert.equal(destination.record_status, "active");
-  assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.publication_status, "published");
+  assert.equal(destination.deployment_verified, true);
   assert.equal(destination.route, "/places/austria/bruck-an-der-leitha");
   assert.equal(destination.source_file, "functions/[lang]/places/austria/bruck-an-der-leitha.js");
   assert.deepEqual(destination.coordinates, { lat: 48.02605, lon: 16.77935 });
