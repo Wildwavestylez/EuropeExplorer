@@ -1,5 +1,5 @@
 {
-  "registry_version": 645,
+  "registry_version": 646,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22027,7 +22027,55 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-kastiel-betliar",
+      "name": "Kaštieľ Betliar",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kastiel-betliar",
+      "source_file": "functions/[lang]/places/slovakia/kastiel-betliar.js",
+      "coordinates": {
+        "lat": 48.706278,
+        "lon": 20.510389
+      },
+      "parent_id": "sk-roznava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaštieľ Betliar",
+        "de": "Schloss Betliar",
+        "en": "Betliar Manor",
+        "es": "Palacio de Betliar",
+        "fr": "Manoir de Betliar",
+        "it": "Dimora di Betliar",
+        "nl": "Landhuis Betliar"
+      },
+      "aliases": [
+        "Kaštieľ v Betliari",
+        "Betliar Manor",
+        "Betliar Chateau",
+        "Betlér-kastély",
+        "Betliar Mansion"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Kaštieľ Betliar v obci Betliar, okres Rožňava; lokální památkový cluster městského hubu Rožňava (sk-roznava), nikoli samostatná mateřská stránka obce. Nejstarší jižní část sídla vznikla v letech 1441–1451 za Bebeků; počátky opevněné stavby sahají do středověku. Na počátku 18. století přešel areál k Andrássyům; velká přestavba 1880–1886 za Emanuela I. Andrássyho dala sídlu dnešní podobu lovecké rezidence a muzea. Knihovna založená Leopoldem Andrássym roku 1790 uchovává více než 14 000 svazků. Kaštieľ se po roce 1945 zachoval s původním mobiliářem a významnou částí sbírek. Areál obklopuje historický anglický park s romantickými stavbami a vodními prvky. Reprezentativní souřadnice: 48.706278,20.510389 (SNM / Slovakia.travel GPS N48°42'23'' E20°30'37''). Hero fotografie: Betliar, kaštieľ (1).jpg, Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://muzeumbetliar.sk/kastiel/o-kastieli/ ; https://muzeumbetliar.sk/kastiel/informacie/ ; https://www.snm.sk/muzea-snm/muzeum-betliar/muzeum-betliar/navstivte/expozicie?clanok=kastiel-betliar-2 ; https://www.obecbetliar.sk/obec/informacie-o-obci/kastiel/ ; https://slovakia.travel/kastiel-betliar ; https://commons.wikimedia.org/wiki/File:Betliar,_kaštieľ_(1).jpg",
+      "created_from": "SEO_SEQUENCE.md item 232",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 555
+  "version": 556
 }
