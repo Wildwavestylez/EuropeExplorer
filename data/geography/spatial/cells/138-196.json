@@ -70,6 +70,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-fischamend",
+      "name": "Fischamend",
+      "route": "/places/austria/fischamend",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.11891,
+        "lon": 16.61117
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fischamend",
+        "de": "Fischamend",
+        "en": "Fischamend",
+        "es": "Fischamend",
+        "fr": "Fischamend",
+        "it": "Fischamend",
+        "nl": "Fischamend"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-ganserndorf",
       "name": "Gänserndorf",
       "route": "/places/austria/gaenserndorf",
