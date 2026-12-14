@@ -1,5 +1,5 @@
 {
-  "registry_version": 627,
+  "registry_version": 628,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21551,6 +21551,53 @@
       "editorial_notes": "Samostatná městská destinace v Dolním Zemplíně, na rozhraní Východoslovenské nížiny a Podvihorlatské pahorkatiny, nedaleko ukrajinské hranice. Reprezentativní bod města: 48.7447, 22.1807 (OSM place=town). Mapový výřez centra: Námestie slobody, 48.7463006, 22.1789641, zoom 17. Oficiální historie města (aktualizována 2. 12. 2025) označuje tradiční rok 1344 za nepodložený a uvádí první přímou písemnou zprávu z roku 1409; zpráva o konání trhů v Sobrancích pochází z roku 1411. Město vzniklo jako tržní osada na cestě mezi Michalovci a Užhorodem a patřilo k tibavskému panství. Výraznou současnou kulturní zajímavostí je Gitarové múzeum na Gorkého ulici; Janči Ferko otevřel první expozici roku 1996. Sobrance jsou správním centrem okresu a součástí Dolního Zemplína; krajina leží při přechodu nížiny k Vihorlatu a má vinařskou tradici. Hlavní fotografie: Námestie slobody; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.sobrance.sk/historia.html ; https://www.sobrance.sk/kontakty.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_bdf91905-1b7c-4eff-8ad3-e7b125b7771c ; https://gitarovemuzeum.wixsite.com/gitarovemuzeum/historia ; https://commons.wikimedia.org/wiki/File:Sobrance,_N%C3%A1mestie_slobody.jpg",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-spisska-nova-ves",
+      "name": "Spišská Nová Ves",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/spisska-nova-ves",
+      "source_file": "functions/[lang]/places/slovakia/spisska-nova-ves.js",
+      "coordinates": {
+        "lat": 48.94425,
+        "lon": 20.56772
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spišská Nová Ves",
+        "de": "Spišská Nová Ves",
+        "en": "Spišská Nová Ves",
+        "es": "Spišská Nová Ves",
+        "fr": "Spišská Nová Ves",
+        "it": "Spišská Nová Ves",
+        "nl": "Spišská Nová Ves"
+      },
+      "aliases": [
+        "Spišská Nová Ves",
+        "Spisska Nova Ves",
+        "Igló",
+        "Iglov",
+        "Villa Nova",
+        "Spišská Nová Ves, Slovakia"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace na Spiši v Košickém kraji. První písemná zmínka z roku 1268 pod jménem Villa Nova; město vzniklo spojením starší slovanské osady Iglov a novější vsi německých kolonistů. Od konce 14. století mělo právo týdenních trhů a později výročních jarmarků; v letech 1413–1772 patřilo mezi spišská města zastavená polskému panovníkovi. Charakteristické Radničné námestie je protáhlé čočkovité náměstí s radnicí, měšťanskými domy a kostelem Nanebovzatia Panny Márie. Neogotická kostelní věž byla postavena v letech 1892–1894 podle návrhu Imricha Steindla a měří 87 metrů, což z ní činí nejvyšší kostelní věž na Slovensku. Město je také východiskem do Slovenského ráje. Reprezentativní souřadnice: 48.94425,20.56772 (GPS turistického informačního centra města); mapový výřez Radničného námestia: 48.943743,20.567243, zoom 16. Hlavní fotografie: radnice a kostel Nanebovzatia Panny Márie; Pudelek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://visit.spisskanovaves.eu/en/about-town/brief-history/ ; https://visit.spisskanovaves.eu/en/what-to-see/monuments/the-longest-lens-shaped-square/ ; https://visit.spisskanovaves.eu/en/about-town/virtual-tours/the-highest-church-tower-87m/ ; https://slovakia.travel/en/spisska-nova-ves ; https://commons.wikimedia.org/wiki/File:Spišská_Nová_Ves_-_centrum.jpg"
     }
   ],
   "version": 552

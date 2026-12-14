@@ -381,6 +381,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/michalovce.js', slug: '/places/slovakia/michalovce', name: 'Michalovce', lat: '48.755833', lon: '21.918333', mapLat: '48.757222', mapLon: '21.925278', entityType: 'City' },
   { file: 'slovakia/roznava.js', slug: '/places/slovakia/roznava', name: 'Rožňava', lat: '48.657222', lon: '20.531944', mapLat: '48.662196', mapLon: '20.532624', entityType: 'City' },
   { file: 'slovakia/sobrance.js', slug: '/places/slovakia/sobrance', name: 'Sobrance', lat: '48.7447', lon: '22.1807', mapLat: '48.7463006', mapLon: '22.1789641', entityType: 'City' },
+  { file: 'slovakia/spisska-nova-ves.js', slug: '/places/slovakia/spisska-nova-ves', name: 'Spišská Nová Ves', lat: '48.94425', lon: '20.56772', mapLat: '48.943743', mapLon: '20.567243', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
