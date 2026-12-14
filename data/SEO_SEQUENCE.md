@@ -1132,4 +1132,13 @@ První společně potvrzené destinace v pořadí výroby:
 1115. UNESCO-Welterbe Prähistorische Pfahlbauten in Pestenacker und Unfriedshausen – dvě archeologické lokality v okrese, součást světového dědictví pravěkých kůlových staveb kolem Alp
 1116. Erzabtei Sankt Ottilien – významný benediktinský misijní klášter u Eresingu s rozsáhlým areálem a bazilikou
 1117. Wallfahrtskirche Vilgertshofen – významné barokní poutní místo s mimořádnou architekturou a uměleckou výzdobou
+1118. Miesbach – okresní město s historickým náměstím, tradiční bavorskou architekturou a kulturní tradicí regionu
+1119. Tegernsee – historické město na břehu stejnojmenného jezera s bývalým benediktinským klášterem a významným kulturním dědictvím
+1120. Holzkirchen – významné tržní město a regionální centrum severní části okresu Miesbach
+1121. Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí
+1122. Rottach-Egern – známé rekreační sídlo na jižním břehu Tegernsee s historickými částmi a horskou kulisou Wallbergu
+1123. Bad Wiessee – lázeňské městečko na západním břehu Tegernsee proslulé jodovo-sirnými prameny
+1124. Bayrischzell – výrazná alpská obec pod Wendelsteinem s tradičním centrem a celoroční turistickou nabídkou
+1125. Tegernsee – alpské jezero – významná jezerní krajina obklopená historickými obcemi, promenádami a horskými vyhlídkami
+1126. Schloss Ringberg – architektonicky pozoruhodný zámek nad Tegernsee s výhledy na jezero a okolní Alpy
 <!-- SEQUENCE_END -->
