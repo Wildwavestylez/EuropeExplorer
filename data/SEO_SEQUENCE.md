@@ -275,7 +275,7 @@ První společně potvrzené destinace v pořadí výroby:
 258. Hollabrunn — HOTOVO
 259. Horn — HOTOVO
 260. Korneuburg — HOTOVO
-261. Krems an der Donau
+261. Krems an der Donau — HOTOVO
 262. Lilienfeld
 263. Melk
 264. Mistelbach
