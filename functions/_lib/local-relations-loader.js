@@ -7,6 +7,7 @@ const loaders = {
   "at-kunsthistorisches-museum": () => import("../../data/geography/local-relations/at-kunsthistorisches-museum.json", { assert: { type: "json" } }),
   "at-prater": () => import("../../data/geography/local-relations/at-prater.json", { assert: { type: "json" } }),
   "at-schoenbrunn": () => import("../../data/geography/local-relations/at-schoenbrunn.json", { assert: { type: "json" } }),
+  "at-spanish-riding-school": () => import("../../data/geography/local-relations/at-spanish-riding-school.json", { assert: { type: "json" } }),
   "at-stephansdom": () => import("../../data/geography/local-relations/at-stephansdom.json", { assert: { type: "json" } }),
   "at-vienna-state-opera": () => import("../../data/geography/local-relations/at-vienna-state-opera.json", { assert: { type: "json" } }),
   "cz-jaromerice-zamek": () => import("../../data/geography/local-relations/cz-jaromerice-zamek.json", { assert: { type: "json" } }),
