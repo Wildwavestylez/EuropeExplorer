@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-falkenschlucht",
+      "name": "Falkenschlucht",
+      "route": "/places/austria/falkenschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.86336,
+        "lon": 15.443998
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Falkenschlucht",
+        "de": "Falkenschlucht",
+        "en": "Falkenschlucht Gorge",
+        "es": "Garganta Falkenschlucht",
+        "fr": "Gorges de Falkenschlucht",
+        "it": "Gola della Falkenschlucht",
+        "nl": "Falkenschluchtkloof"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-graz",
       "name": "Graz",
       "route": "/places/austria/graz",
