@@ -1,5 +1,5 @@
 {
-  "registry_version": 776,
+  "registry_version": 777,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -527,6 +527,104 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-drosendorf-zissersdorf",
+      "name": "Drosendorf-Zissersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/drosendorf-zissersdorf",
+      "source_file": "functions/[lang]/places/austria/drosendorf-zissersdorf.js",
+      "coordinates": {
+        "lat": 48.868,
+        "lon": 15.6213
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Drosendorf-Zissersdorf",
+        "de": "Drosendorf-Zissersdorf",
+        "en": "Drosendorf-Zissersdorf",
+        "es": "Drosendorf-Zissersdorf",
+        "fr": "Drosendorf-Zissersdorf",
+        "it": "Drosendorf-Zissersdorf",
+        "nl": "Drosendorf-Zissersdorf"
+      },
+      "aliases": [
+        "Drosendorf-Zissersdorf",
+        "Drosendorf",
+        "Drosendorf Stadt",
+        "Drosendorf an der Thaya",
+        "Stadtgemeinde Drosendorf-Zissersdorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku. Historické Drosendorf leží na skalním ostrohu nad meandrem Dyje (Thaya). Opevněné tržní sídlo zde podle města vzniklo mezi lety 1170 a 1200 z podnětu hrabat z Pernegg; kamenný městský okruh byl vybudován ve 13. století a dodnes uzavírá staré město v délce přibližně 1 750 m. Oficiální městský web jej označuje za jediné plně uzavřené městské opevnění v Rakousku. Roku 1278 město šestnáct dní odolávalo vojsku Přemysla Otakara II. v konfliktu s Rudolfem Habsburským. Promenády Sommerpromenade a Winterpromenade vedou podél hradeb a nabízejí výhledy do údolí Dyje. Reprezentativní bod historického centra: 48.868000, 15.621300; mapový výřez zoom 16. Hero fotografie: Duke of W4, Stadtmauer Drosendorf Südseite 2013 II.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.drosendorf.gv.at/Leben_in_Drosendorf-Zissersdorf/Stadtmauer ; https://www.drosendorf.at/Stadtmauer ; https://www.drosendorf.at/Tourismus_Freizeit/Drosendorf/Stadtmauerstadt_Drosendorf ; https://www.drosendorf.at/Rathaus_1 ; https://commons.wikimedia.org/wiki/File:Stadtmauer_Drosendorf_S%C3%BCdseite_2013_II.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 302",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-durnstein",
+      "name": "Dürnstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/durnstein",
+      "source_file": "functions/[lang]/places/austria/durnstein.js",
+      "coordinates": {
+        "lat": 48.39532,
+        "lon": 15.51923
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dürnstein",
+        "de": "Dürnstein",
+        "en": "Dürnstein",
+        "es": "Dürnstein",
+        "fr": "Dürnstein",
+        "it": "Dürnstein",
+        "nl": "Dürnstein"
+      },
+      "aliases": [
+        "Dürnstein",
+        "Duernstein",
+        "Dürnstein, Wachau",
+        "Dürnstein, Lower Austria",
+        "Dürnstein, Niederösterreich",
+        "Stift Dürnstein",
+        "Dürnstein Abbey",
+        "Burgruine Dürnstein",
+        "Dürnstein Castle",
+        "Stiftskirche Dürnstein",
+        "Dürnstein Blue Tower"
+      ],
+      "editorial_notes": "Samostatná městská destinace na Dunaji v okrese Krems-Land v Dolním Rakousku, v srdci Wachau. Kuenringové zde ve 12. století vybudovali hrad; anglický král Richard I. Lví srdce zde byl vězněn v letech 1192–1193 na příkaz Leopolda V. Městská práva jsou doložena roku 1347, znak získal Dürnstein roku 1476. Hrad byl zničen švédskými vojsky roku 1645. Augustiniánský klášter vznikl roku 1410 u mariánské kaple založené roku 1372; barokní přestavba 1715–1733 vytvořila ikonickou modrobílou věž. Obec zahrnuje Dürnstein, Oberloiben a Unterloiben. Kulturní krajina Wachau je součástí UNESCO od roku 2000. Reprezentativní bod: 48.395320,15.519230, poloha klášterní věže; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Dürnstein - ehem. Augustinerchorherren-Stift, Turm.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.duernstein.at/en/about-duernstein/history ; https://www.duernstein.at/en/about-duernstein/the-ruin-of-duernstein ; https://www.stift-duernstein.at/en/ ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein_-_ehem._Augustinerchorherren-Stift%2C_Turm.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 308"
+    },
+    {
       "id": "at-ebreichsdorf",
       "name": "Ebreichsdorf",
       "country_code": "AT",
@@ -624,6 +722,54 @@
       "editorial_notes": "Samostatná památková landing page pro Schloss Eckartsau v obci Eckartsau, okres Gänserndorf, Dolní Rakousko. Lokální navigační uzel je Hainburg an der Donau jako nejbližší existující městská stránka; nejde o administrativní příslušnost zámku k Hainburgu. Reprezentativní bod 48.14050,16.79391, mapa zoom 16. Středověká vodní tvrz je doložena od 12. století. Roku 1720 panství koupil hrabě Franz Ferdinand Kinsky; v letech 1722–1732 proběhla barokní přestavba pod vedením Christiana Alexandera Oedtla podle plánů Josepha Emanuela Fischera von Erlach mladšího. Roku 1760 zámek získal císař František I. Štěpán. Kolem roku 1900 jej obnovil následník trůnu František Ferdinand. V listopadu 1918 zde pobýval císař Karel I. s rodinou až do odjezdu do švýcarského exilu v březnu 1919. Dnes je zámek součástí Národního parku Donau-Auen; 27hektarový park je celoročně zdarma přístupný, interiéry pouze s průvodcem. Hero fotografie: C.Stadler/Bwag, Eckartsau - Schloss (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schlosseckartsau.at/ueber-schloss-eckartsau/geschichte ; https://www.schlosseckartsau.at/besucherinfos ; https://www.donauauen.at/besuchen/regional/nationalparkstandort-eckartsau ; https://commons.wikimedia.org/wiki/File:Eckartsau_-_Schloss_(1).JPG"
     },
     {
+      "id": "at-eggenburg",
+      "name": "Eggenburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eggenburg",
+      "source_file": "functions/[lang]/places/austria/eggenburg.js",
+      "coordinates": {
+        "lat": 48.64313,
+        "lon": 15.81631
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eggenburg",
+        "de": "Eggenburg",
+        "en": "Eggenburg",
+        "es": "Eggenburg",
+        "fr": "Eggenburg",
+        "it": "Eggenburg",
+        "nl": "Eggenburg"
+      },
+      "aliases": [
+        "Eggenburg",
+        "Eggenburg, Niederösterreich",
+        "Eggenburg, Lower Austria",
+        "Eggenburg, Austria",
+        "Eggenburg, Waldviertel",
+        "Stadtgemeinde Eggenburg",
+        "Eggenburg Stadtmauerstadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v severozápadním Dolním Rakousku, na historické obchodní cestě. Písemné zmínky o sídle pocházejí přibližně z roku 1140; Rudolf Habsburský 13. srpna 1277 potvrdil městská práva, která podle města existovala již dříve. Téměř dva kilometry dlouhé městské opevnění bylo dokončeno kolem roku 1400; dochovaný systém zahrnuje hradby, parkány, bašty a brány. Hlavní náměstí Hauptplatz je charakteristické svou rozlohou, měšťanskými domy, pranýřem, kašnami a komplexem Grätzl z 15. století. Farní kostel sv. Štěpána má románské východní věže z 12. století, raně gotický chór ze 14. století a pozdně gotickou loď z let 1491–1515; vedle kostela stojí karner ze 13. století. Krahuletzovo muzeum uchovává sbírky geologie, paleontologie a archeologie; před přibližně 22 miliony let zdejší oblast pokrývalo moře. Reprezentativní mapový bod Hauptplatz 48.64313,15.81631; mapový výřez zoom 16. Hero fotografie: Haeferl, Eggenburg - Pfarrkirche hl Stephanus und Stadtmauer.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.eggenburg.gv.at/Geschichte ; https://www.eggenburg.gv.at/Stadtmauer ; https://www.eggenburg.gv.at/Hauptplatz ; https://www.eggenburg.gv.at/Pfarrkirche_St_Stephan ; https://www.krahuletzmuseum.at/ausstellungen/ ; https://www.krahuletzmuseum.at/en/2018/11/26/fossils-witnesses-of-life/ ; https://commons.wikimedia.org/wiki/File:Eggenburg_-_Pfarrkirche_hl_Stephanus_und_Stadtmauer.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 301",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-fischamend",
       "name": "Fischamend",
       "country_code": "AT",
@@ -718,6 +864,146 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní město v Dolním Rakousku, v krajině Marchfeld. Obec je poprvé doložena 10. února 1115 jako Genstribindorf; Husa je heraldickým zvířetem a symbolem města; její živé i umělecké podoby se objevují ve veřejném prostoru i v krajinném parku. Železniční stanice na Kaiser-Ferdinand-Nordbahn byla otevřena roku 1838, týdenní trh získal tržní právo roku 1853 a městská práva byla udělena roku 1958. Dnešní radnice sídlí v někdejším Edelhofu s jádrem přibližně z roku 1650; obec budovu získala roku 1924 a přestavěla ji v roce 1925. K místní identitě patří umělecké sloupy (Stadt der Säulen) a Landschaftspark, renaturalizované území o rozloze 83 000 m² založené roku 2006 s husím rybníkem a pěšími cestami. Reprezentativní mapový bod: Rathaus Gänserndorf 48.34009,16.71695, zoom 16. Hero fotografie: © Manuela Gößnitzer, Wikimedia Commons, Gänserndorf,Rathaus.JPG, CC BY-SA 4.0. Zdroje: https://www.gaenserndorf.at/historisches/ ; https://www.gaenserndorf.at/chronik/ ; https://www.gaenserndorf.at/landschaftspark/ ; https://www.gaenserndorf.at/ ; https://www.gaenserndorf.at/wp-content/uploads/2025/09/20220615_EAW_Bestand_Rathaus_Gsdf_GESAMT_unterzeichnet_komprimiert.pdf ; https://commons.wikimedia.org/wiki/File:G%C3%A4nserndorf%2CRathaus.JPG .",
       "created_from": "SEO_SEQUENCE.md item 256",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gars-am-kamp",
+      "name": "Gars am Kamp",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gars-am-kamp",
+      "source_file": "functions/[lang]/places/austria/gars-am-kamp.js",
+      "coordinates": {
+        "lat": 48.59462,
+        "lon": 15.65692
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gars am Kamp",
+        "de": "Gars am Kamp",
+        "en": "Gars am Kamp",
+        "es": "Gars am Kamp",
+        "fr": "Gars am Kamp",
+        "it": "Gars am Kamp",
+        "nl": "Gars am Kamp"
+      },
+      "aliases": [
+        "Gars am Kamp",
+        "Gars",
+        "Marktgemeinde Gars am Kamp",
+        "Gars am Kamp, Niederösterreich",
+        "Gars am Kamp, Lower Austria",
+        "Gars am Kamp, Waldviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v údolí řeky Kamp. Dominantou je hrad Gars v Thunau am Kamp, jedna z nejstarších hradních lokalit Rakouska, založená v 11. století. Babenberkové zde měli jedno ze svých sídel; obec uvádí pobyt Leopolda II. v letech 1075–1095. Hrad byl později přestavěn, po staletích chátrání se stal kulturním areálem a obnovená severní věž byla znovu zpřístupněna v roce 2017. Městečko je známé také jako historické letovisko: otevření Kamptalské dráhy roku 1889 usnadnilo příjezd hostů z Vídně, kolem roku 1900 patřil Gars k nejznámějším letním destinacím Dolního Rakouska a Kurpark byl otevřen roku 1908. S místem je spojen skladatel Franz von Suppè, který zde pracoval na operetě Boccaccio. Reprezentativní mapový bod centra: 48.59462,15.65692; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Gars am Kamp - Panorama.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gars.gv.at/GemeindeLeben/Gemeinde/Geschichte ; https://gars.gv.at/Burg_Gars ; https://www.gars.at/Service/Tourismus ; https://www.gars.at/GemeindeLeben/Freizeit/Kunst/Kultur/Museum ; https://commons.wikimedia.org/wiki/File:Gars_am_Kamp_-_Panorama.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 304",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-geras",
+      "name": "Geras",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/geras",
+      "source_file": "functions/[lang]/places/austria/geras.js",
+      "coordinates": {
+        "lat": 48.798194,
+        "lon": 15.673869
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geras",
+        "de": "Geras",
+        "en": "Geras",
+        "es": "Geras",
+        "fr": "Geras",
+        "it": "Geras",
+        "nl": "Geras"
+      },
+      "aliases": [
+        "Geras",
+        "Stadtgemeinde Geras",
+        "Geras, Niederösterreich",
+        "Geras, Lower Austria",
+        "Geras, Waldviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v severní části Waldviertelu. Místní dějiny jsou úzce spojeny s premonstrátským klášterem, který roku 1153 založil Ulrich z Perneggu. Klášter se stal duchovním a hospodářským centrem okolí; starší části areálu mají románské kořeny a barokní Nová budova z 18. století je spojena s architektem Josefem Munggenastem a freskami Paula Trogra. Klášterní bylinková zahrada je spojena s působením bylinkáře Hermanna Weidingera. Přírodní park Geras byl založen rozhodnutím z roku 1967 a otevřen roku 1968; turistický portál Dolního Rakouska uvádí rozlohu 132 ha. Reprezentativní mapový bod Stift Geras: 48.798194, 15.673869; zoom 16. Hero fotografie: Karl Gruber, Geras 0953.jpg, Wikimedia Commons, CC BY 3.0 AT. Zdroje: https://www.geras.gv.at/system/web/zusatzseite.aspx?design=cssgraphicmode&detailonr=191421379&menuonr=225076336 ; https://www.lower-austria.info/municipality/geras ; https://www.naturpark-geras.at/en/history-npg ; https://erdteilallegorien.univie.ac.at/orte/geras-pb-horn?language=de ; https://commons.wikimedia.org/wiki/File:Geras_0953.jpg. Geras získal městský status 26. září 1928.",
+      "created_from": "SEO_SEQUENCE.md item 303",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gerasdorf-bei-wien",
+      "name": "Gerasdorf bei Wien",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gerasdorf-bei-wien",
+      "source_file": "functions/[lang]/places/austria/gerasdorf-bei-wien.js",
+      "coordinates": {
+        "lat": 48.29484,
+        "lon": 16.47138
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gerasdorf bei Wien",
+        "de": "Gerasdorf bei Wien",
+        "en": "Gerasdorf bei Wien",
+        "es": "Gerasdorf bei Wien",
+        "fr": "Gerasdorf bei Wien",
+        "it": "Gerasdorf bei Wien",
+        "nl": "Gerasdorf bei Wien"
+      },
+      "aliases": [
+        "Gerasdorf bei Wien",
+        "Gerasdorf",
+        "Stadtgemeinde Gerasdorf bei Wien",
+        "Gerasdorf bei Wien, Niederösterreich",
+        "Gerasdorf bei Wien, Lower Austria",
+        "Gerasdorf, Marchfeld"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Korneuburg na severním okraji Vídně. Městská obec má pět částí: Gerasdorf, Seyring, Kapellerfeld, Oberlisse a Föhrenhain. Gerasdorf je písemně doložen kolem roku 1200 jako Gerhartesdorf, Seyring roku 1240. Zámek Seyring získal dnešní klasicistní podobu koncem 18. století. Gerasdorf bylo roku 1938 připojeno k Vídni, roku 1954 se vrátilo do Dolního Rakouska a 1. ledna 1972 se spojilo se Seyringem. Tržní obec od roku 1992, město od roku 1999. Marchfeldkanal protéká městským územím v délce přibližně 5 km a podél něj vedou pěší a cyklistické trasy. Reprezentativní mapový bod: farní kostel sv. Petra a Pavla, 48.294840, 16.471380; zoom 17. Hero fotografie: C.Stadler/Bwag, Gerasdorf bei Wien - Kirche hll. Petrus und Paulus (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Geschichte/Chronik ; https://www.gerasdorf-wien.gv.at/Chronik ; https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Statistik_Zahlen_Fakten ; https://www.erzdioezese-wien.at/Gerasdorf-Wien ; https://commons.wikimedia.org/wiki/File:Gerasdorf_bei_Wien_-_Kirche_hll._Petrus_und_Paulus_%282%29.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 306",
       "discovery_scope": "global"
     },
     {
@@ -1437,6 +1723,55 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-leobendorf",
+      "name": "Leobendorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/leobendorf",
+      "source_file": "functions/[lang]/places/austria/leobendorf.js",
+      "coordinates": {
+        "lat": 48.37742,
+        "lon": 16.31984
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leobendorf",
+        "de": "Leobendorf",
+        "en": "Leobendorf",
+        "es": "Leobendorf",
+        "fr": "Leobendorf",
+        "it": "Leobendorf",
+        "nl": "Leobendorf"
+      },
+      "aliases": [
+        "Leobendorf",
+        "Marktgemeinde Leobendorf",
+        "Leobendorf, Niederösterreich",
+        "Leobendorf, Lower Austria",
+        "Leobendorf, Weinviertel",
+        "Burg Kreuzenstein",
+        "Kreuzenstein Castle",
+        "Leobendorf-Burg Kreuzenstein"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Korneuburg v Dolním Rakousku, severně od Vídně. Historie sídla sahá do 12. století; škola je doložena roku 1544. Středověký hrad Kreuzenstein byl roku 1645 zničen švédskými vojsky. Panství přešlo roku 1702 na rod Wilczek; hrabě Johann Nepomuk Wilczek nechal v letech 1874–1906 vybudovat dnešní romantický hrad a muzeum s historickými stavebními prvky z různých evropských sídel. Obec tvoří Leobendorf, Tresdorf, Oberrohrbach a Unterrohrbach; spojení proběhlo roku 1981 a tržní status byl udělen roku 1983. Farní kostel sv. Marka uchovává gotické fresky ze 14. století a pozdně gotickou madonu. Reprezentativní bod historického centra: 48.377420,16.319840; mapový výřez se zaměřuje na hrad Kreuzenstein: 48.379165,16.309054, zoom 15. Hero fotografie: C.Stadler/Bwag, Leobendorf - Burg Kreuzenstein (4).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.leobendorf.gv.at/Geschichte_der_Marktgemeinde_Leobendorf_1 ; https://www.leobendorf.gv.at/Unsere_Gemeinde/Tourismus/Sehenswuerdigkeiten ; https://burgkreuzenstein.com/ ; https://www.niederoesterreich.at/gemeinde/leobendorf ; https://mapcarta.com/17890970 ; https://commons.wikimedia.org/wiki/File:Leobendorf_-_Burg_Kreuzenstein_%284%29.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 307",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-lilienfeld",
       "name": "Lilienfeld",
       "country_code": "AT",
@@ -1618,6 +1953,53 @@
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu; globální discovery scope. Město vznikalo kolem roku 1260 jako královská fundace Přemysla Otakara II. a mělo strategickou pohraniční funkci. Středověké opevnění měřilo přibližně 3 km a mělo tři brány; části hradeb a věží se dochovaly. Zámek vznikl kolem roku 1268 jako vodní hrad a později se proměnil v barokní sídlo uherské rodiny Pálffyů; obnoven byl pro Dolnorakouskou zemskou výstavu 2022. V sousedství leží rezervace Untere Marchauen, přibližně 1 200 ha lužní krajiny, domov největší středoevropské kolonie čápů bílých hnízdících na stromech. Reprezentativní bod 48.281730,16.906690 u zámku Marchegg, mapa zoom 15. Hero fotografie: Clemens Mosch, Marchegg_Schloss.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.marchegg.at/de/Ortsspaziergang_Marchegg_1 ; https://www.schlossmarchegg.at/stadt-marchegg/ ; https://www.schlossmarchegg.at/natur/das-reservat/ ; https://www.euronatur.org/en/what-we-do/bird-conservation-in-europe/stork-villages/marchegg-austria ; https://commons.wikimedia.org/wiki/File:Marchegg_Schloss.jpg",
       "created_from": "SEO_SEQUENCE.md item 289",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-mautern-an-der-donau",
+      "name": "Mautern an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mautern-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/mautern-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.394356,
+        "lon": 15.574785
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mautern an der Donau",
+        "de": "Mautern an der Donau",
+        "en": "Mautern an der Donau",
+        "es": "Mautern an der Donau",
+        "fr": "Mautern an der Donau",
+        "it": "Mautern an der Donau",
+        "nl": "Mautern an der Donau"
+      },
+      "aliases": [
+        "Mautern an der Donau",
+        "Mautern",
+        "Favianis",
+        "Mautern, Wachau",
+        "Mautern, Lower Austria",
+        "Mautern, Niederösterreich"
+      ],
+      "editorial_notes": "Město na pravém břehu Dunaje naproti Steinu a Kremži. V 1. století n. l. zde vznikl římský vojenský tábor Favianis; v pozdní antice byly jeho obranné zdi doplněny podkovovitou a vějířovou věží, části západního opevnění se dochovaly v dnešní městské zástavbě. Favianis je od roku 2021 součástí UNESCO světového dědictví Dunajský limes. Město je spojeno se sv. Severinem z Norika, který zde založil klášter a zemřel roku 482. Farní kostel sv. Štěpána má gotický původ, barokně upraven byl Carlem Antoniem Carlone v letech 1695–1696; čtrnáct obrazů křížové cesty vytvořil Martin Johann Schmidt (Kremser Schmidt). Most Stein–Mautern je ocelová příhradová konstrukce dokončená roku 1895. Reprezentativní bod: západní zeď římského kastela / Hufeisenturm, 48.394356,15.574785; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Mautern an der Donau - Kastell Favianis, Westmauer.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://mautern-donau.gv.at/Kultur/Geschichtlicher_Ueberblick ; https://mautern-donau.gv.at/Roemische_Befestigungsanlagen_des_Kastells_Favianis_Mautern ; https://www.mautern-donau.gv.at/Pfarrkirche_St_Stephan ; https://mautern-donau.gv.at/Tourismus/Weltkulturerbe ; https://commons.wikimedia.org/wiki/File:Mautern_an_der_Donau_-_Kastell_Favianis,_Westmauer.JPG",
+      "created_from": "SEO_SEQUENCE.md item 310"
     },
     {
       "id": "at-melk",
@@ -2396,6 +2778,54 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-spitz-an-der-donau",
+      "name": "Spitz an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/spitz-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/spitz-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.36591,
+        "lon": 15.41444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spitz an der Donau",
+        "de": "Spitz an der Donau",
+        "en": "Spitz an der Donau",
+        "es": "Spitz an der Donau",
+        "fr": "Spitz an der Donau",
+        "it": "Spitz an der Donau",
+        "nl": "Spitz an der Donau"
+      },
+      "aliases": [
+        "Spitz an der Donau",
+        "Spitz",
+        "Spitz, Wachau",
+        "Spitz an der Donau, Wachau",
+        "Spitz, Lower Austria",
+        "Spitz, Niederösterreich",
+        "Spitz an der Donau Austria"
+      ],
+      "editorial_notes": "Historická vinařská obec na levém břehu Dunaje v srdci Wachau. Území je doloženo roku 830, název „ad Spizzun“ roku 865 a tržní právo roku 1347. Dominantou je 314 m vysoký Tausendeimerberg s terasovými vinicemi. Pozdně gotický farní kostel sv. Mořice stojí v historickém centru. Zřícenina Hinterhaus na skalním hřebeni je poprvé zmiňována roku 1243. Spitz je součástí kulturní krajiny Wachau zapsané na seznamu UNESCO roku 2000. Reprezentativní bod: farní kostel sv. Mořice, 48.365910, 15.414440; mapový výřez zoom 16. Hero fotografie: Spitz an der Donau - Ortszentrum.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.spitz-wachau.com/sehenswertes ; https://www.spitz-wachau.com/Geschichte_der_Marktgemeinde_Spitz_2 ; https://www.spitz-wachau.com/sehenswertes/ruine-hinterhaus ; https://www.spitz-wachau.com/sehenswertes/1000-eimerberg ; https://www.donau.com/en/infrastructure/spitz-an-der-donau ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:Spitz_an_der_Donau_-_Ortszentrum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 311",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-st-poelten",
       "name": "St. Pölten",
       "country_code": "AT",
@@ -2543,6 +2973,54 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-stift-goettweig",
+      "name": "Stift Göttweig",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-goettweig",
+      "source_file": "functions/[lang]/places/austria/stift-goettweig.js",
+      "coordinates": {
+        "lat": 48.366589,
+        "lon": 15.612331
+      },
+      "parent_id": "at-krems-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter Göttweig",
+        "de": "Stift Göttweig",
+        "en": "Göttweig Abbey",
+        "es": "Abadía de Göttweig",
+        "fr": "Abbaye de Göttweig",
+        "it": "Abbazia di Göttweig",
+        "nl": "Abdij Göttweig"
+      },
+      "aliases": [
+        "Stift Göttweig",
+        "Göttweig Abbey",
+        "Benediktinerstift Göttweig",
+        "Göttweig Monastery",
+        "Abbazia di Göttweig"
+      ],
+      "editorial_notes": "Samostatná památková destinace – benediktinské opatství ve Furth bei Göttweig, nikoli městská stránka. Pro navigační návrat a lokální skupinu používá nejbližší existující městskou landing page Krems an der Donau; parent_id je navigační uzel, nikoli tvrzení o administrativní příslušnosti. Založeno pasovským biskupem Altmannem roku 1083, benediktini od 1094. Po požáru 1718 následovala barokní přestavba podle Johanna Lucase von Hildebrandta od roku 1720; dokončeny byly přibližně dvě třetiny projektu. Reprezentativní bod 48.366589,15.612331 odpovídá areálu Stift Göttweig 1; mapový zoom 16. Hero fotografie: Carsten Steger, Aerial image of the Göttweig Abbey (view from the southwest).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stiftgoettweig.at/portal/en/ ; https://www.stiftgoettweig.at/portal/en/praywork/history ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_G%C3%B6ttweig_Abbey_(view_from_the_southwest).jpg",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "SEO_SEQUENCE.md item 313"
+    },
+    {
       "id": "at-stift-heiligenkreuz",
       "name": "Klášter Heiligenkreuz",
       "country_code": "AT",
@@ -2589,6 +3067,52 @@
       ],
       "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce Heiligenkreuz a bez přiřazení k jinému městu; globální discovery. Cisterciácký klášter založil roku 1133 babenberský markrabě Leopold III. na přání syna Oty; relikvii svatého Kříže daroval Leopold V. roku 1188. Románský kostel byl vysvěcen 1187, raně gotický ambit vznikal ve 13. století, halový chór a studniční dům byly dokončeny 1295. Kapitulní síň je pohřebištěm posledního babenberského vévody Fridricha II. Bojovného (†1246). Areál získal barokní podobu v 17.–18. století, klášter zůstává živou cisterciáckou komunitou. Reprezentativní bod 48.055100,16.131220 podle objektových souřadnic fotografie C.Stadler/Bwag; mapový zoom 17. Hero fotografie: C.Stadler/Bwag, Heiligenkreuz - Stift, Luftaufnahme.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-heiligenkreuz.org/geschichte-und-spiritualitaet/geschichte-von-heiligenkreuz/ ; https://www.stift-heiligenkreuz.org/sehenswuerdigkeiten/rundgang-durchs-kloster/ ; https://www.stift-heiligenkreuz.org/besichtigung-fuehrungen/english/ ; https://www.bda.gv.at/dam/jcr:2e5d669a-09a6-4675-bc1d-c0a6922c4a49/Heiligenkreuz_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Heiligenkreuz_-_Stift,_Luftaufnahme.JPG",
       "created_from": "SEO_SEQUENCE.md item 281",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-stockerau",
+      "name": "Stockerau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stockerau",
+      "source_file": "functions/[lang]/places/austria/stockerau.js",
+      "coordinates": {
+        "lat": 48.3861,
+        "lon": 16.2113
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stockerau",
+        "de": "Stockerau",
+        "en": "Stockerau",
+        "es": "Stockerau",
+        "fr": "Stockerau",
+        "it": "Stockerau",
+        "nl": "Stockerau"
+      },
+      "aliases": [
+        "Stockerau",
+        "Stadtgemeinde Stockerau",
+        "Stockerau, Niederösterreich",
+        "Stockerau, Lower Austria",
+        "Stockerau, Weinviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Korneuburg v Dolním Rakousku na okraji Weinviertelu nedaleko Dunaje. První písemná zmínka pochází z roku 1012 v souvislosti se sv. Kolomanem; farnost je doložena roku 1014. Císař Friedrich III. udělil Stockerau tržní právo 5. dubna 1465. Dominantou historického centra je 88 metrů vysoká barokní věž farního kostela sv. Štěpána, vystavěná v letech 1722–1725; loď kostela následovala 1777–1778. Železniční trať z Jedlesee byla otevřena roku 1841. Stockerau se spojilo s Grafendorfem a 29. srpna 1893 získalo městský status. Básník Nikolaus Lenau zde žil u dědečka v letech 1818–1822 a podle městské historie ho mohly inspirovat okolní dunajské luhy k Schilflieder. Mapový bod Stadtpfarrkirche St. Stephan: 48.386100, 16.211300; zoom 17. Hero fotografie: C. Stadler/Bwag, Stockerau.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stockerau.at/Geschichte_der_Stadt_Stockerau ; https://www.stockerau.at/Kirchengeschichte ; https://www.stockerau.at/Stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:Stockerau.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 305",
       "discovery_scope": "global"
     },
     {
@@ -2881,6 +3405,54 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-wachau-cultural-landscape",
+      "name": "Wachau – kulturní krajina UNESCO",
+      "country_code": "AT",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wachau-cultural-landscape",
+      "source_file": "functions/[lang]/places/austria/wachau-cultural-landscape.js",
+      "coordinates": {
+        "lat": 48.36444444,
+        "lon": 15.43416667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wachau – kulturní krajina UNESCO",
+        "de": "Wachau – Kulturlandschaft und UNESCO-Welterbe",
+        "en": "Wachau – UNESCO Cultural Landscape",
+        "es": "Wachau – paisaje cultural de la UNESCO",
+        "fr": "Wachau – paysage culturel UNESCO",
+        "it": "Wachau – paesaggio culturale UNESCO",
+        "nl": "Wachau – UNESCO-cultuurlandschap"
+      },
+      "aliases": [
+        "Wachau",
+        "Wachau Cultural Landscape",
+        "Kulturlandschaft Wachau",
+        "Wachau UNESCO World Heritage",
+        "Wachau UNESCO World Heritage Site",
+        "Wachau Austria",
+        "Wachau cultural landscape UNESCO"
+      ],
+      "editorial_notes": "Samostatná kulturní krajina světového dědictví UNESCO na přibližně 36 km dlouhém úseku Dunaje mezi Melkem a Kremží v Dolním Rakousku. Zapsána roku 2000 podle kritérií (ii) a (iv); menší změna hranic byla schválena roku 2024. UNESCO uvádí plochu památky 18 462 ha a ochranné zóny 2 837 ha. Rakouská komise UNESCO uvádí 15 obcí. Krajinu charakterizují skalnaté svahy, terasové vinice, meruňkové sady, historická sídla, hrady, zříceniny a kláštery; od raného středověku se rozvíjelo zemědělské využití svahů. Reprezentativní bod podle UNESCO: 48.36444444,15.43416667; mapový výřez 10 pro celý úsek údolí. Hero foto: Wachau (2).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://whc.unesco.org/en/list/970/ ; https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/wachau ; https://whc.unesco.org/document/221269 ; https://commons.wikimedia.org/wiki/File:Wachau_(2).JPG",
+      "created_from": "SEO_SEQUENCE.md item 312",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-waidhofen-an-der-thaya",
       "name": "Waidhofen an der Thaya",
       "country_code": "AT",
@@ -2970,6 +3542,55 @@
         "Waidhofen an der Ybbs, Austria"
       ],
       "editorial_notes": "Samostatná statutární městská destinace v Mostviertelu v Dolním Rakousku. První písemná zmínka pochází z roku 1186; sídlo vzniklo na skalnatém ostrohu u soutoku Ybbs a Schwarzbach. Kolem roku 1400 nechal biskup Berthold von Wehingen město opevnit; dochované městské věže připomínají středověké obranné jádro. Město prosperovalo z obchodu se železem z oblasti Erzbergu a proslulo výrobou nožů. Stadtturm pochází přibližně ze 13. století a byl rozšířen roku 1535. Schloss Rothschild koupil baron Albert von Rothschild roku 1875; moderní přestavbu s výrazným skleněným kubem navrhl architekt Hans Hollein pro dolnorakouskou zemskou výstavu 2007. Ybbs historicky oddělovala Waidhofen od Zellu; obě části byly sloučeny roku 1972. Reprezentativní bod a mapový výřez: historické centrum u zámku Rothschild, 47.960000,14.774530, zoom 16. Hero fotografie: C.Stadler/Bwag, Waidhofen an der Ybbs (2).JPG, 4724×2669, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://waidhofen.at/stadtgeschichte ; https://waidhofen.at/sehenswertes ; https://waidhofen.at/historische-gebaeude ; https://waidhofen.at/historische-tuerme ; https://www.niederoesterreich.at/gemeinde/waidhofenybbs ; https://commons.wikimedia.org/wiki/File:Waidhofen_an_der_Ybbs_(2).JPG."
+    },
+    {
+      "id": "at-weissenkirchen-in-der-wachau",
+      "name": "Weißenkirchen in der Wachau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weissenkirchen-in-der-wachau",
+      "source_file": "functions/[lang]/places/austria/weissenkirchen-in-der-wachau.js",
+      "coordinates": {
+        "lat": 48.39807,
+        "lon": 15.47023
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weißenkirchen in der Wachau",
+        "de": "Weißenkirchen in der Wachau",
+        "en": "Weißenkirchen in der Wachau",
+        "es": "Weißenkirchen in der Wachau",
+        "fr": "Weißenkirchen in der Wachau",
+        "it": "Weißenkirchen in der Wachau",
+        "nl": "Weißenkirchen in der Wachau"
+      },
+      "aliases": [
+        "Weißenkirchen in der Wachau",
+        "Weißenkirchen",
+        "Weissenkirchen",
+        "Weissenkirchen an der Donau",
+        "Weißenkirchen, Wachau",
+        "Weißenkirchen, Lower Austria",
+        "Weißenkirchen, Niederösterreich",
+        "Weissenkirchen an der Donau, Wachau"
+      ],
+      "editorial_notes": "Tradiční vinařská obec v srdci Wachau na Dunaji. Místo je doloženo roku 1258 jako Liechtenchyrchen v souvislosti s Alberem z Kuenringu. Dominantou je opevněný kostel Nanebevzetí Panny Marie; stavba má středověké jádro, hlavní věž byla dokončena roku 1502 a měla obrannou funkci. Pod kostelem stojí Teisenhoferhof, gotický objekt doložený roku 1335, rozšířený Heinrichem Teisenhoferem v letech 1439–1465 a později přestavěný v renesančním stylu. Obec zahrnuje Joching, Wösendorf a St. Michael; vinařství a ryzlink patří k místní identitě. Wachau je součástí světového dědictví UNESCO od roku 2000. Reprezentativní bod: kostel 48.398070,15.470230, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Weißenkirchen in der Wachau - Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 3.0 at. Zdroje: https://www.weissenkirchen-wachau.at/ueber-weissenkirchen/herz-der-wachau/wissenswertes ; https://www.weissenkirchen-wachau.at/teisenhoferhof/infos-anreise/geschichtliches ; https://www.weissenkirchen-wachau.at/en/heart-of-the-wachau/heart-of-the-wachau/villages ; https://whc.unesco.org/en/list/970 ; https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenkirchen_in_der_Wachau_-_Pfarrkirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 309"
     },
     {
       "id": "at-weitra",
@@ -25285,579 +25906,6 @@
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-eggenburg",
-      "name": "Eggenburg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/eggenburg",
-      "source_file": "functions/[lang]/places/austria/eggenburg.js",
-      "coordinates": {
-        "lat": 48.64313,
-        "lon": 15.81631
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eggenburg",
-        "de": "Eggenburg",
-        "en": "Eggenburg",
-        "es": "Eggenburg",
-        "fr": "Eggenburg",
-        "it": "Eggenburg",
-        "nl": "Eggenburg"
-      },
-      "aliases": [
-        "Eggenburg",
-        "Eggenburg, Niederösterreich",
-        "Eggenburg, Lower Austria",
-        "Eggenburg, Austria",
-        "Eggenburg, Waldviertel",
-        "Stadtgemeinde Eggenburg",
-        "Eggenburg Stadtmauerstadt"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Horn v severozápadním Dolním Rakousku, na historické obchodní cestě. Písemné zmínky o sídle pocházejí přibližně z roku 1140; Rudolf Habsburský 13. srpna 1277 potvrdil městská práva, která podle města existovala již dříve. Téměř dva kilometry dlouhé městské opevnění bylo dokončeno kolem roku 1400; dochovaný systém zahrnuje hradby, parkány, bašty a brány. Hlavní náměstí Hauptplatz je charakteristické svou rozlohou, měšťanskými domy, pranýřem, kašnami a komplexem Grätzl z 15. století. Farní kostel sv. Štěpána má románské východní věže z 12. století, raně gotický chór ze 14. století a pozdně gotickou loď z let 1491–1515; vedle kostela stojí karner ze 13. století. Krahuletzovo muzeum uchovává sbírky geologie, paleontologie a archeologie; před přibližně 22 miliony let zdejší oblast pokrývalo moře. Reprezentativní mapový bod Hauptplatz 48.64313,15.81631; mapový výřez zoom 16. Hero fotografie: Haeferl, Eggenburg - Pfarrkirche hl Stephanus und Stadtmauer.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.eggenburg.gv.at/Geschichte ; https://www.eggenburg.gv.at/Stadtmauer ; https://www.eggenburg.gv.at/Hauptplatz ; https://www.eggenburg.gv.at/Pfarrkirche_St_Stephan ; https://www.krahuletzmuseum.at/ausstellungen/ ; https://www.krahuletzmuseum.at/en/2018/11/26/fossils-witnesses-of-life/ ; https://commons.wikimedia.org/wiki/File:Eggenburg_-_Pfarrkirche_hl_Stephanus_und_Stadtmauer.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 301",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-drosendorf-zissersdorf",
-      "name": "Drosendorf-Zissersdorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/drosendorf-zissersdorf",
-      "source_file": "functions/[lang]/places/austria/drosendorf-zissersdorf.js",
-      "coordinates": {
-        "lat": 48.868,
-        "lon": 15.6213
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Drosendorf-Zissersdorf",
-        "de": "Drosendorf-Zissersdorf",
-        "en": "Drosendorf-Zissersdorf",
-        "es": "Drosendorf-Zissersdorf",
-        "fr": "Drosendorf-Zissersdorf",
-        "it": "Drosendorf-Zissersdorf",
-        "nl": "Drosendorf-Zissersdorf"
-      },
-      "aliases": [
-        "Drosendorf-Zissersdorf",
-        "Drosendorf",
-        "Drosendorf Stadt",
-        "Drosendorf an der Thaya",
-        "Stadtgemeinde Drosendorf-Zissersdorf"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku. Historické Drosendorf leží na skalním ostrohu nad meandrem Dyje (Thaya). Opevněné tržní sídlo zde podle města vzniklo mezi lety 1170 a 1200 z podnětu hrabat z Pernegg; kamenný městský okruh byl vybudován ve 13. století a dodnes uzavírá staré město v délce přibližně 1 750 m. Oficiální městský web jej označuje za jediné plně uzavřené městské opevnění v Rakousku. Roku 1278 město šestnáct dní odolávalo vojsku Přemysla Otakara II. v konfliktu s Rudolfem Habsburským. Promenády Sommerpromenade a Winterpromenade vedou podél hradeb a nabízejí výhledy do údolí Dyje. Reprezentativní bod historického centra: 48.868000, 15.621300; mapový výřez zoom 16. Hero fotografie: Duke of W4, Stadtmauer Drosendorf Südseite 2013 II.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.drosendorf.gv.at/Leben_in_Drosendorf-Zissersdorf/Stadtmauer ; https://www.drosendorf.at/Stadtmauer ; https://www.drosendorf.at/Tourismus_Freizeit/Drosendorf/Stadtmauerstadt_Drosendorf ; https://www.drosendorf.at/Rathaus_1 ; https://commons.wikimedia.org/wiki/File:Stadtmauer_Drosendorf_S%C3%BCdseite_2013_II.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 302",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-geras",
-      "name": "Geras",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/geras",
-      "source_file": "functions/[lang]/places/austria/geras.js",
-      "coordinates": {
-        "lat": 48.798194,
-        "lon": 15.673869
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Geras",
-        "de": "Geras",
-        "en": "Geras",
-        "es": "Geras",
-        "fr": "Geras",
-        "it": "Geras",
-        "nl": "Geras"
-      },
-      "aliases": [
-        "Geras",
-        "Stadtgemeinde Geras",
-        "Geras, Niederösterreich",
-        "Geras, Lower Austria",
-        "Geras, Waldviertel"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v severní části Waldviertelu. Místní dějiny jsou úzce spojeny s premonstrátským klášterem, který roku 1153 založil Ulrich z Perneggu. Klášter se stal duchovním a hospodářským centrem okolí; starší části areálu mají románské kořeny a barokní Nová budova z 18. století je spojena s architektem Josefem Munggenastem a freskami Paula Trogra. Klášterní bylinková zahrada je spojena s působením bylinkáře Hermanna Weidingera. Přírodní park Geras byl založen rozhodnutím z roku 1967 a otevřen roku 1968; turistický portál Dolního Rakouska uvádí rozlohu 132 ha. Reprezentativní mapový bod Stift Geras: 48.798194, 15.673869; zoom 16. Hero fotografie: Karl Gruber, Geras 0953.jpg, Wikimedia Commons, CC BY 3.0 AT. Zdroje: https://www.geras.gv.at/system/web/zusatzseite.aspx?design=cssgraphicmode&detailonr=191421379&menuonr=225076336 ; https://www.lower-austria.info/municipality/geras ; https://www.naturpark-geras.at/en/history-npg ; https://erdteilallegorien.univie.ac.at/orte/geras-pb-horn?language=de ; https://commons.wikimedia.org/wiki/File:Geras_0953.jpg. Geras získal městský status 26. září 1928.",
-      "created_from": "SEO_SEQUENCE.md item 303",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-gars-am-kamp",
-      "name": "Gars am Kamp",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gars-am-kamp",
-      "source_file": "functions/[lang]/places/austria/gars-am-kamp.js",
-      "coordinates": {
-        "lat": 48.59462,
-        "lon": 15.65692
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gars am Kamp",
-        "de": "Gars am Kamp",
-        "en": "Gars am Kamp",
-        "es": "Gars am Kamp",
-        "fr": "Gars am Kamp",
-        "it": "Gars am Kamp",
-        "nl": "Gars am Kamp"
-      },
-      "aliases": [
-        "Gars am Kamp",
-        "Gars",
-        "Marktgemeinde Gars am Kamp",
-        "Gars am Kamp, Niederösterreich",
-        "Gars am Kamp, Lower Austria",
-        "Gars am Kamp, Waldviertel"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v údolí řeky Kamp. Dominantou je hrad Gars v Thunau am Kamp, jedna z nejstarších hradních lokalit Rakouska, založená v 11. století. Babenberkové zde měli jedno ze svých sídel; obec uvádí pobyt Leopolda II. v letech 1075–1095. Hrad byl později přestavěn, po staletích chátrání se stal kulturním areálem a obnovená severní věž byla znovu zpřístupněna v roce 2017. Městečko je známé také jako historické letovisko: otevření Kamptalské dráhy roku 1889 usnadnilo příjezd hostů z Vídně, kolem roku 1900 patřil Gars k nejznámějším letním destinacím Dolního Rakouska a Kurpark byl otevřen roku 1908. S místem je spojen skladatel Franz von Suppè, který zde pracoval na operetě Boccaccio. Reprezentativní mapový bod centra: 48.59462,15.65692; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Gars am Kamp - Panorama.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gars.gv.at/GemeindeLeben/Gemeinde/Geschichte ; https://gars.gv.at/Burg_Gars ; https://www.gars.at/Service/Tourismus ; https://www.gars.at/GemeindeLeben/Freizeit/Kunst/Kultur/Museum ; https://commons.wikimedia.org/wiki/File:Gars_am_Kamp_-_Panorama.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 304",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-stockerau",
-      "name": "Stockerau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/stockerau",
-      "source_file": "functions/[lang]/places/austria/stockerau.js",
-      "coordinates": {
-        "lat": 48.3861,
-        "lon": 16.2113
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stockerau",
-        "de": "Stockerau",
-        "en": "Stockerau",
-        "es": "Stockerau",
-        "fr": "Stockerau",
-        "it": "Stockerau",
-        "nl": "Stockerau"
-      },
-      "aliases": [
-        "Stockerau",
-        "Stadtgemeinde Stockerau",
-        "Stockerau, Niederösterreich",
-        "Stockerau, Lower Austria",
-        "Stockerau, Weinviertel"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Korneuburg v Dolním Rakousku na okraji Weinviertelu nedaleko Dunaje. První písemná zmínka pochází z roku 1012 v souvislosti se sv. Kolomanem; farnost je doložena roku 1014. Císař Friedrich III. udělil Stockerau tržní právo 5. dubna 1465. Dominantou historického centra je 88 metrů vysoká barokní věž farního kostela sv. Štěpána, vystavěná v letech 1722–1725; loď kostela následovala 1777–1778. Železniční trať z Jedlesee byla otevřena roku 1841. Stockerau se spojilo s Grafendorfem a 29. srpna 1893 získalo městský status. Básník Nikolaus Lenau zde žil u dědečka v letech 1818–1822 a podle městské historie ho mohly inspirovat okolní dunajské luhy k Schilflieder. Mapový bod Stadtpfarrkirche St. Stephan: 48.386100, 16.211300; zoom 17. Hero fotografie: C. Stadler/Bwag, Stockerau.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stockerau.at/Geschichte_der_Stadt_Stockerau ; https://www.stockerau.at/Kirchengeschichte ; https://www.stockerau.at/Stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:Stockerau.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 305",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-gerasdorf-bei-wien",
-      "name": "Gerasdorf bei Wien",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gerasdorf-bei-wien",
-      "source_file": "functions/[lang]/places/austria/gerasdorf-bei-wien.js",
-      "coordinates": {
-        "lat": 48.29484,
-        "lon": 16.47138
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gerasdorf bei Wien",
-        "de": "Gerasdorf bei Wien",
-        "en": "Gerasdorf bei Wien",
-        "es": "Gerasdorf bei Wien",
-        "fr": "Gerasdorf bei Wien",
-        "it": "Gerasdorf bei Wien",
-        "nl": "Gerasdorf bei Wien"
-      },
-      "aliases": [
-        "Gerasdorf bei Wien",
-        "Gerasdorf",
-        "Stadtgemeinde Gerasdorf bei Wien",
-        "Gerasdorf bei Wien, Niederösterreich",
-        "Gerasdorf bei Wien, Lower Austria",
-        "Gerasdorf, Marchfeld"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Korneuburg na severním okraji Vídně. Městská obec má pět částí: Gerasdorf, Seyring, Kapellerfeld, Oberlisse a Föhrenhain. Gerasdorf je písemně doložen kolem roku 1200 jako Gerhartesdorf, Seyring roku 1240. Zámek Seyring získal dnešní klasicistní podobu koncem 18. století. Gerasdorf bylo roku 1938 připojeno k Vídni, roku 1954 se vrátilo do Dolního Rakouska a 1. ledna 1972 se spojilo se Seyringem. Tržní obec od roku 1992, město od roku 1999. Marchfeldkanal protéká městským územím v délce přibližně 5 km a podél něj vedou pěší a cyklistické trasy. Reprezentativní mapový bod: farní kostel sv. Petra a Pavla, 48.294840, 16.471380; zoom 17. Hero fotografie: C.Stadler/Bwag, Gerasdorf bei Wien - Kirche hll. Petrus und Paulus (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Geschichte/Chronik ; https://www.gerasdorf-wien.gv.at/Chronik ; https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Statistik_Zahlen_Fakten ; https://www.erzdioezese-wien.at/Gerasdorf-Wien ; https://commons.wikimedia.org/wiki/File:Gerasdorf_bei_Wien_-_Kirche_hll._Petrus_und_Paulus_%282%29.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 306",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-leobendorf",
-      "name": "Leobendorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/leobendorf",
-      "source_file": "functions/[lang]/places/austria/leobendorf.js",
-      "coordinates": {
-        "lat": 48.37742,
-        "lon": 16.31984
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Leobendorf",
-        "de": "Leobendorf",
-        "en": "Leobendorf",
-        "es": "Leobendorf",
-        "fr": "Leobendorf",
-        "it": "Leobendorf",
-        "nl": "Leobendorf"
-      },
-      "aliases": [
-        "Leobendorf",
-        "Marktgemeinde Leobendorf",
-        "Leobendorf, Niederösterreich",
-        "Leobendorf, Lower Austria",
-        "Leobendorf, Weinviertel",
-        "Burg Kreuzenstein",
-        "Kreuzenstein Castle",
-        "Leobendorf-Burg Kreuzenstein"
-      ],
-      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Korneuburg v Dolním Rakousku, severně od Vídně. Historie sídla sahá do 12. století; škola je doložena roku 1544. Středověký hrad Kreuzenstein byl roku 1645 zničen švédskými vojsky. Panství přešlo roku 1702 na rod Wilczek; hrabě Johann Nepomuk Wilczek nechal v letech 1874–1906 vybudovat dnešní romantický hrad a muzeum s historickými stavebními prvky z různých evropských sídel. Obec tvoří Leobendorf, Tresdorf, Oberrohrbach a Unterrohrbach; spojení proběhlo roku 1981 a tržní status byl udělen roku 1983. Farní kostel sv. Marka uchovává gotické fresky ze 14. století a pozdně gotickou madonu. Reprezentativní bod historického centra: 48.377420,16.319840; mapový výřez se zaměřuje na hrad Kreuzenstein: 48.379165,16.309054, zoom 15. Hero fotografie: C.Stadler/Bwag, Leobendorf - Burg Kreuzenstein (4).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.leobendorf.gv.at/Geschichte_der_Marktgemeinde_Leobendorf_1 ; https://www.leobendorf.gv.at/Unsere_Gemeinde/Tourismus/Sehenswuerdigkeiten ; https://burgkreuzenstein.com/ ; https://www.niederoesterreich.at/gemeinde/leobendorf ; https://mapcarta.com/17890970 ; https://commons.wikimedia.org/wiki/File:Leobendorf_-_Burg_Kreuzenstein_%284%29.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 307",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-durnstein",
-      "name": "Dürnstein",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/durnstein",
-      "source_file": "functions/[lang]/places/austria/durnstein.js",
-      "coordinates": {
-        "lat": 48.39532,
-        "lon": 15.51923
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dürnstein",
-        "de": "Dürnstein",
-        "en": "Dürnstein",
-        "es": "Dürnstein",
-        "fr": "Dürnstein",
-        "it": "Dürnstein",
-        "nl": "Dürnstein"
-      },
-      "aliases": [
-        "Dürnstein",
-        "Duernstein",
-        "Dürnstein, Wachau",
-        "Dürnstein, Lower Austria",
-        "Dürnstein, Niederösterreich",
-        "Stift Dürnstein",
-        "Dürnstein Abbey",
-        "Burgruine Dürnstein",
-        "Dürnstein Castle",
-        "Stiftskirche Dürnstein",
-        "Dürnstein Blue Tower"
-      ],
-      "editorial_notes": "Samostatná městská destinace na Dunaji v okrese Krems-Land v Dolním Rakousku, v srdci Wachau. Kuenringové zde ve 12. století vybudovali hrad; anglický král Richard I. Lví srdce zde byl vězněn v letech 1192–1193 na příkaz Leopolda V. Městská práva jsou doložena roku 1347, znak získal Dürnstein roku 1476. Hrad byl zničen švédskými vojsky roku 1645. Augustiniánský klášter vznikl roku 1410 u mariánské kaple založené roku 1372; barokní přestavba 1715–1733 vytvořila ikonickou modrobílou věž. Obec zahrnuje Dürnstein, Oberloiben a Unterloiben. Kulturní krajina Wachau je součástí UNESCO od roku 2000. Reprezentativní bod: 48.395320,15.519230, poloha klášterní věže; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Dürnstein - ehem. Augustinerchorherren-Stift, Turm.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.duernstein.at/en/about-duernstein/history ; https://www.duernstein.at/en/about-duernstein/the-ruin-of-duernstein ; https://www.stift-duernstein.at/en/ ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein_-_ehem._Augustinerchorherren-Stift%2C_Turm.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 308"
-    },
-    {
-      "id": "at-weissenkirchen-in-der-wachau",
-      "name": "Weißenkirchen in der Wachau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/weissenkirchen-in-der-wachau",
-      "source_file": "functions/[lang]/places/austria/weissenkirchen-in-der-wachau.js",
-      "coordinates": {
-        "lat": 48.39807,
-        "lon": 15.47023
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weißenkirchen in der Wachau",
-        "de": "Weißenkirchen in der Wachau",
-        "en": "Weißenkirchen in der Wachau",
-        "es": "Weißenkirchen in der Wachau",
-        "fr": "Weißenkirchen in der Wachau",
-        "it": "Weißenkirchen in der Wachau",
-        "nl": "Weißenkirchen in der Wachau"
-      },
-      "aliases": [
-        "Weißenkirchen in der Wachau",
-        "Weißenkirchen",
-        "Weissenkirchen",
-        "Weissenkirchen an der Donau",
-        "Weißenkirchen, Wachau",
-        "Weißenkirchen, Lower Austria",
-        "Weißenkirchen, Niederösterreich",
-        "Weissenkirchen an der Donau, Wachau"
-      ],
-      "editorial_notes": "Tradiční vinařská obec v srdci Wachau na Dunaji. Místo je doloženo roku 1258 jako Liechtenchyrchen v souvislosti s Alberem z Kuenringu. Dominantou je opevněný kostel Nanebevzetí Panny Marie; stavba má středověké jádro, hlavní věž byla dokončena roku 1502 a měla obrannou funkci. Pod kostelem stojí Teisenhoferhof, gotický objekt doložený roku 1335, rozšířený Heinrichem Teisenhoferem v letech 1439–1465 a později přestavěný v renesančním stylu. Obec zahrnuje Joching, Wösendorf a St. Michael; vinařství a ryzlink patří k místní identitě. Wachau je součástí světového dědictví UNESCO od roku 2000. Reprezentativní bod: kostel 48.398070,15.470230, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Weißenkirchen in der Wachau - Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 3.0 at. Zdroje: https://www.weissenkirchen-wachau.at/ueber-weissenkirchen/herz-der-wachau/wissenswertes ; https://www.weissenkirchen-wachau.at/teisenhoferhof/infos-anreise/geschichtliches ; https://www.weissenkirchen-wachau.at/en/heart-of-the-wachau/heart-of-the-wachau/villages ; https://whc.unesco.org/en/list/970 ; https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenkirchen_in_der_Wachau_-_Pfarrkirche.JPG",
-      "created_from": "SEO_SEQUENCE.md item 309"
-    },
-    {
-      "id": "at-mautern-an-der-donau",
-      "name": "Mautern an der Donau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/mautern-an-der-donau",
-      "source_file": "functions/[lang]/places/austria/mautern-an-der-donau.js",
-      "coordinates": {
-        "lat": 48.394356,
-        "lon": 15.574785
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mautern an der Donau",
-        "de": "Mautern an der Donau",
-        "en": "Mautern an der Donau",
-        "es": "Mautern an der Donau",
-        "fr": "Mautern an der Donau",
-        "it": "Mautern an der Donau",
-        "nl": "Mautern an der Donau"
-      },
-      "aliases": [
-        "Mautern an der Donau",
-        "Mautern",
-        "Favianis",
-        "Mautern, Wachau",
-        "Mautern, Lower Austria",
-        "Mautern, Niederösterreich"
-      ],
-      "editorial_notes": "Město na pravém břehu Dunaje naproti Steinu a Kremži. V 1. století n. l. zde vznikl římský vojenský tábor Favianis; v pozdní antice byly jeho obranné zdi doplněny podkovovitou a vějířovou věží, části západního opevnění se dochovaly v dnešní městské zástavbě. Favianis je od roku 2021 součástí UNESCO světového dědictví Dunajský limes. Město je spojeno se sv. Severinem z Norika, který zde založil klášter a zemřel roku 482. Farní kostel sv. Štěpána má gotický původ, barokně upraven byl Carlem Antoniem Carlone v letech 1695–1696; čtrnáct obrazů křížové cesty vytvořil Martin Johann Schmidt (Kremser Schmidt). Most Stein–Mautern je ocelová příhradová konstrukce dokončená roku 1895. Reprezentativní bod: západní zeď římského kastela / Hufeisenturm, 48.394356,15.574785; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Mautern an der Donau - Kastell Favianis, Westmauer.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://mautern-donau.gv.at/Kultur/Geschichtlicher_Ueberblick ; https://mautern-donau.gv.at/Roemische_Befestigungsanlagen_des_Kastells_Favianis_Mautern ; https://www.mautern-donau.gv.at/Pfarrkirche_St_Stephan ; https://mautern-donau.gv.at/Tourismus/Weltkulturerbe ; https://commons.wikimedia.org/wiki/File:Mautern_an_der_Donau_-_Kastell_Favianis,_Westmauer.JPG",
-      "created_from": "SEO_SEQUENCE.md item 310"
-    },
-    {
-      "id": "at-spitz-an-der-donau",
-      "name": "Spitz an der Donau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/spitz-an-der-donau",
-      "source_file": "functions/[lang]/places/austria/spitz-an-der-donau.js",
-      "coordinates": {
-        "lat": 48.36591,
-        "lon": 15.41444
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Spitz an der Donau",
-        "de": "Spitz an der Donau",
-        "en": "Spitz an der Donau",
-        "es": "Spitz an der Donau",
-        "fr": "Spitz an der Donau",
-        "it": "Spitz an der Donau",
-        "nl": "Spitz an der Donau"
-      },
-      "aliases": [
-        "Spitz an der Donau",
-        "Spitz",
-        "Spitz, Wachau",
-        "Spitz an der Donau, Wachau",
-        "Spitz, Lower Austria",
-        "Spitz, Niederösterreich",
-        "Spitz an der Donau Austria"
-      ],
-      "editorial_notes": "Historická vinařská obec na levém břehu Dunaje v srdci Wachau. Území je doloženo roku 830, název „ad Spizzun“ roku 865 a tržní právo roku 1347. Dominantou je 314 m vysoký Tausendeimerberg s terasovými vinicemi. Pozdně gotický farní kostel sv. Mořice stojí v historickém centru. Zřícenina Hinterhaus na skalním hřebeni je poprvé zmiňována roku 1243. Spitz je součástí kulturní krajiny Wachau zapsané na seznamu UNESCO roku 2000. Reprezentativní bod: farní kostel sv. Mořice, 48.365910, 15.414440; mapový výřez zoom 16. Hero fotografie: Spitz an der Donau - Ortszentrum.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.spitz-wachau.com/sehenswertes ; https://www.spitz-wachau.com/Geschichte_der_Marktgemeinde_Spitz_2 ; https://www.spitz-wachau.com/sehenswertes/ruine-hinterhaus ; https://www.spitz-wachau.com/sehenswertes/1000-eimerberg ; https://www.donau.com/en/infrastructure/spitz-an-der-donau ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:Spitz_an_der_Donau_-_Ortszentrum.JPG",
-      "created_from": "SEO_SEQUENCE.md item 311",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-wachau-cultural-landscape",
-      "name": "Wachau – kulturní krajina UNESCO",
-      "country_code": "AT",
-      "type": "historic_area",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/wachau-cultural-landscape",
-      "source_file": "functions/[lang]/places/austria/wachau-cultural-landscape.js",
-      "coordinates": {
-        "lat": 48.36444444,
-        "lon": 15.43416667
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wachau – kulturní krajina UNESCO",
-        "de": "Wachau – Kulturlandschaft und UNESCO-Welterbe",
-        "en": "Wachau – UNESCO Cultural Landscape",
-        "es": "Wachau – paisaje cultural de la UNESCO",
-        "fr": "Wachau – paysage culturel UNESCO",
-        "it": "Wachau – paesaggio culturale UNESCO",
-        "nl": "Wachau – UNESCO-cultuurlandschap"
-      },
-      "aliases": [
-        "Wachau",
-        "Wachau Cultural Landscape",
-        "Kulturlandschaft Wachau",
-        "Wachau UNESCO World Heritage",
-        "Wachau UNESCO World Heritage Site",
-        "Wachau Austria",
-        "Wachau cultural landscape UNESCO"
-      ],
-      "editorial_notes": "Samostatná kulturní krajina světového dědictví UNESCO na přibližně 36 km dlouhém úseku Dunaje mezi Melkem a Kremží v Dolním Rakousku. Zapsána roku 2000 podle kritérií (ii) a (iv); menší změna hranic byla schválena roku 2024. UNESCO uvádí plochu památky 18 462 ha a ochranné zóny 2 837 ha. Rakouská komise UNESCO uvádí 15 obcí. Krajinu charakterizují skalnaté svahy, terasové vinice, meruňkové sady, historická sídla, hrady, zříceniny a kláštery; od raného středověku se rozvíjelo zemědělské využití svahů. Reprezentativní bod podle UNESCO: 48.36444444,15.43416667; mapový výřez 10 pro celý úsek údolí. Hero foto: Wachau (2).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://whc.unesco.org/en/list/970/ ; https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/wachau ; https://whc.unesco.org/document/221269 ; https://commons.wikimedia.org/wiki/File:Wachau_(2).JPG",
-      "created_from": "SEO_SEQUENCE.md item 312",
       "discovery_scope": "global"
     }
   ],
