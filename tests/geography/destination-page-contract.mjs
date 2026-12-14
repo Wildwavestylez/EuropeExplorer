@@ -16,6 +16,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/st-poelten.js', slug: '/places/austria/st-poelten', name: 'St. Pölten', lat: '48.204370', lon: '15.622940', mapLat: '48.204370', mapLon: '15.622940', entityType: 'City' },
   { file: 'austria/scheibbs.js', slug: '/places/austria/scheibbs', name: 'Scheibbs', lat: '48.005640', lon: '15.167570', mapLat: '48.005640', mapLon: '15.167570', entityType: 'City' },
   { file: 'austria/tulln-an-der-donau.js', slug: '/places/austria/tulln-an-der-donau', name: 'Tulln an der Donau', lat: '48.331151', lon: '16.053163', mapLat: '48.331151', mapLon: '16.053163', entityType: 'City' },
+  { file: 'austria/waidhofen-an-der-thaya.js', slug: '/places/austria/waidhofen-an-der-thaya', name: 'Waidhofen an der Thaya', lat: '48.814886', lon: '15.286512', mapLat: '48.814886', mapLon: '15.286512', entityType: 'City' },
   { file: 'austria/lilienfeld.js', slug: '/places/austria/lilienfeld', name: 'Lilienfeld', lat: '48.012670', lon: '15.598510', mapLat: '48.012670', mapLon: '15.598510', entityType: 'City' },
   { file: 'austria/krems-an-der-donau.js', slug: '/places/austria/krems-an-der-donau', name: 'Krems an der Donau', lat: '48.409840', lon: '15.596460', mapLat: '48.409840', mapLon: '15.596460', entityType: 'City' },
   { file: 'austria/korneuburg.js', slug: '/places/austria/korneuburg', name: 'Korneuburg', lat: '48.343920', lon: '16.333770', mapLat: '48.343920', mapLon: '16.333770', entityType: 'City' },

@@ -1,5 +1,5 @@
 {
-  "registry_version": 722,
+  "registry_version": 723,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23819,7 +23819,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-waidhofen-an-der-thaya",
+      "name": "Waidhofen an der Thaya",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/waidhofen-an-der-thaya",
+      "source_file": "functions/[lang]/places/austria/waidhofen-an-der-thaya.js",
+      "coordinates": {
+        "lat": 48.814886,
+        "lon": 15.286512
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waidhofen an der Thaya",
+        "de": "Waidhofen an der Thaya",
+        "en": "Waidhofen an der Thaya",
+        "es": "Waidhofen an der Thaya",
+        "fr": "Waidhofen an der Thaya",
+        "it": "Waidhofen an der Thaya",
+        "nl": "Waidhofen an der Thaya"
+      },
+      "aliases": [
+        "Waidhofen",
+        "Waidhofen/Thaya",
+        "Waidhofen an der Thaya, Lower Austria",
+        "Waidhofen an der Thaya, Niederösterreich",
+        "Waidhofen an der Thaya, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, správní centrum stejnojmenného okresu ve Waldviertelu. Městská kronika města uvádí první písemnou zmínku roku 1171 a městská práva přibližně roku 1230; turistický portál Waldviertel popisuje trojúhelníkový půdorys historického jádra a zachované opevnění dlouhé přibližně 3 km, místy až 2 m silné. Barokní farní kostel Nanebevzetí Panny Marie se začal stavět roku 1713 kolem starší gotické stavby. Reprezentativní bod: Hauptplatz 48.814886,15.286512; mapový výřez zoom 16. Hlavní fotografie: Woodguy, WT Hauptplatz.jpg, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://waidhofen-thaya.at/bildung-und-kultur/stadtchronik ; https://www.waldviertel.at/ausflug-freizeit/stadtmauerstadt-waidhofen-an-der-thaya ; https://waidhofen-thaya.at/sites/stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:WT_Hauptplatz.jpg .",
+      "created_from": "SEO_SEQUENCE.md item 270",
+      "discovery_scope": "global"
     }
   ],
-  "version": 699
+  "version": 700
 }
