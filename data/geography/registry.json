@@ -1,5 +1,5 @@
 {
-  "registry_version": 770,
+  "registry_version": 771,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25615,7 +25615,57 @@
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Korneuburg v Dolním Rakousku, severně od Vídně. Historie sídla sahá do 12. století; škola je doložena roku 1544. Středověký hrad Kreuzenstein byl roku 1645 zničen švédskými vojsky. Panství přešlo roku 1702 na rod Wilczek; hrabě Johann Nepomuk Wilczek nechal v letech 1874–1906 vybudovat dnešní romantický hrad a muzeum s historickými stavebními prvky z různých evropských sídel. Obec tvoří Leobendorf, Tresdorf, Oberrohrbach a Unterrohrbach; spojení proběhlo roku 1981 a tržní status byl udělen roku 1983. Farní kostel sv. Marka uchovává gotické fresky ze 14. století a pozdně gotickou madonu. Reprezentativní bod historického centra: 48.377420,16.319840; mapový výřez se zaměřuje na hrad Kreuzenstein: 48.379165,16.309054, zoom 15. Hero fotografie: C.Stadler/Bwag, Leobendorf - Burg Kreuzenstein (4).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.leobendorf.gv.at/Geschichte_der_Marktgemeinde_Leobendorf_1 ; https://www.leobendorf.gv.at/Unsere_Gemeinde/Tourismus/Sehenswuerdigkeiten ; https://burgkreuzenstein.com/ ; https://www.niederoesterreich.at/gemeinde/leobendorf ; https://mapcarta.com/17890970 ; https://commons.wikimedia.org/wiki/File:Leobendorf_-_Burg_Kreuzenstein_%284%29.JPG.",
       "created_from": "SEO_SEQUENCE.md item 307",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-durnstein",
+      "name": "Dürnstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/durnstein",
+      "source_file": "functions/[lang]/places/austria/durnstein.js",
+      "coordinates": {
+        "lat": 48.39532,
+        "lon": 15.51923
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dürnstein",
+        "de": "Dürnstein",
+        "en": "Dürnstein",
+        "es": "Dürnstein",
+        "fr": "Dürnstein",
+        "it": "Dürnstein",
+        "nl": "Dürnstein"
+      },
+      "aliases": [
+        "Dürnstein",
+        "Duernstein",
+        "Dürnstein, Wachau",
+        "Dürnstein, Lower Austria",
+        "Dürnstein, Niederösterreich",
+        "Stift Dürnstein",
+        "Dürnstein Abbey",
+        "Burgruine Dürnstein",
+        "Dürnstein Castle"
+      ],
+      "editorial_notes": "Samostatná městská destinace na Dunaji v okrese Krems-Land v Dolním Rakousku, v srdci Wachau. Kuenringové zde ve 12. století vybudovali hrad; anglický král Richard I. Lví srdce zde byl vězněn v letech 1192–1193 na příkaz Leopolda V. Městská práva jsou doložena roku 1347, znak získal Dürnstein roku 1476. Hrad byl zničen švédskými vojsky roku 1645. Augustiniánský klášter vznikl roku 1410 u mariánské kaple založené roku 1372; barokní přestavba 1715–1733 vytvořila ikonickou modrobílou věž. Obec zahrnuje Dürnstein, Oberloiben a Unterloiben. Kulturní krajina Wachau je součástí UNESCO od roku 2000. Reprezentativní bod: 48.395320,15.519230, poloha klášterní věže; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Dürnstein - ehem. Augustinerchorherren-Stift, Turm.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.duernstein.at/en/about-duernstein/history ; https://www.duernstein.at/en/about-duernstein/the-ruin-of-duernstein ; https://www.stift-duernstein.at/en/ ; https://whc.unesco.org/en/list/970/ ; https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein_-_ehem._Augustinerchorherren-Stift%2C_Turm.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 308"
     }
   ],
-  "version": 707
+  "version": 708
 }
