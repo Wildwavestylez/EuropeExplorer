@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-aggtelek-slovak-karst",
+      "name": "Jeskyně Aggteleckého krasu a Slovenského krasu",
+      "route": "/places/slovakia/aggtelek-slovak-karst",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.58,
+        "lon": 20.51
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeskyně Aggteleckého krasu a Slovenského krasu",
+        "de": "Höhlen des Aggtelek- und Slowakischen Karsts",
+        "en": "Caves of Aggtelek Karst and Slovak Karst",
+        "es": "Cuevas del karst de Aggtelek y del karst eslovaco",
+        "fr": "Grottes du karst d’Aggtelek et du karst de Slovaquie",
+        "it": "Grotte del Carso di Aggtelek e del Carso Slovacco",
+        "nl": "Grotten van het Aggtelek-karst en de Slowaakse Karst"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-dobsina",
       "name": "Dobšiná",
       "route": "/places/slovakia/dobsina",
