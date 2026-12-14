@@ -1,5 +1,5 @@
 {
-  "registry_version": 782,
+  "registry_version": 783,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -26147,6 +26147,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace Mitterbach am Erlaufsee v okrese Lilienfeld v Dolním Rakousku, v sousedství štýrského Mariazellu. Obec leží v horské krajině pod Ötscherem; hlavní sídlo je v nadmořské výšce 789 m a obecní území má přibližně 67 km². Její výraznou kulturní identitou je evangelická farnost založená roku 1784 po tolerančním patentu Josefa II.; modlitebna byla vysvěcena o Vánocích 1785 a věž přibyla roku 1849. Předcházelo tomu osídlení evangelickými dřevorubci ze Salzkammergutu od poloviny 18. století. Hlavní přírodní dominanty tvoří Gemeindealpe (1 626 m), jezero Erlaufsee a přírodní park Ötscher-Tormäuer. Mitterbach obsluhuje Mariazellerbahn a funguje jako výchozí bod pro pěší a horské aktivity. Reprezentativní mapový bod 47.814730,15.295740 odpovídá centru obce u Gemeindeamtu; mapový výřez zoom 16. Hero fotografie: Haeferl, Mitterbach am Erlaufsee - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mitterbach.at/ ; https://www.mitterbach.gv.at/ ; https://www.evangmitterbach.at/?page_id=1744 ; https://www.niederoesterreich.at/ausflug-freizeit/evangelische-pfarrkirche-mitterbach ; https://www.mariazellerbahn.at/stationen ; https://commons.wikimedia.org/wiki/File:Mitterbach_am_Erlaufsee_-_Ortsansicht.jpg",
       "created_from": "SEO_SEQUENCE.md item 318"
+    },
+    {
+      "id": "at-stift-lilienfeld",
+      "name": "Zisterzienserstift Lilienfeld",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-lilienfeld",
+      "source_file": "functions/[lang]/places/austria/stift-lilienfeld.js",
+      "coordinates": {
+        "lat": 48.012944,
+        "lon": 15.598833
+      },
+      "parent_id": "at-lilienfeld",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cisterciácký klášter Lilienfeld",
+        "de": "Zisterzienserstift Lilienfeld",
+        "en": "Lilienfeld Abbey",
+        "es": "Abadía cisterciense de Lilienfeld",
+        "fr": "Abbaye cistercienne de Lilienfeld",
+        "it": "Abbazia cistercense di Lilienfeld",
+        "nl": "Cisterciënzerabdij Lilienfeld"
+      },
+      "aliases": [
+        "Zisterzienserstift Lilienfeld",
+        "Stift Lilienfeld",
+        "Lilienfeld Abbey",
+        "Cistercian Abbey of Lilienfeld",
+        "Abbaye de Lilienfeld",
+        "Abbazia di Lilienfeld"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro cisterciácké opatství v Lilienfeldu; není to druhá městská stránka. Založeno roku 1202 babenberským vévodou Leopoldem VI.; mniši přišli z Heiligenkreuzu. Bazilika je dlouhá 83 m a patří k největším kostelům Dolního Rakouska. Ve skriptoriu vznikl kolem roku 1340 rukopis Concordantiae caritatis spojený s opatem Ulrichem z Lilienfeldu. Knihovna z 18. století uchovává desítky tisíc svazků, 119 prvotisků a 226 rukopisů. Reprezentativní bod 48.012944,15.598833 odpovídá areálu opatství, potvrzený také metadaty fotografie na Wikimedia Commons; mapový zoom 17. Mateřské město a lokální památkový cluster: Lilienfeld (at-lilienfeld), skupina landmarks. Hero fotografie: Carsten Steger, Aerial image of Lilienfeld Abbey (view from the southwest).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lilienfeld_Abbey_(view_from_the_southwest).jpg",
+      "created_from": "SEO_SEQUENCE.md item 319"
     }
   ],
   "version": 710
