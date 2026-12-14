@@ -575,6 +575,54 @@
       "created_from": "SEO_SEQUENCE.md item 279"
     },
     {
+      "id": "at-eckartsau",
+      "name": "Schloss Eckartsau",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eckartsau",
+      "source_file": "functions/[lang]/places/austria/eckartsau.js",
+      "coordinates": {
+        "lat": 48.1405,
+        "lon": 16.79391
+      },
+      "parent_id": "at-hainburg-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Eckartsau",
+        "de": "Schloss Eckartsau",
+        "en": "Eckartsau Castle",
+        "es": "Castillo de Eckartsau",
+        "fr": "Château d’Eckartsau",
+        "it": "Castello di Eckartsau",
+        "nl": "Kasteel Eckartsau"
+      },
+      "aliases": [
+        "Schloss Eckartsau",
+        "Eckartsau Castle",
+        "Zámek Eckartsau",
+        "Barockjagdschloss Eckartsau",
+        "Eckartsau hunting lodge"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "SEO_SEQUENCE.md item 293",
+      "editorial_notes": "Samostatná památková landing page pro Schloss Eckartsau v obci Eckartsau, okres Gänserndorf, Dolní Rakousko. Lokální navigační uzel je Hainburg an der Donau jako nejbližší existující městská stránka; nejde o administrativní příslušnost zámku k Hainburgu. Reprezentativní bod 48.14050,16.79391, mapa zoom 16. Středověká vodní tvrz je doložena od 12. století. Roku 1720 panství koupil hrabě Franz Ferdinand Kinsky; v letech 1722–1732 proběhla barokní přestavba pod vedením Christiana Alexandera Oedtla podle plánů Josepha Emanuela Fischera von Erlach mladšího. Roku 1760 zámek získal císař František I. Štěpán. Kolem roku 1900 jej obnovil následník trůnu František Ferdinand. V listopadu 1918 zde pobýval císař Karel I. s rodinou až do odjezdu do švýcarského exilu v březnu 1919. Dnes je zámek součástí Národního parku Donau-Auen; 27hektarový park je celoročně zdarma přístupný, interiéry pouze s průvodcem. Hero fotografie: C.Stadler/Bwag, Eckartsau - Schloss (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schlosseckartsau.at/ueber-schloss-eckartsau/geschichte ; https://www.schlosseckartsau.at/besucherinfos ; https://www.donauauen.at/besuchen/regional/nationalparkstandort-eckartsau ; https://commons.wikimedia.org/wiki/File:Eckartsau_-_Schloss_(1).JPG"
+    },
+    {
       "id": "at-fischamend",
       "name": "Fischamend",
       "country_code": "AT",
@@ -1856,6 +1904,54 @@
       "editorial_notes": "Samostatná městská destinace a okresní město v Mostviertelu na řece Erlauf. Městská kronika spojuje počátky osídlení s rokem 1120; název Scheibbs je poprvé písemně doložen roku 1160. Od roku 1338 bylo sídlo správním centrem rozsáhlých majetků Kartause Gaming a významným místem železného a zásobovacího obchodu pro oblast Erzbergu. Roku 1371 je v listině označeno jako město. Reprezentativní bod: Rathausplatz 48.005640,15.167570; mapový výřez zoom 16. Hlavní fotografie: Calauer, Scheibbs-altstadt.jpg, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.scheibbs.gv.at/Chronik ; https://www.scheibbs.gv.at/Schloss_Scheibbs ; https://www.scheibbs.gv.at/Pfarrkirche_Scheibbs ; https://www.scheibbs.gv.at/Stadtfuehrungen_Scheibbs_im_Fluss_der_Zeit_ ; https://commons.wikimedia.org/wiki/File:Scheibbs-altstadt.jpg .",
       "created_from": "SEO_SEQUENCE.md item 268",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-schloss-hof",
+      "name": "Schloss Hof",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schloss-hof",
+      "source_file": "functions/[lang]/places/austria/schloss-hof.js",
+      "coordinates": {
+        "lat": 48.21389,
+        "lon": 16.93726
+      },
+      "parent_id": "at-marchegg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Schloss Hof",
+        "de": "Schloss Hof",
+        "en": "Schloss Hof",
+        "es": "Palacio de Schloss Hof",
+        "fr": "Château de Schloss Hof",
+        "it": "Palazzo di Schloss Hof",
+        "nl": "Paleis Schloss Hof"
+      },
+      "aliases": [
+        "Schloss Hof",
+        "Schloss Hof Estate",
+        "Palace of Prince Eugene",
+        "Baroque Palace Schloss Hof",
+        "Schloss Hof Engelhartstetten"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro barokní zámecký areál v obci Engelhartstetten. Lokální navigační uzel je nejbližší existující městská stránka Marchegg (parent_id at-marchegg); nejde o tvrzení, že Schloss Hof administrativně leží v Marcheggu. Reprezentativní souřadnice areálu 48.21389,16.93726, mapa zoom 16. Původní čtyřkřídlé opevněné sídlo koupil roku 1725 princ Evžen Savojský a přestavbu zadal Johannu Lucasi von Hildebrandtovi; zahradu navrhl Anton Zinner do sedmi teras. Na stavbě pracovalo více než 800 řemeslníků. Roku 1755 koupila areál Marie Terezie pro manžela Františka Štěpána. V letech 1773–1775 Franz Anton Hillebrandt přidal patro a upravil interiéry. Po vojenském využití a období chátrání začala rozsáhlá revitalizace roku 2002. Hero fotografie: Karl Gruber, SchlossHof-6566.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schlosshof.at/en/about-schloss-hof-estate/schloss-hof-estate/history ; https://www.schlosshof.at/en/about-schloss-hof-estate/schloss-hof-estate ; https://www.habsburger.net/en/locations/schloss-hof ; https://commons.wikimedia.org/wiki/File:SchlossHof-6566.JPG",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "SEO_SEQUENCE.md item 292"
     },
     {
       "id": "at-schoenbrunn",
@@ -24853,55 +24949,7 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-schloss-hof",
-      "name": "Schloss Hof",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/schloss-hof",
-      "source_file": "functions/[lang]/places/austria/schloss-hof.js",
-      "coordinates": {
-        "lat": 48.21389,
-        "lon": 16.93726
-      },
-      "parent_id": "at-marchegg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zámek Schloss Hof",
-        "de": "Schloss Hof",
-        "en": "Schloss Hof",
-        "es": "Palacio de Schloss Hof",
-        "fr": "Château de Schloss Hof",
-        "it": "Palazzo di Schloss Hof",
-        "nl": "Paleis Schloss Hof"
-      },
-      "aliases": [
-        "Schloss Hof",
-        "Schloss Hof Estate",
-        "Palace of Prince Eugene",
-        "Baroque Palace Schloss Hof",
-        "Schloss Hof Engelhartstetten"
-      ],
-      "editorial_notes": "Samostatná památková landing page pro barokní zámecký areál v obci Engelhartstetten. Lokální navigační uzel je nejbližší existující městská stránka Marchegg (parent_id at-marchegg); nejde o tvrzení, že Schloss Hof administrativně leží v Marcheggu. Reprezentativní souřadnice areálu 48.21389,16.93726, mapa zoom 16. Původní čtyřkřídlé opevněné sídlo koupil roku 1725 princ Evžen Savojský a přestavbu zadal Johannu Lucasi von Hildebrandtovi; zahradu navrhl Anton Zinner do sedmi teras. Na stavbě pracovalo více než 800 řemeslníků. Roku 1755 koupila areál Marie Terezie pro manžela Františka Štěpána. V letech 1773–1775 Franz Anton Hillebrandt přidal patro a upravil interiéry. Po vojenském využití a období chátrání začala rozsáhlá revitalizace roku 2002. Hero fotografie: Karl Gruber, SchlossHof-6566.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schlosshof.at/en/about-schloss-hof-estate/schloss-hof-estate/history ; https://www.schlosshof.at/en/about-schloss-hof-estate/schloss-hof-estate ; https://www.habsburger.net/en/locations/schloss-hof ; https://commons.wikimedia.org/wiki/File:SchlossHof-6566.JPG",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "created_from": "SEO_SEQUENCE.md item 292"
     }
   ],
-  "version": 703
+  "version": 704
 }
