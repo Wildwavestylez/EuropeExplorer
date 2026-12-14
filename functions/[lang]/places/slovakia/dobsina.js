@@ -1,3 +1,4 @@
+// Dobšiná city landing page: seven localized SSR variants and a global nearest-eight destination entry.
 import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
 const SITE='https://europe-explorer.org',SLUG='/places/slovakia/dobsina'
 const CITY={lat:'48.82073',lon:'20.36988'},CENTER={lat:'48.819519',lon:'20.363870',zoom:'16'}
