@@ -17,6 +17,11 @@ const PHOTO = {
 const REGION_PATH = '/places/austria/lower-austria'
 const COUNTRY_PATH = '/places/austria'
 
+
+function escapeHtml(value = '') {
+  return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
+}
+
 const LANGS = {
   "cs": {
     "locale": "cs_AT",
