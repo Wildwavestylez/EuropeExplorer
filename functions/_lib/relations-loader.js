@@ -7,6 +7,7 @@ const loaders = {
   "at-basilika-sonntagberg": () => import("../../data/geography/relations/at-basilika-sonntagberg.json", { assert: { type: "json" } }),
   "at-berndorf": () => import("../../data/geography/relations/at-berndorf.json", { assert: { type: "json" } }),
   "at-bruck-an-der-leitha": () => import("../../data/geography/relations/at-bruck-an-der-leitha.json", { assert: { type: "json" } }),
+  "at-ebreichsdorf": () => import("../../data/geography/relations/at-ebreichsdorf.json", { assert: { type: "json" } }),
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),
   "at-gmuend": () => import("../../data/geography/relations/at-gmuend.json", { assert: { type: "json" } }),
   "at-graz": () => import("../../data/geography/relations/at-graz.json", { assert: { type: "json" } }),
