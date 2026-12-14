@@ -442,6 +442,7 @@ const loaders = {
   "sk-vysoke-tatry": () => import("../../data/geography/relations/sk-vysoke-tatry.json", { assert: { type: "json" } }),
   "sk-zadielska-tiesnava": () => import("../../data/geography/relations/sk-zadielska-tiesnava.json", { assert: { type: "json" } }),
   "sk-zarnovica": () => import("../../data/geography/relations/sk-zarnovica.json", { assert: { type: "json" } }),
+  "sk-zemplinska-sirava": () => import("../../data/geography/relations/sk-zemplinska-sirava.json", { assert: { type: "json" } }),
   "sk-ziar-nad-hronom": () => import("../../data/geography/relations/sk-ziar-nad-hronom.json", { assert: { type: "json" } }),
   "sk-zilina": () => import("../../data/geography/relations/sk-zilina.json", { assert: { type: "json" } }),
   "sk-zla-diera": () => import("../../data/geography/relations/sk-zla-diera.json", { assert: { type: "json" } }),
