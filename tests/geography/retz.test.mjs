@@ -1,3 +1,4 @@
+// Focused Retz destination validation; generated relation data is supplied by the feature-branch geography workflow.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
