@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-hainfeld",
+      "name": "Hainfeld",
+      "route": "/places/austria/hainfeld",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.03475,
+        "lon": 15.77316
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hainfeld",
+        "de": "Hainfeld",
+        "en": "Hainfeld",
+        "es": "Hainfeld",
+        "fr": "Hainfeld",
+        "it": "Hainfeld",
+        "nl": "Hainfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hardegg",
       "name": "Hardegg",
       "route": "/places/austria/hardegg",
