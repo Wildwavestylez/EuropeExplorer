@@ -2,12 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
-import shard from "../../data/geography/local-relations/at-schloss-grafenegg.json" with {type:"json"};
+
 import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
 import {onRequestGet} from "../../functions/[lang]/places/austria/schloss-grafenegg.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
+const shard=JSON.parse(readFileSync(new URL("../../data/geography/local-relations/at-schloss-grafenegg.json",import.meta.url),"utf8"));
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/schloss-grafenegg",destination=registry.destinations.find(d=>d.id==="at-schloss-grafenegg");
 const names={cs:"Zámek Grafenegg",de:"Schloss Grafenegg",en:"Grafenegg Castle",es:"Castillo de Grafenegg",fr:"Château de Grafenegg",it:"Castello di Grafenegg",nl:"Kasteel Grafenegg"};
 test("Schloss Grafenegg has seven localized SSR pages and local landmark membership",async()=>{

@@ -45,3 +45,5 @@ export async function onRequestGet({params}){
  ].join("\n");
  return new Response(html,{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=300, s-maxage=1800","x-content-type-options":"nosniff"}});
 }
+
+// Castle visitor access is seasonal; the page directs visitors to the official live visitor information.
