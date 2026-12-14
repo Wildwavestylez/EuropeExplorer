@@ -1,5 +1,5 @@
 {
-  "registry_version": 760,
+  "registry_version": 761,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25139,6 +25139,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace v severním Waldviertelu, nikoli podstránka přírodního parku Hochmoor ani návštěvnického centra UnterWasserReich. Jméno Schremelize je písemně doloženo roku 1179 a může souviset se slovanským označením potoka Braunau. Žulové podloží dalo městu označení Granitstadt a po generace podporovalo kamenictví a průmysl tvrdého kamene. Roku 1582 udělil císař Rudolf II. trhu erb se dvěma propletenými korunovanými hady; zámek Schrems byl postaven roku 1635. Schrems získal městská práva roku 1936. Přírodní park Hochmoor představuje obnovovaná rašeliniště a mokřadní krajinu; Himmelsleiter je dřevěná vyhlídková věž dokončená roku 2002, s plošinou přibližně 18,4 m nad okolním terénem. UnterWasserReich je návštěvnické centrum věnované vodním a mokřadním ekosystémům. Kulturní charakter doplňuje Kunstmuseum Waldviertel a Waldviertler Hoftheater v Pürbachu. Reprezentativní bod: Hauptplatz 48.7835,15.0685, zoom 16. Hero fotografie: Falk2, J35 537 Hochmoor Schrems, Himmelsleiter.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schrems.at/-/historie ; https://www.schrems.at/Stadtamt/Buergerservice/destination-schrems ; https://www.niederoesterreich.at/gemeinde/schrems ; https://www.gedaechtnisdeslandes.at/orte/ort/schrems ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/schremser-hochmoor.html ; https://commons.wikimedia.org/wiki/File:J35_537_Hochmoor_Schrems,_Himmelsleiter.jpg.",
       "created_from": "SEO_SEQUENCE.md item 296",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-retz",
+      "name": "Retz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/retz",
+      "source_file": "functions/[lang]/places/austria/retz.js",
+      "coordinates": {
+        "lat": 48.75692,
+        "lon": 15.95133
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Retz",
+        "de": "Retz",
+        "en": "Retz",
+        "es": "Retz",
+        "fr": "Retz",
+        "it": "Retz",
+        "nl": "Retz"
+      },
+      "aliases": [
+        "Retz",
+        "Stadtgemeinde Retz",
+        "Retz, Niederösterreich",
+        "Retz, Lower Austria",
+        "Retz, Weinviertel",
+        "Retz Austria",
+        "Weinstadt Retz"
+      ],
+      "editorial_notes": "Samostatná městská destinace v severozápadním Weinviertelu v okrese Hollabrunn. Vesnice Recze je doložena roku 1180; plánovaná nová část města vznikla pod Bertholdem z Rabenswalde po roce 1278 a Retz je označován jako město od roku 1305. Privilegia Fridricha III. z roku 1458 podpořila skladování soli a obchod s obilím a vínem. Hussité město dobyli roku 1425; následovala pozdně gotická obnova. Hauptplatz (cca 1,2 ha) charakterizují Verderberhaus v benátské renesanci (1577–1583), sgrafitový dům z roku 1576 a historická radnice. Pod centrem leží historická síť vinných sklepů dlouhá přes 20 km a hluboká až 30 m. Větrný mlýn na Kalvarienbergu byl postaven roku 1772, roku 1833 přestavěn podle nizozemského vzoru, do roku 1925 sloužil k mletí obilí a roku 1928 byl památkově chráněn. Reprezentativní bod: Hauptplatz, 48.756920,15.951330; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Retz - Hauptplatz (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.retz.gv.at/system/web/zusatzseite.aspx?design=cssgraphicmode&detailonr=185174&menuonr=221794683 ; https://www.gedaechtnisdeslandes.at/orte/ort/retz ; https://www.niederoesterreich.at/orte-und-gemeinden/a-retz ; https://commons.wikimedia.org/wiki/File:Retz_-_Hauptplatz_(1).JPG.",
+      "created_from": "SEO_SEQUENCE.md item 298",
       "discovery_scope": "global"
     }
   ],
