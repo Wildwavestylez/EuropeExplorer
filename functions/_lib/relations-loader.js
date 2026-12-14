@@ -3,6 +3,7 @@
 const loaders = {
   "at-amstetten": () => import("../../data/geography/relations/at-amstetten.json", { assert: { type: "json" } }),
   "at-baden": () => import("../../data/geography/relations/at-baden.json", { assert: { type: "json" } }),
+  "at-basilika-sonntagberg": () => import("../../data/geography/relations/at-basilika-sonntagberg.json", { assert: { type: "json" } }),
   "at-bruck-an-der-leitha": () => import("../../data/geography/relations/at-bruck-an-der-leitha.json", { assert: { type: "json" } }),
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),
   "at-gmuend": () => import("../../data/geography/relations/at-gmuend.json", { assert: { type: "json" } }),

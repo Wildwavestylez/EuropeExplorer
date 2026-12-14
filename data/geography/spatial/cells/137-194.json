@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-basilika-sonntagberg",
+      "name": "Basilika Sonntagberg",
+      "route": "/places/austria/basilika-sonntagberg",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.99626,
+        "lon": 14.76262
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bazilika Sonntagberg",
+        "de": "Basilika Sonntagberg",
+        "en": "Sonntagberg Basilica",
+        "es": "Basílica de Sonntagberg",
+        "fr": "Basilique de Sonntagberg",
+        "it": "Basilica di Sonntagberg",
+        "nl": "Basiliek Sonntagberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-waidhofen-an-der-ybbs",
       "name": "Waidhofen an der Ybbs",
       "route": "/places/austria/waidhofen-an-der-ybbs",
