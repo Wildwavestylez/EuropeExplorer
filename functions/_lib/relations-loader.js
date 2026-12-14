@@ -14,6 +14,7 @@ const loaders = {
   "at-durnstein": () => import("../../data/geography/relations/at-durnstein.json", { assert: { type: "json" } }),
   "at-ebreichsdorf": () => import("../../data/geography/relations/at-ebreichsdorf.json", { assert: { type: "json" } }),
   "at-eggenburg": () => import("../../data/geography/relations/at-eggenburg.json", { assert: { type: "json" } }),
+  "at-erlaufsee": () => import("../../data/geography/relations/at-erlaufsee.json", { assert: { type: "json" } }),
   "at-falkenschlucht": () => import("../../data/geography/relations/at-falkenschlucht.json", { assert: { type: "json" } }),
   "at-fischamend": () => import("../../data/geography/relations/at-fischamend.json", { assert: { type: "json" } }),
   "at-ganserndorf": () => import("../../data/geography/relations/at-ganserndorf.json", { assert: { type: "json" } }),
