@@ -9,7 +9,7 @@ import viennaRoute from "../../functions/[lang]/places/austria/vienna.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/hundertwasserhaus",destination=registry.destinations.find(d=>d.id==="at-hundertwasserhaus");
 const names={"cs":"Hundertwasserhaus","de":"Hundertwasserhaus","en":"Hundertwasser House","es":"Casa Hundertwasser","fr":"Maison Hundertwasser","it":"Casa Hundertwasser","nl":"Hundertwasserhuis"};
-function storyFrom(html){const m=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/);assert.ok(m,"editorial story is rendered");return m[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");}
+function storyFrom(html){const start=html.indexOf('<section class="story"');assert.notEqual(start,-1,"editorial story is rendered");const open=html.indexOf("<p>",start);const end=html.indexOf("</p>",open);assert.ok(open>=0&&end>open,"editorial story paragraph is rendered");return html.slice(open+3,end).replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");}
 test("Hundertwasserhaus renders seven localized landmark pages",async()=>{
  assert.ok(destination);assert.equal(destination.type,"landmark");assert.equal(destination.parent_id,"at-vienna");assert.equal(destination.discovery_scope,"local_cluster");assert.equal(destination.local_discovery_mode,"nearest_eight");assert.equal(destination.local_discovery_group,"landmarks");assert.deepEqual(destination.coordinates,{lat:48.207395,lon:16.393843});assert.deepEqual(destination.supported_languages,locales);
  for(const lang of locales){
