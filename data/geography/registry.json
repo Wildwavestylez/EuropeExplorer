@@ -1,5 +1,5 @@
 {
-  "registry_version": 729,
+  "registry_version": 730,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -24098,6 +24098,51 @@
       ],
       "editorial_notes": "Město na západním okraji Mostviertelu v okrese Amstetten, mezi Dunajem a Enží poblíž hranice Horního Rakouska. Obec je písemně doložena na konci 12. století. Dominantou centra je pozdně gotický farní kostel sv. Valentina, jehož dnešní podoba vznikala přibližně v letech 1476–1522. Železniční stanice byla napojena na starou Westbahn roku 1858 a město se vyvinulo v důležitý železniční uzel; městská práva získalo 24. března 1983. Geschichtliches Museum der Stadt St. Valentin prezentuje archeologii regionu, včetně ženského hrobu z halštatské kultury s mimořádnou opaskovou soupravou zhruba z roku 650 př. n. l. Reprezentativní bod historického centra: 48.174970, 14.533150; mapový výřez zoom 17. Hero fotografie: Hans Koberger, letecký snímek farního kostela, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/st-valentin ; https://www.mostviertel.at/gemeinde/st-valentin ; https://www.mostviertel.at/infrastruktur/bahnhof-st-valentin ; https://www.noemuseen.at/museum/detail/geschichtliches-museum-der-stadt-st-valentin-1/ ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_hl._Valentin_St._Valentin_-_DJI_0084_(2).jpg",
       "created_from": "SEO_SEQUENCE.md item 275"
+    },
+    {
+      "id": "at-basilika-sonntagberg",
+      "name": "Basilika Sonntagberg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/basilika-sonntagberg",
+      "source_file": "functions/[lang]/places/austria/basilika-sonntagberg.js",
+      "coordinates": {
+        "lat": 47.99626,
+        "lon": 14.76262
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bazilika Sonntagberg",
+        "de": "Basilika Sonntagberg",
+        "en": "Sonntagberg Basilica",
+        "es": "Basílica de Sonntagberg",
+        "fr": "Basilique de Sonntagberg",
+        "it": "Basilica di Sonntagberg",
+        "nl": "Basiliek Sonntagberg"
+      },
+      "aliases": [
+        "Basilika Sonntagberg",
+        "Wallfahrtsbasilika Sonntagberg",
+        "Wallfahrtskirche zur Heiligsten Dreifaltigkeit und zum Erzengel Michael",
+        "Sonntagberg Pilgrimage Basilica",
+        "Sonntagberg Basilica"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřského uzlu; není městskou stránkou a není přiřazena k Amstettenu. Poutní tradice od kaple založené roku 1440 opatem Benediktem I. ze Seitenstettenu; pozdně gotický kostel z roku 1490. Současná barokní bazilika vznikla 1706–1732 podle Jakoba Prandtauera a Josefa Munggenasta; fresky Daniela Grana z let 1738–1743. Gnadenbild Nejsvětější Trojice z roku 1614; papež Pavel VI. povýšil kostel na basilica minor roku 1964. Reprezentativní bod 47.996260,14.762620 (souřadnice objektu uvedené u licencované letecké fotografie Arcomonte26); mapový zoom 17. Hero fotografie: Arcomonte26, Wallfahrtsbasilika zur Hl. Dreifaltigkeit, Luftbild.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.sonntagberg.at/geschichte/ ; https://www.sonntagberg.at/wallfahrtsgeschichte-basilika-sonntagberg/ ; https://www.bda.gv.at/dam/jcr:8a0acdd4-185a-461f-8d4b-f4d924b61bae/Sonntagberg_Basilika_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Wallfahrtsbasilika_zur_Hl._Dreifaltigkeit,_Luftbild.JPG",
+      "created_from": "SEO_SEQUENCE.md item 276"
     }
   ],
   "version": 701
