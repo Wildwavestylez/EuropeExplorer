@@ -63,7 +63,7 @@ test("Gmünd renders seven-language SSR landing pages with eight nearest destina
     assert.ok(html.includes('"@type":"City"'), language + ": City schema");
     assert.ok(html.includes('"@type":"BreadcrumbList"'), language + ": breadcrumb schema");
     assert.ok(html.includes('property="og:image"'), language + ": social image");
-    assert.ok(html.includes('src="' + "https://upload.wikimedia.org/wikipedia/commons/d/d5/Rathaus_Gmünd.jpg" + '"'), language + ": Gmünd town hall hero");
+    assert.ok(html.includes('src="' + "https://commons.wikimedia.org/wiki/Special:FilePath/Stadtplatz_und_Altes_Rathaus_Gm%C3%BCnd.jpg?width=1600" + '"'), language + ": Gmünd town hall hero");
     assert.ok(html.includes('Wikimedia Commons'), language + ": image attribution");
     assert.ok(html.includes('CC BY 4.0'), language + ": image license");
 
@@ -78,8 +78,8 @@ test("Gmünd renders seven-language SSR landing pages with eight nearest destina
   }
 });
 
-test("Gmünd photo metadata is complete and the public source uses the documented CC0 asset", () => {
-  assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Rathaus_Gmünd.jpg'"));
+test("Gmünd photo metadata is complete and the public source uses the documented CC BY 4.0 asset", () => {
+  assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Stadtplatz_und_Altes_Rathaus_Gm%C3%BCnd.jpg'"));
   assert.ok(source.includes("author: 'Gderwrit'"));
   assert.ok(source.includes("license: 'CC BY 4.0'"));
   assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'"));
