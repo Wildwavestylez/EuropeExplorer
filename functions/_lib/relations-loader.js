@@ -440,6 +440,7 @@ const loaders = {
   "sk-vranov-nad-toplou": () => import("../../data/geography/relations/sk-vranov-nad-toplou.json", { assert: { type: "json" } }),
   "sk-vrutky": () => import("../../data/geography/relations/sk-vrutky.json", { assert: { type: "json" } }),
   "sk-vysoke-tatry": () => import("../../data/geography/relations/sk-vysoke-tatry.json", { assert: { type: "json" } }),
+  "sk-zadielska-tiesnava": () => import("../../data/geography/relations/sk-zadielska-tiesnava.json", { assert: { type: "json" } }),
   "sk-zarnovica": () => import("../../data/geography/relations/sk-zarnovica.json", { assert: { type: "json" } }),
   "sk-ziar-nad-hronom": () => import("../../data/geography/relations/sk-ziar-nad-hronom.json", { assert: { type: "json" } }),
   "sk-zilina": () => import("../../data/geography/relations/sk-zilina.json", { assert: { type: "json" } }),

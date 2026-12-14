@@ -316,6 +316,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-zadielska-tiesnava",
+      "name": "Zádielska tiesňava",
+      "route": "/places/slovakia/zadielska-tiesnava",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.633611,
+        "lon": 20.821389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zádielská tiesňava",
+        "de": "Zádiel-Schlucht",
+        "en": "Zádiel Gorge",
+        "es": "Garganta de Zádiel",
+        "fr": "Gorge de Zádiel",
+        "it": "Gola di Zádiel",
+        "nl": "Zádiel-kloof"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
