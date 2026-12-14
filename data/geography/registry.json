@@ -1,5 +1,5 @@
 {
-  "registry_version": 673,
+  "registry_version": 674,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22667,6 +22667,57 @@
       ],
       "editorial_notes": "Samostatná muzejní stránka ve vídeňském lokálním clusteru landmarks; není novou městskou stránkou a nepatří do globální evropské discovery sítě. Grafická sbírka vznikala od roku 1776 díky vévodovi Albertovi Sasko-Těšínskému a jeho manželce Marii Kristině. Palác stojí na někdejší augustiniánské baště; rezidence byla v 19. století upravována a po smrti zakladatele přešla do habsburského majetku. Dnes propojuje historické reprezentační sály s výstavami od renesance po současnost. K ikonickým dílům patří Dürerův Zajíc, kresby Michelangela, grafiky Rembrandta a díla Moneta, Picassa a Schieleho. Reprezentativní bod 48.204577,16.369066 odpovídá poloze paláce Albertinaplatz 1; mapový výřez zoom 17. Hero fotografie: AlbertinaPresse, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.albertina.at/en/organization/profile/ ; https://www.albertina.info/en/research/drawing-print/history/ ; https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/albertina-338608 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/Imperial-Palace-Vienna/Albertina.html ; https://commons.wikimedia.org/wiki/File:Au%C3%9Fenansicht_der_Albertina_Wien.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 342375cd-ff9b-4419-be15-57ad0acaeddc, commit 463fe823c2bb39cad3d4250dbf7a3e8ab07c8225, všechny fáze success.",
       "created_from": "SEO_SEQUENCE.md item 244",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-prater",
+      "name": "Vienna Prater and Giant Ferris Wheel",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/prater",
+      "source_file": "functions/[lang]/places/austria/prater.js",
+      "coordinates": {
+        "lat": 48.21665,
+        "lon": 16.39589
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vídeňský Prater a obří ruské kolo",
+        "de": "Wiener Prater und Riesenrad",
+        "en": "Vienna Prater and Giant Ferris Wheel",
+        "es": "Prater de Viena y noria gigante",
+        "fr": "Prater de Vienne et grande roue",
+        "it": "Prater di Vienna e ruota panoramica",
+        "nl": "Weense Prater en reuzenrad"
+      },
+      "aliases": [
+        "Wiener Prater",
+        "Vienna Prater",
+        "Prater Vienna",
+        "Wurstelprater",
+        "Wiener Riesenrad",
+        "Vienna Giant Ferris Wheel",
+        "Giant Ferris Wheel Vienna",
+        "Prater Wien"
+      ],
+      "editorial_notes": "Samostatná vídeňská návštěvnická oblast a památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. Prater byl původně císařským loveckým územím; Josef II. jej zpřístupnil veřejnosti 7. dubna 1766. Roku 1873 se zde konala vídeňská světová výstava. Obří ruské kolo bylo postaveno roku 1897 k padesátému výročí vlády Františka Josefa I.; výška 64,75 m, původně 30 kabin. Za druhé světové války těžce poškozeno, po obnově znovu uvedeno do provozu roku 1947 s 15 kabinami. Reprezentativní bod 48.21665,16.39589, Riesenradplatz 1, 1020 Wien; mapa zoom 16. Hero fotografie: Karl Döringer, Wikimedia Commons, CC BY-SA 4.0, soubor Prater.jpg, rozměry 4000×3000. Ověřené zdroje: https://www.praterwien.com/en/prater/geschichte/ ; https://www.praterwien.com/en/attractions/details/vienna-giant-ferris-wheel ; https://www.wien.info/en/see-do/prater/giant-ferris-wheel-fun-facts-347044 ; https://www.wien.info/en/see-do/prater ; https://wienerriesenrad.com/en/history/ ; https://commons.wikimedia.org/wiki/File:Prater.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks.",
+      "created_from": "SEO_SEQUENCE.md item 245",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
