@@ -319,7 +319,7 @@ První společně potvrzené destinace v pořadí výroby:
 302. Drosendorf-Zissersdorf — HOTOVO
 303. Geras — HOTOVO
 304. Gars am Kamp — HOTOVO
-305. Stockerau
+305. Stockerau — HOTOVO
 306. Gerasdorf bei Wien
 307. Leobendorf – Burg Kreuzenstein
 308. Dürnstein

@@ -1,4 +1,4 @@
-// Shared SSR contract: seven localized Stockerau variants. The map opens on the historic centre and castle hill. The hero panorama shows the castle ruins and former Church of St Gertrude.
+// Shared SSR contract: seven localized Stockerau variants. The map opens on the historic centre and the landmark tower of St Stephen’s parish church.
 import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
