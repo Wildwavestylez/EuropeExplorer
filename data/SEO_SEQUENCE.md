@@ -1357,4 +1357,22 @@ První společně potvrzené destinace v pořadí výroby:
 1340. Neukirchen beim Heiligen Blut – historické pohraniční poutní městečko s mariánskou poutní tradicí
 1341. Marienmünster Chammünster – významný historický kostelní areál s gotickým kostelem a raně středověkými kořeny
 1342. Biertor Cham – dochovaná středověká městská brána Chamu s příběhem proměny z Burgtoru na pivovarskou bránu a dramatickým poškozením v roce 1742
+1343. Neumarkt in der Oberpfalz – velké okresní město s historickým náměstím, Münster St. Johannes, falckraběcím zámkem a výrazným kulturním dědictvím
+1344. Berching – mimořádně zachovalé středověké město s téměř kompletním městským opevněním, věžemi, branami a historickými uličkami
+1345. Dietfurt an der Altmühl – historické město v údolí Altmühlu, známé jako město sedmi údolí, s tradičním centrem a sakrálními památkami
+1346. Freystadt – historické město s opevněným centrem a významnou barokní poutní tradicí
+1347. Parsberg – historické město s dominantním hradním a zámeckým areálem a dědictvím někdejšího rytířského panství
+1348. Velburg – historické město v krajině Bavorského Jury s tradičním centrem, hradními pozůstatky a vápencovou krajinou
+1349. Breitenbrunn – historický trh v údolí Breitenbrunner Laber, obklopený krajinou vápencových kopců a lesů
+1350. Hohenfels – historický trh s venkovským charakterem a stopami někdejšího hradního a šlechtického dědictví
+1351. Lauterhofen – starobylé tržní sídlo na historických cestách mezi Norimberkem a Horní Falcí s tradičním centrem a sakrálními památkami
+1352. Lupburg – historický trh s výrazným hradem z 12. století nad obcí a dochovaným historickým jádrem
+1353. Postbauer-Heng – tržní obec na severu okresu s historickými místními částmi a polohou na okraji Norimberské pánve
+1354. Pyrbaum – historický trh s tradičním centrem a venkovskou kulturní krajinou severní části okresu
+1355. Burgruine Wolfstein – hradní zřícenina nad Neumarktem, poprvé písemně doložená roku 1120, s panoramatickými výhledy na město a okolní krajinu
+1356. Benediktinerabtei Plankstetten – benediktinské opatství u Berchingu s dlouhou duchovní tradicí, historickým klášterním areálem a významnou sakrální architekturou
+1357. Wallfahrtskirche Maria Hilf Freystadt – barokní poutní kostel z počátku 18. století s výraznou kupolí a uměleckou výzdobou spojenou s bratry Asamovými
+1358. Burg Parsberg – dochovaný hradní a zámecký areál, připomínající dějiny rytířského rodu Parsbergů a tvořící dominantu města
+1359. Wallfahrtskirche Maria Heil der Kranken am Habsberg – rokokový poutní kostel z 18. století na výrazném návrší s dlouhou poutní tradicí a výhledy do krajiny
+1360. Ludwig-Donau-Main-Kanal – historická vodní cesta z 19. století s dochovanými plavebními komorami a technickými památkami mezi Dunajem a Mohanem
 <!-- SEQUENCE_END -->
