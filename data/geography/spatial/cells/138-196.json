@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-mistelbach",
+      "name": "Mistelbach",
+      "route": "/places/austria/mistelbach",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.569372,
+        "lon": 16.572342
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mistelbach",
+        "de": "Mistelbach",
+        "en": "Mistelbach",
+        "es": "Mistelbach",
+        "fr": "Mistelbach",
+        "it": "Mistelbach",
+        "nl": "Mistelbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vienna",
       "name": "Vienna",
       "route": "/places/austria/vienna",
