@@ -279,7 +279,7 @@ První společně potvrzené destinace v pořadí výroby:
 262. Lilienfeld — HOTOVO
 263. Melk — HOTOVO
 264. Mistelbach — HOTOVO
-265. Mödling
+265. Mödling — HOTOVO
 266. Neunkirchen
 267. St. Pölten
 268. Scheibbs
