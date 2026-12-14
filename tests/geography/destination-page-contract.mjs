@@ -383,6 +383,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/sobrance.js', slug: '/places/slovakia/sobrance', name: 'Sobrance', lat: '48.7447', lon: '22.1807', mapLat: '48.7463006', mapLon: '22.1789641', entityType: 'City' },
   { file: 'slovakia/spisska-nova-ves.js', slug: '/places/slovakia/spisska-nova-ves', name: 'Spišská Nová Ves', lat: '48.943689', lon: '20.568331', mapLat: '48.943689', mapLon: '20.568331', entityType: 'City' },
   { file: 'slovakia/trebisov.js', slug: '/places/slovakia/trebisov', name: 'Trebišov', lat: '48.6325', lon: '21.7125', mapLat: '48.6221', mapLon: '21.7266', entityType: 'City' },
+  { file: 'slovakia/velke-kapusany.js', slug: '/places/slovakia/velke-kapusany', name: 'Veľké Kapušany', lat: '48.55197', lon: '22.08036', mapLat: '48.5535', mapLon: '22.0728', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
@@ -390,11 +391,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || [  { file: "slovakia/levoca.js", slug: "/places/slovakia/levoca", name: "Levoča", lat: "49.0260", lon: "20.5888", mapLat: "49.0260", mapLon: "20.5888", entityType: "City" },
-  { file: "slovakia/medzilaborce.js", slug: "/places/slovakia/medzilaborce", name: "Medzilaborce", lat: "49.2689", lon: "21.9050", mapLat: "49.2689", mapLon: "21.9050", entityType: "City" },
-  { file: 'slovakia/spisska-stara-ves.js', slug: '/places/slovakia/spisska-stara-ves', name: 'Spišská Stará Ves', lat: '49.383344', lon: '20.358365', mapLat: '49.384867', mapLon: '20.360992', entityType: 'City' },
-  { file: 'slovakia/velke-kapusany.js', slug: '/places/slovakia/velke-kapusany', name: 'Veľké Kapušany', lat: '48.55197', lon: '22.08036', mapLat: '48.5535', mapLon: '22.0728', entityType: 'City' },
-]).length
+  const count = (pattern) => (html.match(pattern) || []).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
