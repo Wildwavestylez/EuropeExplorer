@@ -1,5 +1,5 @@
 {
-  "registry_version": 768,
+  "registry_version": 769,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25519,7 +25519,54 @@
       "editorial_notes": "Samostatná městská destinace v okrese Korneuburg v Dolním Rakousku na okraji Weinviertelu nedaleko Dunaje. První písemná zmínka pochází z roku 1012 v souvislosti se sv. Kolomanem; farnost je doložena roku 1014. Císař Friedrich III. udělil Stockerau tržní právo 5. dubna 1465. Dominantou historického centra je 88 metrů vysoká barokní věž farního kostela sv. Štěpána, vystavěná v letech 1722–1725; loď kostela následovala 1777–1778. Železniční trať z Jedlesee byla otevřena roku 1841. Stockerau se spojilo s Grafendorfem a 29. srpna 1893 získalo městský status. Básník Nikolaus Lenau zde žil u dědečka v letech 1818–1822 a podle městské historie ho mohly inspirovat okolní dunajské luhy k Schilflieder. Mapový bod Stadtpfarrkirche St. Stephan: 48.386100, 16.211300; zoom 17. Hero fotografie: C. Stadler/Bwag, Stockerau.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stockerau.at/Geschichte_der_Stadt_Stockerau ; https://www.stockerau.at/Kirchengeschichte ; https://www.stockerau.at/Stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:Stockerau.JPG.",
       "created_from": "SEO_SEQUENCE.md item 305",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-gerasdorf-bei-wien",
+      "name": "Gerasdorf bei Wien",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gerasdorf-bei-wien",
+      "source_file": "functions/[lang]/places/austria/gerasdorf-bei-wien.js",
+      "coordinates": {
+        "lat": 48.29484,
+        "lon": 16.47138
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gerasdorf bei Wien",
+        "de": "Gerasdorf bei Wien",
+        "en": "Gerasdorf bei Wien",
+        "es": "Gerasdorf bei Wien",
+        "fr": "Gerasdorf bei Wien",
+        "it": "Gerasdorf bei Wien",
+        "nl": "Gerasdorf bei Wien"
+      },
+      "aliases": [
+        "Gerasdorf bei Wien",
+        "Gerasdorf",
+        "Stadtgemeinde Gerasdorf bei Wien",
+        "Gerasdorf bei Wien, Niederösterreich",
+        "Gerasdorf bei Wien, Lower Austria",
+        "Gerasdorf, Marchfeld"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Korneuburg na severním okraji Vídně. Městská obec má pět částí: Gerasdorf, Seyring, Kapellerfeld, Oberlisse a Föhrenhain. Gerasdorf je písemně doložen kolem roku 1200 jako Gerhartesdorf, Seyring roku 1240. Zámek Seyring získal dnešní klasicistní podobu koncem 18. století. Gerasdorf bylo roku 1938 připojeno k Vídni, roku 1954 se vrátilo do Dolního Rakouska a 1. ledna 1972 se spojilo se Seyringem. Tržní obec od roku 1992, město od roku 1999. Marchfeldkanal protéká městským územím v délce přibližně 5 km a podél něj vedou pěší a cyklistické trasy. Reprezentativní mapový bod: farní kostel sv. Petra a Pavla, 48.294840, 16.471380; zoom 17. Hero fotografie: C.Stadler/Bwag, Gerasdorf bei Wien - Kirche hll. Petrus und Paulus (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Geschichte/Chronik ; https://www.gerasdorf-wien.gv.at/Chronik ; https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Statistik_Zahlen_Fakten ; https://www.erzdioezese-wien.at/Gerasdorf-Wien ; https://commons.wikimedia.org/wiki/File:Gerasdorf_bei_Wien_-_Kirche_hll._Petrus_und_Paulus_%282%29.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 306",
+      "discovery_scope": "global"
     }
   ],
-  "version": 706
+  "version": 707
 }
