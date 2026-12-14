@@ -232,7 +232,7 @@ První společně potvrzené destinace v pořadí výroby:
 215. Opálové bane Dubník — HOTOVO
 216. Červený kláštor — HOTOVO
 217. Duklianske bojiště a památník — HOTOVO
-218. Gelnica
+218. Gelnica — HOTOVO
 219. Michalovce
 220. Rožňava
 221. Sobrance
