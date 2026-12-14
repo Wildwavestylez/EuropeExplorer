@@ -54,6 +54,7 @@ const loaders = {
   "at-traiskirchen": () => import("../../data/geography/relations/at-traiskirchen.json", { assert: { type: "json" } }),
   "at-tulln-an-der-donau": () => import("../../data/geography/relations/at-tulln-an-der-donau.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
+  "at-wachau-cultural-landscape": () => import("../../data/geography/relations/at-wachau-cultural-landscape.json", { assert: { type: "json" } }),
   "at-waidhofen-an-der-thaya": () => import("../../data/geography/relations/at-waidhofen-an-der-thaya.json", { assert: { type: "json" } }),
   "at-waidhofen-an-der-ybbs": () => import("../../data/geography/relations/at-waidhofen-an-der-ybbs.json", { assert: { type: "json" } }),
   "at-weissenkirchen-in-der-wachau": () => import("../../data/geography/relations/at-weissenkirchen-in-der-wachau.json", { assert: { type: "json" } }),
