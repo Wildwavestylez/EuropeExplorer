@@ -329,7 +329,7 @@ První společně potvrzené destinace v pořadí výroby:
 312. Wachau – kulturní krajina UNESCO — HOTOVO
 313. Stift Göttweig — HOTOVO
 314. Schloss Grafenegg — HOTOVO
-315. Hainfeld
+315. Hainfeld — HOTOVO
 316. Traisen
 317. Annaberg
 318. Mitterbach am Erlaufsee
