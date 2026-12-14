@@ -264,7 +264,7 @@ První společně potvrzené destinace v pořadí výroby:
 247. MuseumsQuartier — HOTOVO
 248. Karlskirche (Kostel sv. Karla Boromejského) — HOTOVO
 249. Hundertwasserhaus — HOTOVO
-250. Musikverein
+250. Musikverein — HOTOVO
 251. Vídeňská radnice (Rathaus)
 252. Dolní Rakousko – regionální rozcestník
 253. Amstetten
