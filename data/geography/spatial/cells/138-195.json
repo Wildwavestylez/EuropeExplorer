@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-schrems",
+      "name": "Schrems",
+      "route": "/places/austria/schrems",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7835,
+        "lon": 15.0685
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schrems",
+        "de": "Schrems",
+        "en": "Schrems",
+        "es": "Schrems",
+        "fr": "Schrems",
+        "it": "Schrems",
+        "nl": "Schrems"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-st-poelten",
       "name": "St. Pölten",
       "route": "/places/austria/st-poelten",
