@@ -8,6 +8,7 @@ const DESTINATION_ID = 'at-deutsch-wagram'
 const CENTER = { lat: '48.296640', lon: '16.557070', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Deutsch-Wagram city landing page: seven localized SSR variants and map deep link.
+// Representative coordinates frame the historic parish church and old town centre.
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/e/e1/Deutsch-Wagram_-_Kirche_%282%29.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Deutsch-Wagram_-_Kirche_(2).JPG',
