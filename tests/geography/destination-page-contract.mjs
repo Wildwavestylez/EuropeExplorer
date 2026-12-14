@@ -393,6 +393,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/kastiel-betliar.js', slug: '/places/slovakia/kastiel-betliar', name: 'Kaštieľ Betliar', lat: '48.706278', lon: '20.510389', mapLat: '48.706278', mapLon: '20.510389', entityType: 'TouristAttraction' },
   { file: 'slovakia/premonstratsky-klaster-jasov.js', slug: '/places/slovakia/premonstratsky-klaster-jasov', name: 'Premonstrátský klášter v Jasově', lat: '48.682330', lon: '20.967240', mapLat: '48.682330', mapLon: '20.967240', entityType: 'TouristAttraction' },
   { file: 'slovakia/turniansky-hrad.js', slug: '/places/slovakia/turniansky-hrad', name: 'Turnianský hrad', lat: '48.610970', lon: '20.874540', mapLat: '48.610970', mapLon: '20.874540', entityType: 'TouristAttraction' },
+  { file: 'slovakia/hrad-slanec.js', slug: '/places/slovakia/hrad-slanec', name: 'Hrad Slanec', lat: '48.637255', lon: '21.470663', mapLat: '48.637255', mapLon: '21.470663', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
