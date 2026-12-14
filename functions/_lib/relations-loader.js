@@ -428,6 +428,7 @@ const loaders = {
   "sk-turcianske-teplice": () => import("../../data/geography/relations/sk-turcianske-teplice.json", { assert: { type: "json" } }),
   "sk-turzovka": () => import("../../data/geography/relations/sk-turzovka.json", { assert: { type: "json" } }),
   "sk-tvrdosin": () => import("../../data/geography/relations/sk-tvrdosin.json", { assert: { type: "json" } }),
+  "sk-velke-kapusany": () => import("../../data/geography/relations/sk-velke-kapusany.json", { assert: { type: "json" } }),
   "sk-velky-krtis": () => import("../../data/geography/relations/sk-velky-krtis.json", { assert: { type: "json" } }),
   "sk-velky-meder": () => import("../../data/geography/relations/sk-velky-meder.json", { assert: { type: "json" } }),
   "sk-viglassky-zamok": () => import("../../data/geography/relations/sk-viglassky-zamok.json", { assert: { type: "json" } }),
