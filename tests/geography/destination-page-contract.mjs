@@ -414,6 +414,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/gaenserndorf.js', slug: '/places/austria/gaenserndorf', name: 'Gänserndorf', lat: '48.34009', lon: '16.71695', mapLat: '48.34009', mapLon: '16.71695', entityType: 'City' },
   { file: 'austria/gmuend.js', slug: '/places/austria/gmuend', name: 'Gmünd', lat: '48.772891', lon: '14.985475', mapLat: '48.772891', mapLon: '14.985475', entityType: 'City' },
   { file: 'austria/hollabrunn.js', slug: '/places/austria/hollabrunn', name: 'Hollabrunn', lat: '48.56182', lon: '16.07911', mapLat: '48.56182', mapLon: '16.07911', entityType: 'City' },
+  { file: 'austria/horn.js', slug: '/places/austria/horn', name: 'Horn', lat: '48.663573', lon: '15.656300', mapLat: '48.663573', mapLon: '15.656300', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {

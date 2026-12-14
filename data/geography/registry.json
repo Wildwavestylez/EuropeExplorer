@@ -1,5 +1,5 @@
 {
-  "registry_version": 709,
+  "registry_version": 710,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -50,6 +50,151 @@
   ],
   "destinations": [
     {
+      "id": "at-albertina",
+      "name": "Albertina",
+      "country_code": "AT",
+      "type": "museum",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/albertina",
+      "source_file": "functions/[lang]/places/austria/albertina.js",
+      "coordinates": {
+        "lat": 48.204577,
+        "lon": 16.369066
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albertina",
+        "de": "Albertina",
+        "en": "Albertina",
+        "es": "Albertina",
+        "fr": "Albertina",
+        "it": "Albertina",
+        "nl": "Albertina"
+      },
+      "aliases": [
+        "Albertina",
+        "Albertina Museum",
+        "Albertina Vienna",
+        "Palais Erzherzog Albrecht",
+        "Palais Albertina",
+        "Albertina Museum Wien",
+        "Albertina Museum Vienna",
+        "Albertina de Viena",
+        "Albertina Palace"
+      ],
+      "editorial_notes": "Samostatná muzejní stránka ve vídeňském lokálním clusteru landmarks; není novou městskou stránkou a nepatří do globální evropské discovery sítě. Grafická sbírka vznikala od roku 1776 díky vévodovi Albertovi Sasko-Těšínskému a jeho manželce Marii Kristině. Palác stojí na někdejší augustiniánské baště; rezidence byla v 19. století upravována a po smrti zakladatele přešla do habsburského majetku. Dnes propojuje historické reprezentační sály s výstavami od renesance po současnost. K ikonickým dílům patří Dürerův Zajíc, kresby Michelangela, grafiky Rembrandta a díla Moneta, Picassa a Schieleho. Reprezentativní bod 48.204577,16.369066 odpovídá poloze paláce Albertinaplatz 1; mapový výřez zoom 17. Hero fotografie: AlbertinaPresse, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.albertina.at/en/organization/profile/ ; https://www.albertina.info/en/research/drawing-print/history/ ; https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/albertina-338608 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/Imperial-Palace-Vienna/Albertina.html ; https://commons.wikimedia.org/wiki/File:Au%C3%9Fenansicht_der_Albertina_Wien.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 342375cd-ff9b-4419-be15-57ad0acaeddc, commit 463fe823c2bb39cad3d4250dbf7a3e8ab07c8225, všechny fáze success.",
+      "created_from": "SEO_SEQUENCE.md item 244",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-amstetten",
+      "name": "Amstetten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/amstetten",
+      "source_file": "functions/[lang]/places/austria/amstetten.js",
+      "coordinates": {
+        "lat": 48.12298,
+        "lon": 14.87121
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Amstetten",
+        "de": "Amstetten",
+        "en": "Amstetten",
+        "es": "Amstetten",
+        "fr": "Amstetten",
+        "it": "Amstetten",
+        "nl": "Amstetten"
+      },
+      "aliases": [
+        "Amstetten",
+        "Stadtgemeinde Amstetten",
+        "Amstetten in Niederösterreich",
+        "Amstetten, Mostviertel"
+      ],
+      "editorial_notes": "Historické tržní město v jihozápadním Dolním Rakousku a regionální centrum Mostviertelu. Farnost sv. Štěpána vznikla v 11. století; tržní právo potvrdil král Rudolf roku 1276. Železniční spojení Westbahn (1858) a Kronprinz-Rudolf-Bahn (1872) urychlilo růst; po požáru roku 1877 získalo Amstetten roku 1897 městská práva. Charakteristickými stavbami jsou radnice z roku 1898 a vodárenská věž z roku 1908. Součástí dnešní obce je Ulmerfeld s hradem, jehož výstavba začala na konci 12. století.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-baden",
+      "name": "Baden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/baden",
+      "source_file": "functions/[lang]/places/austria/baden.js",
+      "coordinates": {
+        "lat": 48.01018,
+        "lon": 16.23207
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden",
+        "de": "Baden bei Wien",
+        "en": "Baden bei Vienna",
+        "es": "Baden bei Viena",
+        "fr": "Baden près de Vienne",
+        "it": "Baden presso Vienna",
+        "nl": "Baden bij Wenen"
+      },
+      "aliases": [
+        "Baden bei Wien",
+        "Baden",
+        "Baden near Vienna",
+        "Baden bei Vienna",
+        "Baden bei Wien, Niederösterreich",
+        "Baden bei Wenen",
+        "Baden, UNESCO spa town in Lower Austria"
+      ],
+      "editorial_notes": "Historická lázeňská městská destinace na okraji Wienerwaldu, přibližně 25 km jižně od Vídně. Sirné termální prameny využívali již Římané; v habsburské době se Baden stalo významným lázeňským centrem a letním sídlem císařského dvora, zejména za Františka I. Po požáru roku 1812 získalo centrum klasicistní a biedermeierovskou podobu spojenou s Josephem Kornhäuselem. Lázeňský celek zahrnuje Kurpark, Kurhaus, Trinkhalle, divadla, vily a zahrady. Beethoven v Badenu opakovaně pobýval a pracoval zde na části Deváté symfonie. Baden je od roku 2021 součástí transnacionální sériové památky UNESCO Great Spa Towns of Europe. Reprezentativní bod 48.01018,16.23207 u historického Kurhausu; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, soubor Baden bei Wien - Casino (4).JPG. Zdroje: UNESCO World Heritage Centre https://whc.unesco.org/en/list/1613/ ; Österreichische UNESCO-Kommission https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/great-spa-towns-of-europe ; Tourismusverein Baden https://tourismusverein-baden.at/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Baden_bei_Wien_-_Casino_(4).JPG. Map deep link: 48.01018,16.23207, zoom 16; the hero asset depicts the historic Kurhaus ensemble, not a generic city panorama.",
+      "created_from": "SEO_SEQUENCE.md item 254",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-belvedere",
       "name": "Belvedere",
       "country_code": "AT",
@@ -99,6 +244,149 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-bruck-an-der-leitha",
+      "name": "Bruck an der Leitha",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bruck-an-der-leitha",
+      "source_file": "functions/[lang]/places/austria/bruck-an-der-leitha.js",
+      "coordinates": {
+        "lat": 48.02605,
+        "lon": 16.77935
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bruck an der Leitha",
+        "de": "Bruck an der Leitha",
+        "en": "Bruck an der Leitha",
+        "es": "Bruck an der Leitha",
+        "fr": "Bruck an der Leitha",
+        "it": "Bruck an der Leitha",
+        "nl": "Bruck an der Leitha"
+      },
+      "aliases": [
+        "Bruck an der Leitha",
+        "Bruck an der Leitha, Lower Austria",
+        "Bruck an der Leitha, Niederösterreich",
+        "Bruck an der Leitha, Austria",
+        "Bruck an der Leitha, Österreich",
+        "Bruck a. d. Leitha"
+      ],
+      "editorial_notes": "Městská destinace v Dolním Rakousku na řece Leitha, historicky na hranici mezi Dolními Rakousy a Uhrami. Místo je doloženo roku 1074 jako Ascherichsbrugge, městský status je doložen roku 1239. Kolem roku 1200 vzniklo plánovitě opevněné sídlo; městské zdroje uvádějí, že se dochovalo přibližně 80 % fortifikačního systému. Schloss Prugg vznikl ve 12. století jako pevnost; od roku 1625 patřil rodině Harrachů. Barokní přestavba je spojena s Johannem Lukas von Hildebrandtem, v letech 1854–1858 jej Edward Buckton Lamb upravil v romantickém tudorovském stylu. Přilehlý Harrachpark je anglický krajinářský park. Hlavní náměstí má barokní kostel Nejsvětější Trojice, mariánský sloup a historické kašny. Reprezentativní bod je na Hauptplatz 48.02605,16.77935, zoom 16; fotografie zámku zachycuje objekt na 48.02552,16.78266. Hero foto: C.Stadler/Bwag, Wikimedia Commons, soubor Bruck an der Leitha - Schloss Prugg (3).JPG, CC BY-SA 4.0. Zdroje: město Bruck an der Leitha https://www.bruck-leitha.gv.at/Historisches_2 ; https://www.bruck-leitha.gv.at/Unsere_Stadt ; https://www.bruck-leitha.gv.at/Sehenswuerdigkeiten ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bruck_an_der_Leitha_-_Schloss_Prugg_(3).JPG .",
+      "created_from": "SEO_SEQUENCE.md item 255",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-ganserndorf",
+      "name": "Gänserndorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gaenserndorf",
+      "source_file": "functions/[lang]/places/austria/gaenserndorf.js",
+      "coordinates": {
+        "lat": 48.34009,
+        "lon": 16.71695
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gänserndorf",
+        "de": "Gänserndorf",
+        "en": "Gänserndorf",
+        "es": "Gänserndorf",
+        "fr": "Gänserndorf",
+        "it": "Gänserndorf",
+        "nl": "Gänserndorf"
+      },
+      "aliases": [
+        "Gänserndorf",
+        "Gaenserndorf",
+        "Gänserndorf, Lower Austria",
+        "Gänserndorf, Niederösterreich",
+        "Gänserndorf, Austria",
+        "Gänserndorf, Österreich",
+        "Unter-Gänserndorf",
+        "Unter Gänserndorf im Marchfeld"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v Dolním Rakousku, v krajině Marchfeld. Obec je poprvé doložena 10. února 1115 jako Genstribindorf; Husa je heraldickým zvířetem a symbolem města; její živé i umělecké podoby se objevují ve veřejném prostoru i v krajinném parku. Železniční stanice na Kaiser-Ferdinand-Nordbahn byla otevřena roku 1838, týdenní trh získal tržní právo roku 1853 a městská práva byla udělena roku 1958. Dnešní radnice sídlí v někdejším Edelhofu s jádrem přibližně z roku 1650; obec budovu získala roku 1924 a přestavěla ji v roce 1925. K místní identitě patří umělecké sloupy (Stadt der Säulen) a Landschaftspark, renaturalizované území o rozloze 83 000 m² založené roku 2006 s husím rybníkem a pěšími cestami. Reprezentativní mapový bod: Rathaus Gänserndorf 48.34009,16.71695, zoom 16. Hero fotografie: © Manuela Gößnitzer, Wikimedia Commons, Gänserndorf,Rathaus.JPG, CC BY-SA 4.0. Zdroje: https://www.gaenserndorf.at/historisches/ ; https://www.gaenserndorf.at/chronik/ ; https://www.gaenserndorf.at/landschaftspark/ ; https://www.gaenserndorf.at/ ; https://www.gaenserndorf.at/wp-content/uploads/2025/09/20220615_EAW_Bestand_Rathaus_Gsdf_GESAMT_unterzeichnet_komprimiert.pdf ; https://commons.wikimedia.org/wiki/File:G%C3%A4nserndorf%2CRathaus.JPG .",
+      "created_from": "SEO_SEQUENCE.md item 256",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gmuend",
+      "name": "Gmünd",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gmuend",
+      "source_file": "functions/[lang]/places/austria/gmuend.js",
+      "coordinates": {
+        "lat": 48.772891,
+        "lon": 14.985475
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gmünd",
+        "de": "Gmünd",
+        "en": "Gmünd",
+        "es": "Gmünd",
+        "fr": "Gmünd",
+        "it": "Gmünd",
+        "nl": "Gmünd"
+      },
+      "aliases": [
+        "Gmünd",
+        "Gmünd in Niederösterreich",
+        "Gmünd, Lower Austria",
+        "Gmünd, Austria",
+        "Gmünd an der Lainsitz",
+        "Gmünd bei České Velenice"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v severozápadním Waldviertelu na hranici s Českem. Název souvisí se soutokem Lainsitz a Braunaubach (Gemünde). Hadmar II. von Kuenring založil hradní a pohraniční sídlo kolem roku 1200; městský status je doložen roku 1311. Historický Stadtplatz má středověký půdorys, renesanční radnici z 16. století a sgrafitové domy. Franz-Josefs-Bahn proměnila Gmünd v železniční uzel. Po první světové válce připadlo nádraží a část zázemí Československu a vznikly České Velenice; hranice se znovu otevřela v roce 1989. Reprezentativní bod: Stadtplatz 48.77289,14.98548, zoom 16. Hero fotografie: Gderwrit, Wikimedia Commons, Stadtplatz und Altes Rathaus Gmünd.jpg, CC BY 4.0. Zdroje: https://www.gmuend.at/de/Tourismus ; https://www.gmuend.at/de/Chronologie ; https://www.gmuend.at/de/Stadtplatz_5 ; https://www.bda.gv.at/dam/jcr%3A523949b4-28d9-47c5-a693-6daf97e968b3/Gmuend_Stadtzentrum_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Stadtplatz_und_Altes_Rathaus_Gmünd.jpg .",
+      "created_from": "SEO_SEQUENCE.md item 257",
+      "discovery_scope": "global"
     },
     {
       "id": "at-graz",
@@ -197,6 +485,197 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-hollabrunn",
+      "name": "Hollabrunn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hollabrunn",
+      "source_file": "functions/[lang]/places/austria/hollabrunn.js",
+      "coordinates": {
+        "lat": 48.56182,
+        "lon": 16.07911
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hollabrunn",
+        "de": "Hollabrunn",
+        "en": "Hollabrunn",
+        "es": "Hollabrunn",
+        "fr": "Hollabrunn",
+        "it": "Hollabrunn",
+        "nl": "Hollabrunn"
+      },
+      "aliases": [
+        "Hollabrunn",
+        "Oberhollabrunn",
+        "Hollabrunn, Lower Austria",
+        "Hollabrunn, Niederösterreich",
+        "Hollabrunn, Austria",
+        "Hollabrunn, Weinviertel",
+        "Hollabrunn, Bezirk Hollabrunn"
+      ],
+      "editorial_notes": "Městská destinace a okresní centrum v západním Weinviertelu, v údolí Göllersbachu. Počátky osídlení dnešního města spadají do první poloviny 11. století; dvě původně samostatná sídelní jádra podél cest na Vídeň a Znojmo spojila kostelní vyvýšenina s farním kostelem sv. Ulricha a tržištěm Hauptplatz. První písemná zmínka z roku 1135 uvádí podobu Holerbrunen a darování zdejších vinic bavorskému klášteru. Weinbau zůstává významnou součástí identity regionu. Hauptplatz tvoří zdobené měšťanské a secesní domy, radnice s věžičkou, mariánský morový sloup z roku 1681 a Florianibrunnen z roku 1862. Farní kostel sv. Ulricha má původ ve 12. století a byl výrazně přestavěn ve 14. století. Hollabrunn získal městská práva roku 1908; železniční spojení od roku 1871 a funkce okresního centra podpořily jeho růst. Alte Hofmühle dnes hostí městské muzeum a byla rozsáhle obnovena v letech 2019–2021. Bitva u Hollabrunnu a Schöngrabernu roku 1805 se objevuje v Tolstého románu Vojna a mír. Reprezentativní bod: Hauptplatz/Rathaus, 48.56182,16.07911, zoom 16. Hero fotografie: GuentherZ, Wikimedia Commons, GuentherZ 2011-05-18 0054 Hollabrunn Hauptplatz Rathaus.jpg, CC BY 3.0. Zdroje: https://www.hollabrunn.gv.at/?dok_id=40498&kat=2126 ; https://www.hollabrunn.gv.at/?kat=2120 ; https://www.weinviertel.at/gemeinde/hollabrunn ; https://commons.wikimedia.org/wiki/File:GuentherZ_2011-05-18_0054_Hollabrunn_Hauptplatz_Rathaus.jpg. Map deep link: 48.56182,16.07911, zoom 16; the hero photograph depicts the historic town hall on the main square.",
+      "created_from": "SEO_SEQUENCE.md item 258",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-horn",
+      "name": "Horn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/horn",
+      "source_file": "functions/[lang]/places/austria/horn.js",
+      "coordinates": {
+        "lat": 48.663573,
+        "lon": 15.6563
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horn",
+        "de": "Horn",
+        "en": "Horn",
+        "es": "Horn",
+        "fr": "Horn",
+        "it": "Horn",
+        "nl": "Horn"
+      },
+      "aliases": [
+        "Horn",
+        "Horn, Lower Austria",
+        "Horn, Niederösterreich"
+      ],
+      "editorial_notes": "Historické okresní město ve východním Waldviertelu; charakteristické téměř zachované středověké městské opevnění, Horner Bundbrief z roku 1608, zámek Horn, Museum Horn a piaristická školská tradice."
+    },
+    {
+      "id": "at-hundertwasserhaus",
+      "name": "Hundertwasserhaus",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hundertwasserhaus",
+      "source_file": "functions/[lang]/places/austria/hundertwasserhaus.js",
+      "coordinates": {
+        "lat": 48.20742,
+        "lon": 16.39407
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hundertwasserhaus",
+        "de": "Hundertwasserhaus",
+        "en": "Hundertwasser House",
+        "es": "Casa Hundertwasser",
+        "fr": "Maison Hundertwasser",
+        "it": "Casa Hundertwasser",
+        "nl": "Hundertwasserhuis"
+      },
+      "aliases": [
+        "Hundertwasserhaus",
+        "Hundertwasser House",
+        "Hundertwasser-Krawina-Haus",
+        "Hundertwasser-Krawina-House",
+        "Casa Hundertwasser",
+        "Maison Hundertwasser",
+        "Hundertwasserhuis"
+      ],
+      "editorial_notes": "Samostatná landmark landing page pro vídeňský obytný dům Hundertwasserhaus v Kegelgasse 36-38, 1030 Wien; člen lokálního vídeňského clusteru landmarks pod at-vienna, nikoli globální evropské sítě. Stavba vznikla 1983–1985; návrh Friedensreicha Hundertwassera vznikal ve spolupráci s architektem Josefem Krawinou, architektonické plánování a realizaci vedl Peter Pelikan. Více než 200 stromů a keřů roste na balkonech a střešních terasách; obytné interiéry nejsou veřejně přístupné, budova se prohlíží zvenčí. Naproti leží Hundertwasser Village, vytvořená v letech 1990–1991 z bývalé pneuservisní dílny. Souřadnice 48.20742,16.39407, zoom 17. Fotografie Fred Romero, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.hundertwasser.at/english/oeuvre/arch/arch_hundertwasserhaus.html ; https://www.wien.info/en/see-do/sights-from-a-to-z/hundertwasser-house-vienna-348464 ; https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus.jpg. Lokální graf landmarků: nearest_eight, izolovaný vídeňský cluster, osm nejbližších publikovaných landmarků v každém ze sedmi jazyků. Graf vygenerován a ověřen v GitHub Actions #5719; produkční deployment úspěšný.",
+      "created_from": "SEO_SEQUENCE.md item 249",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-karlskirche",
+      "name": "Karlskirche",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/karlskirche",
+      "source_file": "functions/[lang]/places/austria/karlskirche.js",
+      "coordinates": {
+        "lat": 48.198234,
+        "lon": 16.371901
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlskirche (Kostel sv. Karla Boromejského)",
+        "de": "Karlskirche",
+        "en": "St. Charles’s Church (Karlskirche)",
+        "es": "Iglesia de San Carlos Borromeo (Karlskirche)",
+        "fr": "Église Saint-Charles-Borromée (Karlskirche)",
+        "it": "Chiesa di San Carlo Borromeo (Karlskirche)",
+        "nl": "Karlskirche (Sint-Karel-Borromeuskerk)"
+      },
+      "aliases": [
+        "Karlskirche",
+        "Wiener Karlskirche",
+        "St. Charles's Church",
+        "St. Charles Borromeo Church",
+        "Église Saint-Charles-Borromée",
+        "Chiesa di San Carlo Borromeo",
+        "Kostel svatého Karla Boromejského"
+      ],
+      "editorial_notes": "Samostatná památková stránka vídeňského barokního votivního kostela na Karlsplatz; člen lokálního clusteru landmarks pod at-vienna, nikoli globální evropské sítě. Císař Karel VI. slíbil stavbu během morové epidemie roku 1713; základní kámen položen 4. února 1716 podle návrhu Johanna Bernharda Fischera von Erlach. Po jeho smrti převzal stavbu Josef Emanuel Fischer von Erlach; kostel byl vysvěcen 28. října 1737. Významné prvky: barokní kopule, antický portikus, dvě monumentální sloupové věže s reliéfy života Karla Boromejského a kopulová freska Johanna Michaela Rottmayra. Reprezentativní bod: 48.198234,16.371901; adresa Karlsplatz 10, 1040 Wien; mapový zoom 17. Hero fotografie: Angelo Laub, Wikimedia Commons, CC BY-SA 2.0 DE. Zdroje: https://www.karlskirche.at/en/history/ ; https://www.karlskirche.at/en/visitor-information/ ; https://commons.wikimedia.org/wiki/File:Karlskirche_Vienna_Front.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 248",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "at-kunsthistorisches-museum",
       "name": "Kunsthistorisches Museum",
       "country_code": "AT",
@@ -243,6 +722,158 @@
       ],
       "editorial_notes": "Samostatná muzejní památková stránka ve vídeňském lokálním clusteru landmarks; není novou městskou ani regionální stránkou a nepatří do globální evropské sítě. Muzeum vzniklo pro veřejné vystavení habsburských sbírek; stavba podle plánů Gottfrieda Sempera a Carla von Hasenauera probíhala 1871–1891 a muzeum bylo otevřeno roku 1891. Sbírky zahrnují egyptské a antické umění, Kunstkammer a obrazárnu; významný je soubor děl Pietera Bruegela staršího. Výzdobu hlavního schodiště tvoří mimo jiné malby Hanse Makarta, Mihálye Munkácsyho a Gustava Klimta. Reprezentativní bod odpovídá poloze muzejní budovy na Maria-Theresien-Platz; mapový výřez zoom 17. Hero fotografie: Arquus, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/kunsthistorisches-museum-350470 ; https://www.khm.at/en/artworks/venetianisches-quattrocento-959835 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/First-District-Vienna/Kunsthistorisches-Museum.html ; https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_Front.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 93fe39cf-8e16-409f-8779-62da96d3bd6d, commit 78855879d96cd9c245cc1385dca3a1684dfb79f6, všechny fáze success.",
       "created_from": "SEO_SEQUENCE.md item 243",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-museumsquartier",
+      "name": "MuseumsQuartier",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/museumsquartier",
+      "source_file": "functions/[lang]/places/austria/museumsquartier.js",
+      "coordinates": {
+        "lat": 48.20358,
+        "lon": 16.35808
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "MuseumsQuartier",
+        "de": "MuseumsQuartier Wien",
+        "en": "MuseumsQuartier",
+        "es": "MuseumsQuartier de Viena",
+        "fr": "MuseumsQuartier de Vienne",
+        "it": "MuseumsQuartier di Vienna",
+        "nl": "MuseumsQuartier Wenen"
+      },
+      "aliases": [
+        "MuseumsQuartier",
+        "MuseumsQuartier Wien",
+        "MQ",
+        "MuseumsQuartier Vienna",
+        "Museums Quarter Vienna",
+        "Quartier des musées de Vienne"
+      ],
+      "editorial_notes": "Samostatná kulturní a muzejní památková stránka ve vídeňském lokálním clusteru landmarks; nikoli nová městská stránka a nikoli součást globální evropské sítě. Areál vznikl jako císařské konírny podle návrhu Johanna Bernharda Fischera von Erlach; stavba začala 1719, barokní fasáda byla dokončena 1725. Konírny sloužily až 600 koním a 200 kočárům. Po zániku monarchie fungoval areál jako Messepalast; MuseumsQuartier bylo otevřeno v červnu 2001 jako kulturní areál propojující historické stavby a současnou architekturu. Reprezentativní bod označuje hlavní nádvoří, mapový výřez zoom 17. Hero fotografie: MrPanyGoff, Wikimedia Commons, CC BY-SA 3.0. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Zdroje: https://www.mqw.at/en/the-mq/mq-history/ ; https://www.mqw.at/en/the-mq/ ; https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/mq/museumsquartier-wien-880280 ; https://commons.wikimedia.org/wiki/File:Museumsquartier_courtyard.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 247",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-musikverein",
+      "name": "Musikverein",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/musikverein",
+      "source_file": "functions/[lang]/places/austria/musikverein.js",
+      "coordinates": {
+        "lat": 48.20049,
+        "lon": 16.37274
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Musikverein",
+        "de": "Wiener Musikverein",
+        "en": "Vienna Musikverein",
+        "es": "Musikverein de Viena",
+        "fr": "Musikverein de Vienne",
+        "it": "Musikverein di Vienna",
+        "nl": "Musikverein Wenen"
+      },
+      "aliases": [
+        "Musikverein",
+        "Wiener Musikverein",
+        "Vienna Musikverein",
+        "Haus des Wiener Musikvereins",
+        "Great Hall",
+        "Golden Hall",
+        "Goldener Saal",
+        "Musikvereinsplatz 1"
+      ],
+      "editorial_notes": "Samostatná vídeňská kulturní a architektonická památka v lokálním clusteru landmarks pod at-vienna; není novou městskou stránkou ani součástí globální evropské discovery sítě. Musikverein je sídlem Gesellschaft der Musikfreunde in Wien (založené roku 1812). Koncertní budovu navrhl Theophil Hansen; stavba probíhala 1866–1870 a slavnostní otevření se konalo 6. ledna 1870. Neoklasicistní průčelí čerpá z antické chrámové architektury. Velký sál, známý jako Zlatý sál, je proslulý výzdobou s Apollónem a múzami, karyatidami a mimořádnou akustikou; každoročně hostí novoroční koncert Vídeňských filharmoniků. Reprezentativní bod 48.20049,16.37274, Musikvereinsplatz 1, 1010 Wien; mapový zoom 17. Hero fotografie: Derbrauni, Wikimedia Commons, CC BY 4.0, soubor Exterior of Musikverein, Vienna 2024.jpg. Zdroje: https://www.wien.info/en/art-culture/music-stage-shows/classic/musikverein-353398 ; https://www.musikverein.at/ ; https://www.musikverein.at/en/vermietung/grosser-saal/ ; https://www.wien.info/en/now-on/events/musikverein-guided-tour-1118752 ; https://commons.wikimedia.org/wiki/File:Exterior_of_Musikverein,_Vienna_2024.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Sedm jazykových SSR verzí má samostatný editorialní příběh v rozsahu 700–800 znaků. Produkční deployment ověřen přes Cloudflare Pages: deployment 1b64d560-5332-47e5-abec-f98494748214, commit f405fbfdd91d63b712830c2784dc5d8efcecb189, všechny fáze success.",
+      "created_from": "SEO_SEQUENCE.md item 250",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-prater",
+      "name": "Vienna Prater and Giant Ferris Wheel",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/prater",
+      "source_file": "functions/[lang]/places/austria/prater.js",
+      "coordinates": {
+        "lat": 48.21665,
+        "lon": 16.39589
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vídeňský Prater a obří ruské kolo",
+        "de": "Wiener Prater und Riesenrad",
+        "en": "Vienna Prater and Giant Ferris Wheel",
+        "es": "Prater de Viena y noria gigante",
+        "fr": "Prater de Vienne et grande roue",
+        "it": "Prater di Vienna e ruota panoramica",
+        "nl": "Weense Prater en reuzenrad"
+      },
+      "aliases": [
+        "Wiener Prater",
+        "Vienna Prater",
+        "Prater Vienna",
+        "Wurstelprater",
+        "Wiener Riesenrad",
+        "Vienna Giant Ferris Wheel",
+        "Giant Ferris Wheel Vienna",
+        "Prater Wien",
+        "Vienna Prater Amusement Park"
+      ],
+      "editorial_notes": "Samostatná vídeňská návštěvnická oblast a památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. Prater byl původně císařským loveckým územím; Josef II. jej zpřístupnil veřejnosti 7. dubna 1766. Roku 1873 se zde konala vídeňská světová výstava. Obří ruské kolo bylo postaveno roku 1897 k padesátému výročí vlády Františka Josefa I.; výška 64,75 m, původně 30 kabin. Za druhé světové války těžce poškozeno, po obnově znovu uvedeno do provozu roku 1947 s 15 kabinami. Reprezentativní bod 48.21665,16.39589, Riesenradplatz 1, 1020 Wien; mapa zoom 16. Hero fotografie: Karl Döringer, Wikimedia Commons, CC BY-SA 4.0, soubor Prater.jpg, rozměry 4000×3000. Ověřené zdroje: https://www.praterwien.com/en/prater/geschichte/ ; https://www.praterwien.com/en/attractions/details/vienna-giant-ferris-wheel ; https://www.wien.info/en/see-do/prater/giant-ferris-wheel-fun-facts-347044 ; https://www.wien.info/en/see-do/prater ; https://wienerriesenrad.com/en/history/ ; https://commons.wikimedia.org/wiki/File:Prater.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 99f14e3a-0a4f-4b11-8a2b-33444741468a, commit 4d996ce74e369151145ac786f216b9064e07fc9b, všechny fáze success.",
+      "created_from": "SEO_SEQUENCE.md item 245",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
@@ -344,6 +975,60 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-spanish-riding-school",
+      "name": "Spanish Riding School",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/spanish-riding-school",
+      "source_file": "functions/[lang]/places/austria/spanish-riding-school.js",
+      "coordinates": {
+        "lat": 48.207129,
+        "lon": 16.366898
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Španělská dvorní jezdecká škola",
+        "de": "Spanische Hofreitschule",
+        "en": "Spanish Riding School",
+        "es": "Escuela Española de Equitación",
+        "fr": "École espagnole d’équitation",
+        "it": "Scuola di equitazione spagnola",
+        "nl": "Spaanse Rijschool"
+      },
+      "aliases": [
+        "Spanische Hofreitschule",
+        "Spanish Riding School",
+        "Spanish Riding School Vienna",
+        "Escuela Española de Equitación",
+        "École espagnole d’équitation",
+        "Scuola di equitazione spagnola",
+        "Spaanse Rijschool",
+        "Lipizzaner",
+        "Winter Riding School Vienna",
+        "Spanische Reitschule Wien",
+        "Vienna Imperial Riding School"
+      ],
+      "editorial_notes": "Samostatná vídeňská památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. První písemná zmínka o jezdeckém cvičišti na dnešním Josefsplatz pochází z roku 1565; Stallburg vznikala ve stejné době. Jméno instituce odkazuje na španělské koně Habsburků, z jejichž chovu se vyvinuli lipicáni. Zimní jezdecká škola v Michaelertraktu byla postavena v letech 1729–1735 podle návrhu Johanna Bernharda Fischera von Erlach. Instituce se po přerušení vrátila do Hofburgu roku 1955; klasické jezdecké umění bylo roku 2015 zapsáno na seznam nehmotného kulturního dědictví UNESCO. Reprezentativní bod 48.207129,16.366898, Michaelerplatz 1, 1010 Wien; mapa zoom 17. Hero fotografie: Jebulon, Wikimedia Commons, CC0 1.0, soubor Detail Spanish Riding School wintermanege Vienna.jpg, 3075×2002. Zdroje: https://www.srs.at/en/about-us/geschichte ; https://www.srs.at/en/about-us/vienna/spanish-riding-school ; https://www.wien.info/en/art-culture/imperial-sights/spanish-riding-school-359386 ; https://ich.unesco.org/en/RL/classical-horsemanship-of-the-spanish-riding-school-01102 ; https://commons.wikimedia.org/wiki/File:Detail_Spanish_Riding_School_wintermanege_Vienna.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 1039fead-358e-4b7e-a704-2af4df1cbb6d, commit e1ceba45e2b8a83d61b33ec00cf2fab583b4bc66, všechny fáze success; produkční aliasy europe-explorer.org a www.europe-explorer.org.",
+      "created_from": "SEO_SEQUENCE.md item 246",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "at-stephansdom",
       "name": "St. Stephen’s Cathedral",
       "country_code": "AT",
@@ -439,6 +1124,58 @@
       ],
       "editorial_notes": "Evropská metropole s historickým centrem UNESCO. Městský příběh propojuje římskou Vindobonu, středověké opevněné město, habsburskou rezidenci a Ringstraße z druhé poloviny 19. století. Reprezentativní bod je v historickém centru u Stephansplatz; samostatné památkové stránky mohou později pokrýt Schönbrunn, Hofburg a Stephansdom.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "at-vienna-rathaus",
+      "name": "Vídeňská radnice (Rathaus)",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/rathaus",
+      "source_file": "functions/[lang]/places/austria/rathaus.js",
+      "coordinates": {
+        "lat": 48.210833,
+        "lon": 16.356944
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vídeňská radnice (Rathaus)",
+        "de": "Wiener Rathaus",
+        "en": "Vienna City Hall",
+        "es": "Ayuntamiento de Viena",
+        "fr": "Hôtel de ville de Vienne",
+        "it": "Municipio di Vienna",
+        "nl": "Weens stadhuis"
+      },
+      "aliases": [
+        "Wiener Rathaus",
+        "Vienna City Hall",
+        "Rathaus Vienna",
+        "Ayuntamiento de Viena",
+        "Hôtel de ville de Vienne",
+        "Municipio di Vienna",
+        "Weens stadhuis",
+        "Rathausplatz 1",
+        "Rathausmann"
+      ],
+      "editorial_notes": "Samostatná vídeňská památková landing page v lokálním landmark clusteru pod at-vienna; není novou městskou stránkou ani součástí globální evropské discovery sítě. Vídeňská radnice byla postavena v letech 1872–1883 podle návrhu architekta Friedricha von Schmidta v novogotickém stylu. Hlavní věž měří 97,9 m; s Rathausmannem 103,3 m. Rathausmann je železná postava praporečníka, která se stala symbolem Vídně. Budova je sídlem městské správy a místem politického života, ale hostí také plesy a slavnostní akce. Před ní leží Rathausplatz a Rathauspark, využívané pro trhy, festivaly a sezónní akce. Veřejné prohlídky jsou bezplatné, obvykle v němčině; termíny a rezervace je třeba ověřit na oficiálním webu. Reprezentativní bod 48.210833,16.356944, Rathausplatz 1, 1010 Wien; mapový zoom 17. Hero fotografie: Slyronit, Wikimedia Commons, CC BY-SA 4.0, soubor Wiener Rathaus, Vienna.jpg. Zdroje: https://www.wien.gv.at/en/administration/city-hall ; https://www.wien.gv.at/rathaus/zahlen-fakten ; https://www.wien.gv.at/rathaus/fuehrung-infos-anmeldung ; https://www.wien.gv.at/rathaus/online-fuehrung-rathausturm-rathausmann ; https://www.wien.info/en/see-do/sights-from-a-to-z/city-hall-343230 ; https://commons.wikimedia.org/wiki/File:Wiener_Rathaus,_Vienna.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Sedm jazykových SSR verzí má samostatný editorialní příběh v rozsahu 700–800 znaků. Zdrojová stránka, lokální nearest-eight shard a produkční deployment byly ověřeny.",
+      "created_from": "SEO_SEQUENCE.md item 251",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "at-vienna-state-opera",
@@ -22617,700 +23354,6 @@
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-albertina",
-      "name": "Albertina",
-      "country_code": "AT",
-      "type": "museum",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/albertina",
-      "source_file": "functions/[lang]/places/austria/albertina.js",
-      "coordinates": {
-        "lat": 48.204577,
-        "lon": 16.369066
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Albertina",
-        "de": "Albertina",
-        "en": "Albertina",
-        "es": "Albertina",
-        "fr": "Albertina",
-        "it": "Albertina",
-        "nl": "Albertina"
-      },
-      "aliases": [
-        "Albertina",
-        "Albertina Museum",
-        "Albertina Vienna",
-        "Palais Erzherzog Albrecht",
-        "Palais Albertina",
-        "Albertina Museum Wien",
-        "Albertina Museum Vienna",
-        "Albertina de Viena",
-        "Albertina Palace"
-      ],
-      "editorial_notes": "Samostatná muzejní stránka ve vídeňském lokálním clusteru landmarks; není novou městskou stránkou a nepatří do globální evropské discovery sítě. Grafická sbírka vznikala od roku 1776 díky vévodovi Albertovi Sasko-Těšínskému a jeho manželce Marii Kristině. Palác stojí na někdejší augustiniánské baště; rezidence byla v 19. století upravována a po smrti zakladatele přešla do habsburského majetku. Dnes propojuje historické reprezentační sály s výstavami od renesance po současnost. K ikonickým dílům patří Dürerův Zajíc, kresby Michelangela, grafiky Rembrandta a díla Moneta, Picassa a Schieleho. Reprezentativní bod 48.204577,16.369066 odpovídá poloze paláce Albertinaplatz 1; mapový výřez zoom 17. Hero fotografie: AlbertinaPresse, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.albertina.at/en/organization/profile/ ; https://www.albertina.info/en/research/drawing-print/history/ ; https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/albertina-338608 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/Imperial-Palace-Vienna/Albertina.html ; https://commons.wikimedia.org/wiki/File:Au%C3%9Fenansicht_der_Albertina_Wien.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 342375cd-ff9b-4419-be15-57ad0acaeddc, commit 463fe823c2bb39cad3d4250dbf7a3e8ab07c8225, všechny fáze success.",
-      "created_from": "SEO_SEQUENCE.md item 244",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-prater",
-      "name": "Vienna Prater and Giant Ferris Wheel",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/prater",
-      "source_file": "functions/[lang]/places/austria/prater.js",
-      "coordinates": {
-        "lat": 48.21665,
-        "lon": 16.39589
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vídeňský Prater a obří ruské kolo",
-        "de": "Wiener Prater und Riesenrad",
-        "en": "Vienna Prater and Giant Ferris Wheel",
-        "es": "Prater de Viena y noria gigante",
-        "fr": "Prater de Vienne et grande roue",
-        "it": "Prater di Vienna e ruota panoramica",
-        "nl": "Weense Prater en reuzenrad"
-      },
-      "aliases": [
-        "Wiener Prater",
-        "Vienna Prater",
-        "Prater Vienna",
-        "Wurstelprater",
-        "Wiener Riesenrad",
-        "Vienna Giant Ferris Wheel",
-        "Giant Ferris Wheel Vienna",
-        "Prater Wien",
-        "Vienna Prater Amusement Park"
-      ],
-      "editorial_notes": "Samostatná vídeňská návštěvnická oblast a památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. Prater byl původně císařským loveckým územím; Josef II. jej zpřístupnil veřejnosti 7. dubna 1766. Roku 1873 se zde konala vídeňská světová výstava. Obří ruské kolo bylo postaveno roku 1897 k padesátému výročí vlády Františka Josefa I.; výška 64,75 m, původně 30 kabin. Za druhé světové války těžce poškozeno, po obnově znovu uvedeno do provozu roku 1947 s 15 kabinami. Reprezentativní bod 48.21665,16.39589, Riesenradplatz 1, 1020 Wien; mapa zoom 16. Hero fotografie: Karl Döringer, Wikimedia Commons, CC BY-SA 4.0, soubor Prater.jpg, rozměry 4000×3000. Ověřené zdroje: https://www.praterwien.com/en/prater/geschichte/ ; https://www.praterwien.com/en/attractions/details/vienna-giant-ferris-wheel ; https://www.wien.info/en/see-do/prater/giant-ferris-wheel-fun-facts-347044 ; https://www.wien.info/en/see-do/prater ; https://wienerriesenrad.com/en/history/ ; https://commons.wikimedia.org/wiki/File:Prater.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 99f14e3a-0a4f-4b11-8a2b-33444741468a, commit 4d996ce74e369151145ac786f216b9064e07fc9b, všechny fáze success.",
-      "created_from": "SEO_SEQUENCE.md item 245",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-spanish-riding-school",
-      "name": "Spanish Riding School",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/spanish-riding-school",
-      "source_file": "functions/[lang]/places/austria/spanish-riding-school.js",
-      "coordinates": {
-        "lat": 48.207129,
-        "lon": 16.366898
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Španělská dvorní jezdecká škola",
-        "de": "Spanische Hofreitschule",
-        "en": "Spanish Riding School",
-        "es": "Escuela Española de Equitación",
-        "fr": "École espagnole d’équitation",
-        "it": "Scuola di equitazione spagnola",
-        "nl": "Spaanse Rijschool"
-      },
-      "aliases": [
-        "Spanische Hofreitschule",
-        "Spanish Riding School",
-        "Spanish Riding School Vienna",
-        "Escuela Española de Equitación",
-        "École espagnole d’équitation",
-        "Scuola di equitazione spagnola",
-        "Spaanse Rijschool",
-        "Lipizzaner",
-        "Winter Riding School Vienna",
-        "Spanische Reitschule Wien",
-        "Vienna Imperial Riding School"
-      ],
-      "editorial_notes": "Samostatná vídeňská památková stránka v lokálním clusteru at-vienna, nikoli nová městská stránka ani součást globální evropské discovery sítě. První písemná zmínka o jezdeckém cvičišti na dnešním Josefsplatz pochází z roku 1565; Stallburg vznikala ve stejné době. Jméno instituce odkazuje na španělské koně Habsburků, z jejichž chovu se vyvinuli lipicáni. Zimní jezdecká škola v Michaelertraktu byla postavena v letech 1729–1735 podle návrhu Johanna Bernharda Fischera von Erlach. Instituce se po přerušení vrátila do Hofburgu roku 1955; klasické jezdecké umění bylo roku 2015 zapsáno na seznam nehmotného kulturního dědictví UNESCO. Reprezentativní bod 48.207129,16.366898, Michaelerplatz 1, 1010 Wien; mapa zoom 17. Hero fotografie: Jebulon, Wikimedia Commons, CC0 1.0, soubor Detail Spanish Riding School wintermanege Vienna.jpg, 3075×2002. Zdroje: https://www.srs.at/en/about-us/geschichte ; https://www.srs.at/en/about-us/vienna/spanish-riding-school ; https://www.wien.info/en/art-culture/imperial-sights/spanish-riding-school-359386 ; https://ich.unesco.org/en/RL/classical-horsemanship-of-the-spanish-riding-school-01102 ; https://commons.wikimedia.org/wiki/File:Detail_Spanish_Riding_School_wintermanege_Vienna.jpg. Parent: at-vienna. Lokální nearest-eight group: landmarks. Produkční nasazení ověřeno přes Cloudflare Pages API: deployment 1039fead-358e-4b7e-a704-2af4df1cbb6d, commit e1ceba45e2b8a83d61b33ec00cf2fab583b4bc66, všechny fáze success; produkční aliasy europe-explorer.org a www.europe-explorer.org.",
-      "created_from": "SEO_SEQUENCE.md item 246",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-museumsquartier",
-      "name": "MuseumsQuartier",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/museumsquartier",
-      "source_file": "functions/[lang]/places/austria/museumsquartier.js",
-      "coordinates": {
-        "lat": 48.20358,
-        "lon": 16.35808
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "MuseumsQuartier",
-        "de": "MuseumsQuartier Wien",
-        "en": "MuseumsQuartier",
-        "es": "MuseumsQuartier de Viena",
-        "fr": "MuseumsQuartier de Vienne",
-        "it": "MuseumsQuartier di Vienna",
-        "nl": "MuseumsQuartier Wenen"
-      },
-      "aliases": [
-        "MuseumsQuartier",
-        "MuseumsQuartier Wien",
-        "MQ",
-        "MuseumsQuartier Vienna",
-        "Museums Quarter Vienna",
-        "Quartier des musées de Vienne"
-      ],
-      "editorial_notes": "Samostatná kulturní a muzejní památková stránka ve vídeňském lokálním clusteru landmarks; nikoli nová městská stránka a nikoli součást globální evropské sítě. Areál vznikl jako císařské konírny podle návrhu Johanna Bernharda Fischera von Erlach; stavba začala 1719, barokní fasáda byla dokončena 1725. Konírny sloužily až 600 koním a 200 kočárům. Po zániku monarchie fungoval areál jako Messepalast; MuseumsQuartier bylo otevřeno v červnu 2001 jako kulturní areál propojující historické stavby a současnou architekturu. Reprezentativní bod označuje hlavní nádvoří, mapový výřez zoom 17. Hero fotografie: MrPanyGoff, Wikimedia Commons, CC BY-SA 3.0. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Zdroje: https://www.mqw.at/en/the-mq/mq-history/ ; https://www.mqw.at/en/the-mq/ ; https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/mq/museumsquartier-wien-880280 ; https://commons.wikimedia.org/wiki/File:Museumsquartier_courtyard.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 247",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-karlskirche",
-      "name": "Karlskirche",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/karlskirche",
-      "source_file": "functions/[lang]/places/austria/karlskirche.js",
-      "coordinates": {
-        "lat": 48.198234,
-        "lon": 16.371901
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Karlskirche (Kostel sv. Karla Boromejského)",
-        "de": "Karlskirche",
-        "en": "St. Charles’s Church (Karlskirche)",
-        "es": "Iglesia de San Carlos Borromeo (Karlskirche)",
-        "fr": "Église Saint-Charles-Borromée (Karlskirche)",
-        "it": "Chiesa di San Carlo Borromeo (Karlskirche)",
-        "nl": "Karlskirche (Sint-Karel-Borromeuskerk)"
-      },
-      "aliases": [
-        "Karlskirche",
-        "Wiener Karlskirche",
-        "St. Charles's Church",
-        "St. Charles Borromeo Church",
-        "Église Saint-Charles-Borromée",
-        "Chiesa di San Carlo Borromeo",
-        "Kostel svatého Karla Boromejského"
-      ],
-      "editorial_notes": "Samostatná památková stránka vídeňského barokního votivního kostela na Karlsplatz; člen lokálního clusteru landmarks pod at-vienna, nikoli globální evropské sítě. Císař Karel VI. slíbil stavbu během morové epidemie roku 1713; základní kámen položen 4. února 1716 podle návrhu Johanna Bernharda Fischera von Erlach. Po jeho smrti převzal stavbu Josef Emanuel Fischer von Erlach; kostel byl vysvěcen 28. října 1737. Významné prvky: barokní kopule, antický portikus, dvě monumentální sloupové věže s reliéfy života Karla Boromejského a kopulová freska Johanna Michaela Rottmayra. Reprezentativní bod: 48.198234,16.371901; adresa Karlsplatz 10, 1040 Wien; mapový zoom 17. Hero fotografie: Angelo Laub, Wikimedia Commons, CC BY-SA 2.0 DE. Zdroje: https://www.karlskirche.at/en/history/ ; https://www.karlskirche.at/en/visitor-information/ ; https://commons.wikimedia.org/wiki/File:Karlskirche_Vienna_Front.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 248",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-hundertwasserhaus",
-      "name": "Hundertwasserhaus",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/hundertwasserhaus",
-      "source_file": "functions/[lang]/places/austria/hundertwasserhaus.js",
-      "coordinates": {
-        "lat": 48.20742,
-        "lon": 16.39407
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hundertwasserhaus",
-        "de": "Hundertwasserhaus",
-        "en": "Hundertwasser House",
-        "es": "Casa Hundertwasser",
-        "fr": "Maison Hundertwasser",
-        "it": "Casa Hundertwasser",
-        "nl": "Hundertwasserhuis"
-      },
-      "aliases": [
-        "Hundertwasserhaus",
-        "Hundertwasser House",
-        "Hundertwasser-Krawina-Haus",
-        "Hundertwasser-Krawina-House",
-        "Casa Hundertwasser",
-        "Maison Hundertwasser",
-        "Hundertwasserhuis"
-      ],
-      "editorial_notes": "Samostatná landmark landing page pro vídeňský obytný dům Hundertwasserhaus v Kegelgasse 36-38, 1030 Wien; člen lokálního vídeňského clusteru landmarks pod at-vienna, nikoli globální evropské sítě. Stavba vznikla 1983–1985; návrh Friedensreicha Hundertwassera vznikal ve spolupráci s architektem Josefem Krawinou, architektonické plánování a realizaci vedl Peter Pelikan. Více než 200 stromů a keřů roste na balkonech a střešních terasách; obytné interiéry nejsou veřejně přístupné, budova se prohlíží zvenčí. Naproti leží Hundertwasser Village, vytvořená v letech 1990–1991 z bývalé pneuservisní dílny. Souřadnice 48.20742,16.39407, zoom 17. Fotografie Fred Romero, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.hundertwasser.at/english/oeuvre/arch/arch_hundertwasserhaus.html ; https://www.wien.info/en/see-do/sights-from-a-to-z/hundertwasser-house-vienna-348464 ; https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus.jpg. Lokální graf landmarků: nearest_eight, izolovaný vídeňský cluster, osm nejbližších publikovaných landmarků v každém ze sedmi jazyků. Graf vygenerován a ověřen v GitHub Actions #5719; produkční deployment úspěšný.",
-      "created_from": "SEO_SEQUENCE.md item 249",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-musikverein",
-      "name": "Musikverein",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/musikverein",
-      "source_file": "functions/[lang]/places/austria/musikverein.js",
-      "coordinates": {
-        "lat": 48.20049,
-        "lon": 16.37274
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Musikverein",
-        "de": "Wiener Musikverein",
-        "en": "Vienna Musikverein",
-        "es": "Musikverein de Viena",
-        "fr": "Musikverein de Vienne",
-        "it": "Musikverein di Vienna",
-        "nl": "Musikverein Wenen"
-      },
-      "aliases": [
-        "Musikverein",
-        "Wiener Musikverein",
-        "Vienna Musikverein",
-        "Haus des Wiener Musikvereins",
-        "Great Hall",
-        "Golden Hall",
-        "Goldener Saal",
-        "Musikvereinsplatz 1"
-      ],
-      "editorial_notes": "Samostatná vídeňská kulturní a architektonická památka v lokálním clusteru landmarks pod at-vienna; není novou městskou stránkou ani součástí globální evropské discovery sítě. Musikverein je sídlem Gesellschaft der Musikfreunde in Wien (založené roku 1812). Koncertní budovu navrhl Theophil Hansen; stavba probíhala 1866–1870 a slavnostní otevření se konalo 6. ledna 1870. Neoklasicistní průčelí čerpá z antické chrámové architektury. Velký sál, známý jako Zlatý sál, je proslulý výzdobou s Apollónem a múzami, karyatidami a mimořádnou akustikou; každoročně hostí novoroční koncert Vídeňských filharmoniků. Reprezentativní bod 48.20049,16.37274, Musikvereinsplatz 1, 1010 Wien; mapový zoom 17. Hero fotografie: Derbrauni, Wikimedia Commons, CC BY 4.0, soubor Exterior of Musikverein, Vienna 2024.jpg. Zdroje: https://www.wien.info/en/art-culture/music-stage-shows/classic/musikverein-353398 ; https://www.musikverein.at/ ; https://www.musikverein.at/en/vermietung/grosser-saal/ ; https://www.wien.info/en/now-on/events/musikverein-guided-tour-1118752 ; https://commons.wikimedia.org/wiki/File:Exterior_of_Musikverein,_Vienna_2024.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Sedm jazykových SSR verzí má samostatný editorialní příběh v rozsahu 700–800 znaků. Produkční deployment ověřen přes Cloudflare Pages: deployment 1b64d560-5332-47e5-abec-f98494748214, commit f405fbfdd91d63b712830c2784dc5d8efcecb189, všechny fáze success.",
-      "created_from": "SEO_SEQUENCE.md item 250",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-vienna-rathaus",
-      "name": "Vídeňská radnice (Rathaus)",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/rathaus",
-      "source_file": "functions/[lang]/places/austria/rathaus.js",
-      "coordinates": {
-        "lat": 48.210833,
-        "lon": 16.356944
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vídeňská radnice (Rathaus)",
-        "de": "Wiener Rathaus",
-        "en": "Vienna City Hall",
-        "es": "Ayuntamiento de Viena",
-        "fr": "Hôtel de ville de Vienne",
-        "it": "Municipio di Vienna",
-        "nl": "Weens stadhuis"
-      },
-      "aliases": [
-        "Wiener Rathaus",
-        "Vienna City Hall",
-        "Rathaus Vienna",
-        "Ayuntamiento de Viena",
-        "Hôtel de ville de Vienne",
-        "Municipio di Vienna",
-        "Weens stadhuis",
-        "Rathausplatz 1",
-        "Rathausmann"
-      ],
-      "editorial_notes": "Samostatná vídeňská památková landing page v lokálním landmark clusteru pod at-vienna; není novou městskou stránkou ani součástí globální evropské discovery sítě. Vídeňská radnice byla postavena v letech 1872–1883 podle návrhu architekta Friedricha von Schmidta v novogotickém stylu. Hlavní věž měří 97,9 m; s Rathausmannem 103,3 m. Rathausmann je železná postava praporečníka, která se stala symbolem Vídně. Budova je sídlem městské správy a místem politického života, ale hostí také plesy a slavnostní akce. Před ní leží Rathausplatz a Rathauspark, využívané pro trhy, festivaly a sezónní akce. Veřejné prohlídky jsou bezplatné, obvykle v němčině; termíny a rezervace je třeba ověřit na oficiálním webu. Reprezentativní bod 48.210833,16.356944, Rathausplatz 1, 1010 Wien; mapový zoom 17. Hero fotografie: Slyronit, Wikimedia Commons, CC BY-SA 4.0, soubor Wiener Rathaus, Vienna.jpg. Zdroje: https://www.wien.gv.at/en/administration/city-hall ; https://www.wien.gv.at/rathaus/zahlen-fakten ; https://www.wien.gv.at/rathaus/fuehrung-infos-anmeldung ; https://www.wien.gv.at/rathaus/online-fuehrung-rathausturm-rathausmann ; https://www.wien.info/en/see-do/sights-from-a-to-z/city-hall-343230 ; https://commons.wikimedia.org/wiki/File:Wiener_Rathaus,_Vienna.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Sedm jazykových SSR verzí má samostatný editorialní příběh v rozsahu 700–800 znaků. Zdrojová stránka, lokální nearest-eight shard a produkční deployment byly ověřeny.",
-      "created_from": "SEO_SEQUENCE.md item 251",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-amstetten",
-      "name": "Amstetten",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/amstetten",
-      "source_file": "functions/[lang]/places/austria/amstetten.js",
-      "coordinates": {
-        "lat": 48.12298,
-        "lon": 14.87121
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Amstetten",
-        "de": "Amstetten",
-        "en": "Amstetten",
-        "es": "Amstetten",
-        "fr": "Amstetten",
-        "it": "Amstetten",
-        "nl": "Amstetten"
-      },
-      "aliases": [
-        "Amstetten",
-        "Stadtgemeinde Amstetten",
-        "Amstetten in Niederösterreich",
-        "Amstetten, Mostviertel"
-      ],
-      "editorial_notes": "Historické tržní město v jihozápadním Dolním Rakousku a regionální centrum Mostviertelu. Farnost sv. Štěpána vznikla v 11. století; tržní právo potvrdil král Rudolf roku 1276. Železniční spojení Westbahn (1858) a Kronprinz-Rudolf-Bahn (1872) urychlilo růst; po požáru roku 1877 získalo Amstetten roku 1897 městská práva. Charakteristickými stavbami jsou radnice z roku 1898 a vodárenská věž z roku 1908. Součástí dnešní obce je Ulmerfeld s hradem, jehož výstavba začala na konci 12. století.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-baden",
-      "name": "Baden",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/baden",
-      "source_file": "functions/[lang]/places/austria/baden.js",
-      "coordinates": {
-        "lat": 48.01018,
-        "lon": 16.23207
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Baden",
-        "de": "Baden bei Wien",
-        "en": "Baden bei Vienna",
-        "es": "Baden bei Viena",
-        "fr": "Baden près de Vienne",
-        "it": "Baden presso Vienna",
-        "nl": "Baden bij Wenen"
-      },
-      "aliases": [
-        "Baden bei Wien",
-        "Baden",
-        "Baden near Vienna",
-        "Baden bei Vienna",
-        "Baden bei Wien, Niederösterreich",
-        "Baden bei Wenen",
-        "Baden, UNESCO spa town in Lower Austria"
-      ],
-      "editorial_notes": "Historická lázeňská městská destinace na okraji Wienerwaldu, přibližně 25 km jižně od Vídně. Sirné termální prameny využívali již Římané; v habsburské době se Baden stalo významným lázeňským centrem a letním sídlem císařského dvora, zejména za Františka I. Po požáru roku 1812 získalo centrum klasicistní a biedermeierovskou podobu spojenou s Josephem Kornhäuselem. Lázeňský celek zahrnuje Kurpark, Kurhaus, Trinkhalle, divadla, vily a zahrady. Beethoven v Badenu opakovaně pobýval a pracoval zde na části Deváté symfonie. Baden je od roku 2021 součástí transnacionální sériové památky UNESCO Great Spa Towns of Europe. Reprezentativní bod 48.01018,16.23207 u historického Kurhausu; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, soubor Baden bei Wien - Casino (4).JPG. Zdroje: UNESCO World Heritage Centre https://whc.unesco.org/en/list/1613/ ; Österreichische UNESCO-Kommission https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/great-spa-towns-of-europe ; Tourismusverein Baden https://tourismusverein-baden.at/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Baden_bei_Wien_-_Casino_(4).JPG. Map deep link: 48.01018,16.23207, zoom 16; the hero asset depicts the historic Kurhaus ensemble, not a generic city panorama.",
-      "created_from": "SEO_SEQUENCE.md item 254",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-bruck-an-der-leitha",
-      "name": "Bruck an der Leitha",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bruck-an-der-leitha",
-      "source_file": "functions/[lang]/places/austria/bruck-an-der-leitha.js",
-      "coordinates": {
-        "lat": 48.02605,
-        "lon": 16.77935
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bruck an der Leitha",
-        "de": "Bruck an der Leitha",
-        "en": "Bruck an der Leitha",
-        "es": "Bruck an der Leitha",
-        "fr": "Bruck an der Leitha",
-        "it": "Bruck an der Leitha",
-        "nl": "Bruck an der Leitha"
-      },
-      "aliases": [
-        "Bruck an der Leitha",
-        "Bruck an der Leitha, Lower Austria",
-        "Bruck an der Leitha, Niederösterreich",
-        "Bruck an der Leitha, Austria",
-        "Bruck an der Leitha, Österreich",
-        "Bruck a. d. Leitha"
-      ],
-      "editorial_notes": "Městská destinace v Dolním Rakousku na řece Leitha, historicky na hranici mezi Dolními Rakousy a Uhrami. Místo je doloženo roku 1074 jako Ascherichsbrugge, městský status je doložen roku 1239. Kolem roku 1200 vzniklo plánovitě opevněné sídlo; městské zdroje uvádějí, že se dochovalo přibližně 80 % fortifikačního systému. Schloss Prugg vznikl ve 12. století jako pevnost; od roku 1625 patřil rodině Harrachů. Barokní přestavba je spojena s Johannem Lukas von Hildebrandtem, v letech 1854–1858 jej Edward Buckton Lamb upravil v romantickém tudorovském stylu. Přilehlý Harrachpark je anglický krajinářský park. Hlavní náměstí má barokní kostel Nejsvětější Trojice, mariánský sloup a historické kašny. Reprezentativní bod je na Hauptplatz 48.02605,16.77935, zoom 16; fotografie zámku zachycuje objekt na 48.02552,16.78266. Hero foto: C.Stadler/Bwag, Wikimedia Commons, soubor Bruck an der Leitha - Schloss Prugg (3).JPG, CC BY-SA 4.0. Zdroje: město Bruck an der Leitha https://www.bruck-leitha.gv.at/Historisches_2 ; https://www.bruck-leitha.gv.at/Unsere_Stadt ; https://www.bruck-leitha.gv.at/Sehenswuerdigkeiten ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bruck_an_der_Leitha_-_Schloss_Prugg_(3).JPG .",
-      "created_from": "SEO_SEQUENCE.md item 255",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-ganserndorf",
-      "name": "Gänserndorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gaenserndorf",
-      "source_file": "functions/[lang]/places/austria/gaenserndorf.js",
-      "coordinates": {
-        "lat": 48.34009,
-        "lon": 16.71695
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gänserndorf",
-        "de": "Gänserndorf",
-        "en": "Gänserndorf",
-        "es": "Gänserndorf",
-        "fr": "Gänserndorf",
-        "it": "Gänserndorf",
-        "nl": "Gänserndorf"
-      },
-      "aliases": [
-        "Gänserndorf",
-        "Gaenserndorf",
-        "Gänserndorf, Lower Austria",
-        "Gänserndorf, Niederösterreich",
-        "Gänserndorf, Austria",
-        "Gänserndorf, Österreich",
-        "Unter-Gänserndorf",
-        "Unter Gänserndorf im Marchfeld"
-      ],
-      "editorial_notes": "Samostatná městská destinace a okresní město v Dolním Rakousku, v krajině Marchfeld. Obec je poprvé doložena 10. února 1115 jako Genstribindorf; Husa je heraldickým zvířetem a symbolem města; její živé i umělecké podoby se objevují ve veřejném prostoru i v krajinném parku. Železniční stanice na Kaiser-Ferdinand-Nordbahn byla otevřena roku 1838, týdenní trh získal tržní právo roku 1853 a městská práva byla udělena roku 1958. Dnešní radnice sídlí v někdejším Edelhofu s jádrem přibližně z roku 1650; obec budovu získala roku 1924 a přestavěla ji v roce 1925. K místní identitě patří umělecké sloupy (Stadt der Säulen) a Landschaftspark, renaturalizované území o rozloze 83 000 m² založené roku 2006 s husím rybníkem a pěšími cestami. Reprezentativní mapový bod: Rathaus Gänserndorf 48.34009,16.71695, zoom 16. Hero fotografie: © Manuela Gößnitzer, Wikimedia Commons, Gänserndorf,Rathaus.JPG, CC BY-SA 4.0. Zdroje: https://www.gaenserndorf.at/historisches/ ; https://www.gaenserndorf.at/chronik/ ; https://www.gaenserndorf.at/landschaftspark/ ; https://www.gaenserndorf.at/ ; https://www.gaenserndorf.at/wp-content/uploads/2025/09/20220615_EAW_Bestand_Rathaus_Gsdf_GESAMT_unterzeichnet_komprimiert.pdf ; https://commons.wikimedia.org/wiki/File:G%C3%A4nserndorf%2CRathaus.JPG .",
-      "created_from": "SEO_SEQUENCE.md item 256",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-gmuend",
-      "name": "Gmünd",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gmuend",
-      "source_file": "functions/[lang]/places/austria/gmuend.js",
-      "coordinates": {
-        "lat": 48.772891,
-        "lon": 14.985475
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gmünd",
-        "de": "Gmünd",
-        "en": "Gmünd",
-        "es": "Gmünd",
-        "fr": "Gmünd",
-        "it": "Gmünd",
-        "nl": "Gmünd"
-      },
-      "aliases": [
-        "Gmünd",
-        "Gmünd in Niederösterreich",
-        "Gmünd, Lower Austria",
-        "Gmünd, Austria",
-        "Gmünd an der Lainsitz",
-        "Gmünd bei České Velenice"
-      ],
-      "editorial_notes": "Samostatná městská destinace a okresní město v severozápadním Waldviertelu na hranici s Českem. Název souvisí se soutokem Lainsitz a Braunaubach (Gemünde). Hadmar II. von Kuenring založil hradní a pohraniční sídlo kolem roku 1200; městský status je doložen roku 1311. Historický Stadtplatz má středověký půdorys, renesanční radnici z 16. století a sgrafitové domy. Franz-Josefs-Bahn proměnila Gmünd v železniční uzel. Po první světové válce připadlo nádraží a část zázemí Československu a vznikly České Velenice; hranice se znovu otevřela v roce 1989. Reprezentativní bod: Stadtplatz 48.77289,14.98548, zoom 16. Hero fotografie: Gderwrit, Wikimedia Commons, Stadtplatz und Altes Rathaus Gmünd.jpg, CC BY 4.0. Zdroje: https://www.gmuend.at/de/Tourismus ; https://www.gmuend.at/de/Chronologie ; https://www.gmuend.at/de/Stadtplatz_5 ; https://www.bda.gv.at/dam/jcr%3A523949b4-28d9-47c5-a693-6daf97e968b3/Gmuend_Stadtzentrum_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Stadtplatz_und_Altes_Rathaus_Gmünd.jpg .",
-      "created_from": "SEO_SEQUENCE.md item 257",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-hollabrunn",
-      "name": "Hollabrunn",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/hollabrunn",
-      "source_file": "functions/[lang]/places/austria/hollabrunn.js",
-      "coordinates": {
-        "lat": 48.56182,
-        "lon": 16.07911
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hollabrunn",
-        "de": "Hollabrunn",
-        "en": "Hollabrunn",
-        "es": "Hollabrunn",
-        "fr": "Hollabrunn",
-        "it": "Hollabrunn",
-        "nl": "Hollabrunn"
-      },
-      "aliases": [
-        "Hollabrunn",
-        "Oberhollabrunn",
-        "Hollabrunn, Lower Austria",
-        "Hollabrunn, Niederösterreich",
-        "Hollabrunn, Austria",
-        "Hollabrunn, Weinviertel",
-        "Hollabrunn, Bezirk Hollabrunn"
-      ],
-      "editorial_notes": "Městská destinace a okresní centrum v západním Weinviertelu, v údolí Göllersbachu. Počátky osídlení dnešního města spadají do první poloviny 11. století; dvě původně samostatná sídelní jádra podél cest na Vídeň a Znojmo spojila kostelní vyvýšenina s farním kostelem sv. Ulricha a tržištěm Hauptplatz. První písemná zmínka z roku 1135 uvádí podobu Holerbrunen a darování zdejších vinic bavorskému klášteru. Weinbau zůstává významnou součástí identity regionu. Hauptplatz tvoří zdobené měšťanské a secesní domy, radnice s věžičkou, mariánský morový sloup z roku 1681 a Florianibrunnen z roku 1862. Farní kostel sv. Ulricha má původ ve 12. století a byl výrazně přestavěn ve 14. století. Hollabrunn získal městská práva roku 1908; železniční spojení od roku 1871 a funkce okresního centra podpořily jeho růst. Alte Hofmühle dnes hostí městské muzeum a byla rozsáhle obnovena v letech 2019–2021. Bitva u Hollabrunnu a Schöngrabernu roku 1805 se objevuje v Tolstého románu Vojna a mír. Reprezentativní bod: Hauptplatz/Rathaus, 48.56182,16.07911, zoom 16. Hero fotografie: GuentherZ, Wikimedia Commons, GuentherZ 2011-05-18 0054 Hollabrunn Hauptplatz Rathaus.jpg, CC BY 3.0. Zdroje: https://www.hollabrunn.gv.at/?dok_id=40498&kat=2126 ; https://www.hollabrunn.gv.at/?kat=2120 ; https://www.weinviertel.at/gemeinde/hollabrunn ; https://commons.wikimedia.org/wiki/File:GuentherZ_2011-05-18_0054_Hollabrunn_Hauptplatz_Rathaus.jpg. Map deep link: 48.56182,16.07911, zoom 16; the hero photograph depicts the historic town hall on the main square.",
-      "created_from": "SEO_SEQUENCE.md item 258",
       "discovery_scope": "global"
     }
   ],
