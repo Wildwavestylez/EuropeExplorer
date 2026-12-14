@@ -67,6 +67,7 @@ const loaders = {
   "at-weissenkirchen-in-der-wachau": () => import("../../data/geography/relations/at-weissenkirchen-in-der-wachau.json", { assert: { type: "json" } }),
   "at-weitra": () => import("../../data/geography/relations/at-weitra.json", { assert: { type: "json" } }),
   "at-wiener-neustadt": () => import("../../data/geography/relations/at-wiener-neustadt.json", { assert: { type: "json" } }),
+  "at-ybbs-an-der-donau": () => import("../../data/geography/relations/at-ybbs-an-der-donau.json", { assert: { type: "json" } }),
   "at-zistersdorf": () => import("../../data/geography/relations/at-zistersdorf.json", { assert: { type: "json" } }),
   "at-zwettl": () => import("../../data/geography/relations/at-zwettl.json", { assert: { type: "json" } }),
   "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),
