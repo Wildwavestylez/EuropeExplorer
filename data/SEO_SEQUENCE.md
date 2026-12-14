@@ -1276,4 +1276,14 @@ První společně potvrzené destinace v pořadí výroby:
 1259. Mauth – pohraniční obec v Bavorském lese s historickou tradicí a vazbou na staré obchodní stezky
 1260. Finsterau a Freilichtmuseum Finsterau – pohraniční sídlo a muzeum v přírodě s historickými usedlostmi, dílnami a tradiční architekturou Bavorského lesa
 1261. Dreisessel a kamenné moře – charakteristický horský masiv s rozsáhlými žulovými skalními útvary a geologickými zvláštnostmi
+1262. Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví
+1263. Bad Abbach – historické lázeňské město na Dunaji s termální tradicí a pozůstatky hradu
+1264. Kelheim – okresní město na soutoku Dunaje a Altmühlu s historickým centrem
+1265. Mainburg – významné město v srdci chmelařské oblasti Hallertau
+1266. Neustadt an der Donau – historické město spojené s římským dědictvím a lázeňskou oblastí Bad Gögging
+1267. Riedenburg – město tří hradů v malebném údolí Altmühlu
+1268. Essing – mimořádně malebný historický trh v údolí Altmühlu, sevřený vápencovými skalami
+1269. Langquaid – historické tržní městečko s dochovaným centrem a regionálním významem
+1270. Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem
+1271. Römerkastell Abusina v Einingu – pozůstatky římského pohraničního kastelu, součást světového dědictví UNESCO Dunajský limes
 <!-- SEQUENCE_END -->
