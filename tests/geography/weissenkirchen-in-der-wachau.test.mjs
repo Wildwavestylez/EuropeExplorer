@@ -32,7 +32,7 @@ test("Weißenkirchen renders complete seven-language SSR pages with eight neares
  }
 });
 test("Weißenkirchen hero photo has complete verified attribution and is shown without cropping",()=>{
- assert.ok(source.includes("filePage: '"+filePage+"'"));assert.ok(source.includes("author: 'C.Stadler/Bwag'"));assert.ok(source.includes("license: 'CC BY-SA 3.0 at'"));assert.ok(source.includes("licenseUrl: '"+licenseUrl+"'"));assert.ok(source.includes('loading="eager"'));assert.ok(source.includes("object-fit:contain"));assert.ok(source.includes("Weißenkirchen in der Wachau"));
+ assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenkirchen_in_der_Wachau_-_Pfarrkirche.JPG'"));assert.ok(source.includes("author: 'C.Stadler/Bwag'"));assert.ok(source.includes("license: 'CC BY-SA 3.0 at'"));assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/at/deed.en'"));assert.ok(source.includes('loading="eager"'));assert.ok(source.includes("object-fit:contain"));assert.ok(source.includes("Weißenkirchen in der Wachau"));
 });
 test("Weißenkirchen has exactly eight generated locale-specific nearest destinations",()=>{
  for(const lang of languages){assert.equal(relations.locales[lang].length,8,lang);assert.ok(relations.locales[lang].every(item=>item.id!=="at-weissenkirchen-in-der-wachau"),lang+": self-link");}
