@@ -1219,4 +1219,18 @@ První společně potvrzené destinace v pořadí výroby:
 1202. Bismarckturm bei Assenhausen – historická vyhlídková věž na východním břehu Starnberger See
 1203. Schloss Seefeld – historický zámecký areál nad Pilsensee s dochovanými stavebními částmi a kulturním zázemím
 1204. Starnberger See – významné alpské jezero s historickými sídly, královskými památkami a rekreační krajinou
+1205. Traunstein – okresní město s historickým náměstím, solnou historií a tradičním pivovarnictvím
+1206. Tittmoning – historické město s hradem, městským náměstím a zachovalou zástavbou
+1207. Trostberg – historické centrum v inn-salzachském stylu a průmyslová historie na řece Alz
+1208. Traunreut – modernější město s poválečnou historií a kulturním zázemím
+1209. Ruhpolding – významné alpské turistické středisko s tradiční bavorskou architekturou
+1210. Reit im Winkl – známé horské letovisko a centrum pěší i zimní turistiky
+1211. Inzell – alpské rekreační středisko známé také rychlobruslařskou tradicí
+1212. Waging am See – historické městečko a hlavní turistické centrum u jezera Waginger See
+1213. Siegsdorf – obec s významným paleontologickým nálezem a muzeem mamuta
+1214. Grassau – historická obec v Achentalu s regionálními muzei a tradicí zpracování rašeliny
+1215. Chieming – významné sídlo na východním břehu Chiemsee
+1216. Bergen – horská obec a důležité nástupní místo do oblasti Hochfellnu
+1217. Kloster Seeon – historický benediktinský klášterní areál na ostrově v jezeře Seeoner See
+1218. Burg Stein an der Traun – mimořádný hradní komplex s částmi vytesanými do skalního masivu
 <!-- SEQUENCE_END -->
