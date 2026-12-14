@@ -32,7 +32,9 @@ test("Dukla is a standalone landmark page in Svidník’s local landmark cluster
   assert.equal(destination.parent_id, "sk-svidnik");
   assert.equal(destination.discovery_scope, "local_cluster");
   assert.equal(destination.local_discovery_mode, "nearest_eight");
-  assert.equal(destination.local_discovery_group, "landmarks");
+  assert.equal(destination.local_discovery_group, "svidnik-landmarks");
+  assert.ok(destination.aliases.includes("Dukla Memorial"));
+  assert.ok(parent.editorial_notes.includes("Duklianského bojiště"));
   assert.equal(parent.type, "city");
   assert.equal(parent.discovery_scope, "global");
   assert.equal(parent.parent_id, null);
