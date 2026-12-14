@@ -1,3 +1,4 @@
+// The Annaberg contract is checked against the generated global nearest-eight relation shard.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
