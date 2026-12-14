@@ -22,6 +22,7 @@ test("Spanish Riding School has seven localized SSR pages and a verified hero im
  assert.equal(destination.local_discovery_mode,"nearest_eight");
  assert.equal(destination.local_discovery_group,"landmarks");
  assert.ok(destination.aliases.includes("Spanish Riding School Vienna"));
+ assert.ok(destination.aliases.includes("Spanische Reitschule Wien"));
  assert.deepEqual(destination.coordinates,{lat:48.207129,lon:16.366898});
  assert.deepEqual(destination.supported_languages,locales);
  for(const lang of locales){
