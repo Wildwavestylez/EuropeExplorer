@@ -22776,6 +22776,55 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-museumsquartier",
+      "name": "MuseumsQuartier",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/museumsquartier",
+      "source_file": "functions/[lang]/places/austria/museumsquartier.js",
+      "coordinates": {
+        "lat": 48.20358,
+        "lon": 16.35808
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "MuseumsQuartier",
+        "de": "MuseumsQuartier Wien",
+        "en": "MuseumsQuartier",
+        "es": "MuseumsQuartier de Viena",
+        "fr": "MuseumsQuartier de Vienne",
+        "it": "MuseumsQuartier di Vienna",
+        "nl": "MuseumsQuartier Wenen"
+      },
+      "aliases": [
+        "MuseumsQuartier",
+        "MuseumsQuartier Wien",
+        "MQ",
+        "MuseumsQuartier Vienna",
+        "Museums Quarter Vienna",
+        "Quartier des musées de Vienne"
+      ],
+      "editorial_notes": "Samostatná kulturní a muzejní památková stránka ve vídeňském lokálním clusteru landmarks; nikoli nová městská stránka a nikoli součást globální evropské sítě. Areál vznikl jako císařské konírny podle návrhu Johanna Bernharda Fischera von Erlach; stavba začala 1719, barokní fasáda byla dokončena 1725. Konírny sloužily až 600 koním a 200 kočárům. Po zániku monarchie fungoval areál jako Messepalast; MuseumsQuartier bylo otevřeno v červnu 2001 jako kulturní areál propojující historické stavby a současnou architekturu. Reprezentativní bod označuje hlavní nádvoří, mapový výřez zoom 17. Hero fotografie: MrPanyGoff, Wikimedia Commons, CC BY-SA 3.0. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks. Zdroje: https://www.mqw.at/en/the-mq/mq-history/ ; https://www.mqw.at/en/the-mq/ ; https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/mq/museumsquartier-wien-880280 ; https://commons.wikimedia.org/wiki/File:Museumsquartier_courtyard.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 247",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 680
