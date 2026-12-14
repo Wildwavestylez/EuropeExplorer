@@ -8,7 +8,7 @@ const DESTINATION_ID = 'at-marchegg'
 const CENTER = { lat: '48.281730', lon: '16.906690', zoom: '15' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Marchegg city landing page: seven localized SSR variants and map deep link.
-// Representative coordinates frame the historic walled town centre; the hero highlights Wienertor.
+// Representative coordinates frame the historic walled town centre; the hero highlights the restored Baroque castle.
 const PHOTO = {
   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marchegg_Schloss.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Marchegg_Schloss.jpg",

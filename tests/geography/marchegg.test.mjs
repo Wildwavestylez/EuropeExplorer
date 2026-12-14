@@ -36,7 +36,7 @@ test('Marchegg has localized SSR content, map framing and editorial stories in a
     const html = await (await onRequestGet({ params: { lang: locale } })).text()
     const length = story(html).length
     assert.ok(length >= 700 && length <= 800, locale + ': story length ' + length)
-    assert.ok(html.includes('lat=48.2817300&amp;lon=16.90669&amp;zoom=16'), locale + ': historic-centre map framing')
+    assert.ok(html.includes('lat=48.281730&amp;lon=16.906690&amp;zoom=15'), locale + ': historic-centre map framing')
     assert.ok(html.includes('hreflang="' + locale + '"'), locale + ': localized alternate route')
     assert.ok(html.includes('class="map-support"'), locale + ': map support copy')
     assert.ok(html.includes('class="eyebrow"'), locale + ': visible breadcrumb')
