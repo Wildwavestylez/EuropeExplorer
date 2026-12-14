@@ -1205,4 +1205,18 @@ První společně potvrzené destinace v pořadí výroby:
 1188. Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem
 1189. Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami
 1190. Innspitz a soutok Inn–Mangfall – veřejně přístupná přírodní a rekreační oblast u soutoku řek
+1191. Starnberg – okresní město na břehu Starnberger See s historickým centrem, přístavem a kulturními památkami
+1192. Herrsching am Ammersee – významné letovisko na břehu Ammersee s dlouhou promenádou, přístavem a přístupem k poutnímu areálu Andechs
+1193. Tutzing – historické sídlo na západním břehu Starnberger See s promenádou, přístavem a kulturní tradicí
+1194. Gauting – významná obec v údolí Würmu s historickým jádrem a archeologickými stopami římského osídlení
+1195. Andechs – poutní obec na posvátném kopci nad Ammersee, spojená s benediktinským klášterem
+1196. Feldafing – historické letovisko u Starnberger See s krajinářským parkem Lenné a přístupem k ostrovu Roseninsel
+1197. Pöcking a Possenhofen – obec a historická lokalita spojená s císařovnou Alžbětou, veřejným zámeckým parkem a muzeem Sisi
+1198. Gilching – významná obec s archeologickým dědictvím z římského období a regionální historií
+1199. Roseninsel a UNESCO – ostrov ve Starnberger See s růžovou zahradou a královským kasinem, součást světového dědictví pravěkých kůlových staveb v Alpách
+1200. Kloster Andechs – benediktinský poutní klášter s významným barokním kostelem a dlouhou poutní tradicí
+1201. Votivkapelle a Gedenkkreuz König Ludwig II. – pamětní kaple a kříž u místa tragického úmrtí bavorského krále Ludvíka II.
+1202. Bismarckturm bei Assenhausen – historická vyhlídková věž na východním břehu Starnberger See
+1203. Schloss Seefeld – historický zámecký areál nad Pilsensee s dochovanými stavebními částmi a kulturním zázemím
+1204. Starnberger See – významné alpské jezero s historickými sídly, královskými památkami a rekreační krajinou
 <!-- SEQUENCE_END -->
