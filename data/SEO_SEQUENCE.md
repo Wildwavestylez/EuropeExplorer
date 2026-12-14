@@ -1149,4 +1149,12 @@ První společně potvrzené destinace v pořadí výroby:
 1132. Gars am Inn – historické tržní sídlo s významným klášterním areálem a barokním kostelem
 1133. Burg Haag – historický hradní areál s mohutnou věží a panoramatickými výhledy v Haagu in Oberbayern
 1134. Schloss Schwindegg – renesanční vodní zámek s výraznou historickou architekturou v obci Schwindegg
+1135. Garching bei München – univerzitní a vědecké město severně od Mnichova s významným výzkumným kampusem a vědeckými institucemi
+1136. Unterschleißheim – významné město severně od Mnichova s historickými kořeny a vlastním městským centrem
+1137. Haar – město na východním okraji Mnichova s vlastní historií a kulturními institucemi
+1138. Grünwald – historicky významná obec v údolí Isaru s vlastním centrem a hradem Grünwald, který bude součástí městské landing page
+1139. Ismaning – historická obec se zámkem, zámeckým parkem a muzeem
+1140. Oberschleißheim – historické sídlo s mimořádným zámeckým komplexem a významnou leteckou historií
+1141. Pullach im Isartal – obec v údolí Isaru s historickými sídelními částmi a výraznou přírodní krajinou
+1142. Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim
 <!-- SEQUENCE_END -->
