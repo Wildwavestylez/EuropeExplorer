@@ -1,5 +1,5 @@
 {
-  "registry_version": 710,
+  "registry_version": 711,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23355,6 +23355,51 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-korneuburg",
+      "name": "Korneuburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/korneuburg",
+      "source_file": "functions/[lang]/places/austria/korneuburg.js",
+      "coordinates": {
+        "lat": 48.34392,
+        "lon": 16.33377
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Korneuburg",
+        "de": "Korneuburg",
+        "en": "Korneuburg",
+        "es": "Korneuburg",
+        "fr": "Korneuburg",
+        "it": "Korneuburg",
+        "nl": "Korneuburg"
+      },
+      "aliases": [
+        "Korneuburg",
+        "Korneuburg, Lower Austria",
+        "Korneuburg, Niederösterreich",
+        "Korneuburg, Austria"
+      ],
+      "editorial_notes": "Historické okresní město na levém břehu Dunaje. Obchodní místo novum forum doložené kolem roku 1114; samostatné město od roku 1298, nejstarší dochované městské právo z roku 1311. Hlavní dominanta: novogotická radnice z let 1894–1895 s integrovaným gotickým Stadtturm dokončeným kolem roku 1445. Augustinerkirche uchovává Maulbertschovo oltářní dílo; městské muzeum sídlí v bývalých lázních. Loděnice založená DDSG roku 1852 byla významným regionálním zaměstnavatelem a uzavřela se roku 1993; část areálu zůstala zachována. Reprezentativní bod Hauptplatz 48.343920,16.333770, mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Korneuburg - Hauptplatz.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.korneuburg.gv.at/Stadtgeschichte_12 ; https://www.korneuburg.gv.at/Stadtturm ; https://www.korneuburg.gv.at/Rathaus_2 ; https://www.korneuburg.gv.at/Ehemalige_Werft_Korneuburg ; https://www.korneuburg.gv.at/Stadtmuseum_Korneuburg ; https://commons.wikimedia.org/wiki/File:Korneuburg_-_Hauptplatz.JPG",
+      "created_from": "SEO_SEQUENCE.md item 260"
     }
   ],
   "version": 694
