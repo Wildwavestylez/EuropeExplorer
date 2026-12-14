@@ -1,5 +1,5 @@
 {
-  "registry_version": 716,
+  "registry_version": 717,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23584,7 +23584,54 @@
       ],
       "editorial_notes": "Významné okresní město ve východním Weinviertelu, známé také jako Mistelbach an der Zaya. První písemná zmínka z roku 1130; tržní privilegium získalo 1372 a statut města 5. června 1874. Roku 1868 se stalo okresním sídlem, železnice dokončená 1869 podpořila další rozvoj. Dominantou historického centra je pozdně gotický trojlodní kostel sv. Martina na Kirchenbergu, jehož dnešní stavba pochází přibližně z let 1480–1500; nedaleko stojí románský karner kolem roku 1200. Hlavní náměstí zdobí sloup Nejsvětější Trojice z roku 1680. Barnabitské kolegium uchovává barokní výmalbu a knihovní sál; Barockschlössl z počátku 18. století má historický vinný lis. Současnou kulturní nabídku reprezentují MAMUZ a nitsch museum. Reprezentativní bod Hauptplatz 48.569372,16.572342, mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Mistelbach.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mistelbach.at/shops-gastro-tourismus/geschichte/ ; https://www.mistelbach.at/shops-gastro-tourismus/sehenswuerdigkeiten/ ; https://www.mistelbach.at/politik-buergerservice/amt-ansprechpartner/zahlen-daten-fakten/ ; https://www.mistelbach.at/shops-gastro-tourismus/stadtfuehrungen/ ; https://commons.wikimedia.org/wiki/File:Mistelbach.JPG",
       "created_from": "SEO_SEQUENCE.md item 264"
+    },
+    {
+      "id": "at-moedling",
+      "name": "Mödling",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/moedling",
+      "source_file": "functions/[lang]/places/austria/moedling.js",
+      "coordinates": {
+        "lat": 48.085533,
+        "lon": 16.281657
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mödling",
+        "de": "Mödling",
+        "en": "Mödling",
+        "es": "Mödling",
+        "fr": "Mödling",
+        "it": "Mödling",
+        "nl": "Mödling"
+      },
+      "aliases": [
+        "Mödling",
+        "Moedling",
+        "Modling",
+        "Mödling, Austria",
+        "Mödling, Lower Austria",
+        "Mödling, Niederösterreich"
+      ],
+      "editorial_notes": "Významné okresní město v Dolním Rakousku na okraji Wienerwaldu, jižně od Vídně. První písemná zmínka pochází z 8. září 903 a uvádí podobu jména Medilihha. Ve 12. století bylo sídlem vedlejší větve Babenberků a významným obchodním a řemeslným centrem. Městská práva získalo 18. listopadu 1875. Dominantou historického centra je pozdně gotický trojlodní kostel sv. Otmara (St. Othmar), stavěný v letech 1454–1523; sousední románský karner je nejstarší dochovanou stavbou města. Ludwig van Beethoven pobýval v Mödlingu v letech 1818–1820 a pracoval zde mimo jiné na Missa solemnis. Arnold Schönberg žil v Bernhardgasse 6 v letech 1918–1925 a zde rozvíjel dvanáctitónovou kompoziční metodu. Reprezentativní mapový bod: historické centrum 48.085533,16.281657, zoom 17. Hero fotografie: C.Stadler/Bwag, Mödling - St.-Othmar-Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.moedling.at/Erste_urkundliche_Erwaehnung_Moedlings ; https://www.moedling.at/Pfarrkirche_St_Othmar ; https://www.moedling.at/Beethovenhaus_Hafnerhaus ; https://www.moedling.at/Schoenberg-Haus_Gedenkstock_15 ; https://commons.wikimedia.org/wiki/File:M%C3%B6dling_-_St.-Othmar-Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 265"
     }
   ],
-  "version": 696
+  "version": 697
 }
