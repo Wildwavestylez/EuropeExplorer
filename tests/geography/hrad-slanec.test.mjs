@@ -68,10 +68,22 @@ test("Hrad Slanec renders a complete seven-locale landmark page in the Trebišov
 test("Hrad Slanec is listed by its Trebišov hub and has no invented local peers", async () => {
   for (const lang of locales) assert.deepEqual(relations.locales[lang], [], lang + " no other eligible landmarks in this parent group");
   assert.deepEqual(await getLocalLandmarkRelations("sk-hrad-slanec"), relations.locales);
-  const hub = await localLandmarkDiscoveryHtml("cs", "sk-trebisov");
-  assert.ok(hub.includes('href="/cs/places/slovakia/hrad-slanec"'));
-  assert.ok(hub.includes(photo), "Trebišov hub card reuses the castle's verified photo");
-  const member = await localLandmarkDiscoveryHtml("cs", "sk-hrad-slanec");
-  assert.ok(member.includes('href="/cs/places/slovakia/trebisov"'));
-  assert.doesNotMatch(member, /destination-discovery/);
+  const headings = {
+    cs: "Objevujte památky v okolí Trebišova",
+    de: "Sehenswürdigkeiten rund um Trebišov entdecken",
+    en: "Explore landmarks around Trebišov",
+    es: "Descubre los monumentos cerca de Trebišov",
+    fr: "Découvrir les monuments près de Trebišov",
+    it: "Scopri i monumenti nei dintorni di Trebišov",
+    nl: "Ontdek bezienswaardigheden rond Trebišov"
+  };
+  for (const lang of locales) {
+    const hub = await localLandmarkDiscoveryHtml(lang, "sk-trebisov");
+    assert.ok(hub.includes(headings[lang]), lang + " localized Trebišov landmark hub heading");
+    assert.ok(hub.includes('href="/' + lang + '/places/slovakia/hrad-slanec"'), lang + " Trebišov hub lists Hrad Slanec");
+    assert.ok(hub.includes(photo), lang + " Trebišov hub card reuses the castle's verified photo");
+    const member = await localLandmarkDiscoveryHtml(lang, "sk-hrad-slanec");
+    assert.ok(member.includes('href="/' + lang + '/places/slovakia/trebisov"'), lang + " landmark has a separate parent-city link");
+    assert.doesNotMatch(member, /destination-discovery/);
+  }
 });
