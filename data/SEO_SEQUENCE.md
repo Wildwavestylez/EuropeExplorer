@@ -341,7 +341,7 @@ První společně potvrzené destinace v pořadí výroby:
 324. Ybbs an der Donau — HOTOVO
 325. Pöchlarn — HOTOVO
 326. Maria Taferl — HOTOVO
-327. Laa an der Thaya
+327. Laa an der Thaya — HOTOVO
 328. Poysdorf
 329. Perchtoldsdorf
 330. Schlosspark Laxenburg
