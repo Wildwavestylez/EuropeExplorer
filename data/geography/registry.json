@@ -1,5 +1,5 @@
 {
-  "registry_version": 732,
+  "registry_version": 733,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -145,6 +145,53 @@
       "editorial_notes": "Historické tržní město v jihozápadním Dolním Rakousku a regionální centrum Mostviertelu. Farnost sv. Štěpána vznikla v 11. století; tržní právo potvrdil král Rudolf roku 1276. Železniční spojení Westbahn (1858) a Kronprinz-Rudolf-Bahn (1872) urychlilo růst; po požáru roku 1877 získalo Amstetten roku 1897 městská práva. Charakteristickými stavbami jsou radnice z roku 1898 a vodárenská věž z roku 1908. Součástí dnešní obce je Ulmerfeld s hradem, jehož výstavba začala na konci 12. století.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-bad-voeslau",
+      "name": "Bad Vöslau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-voeslau",
+      "source_file": "functions/[lang]/places/austria/bad-voeslau.js",
+      "coordinates": {
+        "lat": 47.965385,
+        "lon": 16.215195
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Vöslau",
+        "de": "Bad Vöslau",
+        "en": "Bad Vöslau",
+        "es": "Bad Vöslau",
+        "fr": "Bad Vöslau",
+        "it": "Bad Vöslau",
+        "nl": "Bad Vöslau"
+      },
+      "aliases": [
+        "Bad Vöslau",
+        "Bad Voeslau",
+        "Vöslau",
+        "Bad Vöslau, Austria",
+        "Bad Vöslau, Lower Austria",
+        "Bad Vöslau, Niederösterreich"
+      ],
+      "editorial_notes": "Lázeňské město v okrese Baden jižně od Vídně, charakterizované termálními prameny, vinařstvím a polohou na okraji Wienerwaldu. První písemná zmínka o Vöslau pochází z roku 1136; počátky vodního hradu sahají do 11. století. Roku 1773 přešlo panství na rodinu Fries; zámek byl přestavěn Ferdinandem Hohenbergem do raně klasicistní podoby. Lázeňská tradice začala roku 1822 první Friessche Badeanstalt se šesti měděnými vanami a koupacím jezírkem. Vöslau získalo status Curort 1904, jméno Bad Vöslau 1927 a městská práva 16. května 1954. Historický areál koupaliště získal současnou podobu při přestavbě roku 1926 podle projektu Petera Paula Branga a Wilhelma Luksche. Bad Vöslau, Gainfarn a Großau byly sloučeny 1. ledna 1972. Ve Stadtmuseum je vystavena fosilní kostra mořské krávy „Linda“, stará přibližně 15 milionů let. Reprezentativní bod Schlossplatz 47.965385,16.215195; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, soubor Bad Vöslau - Thermalbad.JPG, CC BY-SA 4.0. Zdroje: Stadtgemeinde Bad Vöslau https://www.badvoeslau.at/daten-stadtentwicklung/stadtgeschichte-stadtwappen/ ; Stadtmuseum https://www.badvoeslau.at/visitenkarte/stadtmuseum/ ; Wienerwald Tourismus https://www.wienerwald.info/gemeinde/bad-voeslau ; BMLUK https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/historischer-sparziergang-bad-voeslau.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_V%C3%B6slau_-_Thermalbad.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 277"
     },
     {
       "id": "at-baden",
