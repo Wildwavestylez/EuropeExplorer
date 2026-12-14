@@ -422,6 +422,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/hundertwasserhaus.js', slug: '/places/austria/hundertwasserhaus', name: 'Hundertwasserhaus', lat: '48.20742', lon: '16.39407', mapLat: '48.20742', mapLon: '16.39407', entityType: 'TouristAttraction' },
   { file: 'austria/rathaus.js', slug: '/places/austria/rathaus', name: 'Vienna City Hall', lat: '48.210833', lon: '16.356944', entityType: 'TouristAttraction' },
   { file: 'austria/amstetten.js', slug: '/places/austria/amstetten', name: 'Amstetten', lat: '48.12298', lon: '14.87121', mapLat: '48.12298', mapLon: '14.87121', entityType: 'City' },
+  { file: 'austria/st-valentin.js', slug: '/places/austria/st-valentin', name: 'St. Valentin', lat: '48.174970', lon: '14.533150', mapLat: '48.174970', mapLon: '14.533150', entityType: 'City' },
   { file: 'austria/baden.js', slug: '/places/austria/baden', name: 'Baden', lat: '48.01018', lon: '16.23207', mapLat: '48.01018', mapLon: '16.23207', entityType: 'City' },
   { file: 'austria/bruck-an-der-leitha.js', slug: '/places/austria/bruck-an-der-leitha', name: 'Bruck an der Leitha', lat: '48.02605', lon: '16.77935', mapLat: '48.02605', mapLon: '16.77935', entityType: 'City' },
   { file: 'austria/gaenserndorf.js', slug: '/places/austria/gaenserndorf', name: 'Gänserndorf', lat: '48.34009', lon: '16.71695', mapLat: '48.34009', mapLon: '16.71695', entityType: 'City' },

@@ -1,5 +1,5 @@
 {
-  "registry_version": 728,
+  "registry_version": 729,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -24051,6 +24051,53 @@
       ],
       "editorial_notes": "Významné město Mostviertelu v okrese Amstetten, jehož historické centrum charakterizuje pozdně gotický opevněný kostel sv. Michaela na Hauptplatz. Městská práva získalo roku 1932. Zámek Salaberg je poprvé doložen roku 1282; středověký hrad byl přestavěn na renesanční sídlo a v 17. a na počátku 18. století rozšířen. Krajinář Eduard Petzold navrhl zámecký park ve druhé polovině 19. století; dnešní Tierpark Stadt Haag zabírá 33 hektarů a byl otevřen roku 1973. Reprezentativní bod 48.112200, 14.565020; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Haag (Niederösterreich) - Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/haag/ ; https://www.haag.gv.at/Sehenswuerdigkeiten_2 ; https://www.haag.gv.at/Schloss_Salaberg ; https://www.haag.gv.at/Tierpark ; https://commons.wikimedia.org/wiki/File:Haag_(Nieder%C3%B6sterreich)_-_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 274"
+    },
+    {
+      "id": "at-st-valentin",
+      "name": "St. Valentin",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/st-valentin",
+      "source_file": "functions/[lang]/places/austria/st-valentin.js",
+      "coordinates": {
+        "lat": 48.17497,
+        "lon": 14.53315
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Valentin",
+        "de": "St. Valentin",
+        "en": "St. Valentin",
+        "es": "St. Valentin",
+        "fr": "St. Valentin",
+        "it": "St. Valentin",
+        "nl": "St. Valentin"
+      },
+      "aliases": [
+        "St. Valentin",
+        "Sankt Valentin",
+        "St Valentin",
+        "Sankt Valentin (Niederösterreich)",
+        "St. Valentin, Austria",
+        "St. Valentin, Lower Austria"
+      ],
+      "editorial_notes": "Město na západním okraji Mostviertelu v okrese Amstetten, mezi Dunajem a Enží poblíž hranice Horního Rakouska. Obec je písemně doložena na konci 12. století. Dominantou centra je pozdně gotický farní kostel sv. Valentina, jehož dnešní podoba vznikala přibližně v letech 1476–1522. Železniční stanice byla napojena na starou Westbahn roku 1858 a město se vyvinulo v důležitý železniční uzel; městská práva získalo 24. března 1983. Geschichtliches Museum der Stadt St. Valentin prezentuje archeologii regionu, včetně ženského hrobu z halštatské kultury s mimořádnou opaskovou soupravou zhruba z roku 650 př. n. l. Reprezentativní bod historického centra: 48.174970, 14.533150; mapový výřez zoom 17. Hero fotografie: Hans Koberger, letecký snímek farního kostela, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/st-valentin ; https://www.mostviertel.at/gemeinde/st-valentin ; https://www.mostviertel.at/infrastruktur/bahnhof-st-valentin ; https://www.noemuseen.at/museum/detail/geschichtliches-museum-der-stadt-st-valentin-1/ ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_hl._Valentin_St._Valentin_-_DJI_0084_(2).jpg",
+      "created_from": "SEO_SEQUENCE.md item 275"
     }
   ],
   "version": 701
