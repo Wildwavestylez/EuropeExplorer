@@ -39,6 +39,7 @@ test("Bruck an der Leitha is registered as a global Lower Austrian city", () => 
   assert.deepEqual(destination.coordinates, { lat: 48.02605, lon: 16.77935 });
   assert.equal(destination.parent_id, null);
   assert.deepEqual(destination.supported_languages, languages);
+  assert.ok(destination.aliases.includes("Bruck a. d. Leitha"));
   assert.ok(regions.regions.find(item => item.id === "at-lower-austria").destination_ids.includes("at-bruck-an-der-leitha"));
 });
 
