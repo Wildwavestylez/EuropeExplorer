@@ -43,7 +43,7 @@ test("Dukla is a standalone landmark page in Svidník’s local landmark cluster
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) });
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES);
   assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.deployment_verified, true);
   assert.ok(region.destination_ids.includes(destination.id));
 });
 
