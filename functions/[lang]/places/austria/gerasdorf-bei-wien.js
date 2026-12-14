@@ -9,8 +9,8 @@ const DESTINATION_ID = 'at-gerasdorf-bei-wien'
 const CENTER = { lat: '48.294840', lon: '16.471380', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gerasdorf bei Wien.JPG',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Gerasdorf bei Wien.JPG',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/b/b6/Gerasdorf_bei_Wien_-_Kirche_hll._Petrus_und_Paulus_%282%29.JPG',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Gerasdorf_bei_Wien_-_Kirche_hll._Petrus_und_Paulus_%282%29.JPG',
   author: 'C.Stadler/Bwag',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
