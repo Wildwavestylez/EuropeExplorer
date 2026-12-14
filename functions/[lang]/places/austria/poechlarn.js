@@ -26,238 +26,6 @@ const LANGS = {
     "locale": "cs_AT",
     "region": "Dolní Rakousko",
     "country": "Rakousko",
-    "title": "Pöchlarn – město Nibelungů a rodiště Oskara Kokoschky | Europe Explorer",
-    "description": "Objevte Pöchlarn na Dunaji: město spojované s Písní o Nibelunzích, římským Arelape a rodným domem malíře Oskara Kokoschky.",
-    "kicker": "Město na Dunaji, kde se potkává legenda s moderním uměním",
-    "lead": "Pöchlarn leží na pravém břehu Dunaje v krajině Nibelungengau. Jeho příběh sahá od římského přístavu Arelape přes středověké Bechelaren až k rodnému domu malíře Oskara Kokoschky.",
-    "support": "Na mapě Europe Exploreru prozkoumáte historické centrum, dunajské nábřeží i další místa v okolí.",
-    "cta": "Prozkoumat Pöchlarn na mapě",
-    "storyTitle": "Od římského Arelape k městu Nibelungů",
-    "factLabel": "Věděli jste?",
-    "fact": "Pöchlarn je tradičně spojováno s Bechelaren, sídlem markraběte Rüdigera v Písni o Nibelunzích.",
-    "imageAlt": "Letecký pohled na historické centrum Pöchlarnu s farním kostelem a Dunajem",
-    "relatedHeading": "Pokračujte v objevování Evropy",
-    "relatedIntro": "Osm nejbližších dalších destinací podle přímé vzdálenosti, bez ohledu na regionální a státní hranice.",
-    "landmarksHeading": "Památky a místa Pöchlarnu",
-    "landmarksIntro": "Samostatné průvodce významnými místy města budeme přidávat postupně.",
-    "emptyLandmarks": "Samostatné stránky památek Pöchlarnu zatím připravujeme.",
-    "distance": "přibližně",
-    "back": "Zpět na Dolní Rakousko",
-    "tag": "MAPA OBJEVŮ",
-    "typeLabels": {
-      "city": "Město",
-      "landmark": "Památka",
-      "region": "Region",
-      "natural_place": "Přírodní místo",
-      "historic_area": "Historická oblast",
-      "museum": "Muzeum",
-      "other": "Místo k objevování"
-    },
-    "story": "Pöchlarn má za sebou mnohem delší minulost, než napovídá jeho poklidná dunajská podoba. Už v římské době tu při ústí Erlaufu stálo opevněné Arelape, které chránilo hranici říše a sloužilo také dunajskému loďstvu. Roku 832 daroval Ludvík Němec zdejší území řezenskému biskupství a jméno Bechlare se v písemných pramenech objevuje roku 1043. Do širšího povědomí vstoupilo město také díky Písni o Nibelunzích: bývá ztotožňováno s Bechelaren, sídlem markraběte Rüdigera. V 16. století přinášel prosperitu obchod se železem z oblasti Erzbergu a také víno z okolního Podunají. Velký požár roku 1766 však zničil značnou část města včetně kostela a zámku. Nový rozvoj přinesla železnice a spojení s údolím Erlaufu. Dnes připomínají vrstevnatou historii farní kostel, Welserturm i renesanční zámek. Pöchlarn je zároveň rodištěm Oskara Kokoschky, jehož někdejší rodný dům dnes slouží umění a výstavám."
-  },
-  "de": {
-    "locale": "de_AT",
-    "region": "Niederösterreich",
-    "country": "Österreich",
-    "title": "Pöchlarn – Nibelungenstadt und Geburtsort Oskar Kokoschkas | Europe Explorer",
-    "description": "Entdecken Sie Pöchlarn an der Donau: das sagenumwobene Bechelaren, das römische Arelape und das Geburtshaus des Malers Oskar Kokoschka.",
-    "kicker": "Eine Donaustadt zwischen mittelalterlicher Sage und moderner Kunst",
-    "lead": "Pöchlarn liegt am rechten Donauufer im Nibelungengau. Seine Geschichte reicht vom römischen Kastell Arelape über das mittelalterliche Bechelaren bis zum Geburtshaus des Malers Oskar Kokoschka.",
-    "support": "Auf der Europe-Explorer-Karte entdecken Sie die Altstadt, das Donauufer und weitere Orte der Umgebung.",
-    "cta": "Pöchlarn auf der Karte entdecken",
-    "storyTitle": "Von Arelape zur Stadt der Nibelungensage",
-    "factLabel": "Schon gewusst?",
-    "fact": "Pöchlarn wird traditionell mit Bechelaren gleichgesetzt, dem Sitz Markgraf Rüdigers im Nibelungenlied.",
-    "imageAlt": "Luftaufnahme der historischen Altstadt von Pöchlarn mit Pfarrkirche und Donau",
-    "relatedHeading": "Europa weiter entdecken",
-    "relatedIntro": "Die acht nächstgelegenen weiteren Ziele in Luftlinie, unabhängig von Regions- und Landesgrenzen.",
-    "landmarksHeading": "Sehenswürdigkeiten und Orte in Pöchlarn",
-    "landmarksIntro": "Eigene Führer zu den wichtigsten Orten der Stadt werden schrittweise ergänzt.",
-    "emptyLandmarks": "Eigenständige Seiten zu den Sehenswürdigkeiten von Pöchlarn werden vorbereitet.",
-    "distance": "ca.",
-    "back": "Zurück zu Niederösterreich",
-    "tag": "ENTDECKUNGSKARTE",
-    "typeLabels": {
-      "city": "Stadt",
-      "landmark": "Sehenswürdigkeit",
-      "region": "Region",
-      "natural_place": "Naturgebiet",
-      "historic_area": "Historisches Gebiet",
-      "museum": "Museum",
-      "other": "Entdeckungsort"
-    },
-    "story": "Pöchlarns Geschichte reicht weit über das beschauliche Bild einer Donaustadt hinaus. In römischer Zeit entstand nahe der Erlaufmündung das Kastell Arelape, das die Grenze des Reiches sicherte und auch als Stützpunkt der Donauflotte diente. Im Jahr 832 schenkte Ludwig der Deutsche das Gebiet dem Bistum Regensburg; der Name Bechlare ist 1043 erstmals urkundlich belegt. Bekannt wurde der Ort auch durch das Nibelungenlied: Pöchlarn wird traditionell mit Bechelaren gleichgesetzt, dem Sitz des Markgrafen Rüdiger. Im 16. Jahrhundert brachte vor allem der Handel mit Eisen vom Erzberg Wohlstand, daneben spielte der Weinbau im Donauraum eine wichtige Rolle. Ein verheerender Stadtbrand zerstörte 1766 große Teile des Ortes, darunter Pfarrkirche und Schloss. Mit der Eisenbahn begann später ein neuer wirtschaftlicher Aufschwung; 1877 wurde die Strecke ins Erlauftal eröffnet. Heute erzählen der Welserturm, die Pfarrkirche und das Renaissanceschloss von den wechselvollen Jahrhunderten. Eine besondere kulturelle Verbindung ist Oskar Kokoschka: Der bedeutende Maler wurde 1886 in Pöchlarn geboren, sein Geburtshaus ist heute ein Ausstellungszentrum."
-  },
-  "en": {
-    "locale": "en_AT",
-    "region": "Lower Austria",
-    "country": "Austria",
-    "title": "Pöchlarn – the Nibelung town and Oskar Kokoschka’s birthplace | Europe Explorer",
-    "description": "Discover Pöchlarn on the Danube: the legendary Bechelaren, the Roman settlement of Arelape and the birthplace of artist Oskar Kokoschka.",
-    "kicker": "A Danube town where medieval legend meets modern art",
-    "lead": "Pöchlarn stands on the Danube’s right bank in the Nibelungengau. Its story runs from the Roman fort of Arelape and medieval Bechelaren to the birthplace of painter Oskar Kokoschka.",
-    "support": "Explore Pöchlarn’s historic centre, riverside and nearby places on the Europe Explorer map.",
-    "cta": "Explore Pöchlarn on the map",
-    "storyTitle": "From Roman Arelape to the Nibelung legend",
-    "factLabel": "Did you know?",
-    "fact": "Pöchlarn is traditionally identified with Bechelaren, the home of Margrave Rüdiger in the Nibelungenlied.",
-    "imageAlt": "Aerial view of Pöchlarn’s historic centre, parish church and the Danube",
-    "relatedHeading": "Keep discovering Europe",
-    "relatedIntro": "The eight nearest other destinations in a straight line, regardless of regional or national borders.",
-    "landmarksHeading": "Landmarks and places in Pöchlarn",
-    "landmarksIntro": "Dedicated guides to the town’s principal places will be added gradually.",
-    "emptyLandmarks": "Standalone pages for Pöchlarn’s landmarks are being prepared.",
-    "distance": "approx.",
-    "back": "Back to Lower Austria",
-    "tag": "DISCOVERY MAP",
-    "typeLabels": {
-      "city": "City",
-      "landmark": "Landmark",
-      "region": "Region",
-      "natural_place": "Natural place",
-      "historic_area": "Historic area",
-      "museum": "Museum",
-      "other": "Place to discover"
-    },
-    "story": "Pöchlarn’s past reaches far beyond the quiet riverside character visible today. In Roman times, the fortified settlement of Arelape stood near the mouth of the Erlauf, guarding the imperial frontier and serving the Danube fleet. In 832, Louis the German granted the surrounding territory to the Bishopric of Regensburg, while the name Bechlare appears in written records in 1043. The town also entered cultural memory through the Nibelungenlied: Pöchlarn is traditionally associated with Bechelaren, the seat of Margrave Rüdiger. Trade brought prosperity in the sixteenth century, especially iron transported from the Erzberg region, alongside wine from the Danube valley. A major fire in 1766 destroyed much of the town, including its parish church and castle. The arrival of the railway later encouraged a new period of growth, with the line into the Erlauf valley opening in 1877. Today, the Welserturm, parish church and Renaissance castle preserve traces of these changing eras. Pöchlarn has another remarkable connection: Oskar Kokoschka, one of the leading artists of the twentieth century, was born here in 1886. His birthplace now houses a cultural and exhibition centre."
-  },
-  "es": {
-    "locale": "es_AT",
-    "region": "Baja Austria",
-    "country": "Austria",
-    "title": "Pöchlarn – la ciudad de los Nibelungos y cuna de Oskar Kokoschka | Europe Explorer",
-    "description": "Descubre Pöchlarn, junto al Danubio: la legendaria Bechelaren, el asentamiento romano de Arelape y la casa natal de Oskar Kokoschka.",
-    "kicker": "Una ciudad del Danubio entre leyenda medieval y arte moderno",
-    "lead": "Pöchlarn se encuentra en la orilla derecha del Danubio, en el Nibelungengau. Su historia une el fuerte romano de Arelape, la medieval Bechelaren y el nacimiento del pintor Oskar Kokoschka.",
-    "support": "Explora en el mapa de Europe Explorer el casco histórico, la ribera del Danubio y los lugares cercanos.",
-    "cta": "Explorar Pöchlarn en el mapa",
-    "storyTitle": "De la Arelape romana a la leyenda de los Nibelungos",
-    "factLabel": "¿Sabías que…?",
-    "fact": "Pöchlarn se identifica tradicionalmente con Bechelaren, la sede del margrave Rüdiger en el Cantar de los Nibelungos.",
-    "imageAlt": "Vista aérea del centro histórico de Pöchlarn, su iglesia parroquial y el Danubio",
-    "relatedHeading": "Sigue descubriendo Europa",
-    "relatedIntro": "Los ocho destinos más cercanos en línea recta, sin tener en cuenta fronteras regionales ni nacionales.",
-    "landmarksHeading": "Monumentos y lugares de Pöchlarn",
-    "landmarksIntro": "Las guías dedicadas a los principales lugares de la ciudad se incorporarán progresivamente.",
-    "emptyLandmarks": "Estamos preparando páginas independientes sobre los monumentos de Pöchlarn.",
-    "distance": "aprox.",
-    "back": "Volver a Baja Austria",
-    "tag": "MAPA DE DESCUBRIMIENTOS",
-    "typeLabels": {
-      "city": "Ciudad",
-      "landmark": "Monumento",
-      "region": "Región",
-      "natural_place": "Espacio natural",
-      "historic_area": "Lugar histórico",
-      "museum": "Museo",
-      "other": "Lugar por descubrir"
-    },
-    "story": "El pasado de Pöchlarn es mucho más profundo que la tranquila imagen que ofrece hoy junto al Danubio. En época romana, cerca de la desembocadura del Erlauf se levantó el fuerte de Arelape, destinado a proteger la frontera imperial y apoyar a la flota del río. En el año 832, Luis el Germánico donó el territorio al obispado de Ratisbona; el nombre Bechlare aparece documentado por primera vez en 1043. La ciudad también pasó a la memoria literaria gracias al Cantar de los Nibelungos: tradicionalmente se la relaciona con Bechelaren, residencia del margrave Rüdiger. En el siglo XVI prosperó mediante el comercio de hierro procedente de la región del Erzberg y el vino del valle del Danubio. Un gran incendio destruyó buena parte de la ciudad en 1766, incluida la iglesia parroquial y el castillo. El ferrocarril impulsó después una nueva etapa económica; la línea hacia el valle del Erlauf se inauguró en 1877. Hoy, la torre Welserturm, la iglesia y el castillo renacentista conservan huellas de aquel pasado. Pöchlarn es también la ciudad natal de Oskar Kokoschka, nacido aquí en 1886. Su casa natal alberga actualmente un centro cultural y expositivo."
-  },
-  "fr": {
-    "locale": "fr_AT",
-    "region": "Basse-Autriche",
-    "country": "Autriche",
-    "title": "Pöchlarn – la ville des Nibelungen et le berceau d’Oskar Kokoschka | Europe Explorer",
-    "description": "Découvrez Pöchlarn sur le Danube : l’ancienne Arelape romaine, la légendaire Bechelaren et la maison natale du peintre Oskar Kokoschka.",
-    "kicker": "Une ville du Danube entre légende médiévale et art moderne",
-    "lead": "Pöchlarn se trouve sur la rive droite du Danube, dans le Nibelungengau. Son histoire relie le fort romain d’Arelape, la Bechelaren médiévale et la naissance du peintre Oskar Kokoschka.",
-    "support": "Explorez le centre historique, les berges du Danube et les environs sur la carte Europe Explorer.",
-    "cta": "Explorer Pöchlarn sur la carte",
-    "storyTitle": "De l’Arelape romaine à la légende des Nibelungen",
-    "factLabel": "Le saviez-vous ?",
-    "fact": "Pöchlarn est traditionnellement identifiée à Bechelaren, résidence du margrave Rüdiger dans la Chanson des Nibelungen.",
-    "imageAlt": "Vue aérienne du centre historique de Pöchlarn, de son église paroissiale et du Danube",
-    "relatedHeading": "Poursuivez votre découverte de l’Europe",
-    "relatedIntro": "Les huit autres destinations les plus proches à vol d’oiseau, sans tenir compte des frontières régionales ou nationales.",
-    "landmarksHeading": "Monuments et lieux de Pöchlarn",
-    "landmarksIntro": "Des guides consacrés aux principaux lieux de la ville seront ajoutés progressivement.",
-    "emptyLandmarks": "Des pages indépendantes sur les monuments de Pöchlarn sont en préparation.",
-    "distance": "env.",
-    "back": "Retour en Basse-Autriche",
-    "tag": "CARTE DE DÉCOUVERTE",
-    "typeLabels": {
-      "city": "Ville",
-      "landmark": "Monument",
-      "region": "Région",
-      "natural_place": "Site naturel",
-      "historic_area": "Site historique",
-      "museum": "Musée",
-      "other": "Lieu à découvrir"
-    },
-    "story": "Le passé de Pöchlarn dépasse largement l’image paisible que la ville offre aujourd’hui au bord du Danube. À l’époque romaine, le fort d’Arelape fut établi près de l’embouchure de l’Erlauf afin de protéger la frontière impériale et de soutenir la flotte du fleuve. En 832, Louis le Germanique donna le territoire à l’évêché de Ratisbonne ; le nom Bechlare apparaît dans les sources écrites en 1043. La ville est également entrée dans la mémoire littéraire grâce à la Chanson des Nibelungen : elle est traditionnellement associée à Bechelaren, résidence du margrave Rüdiger. Au XVIe siècle, le commerce du fer venu de la région de l’Erzberg et celui du vin du Danube apportèrent la prospérité. Un grand incendie détruisit une partie importante de la ville en 1766, notamment l’église paroissiale et le château. Le chemin de fer favorisa ensuite son renouveau ; la ligne vers la vallée de l’Erlauf ouvrit en 1877. Aujourd’hui, la tour Welserturm, l’église et le château Renaissance témoignent de ces siècles mouvementés. Pöchlarn est aussi la ville natale d’Oskar Kokoschka, né ici en 1886 ; sa maison natale accueille désormais un centre culturel et des expositions."
-  },
-  "it": {
-    "locale": "it_AT",
-    "region": "Bassa Austria",
-    "country": "Austria",
-    "title": "Pöchlarn – la città dei Nibelunghi e luogo natale di Oskar Kokoschka | Europe Explorer",
-    "description": "Scopri Pöchlarn sul Danubio: l’antica Arelape romana, la leggendaria Bechelaren e la casa natale del pittore Oskar Kokoschka.",
-    "kicker": "Una città sul Danubio tra leggenda medievale e arte moderna",
-    "lead": "Pöchlarn sorge sulla riva destra del Danubio, nel Nibelungengau. La sua storia unisce il forte romano di Arelape, la medievale Bechelaren e la nascita del pittore Oskar Kokoschka.",
-    "support": "Esplora sulla mappa Europe Explorer il centro storico, le rive del Danubio e i luoghi vicini.",
-    "cta": "Esplora Pöchlarn sulla mappa",
-    "storyTitle": "Dall’Arelape romana alla leggenda dei Nibelunghi",
-    "factLabel": "Lo sapevi?",
-    "fact": "Pöchlarn è tradizionalmente identificata con Bechelaren, sede del margravio Rüdiger nella Canzone dei Nibelunghi.",
-    "imageAlt": "Veduta aerea del centro storico di Pöchlarn, della chiesa parrocchiale e del Danubio",
-    "relatedHeading": "Continua a scoprire l’Europa",
-    "relatedIntro": "Le otto destinazioni più vicine in linea d’aria, indipendentemente dai confini regionali e nazionali.",
-    "landmarksHeading": "Monumenti e luoghi di Pöchlarn",
-    "landmarksIntro": "Le guide dedicate ai principali luoghi della città saranno aggiunte gradualmente.",
-    "emptyLandmarks": "Sono in preparazione pagine autonome sui monumenti di Pöchlarn.",
-    "distance": "circa",
-    "back": "Torna alla Bassa Austria",
-    "tag": "MAPPA DELLE SCOPERTE",
-    "typeLabels": {
-      "city": "Città",
-      "landmark": "Monumento",
-      "region": "Regione",
-      "natural_place": "Luogo naturale",
-      "historic_area": "Area storica",
-      "museum": "Museo",
-      "other": "Luogo da scoprire"
-    },
-    "story": "La storia di Pöchlarn va ben oltre l’immagine tranquilla che la città offre oggi lungo il Danubio. In epoca romana, vicino alla foce dell’Erlauf sorse il forte di Arelape, destinato a difendere il confine dell’Impero e a sostenere la flotta fluviale. Nell’832 Ludovico il Germanico donò il territorio al vescovado di Ratisbona; il nome Bechlare compare per la prima volta nei documenti nel 1043. La città entrò anche nell’immaginario letterario grazie alla Canzone dei Nibelunghi: viene tradizionalmente associata a Bechelaren, sede del margravio Rüdiger. Nel Cinquecento il commercio del ferro proveniente dalla regione dell’Erzberg e quello del vino lungo il Danubio portarono prosperità. Un grande incendio nel 1766 distrusse gran parte dell’abitato, compresi la chiesa parrocchiale e il castello. La ferrovia favorì in seguito una nuova crescita; la linea verso la valle dell’Erlauf fu inaugurata nel 1877. Oggi la torre Welserturm, la chiesa e il castello rinascimentale raccontano queste epoche. Pöchlarn è inoltre la città natale di Oskar Kokoschka, nato qui nel 1886: la sua casa natale ospita oggi un centro culturale e mostre."
-  },
-  "nl": {
-    "locale": "nl_AT",
-    "region": "Neder-Oostenrijk",
-    "country": "Oostenrijk",
-    "title": "Pöchlarn – de Nibelungenstad en geboorteplaats van Oskar Kokoschka | Europe Explorer",
-    "description": "Ontdek Pöchlarn aan de Donau: het Romeinse Arelape, het legendarische Bechelaren en het geboortehuis van schilder Oskar Kokoschka.",
-    "kicker": "Een Donauplaats waar middeleeuwse legende en moderne kunst samenkomen",
-    "lead": "Pöchlarn ligt op de rechteroever van de Donau in het Nibelungengau. De geschiedenis loopt van het Romeinse fort Arelape en het middeleeuwse Bechelaren tot de geboorteplaats van schilder Oskar Kokoschka.",
-    "support": "Verken het historische centrum, de Donau-oever en andere plaatsen in de omgeving op de Europe Explorer-kaart.",
-    "cta": "Ontdek Pöchlarn op de kaart",
-    "storyTitle": "Van Romeins Arelape tot de Nibelungenlegende",
-    "factLabel": "Wist je dat?",
-    "fact": "Pöchlarn wordt traditioneel vereenzelvigd met Bechelaren, de residentie van markgraaf Rüdiger in het Nibelungenlied.",
-    "imageAlt": "Luchtfoto van het historische centrum van Pöchlarn met de parochiekerk en de Donau",
-    "relatedHeading": "Ontdek verder in Europa",
-    "relatedIntro": "De acht dichtstbijzijnde andere bestemmingen in vogelvlucht, ongeacht regionale of landsgrenzen.",
-    "landmarksHeading": "Bezienswaardigheden en plekken in Pöchlarn",
-    "landmarksIntro": "Gidsen over de belangrijkste plekken van de stad worden geleidelijk toegevoegd.",
-    "emptyLandmarks": "Afzonderlijke pagina’s over bezienswaardigheden in Pöchlarn worden voorbereid.",
-    "distance": "ca.",
-    "back": "Terug naar Neder-Oostenrijk",
-    "tag": "ONTDEKKINGSKAART",
-    "typeLabels": {
-      "city": "Stad",
-      "landmark": "Bezienswaardigheid",
-      "region": "Regio",
-      "natural_place": "Natuurgebied",
-      "historic_area": "Historisch gebied",
-      "museum": "Museum",
-      "other": "Plek om te ontdekken"
-    },
-    "story": "De geschiedenis van Pöchlarn reikt veel verder terug dan het rustige beeld dat de stad tegenwoordig aan de Donau biedt. In de Romeinse tijd verrees bij de monding van de Erlauf het versterkte Arelape, dat de rijksgrens bewaakte en ook de Donauvloot ondersteunde. In 832 schonk Lodewijk de Duitser het gebied aan het bisdom Regensburg; de naam Bechlare werd in 1043 voor het eerst schriftelijk vermeld. Ook kreeg de stad een plaats in de literaire herinnering: Pöchlarn wordt traditioneel verbonden met Bechelaren, de woonplaats van markgraaf Rüdiger in het Nibelungenlied. In de zestiende eeuw zorgde vooral de handel in ijzer uit de Erzbergstreek voor welvaart, naast de wijnhandel langs de Donau. Een grote stadsbrand verwoestte in 1766 een belangrijk deel van Pöchlarn, waaronder de parochiekerk en het kasteel. De spoorweg bracht later nieuwe economische impulsen; de lijn naar het Erlauftal werd in 1877 geopend. De Welserturm, de parochiekerk en het renaissancekasteel herinneren aan dat verleden. Pöchlarn is bovendien de geboorteplaats van Oskar Kokoschka, die hier in 1886 werd geboren. Zijn geboortehuis is nu een cultureel centrum met tentoonstellingen."
-  }
-}
-  "cs": {
-    "locale": "cs_AT",
-    "region": "Dolní Rakousko",
-    "country": "Rakousko",
     "title": "Pöchlarn – historické dunajské město a jeho nábřeží | Europe Explorer",
     "description": "Objevte Pöchlarn, středověké mýtní město na Dunaji. Poznejte historický Hauptplatz, renesanční zámek, gotický kostel a říční nábřeží.",
     "kicker": "Středověké obchodní město, které zůstalo blízko Dunaji",
@@ -285,7 +53,7 @@ const LANGS = {
       "museum": "Muzeum",
       "other": "Místo k objevování"
     },
-    "story": "Pöchlarn vyrostlo tam, kde se obchodní cesty setkávaly s Dunajem. Ve středověku tu lodě zastavovaly před mělčinami Strudengau a město vybíralo clo. Roku 1274 patřilo mezi hlavní mýtní místa na řece; listina z roku 1317 je už označila za město. Obchodní minulost připomínají domy kolem Hauptplatzu, renesanční zámek a gotický farní kostel dokončený roku 1512 na místě staršího opevnění. V 19. století vedla železnice Westbahn mimo centrum a lodní obchod ztrácel význam. Pöchlarn však mělo vlastní elektrickou tramvaj, která v letech 1907 až 1953 spojovala náměstí s nádražím. Dnešní nábřeží leží těsně u historických ulic a zve k procházce podél řeky. Město tak spojuje stopy někdejší obchodní slávy s klidnou atmosférou dunajského břehu."
+    "story": "Pöchlarn má za sebou mnohem delší minulost, než napovídá jeho poklidná dunajská podoba. V římské době tu při ústí Erlaufu stálo opevněné Arelape, které střežilo hranici říše a sloužilo také dunajskému loďstvu. Roku 832 daroval Ludvík Němec zdejší území řezenskému biskupství; jméno Bechlare se v pramenech objevuje roku 1043. Město bývá spojováno s Bechelaren z Písně o Nibelunzích, sídlem markraběte Rüdigera. V 16. století přinášel prosperitu obchod se železem z oblasti Erzbergu a také víno z Podunají. Požár roku 1766 zničil velkou část města včetně kostela a zámku. Nový rozvoj přinesla železnice a spojení s údolím Erlaufu. Dnes připomínají jeho minulost farní kostel, Welserturm i renesanční zámek. Pöchlarn je také rodištěm Oskara Kokoschky, jehož rodný dům dnes slouží umění a výstavám."
   },
   "de": {
     "locale": "de_AT",
@@ -318,7 +86,7 @@ const LANGS = {
       "museum": "Museum",
       "other": "Entdeckungsort"
     },
-    "story": "Pöchlarn entstand dort, wo Handelswege auf die Donau trafen. Im Mittelalter legten Schiffe hier vor den Untiefen des Strudengaus an. 1274 gehörte die Stadt zu den wichtigsten Mautorten an der Donau; 1317 wurde Pöchlarn urkundlich als Stadt bezeichnet. An die Handelszeit erinnern Bürgerhäuser am Hauptplatz, das Renaissance-Schloss und die gotische Pfarrkirche, die 1512 an der Stelle einer älteren Befestigung fertiggestellt wurde. Im 19. Jahrhundert führte die Westbahn am Zentrum vorbei, während die Schifffahrt an Bedeutung verlor. Eine eigene elektrische Straßenbahn verband jedoch von 1907 bis 1953 den Hauptplatz mit dem Bahnhof. Heute reicht die gestaltete Donaulände ungewöhnlich nah an die Altstadt heran. Pöchlarn verbindet so seine Geschichte mit einer ruhigen Landschaft am Strom."
+    "story": "Pöchlarns Geschichte reicht weit über das beschauliche Bild einer Donaustadt hinaus. In römischer Zeit entstand nahe der Erlaufmündung das Kastell Arelape, das die Reichsgrenze sicherte und auch der Donauflotte diente. 832 schenkte Ludwig der Deutsche das Gebiet dem Bistum Regensburg; der Name Bechlare ist 1043 erstmals urkundlich belegt. Bekannt ist der Ort auch durch das Nibelungenlied: Pöchlarn wird traditionell mit Bechelaren, dem Sitz Markgraf Rüdigers, verbunden. Im 16. Jahrhundert brachte der Handel mit Eisen vom Erzberg Wohlstand, daneben spielte der Weinbau an der Donau eine wichtige Rolle. Ein Stadtbrand zerstörte 1766 große Teile des Ortes, darunter Pfarrkirche und Schloss. Mit der Eisenbahn begann später ein neuer Aufschwung; 1877 wurde die Strecke ins Erlauftal eröffnet. Heute erzählen Welserturm, Pfarrkirche und Renaissanceschloss von diesen Jahrhunderten. Eine besondere Verbindung ist Oskar Kokoschka: Der bedeutende Maler wurde 1886 in Pöchlarn geboren, sein Geburtshaus ist heute ein Ausstellungszentrum."
   },
   "en": {
     "locale": "en_AT",
@@ -351,7 +119,7 @@ const LANGS = {
       "museum": "Museum",
       "other": "Place to discover"
     },
-    "story": "Pöchlarn grew where trading routes met the Danube. In the Middle Ages, boats stopped here before navigating the shallows of the Strudengau. By 1274 Pöchlarn was among the Danube’s toll stations; a charter of 1317 described it as a town. Its trading past remains visible in the burghers’ houses around the Hauptplatz, the Renaissance castle and the Gothic parish church, completed in 1512 on the site of an earlier stronghold. In the nineteenth century, the Westbahn railway bypassed the centre and river commerce declined. Yet an electric tram linked the main square with the railway station from 1907 to 1953. Today, the landscaped riverbank reaches unusually close to the historic streets. Pöchlarn brings together traces of its commercial past and the unhurried atmosphere of the Danube."
+    "story": "Pöchlarn’s past reaches far beyond its quiet riverside character. In Roman times, the fortified settlement of Arelape stood near the mouth of the Erlauf, guarding the imperial frontier and serving the Danube fleet. In 832, Louis the German granted the territory to the Bishopric of Regensburg; the name Bechlare appears in records in 1043. The town also entered cultural memory through the Nibelungenlied: it is traditionally associated with Bechelaren, the seat of Margrave Rüdiger. Trade brought prosperity in the sixteenth century, especially iron from the Erzberg region and wine from the Danube valley. A major fire in 1766 destroyed much of the town, including its parish church and castle. The railway later encouraged new growth, with the line into the Erlauf valley opening in 1877. Today, the Welserturm, parish church and Renaissance castle preserve traces of these eras. Pöchlarn is also the birthplace of Oskar Kokoschka, born here in 1886; his former home now houses a cultural exhibition centre."
   },
   "es": {
     "locale": "es_AT",
@@ -384,7 +152,7 @@ const LANGS = {
       "museum": "Museo",
       "other": "Lugar por descubrir"
     },
-    "story": "Pöchlarn creció donde las rutas comerciales se encontraban con el Danubio. En la Edad Media, los barcos hacían escala aquí antes de atravesar los bajos del Strudengau. En 1274 figuraba entre los puntos aduaneros del río; un documento de 1317 la mencionaba como ciudad. Su pasado comercial se percibe en las casas burguesas de la Hauptplatz, el castillo renacentista y la iglesia parroquial, terminada en 1512 sobre una fortificación. En el siglo XIX, el ferrocarril Westbahn pasó lejos del centro y el tráfico fluvial perdió importancia. Sin embargo, un tranvía eléctrico unió la plaza principal con la estación entre 1907 y 1953. Hoy, el paseo junto al Danubio llega casi hasta las calles históricas. Pöchlarn combina las huellas de su pasado mercantil con una vida junto al agua."
+    "story": "El pasado de Pöchlarn es mucho más profundo que la tranquila imagen que ofrece hoy junto al Danubio. En época romana, cerca de la desembocadura del Erlauf se levantó el fuerte de Arelape, destinado a proteger la frontera imperial y apoyar a la flota fluvial. En 832, Luis el Germánico donó el territorio al obispado de Ratisbona; el nombre Bechlare aparece documentado en 1043. La ciudad también se relaciona con el Cantar de los Nibelungos y con Bechelaren, residencia del margrave Rüdiger. En el siglo XVI prosperó gracias al comercio de hierro de la región del Erzberg y al vino del valle del Danubio. Un incendio destruyó buena parte de la ciudad en 1766, incluida la iglesia parroquial y el castillo. El ferrocarril impulsó después una nueva etapa; la línea hacia el valle del Erlauf se inauguró en 1877. Hoy, la torre Welserturm, la iglesia y el castillo renacentista conservan huellas de aquel pasado. Pöchlarn es también la ciudad natal de Oskar Kokoschka, cuya casa natal alberga ahora un centro cultural."
   },
   "fr": {
     "locale": "fr_AT",
@@ -417,7 +185,7 @@ const LANGS = {
       "museum": "Musée",
       "other": "Lieu à découvrir"
     },
-    "story": "Pöchlarn s’est développée là où les routes commerciales rejoignaient le Danube. Au Moyen Âge, les bateaux y faisaient escale avant les hauts-fonds dangereux du Strudengau. En 1274, Pöchlarn comptait parmi les postes de péage du fleuve ; un acte de 1317 la désignait déjà comme ville. Son passé marchand se lit dans les maisons bourgeoises autour de la Hauptplatz, le château Renaissance et l’église paroissiale gothique, achevée en 1512 sur une ancienne fortification. Au XIXe siècle, le chemin de fer Westbahn contourna le centre et le transport fluvial déclina. Un tramway électrique relia pourtant la place principale à la gare de 1907 à 1953. Aujourd’hui, la promenade du Danube touche presque la vieille ville. Pöchlarn associe mémoire commerciale et douceur des paysages riverains."
+    "story": "Le passé de Pöchlarn dépasse largement l’image paisible de cette ville au bord du Danube. À l’époque romaine, le fort d’Arelape fut établi près de l’embouchure de l’Erlauf pour protéger la frontière impériale et soutenir la flotte du fleuve. En 832, Louis le Germanique donna le territoire à l’évêché de Ratisbonne ; le nom Bechlare apparaît dans les sources en 1043. La ville est aussi associée à la Chanson des Nibelungen et à Bechelaren, résidence du margrave Rüdiger. Au XVIe siècle, le commerce du fer venu de l’Erzberg et celui du vin du Danube apportèrent la prospérité. Un incendie détruisit une grande partie de la ville en 1766, notamment l’église et le château. Le chemin de fer favorisa ensuite son renouveau ; la ligne vers la vallée de l’Erlauf ouvrit en 1877. Aujourd’hui, la tour Welserturm, l’église et le château Renaissance témoignent de cette histoire. Pöchlarn est aussi la ville natale d’Oskar Kokoschka, dont la maison accueille désormais un centre culturel."
   },
   "it": {
     "locale": "it_AT",
@@ -450,7 +218,7 @@ const LANGS = {
       "museum": "Museo",
       "other": "Luogo da scoprire"
     },
-    "story": "Pöchlarn si sviluppò dove le vie commerciali incontravano il Danubio. Nel Medioevo le imbarcazioni sostavano qui prima dei bassifondi dello Strudengau. Nel 1274 era tra i centri doganali del fiume; un documento del 1317 la definiva già città. Il passato mercantile si riconosce nelle case intorno alla Hauptplatz, nel castello rinascimentale e nella chiesa parrocchiale gotica, completata nel 1512 sul sito di una fortificazione precedente. Nell’Ottocento la ferrovia Westbahn passò lontano dal centro e il commercio fluviale perse importanza. Un tram elettrico collegò però la piazza principale alla stazione dal 1907 al 1953. Oggi la passeggiata lungo il Danubio arriva quasi alle vie del centro storico. Pöchlarn unisce memoria commerciale e quiete del paesaggio fluviale."
+    "story": "La storia di Pöchlarn va ben oltre l’immagine tranquilla che la città offre oggi lungo il Danubio. In epoca romana, vicino alla foce dell’Erlauf sorse il forte di Arelape, che difendeva il confine imperiale e sosteneva la flotta fluviale. Nell’832 Ludovico il Germanico donò il territorio al vescovado di Ratisbona; il nome Bechlare compare nei documenti nel 1043. La città è inoltre legata alla Canzone dei Nibelunghi e a Bechelaren, sede del margravio Rüdiger. Nel Cinquecento il commercio del ferro della regione dell’Erzberg e quello del vino lungo il Danubio portarono prosperità. Un incendio nel 1766 distrusse gran parte dell’abitato, compresi la chiesa e il castello. La ferrovia favorì in seguito una nuova crescita; la linea verso la valle dell’Erlauf fu inaugurata nel 1877. Oggi la torre Welserturm, la chiesa e il castello rinascimentale raccontano queste epoche. Pöchlarn è anche la città natale di Oskar Kokoschka, la cui casa ospita oggi un centro culturale."
   },
   "nl": {
     "locale": "nl_AT",
@@ -483,7 +251,7 @@ const LANGS = {
       "museum": "Museum",
       "other": "Plek om te ontdekken"
     },
-    "story": "Pöchlarn groeide waar handelsroutes de Donau bereikten. In de middeleeuwen legden schepen hier aan voordat ze de ondiepten van de Strudengau passeerden. In 1274 gold Pöchlarn als een van de tolplaatsen aan de Donau; een oorkonde uit 1317 noemde de plaats al een stad. Het handelsverleden is zichtbaar in de burgerhuizen rond de Hauptplatz, het renaissancekasteel en de gotische parochiekerk, die in 1512 op de plek van een oudere versterking werd voltooid. In de negentiende eeuw liep de Westbahn buiten het centrum om en verloor de scheepvaart aan belang. Toch verbond een elektrische tram van 1907 tot 1953 het marktplein met het station. Tegenwoordig ligt de wandelpromenade langs de Donau dicht bij de oude stad. Pöchlarn verbindt handelsgeschiedenis met rust aan het water."
+    "story": "De geschiedenis van Pöchlarn reikt veel verder terug dan het rustige beeld dat de stad tegenwoordig aan de Donau biedt. In de Romeinse tijd verrees bij de monding van de Erlauf het versterkte Arelape, dat de rijksgrens bewaakte en de Donauvloot ondersteunde. In 832 schonk Lodewijk de Duitser het gebied aan het bisdom Regensburg; de naam Bechlare werd in 1043 voor het eerst vermeld. Pöchlarn wordt ook verbonden met Bechelaren, de woonplaats van markgraaf Rüdiger in het Nibelungenlied. In de zestiende eeuw zorgden de handel in ijzer uit de Erzbergstreek en de wijnhandel langs de Donau voor welvaart. Een grote brand verwoestte in 1766 een belangrijk deel van de stad, waaronder de parochiekerk en het kasteel. De spoorweg bracht later nieuwe impulsen; de lijn naar het Erlauftal werd in 1877 geopend. De Welserturm, de parochiekerk en het renaissancekasteel herinneren aan dat verleden. Pöchlarn is bovendien de geboorteplaats van Oskar Kokoschka; zijn geboortehuis is nu een cultureel centrum."
   }
 }
 
