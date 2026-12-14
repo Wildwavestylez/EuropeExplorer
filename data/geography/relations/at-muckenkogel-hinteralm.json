@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-muckenkogel-hinteralm",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-traisen",
+        "name": "Traisen",
+        "route": "/places/austria/traisen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-traisen",
+        "name": "Traisen",
+        "route": "/places/austria/traisen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-traisen",
+        "name": "Traisen",
+        "route": "/places/austria/traisen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht Gorge",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lake Erlauf",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-traisen",
+        "name": "Traisen",
+        "route": "/places/austria/traisen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Garganta Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-traisen",
+        "name": "Traisen",
+        "route": "/places/austria/traisen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gorges de Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lac Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-traisen",
+        "name": "Traisen",
+        "route": "/places/austria/traisen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gola della Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-traisen",
+        "name": "Traisen",
+        "route": "/places/austria/traisen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschluchtkloof",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ]
+  }
+}

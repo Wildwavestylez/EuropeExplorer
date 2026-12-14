@@ -43,6 +43,7 @@ const loaders = {
   "at-mistelbach": () => import("../../data/geography/relations/at-mistelbach.json", { assert: { type: "json" } }),
   "at-mitterbach-am-erlaufsee": () => import("../../data/geography/relations/at-mitterbach-am-erlaufsee.json", { assert: { type: "json" } }),
   "at-moedling": () => import("../../data/geography/relations/at-moedling.json", { assert: { type: "json" } }),
+  "at-muckenkogel-hinteralm": () => import("../../data/geography/relations/at-muckenkogel-hinteralm.json", { assert: { type: "json" } }),
   "at-neunkirchen": () => import("../../data/geography/relations/at-neunkirchen.json", { assert: { type: "json" } }),
   "at-pulkau": () => import("../../data/geography/relations/at-pulkau.json", { assert: { type: "json" } }),
   "at-retz": () => import("../../data/geography/relations/at-retz.json", { assert: { type: "json" } }),

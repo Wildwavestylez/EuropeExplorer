@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-muckenkogel-hinteralm",
+      "name": "Muckenkogel a Hinteralm",
+      "route": "/places/austria/muckenkogel-hinteralm",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.9762,
+        "lon": 15.609
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Muckenkogel a Hinteralm",
+        "de": "Muckenkogel und Hinteralm",
+        "en": "Muckenkogel and Hinteralm",
+        "es": "Muckenkogel y Hinteralm",
+        "fr": "Muckenkogel et Hinteralm",
+        "it": "Muckenkogel e Hinteralm",
+        "nl": "Muckenkogel en Hinteralm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
