@@ -273,7 +273,7 @@ První společně potvrzené destinace v pořadí výroby:
 256. Gänserndorf — HOTOVO
 257. Gmünd — HOTOVO
 258. Hollabrunn — HOTOVO
-259. Horn
+259. Horn — HOTOVO
 260. Korneuburg
 261. Krems an der Donau
 262. Lilienfeld
