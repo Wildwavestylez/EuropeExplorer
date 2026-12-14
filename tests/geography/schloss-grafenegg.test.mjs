@@ -20,7 +20,7 @@ test("Schloss Grafenegg has seven localized SSR pages and local landmark members
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:names[lang],lat:"48.4286325",lon:"15.7463439",entityType:"TouristAttraction"}),[],lang+" page contract");
   const story=html.match(new RegExp('<section class="story"[^>]*><article><h2[^>]*>.*?</h2><p>(.*?)</p>'))?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
-  assert.ok(html.includes("Uoaei1"),lang+" photo author");
+  assert.ok(html.includes("Uoaei1"),lang+" photo author");assert.ok(html.includes("Grafenegg_Schloss_20160819_01.jpg?width=1800"),lang+" optimized hero image");
   assert.ok(html.includes('width="5905" height="3937"'),lang+" full uncropped hero dimensions");
   assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo license");
   assert.ok(html.includes(lang==="en"?"https://www.grafenegg.com/en/castle":"https://www.grafenegg.com/de/schloss"),lang+" official source");
@@ -35,7 +35,7 @@ test("Grafenegg and Göttweig are linked in the Krems landmark index with credit
  for(const lang of locales){
   const html=await localLandmarkDiscoveryHtml(lang,"at-krems-an-der-donau");
   assert.ok(html.includes('href="/'+lang+route+'"'),lang+" Grafenegg hub link");
-  assert.ok(html.includes("Grafenegg_Schloss_20160819_01.jpg"),lang+" Grafenegg card image");
+  assert.ok(html.includes("Grafenegg_Schloss_20160819_01.jpg?width=800"),lang+" optimized Grafenegg card image");
   assert.ok(html.includes("Uoaei1"),lang+" Grafenegg card credit");
   assert.ok(html.includes('href="/'+lang+'/places/austria/stift-goettweig"'),lang+" Göttweig hub link");
  }
