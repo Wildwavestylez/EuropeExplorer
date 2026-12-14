@@ -254,7 +254,7 @@ První společně potvrzené destinace v pořadí výroby:
 237. Zádielska tiesňava — HOTOVO
 238. Zemplínska šírava — HOTOVO
 239. Slovenský Tokaj — HOTOVO
-240. Herliansky gejzír
+240. Herliansky gejzír — HOTOVO
 241. Morské oko
 242. Vídeňská státní opera
 243. Uměleckohistorické muzeum (Kunsthistorisches Museum)
