@@ -22825,7 +22825,57 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-karlskirche",
+      "name": "Karlskirche",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/karlskirche",
+      "source_file": "functions/[lang]/places/austria/karlskirche.js",
+      "coordinates": {
+        "lat": 48.198234,
+        "lon": 16.371901
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlskirche (Kostel sv. Karla Boromejského)",
+        "de": "Karlskirche",
+        "en": "St. Charles’s Church (Karlskirche)",
+        "es": "Iglesia de San Carlos Borromeo (Karlskirche)",
+        "fr": "Église Saint-Charles-Borromée (Karlskirche)",
+        "it": "Chiesa di San Carlo Borromeo (Karlskirche)",
+        "nl": "Karlskirche (Sint-Karel-Borromeuskerk)"
+      },
+      "aliases": [
+        "Karlskirche",
+        "Wiener Karlskirche",
+        "St. Charles's Church",
+        "St. Charles Borromeo Church",
+        "Église Saint-Charles-Borromée",
+        "Chiesa di San Carlo Borromeo",
+        "Kostel svatého Karla Boromejského"
+      ],
+      "editorial_notes": "Samostatná památková stránka vídeňského barokního votivního kostela na Karlsplatz; člen lokálního clusteru landmarks pod at-vienna, nikoli globální evropské sítě. Císař Karel VI. slíbil stavbu během morové epidemie roku 1713; základní kámen položen 4. února 1716 podle návrhu Johanna Bernharda Fischera von Erlach. Po jeho smrti převzal stavbu Josef Emanuel Fischer von Erlach; kostel byl vysvěcen 28. října 1737. Významné prvky: barokní kopule, antický portikus, dvě monumentální sloupové věže s reliéfy života Karla Boromejského a kopulová freska Johanna Michaela Rottmayra. Reprezentativní bod: 48.198234,16.371901; adresa Karlsplatz 10, 1040 Wien; mapový zoom 17. Hero fotografie: Angelo Laub, Wikimedia Commons, CC BY-SA 2.0 DE. Zdroje: https://www.karlskirche.at/en/history/ ; https://www.karlskirche.at/en/visitor-information/ ; https://commons.wikimedia.org/wiki/File:Karlskirche_Vienna_Front.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 248",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 680
+  "version": 681
 }
