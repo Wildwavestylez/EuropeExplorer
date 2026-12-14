@@ -277,7 +277,7 @@ První společně potvrzené destinace v pořadí výroby:
 260. Korneuburg — HOTOVO
 261. Krems an der Donau — HOTOVO
 262. Lilienfeld — HOTOVO
-263. Melk
+263. Melk — HOTOVO
 264. Mistelbach
 265. Mödling
 266. Neunkirchen
