@@ -23,7 +23,7 @@ test('Spišská Nová Ves is registered as a standalone global city in the Koši
   assert.equal(destination.indexing_status, 'unknown')
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
-  assert.deepEqual(destination.coordinates, { lat: 48.94425, lon: 20.56772 })
+  assert.deepEqual(destination.coordinates, { lat: 48.943689, lon: 20.568331 })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   const region = regions.regions.find(item => item.id === 'sk-kosice-region')
   assert.ok(region && region.destination_ids.includes(destination.id))
@@ -40,7 +40,7 @@ test('All seven localized pages satisfy the shared SSR contract and show the ver
     assert.ok(html.includes(photoSrc), locale + ' uses the verified town-centre photograph')
     assert.ok(html.includes('Pudelek') && html.includes('CC BY-SA 3.0') && html.includes('https://creativecommons.org/licenses/by-sa/3.0/'), locale + ' photo attribution and licence')
     assert.ok(html.includes('width="3104" height="2048"'), locale + ' preserves the full uncropped photograph dimensions')
-    assert.ok(html.includes('country=SK') && html.includes('lat=48.943743') && html.includes('lon=20.567243') && html.includes('zoom=16'), locale + ' map deep link is focused on Radničné námestie')
+    assert.ok(html.includes('country=SK') && html.includes('lat=48.943689') && html.includes('lon=20.568331') && html.includes('zoom=16'), locale + ' map deep link is focused on Radničné námestie')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' includes the Europe-wide nearest-eight section')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' displays eight nearest destinations')
     const storySection = html.split('<section class="story"')[1] || ''
