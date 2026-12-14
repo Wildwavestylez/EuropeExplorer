@@ -5,7 +5,7 @@ import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/strasshof-an-der-nordbahn'
 const DESTINATION_ID = 'at-strasshof-an-der-nordbahn'
-const CENTER = { lat: '48.325200', lon: '16.665920', zoom: '15' }
+const CENTER = { lat: '48.325990', lon: '16.671540', zoom: '15' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Strasshof an der Nordbahn city landing page: seven localized SSR variants and map deep link.
 const PHOTO = {
