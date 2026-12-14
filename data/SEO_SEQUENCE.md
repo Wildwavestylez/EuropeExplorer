@@ -286,7 +286,7 @@ První společně potvrzené destinace v pořadí výroby:
 269. Tulln an der Donau — HOTOVO
 270. Waidhofen an der Thaya — HOTOVO
 271. Wiener Neustadt — HOTOVO
-272. Zwettl
+272. Zwettl — HOTOVO
 273. Waidhofen an der Ybbs
 274. Haag
 275. St. Valentin
