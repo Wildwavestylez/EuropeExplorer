@@ -1267,4 +1267,13 @@ První společně potvrzené destinace v pořadí výroby:
 1250. Reisbach – významný tržní celek ve Vilstalu s historickými sídly a regionální tradicí
 1251. Eichendorf – historické tržní městečko a správní centrum venkovské oblasti Vilstalu
 1252. Kloster Niederviehbach – historický klášterní areál s kostelem a dlouhou řeholní tradicí
+1253. Freyung – okresní město s historickým centrem, zámkem Wolfstein a významnou polohou u hranic
+1254. Grafenau – historické město a důležité centrum turistické oblasti Bavorského lesa
+1255. Waldkirchen – historické město s kostelem sv. Petra a Pavla a pozůstatky městského opevnění
+1256. Schönberg – historické tržní městečko na západním okraji národního parku
+1257. Spiegelau – tradiční sklářská obec a významné výchozí místo do národního parku
+1258. Neuschönau – významná turistická obec a vstupní brána k návštěvnickému centru Lusen
+1259. Mauth – pohraniční obec v Bavorském lese s historickou tradicí a vazbou na staré obchodní stezky
+1260. Finsterau a Freilichtmuseum Finsterau – pohraniční sídlo a muzeum v přírodě s historickými usedlostmi, dílnami a tradiční architekturou Bavorského lesa
+1261. Dreisessel a kamenné moře – charakteristický horský masiv s rozsáhlými žulovými skalními útvary a geologickými zvláštnostmi
 <!-- SEQUENCE_END -->
