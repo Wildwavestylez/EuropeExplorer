@@ -1,5 +1,5 @@
 {
-  "registry_version": 624,
+  "registry_version": 625,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21460,6 +21460,52 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace na řece Laborec v Dolním Zemplíně, Košickém kraji. První známá písemná zmínka z roku 1244 dokládá již existující sídlo a centrum šlechtického panství, nikoli datum založení; v 15. století se Michalovce staly nejvýznamnějším tržním střediskem východoslovenské nížiny. Hlavní městskou dominantou je kaštieľ Sztárayů na místě někdejšího vodního hradu; gotické jádro prošlo renesančními, barokními a klasicistními přestavbami a od roku 1957 v něm sídlí Zemplínske múzeum. Významná kulturní událost: Michalovská synoda roku 1865, které se zúčastnilo 16 ortodoxních rabínů a 8 zástupců. Město je vstupní branou k Zemplínské šíravě a Vihorlatu. Reprezentativní městské souřadnice podle Slovakia.travel: 48.755833,21.918333; mapový výřez u kaštieľu: 48.757222,21.925278, zoom 16. Hlavní fotografie: kaštieľ Sztárayů / Zemplínské muzeum; ZemplinTemplar, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.michalovce.sk/sk/aktualita/780-vyrocie-prvej-pisomnej-zmienky ; https://www.michalovce.sk/sk/clanok/historia-mesta ; https://www.michalovce.sk/sk/aktualita/vyznamne-vyrocia-mesta-v-roku-2025 ; https://slovakia.travel/en/michalovce ; https://slovakia.travel/en/the-manor-house-michalovce ; https://commons.wikimedia.org/wiki/File:Szt%C3%A1ray_mansion,_Michalovce_-_view_from_the_south,_from_the_open_main_gate,_after_the_2010s_reconstruction,_autumn_(November_2022).jpg"
+    },
+    {
+      "id": "sk-roznava",
+      "name": "Rožňava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/roznava",
+      "source_file": "functions/[lang]/places/slovakia/roznava.js",
+      "coordinates": {
+        "lat": 48.657222,
+        "lon": 20.531944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rožňava",
+        "de": "Rožňava",
+        "en": "Rožňava",
+        "es": "Rožňava",
+        "fr": "Rožňava",
+        "it": "Rožňava",
+        "nl": "Rožňava"
+      },
+      "aliases": [
+        "Rožňava",
+        "Rozsnyó",
+        "Rosenau",
+        "Roznava",
+        "Rožňava, Slovakia"
+      ],
+      "editorial_notes": "Samostatná městská destinace v historickém Horním Gemeru, v údolí řeky Slané mezi Slovenským rudohorím a Slovenským krasem. První písemná zmínka pochází z roku 1291, městská privilegia získala roku 1382. Středověké hornické město těžilo zlato a stříbro, později také měď a železnou rudu; jeho název se odvozuje od mimořádně výnosné Rosnoubany. Charakteristické čtvercové Námestie baníkov dominuje renesanční strážní věž z let 1643–1654. Katedrála Nanebevzetí Panny Marie uchovává Rožňavskou Metercii, deskovou malbu z roku 1513 s jedinečnými výjevy důlní práce. Roku 1776 se Rožňava stala sídlem biskupství. Reprezentativní souřadnice města: 48.657222, 20.531944; mapový výřez historického centra: 48.662196, 20.532624, zoom 16. Hlavní fotografie: renesanční strážní věž; Margoz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.roznava.sk/historia-mesta ; https://slovakia.travel/en/roznava ; https://www.regiongemer.sk/en/explore/roznava/ ; https://commons.wikimedia.org/wiki/File:Rožňava_Town_Tower.jpg",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 552
