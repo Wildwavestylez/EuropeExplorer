@@ -271,7 +271,7 @@ První společně potvrzené destinace v pořadí výroby:
 254. Baden — HOTOVO
 255. Bruck an der Leitha — HOTOVO
 256. Gänserndorf — HOTOVO
-257. Gmünd
+257. Gmünd — HOTOVO
 258. Hollabrunn
 259. Horn
 260. Korneuburg
