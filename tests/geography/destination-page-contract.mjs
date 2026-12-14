@@ -20,6 +20,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'slovakia/polana.js', slug: '/places/slovakia/polana', name: 'Poľana', lat: '48.64', lon: '19.49', mapLat: '48.64', mapLon: '19.49', entityType: 'Place' },
   { file: 'slovakia/slovensky-raj.js', slug: '/places/slovakia/slovensky-raj', name: 'Slovenský ráj', lat: '48.92017139', lon: '20.34532287', mapLat: '48.92017139', mapLon: '20.34532287', entityType: 'Place' },
+  { file: 'slovakia/zadielska-tiesnava.js', slug: '/places/slovakia/zadielska-tiesnava', name: 'Zádielska tiesňava', lat: '48.633611', lon: '20.821389', mapLat: '48.633611', mapLon: '20.821389', entityType: 'Place' },
 
   { file: 'slovakia/lubovniansky-hrad-a-skanzen.js', slug: '/places/slovakia/lubovniansky-hrad-a-skanzen', name: 'Ľubovniansky hrad a skanzen', lat: '49.315264', lon: '20.699533', mapLat: '49.3161', mapLon: '20.6977', entityType: 'TouristAttraction' },
   { file: 'slovakia/lupciansky-hrad.js', slug: '/places/slovakia/lupciansky-hrad', name: 'Ľupčiansky hrad', lat: '48.772737', lon: '19.280992', mapLat: '48.772737', mapLon: '19.280992', entityType: 'TouristAttraction' },
