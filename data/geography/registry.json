@@ -1,5 +1,5 @@
 {
-  "registry_version": 711,
+  "registry_version": 712,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23400,6 +23400,53 @@
       ],
       "editorial_notes": "Historické okresní město na levém břehu Dunaje. Obchodní místo novum forum doložené kolem roku 1114; samostatné město od roku 1298, nejstarší dochované městské právo z roku 1311. Hlavní dominanta: novogotická radnice z let 1894–1895 s integrovaným gotickým Stadtturm dokončeným kolem roku 1445. Augustinerkirche uchovává Maulbertschovo oltářní dílo; městské muzeum sídlí v bývalých lázních. Loděnice založená DDSG roku 1852 byla významným regionálním zaměstnavatelem a uzavřela se roku 1993; část areálu zůstala zachována. Reprezentativní bod Hauptplatz 48.343920,16.333770, mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Korneuburg - Hauptplatz.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.korneuburg.gv.at/Stadtgeschichte_12 ; https://www.korneuburg.gv.at/Stadtturm ; https://www.korneuburg.gv.at/Rathaus_2 ; https://www.korneuburg.gv.at/Ehemalige_Werft_Korneuburg ; https://www.korneuburg.gv.at/Stadtmuseum_Korneuburg ; https://commons.wikimedia.org/wiki/File:Korneuburg_-_Hauptplatz.JPG",
       "created_from": "SEO_SEQUENCE.md item 260"
+    },
+    {
+      "id": "at-krems-an-der-donau",
+      "name": "Krems an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/krems-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/krems-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.40984,
+        "lon": 15.59646
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krems an der Donau",
+        "de": "Krems an der Donau",
+        "en": "Krems an der Donau",
+        "es": "Krems an der Donau",
+        "fr": "Krems an der Donau",
+        "it": "Krems an der Donau",
+        "nl": "Krems an der Donau"
+      },
+      "aliases": [
+        "Krems an der Donau",
+        "Krems",
+        "Krems/Donau",
+        "Krems an der Donau, Lower Austria",
+        "Krems an der Donau, Niederösterreich",
+        "Krems, Austria"
+      ],
+      "editorial_notes": "Významné statutární město na Dunaji a vstupní brána do Wachau. Krems poprvé písemně doložen roku 995, sousední Stein roku 1072. V letech 1130–1190 zde fungovala první babenberská mincovna v Rakousku, razící Kremser Pfennig; společné městské právo pro Krems a Stein doloženo roku 1305. Gozzoburg je městský palác zhruba z roku 1250. Steiner Tor, postavená v 15. století, je jedinou dochovanou ze čtyř původních bran; střední věž byla barokně upravena roku 1756. Historická centra Kremsu a Steinu byla roku 2000 zahrnuta do UNESCO světového dědictví kulturní krajiny Wachau. Současná Kunstmeile a vinařská tradice. Reprezentativní bod Steiner Tor 48.409840,15.596460, mapový výřez zoom 16. Hero fotografie: Palickap, Krems an der Donau, Steiner Tor (3).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.krems.at/kultur/kremskultur/stadtgeschichte ; https://www.krems.info/kultur-entdecken ; https://www.niederoesterreich.at/gemeinde/krems ; https://commons.wikimedia.org/wiki/File:Krems_an_der_Donau,_Steiner_Tor_(3).jpg",
+      "created_from": "SEO_SEQUENCE.md item 261"
     }
   ],
   "version": 694
