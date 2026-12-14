@@ -1,5 +1,5 @@
 {
-  "registry_version": 777,
+  "registry_version": 778,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25907,6 +25907,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-schloss-grafenegg",
+      "name": "Schloss Grafenegg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schloss-grafenegg",
+      "source_file": "functions/[lang]/places/austria/schloss-grafenegg.js",
+      "coordinates": {
+        "lat": 48.4286325,
+        "lon": 15.7463439
+      },
+      "parent_id": "at-krems-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Grafenegg",
+        "de": "Schloss Grafenegg",
+        "en": "Grafenegg Castle",
+        "es": "Castillo de Grafenegg",
+        "fr": "Château de Grafenegg",
+        "it": "Castello di Grafenegg",
+        "nl": "Kasteel Grafenegg"
+      },
+      "aliases": [
+        "Schloss Grafenegg",
+        "Grafenegg Castle",
+        "Zámek Grafenegg",
+        "Castello di Grafenegg"
+      ],
+      "editorial_notes": "Samostatná památková destinace – zámek v obci Grafenegg, nikoli městská stránka. Pro navigační návrat a lokální skupinu používá nejbližší existující městskou landing page Krems an der Donau; parent_id je navigační uzel, nikoli tvrzení o administrativní příslušnosti. Osada Espersdorf s hospodářským dvorem a mlýnem je doložena roku 1294; po roce 1435 byl dvůr opevněn, kolem roku 1450 jej získal Ulrich von Grafeneck. Čtyřkřídlý areál vznikl v 17. století; hrabě August Ferdinand Breuner-Enckevoirt nechal v letech 1840–1880 pod vedením stavitele Leopolda Ernsta přestavět renesanční sídlo v romanticky historizujícím stylu. Areál zahrnuje 32hektarový krajinářský park, scénu Wolkenturm a Auditorium. Reprezentativní bod 48.4286325,15.7463439 odpovídá zámku; mapový zoom 16. Hero fotografie: Uoaei1, Grafenegg Schloss 20160819 01.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.grafenegg.com/de/schloss ; https://www.grafenegg.com/en/castle ; https://www.grafenegg.com/de/schlosspark ; https://www.grafenegg.gv.at/Buergerservice/Unser_Grafenegg ; https://www.grafenegg.gv.at/Schloss_Grafenegg ; https://commons.wikimedia.org/wiki/File:Grafenegg_Schloss_20160819_01.jpg",
+      "created_from": "SEO_SEQUENCE.md item 314",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 709
