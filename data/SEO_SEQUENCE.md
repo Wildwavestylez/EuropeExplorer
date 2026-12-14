@@ -287,7 +287,7 @@ První společně potvrzené destinace v pořadí výroby:
 270. Waidhofen an der Thaya — HOTOVO
 271. Wiener Neustadt — HOTOVO
 272. Zwettl — HOTOVO
-273. Waidhofen an der Ybbs
+273. Waidhofen an der Ybbs — HOTOVO
 274. Haag
 275. St. Valentin
 276. Bazilika Sonntagberg
