@@ -10,7 +10,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A4nserndorf%2CRathaus.JPG?width=1600',
   filePage: 'https://commons.wikimedia.org/wiki/File:G%C3%A4nserndorf%2CRathaus.JPG',
-  author: 'Manuela Gößnitzer',
+  author: '© Manuela Gößnitzer',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
