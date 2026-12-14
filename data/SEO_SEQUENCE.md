@@ -1184,4 +1184,25 @@ První společně potvrzené destinace v pořadí výroby:
 1167. Wolnzach – významné tržní městečko v centru chmelařské oblasti Hallertau s výraznou regionální identitou
 1168. Manching – významná obec s mimořádným keltským a římským archeologickým dědictvím
 1169. Reichertshofen – historické tržní městečko na řece Paar s tradičním centrem a regionálním významem
+1170. Wasserburg am Inn – výjimečně zachovalé historické centrum na poloostrově v meandru Innu s městskými branami a barevnými fasádami
+1171. Bad Aibling – historické lázeňské město s centrem, městskými parky a tradicí rašelinového lázeňství
+1172. Kolbermoor – město s průmyslovou historií spojenou s textilní výrobou a zajímavým industriálním dědictvím
+1173. Prien am Chiemsee – významné turistické městečko a hlavní výchozí přístav pro výlety na Chiemsee a jeho ostrovy
+1174. Aschau im Chiemgau – alpská obec pod Kampenwandem s historickým zámkem Hohenaschau a výraznou horskou krajinou
+1175. Bad Endorf – lázeňské městečko u Eggstätt-Hemhofer Seenplatte s historickým centrem a polohou v jezerní krajině
+1176. Neubeuern – malebné historické tržní městečko s barevným náměstím, tradičními domy a zámkem nad obcí
+1177. Bernau am Chiemsee – významné rekreační sídlo na jižním břehu jezera s výhledy na Chiemsee a Alpy
+1178. Schloss Herrenchiemsee a Herreninsel – královský zámek Ludvíka II. inspirovaný Versailles, zámecké zahrady, muzeum a bývalý klášterní areál
+1179. Fraueninsel a klášter Frauenwörth – malebný ostrov Chiemsee s benediktinským klášterem, historickým kostelem a tradiční ostrovní zástavbou
+1180. Wendelstein – výrazný alpský vrchol s horským kostelem, observatoří, jeskyní a panoramatickými výhledy
+1181. Kampenwand – charakteristický skalnatý horský masiv nad Chiemsee a jeden ze symbolů Chiemgauských Alp
+1182. Hochries a Samerberg – panoramatický horský vrchol a okolní krajina tradičních osad s výhledy do Alp
+1183. Eggstätt-Hemhofer Seenplatte – přírodní rezervace tvořená soustavou jezer, mokřadů a pozůstatků ledovcové krajiny
+1184. Schloss Hohenaschau – významný hradní a zámecký komplex nad údolím Prienu a historická dominanta Aschau
+1185. Chiemsee – významné alpské jezero a ostrovní krajina s přírodními a kulturními hodnotami
+1186. Rosenheim – samostatné statutární město s historickým centrem, architekturou regionu Inn-Salzach a kulturní nabídkou
+1187. Max-Josefs-Platz a historické centrum Rosenheimu – hlavní městské náměstí s barevnými fasádami, podloubími a historickou zástavbou
+1188. Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem
+1189. Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami
+1190. Innspitz a soutok Inn–Mangfall – veřejně přístupná přírodní a rekreační oblast u soutoku řek
 <!-- SEQUENCE_END -->
