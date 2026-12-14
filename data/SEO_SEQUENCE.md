@@ -313,7 +313,7 @@ První společně potvrzené destinace v pořadí výroby:
 296. Schrems — HOTOVO
 297. Weitra — HOTOVO
 298. Retz — HOTOVO
-299. Hardegg
+299. Hardegg — HOTOVO
 300. Pulkau
 301. Eggenburg
 302. Drosendorf-Zissersdorf
