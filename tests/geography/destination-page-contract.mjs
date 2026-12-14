@@ -384,6 +384,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/spisska-nova-ves.js', slug: '/places/slovakia/spisska-nova-ves', name: 'Spišská Nová Ves', lat: '48.943689', lon: '20.568331', mapLat: '48.943689', mapLon: '20.568331', entityType: 'City' },
   { file: 'slovakia/trebisov.js', slug: '/places/slovakia/trebisov', name: 'Trebišov', lat: '48.6325', lon: '21.7125', mapLat: '48.6221', mapLon: '21.7266', entityType: 'City' },
   { file: 'slovakia/velke-kapusany.js', slug: '/places/slovakia/velke-kapusany', name: 'Veľké Kapušany', lat: '48.55197', lon: '22.08036', mapLat: '48.5535', mapLon: '22.0728', entityType: 'City' },
+  { file: 'slovakia/cierna-nad-tisou.js', slug: '/places/slovakia/cierna-nad-tisou', name: 'Čierna nad Tisou', lat: '48.4187995', lon: '22.0866839', mapLat: '48.4194086', mapLon: '22.0878628', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
