@@ -1118,4 +1118,5 @@ První společně potvrzené destinace v pořadí výroby:
 1101. Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou
 1102. Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach
 1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí
+1104. Ingolstadt – samostatné statutární město na Dunaji, významné historické centrum s dochovaným starým městem, pevnostním dědictvím a průmyslovou historií
 <!-- SEQUENCE_END -->
