@@ -94,6 +94,7 @@ test('Moldava nad Bodvou has eight locale-aware generated nearest destinations w
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const relations = await getDestinationRelations('sk-moldava-nad-bodvou')
     assert.ok(relations, 'Moldava nad Bodvou relation shard is available')
+    assert.equal(relations[locale][0].id, 'sk-kosice', locale + ' starts with the nearest regional centre Košice')
     assert.equal(relations[locale].length, 8, locale + ' has eight generated neighbours')
     assert.equal(new Set(relations[locale].map(item => item.id)).size, 8, locale + ' neighbours are unique')
     assert.ok(relations[locale].every(item => item.id !== 'sk-moldava-nad-bodvou'), locale + ' excludes itself')
