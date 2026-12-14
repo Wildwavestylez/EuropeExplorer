@@ -96,7 +96,7 @@ const LANDMARK_PHOTOS={"sk-duklianske-bojiste":{src:"https://upload.wikimedia.or
 "sk-krasna-horka":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kr%C3%A1sna_H%C3%B4rka.jpg/960px-Kr%C3%A1sna_H%C3%B4rka.jpg",alt:"Krásna Hôrka Castle on the hill above Krásnohorské Podhradie"},
 "sk-kastiel-betliar":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Betliar%2C_ka%C5%A1tie%C4%BE_%281%29.jpg/960px-Betliar%2C_ka%C5%A1tie%C4%BE_%281%29.jpg",alt:"Betliar Manor, the historic Andrássy residence"},
 "sk-premonstratsky-klaster-jasov":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor%2C_Jasov.jpg/960px-Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor%2C_Jasov.jpg",alt:"Premonstratensian monastery complex in Jasov"},
-};
+,"sk-turniansky-hrad":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Turniansky_hrad_-a.jpg/1280px-Turniansky_hrad_-a.jpg",alt:"Ruins of Turniansky Castle above Turňa nad Bodvou"}};
 const SVIDNIK_LANDMARK_COPY={
 cs:{hubTitle:"Objevujte památky Svidníku",hubIntro:"Samostatní průvodci po památnících a historických místech severovýchodního Slovenska.",memberTitle:"Další památky spojené se Svidníkem",memberIntro:"Pokračujte k dalším památkám místního clusteru nebo se vraťte na hlavního průvodce Svidníkem.",parent:"Zpět na průvodce Svidníkem",label:"Památka"},
 de:{hubTitle:"Svidníks Sehenswürdigkeiten entdecken",hubIntro:"Eigene Reiseführer zu Gedenkstätten und historischen Orten im Nordosten der Slowakei.",memberTitle:"Weitere mit Svidník verbundene Sehenswürdigkeiten",memberIntro:"Entdecken Sie weitere lokale Denkmäler oder kehren Sie zum Stadtführer Svidník zurück.",parent:"Zurück zum Stadtführer Svidník",label:"Sehenswürdigkeit"},

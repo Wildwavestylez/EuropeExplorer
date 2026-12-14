@@ -48,7 +48,7 @@ test("Turniansky Castle is listed by its Moldava nad Bodvou hub and has no inven
  assert.deepEqual(await getLocalLandmarkRelations("sk-turniansky-hrad"),relations.locales);
  const hub=await localLandmarkDiscoveryHtml("cs","sk-moldava-nad-bodvou");
  assert.ok(hub.includes('href="/cs/places/slovakia/turniansky-hrad"'));
- assert.ok(hub.includes(photo));
+ assert.ok(hub.includes(photo),"Moldava nad Bodvou hub card uses the castle photo");
  const member=await localLandmarkDiscoveryHtml("cs","sk-turniansky-hrad");
  assert.ok(member.includes('href="/cs/places/slovakia/moldava-nad-bodvou"'));
  assert.doesNotMatch(member,/destination-discovery/);
