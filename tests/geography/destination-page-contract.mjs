@@ -441,6 +441,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/hainburg-an-der-donau.js', slug: '/places/austria/hainburg-an-der-donau', name: 'Hainburg an der Donau', lat: '48.147520', lon: '16.941030', mapLat: '48.147520', mapLon: '16.941030', entityType: 'City' },
   { file: 'austria/carnuntum.js', slug: '/places/austria/carnuntum', name: 'Římské město Carnuntum', lat: '48.113188', lon: '16.861547', mapLat: '48.113188', mapLon: '16.861547', entityType: 'TouristAttraction' },
   { file: 'austria/deutsch-wagram.js', slug: '/places/austria/deutsch-wagram', name: 'Deutsch-Wagram', lat: '48.296640', lon: '16.557070', mapLat: '48.296640', mapLon: '16.557070', entityType: 'City' },
+  { file: 'austria/gross-enzersdorf.js', slug: '/places/austria/gross-enzersdorf', name: 'Groß-Enzersdorf', lat: '48.202500', lon: '16.550556', mapLat: '48.202500', mapLon: '16.550556', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
