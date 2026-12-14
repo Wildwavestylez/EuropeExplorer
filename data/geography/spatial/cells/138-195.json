@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-melk",
+      "name": "Melk",
+      "route": "/places/austria/melk",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.228196,
+        "lon": 15.330514
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Melk",
+        "de": "Melk",
+        "en": "Melk",
+        "es": "Melk",
+        "fr": "Melk",
+        "it": "Melk",
+        "nl": "Melk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hrad-bitov",
       "name": "Hrad Bítov",
       "route": "/places/czechia/hrad-bitov",
