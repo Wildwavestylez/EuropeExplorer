@@ -403,6 +403,7 @@ const loaders = {
   "sk-sobrance": () => import("../../data/geography/relations/sk-sobrance.json", { assert: { type: "json" } }),
   "sk-spania-dolina": () => import("../../data/geography/relations/sk-spania-dolina.json", { assert: { type: "json" } }),
   "sk-spisska-bela": () => import("../../data/geography/relations/sk-spisska-bela.json", { assert: { type: "json" } }),
+  "sk-spisska-nova-ves": () => import("../../data/geography/relations/sk-spisska-nova-ves.json", { assert: { type: "json" } }),
   "sk-spisska-stara-ves": () => import("../../data/geography/relations/sk-spisska-stara-ves.json", { assert: { type: "json" } }),
   "sk-spisske-podhradie": () => import("../../data/geography/relations/sk-spisske-podhradie.json", { assert: { type: "json" } }),
   "sk-spissky-hrad-spisska-kapitula": () => import("../../data/geography/relations/sk-spissky-hrad-spisska-kapitula.json", { assert: { type: "json" } }),

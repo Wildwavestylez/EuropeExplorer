@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-spisska-nova-ves",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spišský hrad a Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Zipser Burg und Zipser Kapitel",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spiš Castle and Spiš Chapter",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castillo de Spiš y Capítulo de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Château de Spiš et Chapitre de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castello di Spiš e Capitolo di Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Burcht van Spiš en Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}
