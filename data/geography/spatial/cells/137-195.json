@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-leoben",
+      "name": "Leoben",
+      "route": "/places/austria/leoben",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.380467,
+        "lon": 15.094761
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leoben",
+        "de": "Leoben",
+        "en": "Leoben",
+        "es": "Leoben",
+        "fr": "Leoben",
+        "it": "Leoben",
+        "nl": "Leoben"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-lunz-am-see",
       "name": "Lunz am See",
       "route": "/places/austria/lunz-am-see",
