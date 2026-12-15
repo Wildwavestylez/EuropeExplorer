@@ -433,7 +433,7 @@ První společně potvrzené destinace v pořadí výroby:
 416. Bad Gleichenberg — HOTOVO
 417. Straden — HOTOVO
 418. Burg Riegersburg — HOTOVO
-419. Köflach
+419. Köflach — HOTOVO
 420. Bärnbach
 421. Ligist
 422. Maria Lankowitz
