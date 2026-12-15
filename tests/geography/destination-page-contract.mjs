@@ -17,6 +17,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/schrems.js', slug: '/places/austria/schrems', name: 'Schrems', lat: '48.7835', lon: '15.0685', mapLat: '48.7835', mapLon: '15.0685', entityType: 'City' },
   { file: 'austria/melk.js', slug: '/places/austria/melk', name: 'Melk', lat: '48.228196', lon: '15.330514', mapLat: '48.228196', mapLon: '15.330514', entityType: 'City' },
   { file: 'austria/gaming.js', slug: '/places/austria/gaming', name: 'Gaming', lat: '47.922810', lon: '15.081010', mapLat: '47.922810', mapLon: '15.081010', entityType: 'City' },
+  { file: 'austria/lunz-am-see.js', slug: '/places/austria/lunz-am-see', name: 'Lunz am See', lat: '47.860820', lon: '15.027270', mapLat: '47.860820', mapLon: '15.027270', entityType: 'City' },
   { file: 'austria/maria-taferl.js', slug: '/places/austria/maria-taferl', name: 'Maria Taferl', lat: '48.22547', lon: '15.15839', mapLat: '48.22547', mapLon: '15.15839', entityType: 'City' },
   { file: 'austria/laa-an-der-thaya.js', slug: '/places/austria/laa-an-der-thaya', name: 'Laa an der Thaya', lat: '48.72096', lon: '16.38521', mapLat: '48.72096', mapLon: '16.38521', entityType: 'City' },
   { file: 'austria/mistelbach.js', slug: '/places/austria/mistelbach', name: 'Mistelbach', lat: '48.569372', lon: '16.572342', mapLat: '48.569372', mapLon: '16.572342', entityType: 'City' },
