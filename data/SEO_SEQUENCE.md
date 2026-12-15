@@ -351,7 +351,7 @@ První společně potvrzené destinace v pořadí výroby:
 334. Puchberg am Schneeberg — HOTOVO
 335. Reichenau an der Rax — HOTOVO
 336. Raxalpe — HOTOVO
-337. Semmeringbahn – UNESCO
+337. Semmeringbahn – UNESCO — HOTOVO
 338. Gaming
 339. Lunz am See
 340. Herzogenburg
