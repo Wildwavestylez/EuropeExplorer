@@ -1,5 +1,5 @@
 {
-  "registry_version": 915,
+  "registry_version": 916,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -31268,7 +31268,55 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-sankt-veit-an-der-glan",
+      "name": "Sankt Veit an der Glan",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/sankt-veit-an-der-glan",
+      "source_file": "functions/[lang]/places/austria/sankt-veit-an-der-glan.js",
+      "coordinates": {
+        "lat": 46.766886,
+        "lon": 14.356892
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sankt Veit an der Glan",
+        "de": "Sankt Veit an der Glan",
+        "en": "Sankt Veit an der Glan",
+        "es": "Sankt Veit an der Glan",
+        "fr": "Sankt Veit an der Glan",
+        "it": "Sankt Veit an der Glan",
+        "nl": "Sankt Veit an der Glan"
+      },
+      "aliases": [
+        "St. Veit an der Glan",
+        "Sankt Veit",
+        "St. Veit/Glan",
+        "Herzogstadt St. Veit",
+        "Sveti Vid",
+        "Šent Fid",
+        "Sankt Veit an der Glan, Kärnten"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Korutanech, nikoli mateřská stránka okolních sídel. Mapový střed: Oberer Platz / Rathaus, 46.766886, 14.356892, zoom 17. Městská listina z roku 1224 označuje Sankt Veit poprvé jako město; nejstarší městská pečeť je z roku 1281 a městské právo z roku 1308. Ve středověku zde sídlili vévodové ze Spanheimu; město bylo hlavním městem Korutan do roku 1518. Historické centrum si zachovalo části opevnění a Hauptplatz s barokní radnicí a arkádovým nádvořím. Tradiční Wiesenmarkt má více než šestisetletou historii. Hero fotografie: Oberer Platz s radnicí, Johann Jaritz, Wikimedia Commons, CC BY-SA 4.0, 960×672. Zdroje: https://stveit.com/freizeit/museum-st-veit/stadtgeschichte ; https://stveit.com/unser-st-veit/ueber-uns ; https://www.kaernten.at/reiseziele/orte/st-veit/ ; https://www.visitcarinthia.at/destinations/places/st-veit/ ; https://commons.wikimedia.org/wiki/File:Sankt_Veit_an_der_Glan_Hauptplatz_1_Rathaus_SO-Ansicht_20092022_3002.jpg",
+      "created_from": "SEO_SEQUENCE.md item 431; seven-language city landing page"
     }
   ],
-  "version": 851
+  "version": 852
 }
