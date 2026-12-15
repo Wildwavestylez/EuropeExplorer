@@ -19,7 +19,7 @@ const languages = SUPPORTED_DESTINATION_LOCALES
 const page = { file:'austria/bad-fischau-brunn.js', slug:'/places/austria/bad-fischau-brunn', name:'Bad Fischau-Brunn', lat:'47.83245', lon:'16.16572', mapLat:'47.832450', mapLon:'16.165720', entityType:'City' }
 const visibleText = value => value.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
 setRelationAssets({ fetch:async()=>new Response(JSON.stringify(relations),{status:200,headers:{'content-type':'application/json'}}) })
-test('Bad Fischau-Brunn is registered as a global Lower Austrian city',()=>{
+test('Bad Fischau-Brunn is registered as a global Lower Austrian city with complete locale and geography coverage',()=>{
  const ajv=new Ajv2020({allErrors:true});addFormats(ajv)
  const vr=ajv.compile(registrySchema);assert.equal(vr(registry),true,JSON.stringify(vr.errors,null,2))
  const vg=ajv.compile(regionsSchema);assert.equal(vg(regions),true,JSON.stringify(vg.errors,null,2))
