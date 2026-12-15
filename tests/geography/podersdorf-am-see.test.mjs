@@ -35,7 +35,7 @@ test("Podersdorf am See has seven localized SSR pages and global discovery data"
   assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:"Podersdorf am See",lat:"47.860681",lon:"16.826933",entityType:"City"}),[],lang+" page contract");
-  const story=html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)?.[1];
+  const story=html.match(/<p class="story-text">([\s\S]*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
   assert.ok(html.includes("Zamb20")&&html.includes("CC BY-SA 4.0"),lang+" photo attribution");
   assert.ok(html.includes('width="2016" height="1512"'),lang+" photo dimensions");
