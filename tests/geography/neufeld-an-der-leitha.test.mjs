@@ -23,7 +23,7 @@ function extractStory(html) {
     .replace(/&gt;/g, '>')
 }
 
-test('Neufeld am See renders the seven-language destination contract, clock-tower photo and researched story', async () => {
+test('Neufeld an der Leitha renders the seven-language destination contract, clock-tower photo and researched story', async () => {
   assert.ok(destination, 'Neufeld exists in the canonical destination registry')
   assert.equal(destination.country_code, 'AT')
   assert.equal(destination.route, '/places/austria/neufeld-an-der-leitha')
@@ -36,7 +36,6 @@ test('Neufeld am See renders the seven-language destination contract, clock-towe
   assert.deepEqual(photoIndex.photos['at-neufeld-an-der-leitha'], { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20160807_Neufeld_Leitha_Uhrturm.jpg/1280px-20160807_Neufeld_Leitha_Uhrturm.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:20160807_Neufeld_Leitha_Uhrturm.jpg', author: 'Giacomo1970', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' }, 'verified hero photo metadata is in the generated image index')
   assert.deepEqual(Object.keys(relations.locales), SUPPORTED_DESTINATION_LOCALES, 'global relation shard covers all seven locales')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
-  assert.deepEqual(photoIndex.photos['at-neufeld-an-der-leitha'], { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/20160807_Neufeld_Leitha_Uhrturm.jpg/1280px-20160807_Neufeld_Leitha_Uhrturm.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:M%C3%B6rbisch_am_See,_Blick_zur_Seeb%C3%BChne.jpg', author: 'Giacomo1970', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by/3.0/' }, 'verified hero photo metadata is in the generated image index')
 
   const route = await import(new URL('../../functions/[lang]/places/austria/neufeld-an-der-leitha.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -50,7 +49,7 @@ test('Neufeld am See renders the seven-language destination contract, clock-towe
     assert.ok(html.includes('country=AT'), locale + ' map deep link targets Austria')
     assert.ok(html.includes('lat=47.870828') && html.includes('lon=16.378789') && html.includes('zoom=16'), locale + ' map deep link focuses the clock-tower area')
     assert.ok(html.includes('1932') && html.includes('1886') && html.includes('Uhrturm'), locale + ' local history and settlement structure are present')
-    assert.ok(html.includes('Neufelder See'), locale + ' Neufelder See cultural landscape is mentioned')
+    assert.ok(html.includes('Neufelder See'), locale + ' Neufelder See is mentioned')
     const story = extractStory(html)
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
     assert.ok(html.includes('width="1280" height="1280"'), locale + ' hero image keeps its verified natural aspect ratio')
