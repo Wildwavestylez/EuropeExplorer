@@ -22,6 +22,7 @@ test('Wolfsberg is a standalone Carinthia city destination', () => {
   assert.equal(destination.significance_tier, 'tier_2')
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
+  assert.ok(destination.aliases.includes('Wolfsberg im Lavanttal'))
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
   assert.equal(destination.route, '/places/austria/wolfsberg')
