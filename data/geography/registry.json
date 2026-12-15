@@ -1,5 +1,5 @@
 {
-  "registry_version": 829,
+  "registry_version": 830,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27899,6 +27899,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace a hlavní město Burgenlandska. První známá písemná zmínka 1264. Roku 1648 získalo Eisenstadt status svobodného královského města; zámek přešel do vlastnictví Esterházyů a stal se kulturním centrem jejich dvora. Joseph Haydn vstoupil do služeb Esterházyů roku 1761 a přibližně tři desetiletí žil a pracoval v Eisenstadtu. Zámek Esterházy je známý Haydnsaalem; zámecký park je významnou historickou zahradou 19. století. Haydnkirche (Bergkirche) vznikala v letech 1715–1803, pod severní věží je Haydnovo mauzoleum; přilehlý Kalvarienberg byl vybudován 1701–1707. Haydnův dům v Haydngasse je jeho bývalým obydlím. Reprezentativní souřadnice města 47.84565,16.52327 (GeoNames); mapový výřez 47.846000,16.522000 zoom 16 se zaměřuje na zámek a historické jádro. Hero fotografie: Eisenstadt - Schloss Esterhazy.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0, 2308×1632. Zdroje: https://www.eisenstadt-tourismus.at/en/hotels-travelinformation/historical ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/schloss-esterhazy ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/kirchen/haydnkirche ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/haydn-haus-eisenstadt ; https://www.geonames.org/2780190/eisenstadt.html ; https://commons.wikimedia.org/wiki/File:Eisenstadt_-_Schloss_Esterhazy.JPG",
       "created_from": "SEO_SEQUENCE.md item 356",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-mattersburg",
+      "name": "Mattersburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mattersburg",
+      "source_file": "functions/[lang]/places/austria/mattersburg.js",
+      "coordinates": {
+        "lat": 47.738371,
+        "lon": 16.401612
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mattersburg",
+        "de": "Mattersburg",
+        "en": "Mattersburg",
+        "es": "Mattersburg",
+        "fr": "Mattersburg",
+        "it": "Mattersburg",
+        "nl": "Mattersburg"
+      },
+      "aliases": [
+        "Mattersburg",
+        "Mattersdorf",
+        "Nagymarton",
+        "Stadtgemeinde Mattersburg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Burgenlandu, správní centrum okresu Mattersburg. První písemná zmínka 1202 jako Villa Martini; právo pořádat jarmarky 1354; železniční trať Wiener Neustadt–Sopron otevřena 1847 a její 250 m dlouhý viadukt s 20 pilíři se stal symbolem města; městská práva od 2. 7. 1926. Gotický kostel sv. Martina poprvé doložen 1390. Historicky významná židovská obec byla za nacistické vlády vyhnána a vyvlastněna. Reprezentativní souřadnice u radnice 47.738371,16.401612; mapový výřez na viadukt 47.739753,16.404618 zoom 16. Hero fotografie: Mattersburg - Talviadukt der Mattersburger Bahn (02).jpg, autor Steindy, Wikimedia Commons, CC BY-SA 3.0, 3000×2000. Zdroje: https://mattersburg.gv.at/de/ueber-mattersburg/historisches/ ; https://mattersburg.gv.at/de/ueber-mattersburg/stadtportrait/ ; https://mattersburg.gv.at/de/stadtpfarrkirche/ ; https://mattersburg.gv.at/de/kulturpunkte/ ; https://commons.wikimedia.org/wiki/File:Mattersburg_-_Talviadukt_der_Mattersburger_Bahn_(02).jpg",
+      "created_from": "SEO_SEQUENCE.md item 357",
       "discovery_scope": "global"
     }
   ],
