@@ -437,7 +437,7 @@ První společně potvrzené destinace v pořadí výroby:
 420. Bärnbach — HOTOVO
 421. Ligist — HOTOVO
 422. Maria Lankowitz — HOTOVO
-423. Gleisdorf
+423. Gleisdorf — HOTOVO
 424. Birkfeld
 425. Sankt Ruprecht an der Raab
 426. Katerloch a Grasslhöhle – společná destinace
