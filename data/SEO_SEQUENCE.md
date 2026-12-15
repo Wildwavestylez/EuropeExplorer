@@ -411,7 +411,7 @@ První společně potvrzené destinace v pořadí výroby:
 394. Mürzzuschlag — HOTOVO
 395. Frohnleiten — HOTOVO
 396. Bad Blumau — HOTOVO
-397. Bad Loipersdorf
+397. Bad Loipersdorf — HOTOVO
 398. Bad Waltersdorf
 399. Friedberg
 400. Fürstenfeld
