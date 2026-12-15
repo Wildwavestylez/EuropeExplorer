@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-herzogenburg",
+      "name": "Herzogenburg",
+      "route": "/places/austria/herzogenburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.28521,
+        "lon": 15.69537
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herzogenburg",
+        "de": "Herzogenburg",
+        "en": "Herzogenburg",
+        "es": "Herzogenburg",
+        "fr": "Herzogenburg",
+        "it": "Herzogenburg",
+        "nl": "Herzogenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-horn",
       "name": "Horn",
       "route": "/places/austria/horn",
