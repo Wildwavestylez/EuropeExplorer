@@ -1,7 +1,7 @@
 {
-  "registry_version": 881,
+  "registry_version": 882,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T13:45:00Z",
+  "updated_at": "2026-12-15T13:50:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -29882,6 +29882,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve východním Štýrsku, okresní město Hartberg-Fürstenfeld; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Fürstenfeld vzniklo kolem roku 1170 jako zeměpanské pohraniční město; první písemná zmínka je z roku 1178. Strategická poloha na Feistritzu a cestách do Uher podpořila obchod i opevnění. Od roku 1556 vznikala podle plánů Domenica dell’Allia novověká pevnost s bastiony; zachovaly se Ungarbastei a někdejší Grazer Tor. Hauptplatz je jedním z největších štýrských náměstí; Mariánský sloup pochází z roku 1668. Pfeilburg obsahuje jádro středověké věže ze 13. století a od roku 1691 zde působila první rakouská tabáková továrna. Reprezentativní bod i mapový výřez: Hauptplatz, 47.05098795,16.07646053, zoom 17. Hero fotografie: Hauptplatz Fürstenfeld.JPG, Zeitblick, Wikimedia Commons, CC BY-SA 4.0, 1280×853. Zdroje: https://www.fuerstenfeld.gv.at/sites/stadtgeschichte ; https://www.fuerstenfeld.gv.at/sites/sehenswuerdigkeiten ; https://www.fuerstenfeld.gv.at/experience-the-city/sights ; https://commons.wikimedia.org/wiki/File:Hauptplatz_F%C3%BCrstenfeld.JPG",
       "created_from": "SEO_SEQUENCE.md item 400; seven-language city landing page"
+    },
+    {
+      "id": "at-poellau",
+      "name": "Pöllau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/poellau",
+      "source_file": "functions/[lang]/places/austria/poellau.js",
+      "coordinates": {
+        "lat": 47.301627,
+        "lon": 15.833877
+      },
+      "parent_id": "at-steiermark",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pöllau",
+        "de": "Pöllau",
+        "en": "Pöllau",
+        "es": "Pöllau",
+        "fr": "Pöllau",
+        "it": "Pöllau",
+        "nl": "Pöllau"
+      },
+      "aliases": [
+        "Pöllau",
+        "Pollau",
+        "Marktgemeinde Pöllau",
+        "Pöllau in der Oststeiermark"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Pöllau ve východním Štýrsku; běžná globální destinace, nikoli mateřská stránka městského památkového clusteru. Historický trh je doložen roku 1163. Hans von Neuberg roku 1482 odkázal vodní tvrz pro založení augustiniánského kanonie; klášter byl založen roku 1504. Barokní přestavba probíhala v 17.–18. století; kostel sv. Víta s kupolí a freskami je známý jako Steirischer Petersdom. Klášter byl zrušen roku 1785. Schloss Pöllau dnes hostí kulturní instituce, výstavy a muzeum echophysics. Souřadnice mapového středu 47.301627,15.833877 odpovídají historickému Hauptplatzu; zoom 17. Hero foto: Zeitblick, Wikimedia Commons, File:Ansicht Poellau .jpg, CC BY-SA 3.0. Zdroje: https://www.marktgemeinde-poellau.at/marktgemeinde/geschichte/ ; https://www.naturpark-poellauertal.at/kultur/kirche-poellau/architektur-des-ehem-stiftes-poellau/ ; https://www.steiermark.com/en/Oststeiermark/Regions/Cities-Towns/Pollau_c_841658 ; https://commons.wikimedia.org/wiki/File:Ansicht_Poellau_.jpg",
+      "created_from": "SEO_SEQUENCE.md item 401",
+      "discovery_scope": "global"
     }
   ],
   "version": 844
