@@ -383,7 +383,7 @@ První společně potvrzené destinace v pořadí výroby:
 366. Neufeld an der Leitha — HOTOVO
 367. Purbach am Neusiedler See — HOTOVO
 368. Sankt Margarethen im Burgenland — HOTOVO
-369. Stegersbach
+369. Stegersbach — HOTOVO
 370. Burg Forchtenstein
 371. Frauenkirchen
 372. Illmitz
