@@ -342,7 +342,7 @@ První společně potvrzené destinace v pořadí výroby:
 325. Pöchlarn — HOTOVO
 326. Maria Taferl — HOTOVO
 327. Laa an der Thaya — HOTOVO
-328. Poysdorf
+328. Poysdorf — HOTOVO
 329. Perchtoldsdorf
 330. Schlosspark Laxenburg
 331. Burg Liechtenstein
