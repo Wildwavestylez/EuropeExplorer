@@ -1,5 +1,5 @@
 {
-  "registry_version": 821,
+  "registry_version": 822,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27623,6 +27623,53 @@
       ],
       "editorial_notes": "Samostatná městská/obecní destinace v Bucklige Welt, okres Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani samostatnou stránku kostela. Obec je poprvé písemně doložena roku 1264. Opevněný kostel sv. Petra a Pavla byl vystavěn kolem roku 1120; měl trojitou obrannou soustavu, obranné patro, střílny a studnu v lodi. Fresky pocházejí z roku 1320 a byly znovu odkryty roku 1987. Vrt při hledání uhlí narazil roku 1913 v hloubce 286 m na minerální pramen; chemicky byl analyzován roku 1928, koupaliště vzniklo roku 1930. Pramen byl uznán léčivým roku 1953, roku 1954 se Schönau im Gebirge přejmenovalo na Bad Schönau a roku 1973 bylo místo oficiálně uznáno jako Kurort. Mapový bod a výřez: opevněný kostel sv. Petra a Pavla, 47.494630, 16.234320, zoom 16. Hero fotografie: Steindy, Bad Schönau Pfarrkirche und Pfarrheim.jpg, Wikimedia Commons, CC BY-SA 2.0 DE. Zdroje: Kurgemeinde Bad Schönau https://www.badschoenau.at/Unsere_Gemeinde/Wissenswertes_zur_Gemeinde/Geschichte ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/bad-schoenau ; Erzdiözese Wien https://www.erzdioezese-wien.at/pages/pfarren/9366/kraftplaetze/article/110464.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Sch%C3%B6nau_Pfarrkirche_und_Pfarrheim.jpg.",
       "created_from": "SEO_SEQUENCE.md item 349"
+    },
+    {
+      "id": "at-myrafaelle",
+      "name": "Myrafälle",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/myrafaelle",
+      "source_file": "functions/[lang]/places/austria/myrafaelle.js",
+      "coordinates": {
+        "lat": 47.914444,
+        "lon": 15.935278
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Myrafälle",
+        "de": "Myrafälle",
+        "en": "Myra Waterfalls",
+        "es": "Cascadas de Myra",
+        "fr": "Cascades de la Myra",
+        "it": "Cascate della Myra",
+        "nl": "Myrawatervallen"
+      },
+      "aliases": [
+        "Myrafälle",
+        "Myra Falls",
+        "Myra Waterfalls",
+        "Mirafälle",
+        "Myrafälle bei Muggendorf",
+        "Wasserfälle von Muggendorf"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – kaskádové vodopády a přírodní památka v obci Muggendorf, okres Wiener Neustadt-Land, Dolní Rakousko; nejde o městskou stránku. Potok Myra pramení v krasovém masivu Unterberg přibližně 7 km od vodopádů. Soustava má 14 stupňů, z toho 8 hlavních vodopádů, celkový výškový rozdíl přibližně 125 m; kaskádové pásmo je dlouhé asi 520 m. První cestopisné zmínky pocházejí z roku 1802, turisticky zpřístupněno roku 1885 Österreichischer Touristenklubem. Současná trasa má 26 dřevěných mostů/lávek a 8 schodišť; 11 tematických zastavení. Voda historicky poháněla mlýny, pily a následně turbíny malé vodní elektrárny. Reprezentativní bod 47.914444,15.935278 je ověřen geolokací fotografie Myrafälle na Wikimedia Commons; mapový zoom 16. Hero fotografie: Aktulisert, Wasserfall 3.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.myrafaelle.at/2-die-myrafaelle-das-naturdenkmal-2/ ; https://www.myrafaelle.at/geschichte/ ; https://muggendorf.gv.at/orte/myrafaelle/ ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/wander--wasserwelt-myraf%C3%A4lle-muggendorf.html ; https://commons.wikimedia.org/wiki/File:Wasserfall_3.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 350"
     }
   ],
   "version": 810
