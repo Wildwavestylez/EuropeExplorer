@@ -555,6 +555,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bad-gleichenberg.js', slug: '/places/austria/bad-gleichenberg', name: 'Bad Gleichenberg', lat: '46.8729', lon: '15.90916', mapLat: '46.87290', mapLon: '15.90916', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/koflach.js', slug: '/places/austria/koflach', name: 'Köflach', lat: '47.064635', lon: '15.083160', mapLat: '47.064635', mapLon: '15.083160', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/katerloch-grasslhoehle.js', slug: '/places/austria/katerloch-grasslhoehle', name: 'Katerloch and Grassl Cave', lat: '47.249108', lon: '15.550264', mapLat: '47.249108', mapLon: '15.550264', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/feldkirchen-in-kaernten.js', slug: '/places/austria/feldkirchen-in-kaernten', name: 'Feldkirchen in Kärnten', lat: '46.724159', lon: '14.091914', mapLat: '46.724159', mapLon: '14.091914', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -1,7 +1,7 @@
 {
-  "registry_version": 912,
+  "registry_version": 913,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T19:45:00.000Z",
+  "updated_at": "2026-12-15T19:39:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -31125,7 +31125,54 @@
       "editorial_notes": "Jedna společná přírodní destinace zahrnující dvě samostatné zpřístupněné krasové jeskyně Katerloch a Grasslhöhle v Dürntalu, obec Naas, okres Weiz, Štýrsko; nejde o městskou mateřskou stránku ani o dvě oddělené SEO stránky. Grasslhöhle byla objevena přibližně kolem roku 1750 a písemně zmíněna roku 1816; místní turistické zdroje ji označují za nejstarší rakouskou výstavní jeskyni. Katerloch je doložen nejpozději roku 1837. Od roku 1950 obě jeskyně pronajímali a zpřístupňovali Hermann a Regina Hoferovi; Grasslhöhle byla slavnostně otevřena veřejnosti v červenci 1952. V Katerlochu objevili Fantasiehalle (1952), Zauberreich a Seeparadies (1955); přírodní památkou byl prohlášen 27. 3. 1954 a jako výstavní jeskyně slavnostně otevřen 8. 6. 1958. Geologický podklad tvoří devonský Schöckelkalk starý nejméně 350 milionů let. Naaser Höhlenweg propojuje obě jeskyně okružní trasou dlouhou přibližně 7,2 km / 3 h. Souřadnice Katerloch 47.25316,15.55064; Grasslhöhle 47.2450556,15.5498889; reprezentativní bod společné destinace je střed mezi oběma vchody 47.249108,15.550264, mapový zoom 15. Hero fotografie: Katerloch.JPG, Koch Werner Klaus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.katerloch.at/index.php/10-die-hoehle ; https://www.katerloch.at/en/the-cave/geology/ ; https://www.katerloch.at/en/guided-tour/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/grasslhoehle/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/katerloch/ ; https://www.tourismus-weiz.at/natur-aktiv/wandern-laufen/wandern/naaser-hoehlenweg/ ; https://commons.wikimedia.org/wiki/File:Katerloch.JPG",
       "created_from": "SEO_SEQUENCE.md item 426; seven-language combined cave destination page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-feldkirchen-in-kaernten",
+      "name": "Feldkirchen in Kärnten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/feldkirchen-in-kaernten",
+      "source_file": "functions/[lang]/places/austria/feldkirchen-in-kaernten.js",
+      "coordinates": {
+        "lat": 46.724159,
+        "lon": 14.091914
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Feldkirchen in Kärnten",
+        "de": "Feldkirchen in Kärnten",
+        "en": "Feldkirchen in Kärnten",
+        "es": "Feldkirchen in Kärnten",
+        "fr": "Feldkirchen in Kärnten",
+        "it": "Feldkirchen in Kärnten",
+        "nl": "Feldkirchen in Kärnten"
+      },
+      "aliases": [
+        "Feldkirchen",
+        "Feldkirchen in Kärnten",
+        "Feldkirchen in Karnten",
+        "Feldkirchen, Carinthia",
+        "Stadtgemeinde Feldkirchen in Kärnten",
+        "Bezirkshauptstadt Feldkirchen"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v Korutanech, nikoli mateřská stránka pro okolní obce. Poloha: historický Hauptplatz, 46.724159, 14.091914; mapový výřez zoom 16. Římské využití zdejší dopravní trasy a listina císaře Arnulfa z roku 888 patří k nejstarším dokladům místa; Bamberger Amthof je poprvé doložen roku 1427 jako věž ve Veldkirchenu. Amthof je dnes kulturní centrum s muzeem. Farní kostel Maria im Dorn uchovává románské jádro a jeho název odkazuje k místní mariánské legendě. Feldkirchen přešlo pod Marii Terezii roku 1759 a městská práva získalo roku 1930. Hero fotografie: Feldkirchen Hauptplatz.jpg, Rollroboter, Wikimedia Commons, CC BY-SA 4.0, 960×614. Zdroje: https://www.feldkirchen.at/tourismus/service/daten-und-fakten ; https://www.feldkirchen.at/stadt-und-politik/wissenswertes/stadtchronik ; https://www.stadt.bamberg.de/Unsere-Stadt/Partnerst%C3%A4dte/Feldkirchen/ ; https://www.kath-kirche-kaernten.at/pfarren/kirche/C2940/pfarrkirche-feldkirchen ; https://commons.wikimedia.org/wiki/File:Feldkirchen_Hauptplatz.jpg",
+      "created_from": "SEO_SEQUENCE.md item 428; seven-language city landing page"
     }
   ],
-  "version": 849
+  "version": 850
 }
