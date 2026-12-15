@@ -1,7 +1,7 @@
 {
-  "registry_version": 873,
+  "registry_version": 874,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T13:40:00Z",
+  "updated_at": "2026-12-15T12:40:51.404Z",
   "supported_languages": [
     "cs",
     "de",
@@ -29649,6 +29649,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku v okrese Graz-Umgebung; nejde o mateřskou stránku ani podstránku jiné obce. Tržní sídlo vzniklo na konci 13. století v souvislosti s mostem přes Mur, který vybudovali hrabata z Pfannbergu na důležité obchodní cestě ke Grazu. Mur zajišťoval dopravu a voroplavbu; v 15. a 16. století se po proudu přepravovalo dřevo, železo a sůl, proti proudu víno a med. Opevněný Tabor pochází z 15. století; dnešní podoba věže je ze 17. století. Bývalý servitský klášterní kostel Nanebevzetí Panny Marie byl postaven v letech 1679–1689 a po požáru 1763 obnoven. Burg Rabenstein se tyčí na skalním ostrohu nad údolím a má téměř 900 let dlouhou historii. Volkshauspark na levém břehu Muru získal Frohnleitenu evropské ocenění za květinovou výzdobu. Železnice otevřená roku 1844 změnila dopravní roli trhu; lázeňská tradice přinesla další hospodářskou kapitolu. Status Stadtgemeinde získal Frohnleiten v roce 2001. Reprezentativní bod: 47.269680,15.324440 (historické centrum / Murfront); mapový výřez 47.269500,15.324700, zoom 17. Hero fotografie: Frohnleiten - Altstadt.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5000×2970. Zdroje: https://www.frohnleiten.com/es-begann-mit-der-bruecke/ ; https://www.frohnleiten.com/sehenswuerdigkeiten/ ; https://www.frohnleiten.com/die-schoenheitskoenigin/ ; https://commons.wikimedia.org/wiki/File:Frohnleiten_-_Altstadt.JPG",
       "created_from": "SEO_SEQUENCE.md item 395; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-blumau",
+      "name": "Bad Blumau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-blumau",
+      "source_file": "functions/[lang]/places/austria/bad-blumau.js",
+      "coordinates": {
+        "lat": 47.11667,
+        "lon": 16.05
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Blumau",
+        "de": "Bad Blumau",
+        "en": "Bad Blumau",
+        "es": "Bad Blumau",
+        "fr": "Bad Blumau",
+        "it": "Bad Blumau",
+        "nl": "Bad Blumau"
+      },
+      "aliases": [
+        "Bad Blumau",
+        "Gemeinde Bad Blumau",
+        "Bad Blumau, Steiermark",
+        "Bad Blumau, Styria",
+        "Bad Blumau, Austria"
+      ],
+      "editorial_notes": "Samostatná obecní a lázeňská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld; nejde o mateřskou stránku ani podstránku jiné obce. Charakter místa určuje termální areál Rogner Bad Blumau, navržený Friedensreichem Hundertwasserem jako obyvatelné Gesamtkunstwerk. Při průzkumných vrtech na konci 70. let 20. století byla v hloubce 2 843 m objevena horká voda o teplotě kolem 100 °C; projekt získal novou podobu po setkání Roberta Rognera a Hundertwassera ve Vídni 15. ledna 1992. Obec leží v krajině východního Štýrska u řeky Safen; v okolí jsou římsko-panonské mohyly. Barokní farní kostel sv. Šebestiána byl postaven v letech 1702–1703. V roce 2001 získalo Bad Blumau Evropskou cenu za obnovu vesnice a bylo uznáno jako lázeňské místo. Reprezentativní bod: 47.116670,16.050000 (centrum obce); mapový výřez 47.120000,16.047000, zoom 15. Hero fotografie: Rognerbadblumau.jpg, CarLaq, Wikimedia Commons, CC BY-SA 4.0, 3264×2448. Zdroje: https://bad-blumau.gv.at/unser-bad-blumau/zahlen-daten-und-fakten ; https://bad-blumau.gv.at/freizeit-und-tourismus/sehenswertes ; https://bad-blumau.gv.at/freizeit-und-tourismus/rogner-bad-blumau ; https://www.bad-blumau.com/region/gemeinde/ ; https://commons.wikimedia.org/wiki/File:Rognerbadblumau.jpg",
+      "created_from": "SEO_SEQUENCE.md item 396; seven-language city landing page"
     }
   ],
   "version": 837
