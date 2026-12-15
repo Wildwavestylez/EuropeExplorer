@@ -448,7 +448,7 @@ První společně potvrzené destinace v pořadí výroby:
 431. Sankt Veit an der Glan — HOTOVO
 432. Spittal an der Drau — HOTOVO
 433. Villach — HOTOVO
-434. Völkermarkt
+434. Völkermarkt — HOTOVO
 435. Wolfsberg
 436. Ossiacher See a Stift Ossiach – společná destinace
 437. Turracher Höhe
