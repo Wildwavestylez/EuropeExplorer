@@ -12,10 +12,11 @@ test('Perchtoldsdorf localized editorial stories, defensive tower photo and map 
     const html = await response.text()
     const storyStart = html.indexOf('<section class="story"')
     const headingEnd = html.indexOf('</h2>', storyStart)
-    const paragraphStart = html.indexOf('<p>', headingEnd)
+    const storyParagraph = '<p class="story-text">'
+    const paragraphStart = html.indexOf(storyParagraph, headingEnd)
     const paragraphEnd = html.indexOf('</p>', paragraphStart)
     assert.ok(paragraphStart >= 0 && paragraphEnd > paragraphStart, locale + ' editorial story is rendered')
-    const story = html.slice(paragraphStart + 3, paragraphEnd)
+    const story = html.slice(paragraphStart + storyParagraph.length, paragraphEnd)
       .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
     assert.ok(html.includes('Perchtoldsdorf_Wehrturm.JPG'), locale + ' defensive tower hero photo is present')
