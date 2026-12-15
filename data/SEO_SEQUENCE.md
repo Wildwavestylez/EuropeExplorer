@@ -363,7 +363,7 @@ První společně potvrzené destinace v pořadí výroby:
 346. Kirchschlag in der Buckligen Welt — HOTOVO
 347. Gutenstein — HOTOVO
 348. Bad Fischau-Brunn — HOTOVO
-349. Bad Schönau
+349. Bad Schönau — HOTOVO
 350. Myrafälle
 351. Naturpark Hohe Wand
 352. Groß Gerungs
