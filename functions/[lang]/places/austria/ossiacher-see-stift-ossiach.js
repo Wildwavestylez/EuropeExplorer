@@ -6,6 +6,7 @@ const DESTINATION_ID = 'at-ossiacher-see-stift-ossiach'
 const CENTER = { lat: '46.668702', lon: '13.960528', zoom: '12' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
+const REGION_PATH = '/places/austria/kaernten'
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ossiacher_See%2C_K%C3%A4rnten_mit_Blick_zum_Stift_Ossiach.jpg/1280px-Ossiacher_See%2C_K%C3%A4rnten_mit_Blick_zum_Stift_Ossiach.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Ossiacher_See,_K%C3%A4rnten_mit_Blick_zum_Stift_Ossiach.jpg',
@@ -16,6 +17,7 @@ const PHOTO = {
   height: 836
 }
 
+const REGION = { cs: 'Korutany', de: 'Kärnten', en: 'Carinthia', es: 'Carintia', fr: 'Carinthie', it: 'Carinzia', nl: 'Karinthië' }
 const COUNTRY = {
   cs: 'Rakousko', de: 'Österreich', en: 'Austria',
   es: 'Austria', fr: 'Autriche', it: 'Austria', nl: 'Oostenrijk'
@@ -144,7 +146,7 @@ function mapUrl(lang) {
 }
 
 function breadcrumbHtml(lang) {
-  return '<nav class="eyebrow breadcrumb" aria-label="Breadcrumb"><a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">Ossiacher See &amp; Stift Ossiach</span></nav>'
+  return '<nav class="eyebrow breadcrumb" aria-label="Breadcrumb"><a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + escapeHtml(REGION[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">Ossiacher See &amp; Stift Ossiach</span></nav>'
 }
 
 export async function onRequestGet({ params }) {
@@ -160,7 +162,7 @@ export async function onRequestGet({ params }) {
       '@type': 'Place',
       name: 'Ossiacher See & Stift Ossiach',
       alternateName: ['Lake Ossiach and Ossiach Abbey', 'Ossiašské jezero a klášter Ossiach', 'Ossiacher See', 'Stift Ossiach'],
-      containedInPlace: { '@type': 'Country', name: COUNTRY[lang] },
+      containedInPlace: { '@type': 'AdministrativeArea', name: REGION[lang] },
       geo: { '@type': 'GeoCoordinates', latitude: 46.668702, longitude: 13.960528 },
       description: t.description,
       url: canonical,
@@ -172,7 +174,8 @@ export async function onRequestGet({ params }) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + COUNTRY_PATH },
-        { '@type': 'ListItem', position: 2, name: 'Ossiacher See & Stift Ossiach', item: canonical }
+        { '@type': 'ListItem', position: 2, name: REGION[lang], item: SITE + '/' + lang + REGION_PATH },
+        { '@type': 'ListItem', position: 3, name: 'Ossiacher See & Stift Ossiach', item: canonical }
       ]
     }
   ]
