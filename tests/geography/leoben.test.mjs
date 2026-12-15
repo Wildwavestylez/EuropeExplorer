@@ -23,6 +23,9 @@ test('Leoben is a standalone Styria city page with seven localized variants', as
   assert.ok(region?.destination_ids.includes('at-leoben'), 'Leoben belongs to the implemented Styria regional guide')
   assert.equal(destinationPhotos.photos?.['at-leoben']?.author, 'Andrzej Otrębski')
   assert.equal(destinationPhotos.photos?.['at-leoben']?.license, 'CC BY-SA 4.0')
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    assert.equal(relationShard.locales?.[locale]?.length, 8, 'Leoben has eight generated nearest destinations for ' + locale)
+  }
 
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
