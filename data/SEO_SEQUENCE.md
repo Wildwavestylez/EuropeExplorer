@@ -398,7 +398,7 @@ První společně potvrzené destinace v pořadí výroby:
 381. Deutschlandsberg — HOTOVO
 382. Hartberg — HOTOVO
 383. Judenburg — HOTOVO
-384. Leibnitz
+384. Leibnitz — HOTOVO
 385. Leoben
 386. Liezen
 387. Murau
