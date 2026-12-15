@@ -212,7 +212,8 @@ export const COUNTRY_GUIDES = {
                       "fr": "Eisenstadt, le lac de Neusiedl, les roselières et les vignobles pannonniens.",
                       "it": "Eisenstadt, il lago di Neusiedl, i canneti e i paesaggi viticoli pannonici.",
                       "nl": "Eisenstadt, het Neusiedler Meer, rietvelden en het Pannonische wijnland."
-                }
+                },
+                "route": "/places/austria/burgenland"
           },
           {
                 "names": {

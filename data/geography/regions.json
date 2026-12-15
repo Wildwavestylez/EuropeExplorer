@@ -1,5 +1,5 @@
 {
-  "registry_version": 735,
+  "registry_version": 736,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -1692,6 +1692,60 @@
       "source_file": "functions/[lang]/places/austria/lower-austria.js",
       "deployment_verified": true,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "at-burgenland",
+      "name": "Burgenland",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burgenland",
+      "source_file": "functions/[lang]/places/austria/burgenland.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burgenlandsko",
+        "de": "Burgenland",
+        "en": "Burgenland",
+        "es": "Burgenland",
+        "fr": "Burgenland",
+        "it": "Burgenland",
+        "nl": "Burgenland"
+      },
+      "aliases": [
+        "Burgenland",
+        "Burgenlandsko",
+        "Land Burgenland",
+        "Nordburgenland",
+        "Mittelburgenland",
+        "Südburgenland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          16,
+          46.8,
+          17.2,
+          48.1
+        ]
+      },
+      "editorial_notes": "Nejvýchodnější rakouská spolková země, přibližně 3 965 km². Podle aktuálních údajů Statistik Austria má 9 politických okresů (včetně statutárních měst Eisenstadt a Rust) a 171 obcí; hlavním městem je Eisenstadt. Oficiální turistické členění rozlišuje Severní, Střední a Jižní Burgenlandsko, což není totožné se správní strukturou. Sever charakterizuje Neziderské jezero a kulturní krajina UNESCO včetně národního parku Neusiedler See–Seewinkel; střed vinařské oblasti a Blaufränkischland; jih lesnaté pahorkatiny a termální prameny. Zdroje: Land Burgenland https://www.burgenland.at/verwaltung/land-burgenland/ ; Statistik Austria https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Burgenland Tourismus https://www.burgenland.info/en/planning/regions."
     }
   ]
 }
