@@ -1,5 +1,5 @@
 {
-  "registry_version": 800,
+  "registry_version": 801,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26679,7 +26679,53 @@
       "editorial_notes": "Historická Marktgemeinde jižně od Vídně v okrese Mödling na rozhraní Vídeňského lesa a vinařské oblasti Thermenlinie. Název Perchtoldsdorf je písemně doložen kolem roku 1140, jako tržní městečko roku 1308. Dominantou historického jádra je 60 m vysoký volně stojící pozdně gotický Wehrturm; stavba začala kolem 1450 a dokončena byla 1521. Věž stojí v opevněném areálu hradu a farního kostela sv. Augustina; fortifikace pomohla obyvatelům ubránit kostelní komplex při osmanském vpádu roku 1529. Vinařství je písemně doloženo od roku 1248. Historické náměstí doplňuje radnice, gotické a renesanční měšťanské domy a barokní morový sloup. Reprezentativní mapový bod Wehrturm/Marktplatz: 48.119220,16.265080, zoom 17. Hero fotografie: Perchtoldsdorf Wehrturm.JPG, Philippschaumann, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://perchtoldsdorf.at/english/City/History ; https://www.perchtoldsdorf.at/english/City/The_Sights_of_Perchtoldsdorf ; https://www.perchtoldsdorf.at/History_of_Viticulture ; https://commons.wikimedia.org/wiki/File:Perchtoldsdorf_Wehrturm.JPG",
       "created_from": "SEO_SEQUENCE.md item 329",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-schlosspark-laxenburg",
+      "name": "Schlosspark Laxenburg",
+      "country_code": "AT",
+      "type": "historic_area",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schlosspark-laxenburg",
+      "source_file": "functions/[lang]/places/austria/schlosspark-laxenburg.js",
+      "coordinates": {
+        "lat": 48.065821,
+        "lon": 16.371597
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schlosspark Laxenburg",
+        "de": "Schlosspark Laxenburg",
+        "en": "Laxenburg Palace Park",
+        "es": "Parque palaciego de Laxenburg",
+        "fr": "Parc du château de Laxenburg",
+        "it": "Parco del castello di Laxenburg",
+        "nl": "Schlosspark Laxenburg"
+      },
+      "aliases": [
+        "Laxenburg Palace Park",
+        "Laxenburger Schlosspark",
+        "Laxenburg Castle Park",
+        "Schlosspark Laxenburg",
+        "Laxenburger Park"
+      ],
+      "editorial_notes": "Samostatná globální destinace typu historic_area pro chráněný historický krajinářský park v obci Laxenburg, okres Mödling, Dolní Rakousko. Nejstarší písemná zmínka o Laxenburgu pochází z roku 1217; Habsburkové získali areál roku 1306. Albrecht III. od konce 14. století rozšiřoval vodní hrad a budoval zahrady, rybníky a zvěřince. Za Josefa II. se park inspiroval anglickým krajinářským stylem a kolem roku 1783 byl otevřen veřejnosti. František II./I. pokračoval v přestavbě v letech 1798–1835; Franzensburg vznikla na ostrově zámeckého rybníka jako muzeum a reprezentativní stavba, nikoli obytný zámek. František Josef a Alžběta zde strávili líbánky roku 1854 v Blauer Hofu. Park má přibližně 250 ha, je památkově chráněn a součástí Natura 2000 Feuchte Ebene–Leithaauen. Reprezentativní bod: Franzensburg, 48.065821,16.371597; mapový výřez zoom 15. Hero foto: Schlosspark Laxenburg, Franzensburg 6.jpg, Anna Saini, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schloss-laxenburg.at/en/history-the-story-of-the-laxenburg-palace-complex/ ; https://www.schloss-laxenburg.at/en/highlights/ ; https://www.schloss-laxenburg.at/en/castle-park/ ; https://commons.wikimedia.org/wiki/File:Schlosspark_Laxenburg,_Franzensburg_6.jpg",
+      "created_from": "SEO_SEQUENCE.md item 330",
+      "discovery_scope": "global"
     }
   ],
-  "version": 713
+  "version": 714
 }
