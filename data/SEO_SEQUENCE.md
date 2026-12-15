@@ -1513,4 +1513,13 @@ První společně potvrzené destinace v pořadí výroby:
 1501. Gößweinstein – historické poutní městečko s hradem, bazilikou a výraznou polohou v krajině Fränkische Schweiz
 1502. Wallfahrtsbasilika Gößweinstein – samostatná SEO podstránka Gößweinsteinu; významná barokní poutní bazilika, dílo architekta Balthasara Neumanna
 1503. Burg Gößweinstein – samostatná SEO podstránka Gößweinsteinu; středověký hrad nad poutním městečkem s dominantní polohou nad údolím
+1504. Bad Steben – lázeňské městečko s historickým lázeňským parkem a architekturou tradičních bavorských lázní
+1505. Lichtenberg – historické městečko ve Frankenwaldu s dochovaným městským charakterem a dominantou hradní zříceniny
+1506. Münchberg – historické město s textilní a řemeslnou tradicí v severovýchodním Bavorsku
+1507. Naila – historické město ve Frankenwaldu s tradičním centrem a regionálním dědictvím
+1508. Schauenstein – historické městečko s hradem a výraznou polohou nad okolní krajinou
+1509. Schwarzenbach an der Saale – historické město na řece Saale s průmyslovou a řemeslnou minulostí
+1510. Schwarzenbach am Wald – městečko ve Frankenwaldu v krajině kolem vrchu Döbraberg
+1511. Helmbrechts – historické město s významnou textilní a řemeslnou tradicí
+1512. Burgruine Lichtenberg – zřícenina někdejšího hradu nad městečkem Lichtenberg, samostatná SEO podstránka města
 <!-- SEQUENCE_END -->
