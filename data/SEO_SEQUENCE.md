@@ -447,7 +447,7 @@ První společně potvrzené destinace v pořadí výroby:
 430. Klagenfurt am Wörthersee — HOTOVO
 431. Sankt Veit an der Glan — HOTOVO
 432. Spittal an der Drau — HOTOVO
-433. Villach
+433. Villach — HOTOVO
 434. Völkermarkt
 435. Wolfsberg
 436. Ossiacher See a Stift Ossiach – společná destinace
