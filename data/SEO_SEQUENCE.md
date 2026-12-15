@@ -380,7 +380,7 @@ První společně potvrzené destinace v pořadí výroby:
 363. Breitenbrunn am Neusiedler See — HOTOVO
 364. Loretto — HOTOVO
 365. Mörbisch am See — HOTOVO
-366. Neufeld an der Leitha
+366. Neufeld an der Leitha — HOTOVO
 367. Purbach am Neusiedler See
 368. Sankt Margarethen im Burgenland
 369. Stegersbach
