@@ -23,6 +23,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/oberwart.js', slug: '/places/austria/oberwart', name: 'Oberwart', lat: '47.28762', lon: '16.21324', mapLat: '47.28762', mapLon: '16.21324', entityType: 'City' },
   { file: 'austria/jennersdorf.js', slug: '/places/austria/jennersdorf', name: 'Jennersdorf', lat: '46.93741', lon: '16.14056', mapLat: '46.93721', mapLon: '16.14182', entityType: 'City' },
   { file: 'austria/rust.js', slug: '/places/austria/rust', name: 'Rust', lat: '47.8003', lon: '16.6749', mapLat: '47.8006', mapLon: '16.6747', entityType: 'City' },
+  { file: 'austria/frauenkirchen.js', slug: '/places/austria/frauenkirchen', name: 'Frauenkirchen', lat: '47.83605', lon: '16.92881', mapLat: '47.836050', mapLon: '16.928810', entityType: 'City' },
   { file: 'austria/moerbisch-am-see.js', slug: '/places/austria/moerbisch-am-see', name: 'Mörbisch am See', lat: '47.75', lon: '16.66667', mapLat: '47.753853', mapLon: '16.698207', entityType: 'City' },
   { file: 'austria/sankt-margarethen-im-burgenland.js', slug: '/places/austria/sankt-margarethen-im-burgenland', name: 'Sankt Margarethen im Burgenland', lat: '47.802953', lon: '16.606156', mapLat: '47.802953', mapLon: '16.606156', entityType: 'City' },
   { file: 'austria/purbach-am-neusiedler-see.js', slug: '/places/austria/purbach-am-neusiedler-see', name: 'Purbach am Neusiedler See', lat: '47.914722', lon: '16.693333', mapLat: '47.914722', mapLon: '16.693333', entityType: 'City' },

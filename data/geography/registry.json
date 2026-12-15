@@ -1,5 +1,5 @@
 {
-  "registry_version": 844,
+  "registry_version": 845,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28552,6 +28552,50 @@
       "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce a bez přiřazení pod Mattersburg; discovery_scope global, parent_id null. Hrad byl založen hrabaty z Mattersburgu na počátku 14. století na východním svahu Rosaliengebirge ke kontrole důležité silnice Wiener Neustadt–Sopron. V roce 1626 přešlo panství do vlastnictví Esterházyů; roku 1635 přidali obranný pás. Kníže Paul I. Esterházy založil v roce 1692 kunstkameru/klenotnici; část sbírky zůstala v původních historických skříních. Hrad uchovává významnou soukromou zbrojní sbírku. Souřadnice 47.709739,16.331689 odpovídají lokalizaci památky na Wikimedia Commons a GIS záznamu Bundesdenkmalamt. Hero fotografie: Haeferl, Forchtenstein - Burg Forchtenstein.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.bda.gv.at/dam/jcr:06717738-0236-4caf-a505-3ed42f71e228/Forchtenstein_Burg_Denkmalanlage.pdf ; https://esterhazy.at/en/forchtenstein-castle/visitor-information-forchtenstein-castle ; https://esterhazy.at/en/exhibitions/esterh%C3%A1zy-treasure-chamber ; https://commons.wikimedia.org/wiki/File:Forchtenstein_-_Burg_Forchtenstein.jpg",
       "created_from": "SEO_SEQUENCE.md item 370",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-frauenkirchen",
+      "name": "Frauenkirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/frauenkirchen",
+      "source_file": "functions/[lang]/places/austria/frauenkirchen.js",
+      "coordinates": {
+        "lat": 47.83605,
+        "lon": 16.92881
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frauenkirchen",
+        "de": "Frauenkirchen",
+        "en": "Frauenkirchen",
+        "es": "Frauenkirchen",
+        "fr": "Frauenkirchen",
+        "it": "Frauenkirchen",
+        "nl": "Frauenkirchen"
+      },
+      "aliases": [
+        "Frauenkirchen im Burgenland",
+        "Zenmaria",
+        "Boldogasszony"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve středisku Seewinkel na východním břehu Neziderského jezera. První písemná zmínka pod jménem Zenmaria pochází z roku 1324; listina z Forchtensteinu z roku 1335 dokládá tehdejší poutní význam kostela. Středověký mariánský kostel byl zničen roku 1529, uctívaný obraz však zůstal zachován. Paul Esterházy roku 1653 rozhodl o obnově kostela a znovuosídlení místa; roku 1668 získala obec tržní právo. Současná barokní bazilika Maria auf der Heide byla postavena podle plánů Francesca Martinelliho v letech 1695–1702 a roku 1990 se stala první bazilikou Burgenlandska. Reprezentativní bod a mapový výřez: bazilika / Kirchenplatz 47.836050,16.928810, zoom 17. Hero fotografie: Basilika Frauenkirchen.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×905. Zdroje: https://www.frauenkirchen.at/stadtleben-a-z/kultur-und-geschichte/ ; https://www.frauenkirchen.at/stadtleben-a-z/spiritualitaet/die-basilika-erleben/ ; https://www.frauenkirchen.at/stadtleben-a-z/kultur-und-geschichte/stadtchronik/ ; https://commons.wikimedia.org/wiki/File:Basilika_Frauenkirchen.JPG",
+      "created_from": "SEO_SEQUENCE.md item 371; seven-language city landing page"
     }
   ],
   "version": 833
