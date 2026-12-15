@@ -562,6 +562,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/spittal-an-der-drau.js', slug: '/places/austria/spittal-an-der-drau', name: 'Spittal an der Drau', lat: '46.797775', lon: '13.495842', mapLat: '46.797775', mapLon: '13.495842', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/villach.js', slug: '/places/austria/villach', name: 'Villach', lat: '46.614560', lon: '13.847165', mapLat: '46.614560', mapLon: '13.847165', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/volkermarkt.js', slug: '/places/austria/volkermarkt', name: 'Völkermarkt', lat: '46.659700', lon: '14.634150', mapLat: '46.659700', mapLon: '14.634150', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/ossiacher-see-stift-ossiach.js', slug: '/places/austria/ossiacher-see-stift-ossiach', name: 'Ossiacher See & Stift Ossiach', lat: '46.668702', lon: '13.960528', mapLat: '46.668702', mapLon: '13.960528', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
