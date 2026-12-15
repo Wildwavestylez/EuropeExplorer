@@ -4,7 +4,6 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..')
 const RELATIONS_DIR = path.join(ROOT, 'data/geography/relations')
-const ASSET_HOST = 'europe-explorer.pages.dev'
 
 export function installRelationAssetFetch() {
   const originalFetch = globalThis.fetch
