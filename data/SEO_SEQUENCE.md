@@ -377,7 +377,7 @@ První společně potvrzené destinace v pořadí výroby:
 360. Güssing — HOTOVO
 361. Jennersdorf — HOTOVO
 362. Rust — HOTOVO
-363. Breitenbrunn am Neusiedler See
+363. Breitenbrunn am Neusiedler See — HOTOVO
 364. Loretto
 365. Mörbisch am See
 366. Neufeld an der Leitha
