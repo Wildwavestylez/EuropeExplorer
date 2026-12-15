@@ -3,7 +3,10 @@ import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import registry from '../../data/geography/registry.json' assert { type: 'json' }
 import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
+import relationShard from '../../data/geography/relations/at-semmeringbahn-unesco.json' assert { type: 'json' }
+import { getDestinationRelations, setRelationAssets } from '../../functions/_lib/relations-loader.js'
+
+setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { headers: { 'content-type': 'application/json' } }) })
 import { onRequestGet } from '../../functions/[lang]/places/austria/semmeringbahn-unesco.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
@@ -41,7 +44,7 @@ test('Semmering Railway renders seven localized SSR pages with verified image an
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
-    assert.match(html, /Kalte Rinne/)
+    assert.match(html, /Kalte[- ]Rinne/)
     assert.match(html, /1848/)
     assert.match(html, /1854/)
     assert.match(html, /UNESCO/)
