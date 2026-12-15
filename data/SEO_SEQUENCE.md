@@ -361,7 +361,7 @@ První společně potvrzené destinace v pořadí výroby:
 344. Groß-Siegharts — HOTOVO
 345. Ebenfurth — HOTOVO
 346. Kirchschlag in der Buckligen Welt — HOTOVO
-347. Gutenstein
+347. Gutenstein — HOTOVO
 348. Bad Fischau-Brunn
 349. Bad Schönau
 350. Myrafälle
