@@ -509,6 +509,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/kirchschlag-in-der-buckligen-welt.js', slug: '/places/austria/kirchschlag-in-der-buckligen-welt', name: 'Kirchschlag in der Buckligen Welt', lat: '47.5023', lon: '16.29644', mapLat: '47.5023', mapLon: '16.29644', entityType: 'City' },
   { file: 'austria/loretto.js', slug: '/places/austria/loretto', name: 'Loretto', lat: '47.914381', lon: '16.516171', mapLat: '47.914381', mapLon: '16.516171', entityType: 'City' },
   { file: 'austria/stegersbach.js', slug: '/places/austria/stegersbach', name: 'Stegersbach', lat: '47.15972', lon: '16.16639', mapLat: '47.161486', mapLon: '16.159333', entityType: 'City' },
+  { file: 'austria/lockenhaus.js', slug: '/places/austria/lockenhaus', name: 'Lockenhaus', lat: '47.40753', lon: '16.41623', mapLat: '47.403850', mapLon: '16.424420', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
