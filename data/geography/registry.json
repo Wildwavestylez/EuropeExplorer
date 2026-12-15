@@ -1,5 +1,5 @@
 {
-  "registry_version": 812,
+  "registry_version": 813,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27247,6 +27247,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-klosterneuburg",
+      "name": "Klosterneuburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/klosterneuburg",
+      "source_file": "functions/[lang]/places/austria/klosterneuburg.js",
+      "coordinates": {
+        "lat": 48.307735,
+        "lon": 16.326379
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klosterneuburg",
+        "de": "Klosterneuburg",
+        "en": "Klosterneuburg",
+        "es": "Klosterneuburg",
+        "fr": "Klosterneuburg",
+        "it": "Klosterneuburg",
+        "nl": "Klosterneuburg"
+      },
+      "aliases": [
+        "Klosterneuburg",
+        "Stift Klosterneuburg",
+        "Klosterneuburg Abbey",
+        "Klosterneuburg, Austria",
+        "Klosterneuburg, Lower Austria",
+        "Nivvenburc"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku severozápadně od Vídně. Nejstarší dochovaná písemná zmínka o městě jako Nivvenburc pochází z roku 1108; městský historický přehled uvádí římské pomocné kastelum od poloviny 1. století n. l. Markrabě Leopold III. zde kolem roku 1113 založil rezidenci; základní kámen klášterního kostela položil 12. 6. 1114, roku 1133 povolal augustiniánské kanovníky. Verdunský oltář byl dokončen roku 1181, jeho 51 emailových desek bylo po požáru 1330 sestaveno do křídlového oltáře. Opatství uchovává rakouskou arcivévodskou korunu z roku 1616 a provozuje vinařství se středověkou tradicí. Reprezentativní bod Stift Klosterneuburg GPS 48.307735,16.326379 (Council of Europe Cultural Routes). Mapový výřez střed opatství, zoom 16. Hero fotografie: C.Stadler/Bwag, Klosterneuburg - Stift (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.klosterneuburg.at/Geschichte_der_Stadt_7 ; https://www.stift-klosterneuburg.at/konvent/geschichte/zeittafel/ ; https://www.stift-klosterneuburg.at/kultur/highlights/verduner-altar/ ; https://www.stift-klosterneuburg.at/kultur/highlights/ ; https://www.coe.int/en/web/cultural-routes/-/klosterneuburg-abbey ; https://commons.wikimedia.org/wiki/File:Klosterneuburg_-_Stift_%281%29.JPG",
+      "created_from": "SEO_SEQUENCE.md item 342"
     }
   ],
   "version": 810
