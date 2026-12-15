@@ -23,6 +23,7 @@ test('Perchtoldsdorf localized editorial stories, defensive tower photo and map 
     assert.ok(html.includes('Philippschaumann') && html.includes('CC BY-SA 3.0 AT'), locale + ' photo attribution and license are present')
     assert.ok(html.includes('lat=48.119220') && html.includes('lon=16.265080') && html.includes('zoom=17'), locale + ' map deep link focuses the historic centre')
     assert.ok(html.includes('1248') && html.includes('1521'), locale + ' wine and tower history facts are present')
+    assert.equal((html.match(/class="related-item"/g) || []).length, 8, locale + ' page renders its generated nearest-eight destinations')
   }
 })
 

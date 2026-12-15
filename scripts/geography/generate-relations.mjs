@@ -26,6 +26,7 @@ function writeRelationShards(output, previousOutput = null) {
   }
 }
 
+// Keep this generated loader aligned with the incremental planner: fetch one static Pages shard via ASSETS; never bundle relation JSON into Functions.
 function writeRelationLoader() {
   const loaderLines = [
     "// Generated relation-shard loader. Do not edit by hand.",
