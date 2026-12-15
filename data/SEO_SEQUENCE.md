@@ -346,7 +346,7 @@ První společně potvrzené destinace v pořadí výroby:
 329. Perchtoldsdorf — HOTOVO
 330. Schlosspark Laxenburg — HOTOVO
 331. Burg Liechtenstein — HOTOVO
-332. Seegrotte Hinterbrühl
+332. Seegrotte Hinterbrühl — HOTOVO
 333. Semmering
 334. Puchberg am Schneeberg
 335. Reichenau an der Rax
