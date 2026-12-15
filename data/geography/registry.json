@@ -31794,6 +31794,49 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-mauthner-klamm",
+      "name": "Mauthner Klamm",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mauthner-klamm",
+      "source_file": "functions/[lang]/places/austria/mauthner-klamm.js",
+      "coordinates": {
+        "lat": 46.6356,
+        "lon": 12.9557
+      },
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mauthner Klamm",
+        "de": "Mauthner Klamm",
+        "en": "Mauthner Klamm",
+        "es": "Mauthner Klamm",
+        "fr": "Mauthner Klamm",
+        "it": "Mauthner Klamm",
+        "nl": "Mauthner Klamm"
+      },
+      "aliases": [
+        "Mauthnerklamm",
+        "Mauthner Gorge",
+        "Geotop 10 Mauthner Klamm"
+      ],
+      "editorial_notes": "Samostatná přírodní landmark stránka soutěsky u Mauthenu v Karnských Alpách. Reprezentativní bod 46.6356, 12.9557 odpovídá ověřenému vstupu do soutěsky (canyon start); mapový výřez zoom 15. Valentinbach prořezává páskované vápence; vstupní skalní okno tvoří přibližně čtyři metry mocná vrstva. Přední upravený úsek má asi 1,5 km. Klabautersteig je náročný terén/oddělená alpská trasa, nikoli běžné pokračování značené stezky. Obec Kötschach-Mauthen oficiálně oznámila uzavření od 1. 9. 2026 kvůli stavebním pracím nad soutěskou. Bez ověřeného licenčního fotografického assetu; hero fotografie záměrně vynechána. Zdroje: https://www.koetschach-mauthen.gv.at/posts/6a9158324817ba25714dd041 ; https://www.koemau.com/de/Summer-World/Wandern/Wandertipps ; https://www.geopark.at/fileadmin/geopark/2._Aktivitaeten/2.5._Geotope/Geopunkte_1_-_81/Geopunkt_10_Mauthner_Klamm.pdf ; https://opencanyon.org/en/canyon/66c99aef-9d8a-4647-b0fa-921dae4ad1ec",
+      "created_from": "SEO_SEQUENCE.md item 442; seven-language standalone landmark page"
     }
   ],
   "version": 855

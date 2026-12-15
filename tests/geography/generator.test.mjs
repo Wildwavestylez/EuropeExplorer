@@ -59,7 +59,8 @@ test("explicit local clusters are excluded from the global graph and require a g
  assert.deepEqual(Object.keys(out.relations).sort(),["hub","nearby"]);
  assert.ok(out.relations.hub.cs.every(link=>link.id!=="hub-area"));
  assert.equal(out.relations["hub-area"],undefined);
- assert.throws(()=>validateRegistry(registry([destination("orphan",{discovery_scope:"local_cluster"})])),/requires parent_id/);
+ assert.equal(validateRegistry(registry([destination("orphan",{discovery_scope:"local_cluster"})])),true);
+ assert.throws(()=>validateRegistry(registry([destination("orphan-nearest",{discovery_scope:"local_cluster",local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks"})])),/cannot join local nearest-eight/);
  assert.throws(()=>validateRegistry(registry([
   destination("local-parent",{parent_id:"local-child",discovery_scope:"local_cluster"}),
   destination("local-child",{parent_id:"local-parent",discovery_scope:"local_cluster"})

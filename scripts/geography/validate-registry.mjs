@@ -18,7 +18,14 @@ export function validateRegistry(registry) {
   for (const destination of registry.destinations) {
     if (destination.parent_id && !ids.has(destination.parent_id)) throw Error("Unknown parent_id for " + destination.id + ": " + destination.parent_id);
     if (destination.discovery_scope === "local_cluster") {
-      if (!destination.parent_id) throw Error("A local_cluster destination requires parent_id: " + destination.id);
+      // A standalone landmark may temporarily have no city hub. Keep it out of the global network;
+      // it must not join local nearest-eight until a real global parent is available.
+      if (!destination.parent_id) {
+        if (destination.local_discovery_mode || destination.local_discovery_group) {
+          throw Error("An unparented local_cluster destination cannot join local nearest-eight: " + destination.id);
+        }
+        continue;
+      }
       const parent = registry.destinations.find(item => item.id === destination.parent_id);
       if (!parent || parent.discovery_scope === "local_cluster") throw Error("A local_cluster parent must be a global destination: " + destination.id);
       if (destination.parent_id === destination.id) throw Error("A destination cannot be its own parent: " + destination.id);
