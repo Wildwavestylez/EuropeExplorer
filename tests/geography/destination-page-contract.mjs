@@ -547,7 +547,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || []).length
+  const count = (pattern) => (html.match(pattern) || [  { file: 'austria/knittelfeld.js', slug: '/places/austria/knittelfeld', name: 'Knittelfeld', lat: '47.214528', lon: '14.829627', mapLat: '47.214528', mapLon: '14.829627', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
