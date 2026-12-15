@@ -1,5 +1,5 @@
 {
-  "registry_version": 811,
+  "registry_version": 812,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -1672,6 +1672,55 @@
       ],
       "editorial_notes": "Samostatné město v Dolním Traisentalu v okrese St. Pölten-Land. Historii místa výrazně utváří augustiniánské proboštství založené pasovským biskupem Ulrichem 18. srpna 1112 při soutoku Traiseny s Dunajem; kvůli povodním bylo roku 1244 přeneseno do Herzogenburgu. Barokní přestavba začala roku 1714 podle plánů Jakoba Prandtauera; na projektu se podíleli Johann Bernhard Fischer von Erlach a Joseph Munggenast. Klášterní kostel byl vysvěcen roku 1785. Areál uchovává starší gotické části, umělecké sbírky a knihovnu. Další místa v okolí zahrnují farní kostel St. Andrä an der Traisen, Schloss Heiligenkreuz a Hametner Bauernmuseum. Reprezentativní bod: areál Stift Herzogenburg 48.285210,15.695370, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Herzogenburg (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-herzogenburg.at/besuchen-und-entdecken/ein-blick-in-die-geschichte/ ; https://herzogenburg.gv.at/?dok_id=46098&kat=4320 ; https://herzogenburg.gv.at/?kat=4380 ; https://commons.wikimedia.org/wiki/File:Herzogenburg_(1).JPG",
       "created_from": "SEO_SEQUENCE.md item 340"
+    },
+    {
+      "id": "at-traismauer",
+      "name": "Traismauer",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/traismauer",
+      "source_file": "functions/[lang]/places/austria/traismauer.js",
+      "coordinates": {
+        "lat": 48.349977,
+        "lon": 15.745952
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traismauer",
+        "de": "Traismauer",
+        "en": "Traismauer",
+        "es": "Traismauer",
+        "fr": "Traismauer",
+        "it": "Traismauer",
+        "nl": "Traismauer"
+      },
+      "aliases": [
+        "Traismauer",
+        "Traismauer, Austria",
+        "Traismauer, Lower Austria",
+        "Traismauer, Niederösterreich",
+        "Augustianis",
+        "Römertor Traismauer",
+        "Wiener Tor Traismauer",
+        "Hungerturm Traismauer"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese St. Pölten-Land v Dolním Rakousku, jejíž historické jádro stojí na místě římského jezdeckého kastelu Augustianis. Městský a turistický web uvádí vznik tábora v 1. století a zachované římské opevnění: Römertor (původní východní bránu) a Hungerturm/Reckturm z pozdní antiky. Römertor je výrazným symbolem města; jeho střešní nástavba a průjezdní hala jsou gotické. Místo je písemně doloženo roku 799 jako Tremsa; zámek byl po staletí správním sídlem salcburských arcibiskupů. Traismauer je součástí UNESCO světového dědictví Dunajský limes (zapsáno 2021). Reprezentativní bod Römertor 48.349977,15.745952; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Traismauer - Römertor (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.traismauer.at/Das_roemische_Traismauer ; https://tourismus.traismauer.at/Geschichte ; https://www.lower-austria.info/municipality/traismauer ; https://commons.wikimedia.org/wiki/File:Traismauer_-_R%C3%B6mertor_%281%29.JPG",
+      "created_from": "SEO_SEQUENCE.md item 341"
     },
     {
       "id": "at-hofburg",
