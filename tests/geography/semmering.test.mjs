@@ -21,6 +21,7 @@ setRelationAssets({fetch:async request=>{
 test("Semmering has seven localized SSR city pages and correct discovery data",async()=>{
  assert.ok(destination);
  assert.equal(destination.type,"city");
+ assert.equal(destination.created_from,"SEO_SEQUENCE.md item 333");
  assert.equal(destination.parent_id,null);
  assert.equal(destination.discovery_scope,"global");
  assert.equal(destination.route,"/places/austria/semmering");
