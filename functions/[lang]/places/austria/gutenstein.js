@@ -33,8 +33,8 @@ const LANGS = {
     "support": "Na mapě Europe Exploreru můžete prozkoumat centrum Gutensteinu, historická místa i okolní alpskou krajinu.",
     "cta": "Prozkoumat na mapě",
     "storyTitle": "Mezi středověkým hradem a divadelní tradicí",
-    "factLabel": "Věděli jste?",
-    "fact": "Lesy pokrývají 91,97 % rozlohy celé obce Gutenstein.",
+    "factLabel": "Upozornění pro návštěvníky",
+    "fact": "Obec na svém webu 23. 6. 2026 uvedla, že hradní zřícenina je kvůli restaurátorským pracím uzavřena. Před návštěvou ověřte aktuální stav.",
     "imageAlt": "Zřícenina hradu Gutenstein na skalním ostrohu nad údolím Piesting.",
     "story": "Gutenstein leží v horním Piestingtalu mezi lesnatými svahy Gutensteinských Alp. Nad obcí se na skalním ostrohu zvedá hrad, který nechal Babenberk Leopold VI. vybudovat mezi lety 1195 a 1220; poprvé je písemně doložen roku 1220. Ve 14. století zde pobýval Fridrich Sličný, který na hradě roku 1330 zemřel. Osada pod ním získala tržní práva v roce 1321. O staletí později si Gutenstein zvolil za domov dramatik Ferdinand Raimund. Jeho odkaz připomíná muzeum a letní Raimundovy hry. K výrazným místům patří také barokní poutní areál na Mariahilfbergu, založený rodem Hoyos. Železnice dorazila do údolí v 19. století a přivedla sem návštěvníky hledající letní odpočinek. Gutenstein spojuje středověké dějiny, literární paměť, poutní tradici a horskou krajinu, která inspirovala umělce."
   },
@@ -49,8 +49,8 @@ const LANGS = {
     "support": "Entdecken Sie Gutensteins Ortskern, historische Orte und die alpine Umgebung auf der Europe-Explorer-Karte.",
     "cta": "Auf der Karte entdecken",
     "storyTitle": "Zwischen mittelalterlicher Burg und Theatertradition",
-    "factLabel": "Schon gewusst?",
-    "fact": "Wälder bedecken 91,97 Prozent der Fläche der Gemeinde Gutenstein.",
+    "factLabel": "Besucherhinweis",
+    "fact": "Die Gemeinde meldete am 23. Juni 2026, dass die Burgruine wegen Restaurierungsarbeiten gesperrt ist. Bitte prüfen Sie den aktuellen Stand vor dem Besuch.",
     "imageAlt": "Die Burgruine Gutenstein auf einem Felsrücken über dem Piestingtal.",
     "story": "Gutenstein liegt im oberen Piestingtal, umgeben von den bewaldeten Hängen der Gutensteiner Alpen. Auf einem Felsrücken steht die Burg, die Herzog Leopold VI. von Babenberg zwischen 1195 und 1220 errichten ließ; 1220 wurde sie erstmals erwähnt. Im 14. Jahrhundert lebte hier Friedrich der Schöne, der 1330 auf der Burg starb. Der Markt am Fuß des Burgbergs erhielt 1321 seine Rechte. Später machte der Dramatiker Ferdinand Raimund Gutenstein zu seiner Wahlheimat. Ein Museum und die sommerlichen Raimundspiele halten seine Erinnerung lebendig. Zum Tal gehört auch der barocke Wallfahrtsort auf dem Mariahilfberg, gestiftet von der Familie Hoyos. Die Bahn kam im 19. Jahrhundert und brachte Sommergäste. Hier treffen Geschichte, Theater und Landschaft zusammen."
   },
@@ -65,8 +65,8 @@ const LANGS = {
     "support": "Explore Gutenstein’s centre, historic places and surrounding alpine landscape on the Europe Explorer map.",
     "cta": "Explore on the map",
     "storyTitle": "Between a medieval stronghold and the stage",
-    "factLabel": "Did you know?",
-    "fact": "Forests cover 91.97% of the municipality of Gutenstein.",
+    "factLabel": "Visitor notice",
+    "fact": "The municipality reported on 23 June 2026 that the castle ruins were closed for restoration. Check the latest notice before visiting.",
     "imageAlt": "The ruins of Gutenstein Castle on a rocky ridge above the Piesting Valley.",
     "story": "Gutenstein lies in the upper Piesting Valley, among the wooded slopes of the Gutenstein Alps. A castle crowns the ridge above the village. Duke Leopold VI of the Babenberg dynasty had it built between 1195 and 1220; it is first recorded in 1220. In the fourteenth century, Frederick the Fair stayed here and died at the castle in 1330. The settlement below received market rights in 1321. Later, playwright Ferdinand Raimund chose Gutenstein as his home. A museum and the summer Raimund Festival keep his legacy alive. The Baroque pilgrimage complex on Mariahilfberg, founded by the Hoyos family, is another defining place. The railway reached Gutenstein in the nineteenth century, bringing visitors for summer retreats. The town unites medieval history, literary memory and mountain scenery."
   },
@@ -81,8 +81,8 @@ const LANGS = {
     "support": "Explora en el mapa de Europe Explorer el centro de Gutenstein, sus lugares históricos y el paisaje alpino cercano.",
     "cta": "Explorar en el mapa",
     "storyTitle": "Entre una fortaleza medieval y la tradición escénica",
-    "factLabel": "¿Sabías que…?",
-    "fact": "Los bosques cubren el 91,97 % del término municipal de Gutenstein.",
+    "factLabel": "Aviso para visitantes",
+    "fact": "El municipio indicó el 23 de junio de 2026 que las ruinas estaban cerradas por restauración. Consulta el aviso más reciente antes de ir.",
     "imageAlt": "Ruinas del castillo de Gutenstein sobre un espolón rocoso del valle del Piesting.",
     "story": "Gutenstein se encuentra en el alto valle del Piesting, entre las laderas boscosas de los Alpes de Gutenstein. Sobre un espolón rocoso domina el pueblo un castillo que el duque Leopoldo VI de la casa de Babenberg mandó construir entre 1195 y 1220; aparece en documentos desde 1220. En el siglo XIV vivió aquí Federico el Hermoso, que murió en la fortaleza en 1330. El núcleo obtuvo derechos de mercado en 1321. Siglos después, el dramaturgo Ferdinand Raimund eligió Gutenstein como residencia. Un museo y los Raimundspiele estivales mantienen vivo su legado. También destaca el conjunto barroco de peregrinación del Mariahilfberg, impulsado por la familia Hoyos. El tren llegó en el siglo XIX. Gutenstein reúne historia medieval, memoria literaria, tradición religiosa y paisaje alpino."
   },
@@ -97,8 +97,8 @@ const LANGS = {
     "support": "Explorez sur la carte Europe Explorer le centre de Gutenstein, ses lieux historiques et les paysages alpins voisins.",
     "cta": "Explorer sur la carte",
     "storyTitle": "Entre forteresse médiévale et tradition théâtrale",
-    "factLabel": "Le saviez-vous ?",
-    "fact": "Les forêts couvrent 91,97 % du territoire communal de Gutenstein.",
+    "factLabel": "Information aux visiteurs",
+    "fact": "La commune indiquait le 23 juin 2026 que les ruines étaient fermées pour restauration. Vérifiez l’avis le plus récent avant votre visite.",
     "imageAlt": "Les ruines du château de Gutenstein sur un éperon rocheux au-dessus de la vallée de la Piesting.",
     "story": "Gutenstein se trouve dans la haute vallée de la Piesting, au milieu des versants boisés des Alpes de Gutenstein. Un château domine le village depuis un éperon rocheux. Le duc Léopold VI des Babenberg le fit construire entre 1195 et 1220 ; il est mentionné dès 1220. Au XIVe siècle, Frédéric le Bel y séjourna et y mourut en 1330. Le bourg obtint ses droits de marché en 1321. Plus tard, le dramaturge Ferdinand Raimund choisit Gutenstein comme résidence. Un musée et les Raimundspiele estivaux perpétuent sa mémoire. Le sanctuaire baroque du Mariahilfberg fut fondé avec le soutien de la famille Hoyos. Le chemin de fer arriva au XIXe siècle et attira des visiteurs dans la vallée. Gutenstein associe histoire médiévale, mémoire littéraire, tradition religieuse et paysage alpin."
   },
@@ -113,8 +113,8 @@ const LANGS = {
     "support": "Esplora sulla mappa Europe Explorer il centro di Gutenstein, i luoghi storici e il paesaggio alpino circostante.",
     "cta": "Esplora sulla mappa",
     "storyTitle": "Tra fortezza medievale e tradizione teatrale",
-    "factLabel": "Lo sapevi?",
-    "fact": "I boschi coprono il 91,97% del territorio comunale di Gutenstein.",
+    "factLabel": "Avviso ai visitatori",
+    "fact": "Il comune segnalava il 23 giugno 2026 che le rovine erano chiuse per restauri. Controlla l’avviso più recente prima della visita.",
     "imageAlt": "Le rovine del castello di Gutenstein su uno sperone roccioso sopra la valle del Piesting.",
     "story": "Gutenstein sorge nell’alta valle del Piesting, tra i pendii boscosi delle Alpi di Gutenstein. Sopra il paese, un castello domina uno sperone roccioso: il duca Leopoldo VI di Babenberg lo fece costruire tra il 1195 e il 1220; la prima attestazione risale al 1220. Nel XIV secolo vi soggiornò Federico il Bello, morto nella fortezza nel 1330. L’abitato ottenne i diritti di mercato nel 1321. Secoli dopo, il drammaturgo Ferdinand Raimund scelse Gutenstein come dimora. Un museo e i Raimundspiele estivi ne mantengono viva la memoria. Sul Mariahilfberg sorge un complesso barocco di pellegrinaggio fondato dalla famiglia Hoyos. La ferrovia raggiunse la valle nel XIX secolo, portando visitatori. Gutenstein unisce storia medievale, memoria letteraria, tradizione religiosa e paesaggi alpini."
   },
@@ -129,8 +129,8 @@ const LANGS = {
     "support": "Ontdek op de kaart van Europe Explorer het centrum van Gutenstein, historische plekken en het omliggende berglandschap.",
     "cta": "Ontdek op de kaart",
     "storyTitle": "Tussen middeleeuwse burcht en theatertraditie",
-    "factLabel": "Wist je dat?",
-    "fact": "Bossen bedekken 91,97% van het grondgebied van de gemeente Gutenstein.",
+    "factLabel": "Bezoekersinformatie",
+    "fact": "De gemeente meldde op 23 juni 2026 dat de kasteelruïne wegens restauratie gesloten was. Controleer de meest recente melding voor je bezoek.",
     "imageAlt": "De kasteelruïne van Gutenstein op een rotsrichel boven het Piestingdal.",
     "story": "Gutenstein ligt in het bovenste Piestingdal, tussen de beboste hellingen van de Gutensteiner Alpen. Boven het dorp staat op een rotsrichel een burcht die hertog Leopold VI van Babenberg tussen 1195 en 1220 liet bouwen; de eerste vermelding dateert uit 1220. In de veertiende eeuw verbleef Frederik de Schone hier; hij stierf in 1330 in de burcht. De nederzetting kreeg in 1321 marktrechten. Later koos toneelschrijver Ferdinand Raimund Gutenstein als woonplaats. Een museum en de zomerse Raimundspiele houden zijn nalatenschap levend. Ook het barokke bedevaartsoord op de Mariahilfberg, gesticht door de familie Hoyos, bepaalt het karakter van de omgeving. De spoorlijn kwam in de negentiende eeuw en bracht zomergasten. Hier komen geschiedenis, literair erfgoed en berglandschap samen."
   }

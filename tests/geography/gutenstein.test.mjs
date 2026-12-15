@@ -31,6 +31,7 @@ test('Gutenstein is registered as a global Lower Austrian city', () => {
  assert.equal(destination.route, page.slug); assert.equal(destination.source_file, 'functions/[lang]/places/austria/gutenstein.js')
  assert.deepEqual(destination.coordinates, { lat: 47.87628, lon: 15.89073 }); assert.equal(destination.parent_id, null)
  assert.deepEqual(destination.supported_languages, languages)
+ assert.ok(destination.editorial_notes.includes('23. Juni 2026'), 'dated municipal castle access notice is documented')
  const region = regions.regions.find(item => item.id === 'at-lower-austria')
  assert.ok(region && region.destination_ids.includes(destination.id))
  for (const lang of languages) {
@@ -43,6 +44,8 @@ test('Gutenstein renders seven localized SSR pages that satisfy the shared page 
  for (const lang of languages) {
   const response = await onRequestGet({ params: { lang } }); assert.equal(response.status, 200, lang)
   const html = await response.text()
+  const closureMarkers = { cs: 'uzavřena', de: 'gesperrt', en: 'closed for restoration', es: 'cerradas por restauración', fr: 'fermées pour restauration', it: 'chiuse per restauri', nl: 'gesloten wegens restauratie' }
+  assert.ok(html.includes(closureMarkers[lang]), lang + ': dated castle closure notice')
   assert.deepEqual(inspectDestinationHtml(html, { ...page, locale: lang }), [], lang + ': shared destination contract')
   assert.ok(html.includes('<link rel="canonical" href="https://europe-explorer.org/' + lang + page.slug + '">'), lang + ': canonical')
   assert.ok(html.includes('hreflang="x-default"'), lang + ': x-default')
