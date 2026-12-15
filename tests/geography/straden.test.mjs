@@ -45,7 +45,7 @@ test("Straden renders seven-language SSR pages with map, metadata, photo and nea
  }
 });
 test("Straden hero photo metadata is complete and licensed",()=>{
- assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Abtei_Straden_NW-Ansicht_01.jpg'"));
+ assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Straden_-_Himmelsberg_%28b%29.JPG'"));
  assert.ok(source.includes("author: 'C.Stadler/Bwag'"));
  assert.ok(source.includes("license: 'CC BY-SA 4.0'"));
  assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'"));
