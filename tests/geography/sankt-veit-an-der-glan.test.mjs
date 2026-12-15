@@ -55,7 +55,8 @@ test('Sankt Veit an der Glan renders all seven localized pages to the shared con
     })
     assert.deepEqual(failures, [], locale + ': ' + failures.join(', '))
     assert.ok(html.includes('href="/' + locale + '/places/austria/kaernten"'), locale + ' Carinthia breadcrumb')
-    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Lindwurmbrunnen,_Neuer_Platz,_Sankt Veit,_K%C3%A4rnten.jpg'), locale + ' image metadata')
+    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Sankt_Veit_an_der_Glan_Hauptplatz_1_Rathaus_SO-Ansicht_20092022_3002.jpg'), locale + ' image metadata')
+    assert.ok(html.includes('https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sankt_Veit_an_der_Glan_Hauptplatz_1_Rathaus_SO-Ansicht_20092022_3002.jpg/960px-Sankt_Veit_an_der_Glan_Hauptplatz_1_Rathaus_SO-Ansicht_20092022_3002.jpg'), locale + ' hero image URL')
     assert.ok(html.includes('Photo: Johann Jaritz ·'), locale + ' image credit')
   }
 })
