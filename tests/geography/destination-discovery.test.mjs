@@ -1,3 +1,5 @@
+import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
+installRelationAssetFetch()
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };

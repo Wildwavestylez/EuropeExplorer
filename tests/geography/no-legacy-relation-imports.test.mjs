@@ -1,3 +1,5 @@
+import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
+installRelationAssetFetch()
 import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
@@ -33,7 +35,10 @@ test("runtime, geography scripts and geography tests do not import legacy relati
 });
 
 
-test("generated relation loader resolves representative destination shards", async () => {
+test("generated relation loader fetches representative static relation assets without bundling shard imports", async () => {
+  const loaderSource = fs.readFileSync(path.join(ROOT, "functions/_lib/relations-loader.js"), "utf8")
+  assert.match(loaderSource, /europe-explorer\\.pages\\.dev\\/data\\/geography\\/relations\\//)
+  assert.doesNotMatch(loaderSource, /import\\([^)]*data\\/geography\\/relations/)
   for (const id of ["cz-dvur-kralove-nad-labem", "cz-jaromer", "cz-vrchlabi"]) {
     const locales = await getDestinationRelations(id);
     assert.ok(locales, id + " must resolve a relation shard");
