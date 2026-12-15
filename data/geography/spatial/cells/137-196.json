@@ -287,6 +287,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-frauenkirchen",
+      "name": "Frauenkirchen",
+      "route": "/places/austria/frauenkirchen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.83605,
+        "lon": 16.92881
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frauenkirchen",
+        "de": "Frauenkirchen",
+        "en": "Frauenkirchen",
+        "es": "Frauenkirchen",
+        "fr": "Frauenkirchen",
+        "it": "Frauenkirchen",
+        "nl": "Frauenkirchen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-guessing",
       "name": "Güssing",
       "route": "/places/austria/guessing",
