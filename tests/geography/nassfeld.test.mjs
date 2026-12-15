@@ -27,7 +27,7 @@ test('Nassfeld is a standalone global natural destination across seven locales',
     assert.ok(html.includes('country=AT'), 'map deep link targets Austria for ' + lang)
     assert.ok(html.includes('lat=46.5844') && html.includes('lon=13.2708') && html.includes('zoom=13'), 'map deep link uses the Nassfeld overview for ' + lang)
     assert.ok(html.toLowerCase().includes('wulfen'), 'the distinctive botanical fact is localized for ' + lang)
-    const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
+    const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p[^>]*>([\s\S]*?)<\/p>/)
     assert.ok(storyMatch, 'editorial story is rendered for ' + lang)
     const story = storyMatch[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     assert.ok(story.length >= 700 && story.length <= 800, lang + ' story length is ' + story.length)
