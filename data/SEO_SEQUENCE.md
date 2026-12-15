@@ -451,7 +451,7 @@ První společně potvrzené destinace v pořadí výroby:
 434. Völkermarkt — HOTOVO
 435. Wolfsberg — HOTOVO
 436. Ossiacher See a Stift Ossiach – společná destinace — HOTOVO
-437. Turracher Höhe
+437. Turracher Höhe — HOTOVO
 438. Hochrindl
 439. Nassfeld
 440. Lesachtal
