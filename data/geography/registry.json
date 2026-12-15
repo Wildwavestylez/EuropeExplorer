@@ -1,5 +1,5 @@
 {
-  "registry_version": 916,
+  "registry_version": 917,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -31316,6 +31316,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Korutanech, nikoli mateřská stránka okolních sídel. Mapový střed: Oberer Platz / Rathaus, 46.766886, 14.356892, zoom 17. Městská listina z roku 1224 označuje Sankt Veit poprvé jako město; nejstarší městská pečeť je z roku 1281 a městské právo z roku 1308. Ve středověku zde sídlili vévodové ze Spanheimu; město bylo hlavním městem Korutan do roku 1518. Historické centrum si zachovalo části opevnění a Hauptplatz s barokní radnicí a arkádovým nádvořím. Městské muzeum představuje také železniční a motoristickou historii města. Tradiční Wiesenmarkt má více než šestisetletou historii. Hero fotografie: Oberer Platz s radnicí, Johann Jaritz, Wikimedia Commons, CC BY-SA 4.0, 960×672. Zdroje: https://stveit.com/freizeit/museum-st-veit/stadtgeschichte ; https://stveit.com/unser-st-veit/ueber-uns ; https://www.kaernten.at/reiseziele/orte/st-veit/ ; https://www.visitcarinthia.at/destinations/places/st-veit/ ; https://commons.wikimedia.org/wiki/File:Sankt_Veit_an_der_Glan_Hauptplatz_1_Rathaus_SO-Ansicht_20092022_3002.jpg",
       "created_from": "SEO_SEQUENCE.md item 431; seven-language city landing page"
+    },
+    {
+      "id": "at-spittal-an-der-drau",
+      "name": "Spittal an der Drau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/spittal-an-der-drau",
+      "source_file": "functions/[lang]/places/austria/spittal-an-der-drau.js",
+      "coordinates": {
+        "lat": 46.797775,
+        "lon": 13.495842
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spittal an der Drau",
+        "de": "Spittal an der Drau",
+        "en": "Spittal an der Drau",
+        "es": "Spittal an der Drau",
+        "fr": "Spittal an der Drau",
+        "it": "Spittal an der Drau",
+        "nl": "Spittal an der Drau"
+      },
+      "aliases": [
+        "Spittal",
+        "Spittal/Drau",
+        "Spittal an der Drau, Kärnten",
+        "Spittal an der Drau, Carinthia",
+        "Spittal an der Drau, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Horních Korutanech. Reprezentativní bod i mapový střed: zámek Porcia, 46.797775, 13.495842, zoom 17. Počátky města souvisejí se špitálem s kostelem, který hrabata z Ortenburgu založila roku 1191 u řeky Lieser na obchodní cestě mezi Benátkami a Augsburgem; trh je doložen roku 1242. Gabriel ze Salamanky zahájil roku 1533 stavbu renesančního zámku Porcia s arkádovým nádvořím, dnes kulturním centrem města a sídlem Muzea lidové kultury. Dalšími významnými stavbami jsou městský zámek Khevenhüllerů, farní kostel a bývalý špitál Spittl. Tauernská železnice byla otevřena roku 1909; Spittal získal městská práva roku 1930 a rozvinul se v kulturní a správní centrum Horních Korutan. Hero fotografie: Schloss Porcia Spittal 01.jpg, Helmlechner, Wikimedia Commons, CC0 1.0, 960×640. Zdroje: https://www.spittal-drau.at/buergerservice/geschichte-und-chronik ; https://www.spittal-drau.at/kultur/sehenswuerdigkeiten ; https://www.kaernten.at/reiseziele/orte/spittal-an-der-drau/ ; https://commons.wikimedia.org/wiki/File:Schloss_Porcia_Spittal_01.jpg",
+      "created_from": "SEO_SEQUENCE.md item 432; seven-language city landing page"
     }
   ],
   "version": 852
