@@ -1,5 +1,5 @@
 {
-  "registry_version": 807,
+  "registry_version": 808,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27006,7 +27006,55 @@
       "discovery_scope": "global",
       "created_from": "SEO_SEQUENCE.md item 336",
       "editorial_notes": "Samostatná přírodní horská destinace na pomezí Dolního Rakouska a Štýrska, součást Severních vápencových Alp. Hlavní návštěvnický vstup je horní stanice Rax-Seilbahn v nadmořské výšce 1 547 m, souřadnice 47.717083, 15.778416. Lanovka z Hirschwangu byla 9. června 1926 otevřena jako první osobní visutá lanová dráha v Rakousku. Nejvyšším bodem masivu je Heukuppe (2 007 m; 47.689119, 15.689238). Vysokohorská plošina nabízí trasy k chatě Ottohaus (1 644 m), vyhlídce Höllentalaussicht a dalším chatám. Mapový deep link se zaměřuje na horní stanici a hlavní přístupovou část plošiny (zoom 12), nikoli na vzdálený vrchol Heukuppe. Hero foto: Iswoar, Raxalpe 01.JPG, Wikimedia Commons, CC BY-SA 3.0, 6000×4000. Zdroje: https://www.raxalpe.com/rax-seilbahn/historisches/wie-es-zum-bau-der-rax-seilbahn-gekommen-ist ; https://www.raxalpe.com/100jahre-raxseilbahn ; https://www.oebb.at/de/tickets-kundenkarten/freizeit-urlaub/oebb-plus/niederoesterreich/raxalpe ; https://www.outdooractive.com/en/poi/rax-schneeberg-gruppe/heukuppe-gipfel-der-rax-2007m/5680082/ ; https://commons.wikimedia.org/wiki/File:Raxalpe_01.JPG"
+    },
+    {
+      "id": "at-semmeringbahn-unesco",
+      "name": "Semmeringbahn – UNESCO",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/semmeringbahn-unesco",
+      "source_file": "functions/[lang]/places/austria/semmeringbahn-unesco.js",
+      "coordinates": {
+        "lat": 47.648778,
+        "lon": 15.827972
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semmeringská železnice – UNESCO",
+        "de": "Semmeringbahn – UNESCO-Welterbe",
+        "en": "Semmering Railway – UNESCO",
+        "es": "Ferrocarril de Semmering – UNESCO",
+        "fr": "Chemin de fer de Semmering – UNESCO",
+        "it": "Ferrovia del Semmering – UNESCO",
+        "nl": "Semmeringspoorweg – UNESCO"
+      },
+      "aliases": [
+        "Semmeringbahn",
+        "Semmering Railway",
+        "Semmeringeisenbahn",
+        "Semmering Railway UNESCO World Heritage",
+        "UNESCO-Welterbe Semmeringbahn",
+        "Ligne de chemin de fer de Semmering",
+        "Ferrovia del Semmering"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 337",
+      "editorial_notes": "Samostatná meziregionální železniční památka UNESCO, nikoli obec Semmering. Horská trať dlouhá 41 km mezi Gloggnitz (Dolní Rakousko) a Mürzzuschlag (Štýrsko), postavená 1848–1854 podle projektu Carla Rittera von Ghega. UNESCO zápis 1998, kritéria (ii) a (iv); 14 tunelů, 16 viaduktů a více než 100 klenutých průchodů podle UNESCO/Österreichische UNESCO-Kommission. Reprezentativní bod vlastnosti: UNESCO souřadnice 47.648778,15.827972; mapový výřez zaměřen na viadukt Kalte Rinne, 47.657130,15.805550, zoom 14. Hero fotografie: C.Stadler/Bwag, Breitenstein - Semmeringbahn, Viadukt Kalte Rinne.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://whc.unesco.org/en/list/785 ; https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/semmeringeisenbahn/ ; https://www.bda.gv.at/themen/unesco-welterbe/semmering.html ; https://commons.wikimedia.org/wiki/File:Breitenstein_-_Semmeringbahn,_Viadukt_Kalte_Rinne.JPG"
     }
   ],
-  "version": 805
+  "version": 808
 }
