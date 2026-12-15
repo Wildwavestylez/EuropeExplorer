@@ -1,5 +1,5 @@
 {
-  "registry_version": 813,
+  "registry_version": 814,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27294,6 +27294,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku severozápadně od Vídně. Nejstarší dochovaná písemná zmínka o městě jako Nivvenburc pochází z roku 1108; městský historický přehled uvádí římské pomocné kastelum od poloviny 1. století n. l. Markrabě Leopold III. zde kolem roku 1113 založil rezidenci; základní kámen klášterního kostela položil 12. 6. 1114, roku 1133 povolal augustiniánské kanovníky. Verdunský oltář byl dokončen roku 1181, jeho 51 emailových desek bylo po požáru 1330 sestaveno do křídlového oltáře. Opatství uchovává rakouskou arcivévodskou korunu z roku 1616 a provozuje vinařství se středověkou tradicí. Reprezentativní bod Stift Klosterneuburg GPS 48.307735,16.326379 (Council of Europe Cultural Routes). Mapový výřez střed opatství, zoom 16. Hero fotografie: C.Stadler/Bwag, Klosterneuburg - Stift (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.klosterneuburg.at/Geschichte_der_Stadt_7 ; https://www.stift-klosterneuburg.at/konvent/geschichte/zeittafel/ ; https://www.stift-klosterneuburg.at/kultur/highlights/verduner-altar/ ; https://www.stift-klosterneuburg.at/kultur/highlights/ ; https://www.coe.int/en/web/cultural-routes/-/klosterneuburg-abbey ; https://commons.wikimedia.org/wiki/File:Klosterneuburg_-_Stift_%281%29.JPG",
       "created_from": "SEO_SEQUENCE.md item 342"
+    },
+    {
+      "id": "at-raabs-an-der-thaya",
+      "name": "Raabs an der Thaya",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/raabs-an-der-thaya",
+      "source_file": "functions/[lang]/places/austria/raabs-an-der-thaya.js",
+      "coordinates": {
+        "lat": 48.8474,
+        "lon": 15.4934
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Raabs an der Thaya",
+        "de": "Raabs an der Thaya",
+        "en": "Raabs an der Thaya",
+        "es": "Raabs an der Thaya",
+        "fr": "Raabs an der Thaya",
+        "it": "Raabs an der Thaya",
+        "nl": "Raabs an der Thaya"
+      },
+      "aliases": [
+        "Raabs an der Thaya",
+        "Raabs",
+        "Raabs/Thaya",
+        "Raabs an der Thaya, Lower Austria",
+        "Raabs an der Thaya, Niederösterreich",
+        "Burg Raabs",
+        "Burg Raabs an der Thaya"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Waldviertelu na severu Dolního Rakouska, u české hranice, v okrese Waidhofen an der Thaya. Hrad Raabs byl založen v poslední čtvrtině 11. století a hrad i tržní osada jsou písemně doloženy kolem roku 1100; pevnost na skalním ostrohu stojí nad soutokem Německé a Moravské Dyje. Tržní osada má trojúhelníkový půdorys a zachované části městského opevnění, jehož stavba se podle kulturní stezky datuje do konce 15. století. Puchheimové získali hrad a trh roku 1358; po zrušení vrchnostenské správy se Raabs roku 1848 stalo svobodnou obcí a roku 1926 městem. Reprezentativní bod historického centra: 48.8474,15.4934; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Raabs an der Thaya - Burg.JPG, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.raabs-thaya.gv.at/Leben_in_Raabs/Geschichte ; https://www.raabs-thaya.gv.at/Burg_Raabs_5 ; https://www.raabs-thaya.gv.at/Kulturpfad ; https://www.niederoesterreich.at/orte-und-gemeinden/a-raabs-an-der-thaya ; https://commons.wikimedia.org/wiki/File:Raabs_an_der_Thaya_-_Burg.JPG",
+      "created_from": "SEO_SEQUENCE.md item 343"
     }
   ],
   "version": 810
