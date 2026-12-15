@@ -83,7 +83,7 @@ const LANGS = {
     "distance": "approx.",
     "back": "Back to Styria",
     "tag": "DISCOVERY MAP",
-    "story": "Frohnleiten grew beside the Mur, a major route for people and goods in the Middle Ages. Towards the end of the thirteenth century, the Counts of Pfannberg built a bridge where an important road towards Graz crossed the river. Such structures were rare and costly, yet they attracted travellers and merchants and generated toll revenue. A market settlement soon developed on the slope above the water. In the fifteenth and sixteenth centuries, boats and rafts carried timber, iron and salt downstream, while wine and honey travelled upstream. The railway, opened along the Mürzzuschlag–Graz line in 1844, redirected much of the traffic and forced the market to find a new economic role."
+    "story": "Frohnleiten grew beside the Mur, a major route for people and goods in the Middle Ages. Towards the end of the thirteenth century, the Counts of Pfannberg built a bridge where an important road towards Graz crossed the river. Such structures were rare and costly, yet they attracted travellers and merchants and generated toll revenue. A market settlement soon developed on the slope above the water. In the fifteenth and sixteenth centuries, boats and rafts carried timber, iron and salt downstream, while wine and honey travelled upstream. The railway, opened along the Mürzzuschlag–Graz line in 1844, redirected much of the traffic and forced the market to find a new economic role. The river still defines the town’s setting."
   },
   "es": {
     "locale": "es_AT",
@@ -146,7 +146,7 @@ const LANGS = {
     "distance": "circa",
     "back": "Torna in Stiria",
     "tag": "MAPPA DI SCOPERTA",
-    "story": "Frohnleiten nacque lungo la Mur, che nel Medioevo era una via importante per il trasporto di persone e merci. Verso la fine del XIII secolo i conti di Pfannberg fecero costruire un ponte nel punto in cui una strada commerciale diretta a Graz attraversava il fiume. Era un’opera rara e costosa, ma attirava viaggiatori e mercanti e garantiva entrate dai pedaggi. Sul pendio sopra la riva si sviluppò così un mercato prospero. Nei secoli XV e XVI barche e zattere trasportavano legname, ferro e sale verso valle, mentre vino e miele risalivano la corrente. L’apertura della ferrovia nel 1844 spostò gran parte del traffico e costrinse il mercato a cercare nuove attività economiche."
+    "story": "Frohnleiten nacque lungo la Mur, che nel Medioevo era una via importante per il trasporto di persone e merci. Verso la fine del XIII secolo i conti di Pfannberg fecero costruire un ponte nel punto in cui una strada commerciale diretta a Graz attraversava il fiume. Era un’opera rara e costosa, ma attirava viaggiatori e mercanti e garantiva entrate dai pedaggi. Sul pendio sopra la riva si sviluppò così un mercato prospero. Nei secoli XV e XVI barche e zattere trasportavano legname, ferro e sale verso valle, mentre vino e miele risalivano la corrente. L’apertura della ferrovia nel 1844 spostò gran parte del traffico e costrinse il mercato a cercare nuove attività economiche. Il fiume resta il cuore del paesaggio urbano."
   },
   "nl": {
     "locale": "nl_AT",
