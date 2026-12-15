@@ -36,6 +36,8 @@ test('Neufeld an der Leitha renders the seven-language destination contract, clo
   assert.deepEqual(photoIndex.photos['at-neufeld-an-der-leitha'], { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20160807_Neufeld_Leitha_Uhrturm.jpg/1280px-20160807_Neufeld_Leitha_Uhrturm.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:20160807_Neufeld_Leitha_Uhrturm.jpg', author: 'Giacomo1970', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' }, 'verified hero photo metadata is in the generated image index')
   assert.deepEqual(Object.keys(relations.locales), SUPPORTED_DESTINATION_LOCALES, 'global relation shard covers all seven locales')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
+  assert.equal(relations.locales.cs[0].name, 'Ebenfurth', 'the nearest eligible destination is ordered first')
+  assert.equal(relations.locales.cs[0].distance_km, 1, 'nearest destination distance is rounded correctly')
 
   const route = await import(new URL('../../functions/[lang]/places/austria/neufeld-an-der-leitha.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
