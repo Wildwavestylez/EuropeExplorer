@@ -1,7 +1,7 @@
 {
-  "registry_version": 910,
+  "registry_version": 911,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T18:48:23.253Z",
+  "updated_at": "2026-12-15T19:10:06.718Z",
   "supported_languages": [
     "cs",
     "de",
@@ -1565,6 +1565,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, ve Vídeňské pánvi; reprezentativní bod Rathausplatz 47.962430,16.399633, mapový zoom 16. Osídlení je doloženo roku 1120 jako Iberrichesdorf (Gedächtnis des Landes). Vodní zámek má doložené počátky v polovině 13. století; po středověkých konfliktech byl obnoven jako renesanční zámecký areál (oficiální historie Schloss Ebreichsdorf). Textilní manufaktury vznikaly v 18. století, roku 1837 zde byla zřízena bavlnářská přádelna. Radnice je adaptovanou tovární budovou z roku 1902, původně továrnou na prýmky a stuhy; zachovala si turbínovou technologii. Ebreichsdorf byl tržní obcí od roku 1912 a městem od roku 2001. Weigelsdorf je známý sklářským uměním a muzeem Gläserne Burg; Heimatmuseum v Unterwaltersdorfu připomíná textilní minulost. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/ebreichsdorf/ ; https://www.schloss-ebreichsdorf.at/geschichte/ ; https://www.ebreichsdorf.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://4ebreichsdorf.at/rathaus/ ; fotografie Herzi Pinki, Wikimedia Commons, Ebreichsdorf Castle 01.jpg, CC BY-SA 3.0 AT: https://commons.wikimedia.org/wiki/File:Ebreichsdorf_Castle_01.jpg. SEO route is a standalone city landing page; no parent hub is assigned.",
       "created_from": "SEO_SEQUENCE.md item 279"
+    },
+    {
+      "id": "at-sankt-ruprecht-an-der-raab",
+      "name": "Sankt Ruprecht an der Raab",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/sankt-ruprecht-an-der-raab",
+      "source_file": "functions/[lang]/places/austria/sankt-ruprecht-an-der-raab.js",
+      "coordinates": {
+        "lat": 47.154004,
+        "lon": 15.66219
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sankt Ruprecht an der Raab",
+        "de": "Sankt Ruprecht an der Raab",
+        "en": "Sankt Ruprecht an der Raab",
+        "es": "Sankt Ruprecht an der Raab",
+        "fr": "Sankt Ruprecht an der Raab",
+        "it": "Sankt Ruprecht an der Raab",
+        "nl": "Sankt Ruprecht an der Raab"
+      },
+      "aliases": [
+        "St. Ruprecht an der Raab",
+        "Sankt Ruprecht/Raab",
+        "Marktgemeinde St. Ruprecht an der Raab",
+        "Sankt Ruprecht an der Raab, Steiermark",
+        "Sankt Ruprecht an der Raab, Styria",
+        "Sankt Ruprecht an der Raab, Austria",
+        "Pfarrkirche Sankt Ruprecht an der Raab",
+        "Foucault pendulum Sankt Ruprecht an der Raab"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Weiz ve východním Štýrsku; nejde o mateřskou stránku pro okolní obce ani podstránku jiné destinace. Počátky sídla se spojují s dvorem ad Rapam, písemně doloženým roku 860, kdy jej Ludvík Němec daroval salcburskému arcibiskupovi. Tržní privilegium udělil císař Fridrich III. roku 1462 na žádost seckauského biskupa. Barokní farní kostel sv. Ruperta na návrší nad náměstím vznikl v letech 1728–1737 podle návrhu místního stavitele Lorenze Statthalera; předcházely mu románský kostel kolem roku 1050 a gotická stavba z roku 1505. Před kostelem stojí venkovní Foucaultovo kyvadlo, které obec označuje za první svého druhu instalované pod širým nebem. Dnešní obec vznikla 1. 1. 2015 sloučením obcí Etzersdorf-Rollsdorf, St. Ruprecht an der Raab a Unterfladnitz. Reprezentativní bod i mapový výřez: farní kostel a Foucaultovo kyvadlo, 47.154004,15.662190, zoom 16. Hero fotografie: Pfarrkirche Sankt Ruprecht an der Raab.JPG, Ueb-at, Wikimedia Commons, CC BY-SA 3.0, 2736×3648. Zdroje: https://www.tourismus-weiz.at/geschichte-st-ruprecht/ ; https://st.ruprecht.at/gemeinde/ueberblick ; https://st.ruprecht.at/gemeinde/chronik-und-wappen ; https://st.ruprecht.at/gemeinde/zahlen-daten-fakten ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_Sankt_Ruprecht_an_der_Raab.JPG",
+      "created_from": "SEO_SEQUENCE.md item 425; seven-language city landing page",
+      "discovery_scope": "global"
     },
     {
       "id": "at-eckartsau",
