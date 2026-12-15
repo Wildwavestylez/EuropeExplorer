@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-schwanberg",
+      "name": "Bad Schwanberg",
+      "route": "/places/austria/bad-schwanberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.756483,
+        "lon": 15.199771
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Schwanberg",
+        "de": "Bad Schwanberg",
+        "en": "Bad Schwanberg",
+        "es": "Bad Schwanberg",
+        "fr": "Bad Schwanberg",
+        "it": "Bad Schwanberg",
+        "nl": "Bad Schwanberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-deutschlandsberg",
       "name": "Deutschlandsberg",
       "route": "/places/austria/deutschlandsberg",
