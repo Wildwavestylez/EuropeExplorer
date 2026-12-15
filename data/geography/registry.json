@@ -1,5 +1,5 @@
 {
-  "registry_version": 810,
+  "registry_version": 811,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -1624,6 +1624,53 @@
       "editorial_notes": "Samostatná městská destinace v severním Waldviertelu, nikoli podstránka hradu ani přírodního parku. Sídlo se pravděpodobně rozvíjelo kolem vodního hradu založeného kolem roku 1160; první písemná zmínka o Heidenreichsteinu pochází z roku 1205. Roku 1369 je doloženo jako trh s erbem a městskou pečetí. Historický Stadtplatz byl založen koncem 13. století v ose Burg–Kirche a zachoval si původní půdorys. Farní kostel navazuje na románskou baziliku z konce 12. či počátku 13. století; loď byla po požáru znovu postavena roku 1628, věž pochází z let 1753–1755. Přírodní park Heidenreichsteiner Moor má přibližně 30 ha; vegetační historie rašeliniště přesahuje 10 000 let. Naturpark vznikl roku 1989, naučná stezka byla otevřena roku 1979. Další místní motivy: historické rybníkářství a Waldviertler Karpfen, Käsemacherwelt otevřená roku 2012, žulové skalní útvary včetně Hängender Stein. Reprezentativní bod historického centra 48.865800,15.122400; mapový výřez zoom 16. Hero fotografie jižní pohled na vodní hrad, autor C.Stadler/Bwag, Wikimedia Commons, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Heidenreichstein_-_Burg_(b).JPG. Zdroje: https://www.heidenreichstein.gv.at/Tourismus_Freizeit/Start/Allgemeine_Information ; https://www.heidenreichstein.gv.at/Historischer_Stadtplatz_Heidenreichstein ; https://www.heidenreichstein.gv.at/system/web/sonderseite.aspx?detailonr=222351111&menuonr=222351111 ; https://www.naturpark-heidenreichsteiner-moor.at/geschichte-nphm ; https://www.heidenreichstein.gv.at/Naturpark_Heidenreichsteiner_Moor_5 ; https://www.kaesemacher.at/en/kaesemacherwelt ; https://commons.wikimedia.org/wiki/File:Heidenreichstein_-_Burg_(b).JPG.",
       "created_from": "SEO_SEQUENCE.md item 294",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-herzogenburg",
+      "name": "Herzogenburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/herzogenburg",
+      "source_file": "functions/[lang]/places/austria/herzogenburg.js",
+      "coordinates": {
+        "lat": 48.28521,
+        "lon": 15.69537
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herzogenburg",
+        "de": "Herzogenburg",
+        "en": "Herzogenburg",
+        "es": "Herzogenburg",
+        "fr": "Herzogenburg",
+        "it": "Herzogenburg",
+        "nl": "Herzogenburg"
+      },
+      "aliases": [
+        "Herzogenburg",
+        "Herzogenburg, Austria",
+        "Herzogenburg, Lower Austria",
+        "Herzogenburg, Niederösterreich",
+        "Stift Herzogenburg",
+        "Augustiner-Chorherrenstift Herzogenburg"
+      ],
+      "editorial_notes": "Samostatné město v Dolním Traisentalu v okrese St. Pölten-Land. Historii místa výrazně utváří augustiniánské proboštství založené pasovským biskupem Ulrichem 18. srpna 1112 při soutoku Traiseny s Dunajem; kvůli povodním bylo roku 1244 přeneseno do Herzogenburgu. Barokní přestavba začala roku 1714 podle plánů Jakoba Prandtauera; na projektu se podíleli Johann Bernhard Fischer von Erlach a Joseph Munggenast. Klášterní kostel byl vysvěcen roku 1785. Areál uchovává starší gotické části, umělecké sbírky a knihovnu. Další místa v okolí zahrnují farní kostel St. Andrä an der Traisen, Schloss Heiligenkreuz a Hametner Bauernmuseum. Reprezentativní bod: areál Stift Herzogenburg 48.285210,15.695370, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Herzogenburg (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-herzogenburg.at/besuchen-und-entdecken/ein-blick-in-die-geschichte/ ; https://herzogenburg.gv.at/?dok_id=46098&kat=4320 ; https://herzogenburg.gv.at/?kat=4380 ; https://commons.wikimedia.org/wiki/File:Herzogenburg_(1).JPG",
+      "created_from": "SEO_SEQUENCE.md item 340"
     },
     {
       "id": "at-hofburg",
