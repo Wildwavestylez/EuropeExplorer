@@ -27,7 +27,8 @@ const LANGS = {
     "fact": "Geokulturní procházka od Gailtaler Dom do Mauthenu trvá přibližně 2,5 až 3,5 hodiny.",
     "imageAlt": "Letecký pohled na Kötschach-Mauthen s domy v údolí a horským masivem v pozadí",
     "photoLabel": "Fotografie",
-    "back": "Zpět na průvodce Korutany"
+    "back": "Zpět na průvodce Korutany",
+    "story": "Kötschach-Mauthen leží v horním Gailtalu na cestě k Plöckenpassu a italskému Furlansku. Má dvě historická jádra: Kötschach býval tržním a řemeslným střediskem, Mauthen celní stanicí na obchodní cestě. Mauthen je doložen roku 1276, Kötschach roku 1299. Spojení obou obcí vstoupilo v platnost 1. ledna 1958 a dodnes vysvětluje dvojí charakter místa. Nad Kötschachem stojí pozdně gotický kostel Nanebevzetí Panny Marie, známý jako Gailtaler Dom; dnešní stavba vznikla v letech 1518–1527. Geokulturní stezka propojuje zkameněliny a kamenné památky od kostela až do Mauthenu. Muzeum 1915–1918 v radnici připomíná někdejší frontu v Karnských Alpách. Region je také centrem Slow Food Travel, které představuje místní potravinářská řemesla a výrobce."
   },
   "de": {
     "locale": "de_AT",
@@ -42,7 +43,8 @@ const LANGS = {
     "fact": "Der geokulturelle Spazierweg vom Gailtaler Dom nach Mauthen dauert etwa 2,5 bis 3,5 Stunden.",
     "imageAlt": "Luftaufnahme von Kötschach-Mauthen mit Häusern im Tal und dem Gebirge im Hintergrund",
     "photoLabel": "Foto",
-    "back": "Zurück zum Kärnten-Guide"
+    "back": "Zurück zum Kärnten-Guide",
+    "story": "Kötschach-Mauthen liegt im oberen Gailtal an der Route zum Plöckenpass und ins italienische Friaul. Der Doppelort hat zwei historische Kerne: Kötschach war Markt- und Handwerkszentrum, Mauthen eine Zollstation an einer Handelsstraße. Mauthen ist 1276 erstmals belegt, Kötschach 1299. Ihre Vereinigung trat am 1. Jänner 1958 in Kraft und prägt bis heute den Ort. Über Kötschach erhebt sich die spätgotische Pfarrkirche Maria Himmelfahrt, bekannt als Gailtaler Dom; der heutige Bau entstand 1518–1527. Ein geokultureller Weg verbindet Fossilien und steinerne Zeugnisse vom Dom bis nach Mauthen. Das Museum 1915–1918 im Rathaus erinnert an die Front in den Karnischen Alpen. Zugleich ist die Region ein Zentrum von Slow Food Travel und regionaler Lebensmittelhandwerkskunst."
   },
   "en": {
     "locale": "en_AT",
@@ -57,7 +59,8 @@ const LANGS = {
     "fact": "The geocultural walk from the Gailtal Cathedral to Mauthen takes around 2.5 to 3.5 hours.",
     "imageAlt": "Aerial view of Kötschach-Mauthen, with village houses in the valley and mountains behind",
     "photoLabel": "Photo",
-    "back": "Back to the Carinthia guide"
+    "back": "Back to the Carinthia guide",
+    "story": "Kötschach-Mauthen lies in the upper Gail Valley on the route towards Plöcken Pass and Italy’s Friuli. The town has two historic centres: Kötschach grew as a market and craft settlement, while Mauthen served as a customs post on an old trade route. Mauthen is documented in 1276 and Kötschach in 1299. Their union took effect on 1 January 1958 and still shapes the town’s two-centre character. Above Kötschach stands the late-Gothic parish church of Our Lady, known as the Gailtal Cathedral; the present building dates from 1518–1527. A geocultural trail links fossils and stone monuments between the church and Mauthen. The town hall houses the Museum 1915–1918, recalling the First World War front in the Carnic Alps. The area is also a centre of Slow Food Travel and traditional food crafts."
   },
   "es": {
     "locale": "es_AT",
@@ -72,7 +75,8 @@ const LANGS = {
     "fact": "El paseo geocultural desde la catedral del Gailtal hasta Mauthen dura unas 2,5 a 3,5 horas.",
     "imageAlt": "Vista aérea de Kötschach-Mauthen, con casas en el valle y montañas al fondo",
     "photoLabel": "Fotografía",
-    "back": "Volver a la guía de Carintia"
+    "back": "Volver a la guía de Carintia",
+    "story": "Kötschach-Mauthen se encuentra en el alto valle del Gail, en la ruta hacia el paso de Plöcken y el Friuli italiano. Tiene dos núcleos históricos: Kötschach fue mercado y centro artesanal, mientras que Mauthen actuó como aduana en una antigua ruta comercial. Mauthen aparece documentado en 1276 y Kötschach en 1299. Su unión entró en vigor el 1 de enero de 1958 y aún define el carácter doble del lugar. Sobre Kötschach se alza la iglesia gótica tardía de Nuestra Señora, llamada catedral del Gailtal; el edificio actual data de 1518–1527. Un sendero geocultural enlaza fósiles y testimonios de piedra entre la iglesia y Mauthen. El ayuntamiento alberga el Museo 1915–1918, dedicado al frente de la Primera Guerra Mundial en los Alpes Cárnicos. La zona es también un centro de Slow Food Travel."
   },
   "fr": {
     "locale": "fr_AT",
@@ -87,7 +91,8 @@ const LANGS = {
     "fact": "Le parcours géoculturel entre la cathédrale de la Gail et Mauthen dure environ 2 h 30 à 3 h 30.",
     "imageAlt": "Vue aérienne de Kötschach-Mauthen, avec les maisons dans la vallée et les montagnes en arrière-plan",
     "photoLabel": "Photo",
-    "back": "Retour au guide de Carinthie"
+    "back": "Retour au guide de Carinthie",
+    "story": "Kötschach-Mauthen se trouve dans la haute vallée de la Gail, sur la route du col de Plöcken et du Frioul italien. La commune possède deux centres : Kötschach était un bourg marchand et artisanal, tandis que Mauthen servait de poste douanier sur une voie commerciale. Mauthen est attesté en 1276 et Kötschach en 1299. Leur réunion est entrée en vigueur le 1er janvier 1958 et marque le caractère double du lieu. Au-dessus de Kötschach se dresse l’église gothique tardive Notre-Dame, appelée cathédrale de la Gail ; l’édifice actuel date de 1518–1527. Un parcours géoculturel relie fossiles et témoignages de pierre entre l’église et Mauthen. L’hôtel de ville abrite le musée 1915–1918, consacré au front de la Première Guerre mondiale dans les Alpes carniques. La région est liée au Slow Food Travel."
   },
   "it": {
     "locale": "it_AT",
@@ -102,7 +107,8 @@ const LANGS = {
     "fact": "Il percorso geoculturale dal Duomo della Gailtal a Mauthen richiede circa 2,5–3,5 ore.",
     "imageAlt": "Veduta aerea di Kötschach-Mauthen, con le case nella valle e le montagne sullo sfondo",
     "photoLabel": "Foto",
-    "back": "Torna alla guida della Carinzia"
+    "back": "Torna alla guida della Carinzia",
+    "story": "Kötschach-Mauthen si trova nell’alta valle della Gail, sulla strada verso il passo di Plöcken e il Friuli italiano. Ha due nuclei storici: Kötschach era un mercato e centro artigianale, mentre Mauthen fungeva da dogana lungo un’antica via commerciale. Mauthen è documentata dal 1276 e Kötschach dal 1299. La loro unione entrò in vigore il 1º gennaio 1958 e ancora oggi definisce il carattere doppio del luogo. Sopra Kötschach sorge la chiesa tardogotica di Nostra Signora, nota come Duomo della Gailtal; l’edificio attuale risale al 1518–1527. Un percorso geoculturale collega fossili e testimonianze in pietra tra la chiesa e Mauthen. Il municipio ospita il Museo 1915–1918, dedicato al fronte della Prima guerra mondiale nelle Alpi Carniche. La zona è anche legata a Slow Food Travel."
   },
   "nl": {
     "locale": "nl_AT",
@@ -117,7 +123,8 @@ const LANGS = {
     "fact": "De geoculturele wandeling van de Gailtaler Dom naar Mauthen duurt ongeveer 2,5 tot 3,5 uur.",
     "imageAlt": "Luchtfoto van Kötschach-Mauthen met huizen in het dal en bergen op de achtergrond",
     "photoLabel": "Foto",
-    "back": "Terug naar de gids van Karinthië"
+    "back": "Terug naar de gids van Karinthië",
+    "story": "Kötschach-Mauthen ligt in het bovenste Gaildal op de route naar de Plöckenpas en het Italiaanse Friuli. De plaats heeft twee historische kernen: Kötschach was een markt- en ambachtscentrum, terwijl Mauthen een douanepost aan een oude handelsroute was. Mauthen wordt vermeld in 1276 en Kötschach in 1299. Hun vereniging werd van kracht op 1 januari 1958 en bepaalt het dubbele karakter van de plaats. Boven Kötschach staat de laatgotische parochiekerk van Onze-Lieve-Vrouw, bekend als de Gailtaler Dom; het huidige gebouw dateert uit 1518–1527. Een geoculturele route verbindt fossielen en stenen getuigenissen tussen de kerk en Mauthen. Het gemeentehuis huisvest het Museum 1915–1918 over het front van de Eerste Wereldoorlog in de Karnische Alpen. De streek is verbonden met Slow Food Travel."
   }
 }
 
