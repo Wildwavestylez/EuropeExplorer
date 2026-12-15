@@ -12,7 +12,7 @@ const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Taborkirche_Weiz.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Taborkirche_Weiz.jpg',
   author: 'Marion Schneider & Christoph Aistleitner',
-  license: 'Public domain (PD-self)',
+  license: 'Public domain',
   licenseUrl: 'https://commons.wikimedia.org/wiki/Template:PD-self',
   width: 2112,
   height: 2816

@@ -28,7 +28,7 @@ test('Weiz has seven localized SSR city pages and global discovery data', async 
   assert.ok(regions.regions.find(item => item.id === 'at-steiermark')?.destination_ids.includes('at-weiz'))
   assert.equal(destinationPhotos.photos?.['at-weiz']?.src, 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Taborkirche_Weiz.jpg')
   assert.equal(destinationPhotos.photos?.['at-weiz']?.author, 'Marion Schneider & Christoph Aistleitner')
-  assert.equal(destinationPhotos.photos?.['at-weiz']?.license, 'Public domain (PD-self)')
+  assert.equal(destinationPhotos.photos?.['at-weiz']?.license, 'Public domain')
   for (const locale of ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']) {
     assert.equal(relationShard.locales?.[locale]?.length, 8, locale + ' has eight nearest destinations')
     const ids = relationShard.locales[locale].map(item => item.id)
@@ -41,7 +41,7 @@ test('Weiz has seven localized SSR city pages and global discovery data', async 
     assert.deepEqual(inspectDestinationHtml(html, { locale, ...page }), [], locale + ' page contract')
     assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.217124') && html.includes('lon=15.621594') && html.includes('zoom=16'), locale + ' map deep link')
     assert.ok(html.includes('Taborkirche_Weiz.jpg'), locale + ' representative hero photograph')
-    assert.ok(html.includes('Marion Schneider & Christoph Aistleitner') && html.includes('Public domain (PD-self)'), locale + ' photo attribution and licence')
+    assert.ok(html.includes('Marion Schneider & Christoph Aistleitner') && html.includes('Public domain'), locale + ' photo attribution and licence')
     assert.ok(html.includes('width="2112" height="2816"'), locale + ' original image dimensions')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' global discovery section')
     for (const neighbour of relationShard.locales[locale]) assert.ok(html.includes('href="/' + locale + neighbour.route + '"'), locale + ' links to ' + neighbour.id)
