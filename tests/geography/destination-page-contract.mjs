@@ -517,6 +517,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bad-tatzmannsdorf.js', slug: '/places/austria/bad-tatzmannsdorf', name: 'Bad Tatzmannsdorf', lat: '47.33489', lon: '16.22915', mapLat: '47.335251', mapLon: '16.229097', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'austria/bruck-an-der-mur.js', slug: '/places/austria/bruck-an-der-mur', name: 'Bruck an der Mur', lat: '47.410511', lon: '15.269728', mapLat: '47.410511', mapLon: '15.269728', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/deutschlandsberg.js', slug: '/places/austria/deutschlandsberg', name: 'Deutschlandsberg', lat: '46.815610', lon: '15.213510', mapLat: '46.815610', mapLon: '15.213510', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

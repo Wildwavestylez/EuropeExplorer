@@ -1,5 +1,5 @@
 {
-  "registry_version": 854,
+  "registry_version": 855,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28956,7 +28956,53 @@
       "editorial_notes": "Samostatná městská destinace a okresní správní centrum v Horním Štýrsku na soutoku Muru a Mürzu. Archeologické nálezy dokládají dobu bronzovou; římské Poedicum leželo při cestě údolím Muru. Název prucca je doložen roku 860; roku 1263 zde Přemysl Otakar II. založil plánované město. Obchod se solí a železem přinesl rozkvět rodinám Kornmeß a Pögl. Dominantou Hauptplatzu je pozdně gotický Kornmesserhaus z let 1495–1505 s arkádami a benátsky inspirovanou lodžií; významnými orientačními prvky jsou také Železná kašna a hodinová věž na Schlossbergu. Po požáru roku 1792 následovala obnova města; železnice od roku 1844 posílila jeho dopravní a průmyslovou roli. Reprezentativní bod i mapový výřez: 47.410511,15.269728 (Hauptplatz/Kornmesserhaus), zoom 17. Hero fotografie: Bruck an der Mur Hauptplatz mit Kornmesserhaus.jpg, Marion Schneider & Christoph Aistleitner, Wikimedia Commons, CC BY-SA 2.5, 2816×2112. Zdroje: https://www.bruckmur.at/geschichte.html ; https://www.tourismus-bruckmur.at/de/kultur-stadt-land/die-stadt ; https://www.tourismus-bruckmur.at/de/kultur-stadt-land/sehenwuerdigkeiten/kornmesserhaus.html ; https://commons.wikimedia.org/wiki/File:Bruck_an_der_Mur_Hauptplatz_mit_Kornmesserhaus.jpg",
       "created_from": "SEO_SEQUENCE.md item 380; seven-language city landing page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-deutschlandsberg",
+      "name": "Deutschlandsberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/deutschlandsberg",
+      "source_file": "functions/[lang]/places/austria/deutschlandsberg.js",
+      "coordinates": {
+        "lat": 46.81561,
+        "lon": 15.21351
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Deutschlandsberg",
+        "de": "Deutschlandsberg",
+        "en": "Deutschlandsberg",
+        "es": "Deutschlandsberg",
+        "fr": "Deutschlandsberg",
+        "it": "Deutschlandsberg",
+        "nl": "Deutschlandsberg"
+      },
+      "aliases": [
+        "Deutschlandsberg",
+        "Deutsch-Landsberg",
+        "Teutschlandsberg",
+        "Stadtgemeinde Deutschlandsberg",
+        "Deutschlandsberg in der Steiermark"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní správní centrum v západním Štýrsku. Město vzniklo jako podhradní sídlo Burg Landsberg, která na skalním ostrohu nad údolím Laßnitz spravovala rozsáhlé statky salcburského arcibiskupství. Archeologické nálezy dokládají osídlení hradního návrší v neolitu. Purkrabí Friedrich von Lonsperch je doložen roku 1153, hrad roku 1188. Tržní sídlo přijalo v 18. století přívlastek Deutsch k odlišení od jiného Landsbergu. Císař Karel I. povýšil trh na město 19. října 1918. Hrad přešel roku 1932 do vlastnictví obce a dnes hostí kulturní centrum a muzeum Archeo Norico s více než 5 000 exponáty v osmi tematických expozicích. Deutschlandsberg je známý jako Schilcherstadt; okolní vinařská krajina produkuje svěží růžové víno Schilcher z modré odrůdy Blauer Wildbacher. Reprezentativní bod a mapový výřez: 46.815610,15.213510, zoom 15. Hero fotografie: Deutschlandsberg - Burg (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5120×2880. Zdroje: https://deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225344464&menuonr=225399040 ; https://www.deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225311213-1749&menuonr=225311260&sprache=1 ; https://www.deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225311212&menuonr=225311260 ; https://www.steiermark.com/de/Suedsteiermark/Staedte-Orte/Deutschlandsberg_c_841516 ; https://commons.wikimedia.org/wiki/File:Deutschlandsberg_-_Burg_%28b%29.JPG",
+      "created_from": "SEO_SEQUENCE.md item 381; seven-language city landing page"
     }
   ],
-  "version": 833
+  "version": 834
 }
