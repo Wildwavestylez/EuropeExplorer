@@ -9,6 +9,10 @@ const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url),
 const regions = readJson("../../data/geography/regions.json");
 const schema = readJson("../../data/geography/regions.schema.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
+const pageSource = readFileSync(new URL("../../functions/[lang]/places/austria/kaernten.js", import.meta.url), "utf8");
+const langStart = pageSource.indexOf("const LANGS = ") + "const LANGS = ".length;
+const langEnd = pageSource.indexOf("\nfunction escapeHtml", langStart);
+const localizedContent = JSON.parse(pageSource.slice(langStart, langEnd));
 test("Carinthia is registered as an administrative regional guide", () => {
   const ajv = new Ajv2020({ allErrors: true }); addFormats(ajv);
   const validate = ajv.compile(schema);
