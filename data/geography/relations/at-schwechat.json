@@ -27,6 +27,14 @@
         "distance_km": 11
       },
       {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
         "id": "at-moedling",
         "name": "Mödling",
         "route": "/places/austria/moedling",
@@ -57,14 +65,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "at-traiskirchen",
-        "name": "Traiskirchen",
-        "route": "/places/austria/traiskirchen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
       }
     ],
     "de": [
@@ -93,6 +93,14 @@
         "distance_km": 11
       },
       {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
         "id": "at-moedling",
         "name": "Mödling",
         "route": "/places/austria/moedling",
@@ -123,14 +131,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "at-traiskirchen",
-        "name": "Traiskirchen",
-        "route": "/places/austria/traiskirchen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 11
       },
       {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Laxenburg Palace Park",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
         "id": "at-moedling",
         "name": "Mödling",
         "route": "/places/austria/moedling",
@@ -189,14 +197,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "at-traiskirchen",
-        "name": "Traiskirchen",
-        "route": "/places/austria/traiskirchen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 11
       },
       {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parque palaciego de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
         "id": "at-moedling",
         "name": "Mödling",
         "route": "/places/austria/moedling",
@@ -255,14 +263,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "at-traiskirchen",
-        "name": "Traiskirchen",
-        "route": "/places/austria/traiskirchen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 11
       },
       {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parc du château de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
         "id": "at-moedling",
         "name": "Mödling",
         "route": "/places/austria/moedling",
@@ -321,14 +329,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "at-traiskirchen",
-        "name": "Traiskirchen",
-        "route": "/places/austria/traiskirchen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
       }
     ],
     "it": [
@@ -357,69 +357,11 @@
         "distance_km": 11
       },
       {
-        "id": "at-moedling",
-        "name": "Mödling",
-        "route": "/places/austria/moedling",
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parco del castello di Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-perchtoldsdorf",
-        "name": "Perchtoldsdorf",
-        "route": "/places/austria/perchtoldsdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-traiskirchen",
-        "name": "Traiskirchen",
-        "route": "/places/austria/traiskirchen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      }
-    ],
-    "nl": [
-      {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-fischamend",
-        "name": "Fischamend",
-        "route": "/places/austria/fischamend",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-vienna",
-        "name": "Wenen",
-        "route": "/places/austria/vienna",
-        "country_code": "AT",
-        "type": "city",
+        "type": "historic_area",
         "distance_km": 11
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "at-traiskirchen",
-        "name": "Traiskirchen",
-        "route": "/places/austria/traiskirchen",
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
       }
     ]
   }

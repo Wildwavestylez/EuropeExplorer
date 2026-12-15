@@ -566,6 +566,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-schlosspark-laxenburg",
+      "name": "Schlosspark Laxenburg",
+      "route": "/places/austria/schlosspark-laxenburg",
+      "country_code": "AT",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 48.065821,
+        "lon": 16.371597
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schlosspark Laxenburg",
+        "de": "Schlosspark Laxenburg",
+        "en": "Laxenburg Palace Park",
+        "es": "Parque palaciego de Laxenburg",
+        "fr": "Parc du château de Laxenburg",
+        "it": "Parco del castello di Laxenburg",
+        "nl": "Schlosspark Laxenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-schwechat",
       "name": "Schwechat",
       "route": "/places/austria/schwechat",
