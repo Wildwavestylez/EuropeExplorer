@@ -139,7 +139,7 @@ const LANGS = {
     "fact": "Maria Lankowitz werd in 1415 al als bedevaartsoord vermeld; de huidige kerk werd tussen 1678 en 1681 gebouwd.",
     "imageAlt": "De bedevaartskerk Maria-Tenhemelopneming met haar barokke toegangspoort in Maria Lankowitz.",
     "back": "Terug naar Stiermarken",
-    "story": "Maria Lankowitz ligt op een verhoogd terras boven het Gradnertal, aan de voet van de Stubalpe. Het bedevaartsoord werd voor het eerst in 1415 schriftelijk vermeld. Volgens de plaatselijke overlevering kwam een vereerd Mariabeeld na een bijzondere tocht vanuit het vroegere dorp Werth hier terecht. Het verhaal trok pelgrims aan en vormde de aanleiding voor een belangrijk religieus complex. Halverwege de vijftiende eeuw begon ridder Georg Gradner, met steun van keizer Frederik III, aan de bouw van een kerk, klooster en kasteel. Het franciscanenklooster werd in 1455 gesticht. De huidige barokke kerk Maria Visitatie werd tussen 1678 en 1681 gebouwd door meesterbouwer Jakob Schmerlaib."
+    "story": "Maria Lankowitz ligt op een verhoogd terras boven het Gradnertal, aan de voet van de Stubalpe. Het bedevaartsoord werd voor het eerst in 1415 schriftelijk vermeld. Volgens de plaatselijke overlevering kwam een vereerd Mariabeeld na een bijzondere tocht vanuit het vroegere dorp Werth hier terecht. Het verhaal trok pelgrims aan en vormde de aanleiding voor een belangrijk religieus complex. Halverwege de vijftiende eeuw begon ridder Georg Gradner, met steun van keizer Frederik III, aan de bouw van een kerk, klooster en kasteel. Het franciscanenklooster werd in 1455 gesticht. De huidige barokke kerk Maria Visitatie werd tussen 1678 en 1681 gebouwd door meesterbouwer Jakob Schmerlaib. Het verhaal leeft voort."
   }
 }
 
