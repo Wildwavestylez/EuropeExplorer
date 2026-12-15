@@ -413,7 +413,7 @@ První společně potvrzené destinace v pořadí výroby:
 396. Bad Blumau — HOTOVO
 397. Bad Loipersdorf — HOTOVO
 398. Bad Waltersdorf — HOTOVO
-399. Friedberg
+399. Friedberg — HOTOVO
 400. Fürstenfeld
 401. Pöllau
 402. Stubenberg am See
