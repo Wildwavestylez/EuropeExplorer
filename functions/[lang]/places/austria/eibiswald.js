@@ -23,7 +23,7 @@ const LANGS={
     "factLabel": "Věděli jste?",
     "fact": "Název Eibiswald podle obecní kroniky neodkazuje na tis, ale na někdejší les patřící muži jménem Iwein.",
     "imageAlt": "Historická radnice Eibiswaldu na hlavním náměstí, tradiční štýrská budova s bílými okenicemi.",
-    "story": "Eibiswald leží v jižním cípu západního Štýrska, v údolí Saggau mezi zalesněnými svahy Koralm a cestami k Radlpassu. Jeho příběh sahá hluboko do minulosti: kostel Panny Marie je doložen roku 1170, hrad Eibiswald roku 1265 a tržní osada roku 1290. Historické jádro vyrostlo podél cesty k průsmyku a dodnes si uchovává protáhlé hlavní náměstí s řadami domů chráněnými jako cenný celek. Farní kostel s románským jádrem získal po roce 1678 barokní podobu, zatímco renesanční zámek připomíná někdejší moc místní šlechty. V 19. století region formovala výroba železa, těžba uhlí a sklářství; jejich příběh přibližuje muzeum v Kloepferhausu. Krajinu jižního Schilcherlandu doplňují vinice a kaštanové háje dnes."
+    "story": "Eibiswald leží v jižním cípu západního Štýrska, v údolí Saggau mezi zalesněnými svahy Koralm a cestami k Radlpassu. Jeho příběh sahá hluboko do minulosti: kostel Panny Marie je doložen roku 1170, hrad Eibiswald roku 1265 a tržní osada roku 1290. Historické jádro vyrostlo podél cesty k průsmyku a dodnes si uchovává protáhlé hlavní náměstí s řadami domů chráněnými jako cenný celek. Farní kostel s románským jádrem získal po roce 1678 barokní podobu, zatímco renesanční zámek připomíná někdejší moc místní šlechty. V 19. století region formovala výroba železa, těžba uhlí a sklářství; jejich příběh přibližuje muzeum v Kloepferhausu. Krajinu jižního Schilcherlandu dnes doplňují vinice a kaštanové háje."
   },
   "de": {
     "locale": "de_AT",
