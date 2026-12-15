@@ -1522,4 +1522,11 @@ První společně potvrzené destinace v pořadí výroby:
 1510. Schwarzenbach am Wald – městečko ve Frankenwaldu v krajině kolem vrchu Döbraberg
 1511. Helmbrechts – historické město s významnou textilní a řemeslnou tradicí
 1512. Burgruine Lichtenberg – zřícenina někdejšího hradu nad městečkem Lichtenberg, samostatná SEO podstránka města
+1513. Hof – samostatné statutární město a historické centrum Horních Frank
+1514. Ludwigstraße und Biedermeierviertel Hof – dochovaný architektonický celek z období obnovy města po požáru roku 1823
+1515. Rathaus und Rathausturm Hof – historická radnice s renesanční věží, významná dominanta města
+1516. St. Michaeliskirche Hof – hlavní evangelický kostel města s historií sahající do středověku
+1517. St. Lorenzkirche Hof – nejstarší kostel města, písemně doložený již ve 13. století
+1518. Theater Hof – významná divadelní a kulturní instituce města s vlastním historickým příběhem
+1519. Bürgerpark Theresienstein Hof – rozsáhlý historický městský park s krajinářskou a zahradní hodnotou
 <!-- SEQUENCE_END -->
