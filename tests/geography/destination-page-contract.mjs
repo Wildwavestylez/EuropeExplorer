@@ -20,6 +20,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/laa-an-der-thaya.js', slug: '/places/austria/laa-an-der-thaya', name: 'Laa an der Thaya', lat: '48.72096', lon: '16.38521', mapLat: '48.72096', mapLon: '16.38521', entityType: 'City' },
   { file: 'austria/mistelbach.js', slug: '/places/austria/mistelbach', name: 'Mistelbach', lat: '48.569372', lon: '16.572342', mapLat: '48.569372', mapLon: '16.572342', entityType: 'City' },
   { file: 'austria/poysdorf.js', slug: '/places/austria/poysdorf', name: 'Poysdorf', lat: '48.66902', lon: '16.62958', mapLat: '48.66902', mapLon: '16.62958', entityType: 'City' },
+  { file: 'austria/perchtoldsdorf.js', slug: '/places/austria/perchtoldsdorf', name: 'Perchtoldsdorf', lat: '48.11922', lon: '16.26508', mapLat: '48.119220', mapLon: '16.265080', entityType: 'City' },
   { file: 'austria/moedling.js', slug: '/places/austria/moedling', name: 'Mödling', lat: '48.085533', lon: '16.281657', mapLat: '48.085533', mapLon: '16.281657', entityType: 'City' },
   { file: 'austria/neunkirchen.js', slug: '/places/austria/neunkirchen', name: 'Neunkirchen', lat: '47.721510', lon: '16.080310', mapLat: '47.721510', mapLon: '16.080310', entityType: 'City' },
   { file: 'austria/st-poelten.js', slug: '/places/austria/st-poelten', name: 'St. Pölten', lat: '48.204370', lon: '15.622940', mapLat: '48.204370', mapLon: '15.622940', entityType: 'City' },

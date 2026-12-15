@@ -1,5 +1,5 @@
 {
-  "registry_version": 799,
+  "registry_version": 800,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26632,7 +26632,54 @@
       ],
       "editorial_notes": "Město v severním Weinviertelu v okrese Mistelbach. První písemná zmínka 1194; vinařství doloženo od počátku 14. století. Riede Hermannschachern písemně doložena 1338. Tržní práva udělil Rudolf II. 4. května 1582, městská práva 1923. Dominantou je raně barokní farní kostel sv. Jana Křtitele, stavěný 1629–1635, vysvěcený 1640; věž přestavěna 1864. Historické sklepní uličky včetně Kellergstetten; Vino Versum zahájilo činnost 2007, WEIN+TRAUBEN Welt otevřena 2014. Reprezentativní mapový bod Josefsplatz, 48.66902,16.62958, zoom 17. Hero fotografie: Poysdorf - Kirche (3).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.poysdorf.at/Freizeit_Tourismus/Vino_Versum_Poysdorf_Tourismus/Geschichte_Kultur ; https://www.vinoversum.at/de/poysdorf/weinstadt-poysdorf/ ; https://www.weinviertel.at/gemeinde/poysdorf ; https://commons.wikimedia.org/wiki/File:Poysdorf_-_Kirche_(3).JPG",
       "created_from": "SEO_SEQUENCE.md item 328"
+    },
+    {
+      "id": "at-perchtoldsdorf",
+      "name": "Perchtoldsdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/perchtoldsdorf",
+      "source_file": "functions/[lang]/places/austria/perchtoldsdorf.js",
+      "coordinates": {
+        "lat": 48.11922,
+        "lon": 16.26508
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Perchtoldsdorf",
+        "de": "Perchtoldsdorf",
+        "en": "Perchtoldsdorf",
+        "es": "Perchtoldsdorf",
+        "fr": "Perchtoldsdorf",
+        "it": "Perchtoldsdorf",
+        "nl": "Perchtoldsdorf"
+      },
+      "aliases": [
+        "Perchtoldsdorf",
+        "Perchtoldsdorf, Lower Austria",
+        "Perchtoldsdorf, Niederösterreich",
+        "Perchtoldsdorf, Austria",
+        "Petersdorf",
+        "Marktgemeinde Perchtoldsdorf"
+      ],
+      "editorial_notes": "Historická Marktgemeinde jižně od Vídně v okrese Mödling na rozhraní Vídeňského lesa a vinařské oblasti Thermenlinie. Název Perchtoldsdorf je písemně doložen kolem roku 1140, jako tržní městečko roku 1308. Dominantou historického jádra je 60 m vysoký volně stojící pozdně gotický Wehrturm; stavba začala kolem 1450 a dokončena byla 1521. Věž stojí v opevněném areálu hradu a farního kostela sv. Augustina; fortifikace pomohla obyvatelům ubránit kostelní komplex při osmanském vpádu roku 1529. Vinařství je písemně doloženo od roku 1248. Historické náměstí doplňuje radnice, gotické a renesanční měšťanské domy a barokní morový sloup. Reprezentativní mapový bod Wehrturm/Marktplatz: 48.119220,16.265080, zoom 17. Hero fotografie: Perchtoldsdorf Wehrturm.JPG, Philippschaumann, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://perchtoldsdorf.at/english/City/History ; https://www.perchtoldsdorf.at/english/City/The_Sights_of_Perchtoldsdorf ; https://www.perchtoldsdorf.at/History_of_Viticulture ; https://commons.wikimedia.org/wiki/File:Perchtoldsdorf_Wehrturm.JPG",
+      "created_from": "SEO_SEQUENCE.md item 329",
+      "discovery_scope": "global"
     }
   ],
-  "version": 712
+  "version": 713
 }
