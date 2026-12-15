@@ -6,7 +6,7 @@ const DESTINATION_ID = 'at-kirchschlag-in-der-buckligen-welt'
 // Map focus is the central Hauptplatz; the hero image separately shows the castle ruins.
 const CENTER = { lat: '47.5023', lon: '16.29644', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-// City-level guide only; significant landmarks are published as independent destination pages.
+// City guide: the castle ruin is a defining local landmark, not a parent destination page.
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_%281%29.JPG/1280px-Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_%281%29.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_(1).JPG',
