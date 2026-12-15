@@ -3,6 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/kirchschlag-in-der-buckligen-welt'
 const DESTINATION_ID = 'at-kirchschlag-in-der-buckligen-welt'
+// Map focus is the central Hauptplatz; the hero image separately shows the castle ruins.
 const CENTER = { lat: '47.5023', lon: '16.29644', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // City-level guide only; significant landmarks are published as independent destination pages.
