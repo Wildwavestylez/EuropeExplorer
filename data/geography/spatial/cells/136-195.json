@@ -316,6 +316,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-straden",
+      "name": "Straden",
+      "route": "/places/austria/straden",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.80591,
+        "lon": 15.87064
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Straden",
+        "de": "Straden",
+        "en": "Straden",
+        "es": "Straden",
+        "fr": "Straden",
+        "it": "Straden",
+        "nl": "Straden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
