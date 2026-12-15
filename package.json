@@ -17,10 +17,10 @@
     "geography:source-index:build": "node scripts/geography/generate-source-index.mjs",
     "geography:source-index:check": "node scripts/geography/generate-source-index.mjs --check",
     "geography:local:generate": "node scripts/geography/generate-local-relations.mjs",
-    "prebuild": "node scripts/geography/generate-destination-photos.mjs && node scripts/geography/build-seo-map-export.mjs",
+    "prebuild": "node scripts/geography/copy-relations-to-public.mjs && node scripts/geography/generate-destination-photos.mjs && node scripts/geography/build-seo-map-export.mjs",
     "geography:photos:generate": "node scripts/geography/generate-destination-photos.mjs",
     "geography:photos:check": "node scripts/geography/generate-destination-photos.mjs --check",
-    "predev": "node scripts/geography/build-seo-map-export.mjs",
+    "predev": "node scripts/geography/copy-relations-to-public.mjs && node scripts/geography/build-seo-map-export.mjs",
     "geography:seo-map:build": "node scripts/geography/build-seo-map-export.mjs",
     "geography:seo-map:check": "node scripts/geography/build-seo-map-export.mjs --check"
   },
