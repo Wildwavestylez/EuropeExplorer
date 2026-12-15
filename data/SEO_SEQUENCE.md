@@ -394,7 +394,7 @@ První společně potvrzené destinace v pořadí výroby:
 377. Pinkafeld — HOTOVO
 378. Stadtschlaining — HOTOVO
 379. Štýrsko – regionální rozcestník — HOTOVO
-380. Bruck an der Mur
+380. Bruck an der Mur — HOTOVO
 381. Deutschlandsberg
 382. Hartberg
 383. Judenburg
