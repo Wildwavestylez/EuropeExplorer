@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-breitenbrunn-am-neusiedler-see",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Římské město Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Römerstadt Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Roman City of Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ciudad romana de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ville romaine de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Città romana di Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Romeinse stad Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}
