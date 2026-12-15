@@ -1,7 +1,5 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
-import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
-
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/muerzzuschlag'
 const DESTINATION_ID = 'at-muerzzuschlag'
