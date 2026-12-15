@@ -435,7 +435,7 @@ První společně potvrzené destinace v pořadí výroby:
 418. Burg Riegersburg — HOTOVO
 419. Köflach — HOTOVO
 420. Bärnbach — HOTOVO
-421. Ligist
+421. Ligist — HOTOVO
 422. Maria Lankowitz
 423. Gleisdorf
 424. Birkfeld
