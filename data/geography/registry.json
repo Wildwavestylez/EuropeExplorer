@@ -1,5 +1,5 @@
 {
-  "registry_version": 858,
+  "registry_version": 859,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29092,6 +29092,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, v údolí Mury. Hrad na skalnatém výběžku vznikl v polovině 11. století; poprvé je doložen roku 1074 jako Judinburch. Kupecká osada mercatus Judenpurch je zmíněna roku 1103, městská práva získala kolem roku 1224 a hradby vznikly ve 13. století. Poloha na obchodní cestě mezi Benátkami a Vídní podpořila rozkvět dálkového obchodu. Město mělo výsady na obchod se surovým železem a speik a razilo judenburský gulden, významnou zlatou minci 14. století v habsburských zemích. Dominantou historického centra je Stadtturm, postavená kolem roku 1500. Reprezentativní bod: Stadtturm / Hauptplatz, 47.168233,14.661336, zoom 17. Hero fotografie: AT-78621 Stadtturm Judenburg001.JPG, Hubertl, Wikimedia Commons, CC BY-SA 4.0, 2736×3648. Zdroje: https://judenburg.gv.at/de/allgemein/Die_Geschichte_Judenburgs.asp ; https://judenburg.gv.at/de/allgemein/Chronik_der_Stadt_Judenburg.asp ; https://commons.wikimedia.org/wiki/File:AT-78621_Stadtturm_Judenburg001.JPG",
       "created_from": "SEO_SEQUENCE.md item 383; seven-language city landing page"
+    },
+    {
+      "id": "at-leoben",
+      "name": "Leoben",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/leoben",
+      "source_file": "functions/[lang]/places/austria/leoben.js",
+      "coordinates": {
+        "lat": 47.380467,
+        "lon": 15.094761
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leoben",
+        "de": "Leoben",
+        "en": "Leoben",
+        "es": "Leoben",
+        "fr": "Leoben",
+        "it": "Leoben",
+        "nl": "Leoben"
+      },
+      "aliases": [
+        "Leoben",
+        "Stadt Leoben",
+        "Leoben, Steiermark",
+        "Leoben, Austria",
+        "Leoben, Styria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Horním Štýrsku na řece Mur; nejde o mateřskou stránku ani podstránku jiné obce. Historické centrum vzniklo ve 13. století v oblouku Muru; Hauptplatz je jeho dlouhodobým centrem. Schwammerlturm je poslední dochovanou branou středověkého opevnění a jeho charakteristická střecha vznikla po zemětřesení. Roku 1797 zde byly vyjednány předběžné mírové podmínky mezi Rakouskem a Francií (Preliminaries of Leoben), spojované s Eggenwaldovým zahradním domkem. Hornická škola založená roku 1835 v nedalekém Vordernbergu se stala základem dnešní Montanuniversität Leoben. Reprezentativní bod i mapový výřez: 47.380467,15.094761 (Hauptplatz), zoom 17. Hero fotografie: Leoben Hauptpl 1.jpg, Andrzej Otrębski, Wikimedia Commons, CC BY-SA 4.0, 5184×3456. Zdroje: https://www.leoben.at/en/welcome/districts-of-leoben/innenstadt/ ; https://www.leoben.at/en/service/sightseeing/ ; https://www.leoben.at/en/service/museums-galleries/ ; https://www.steiermark.com/en/Erzberg-Leoben/Activities/Excursion-destinations/City-Tour-Leoben_isd_9687323 ; https://commons.wikimedia.org/wiki/File:Leoben_Hauptpl_1.jpg",
+      "created_from": "SEO_SEQUENCE.md item 385; seven-language city landing page"
     },
     {
       "id": "at-leibnitz",
