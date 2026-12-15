@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-villach",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 87
+      },
+      {
+        "id": "at-zeltweg",
+        "name": "Zeltweg",
+        "route": "/places/austria/zeltweg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 94
+      }
+    ],
+    "de": [
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 87
+      },
+      {
+        "id": "at-zeltweg",
+        "name": "Zeltweg",
+        "route": "/places/austria/zeltweg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 94
+      }
+    ],
+    "en": [
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 87
+      },
+      {
+        "id": "at-zeltweg",
+        "name": "Zeltweg",
+        "route": "/places/austria/zeltweg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 94
+      }
+    ],
+    "es": [
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 87
+      },
+      {
+        "id": "at-zeltweg",
+        "name": "Zeltweg",
+        "route": "/places/austria/zeltweg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 94
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 87
+      },
+      {
+        "id": "at-zeltweg",
+        "name": "Zeltweg",
+        "route": "/places/austria/zeltweg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 94
+      }
+    ],
+    "it": [
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 87
+      },
+      {
+        "id": "at-zeltweg",
+        "name": "Zeltweg",
+        "route": "/places/austria/zeltweg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 94
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 87
+      },
+      {
+        "id": "at-zeltweg",
+        "name": "Zeltweg",
+        "route": "/places/austria/zeltweg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 94
+      }
+    ]
+  }
+}

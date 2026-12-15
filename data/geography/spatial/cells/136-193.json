@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-villach",
+      "name": "Villach",
+      "route": "/places/austria/villach",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.61456,
+        "lon": 13.847165
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Villach",
+        "de": "Villach",
+        "en": "Villach",
+        "es": "Villach",
+        "fr": "Villach",
+        "it": "Villach",
+        "nl": "Villach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
