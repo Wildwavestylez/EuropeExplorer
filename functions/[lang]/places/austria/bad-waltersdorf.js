@@ -8,7 +8,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/steiermark'
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/7/7b/Bad_Waltersdorf%2C_sloup_a_kostel.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/5/53/Bad_Waltersdorf%2C_sloup_a_kostel.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Bad_Waltersdorf,_sloup_a_kostel.jpg',
   author: 'Aktron',
   license: 'CC BY 3.0',
