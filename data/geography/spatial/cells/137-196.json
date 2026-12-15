@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-eisenstadt",
+      "name": "Eisenstadt",
+      "route": "/places/austria/eisenstadt",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.84565,
+        "lon": 16.52327
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenstadt",
+        "de": "Eisenstadt",
+        "en": "Eisenstadt",
+        "es": "Eisenstadt",
+        "fr": "Eisenstadt",
+        "it": "Eisenstadt",
+        "nl": "Eisenstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-kirchschlag-in-der-buckligen-welt",
       "name": "Kirchschlag in der Buckligen Welt",
       "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
