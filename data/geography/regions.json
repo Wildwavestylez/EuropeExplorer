@@ -1,5 +1,5 @@
 {
-  "registry_version": 738,
+  "registry_version": 739,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -1707,7 +1707,8 @@
       "route": "/places/austria/burgenland",
       "source_file": "functions/[lang]/places/austria/burgenland.js",
       "destination_ids": [
-        "at-neusiedl-am-see"
+        "at-neusiedl-am-see",
+        "at-eisenstadt"
       ],
       "child_region_ids": [],
       "supported_languages": [

@@ -1,5 +1,5 @@
 {
-  "registry_version": 827,
+  "registry_version": 828,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27853,6 +27853,52 @@
       ],
       "editorial_notes": "Městská destinace na severním břehu Neziderského jezera, sídlo okresní správy. První známá písemná zmínka 1209 jako Sumbotheil; později Niusidel. Tržní právo 1517, městská práva 1926. Tabor-Ruine je středověká stavba ze 14./15. století; původní funkce (obytný hrad nebo obranná věž) není jistá. Roku 1708 byla opevněna během kuruckého povstání a zničena. Kalvarienberg je přírodní památka s křížovou cestou a kaplí; městská síť pěších tras přesahuje 20 km. Reprezentativní bod: Hauptplatz 47.9491367,16.8419371; mapový výřez 47.950200,16.841300 zoom 15. Hero foto: Neusiedl am See, Ausztria - panoramio.jpg, autor SamuT, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/stadtgeschichte/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/ruine-tabor/ ; https://www.neusiedlamsee.at/tourismus/sport-freizeit/wandern/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/kalvarienberg/ ; https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/zahlen-fakten/ ; https://commons.wikimedia.org/wiki/File:Neusiedl_am_See,_Ausztria_-_panoramio.jpg.",
       "created_from": "SEO_SEQUENCE.md item 355",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-eisenstadt",
+      "name": "Eisenstadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eisenstadt",
+      "source_file": "functions/[lang]/places/austria/eisenstadt.js",
+      "coordinates": {
+        "lat": 47.84565,
+        "lon": 16.52327
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenstadt",
+        "de": "Eisenstadt",
+        "en": "Eisenstadt",
+        "es": "Eisenstadt",
+        "fr": "Eisenstadt",
+        "it": "Eisenstadt",
+        "nl": "Eisenstadt"
+      },
+      "aliases": [
+        "Eisenstadt",
+        "Kismarton",
+        "Freistadt Eisenstadt",
+        "Landeshauptstadt Eisenstadt",
+        "Stadt Eisenstadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace a hlavní město Burgenlandska. První známá písemná zmínka 1264. Roku 1648 získalo Eisenstadt status svobodného královského města; zámek přešel do vlastnictví Esterházyů a stal se kulturním centrem jejich dvora. Joseph Haydn vstoupil do služeb Esterházyů roku 1761 a přibližně tři desetiletí žil a pracoval v Eisenstadtu. Zámek Esterházy je známý Haydnsaalem; zámecký park je významnou historickou zahradou 19. století. Haydnkirche (Bergkirche) vznikala v letech 1715–1803, pod severní věží je Haydnovo mauzoleum; přilehlý Kalvarienberg byl vybudován 1701–1707. Haydnův dům v Haydngasse je jeho bývalým obydlím. Reprezentativní souřadnice města 47.84565,16.52327 (GeoNames); mapový výřez 47.846000,16.522000 zoom 16 se zaměřuje na zámek a historické jádro. Hero fotografie: Eisenstadt - Schloss Esterhazy.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0, 2308×1632. Zdroje: https://www.eisenstadt-tourismus.at/en/hotels-travelinformation/historical ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/schloss-esterhazy ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/kirchen/haydnkirche ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/haydn-haus-eisenstadt ; https://www.geonames.org/2780190/eisenstadt.html ; https://commons.wikimedia.org/wiki/File:Eisenstadt_-_Schloss_Esterhazy.JPG",
+      "created_from": "SEO_SEQUENCE.md item 356",
       "discovery_scope": "global"
     }
   ],
