@@ -18,7 +18,7 @@ test('Villach is a standalone Carinthia city destination', () => {
   const destination = registry.destinations.find(item => item.id === 'at-villach')
   assert.ok(destination)
   assert.equal(destination.country_code, 'AT')
-  assert.equal(destination.type, 'city')
+  assert.equal(destination.type, 'city', 'Villach is a standalone city hub')
   assert.equal(destination.significance_tier, 'tier_2')
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
