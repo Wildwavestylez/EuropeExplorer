@@ -21,6 +21,7 @@ setRelationAssets({fetch:async request=>{
 test("Puchberg am Schneeberg has seven localized SSR city pages and correct discovery data",async()=>{
  assert.ok(destination);
  assert.equal(destination.type,"city");
+ assert.ok(destination.aliases.includes("Puchberg, Bezirk Neunkirchen"));
  assert.equal(destination.created_from,"SEO_SEQUENCE.md item 334");
  assert.equal(destination.parent_id,null);
  assert.equal(destination.discovery_scope,"global");
