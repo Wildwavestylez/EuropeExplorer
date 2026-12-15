@@ -416,7 +416,7 @@ První společně potvrzené destinace v pořadí výroby:
 399. Friedberg — HOTOVO
 400. Fürstenfeld — HOTOVO
 401. Pöllau — HOTOVO
-402. Stubenberg am See
+402. Stubenberg am See — HOTOVO
 403. Vorau
 404. Stainz
 405. Eibiswald
