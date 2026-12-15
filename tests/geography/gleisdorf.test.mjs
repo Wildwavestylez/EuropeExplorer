@@ -15,6 +15,7 @@ const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
 
 test('Gleisdorf has seven localized SSR city pages and global discovery data', async () => {
+  assert.equal(relationShard.destination_id, 'at-gleisdorf')
   const destination = registry.destinations.find(item => item.id === 'at-gleisdorf')
   assert.ok(destination)
   assert.equal(destination.route, '/places/austria/gleisdorf')
