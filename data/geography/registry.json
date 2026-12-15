@@ -1,5 +1,5 @@
 {
-  "registry_version": 830,
+  "registry_version": 831,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27944,6 +27944,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Burgenlandu, správní centrum okresu Mattersburg. První písemná zmínka 1202 jako Villa Martini; právo pořádat jarmarky 1354; železniční trať Wiener Neustadt–Mattersburg otevřena 1847 a její 250 m dlouhý viadukt s 20 pilíři se stal symbolem města; městská práva od 2. 7. 1926. Gotický kostel sv. Martina poprvé doložen 1390. Historicky významná židovská obec byla za nacistické vlády vyhnána a vyvlastněna. Reprezentativní souřadnice u radnice 47.738371,16.401612; mapový výřez na viadukt 47.739753,16.404618 zoom 16. Hero fotografie: Mattersburg - Talviadukt der Mattersburger Bahn (02).jpg, autor Steindy, Wikimedia Commons, CC BY-SA 3.0, 3000×2000. Zdroje: https://mattersburg.gv.at/de/ueber-mattersburg/historisches/ ; https://mattersburg.gv.at/de/ueber-mattersburg/stadtportrait/ ; https://mattersburg.gv.at/de/stadtpfarrkirche/ ; https://mattersburg.gv.at/de/kulturpunkte/ ; https://commons.wikimedia.org/wiki/File:Mattersburg_-_Talviadukt_der_Mattersburger_Bahn_(02).jpg",
       "created_from": "SEO_SEQUENCE.md item 357; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-oberpullendorf",
+      "name": "Oberpullendorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/oberpullendorf",
+      "source_file": "functions/[lang]/places/austria/oberpullendorf.js",
+      "coordinates": {
+        "lat": 47.50126,
+        "lon": 16.50546
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberpullendorf",
+        "de": "Oberpullendorf",
+        "en": "Oberpullendorf",
+        "es": "Oberpullendorf",
+        "fr": "Oberpullendorf",
+        "it": "Oberpullendorf",
+        "nl": "Oberpullendorf"
+      },
+      "aliases": [
+        "Oberpullendorf",
+        "Felsőpulya",
+        "Felsöpulya",
+        "Püllendorf",
+        "Stadtgemeinde Oberpullendorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace a správní centrum středního Burgenlandska. Území má doložené osídlení staré přibližně 7 000 let; keltské a římské železářství. Město vzniklo na konci 10. století jako uherská pohraniční strážní osada. Roku 1853 zde vznikl daňový úřad, 1854 správní úřad; město získalo městská práva roku 1975. Nejstarší dochovaná stavba je františkánská kaple z roku 1707. Raci ze Stoober Bachu se prodávali i na vídeňských trzích a dali místním přezdívku Krebsler. Jazykové tradice: německá, maďarská a chorvatská. Reprezentativní souřadnice města 47.50126,16.50546; mapový výřez historického jádra a františkánské kaple 47.499200,16.506200 zoom 16. Hero fotografie: Oberpullendorf - Franziskuskirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4287×2858. Zdroje: https://www.oberpullendorf.gv.at/rathaus-stadt/geschichte/ ; https://www.oberpullendorf.gv.at/wirtschaft-tourismus/tourismus/ ; https://www.oberpullendorf.gv.at/ ; https://commons.wikimedia.org/wiki/File:Oberpullendorf_-_Franziskuskirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 358; seven-language city landing page",
       "discovery_scope": "global"
     }
   ],

@@ -7,6 +7,7 @@ const SLUG = '/places/austria/oberpullendorf'
 const DESTINATION_ID = 'at-oberpullendorf'
 const CENTER = { lat: '47.499200', lon: '16.506200', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
+// Oberpullendorf hero: the verified 1707 Franziskuskapelle, the town's oldest surviving building.
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Oberpullendorf_-_Franziskuskirche.JPG?width=1800',
   filePage: 'https://commons.wikimedia.org/wiki/File:Oberpullendorf_-_Franziskuskirche.JPG',
