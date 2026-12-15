@@ -381,7 +381,7 @@ První společně potvrzené destinace v pořadí výroby:
 364. Loretto — HOTOVO
 365. Mörbisch am See — HOTOVO
 366. Neufeld an der Leitha — HOTOVO
-367. Purbach am Neusiedler See
+367. Purbach am Neusiedler See — HOTOVO
 368. Sankt Margarethen im Burgenland
 369. Stegersbach
 370. Burg Forchtenstein
