@@ -42,8 +42,12 @@ test('Bad Fischau-Brunn renders seven localized SSR pages satisfying the destina
   assert.ok(html.includes('Wolfgang Glock')&&html.includes('CC BY-SA 3.0'),lang+': photo attribution')
   assert.ok(html.includes('class="destination-discovery"'),lang+': nearest-eight')
   assert.equal((html.match(/class="destination-discovery-item"/g)||[]).length,8,lang+': eight cards')
-  const m=html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/);assert.ok(m,lang+': story')
-  const story=visibleText(m[1]);assert.ok(story.length>=700&&story.length<=800,lang+': story length '+story.length)
+  const storyMarker='<p class="story-text">'
+  const storyStart=html.indexOf(storyMarker)
+  const storyEnd=html.indexOf('</p>',storyStart)
+  assert.ok(storyStart>=0&&storyEnd>storyStart,lang+': story')
+  const story=visibleText(html.slice(storyStart+storyMarker.length,storyEnd))
+  assert.ok(story.length>=700&&story.length<=800,lang+': story length '+story.length)
   for(const locale of languages)assert.ok(html.includes('hreflang="'+locale+'"'),lang+': alternate '+locale)
   assert.ok(sitemap.includes('https://europe-explorer.org/'+lang+page.slug),lang+': sitemap')
  }
