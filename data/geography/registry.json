@@ -1,7 +1,7 @@
 {
-  "registry_version": 898,
+  "registry_version": 899,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T15:58:29.346Z",
+  "updated_at": "2026-12-15T16:08:44.784Z",
   "supported_languages": [
     "cs",
     "de",
@@ -387,6 +387,52 @@
       ],
       "editorial_notes": "Samostatná obecní a lázeňská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld; nejde o mateřskou stránku ani o stránku samotného termálního areálu. Při hlubinném vrtu Binderberg I v roce 1972, původně zaměřeném na hledání ropy a zemního plynu, byla objevena minerální termální voda. Společnost Thermalquelle Loipersdorf vznikla roku 1975; první jednoduché lázně Schaffelbad se otevřely 15. července 1978 a hlavní termální areál 25. září 1981. Obec získala status Bäderkurort a od 1. ledna 2020 používá oficiální název Bad Loipersdorf. Starší místní historii připomíná farní kostel sv. Floriána, jehož barokní novostavba pochází z roku 1761; farnost byla zřízena roku 1790. Obec tvoří od sloučení v roce 2015 čtyři katastrální obce: Bad Loipersdorf, Dietersdorf, Gillersdorf a Stein. Reprezentativní bod obce: 47.014540,16.101650; mapový výřez zaměřen na farní kostel sv. Floriána, 47.012922,16.101151, zoom 16. Hero fotografie: Bad Loipersdorf - Therme.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 3840×2160. Zdroje: https://gemeinde.loipersdorf.at/fakten_36.htm ; https://gemeinde.loipersdorf.at/ortschronik_53.htm ; https://gemeinde.loipersdorf.at/0uploads/dateien31545.pdf#page=4 ; https://gemeinde.loipersdorf.at/0uploads/dateien31673.pdf#page=1 ; https://www.therme.at/de/die-therme/ueber-uns/ ; https://thermenland.graz-seckau.at/pfarre/93989/pfarren/badloipersdorf/geschichte ; https://commons.wikimedia.org/wiki/File:Bad_Loipersdorf_-_Therme.JPG",
       "created_from": "SEO_SEQUENCE.md item 397; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-radkersburg",
+      "name": "Bad Radkersburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-radkersburg",
+      "source_file": "functions/[lang]/places/austria/bad-radkersburg.js",
+      "coordinates": {
+        "lat": 46.68773,
+        "lon": 15.98644
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Radkersburg",
+        "de": "Bad Radkersburg",
+        "en": "Bad Radkersburg",
+        "es": "Bad Radkersburg",
+        "fr": "Bad Radkersburg",
+        "it": "Bad Radkersburg",
+        "nl": "Bad Radkersburg"
+      },
+      "aliases": [
+        "Radkersburg",
+        "Bad Radkersburg, Steiermark",
+        "Bad Radkersburg, Styria",
+        "Bad Radkersburg, Austria",
+        "Bad Radkersburg Altstadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace na jihovýchodním okraji Štýrska u řeky Mur a hranice se Slovinskem; není podstránkou jiné obce. Jméno Radkersburg je doloženo roku 1182, městský status roku 1299. Město vyrostlo na obchodní křižovatce mezi uherskými cestami a vodní dopravou po Muru. Od roku 1546 se středověké opevnění přestavovalo na bastionovou pevnost podle italských vzorů; roku 1582 získalo status říšské pevnosti. Po první světové válce rozdělila nová hranice historický městský celek a jižní část připadla Slovinsku. Při vrtu na ropu byl roku 1927 objeven minerální pramen; později se rozvinulo lázeňství a město získalo přívlastek Bad. Historické centrum obdrželo roku 1978 Evropskou zlatou medaili za památkovou péči. Reprezentativní bod a mapový výřez: Rathaus/Hauptplatz, 46.68773,15.98644, zoom 17. Hero fotografie: C.Stadler/Bwag, Bad Radkersburg - Altstadt.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://bad-radkersburg.gv.at/stadt-und-politik/wissenswertes/stadtgeschichte ; https://bad-radkersburg.gv.at/stadt-und-politik/wissenswertes/information-zur-stadt ; https://www.steiermark.com/en/Thermen-Vulkanland/Cities-towns/Bad-Radkersburg_c_841506 ; https://commons.wikimedia.org/wiki/File:Bad_Radkersburg_-_Altstadt.JPG",
+      "created_from": "SEO_SEQUENCE.md item 413; seven-language city landing page"
     },
     {
       "id": "at-bad-schoenau",
