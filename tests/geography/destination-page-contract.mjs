@@ -540,6 +540,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/liezen.js', slug: '/places/austria/liezen', name: 'Liezen', lat: '47.56667', lon: '14.23333', mapLat: '47.5674', mapLon: '14.2380', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/murau.js', slug: '/places/austria/murau', name: 'Murau', lat: '47.1106', lon: '14.1694', mapLat: '47.1106', mapLon: '14.1694', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/feldbach.js', slug: '/places/austria/feldbach', name: 'Feldbach', lat: '46.9545', lon: '15.88845', mapLat: '46.9545', mapLon: '15.88845', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/knittelfeld.js', slug: '/places/austria/knittelfeld', name: 'Knittelfeld', lat: '47.214528', lon: '14.829627', mapLat: '47.214528', mapLon: '14.829627', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
@@ -547,8 +548,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || [  { file: 'austria/knittelfeld.js', slug: '/places/austria/knittelfeld', name: 'Knittelfeld', lat: '47.214528', lon: '14.829627', mapLat: '47.214528', mapLon: '14.829627', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
-]).length
+  const count = (pattern) => (html.match(pattern) || []).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
