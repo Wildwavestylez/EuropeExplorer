@@ -106,6 +106,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/slovensky-tokaj.js', slug: '/places/slovakia/slovensky-tokaj', name: 'Slovenský Tokaj', lat: '48.44312', lon: '21.69138', mapLat: '48.44312', mapLon: '21.69138', entityType: 'Place' },
   { file: 'slovakia/herliansky-gejzir.js', slug: '/places/slovakia/herliansky-gejzir', name: 'Herliansky gejzír', lat: '48.800833', lon: '21.478056', mapLat: '48.800833', mapLon: '21.478056', entityType: 'Place' },
   { file: 'slovakia/morske-oko.js', slug: '/places/slovakia/morske-oko', name: 'Morské oko', lat: '48.91506', lon: '22.19782', mapLat: '48.91506', mapLon: '22.19782', entityType: 'Place' },
+  { file: 'austria/hochrindl.js', slug: '/places/austria/hochrindl', name: 'Hochrindl', lat: '46.860000', lon: '13.994200', mapLat: '46.860000', mapLon: '13.994200', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'slovakia/lubovniansky-hrad-a-skanzen.js', slug: '/places/slovakia/lubovniansky-hrad-a-skanzen', name: 'Ľubovniansky hrad a skanzen', lat: '49.315264', lon: '20.699533', mapLat: '49.3161', mapLon: '20.6977', entityType: 'TouristAttraction' },
   { file: 'slovakia/lupciansky-hrad.js', slug: '/places/slovakia/lupciansky-hrad', name: 'Ľupčiansky hrad', lat: '48.772737', lon: '19.280992', mapLat: '48.772737', mapLon: '19.280992', entityType: 'TouristAttraction' },
