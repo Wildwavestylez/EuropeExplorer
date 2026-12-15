@@ -20,6 +20,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/neusiedl-am-see.js', slug: '/places/austria/neusiedl-am-see', name: 'Neusiedl am See', lat: '47.9491367', lon: '16.8419371', mapLat: '47.950200', mapLon: '16.841300', entityType: 'City' },
   { file: 'austria/eisenstadt.js', slug: '/places/austria/eisenstadt', name: 'Eisenstadt', lat: '47.84565', lon: '16.52327', mapLat: '47.846000', mapLon: '16.522000', entityType: 'City' },
   { file: 'austria/mattersburg.js', slug: '/places/austria/mattersburg', name: 'Mattersburg', lat: '47.738371', lon: '16.401612', mapLat: '47.739753', mapLon: '16.404618', entityType: 'City' },
+  { file: 'austria/oberpullendorf.js', slug: '/places/austria/oberpullendorf', name: 'Oberpullendorf', lat: '47.50126', lon: '16.50546', mapLat: '47.499200', mapLon: '16.506200', entityType: 'City' },
   // Standalone landmark with independent global discovery; no parent town page is created.
   { file: 'austria/burg-rappottenstein.js', slug: '/places/austria/burg-rappottenstein', name: 'Burg Rappottenstein', lat: '48.512000', lon: '15.087890', mapLat: '48.512000', mapLon: '15.087890', entityType: 'TouristAttraction' },
   { file: 'austria/pulkau.js', slug: '/places/austria/pulkau', name: 'Pulkau', lat: '48.7058', lon: '15.8594', mapLat: '48.7058', mapLon: '15.8594', entityType: 'City' },
