@@ -1,5 +1,5 @@
 {
-  "registry_version": 802,
+  "registry_version": 803,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26774,6 +26774,53 @@
       ],
       "editorial_notes": "Samostatná globální památková destinace: románský hrad v obci Maria Enzersdorf, Dolní Rakousko. Počátky kolem roku 1135; Hugo z Liechtensteinu zde nechal postavit obrannou věž a kapli a je považován za předka knížecího rodu. Hrad byl opakovaně zničen při osmanských vpádech v letech 1480, 1529 a 1683. Kníže Jan I. jej získal roku 1807 a obnova pokračovala od roku 1873 v duchu historismu. Reprezentativní bod: 48.092720,16.270370, zoom 17. Hero fotografie: Maria Enzersdorf - Burg Liechtenstein (3).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mariaenzersdorf.gv.at/Burg_Liechtenstein_7 ; https://www.burgliechtenstein.eu/en/the-castle/timeline/ ; https://www.burgliechtenstein.eu/en/ ; https://commons.wikimedia.org/wiki/File:Maria_Enzersdorf_-_Burg_Liechtenstein_(3).JPG",
       "created_from": "SEO_SEQUENCE.md item 331",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-seegrotte-hinterbruehl",
+      "name": "Seegrotte Hinterbrühl",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/seegrotte-hinterbruehl",
+      "source_file": "functions/[lang]/places/austria/seegrotte-hinterbruehl.js",
+      "coordinates": {
+        "lat": 48.08619,
+        "lon": 16.25722
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seegrotte Hinterbrühl",
+        "de": "Seegrotte Hinterbrühl",
+        "en": "Seegrotte Hinterbrühl",
+        "es": "Seegrotte Hinterbrühl",
+        "fr": "Seegrotte Hinterbrühl",
+        "it": "Seegrotte Hinterbrühl",
+        "nl": "Seegrotte Hinterbrühl"
+      },
+      "aliases": [
+        "Seegrotte Hinterbrühl",
+        "Seegrotte",
+        "Schaubergwerk Seegrotte",
+        "Seegrotte Hinterbrühl show mine",
+        "Underground lake Hinterbrühl",
+        "Seegrotte Austria"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace: bývalý sádrovcový důl ve Wagnerkogelu u Hinterbrühlu v Dolním Rakousku. Těžba začala roku 1848; po průniku vody při odstřelu roku 1912 byl důl zatopen a provoz ukončen. Podzemní jezero leží přibližně 60 metrů pod povrchem a má rozlohu asi 6 200 m². Část areálu byla otevřena jako Schaubergwerk v roce 1932; za druhé světové války byly štoly využity pro skrytou výrobu letadel. Dnes jde o technickou památku navštěvovanou s průvodcem, včetně plavby lodí po jezeře. Reprezentativní bod: 48.086190,16.257220, zoom 17. Hero fotografie: Seegrotte Austria 06.JPG, Petr Vilgus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.noemuseen.at/museum/detail/schaubergwerk-seegrotte-hinterbruehl/ ; https://www.wienerwald.info/en/excursions/seegrotte-hinterbruehl ; https://www.hinterbruehl.com/Seegrotte_Hinterbruehl_-_Schaubergwerk_Seegrotte ; https://commons.wikimedia.org/wiki/File:Seegrotte_Austria_06.JPG",
+      "created_from": "SEO_SEQUENCE.md item 332",
       "discovery_scope": "global"
     }
   ],

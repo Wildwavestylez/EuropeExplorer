@@ -473,6 +473,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/traisen.js', slug: '/places/austria/traisen', name: 'Traisen', lat: '48.041360', lon: '15.609190', mapLat: '48.041360', mapLon: '15.609190', entityType: 'City' },
   { file: 'austria/mitterbach-am-erlaufsee.js', slug: '/places/austria/mitterbach-am-erlaufsee', name: 'Mitterbach am Erlaufsee', lat: '47.814730', lon: '15.295740', mapLat: '47.814730', mapLon: '15.295740', entityType: 'City' },
 
+  { file: 'austria/seegrotte-hinterbruehl.js', slug: '/places/austria/seegrotte-hinterbruehl', name: 'Seegrotte Hinterbrühl', lat: '48.086190', lon: '16.257220', mapLat: '48.086190', mapLon: '16.257220', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
