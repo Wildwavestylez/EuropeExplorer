@@ -1,5 +1,5 @@
 {
-  "registry_version": 847,
+  "registry_version": 848,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28686,6 +28686,50 @@
       ],
       "editorial_notes": "Samostatná tržní obec na východním břehu Neziderského jezera v Seewinkelu. První písemná zmínka 1217, kdy uherský král Ondřej II. daroval majetek cisterciáckému klášteru Heiligenkreuz. V Seewinkelu se kvůli nedostatku vodních toků využívaly větrné mlýny; z někdejších sedmi v okolí se zachoval podersdorfský mlýn, přístupný veřejnosti a v soukromém vlastnictví rodiny Lentsch od roku 1849, v provozu do 1926. Maják u přístavu, vysoký přibližně 12 m, sloužil k orientaci a předávání bouřkových varování. Pobřeží je centrem koupání, plachtění a kitesurfingu; obec leží u mokřadů národního parku Neusiedler See–Seewinkel. Reprezentativní bod obce: 47.857090,16.834140; mapový výřez u majáku 47.860681,16.826933, zoom 16. Hero fotografie: Leuchtturm Podersdorf.jpg, Zamb20, Wikimedia Commons, CC BY-SA 4.0, 2016×1512. Zdroje: https://gemeindepodersdorfamsee.at/damals-und-heute/ ; https://www.podersdorfamsee.at/betriebe/leuchtturm-podersdorf/ ; https://www.burgenland.at/service/museen-burgen-und-schloesser-im-burgenland/museum-detail/windmuehle-podersdorf-am-see/ ; https://www.podersdorfamsee.at/der-see/ ; https://commons.wikimedia.org/wiki/File:Leuchtturm_Podersdorf.jpg",
       "created_from": "SEO_SEQUENCE.md item 373; seven-language city landing page"
+    },
+    {
+      "id": "at-lockenhaus",
+      "name": "Lockenhaus",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lockenhaus",
+      "source_file": "functions/[lang]/places/austria/lockenhaus.js",
+      "coordinates": {
+        "lat": 47.40753,
+        "lon": 16.41623
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lockenhaus",
+        "de": "Lockenhaus",
+        "en": "Lockenhaus",
+        "es": "Lockenhaus",
+        "fr": "Lockenhaus",
+        "it": "Lockenhaus",
+        "nl": "Lockenhaus"
+      },
+      "aliases": [
+        "Léka",
+        "Leuca",
+        "Marktgemeinde Lockenhaus"
+      ],
+      "editorial_notes": "Samostatná tržní obec v údolí Güns na úpatí Geschriebensteinu ve středním Burgenlandsku; pět místních částí. Hrad Leuca byl vystavěn kolem roku 1200 na skalním výběžku nad údolím a chránil trasy údolím Güns a dolním údolím Zöbernu; poprvé písemně doložen roku 1242. Tržní právo uděleno roku 1492. Dějiny spojeny s rody Nádasdyů a Esterházyů. Oblast je od roku 1996 součástí přeshraničního přírodního parku Geschriebenstein–Irottkö; obec nabízí pěší, cyklistické a poutní trasy a je známá mezinárodním festivalem komorní hudby. Reprezentativní bod obce: 47.40753,16.41623; mapový výřez u hradu: 47.403850,16.424420, zoom 16. Hero fotografie: Lockenhaus - Burg (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4251×2407. Zdroje: https://lockenhaus.at/unsere-marktgemeinde/wissenswertes/geschichte ; https://lockenhaus.at/unsere-marktgemeinde/information ; https://www.burgenland.info/en/dc/detail/POI/burg-lockenhaus-50 ; https://www.naturpark-geschriebenstein.at/gemeinden/ ; https://commons.wikimedia.org/wiki/File:Lockenhaus_-_Burg_(1).JPG",
+      "created_from": "SEO_SEQUENCE.md item 374; seven-language city landing page"
     }
   ],
   "version": 833
