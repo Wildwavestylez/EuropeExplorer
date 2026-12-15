@@ -60,7 +60,7 @@ test('Gutenstein renders seven localized SSR pages that satisfy the shared page 
 })
 test('Gutenstein hero photo metadata is complete and included in the generated index', () => {
  assert.ok(source.includes('File:Burgruine_Gutenstein.jpg'))
- assert.ok(source.includes('author: "Anton-kurt"')); assert.ok(source.includes('license: "CC BY-SA 3.0 AT"'))
+ assert.ok(source.includes('"author": "Anton-kurt"')); assert.ok(source.includes('"license": "CC BY-SA 3.0 AT"'))
  assert.ok(source.includes('https://creativecommons.org/licenses/by-sa/3.0/at/'))
  assert.ok(photos.photos['at-gutenstein']); assert.equal(photos.photos['at-gutenstein'].author, 'Anton-kurt')
 })
