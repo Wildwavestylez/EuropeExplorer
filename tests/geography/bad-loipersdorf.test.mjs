@@ -1,3 +1,4 @@
+// The geography sync step creates the relation shard before this focused test runs.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
