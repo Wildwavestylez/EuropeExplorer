@@ -16,6 +16,7 @@ const PHOTO = {
 }
 const T = {
   cs: {
+    languageLabel: 'Jazyk',
     locale: 'cs_AT', name: 'Hrad Riegersburg',
     title: 'Hrad Riegersburg – mohutná pevnost na sopečné skále ve Štýrsku | Europe Explorer',
     description: 'Objevte hrad Riegersburg ve Štýrsku: pevnost doloženou roku 1128, čtyři kilometry hradeb a muzea věnovaná dějinám hradu i čarodějnickým procesům.',
@@ -32,6 +33,7 @@ const T = {
     officialLabel: 'Oficiální informace pro návštěvníky', back: 'Zpět do Štýrska'
   },
   de: {
+    languageLabel: 'Sprache',
     locale: 'de_AT', name: 'Burg Riegersburg',
     title: 'Burg Riegersburg – mächtige Festung auf einem Vulkanfelsen | Europe Explorer',
     description: 'Entdecken Sie die Riegersburg in der Steiermark: eine 1128 erstmals erwähnte Festung mit vier Kilometern Wehrmauern und drei Museen.',
@@ -48,6 +50,7 @@ const T = {
     officialLabel: 'Offizielle Besucherinformationen', back: 'Zurück in die Steiermark'
   },
   en: {
+    languageLabel: 'Language',
     locale: 'en_AT', name: 'Riegersburg Castle',
     title: 'Riegersburg Castle – a mighty fortress on a volcanic rock | Europe Explorer',
     description: 'Discover Riegersburg Castle in Styria, first recorded in 1128, with four kilometres of defensive walls and museums exploring its history.',
@@ -64,6 +67,7 @@ const T = {
     officialLabel: 'Official visitor information', back: 'Back to Styria'
   },
   es: {
+    languageLabel: 'Idioma',
     locale: 'es_AT', name: 'Castillo de Riegersburg',
     title: 'Castillo de Riegersburg – fortaleza sobre una roca volcánica | Europe Explorer',
     description: 'Descubre el castillo de Riegersburg, documentado desde 1128, con cuatro kilómetros de murallas y museos sobre la historia de Estiria.',
@@ -80,6 +84,7 @@ const T = {
     officialLabel: 'Información oficial para visitantes', back: 'Volver a Estiria'
   },
   fr: {
+    languageLabel: 'Langue',
     locale: 'fr_AT', name: 'Château de Riegersburg',
     title: 'Château de Riegersburg – forteresse sur un rocher volcanique | Europe Explorer',
     description: 'Découvrez le château de Riegersburg, attesté dès 1128, ses quatre kilomètres de remparts et ses musées consacrés à son histoire.',
@@ -96,6 +101,7 @@ const T = {
     officialLabel: 'Informations officielles aux visiteurs', back: 'Retour en Styrie'
   },
   it: {
+    languageLabel: 'Lingua',
     locale: 'it_AT', name: 'Castello di Riegersburg',
     title: 'Castello di Riegersburg – fortezza su una roccia vulcanica | Europe Explorer',
     description: 'Scopri il castello di Riegersburg, documentato dal 1128, con quattro chilometri di mura difensive e musei dedicati alla sua storia.',
@@ -112,6 +118,7 @@ const T = {
     officialLabel: 'Informazioni ufficiali per i visitatori', back: 'Torna in Stiria'
   },
   nl: {
+    languageLabel: 'Taal',
     locale: 'nl_AT', name: 'Burcht Riegersburg',
     title: 'Burcht Riegersburg – machtige vesting op vulkanisch gesteente | Europe Explorer',
     description: 'Ontdek burcht Riegersburg, voor het eerst vermeld in 1128, met vier kilometer verdedigingsmuren en musea over de geschiedenis.',
@@ -170,7 +177,7 @@ export async function onRequestGet({ params }) {
     '.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px DM Mono,monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}',
     '@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding-top:38px}.story{padding:42px 24px 48px}.visit{padding:32px 24px 42px}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:32px 22px 36px}.hero h1{letter-spacing:-1.8px}.cta{width:100%}.story{padding:34px 22px 42px}.visit-links{flex-direction:column}.visit-links a{justify-content:center}.foot{align-items:flex-start;flex-direction:column}}',
     '</style>', '</head>', '<body><div class="shell">',
-    '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
+    '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="' + esc(t.languageLabel) + '">' + languageLinks + '</nav></header>',
     '<main><section class="hero"><div class="hero-inner">' + breadcrumb + '<div class="hero-grid">',
     '<div class="copy"><p class="kicker">' + esc(t.kicker) + '</p><h1>' + esc(t.name) + '</h1><p class="lead">' + esc(t.lead) + '</p><p class="map-support">' + esc(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + esc(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
     '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="' + PHOTO.width + '" height="' + PHOTO.height + '" alt="' + esc(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + esc(PHOTO.author) + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
