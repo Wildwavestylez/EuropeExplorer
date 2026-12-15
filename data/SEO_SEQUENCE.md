@@ -354,7 +354,7 @@ První společně potvrzené destinace v pořadí výroby:
 337. Semmeringbahn – UNESCO — HOTOVO
 338. Gaming — HOTOVO
 339. Lunz am See — HOTOVO
-340. Herzogenburg
+340. Herzogenburg — HOTOVO
 341. Traismauer
 342. Klosterneuburg
 343. Raabs an der Thaya
