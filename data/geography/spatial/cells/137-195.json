@@ -380,6 +380,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-koflach",
+      "name": "Köflach",
+      "route": "/places/austria/koflach",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.064635,
+        "lon": 15.08316
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Köflach",
+        "de": "Köflach",
+        "en": "Köflach",
+        "es": "Köflach",
+        "fr": "Köflach",
+        "it": "Köflach",
+        "nl": "Köflach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-leoben",
       "name": "Leoben",
       "route": "/places/austria/leoben",
