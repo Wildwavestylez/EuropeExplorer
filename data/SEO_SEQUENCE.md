@@ -247,8 +247,7 @@ První společně potvrzené destinace v pořadí výroby:
 230. Dřevěný chrám sv. Mikuláše v Ruské Bystrej – UNESCO — HOTOVO
 231. Hrad Krásna Hôrka — HOTOVO
 232. Kaštieľ Betliar — HOTOVO
-233. Premonstrátský klášter v Jasově — HOTOVO
-234. Turnianský hrad — HOTOVO
+233. Premonstrátský klášter v Jasově — HOTOVO234. Turnianský hrad — HOTOVO
 235. Hrad Slanec — HOTOVO
 236. Slovenský ráj — HOTOVO
 237. Zádielska tiesňava — HOTOVO
@@ -366,7 +365,7 @@ První společně potvrzené destinace v pořadí výroby:
 349. Bad Schönau — HOTOVO
 350. Myrafälle — HOTOVO
 351. Naturpark Hohe Wand — HOTOVO
-352. Groß Gerungs
+352. Groß Gerungs — HOTOVO
 353. Burg Rappottenstein
 272. Zwettl – včetně Stift Zwettl (klášter zahrnout do městské landing page)
 354. Burgenland – regionální rozcestník
@@ -497,8 +496,7 @@ První společně potvrzené destinace v pořadí výroby:
 479. Lavamünd
 480. Koralpe
 481. Klippitztörl
-482. Saualpe
-483. Horní Rakousko – regionální rozcestník
+482. Saualpe483. Horní Rakousko – regionální rozcestník
 484. Linz
 485. Steyr
 486. Wels
@@ -747,8 +745,7 @@ První společně potvrzené destinace v pořadí výroby:
 729. Kanton Thurgau – kantonální hub
 730. Kanton Ticino – kantonální hub
 731. Kanton Vaud – kantonální hub
-732. Kanton Valais – kantonální hub
-733. Kanton Neuchâtel – kantonální hub
+732. Kanton Valais – kantonální hub733. Kanton Neuchâtel – kantonální hub
 734. Kanton Genève – kantonální hub
 735. Kanton Jura – kantonální hub
 736. Aarau – hlavní město kantonu Aargau a historické centrum
@@ -997,8 +994,7 @@ První společně potvrzené destinace v pořadí výroby:
 980. Vevey – historické město na Ženevském jezeře spojené s Charliem Chaplinem a vinařskou krajinou
 981. Nyon – historické město s římskými kořeny, hradem a výhledy na Ženevské jezero
 982. Avenches – římské město Aventicum s mimořádně zachovaným amfiteátrem a archeologickým dědictvím
-983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO
-984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
+983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
 985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp
 986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda
 987. Höllgrotten Baar – pozoruhodný jeskynní systém s krápníkovou výzdobou v údolí Lorze
@@ -1247,8 +1243,7 @@ První společně potvrzené destinace v pořadí výroby:
 1230. Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO
 1231. Kloster Wessobrunn – historický klášterní areál s barokním prelátstvím a významnou uměleckou tradicí
 1232. Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem
-1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou
-1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury
+1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury
 1235. Deggendorf – okresní město s historickým centrem, radnicí, městskými hradbami a významnými kostely
 1236. Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí
 1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu
