@@ -343,7 +343,7 @@ První společně potvrzené destinace v pořadí výroby:
 326. Maria Taferl — HOTOVO
 327. Laa an der Thaya — HOTOVO
 328. Poysdorf — HOTOVO
-329. Perchtoldsdorf
+329. Perchtoldsdorf — HOTOVO
 330. Schlosspark Laxenburg
 331. Burg Liechtenstein
 332. Seegrotte Hinterbrühl
