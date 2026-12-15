@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-burg-riegersburg",
+      "name": "Burg Riegersburg",
+      "route": "/places/austria/burg-riegersburg",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.006451,
+        "lon": 15.93327
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Riegersburg",
+        "de": "Burg Riegersburg",
+        "en": "Riegersburg Castle",
+        "es": "Castillo de Riegersburg",
+        "fr": "Château de Riegersburg",
+        "it": "Castello di Riegersburg",
+        "nl": "Burcht Riegersburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-erlaufsee",
       "name": "Erlaufsee",
       "route": "/places/austria/erlaufsee",
