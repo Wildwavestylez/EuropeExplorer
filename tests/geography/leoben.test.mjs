@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { onRequestGet } from '../../functions/[lang]/places/austria/leoben.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
@@ -8,6 +9,8 @@ const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austr
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const destinationPhotos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
+const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-leoben.json', import.meta.url), 'utf8'))
+setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
 
 test('Leoben is a standalone Styria city page with seven localized variants', async () => {
   assert.ok(page, 'Leoben is included in the shared destination page contract')
