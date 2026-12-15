@@ -1,5 +1,5 @@
 {
-  "registry_version": 820,
+  "registry_version": 821,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27576,6 +27576,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani o stránku samotných termálních lázní. Prameny ve Fischau se využívaly již v římské době; první písemně doložený lázeňský provoz pochází z roku 1363. Fischau je doloženo jako trh roku 1166 a po přesunu mincovny se zde razily Fischauer Pfennige. Roku 1194 se na shromáždění svolaném Leopoldem V. rozhodlo o založení Wiener Neustadtu. Historické koupaliště bylo založeno roku 1872, rozšířeno za arcivévody Rainera a znovu otevřeno roku 1900; obec je vlastníkem od roku 1992. Bad Fischau a Brunn an der Schneebergbahn byly sloučeny roku 1970. Reprezentativní bod a mapový výřez: historické koupaliště, 47.832450, 16.165720, zoom 16. Hero fotografie: Wolfgang Glock, Bad Fischau Thermalbad Damenbad.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Gedächtnis des Landes, Ortsgeschichte Bad Fischau https://www.gedaechtnisdeslandes.at/orte/ort/bad-fischau/ ; Marktgemeinde Bad Fischau-Brunn https://bad-fischau-brunn.at/ ; Grundlagenstudie zu den Thermalquellen von Bad Fischau, 9. 11. 2022 https://www.fischauer-thermalbad.at/wp-content/uploads/2022/11/221122-Grundlagenstudie-Bad-Fischau-.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Fischau_Thermalbad_Damenbad.JPG.",
       "created_from": "SEO_SEQUENCE.md item 348"
+    },
+    {
+      "id": "at-bad-schoenau",
+      "name": "Bad Schönau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-schoenau",
+      "source_file": "functions/[lang]/places/austria/bad-schoenau.js",
+      "coordinates": {
+        "lat": 47.49463,
+        "lon": 16.23432
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Schönau",
+        "de": "Bad Schönau",
+        "en": "Bad Schönau",
+        "es": "Bad Schönau",
+        "fr": "Bad Schönau",
+        "it": "Bad Schönau",
+        "nl": "Bad Schönau"
+      },
+      "aliases": [
+        "Bad Schönau",
+        "Bad Schoenau",
+        "Schönau im Gebirge",
+        "Bad Schönau, Niederösterreich",
+        "Bad Schönau, Lower Austria",
+        "Bad Schönau, Austria"
+      ],
+      "editorial_notes": "Samostatná městská/obecní destinace v Bucklige Welt, okres Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani samostatnou stránku kostela. Obec je poprvé písemně doložena roku 1264. Opevněný kostel sv. Petra a Pavla byl vystavěn kolem roku 1120; měl trojitou obrannou soustavu, obranné patro, střílny a studnu v lodi. Fresky pocházejí z roku 1320 a byly znovu odkryty roku 1987. Vrt při hledání uhlí narazil roku 1913 v hloubce 286 m na minerální pramen; chemicky byl analyzován roku 1928, koupaliště vzniklo roku 1930. Pramen byl uznán léčivým roku 1953, roku 1954 se Schönau im Gebirge přejmenovalo na Bad Schönau a roku 1973 bylo místo oficiálně uznáno jako Kurort. Mapový bod a výřez: opevněný kostel sv. Petra a Pavla, 47.494630, 16.234320, zoom 16. Hero fotografie: Steindy, Bad Schönau Pfarrkirche und Pfarrheim.jpg, Wikimedia Commons, CC BY-SA 2.0 DE. Zdroje: Kurgemeinde Bad Schönau https://www.badschoenau.at/Unsere_Gemeinde/Wissenswertes_zur_Gemeinde/Geschichte ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/bad-schoenau ; Erzdiözese Wien https://www.erzdioezese-wien.at/pages/pfarren/9366/kraftplaetze/article/110464.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Sch%C3%B6nau_Pfarrkirche_und_Pfarrheim.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 349"
     }
   ],
   "version": 810
