@@ -449,7 +449,7 @@ První společně potvrzené destinace v pořadí výroby:
 432. Spittal an der Drau — HOTOVO
 433. Villach — HOTOVO
 434. Völkermarkt — HOTOVO
-435. Wolfsberg
+435. Wolfsberg — HOTOVO
 436. Ossiacher See a Stift Ossiach – společná destinace
 437. Turracher Höhe
 438. Hochrindl
