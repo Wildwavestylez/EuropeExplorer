@@ -4,6 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/kapfenberg'
 const DESTINATION_ID = 'at-kapfenberg'
 const CENTER = { lat: '47.444167', lon: '15.286389', zoom: '16' }
+// Focus the map on Koloman-Wallisch-Platz, the official representative point for Kapfenberg.
 const SUPPORTED = ["cs","de","en","es","fr","it","nl"]
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/steiermark'
