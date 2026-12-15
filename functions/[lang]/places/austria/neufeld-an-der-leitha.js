@@ -36,7 +36,7 @@ const LANGS = {
     "factLabel": "Věděli jste?",
     "fact": "Neufelder See vzniklo po uzavření povrchového hnědouhelného dolu v roce 1932.",
     "imageAlt": "Hodinová věž v Neufeldu an der Leitha, připomínka průmyslového rozvoje města.",
-    "story": "Neufeld an der Leitha vyrostl na severu Burgenlandska nedaleko řeky Leithy. Osadu založil hrabě z Nádasdy v letech 1648–1653; její další vývoj však brzy změnila industrializace. Na počátku 19. století se v okolí začalo těžit hnědé uhlí a železnice otevřela cestu novým podnikům. Roku 1886 zde vznikla chemická továrna, později také velká jutová továrna. Když byl povrchový důl v roce 1932 uzavřen, přestalo se odčerpávat podzemní vody a těžební jáma se postupně naplnila. Tak vzniklo dnešní Neufelder See, které se stalo novým centrem rekreace a místní ekonomiky. Průmyslovou minulost připomíná hodinová věž, zatímco městský park a břeh jezera ukazují, jak se Neufeld proměnil. Roku 1997 získal status města."
+    "story": "Neufeld an der Leitha vyrostl na severu Burgenlandska nedaleko řeky Leithy. Osadu založil hrabě z Nádasdy v letech 1648–1653; její další vývoj však brzy změnila industrializace. Na počátku 19. století se v okolí začalo těžit hnědé uhlí a železnice otevřela cestu novým podnikům. Roku 1886 zde vznikla chemická továrna, později také velká jutová továrna. Když byl povrchový důl v roce 1932 uzavřen, přestala se odčerpávat podzemní voda a těžební jáma se postupně naplnila. Tak vzniklo dnešní Neufelder See, které se stalo novým centrem rekreace a místní ekonomiky. Průmyslovou minulost připomíná hodinová věž, zatímco městský park a břeh jezera ukazují, jak se Neufeld proměnil. Roku 1997 získal status města."
   },
   "de": {
     "locale": "de_AT",
