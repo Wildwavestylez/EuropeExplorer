@@ -436,7 +436,7 @@ První společně potvrzené destinace v pořadí výroby:
 419. Köflach — HOTOVO
 420. Bärnbach — HOTOVO
 421. Ligist — HOTOVO
-422. Maria Lankowitz
+422. Maria Lankowitz — HOTOVO
 423. Gleisdorf
 424. Birkfeld
 425. Sankt Ruprecht an der Raab
