@@ -25,6 +25,7 @@ test('Leoben is a standalone Styria city page with seven localized variants', as
   assert.equal(destinationPhotos.photos?.['at-leoben']?.license, 'CC BY-SA 4.0')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.equal(relationShard.locales?.[locale]?.length, 8, 'Leoben has eight generated nearest destinations for ' + locale)
+    assert.equal(relationShard.locales?.[locale]?.[0]?.id, 'at-bruck-an-der-mur', 'Bruck an der Mur is the nearest city to Leoben for ' + locale)
   }
 
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
