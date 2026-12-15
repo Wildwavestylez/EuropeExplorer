@@ -2,14 +2,25 @@ import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
 installRelationAssetFetch()
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
+import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
+import { readFileSync } from 'node:fs'
+
+const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
+const registryRecord = registry.destinations.find(item => item.id === 'at-loretto')
+const contractRecord = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austria/loretto')
 
 test('Loretto page uses its verified basilica photograph, map focus and pilgrimage history', async () => {
+  assert.ok(registryRecord, 'Loretto exists in the canonical destination registry')
+  assert.equal(registryRecord.route, '/places/austria/loretto')
+  assert.deepEqual(registryRecord.supported_languages, SUPPORTED_DESTINATION_LOCALES)
+  assert.ok(contractRecord, 'Loretto is included in the shared seven-locale page contract')
   const route = await import(new URL('../../functions/[lang]/places/austria/loretto.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')
     const html = await response.text()
+    const failures = inspectDestinationHtml(html, { locale, slug: contractRecord.slug, name: contractRecord.name, lat: contractRecord.lat, lon: contractRecord.lon, mapLat: contractRecord.mapLat, mapLon: contractRecord.mapLon, entityType: contractRecord.entityType })
+    assert.deepEqual(failures, [], locale + ' shared page contract: ' + failures.join(', '))
     assert.ok(html.includes('Basilika_Loretto1.JPG'), locale + ' verified basilica photograph is present')
     assert.ok(html.includes('C.Stadler/Bwag') && html.includes('CC BY-SA 3.0 AT'), locale + ' photo attribution and license are present')
     assert.ok(html.includes('country=AT'), locale + ' map deep link targets Austria')
