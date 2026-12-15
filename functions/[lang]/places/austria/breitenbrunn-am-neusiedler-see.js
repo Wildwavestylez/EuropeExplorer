@@ -26,17 +26,17 @@ const LANGS = {
     "locale": "cs_AT",
     "country": "Rakousko",
     "region": "Burgenlandsko",
-    "title": "Breitenbrunn am Neusiedler See – historická strážní věž a pannon­ská krajina | Europe Explorer",
-    "description": "Poznejte Breitenbrunn u Neziderského jezera: středověkou Wehrturm s muzeem, pannon­ské dvory, vinné sklepy a příběh tržní obce.",
+    "title": "Breitenbrunn am Neusiedler See – historická strážní věž a panonská krajina | Europe Explorer",
+    "description": "Poznejte Breitenbrunn u Neziderského jezera: středověkou Wehrturm s muzeem, panonské dvory, vinné sklepy a příběh tržní obce.",
     "kicker": "Pannon­ská obec pod strážní věží u Neziderského jezera",
-    "lead": "Breitenbrunn spojuje středověkou obrannou věž, staré vinné sklepy a pannon­ské dvory s krajinou Neziderského jezera. Jeho příběh začíná u studny, která dala obci jméno.",
+    "lead": "Breitenbrunn spojuje středověkou obrannou věž, staré vinné sklepy a panonské dvory s krajinou Neziderského jezera. Jeho příběh začíná u studny, která dala obci jméno.",
     "support": "Na mapě Europe Exploreru prozkoumáte historické centrum kolem Wehrturm i cestu k jezeru.",
     "cta": "Prozkoumat Breitenbrunn na mapě",
     "storyTitle": "Věž, která střeží příběh obce",
     "factLabel": "Věděli jste?",
     "fact": "Wehrturm pochází ze 13. století a od roku 1969 v ní sídlí muzeum s nejstarším dochovaným věžním hodinovým strojem v Burgenlandsku.",
     "imageAlt": "Historická obranná věž Wehrturm v obci Breitenbrunn am Neusiedler See.",
-    "story": "Breitenbrunn am Neusiedler See vyrostlo kolem studny, která dala obci jméno. První písemná zmínka o místě zvaném Praittnprun pochází z roku 1257. Jeho dějiny nebyly vždy klidné: mezi lety 1597 a 1748 vesnice čtyřikrát vyhořela, přesto si uchovala výrazné stopy pannon­ské lidové architektury – uzavřené dvory, měšťanské domy, kamenné detaily a historické vinné sklepy. Roku 1689 získala tržní právo. Nejvýraznější dominantou je Wehrturm, původně obytná věž ze 13. století, později přestavěná na obrannou stavbu. Dnes v ní sídlí třípatrové muzeum založené roku 1969. Uchovává mimo jiné stroj nejstarších dochovaných věžních hodin v Burgenlandsku a kostru jeskynního medvěda z nedalekého Windenu. K příběhu místa patří také barokní kostel svaté Kunhuty z roku 1675 a starý opevněný hřbitov."
+    "story": "Breitenbrunn am Neusiedler See vyrostlo kolem studny, která dala obci jméno. První písemná zmínka o místě zvaném Praittnprun pochází z roku 1257. Jeho dějiny nebyly vždy klidné: mezi lety 1597 a 1748 vesnice čtyřikrát vyhořela, přesto si uchovala výrazné stopy panonské lidové architektury – uzavřené dvory, měšťanské domy, kamenné detaily a historické vinné sklepy. Roku 1689 získala tržní právo. Nejvýraznější dominantou je Wehrturm, původně obytná věž ze 13. století, později přestavěná na obrannou stavbu. Dnes v ní sídlí třípatrové muzeum založené roku 1969. Uchovává mimo jiné stroj nejstarších dochovaných věžních hodin v Burgenlandsku a kostru jeskynního medvěda z nedalekého Windenu. K příběhu místa patří také barokní kostel svaté Kunhuty z roku 1675 a starý opevněný hřbitov."
   },
   "de": {
     "locale": "de_AT",
