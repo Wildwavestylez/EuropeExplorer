@@ -1,7 +1,7 @@
 {
-  "registry_version": 911,
+  "registry_version": 912,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T19:10:06.718Z",
+  "updated_at": "2026-12-15T19:45:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -31075,6 +31075,56 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Weiz ve východním Štýrsku; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Poloha v údolí Raabu a na starých cestách souvisí s významným římským osídlením; archeologické nálezy dokládají také pravěkou kontinuitu. Farnost je písemně doložena roku 1229, tržní status roku 1284. Dominantou historického centra je městský farní kostel sv. Vavřince, jehož dnešní podoba navazuje na pozdně gotickou stavbu kolem roku 1500 a pozdější rozšíření v letech 1670–1672 a 1891–1894. Mariánský sloup na Hauptplatzu byl vztyčen roku 1665; radnice na Florianiplatzu pochází z roku 1894. Železniční spojení od roku 1872 podpořilo hospodářský rozvoj a městská práva Gleisdorf získal roku 1920. Současná identita Solarstadt odkazuje na solární energii a inovace. Reprezentativní mapový bod: Stadtpfarrkirche St. Laurentius, 47.10573,15.71042, zoom 16. Hero fotografie: Kirche am Hauptplatz Gleisdorf.jpg, Niki.L, Wikimedia Commons, CC BY-SA 4.0, 1678×1678. Zdroje: https://www.gleisdorf.at/ (Geschichte der Stadt auf einen Blick; Rundgänge & Touren; Stadtpfarrkirche; Rathaus-Florianiplatz; Mariensäule-Hauptplatz); https://www.steiermark.com/de/Oststeiermark/Regionen/Gleisdorf ; https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1414/Pfarre_Gleisdorf ; https://commons.wikimedia.org/wiki/File:Kirche_am_Hauptplatz_Gleisdorf.jpg",
       "created_from": "SEO_SEQUENCE.md item 423; seven-language city landing page"
+    },
+    {
+      "id": "at-katerloch-grasslhoehle",
+      "name": "Katerloch a Grasslhöhle",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/katerloch-grasslhoehle",
+      "source_file": "functions/[lang]/places/austria/katerloch-grasslhoehle.js",
+      "coordinates": {
+        "lat": 47.249108,
+        "lon": 15.550264
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Katerloch a Grasslhöhle",
+        "de": "Katerloch und Grasslhöhle",
+        "en": "Katerloch and Grassl Cave",
+        "es": "Katerloch y cueva Grassl",
+        "fr": "Katerloch et grotte de Grassl",
+        "it": "Katerloch e grotta Grassl",
+        "nl": "Katerloch en Grasslhöhle"
+      },
+      "aliases": [
+        "Katerloch",
+        "Grasslhöhle",
+        "Grassl Cave",
+        "Katerloch Cave",
+        "Tropfsteinhöhle Katerloch",
+        "Tropfsteinhöhle Grasslhöhle",
+        "Katerloch und Grasslhöhle",
+        "Naaser Höhlenweg",
+        "Dürntal caves"
+      ],
+      "editorial_notes": "Jedna společná přírodní destinace zahrnující dvě samostatné zpřístupněné krasové jeskyně Katerloch a Grasslhöhle v Dürntalu, obec Naas, okres Weiz, Štýrsko; nejde o městskou mateřskou stránku ani o dvě oddělené SEO stránky. Grasslhöhle byla objevena přibližně kolem roku 1750 a písemně zmíněna roku 1816; místní turistické zdroje ji označují za nejstarší rakouskou výstavní jeskyni. Katerloch je doložen nejpozději roku 1837. Od roku 1950 obě jeskyně pronajímali a zpřístupňovali Hermann a Regina Hoferovi; Grasslhöhle byla slavnostně otevřena veřejnosti v červenci 1952. V Katerlochu objevili Fantasiehalle (1952), Zauberreich a Seeparadies (1955); přírodní památkou byl prohlášen 27. 3. 1954 a jako výstavní jeskyně slavnostně otevřen 8. 6. 1958. Geologický podklad tvoří devonský Schöckelkalk starý nejméně 350 milionů let. Naaser Höhlenweg propojuje obě jeskyně okružní trasou přibližně 7 km / 3 h. Souřadnice Katerloch 47.25316,15.55064; Grasslhöhle 47.2450556,15.5498889; reprezentativní bod společné destinace je střed mezi oběma vchody 47.249108,15.550264, mapový zoom 15. Hero fotografie: Katerloch.JPG, Koch Werner Klaus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.katerloch.at/index.php/10-die-hoehle ; https://www.katerloch.at/en/the-cave/geology/ ; https://www.katerloch.at/en/guided-tour/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/grasslhoehle/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/katerloch/ ; https://www.tourismus-weiz.at/natur-aktiv/wandern-laufen/wandern/naaser-hoehlenweg/ ; https://commons.wikimedia.org/wiki/File:Katerloch.JPG",
+      "created_from": "SEO_SEQUENCE.md item 426; seven-language combined cave destination page",
+      "discovery_scope": "global"
     }
   ],
   "version": 849
