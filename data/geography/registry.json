@@ -1,5 +1,5 @@
 {
-  "registry_version": 831,
+  "registry_version": 832,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27991,7 +27991,55 @@
       "editorial_notes": "Samostatná městská destinace a správní centrum středního Burgenlandska. Území má doložené osídlení staré přibližně 7 000 let; keltské a římské železářství. Město vzniklo na konci 10. století jako uherská pohraniční strážní osada. Roku 1853 zde vznikl daňový úřad, 1854 správní úřad; město získalo městská práva roku 1975. Nejstarší dochovaná stavba je františkánská kaple z roku 1707. Raci ze Stoober Bachu se prodávali i na vídeňských trzích a dali místním přezdívku Krebsler. Jazykové tradice: německá, maďarská a chorvatská. Reprezentativní souřadnice města 47.50126,16.50546; mapový výřez historického jádra a františkánské kaple 47.499200,16.506200 zoom 16. Hero fotografie: Oberpullendorf - Franziskuskirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4287×2858. Zdroje: https://www.oberpullendorf.gv.at/rathaus-stadt/geschichte/ ; https://www.oberpullendorf.gv.at/wirtschaft-tourismus/tourismus/ ; https://www.oberpullendorf.gv.at/ ; https://commons.wikimedia.org/wiki/File:Oberpullendorf_-_Franziskuskirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 358; seven-language city landing page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-oberwart",
+      "name": "Oberwart",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/oberwart",
+      "source_file": "functions/[lang]/places/austria/oberwart.js",
+      "coordinates": {
+        "lat": 47.28762,
+        "lon": 16.21324
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberwart",
+        "de": "Oberwart",
+        "en": "Oberwart",
+        "es": "Oberwart",
+        "fr": "Oberwart",
+        "it": "Oberwart",
+        "nl": "Oberwart"
+      },
+      "aliases": [
+        "Oberwart",
+        "Fels-Eör",
+        "Felsőőr",
+        "Felsöör",
+        "Borta",
+        "Erba",
+        "Stadtgemeinde Oberwart"
+      ],
+      "editorial_notes": "Samostatná městská destinace a významné centrum jižního Burgenlandska. První písemná zmínka 1327 jako Fels-Eör; původně uherská pohraniční strážní osada. Marktrecht 1841, okresní sídlo od 1864, železniční spojení Pinkafeld–Oberwart–Szombathely od 1888. Městská práva udělena 6. 7. 1939 v době nacistického režimu; historický kontext je nutné uvádět citlivě a bez glorifikace. Roku 1921 Pál Prónay vyhlásil z balkonu okresního soudu krátce existující Leitha-Banat. Historická jazyková a kulturní rozmanitost zahrnuje německou, maďarskou, chorvatskou a romskou komunitu; za nacistického režimu byli židovští obyvatelé a Romové pronásledováni a deportováni. Reprezentativní bod: Hauptplatz/Rathaus 47.28762,16.21324; mapový výřez centra zoom 16. Hero fotografie: Oberwart - Ortszentrum.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4866×2772. Zdroje: https://www.oberwart.gv.at/stadt/stadtinformation-geschichte ; https://www.oberwart.gv.at/leben/freizeit-tourismus ; https://www.oberwart.net/ ; https://commons.wikimedia.org/wiki/File:Oberwart_-_Ortszentrum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 359; seven-language city landing page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 810
+  "version": 832
 }
