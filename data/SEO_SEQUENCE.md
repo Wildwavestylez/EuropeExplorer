@@ -453,7 +453,7 @@ První společně potvrzené destinace v pořadí výroby:
 436. Ossiacher See a Stift Ossiach – společná destinace — HOTOVO
 437. Turracher Höhe — HOTOVO
 438. Hochrindl — HOTOVO
-439. Nassfeld
+439. Nassfeld — HOTOVO
 440. Lesachtal
 441. Garnitzenklamm
 442. Mauthner Klamm
