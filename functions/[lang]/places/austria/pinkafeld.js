@@ -1,6 +1,8 @@
 import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 
+// Standalone Pinkafeld city page; no parent-city or local landmark cluster.
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/pinkafeld'
 const DESTINATION_ID = 'at-pinkafeld'
