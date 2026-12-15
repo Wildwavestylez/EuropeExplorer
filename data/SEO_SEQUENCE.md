@@ -1469,4 +1469,5 @@ První společně potvrzené destinace v pořadí výroby:
 1457. St. Georgen Bayreuth – samostatná SEO podstránka barokní městské čtvrti s Ordenskirche, Matrosengasse a dochovanou urbanistickou strukturou
 1458. Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou
 1459. Felsengarten Sanspareil – celoročně volně přístupná historická skalní zahrada s bizarními skalními útvary, jeskyněmi a romantickým zahradním divadlem
+1460. Markgräfliches Opernhaus Bayreuth – samostatná SEO podstránka města Bayreuth; mimořádně zachovalé barokní dvorní divadlo zapsané na seznam UNESCO World Heritage v roce 2012
 <!-- SEQUENCE_END -->
