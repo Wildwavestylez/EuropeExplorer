@@ -1,5 +1,5 @@
 {
-  "registry_version": 835,
+  "registry_version": 836,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -530,6 +530,53 @@
         "Kruppstadt Berndorf"
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, v údolí Triestingu. Místní název Perindorf je písemně doložen roku 1133. Město se v 19. století proměnilo díky kovozpracujícímu průmyslu; továrna na kovové zboží vznikla roku 1843 a pod vedením Arthura Kruppa se rozvinula v mezinárodně významný podnik. Průmyslový rozvoj formoval dělnické čtvrti, školy, kostely a divadlo. Stadttheater navrhli Hermann Helmer a Ferdinand Fellner; stavba probíhala 1897–1898 a slavnostní otevření se konalo 27. 9. 1899. Výraznou dominantou města je Margaretenkirche (1910–1917, Ludwig Baumann). Berndorfer Stilklassen tvoří dvanáct školních tříd zařízených v různých historických stylech; krupp stadt museum dokumentuje dějiny průmyslu a rodiny Kruppů. Guglzipf nabízí lesní stezky a vyhlídky nad údolím. Reprezentativní bod města 47.94278,16.10361; hero map view je zaměřen na divadlo a historické jádro. Zdroje: Stadtgemeinde Berndorf – Geschichte https://www.berndorf.gv.at/Rathaus/Wissenswertes/Geschichte ; Sehenswürdigkeiten https://www.berndorf.gv.at/Tourismus_Freizeit/Kultur_Tourismus/Sonstiges_Sehenswertes ; Berndorfer Stilklassen https://www.berndorf.gv.at/Berndorfer_Stilklassen_3 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/berndorf ; Wikimedia Commons – Stadttheater Berndorf, C.Stadler/Bwag, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Berndorf_-_Stadttheater_(b).JPG."
+    },
+    {
+      "id": "at-breitenbrunn-am-neusiedler-see",
+      "name": "Breitenbrunn am Neusiedler See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+      "source_file": "functions/[lang]/places/austria/breitenbrunn-am-neusiedler-see.js",
+      "coordinates": {
+        "lat": 47.94546,
+        "lon": 16.733216
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Breitenbrunn am Neusiedler See",
+        "de": "Breitenbrunn am Neusiedler See",
+        "en": "Breitenbrunn am Neusiedler See",
+        "es": "Breitenbrunn am Neusiedler See",
+        "fr": "Breitenbrunn am Neusiedler See",
+        "it": "Breitenbrunn am Neusiedler See",
+        "nl": "Breitenbrunn am Neusiedler See"
+      },
+      "aliases": [
+        "Breitenbrunn",
+        "Breitenbrunn am Neusiedlersee",
+        "Praittnprun",
+        "Fertőszéleskút",
+        "Breitenbrunn am See",
+        "Marktgemeinde Breitenbrunn"
+      ],
+      "editorial_notes": "Tržní obec v okrese Eisenstadt-Umgebung, Burgenland, na západním břehu Neziderského jezera. První písemná zmínka jako Praittnprun z roku 1257. Roku 1689 získala tržní právo. Obec mezi 1597 a 1748 čtyřikrát vyhořela. Dominantou je Wehrturm: původně obytná věž ze 13. století, později opevněná; muzeum od roku 1969, se strojem nejstarších dochovaných věžních hodin v Burgenlandsku a kostrou jeskynního medvěda z Windenu. Historická architektura zahrnuje pannon­ské dvory a vinné sklepy; kostel sv. Kunhuty byl postaven roku 1675 a leží v částečně zachovaném opevněném kostelním dvoře. Reprezentativní bod: Wehrturm, Prangerstraße 61/1, 47.945460,16.733216. Hero foto: Wehrturm in Breitenbrunn (3).jpg, Krzysztof Golik, Wikimedia Commons, CC BY-SA 4.0, 2520×5063. Zdroje: https://breitenbrunn-neusiedlersee.at/Geschichtliches.html ; https://breitenbrunn-neusiedlersee.at/Sehenswertes.html ; https://www.burgenland.info/en/dc/detail/POI/tower-museum-1 ; https://commons.wikimedia.org/wiki/File:Wehrturm_in_Breitenbrunn_%283%29.jpg",
+      "created_from": "SEO_SEQUENCE.md item 363; seven-language city landing page"
     },
     {
       "id": "at-bruck-an-der-leitha",
