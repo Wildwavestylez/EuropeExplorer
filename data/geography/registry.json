@@ -1,5 +1,5 @@
 {
-  "registry_version": 883,
+  "registry_version": 884,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15T14:00:00+01:00",
   "supported_languages": [
@@ -29971,7 +29971,50 @@
       "editorial_notes": "Samostatná městská landing page pro obec Stubenberg am See ve východním Štýrsku; běžná globální destinace, nikoli mateřská stránka památkového clusteru. Obec leží v údolí Feistritz mezi Kulmem a Buchkogelem. Historické Schloss Stubenberg má původ ve 13. století a v 16. století bylo přestavěno na zámek. Stubenbergsee je umělá vodní plocha o rozloze přibližně 40 ha, vzniklá v letech 1968–1971 a otevřená roku 1971. V obci se dále nacházejí Schloss Schielleiten a Schloss Herberstein. Souřadnice destinace 47.24439,15.80198 odpovídají sídlu Stubenberg am See; mapový výřez 47.237,15.801 zoom 14 propojuje obec s jezerem. Hero foto: C.Stadler/Bwag, Wikimedia Commons, File:Stubenberg - See.JPG, CC BY-SA 4.0. Zdroje: https://www.stubenberg.gv.at/ ; https://www.stubenberg.gv.at/freizeit-kultur/sehenswuerdigkeiten/schloss-stubenberg/ ; https://www.stubenberg.gv.at/freizeit-kultur/aktivitaeten/stubenbergsee/ ; https://oststeiermark.at/gemeinde/stubenberg/ ; https://commons.wikimedia.org/wiki/File:Stubenberg_-_See.JPG",
       "created_from": "SEO_SEQUENCE.md item 402",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-vorau",
+      "name": "Vorau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/vorau",
+      "source_file": "functions/[lang]/places/austria/vorau.js",
+      "coordinates": {
+        "lat": 47.40737,
+        "lon": 15.88919
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vorau",
+        "de": "Vorau",
+        "en": "Vorau",
+        "es": "Vorau",
+        "fr": "Vorau",
+        "it": "Vorau",
+        "nl": "Vorau"
+      },
+      "aliases": [
+        "Vorau",
+        "Marktgemeinde Vorau"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Vorau ve východním Štýrsku; běžná globální destinace, nikoli mateřská stránka památkového clusteru. Město leží v krajině mezi masivem Wechsel a vrchem Masenberg. První písemná zmínka o místě pochází z roku 1149; augustiniánský klášter založil markrabě Otakar III. roku 1163 a Vorau získalo tržní právo roku 1280. Dominantou je barokní Stift Vorau s kostelem přestavěným v letech 1660–1662 a knihovnou dokončenou roku 1731. Historické centrum připomíná stará radnice na Rathausplatz. Reprezentativní souřadnice města 47.40737,15.88919 odpovídají radnici; mapový výřez 47.4045,15.8897 zoom 15 propojuje historické centrum s klášterním areálem. Hero foto: C.Stadler/Bwag, Wikimedia Commons, File:Vorau - Stift.JPG, CC BY-SA 4.0. Zdroje: https://www.vorau.at/gemeinde/historisches-ueber-vorau ; https://www.vorau.at/tourismus-freizeit ; https://www.vorau.at/tourismus-freizeit/kultur/stift ; https://www.stift-vorau.at/pfarre/4035/stiftundorden/geschichte ; https://commons.wikimedia.org/wiki/File:Vorau_-_Stift.JPG",
+      "created_from": "SEO_SEQUENCE.md item 403",
+      "discovery_scope": "global"
     }
   ],
-  "version": 844
+  "version": 845
 }
