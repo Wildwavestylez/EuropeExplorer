@@ -54,6 +54,7 @@ test('All seven localized pages satisfy the shared SSR contract and story length
     assert.ok(decoded.length >= 700 && decoded.length <= 800, locale + ': story length ' + decoded.length)
     assert.ok(html.includes('width="1280" height="836"'), locale + ': uncropped natural photo dimensions')
     assert.ok(html.includes('href="/' + locale + '/places/austria"'), locale + ': implemented country breadcrumb')
+    assert.ok(html.includes('href="/' + locale + '/places/austria/kaernten"'), locale + ': implemented Carinthia breadcrumb')
   }
 })
 
