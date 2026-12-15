@@ -1,7 +1,7 @@
 {
-  "registry_version": 907,
+  "registry_version": 908,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T18:05:00.000Z",
+  "updated_at": "2026-12-15T17:43:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -30831,7 +30831,57 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku. Sklářská huť byla založena roku 1805 a rozvoj hnědouhelných ložisek u Oberdorfu přinesl průmyslovou proměnu; roku 1988 se konala štýrská zemská výstava Glas & Kohle. Bärnbach získal městská práva roku 1977. Hlavní dominantou je kostel sv. Barbory, postavený 1948–1950 a přetvořený v letech 1987–1988 podle konceptu Friedensreicha Hundertwassera ve spolupráci s architektem Manfredem Fuchsbichlerem; dvanáct bran symbolizuje ekumenismus a toleranci. Dalšími významnými místy jsou Stölzle Glas-Center s muzeem skla a renesanční Schloss Alt-Kainach s hradním muzeem. Reprezentativní bod i mapový střed: 47.070260,15.125580 (kostel sv. Barbory), zoom 17. Hero fotografie: WTK Bärnbach 20266534.jpg, Z thomas, Wikimedia Commons, CC BY-SA 4.0, 7536×5024. Zdroje: https://baernbach.gv.at/geschichte-zahlen-daten-fakten/ ; https://baernbach.gv.at/friedensreich-hundertwasser/ ; https://baernbach.gv.at/tourismus/ ; https://www.hundertwasser.at/english/oeuvre/arch/arch_st-barbara.php ; https://commons.wikimedia.org/wiki/File:WTK_B%C3%A4rnbach_20266534.jpg",
       "created_from": "SEO_SEQUENCE.md item 420; seven-language city landing page"
+    },
+    {
+      "id": "at-ligist",
+      "name": "Ligist",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ligist",
+      "source_file": "functions/[lang]/places/austria/ligist.js",
+      "coordinates": {
+        "lat": 46.99309,
+        "lon": 15.20795
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ligist",
+        "de": "Ligist",
+        "en": "Ligist",
+        "es": "Ligist",
+        "fr": "Ligist",
+        "it": "Ligist",
+        "nl": "Ligist"
+      },
+      "aliases": [
+        "Ligist",
+        "Marktgemeinde Ligist",
+        "Ligist Markt",
+        "Ligist, Steiermark",
+        "Ligist, Styria",
+        "Ligist, Austria",
+        "Burgruine Lubgast",
+        "Veste Lubgast",
+        "Schilcherweinstraße"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Voitsberg v západním Štýrsku; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. První písemná zmínka pochází z roku 1173 pod slovanským jménem Luibegast. Roku 1273 vysvětil salcburský arcibiskup Bernhard II. zdejší kostel; hrad Lubgast byl rytířským sídlem. Císař Fridrich III. povýšil Ligist na trh 9. prosince 1464; originál listiny se dochoval. Hamry podél potoka Ligistbach připomínají řemeslnou minulost. Na Dietenbergu jsou archeologické pozůstatky keltského výšinného sídliště z doby kolem 300 př. n. l. Vinařská identita souvisí s odrůdou Blauer Wildbacher, z níž se vyrábí růžový Schilcher; oficiální obecní chronologie uvádí její příchod do Ligistu v roce 1664. Reprezentativní mapový bod: historické centrum / Ligist Markt, 46.99309,15.20795, zoom 16. Hero fotografie: Ligist Marktort 03.jpg, pohled z hradní zříceniny na hlavní obec, Liuthalas, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://www.ligist.gv.at/gemeinde/unsere-gemeinde/ ; https://www.ligist.gv.at/gemeinde/unsere-gemeinde/chronik/geschichte/ ; https://www.ligist.gv.at/gemeinde/unsere-gemeinde/sehenswertes/ ; https://mapcarta.com/N240089139 ; https://commons.wikimedia.org/wiki/File:Ligist_Marktort_03.jpg",
+      "created_from": "SEO_SEQUENCE.md item 421; seven-language city landing page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 846
+  "version": 847
 }
