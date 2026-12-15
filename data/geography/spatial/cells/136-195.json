@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-feldbach",
+      "name": "Feldbach",
+      "route": "/places/austria/feldbach",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9545,
+        "lon": 15.88845
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Feldbach",
+        "de": "Feldbach",
+        "en": "Feldbach",
+        "es": "Feldbach",
+        "fr": "Feldbach",
+        "it": "Feldbach",
+        "nl": "Feldbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-leibnitz",
       "name": "Leibnitz",
       "route": "/places/austria/leibnitz",
