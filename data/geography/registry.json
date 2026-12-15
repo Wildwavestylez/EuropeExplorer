@@ -1,5 +1,5 @@
 {
-  "registry_version": 843,
+  "registry_version": 844,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28504,6 +28504,54 @@
       ],
       "editorial_notes": "Tržní obec v okrese Güssing v jižním Burgenlandsku. První písemná zmínka jako „Stegraifepach“ z roku 1289; maďarské jméno Szentelek doloženo roku 1333. Mýtní úřad a tržní význam doložen roku 1391, tržní právo znovu potvrzeno roku 1583. Rod Batthyányů: renesanční kastel nechal Adam Batthyány vystavět roku 1636; dnes zde sídlí regionální a telegrafní muzeum. Starý kostel sv. Jiljí a moderní kostel sv. Ducha, vysvěcený roku 1974. Termální voda objevena průzkumným vrtem roku 1989, lázně otevřeny 1998. Reprezentativní bod města: 47.15972, 16.16639 (47°09′35″ N, 16°09′59″ E, geografický bod Stegersbach dle Wikimedia Commons). Mapový výřez míří na dvojici starého a nového kostela: 47.161486, 16.159333, zoom 16 (souřadnice nové farní církve dle Wikimedia Commons). Hero fotografie „Alt und Neu Kirche Stegersbach.JPG“, Nxr-at, Wikimedia Commons, CC BY-SA 4.0, originál 6000×4000; použitý asset 1280×853. Zdroje: https://gemeinde.stegersbach.at/de/gemeinde/geschichte/ ; https://gemeinde.stegersbach.at/de/gemeinde/die-gemeinde/ ; https://www.stegersbach.at/die-region/stegersbach ; https://www.stegersbach.at/therme-stegersbach/geschichte ; https://commons.wikimedia.org/wiki/Category:Stegersbach ; https://commons.wikimedia.org/wiki/File:Alt_und_Neu_Kirche_Stegersbach.JPG",
       "created_from": "SEO_SEQUENCE.md item 369; seven-language city landing page"
+    },
+    {
+      "id": "at-burg-forchtenstein",
+      "name": "Burg Forchtenstein",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-forchtenstein",
+      "source_file": "functions/[lang]/places/austria/burg-forchtenstein.js",
+      "coordinates": {
+        "lat": 47.709739,
+        "lon": 16.331689
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Forchtenstein",
+        "de": "Burg Forchtenstein",
+        "en": "Forchtenstein Castle",
+        "es": "Castillo de Forchtenstein",
+        "fr": "Château de Forchtenstein",
+        "it": "Castello di Forchtenstein",
+        "nl": "Kasteel Forchtenstein"
+      },
+      "aliases": [
+        "Burg Forchtenstein",
+        "Forchtenstein Castle",
+        "Castle Forchtenstein",
+        "Castillo de Forchtenstein",
+        "Château de Forchtenstein",
+        "Castello di Forchtenstein",
+        "Kasteel Forchtenstein"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce a bez přiřazení pod Mattersburg; discovery_scope global, parent_id null. Hrad byl založen hrabaty z Mattersburgu na počátku 14. století na východním svahu Rosaliengebirge ke kontrole důležité silnice Wiener Neustadt–Sopron. V roce 1626 přešlo panství do vlastnictví Esterházyů; roku 1635 přidali obranný pás. Kníže Paul I. Esterházy založil v roce 1692 kunstkameru/klenotnici; část sbírky zůstala v původních historických skříních. Hrad uchovává významnou soukromou zbrojní sbírku. Souřadnice 47.709739,16.331689 odpovídají lokalizaci památky na Wikimedia Commons a GIS záznamu Bundesdenkmalamt. Hero fotografie: Haeferl, Forchtenstein - Burg Forchtenstein.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.bda.gv.at/dam/jcr:06717738-0236-4caf-a505-3ed42f71e228/Forchtenstein_Burg_Denkmalanlage.pdf ; https://esterhazy.at/en/forchtenstein-castle/visitor-information-forchtenstein-castle ; https://esterhazy.at/en/exhibitions/esterh%C3%A1zy-treasure-chamber ; https://commons.wikimedia.org/wiki/File:Forchtenstein_-_Burg_Forchtenstein.jpg",
+      "created_from": "SEO_SEQUENCE.md item 370",
+      "discovery_scope": "global"
     }
   ],
   "version": 833
