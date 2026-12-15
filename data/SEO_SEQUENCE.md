@@ -388,7 +388,7 @@ První společně potvrzené destinace v pořadí výroby:
 371. Frauenkirchen — HOTOVO
 372. Illmitz — HOTOVO
 373. Podersdorf am See — HOTOVO
-374. Lockenhaus
+374. Lockenhaus — HOTOVO
 375. Lutzmannsburg
 376. Bad Tatzmannsdorf
 377. Pinkafeld
