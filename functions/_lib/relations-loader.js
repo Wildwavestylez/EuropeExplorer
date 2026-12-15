@@ -40,4 +40,3 @@ export async function getDestinationRelations(id) {
   if (!result) relationCache.delete(id)
   return result
 }
-
