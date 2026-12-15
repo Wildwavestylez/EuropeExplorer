@@ -1,5 +1,5 @@
 {
-  "registry_version": 825,
+  "registry_version": 826,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27807,6 +27807,52 @@
         "Burg Rappottenstein im Waldviertel"
       ],
       "editorial_notes": "Standalone landmark page; no parent town page is created. Uses the global destination network as an independent destination."
+    },
+    {
+      "id": "at-neusiedl-am-see",
+      "name": "Neusiedl am See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/neusiedl-am-see",
+      "source_file": "functions/[lang]/places/austria/neusiedl-am-see.js",
+      "coordinates": {
+        "lat": 47.9491367,
+        "lon": 16.8419371
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neusiedl am See",
+        "de": "Neusiedl am See",
+        "en": "Neusiedl am See",
+        "es": "Neusiedl am See",
+        "fr": "Neusiedl am See",
+        "it": "Neusiedl am See",
+        "nl": "Neusiedl am See"
+      },
+      "aliases": [
+        "Neusiedl am See",
+        "Neusiedl",
+        "Niusidel",
+        "Sumbotheil",
+        "Nezsider"
+      ],
+      "editorial_notes": "Městská destinace na severním břehu Neziderského jezera, sídlo okresní správy. První známá písemná zmínka 1209 jako Sumbotheil; později Niusidel. Tržní právo 1517, městská práva 1926. Tabor-Ruine je středověká stavba ze 14./15. století; původní funkce (obytný hrad nebo obranná věž) není jistá. Roku 1708 byla opevněna během kuruckého povstání a zničena. Kalvarienberg je přírodní památka s křížovou cestou a kaplí; městská síť pěších tras přesahuje 20 km. Reprezentativní bod: Hauptplatz 47.9491367,16.8419371; mapový výřez 47.950200,16.841300 zoom 15. Hero foto: Neusiedl am See, Ausztria - panoramio.jpg, autor SamuT, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/stadtgeschichte/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/ruine-tabor/ ; https://www.neusiedlamsee.at/tourismus/sport-freizeit/wandern/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/kalvarienberg/ ; https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/zahlen-fakten/ ; https://commons.wikimedia.org/wiki/File:Neusiedl_am_See,_Ausztria_-_panoramio.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 355",
+      "discovery_scope": "global"
     }
   ],
   "version": 810
