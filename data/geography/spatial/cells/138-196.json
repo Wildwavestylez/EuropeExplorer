@@ -349,6 +349,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-klosterneuburg",
+      "name": "Klosterneuburg",
+      "route": "/places/austria/klosterneuburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.307735,
+        "lon": 16.326379
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klosterneuburg",
+        "de": "Klosterneuburg",
+        "en": "Klosterneuburg",
+        "es": "Klosterneuburg",
+        "fr": "Klosterneuburg",
+        "it": "Klosterneuburg",
+        "nl": "Klosterneuburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-korneuburg",
       "name": "Korneuburg",
       "route": "/places/austria/korneuburg",
