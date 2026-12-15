@@ -29,6 +29,8 @@ Some initial significance tiers and destination classifications are provisional 
 4. Set `record_status` and `publication_status` accurately. Do not mark a page `published` until its production URL has been verified.
 5. Add `parent_id` only when the parent record already exists in this registry. Use `null` when no registered parent exists.
 6. Set the supported languages that are actually implemented; do not claim a locale exists merely because it is globally supported.
+
+Before using the incremental `--add` path, verify that the existing source-index shards pass `npm run geography:source-index:check`. Matching registry versions and destination counts alone do not prove that generated shard contents are current. If the check finds stale data, use the approved full spatial/source-index/relation regeneration; never repair generated shards by hand.
 7. Validate the JSON against `registry.schema.json` and check for duplicate IDs, routes, and likely duplicate places before committing.
 
 The registry has no fixed destination count, country count, or fixed tier ceiling. Adding a record must remain a data-only operation; it must not require changing generator source code.
