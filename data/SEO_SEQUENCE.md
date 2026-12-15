@@ -352,7 +352,7 @@ První společně potvrzené destinace v pořadí výroby:
 335. Reichenau an der Rax — HOTOVO
 336. Raxalpe — HOTOVO
 337. Semmeringbahn – UNESCO — HOTOVO
-338. Gaming
+338. Gaming — HOTOVO
 339. Lunz am See
 340. Herzogenburg
 341. Traismauer
