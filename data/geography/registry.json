@@ -1,7 +1,7 @@
 {
-  "registry_version": 887,
+  "registry_version": 888,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T14:40:00+01:00",
+  "updated_at": "2026-12-15T15:00:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -30153,6 +30153,56 @@
       ],
       "editorial_notes": "Samostatná městská destinace zaměřená na historické jádro Bad Schwanbergu v okrese Deutschlandsberg v západním Štýrsku, nikoli na celý správní obvod a všechny připojené místní části. Historické centrum leží na terase nad údolím Schwarze Sulm; hlavní náměstí se rozšiřuje od úzkého vstupu ke klášternímu areálu a nad ním se na svahu zvedá Josefikirche. Zemská evidence vede Schwanberg jako právně chráněnou památkovou zónu od 15. 12. 1980 (vyhlášení 9. 2. 1981). Kapucínský klášter vznikl po požáru roku 1680; hrabě Falbenhaupt daroval ruiny kapucínům roku 1706. Klášterní kostel uchovává hlavní oltářní obraz od Johanna Vituse Hauckha z roku 1709. Stavba Josefikirche začala roku 1685 kolem staré hradní strážní věže. Název obce byl úředně změněn ze Schwanberg na Bad Schwanberg s účinností od 1. 4. 2020. Reprezentativní bod: radnice na Hauptplatz 6, 46.756483, 15.199771; mapový výřez: hlavní náměstí a pohled ke Josefikirche, 46.757014, 15.200364, zoom 16. Hero fotografie: 8541 Bad Schwanberg, Hauptplatz 01 2023-04-29.jpg, Hangman'sDeath, Wikimedia Commons, CC0 1.0, zobrazená verze 960×1214. Zdroje: https://www.umwelt.steiermark.at/cms/beitrag/10025554/686638/ ; https://www.bad-schwanberg.gv.at/Kapuzinerkloster_und_Klosterkirche_Schwanberg ; https://www.bad-schwanberg.gv.at/system/web/gelbeseite.aspx?detailonr=225327011&menuonr=225200982&sprache=1 ; https://ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_ST_20200317_22/LGBLA_ST_20200317_22.html ; https://commons.wikimedia.org/wiki/File:8541_Bad_Schwanberg,_Hauptplatz_01_2023-04-29.jpg",
       "created_from": "SEO_SEQUENCE.md item 406; seven-language city landing page"
+    },
+    {
+      "id": "at-gross-sankt-florian",
+      "name": "Groß Sankt Florian",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gross-sankt-florian",
+      "source_file": "functions/[lang]/places/austria/gross-sankt-florian.js",
+      "coordinates": {
+        "lat": 46.82265,
+        "lon": 15.31735
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß Sankt Florian",
+        "de": "Groß Sankt Florian",
+        "en": "Groß Sankt Florian",
+        "es": "Groß Sankt Florian",
+        "fr": "Groß Sankt Florian",
+        "it": "Groß Sankt Florian",
+        "nl": "Groß Sankt Florian"
+      },
+      "aliases": [
+        "Groß Sankt Florian",
+        "Groß St. Florian",
+        "Groß-St. Florian",
+        "Gross Sankt Florian",
+        "Gross St Florian",
+        "Marktgemeinde Groß Sankt Florian",
+        "Groß Sankt Florian, Steiermark",
+        "Groß Sankt Florian, Styria",
+        "Groß Sankt Florian, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace zaměřená na historické jádro Marktgemeinde Groß Sankt Florian v okrese Deutschlandsberg v západním Štýrsku, nikoli na celý územní celek a všech 16 katastrálních obcí. Místo je doloženo roku 1056 pod jménem Gumprechtstätten; kostel a kněz roku 1136; tržní status roku 1380. Farní kostel sv. Floriána má gotické rozšíření kolem 1350, síťovou klenbu z roku 1522, barokní přestavbu od 1711 a dnešní vnější podobu z let 1869–1873. V Grünau byla archeologicky odkryta římská vila; mezi nálezy je stříbrný pohár s reliéfy římského vozového závodu, vystavený ve Štýrském hasičském muzeu. Muzeum sídlí v bývalém Markushofu ze 16. století, původně církevní správní budově; muzeum bylo otevřeno roku 1995. Reprezentativní bod: Marktgemeindeamt/Rathaus, 46.822650,15.317350; mapový výřez: farní kostel sv. Floriána a okolní Marktplatz, 46.823282,15.315920, zoom 16. Hero fotografie: Groß St Florian Kirche groß.jpg, Josef Moser, Wikimedia Commons, CC BY-SA 3.0, zobrazená verze 960×1430. Zdroje: https://www.gross-st-florian.at/GemeindeLeben/Gemeinde/Geschichte ; https://grossstflorian.graz-seckau.at/ ; https://www.feuerwehrmuseum.at/sammlungen ; https://www.feuerwehrmuseum.at/ueber-uns ; https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf.pdf#page=100 ; https://commons.wikimedia.org/wiki/File:Gro%C3%9F_St_Florian_Kirche_gro%C3%9F.jpg",
+      "created_from": "SEO_SEQUENCE.md item 407; seven-language city landing page"
     }
   ],
   "version": 846
