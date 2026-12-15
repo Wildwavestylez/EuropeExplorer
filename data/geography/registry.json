@@ -1,5 +1,5 @@
 {
-  "registry_version": 860,
+  "registry_version": 861,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29230,6 +29230,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v jižním Štýrsku mezi řekami Mur a Sulm. Jméno Lipnizza je poprvé písemně doloženo roku 970. Tržní osada vznikla v první polovině 12. století pod hradem salcburských arcibiskupů; její tržiště se vyvinulo v dnešní Hauptplatz. Nedaleký Frauenberg byl sídlem keltského oppida; v sousední obci Wagna se nacházelo římské město Flavia Solva, které získalo městská práva kolem roku 70 n. l. za Vespasiana. Schloss Seggau na kopci nad městem vznikl jako hrad salcburských arcibiskupů ve 12. století a roku 1218 se stal sídlem štýrských biskupů. Leibnitz získal městská práva 27. dubna 1913. Reprezentativní mapový bod: Hauptplatz / Rathaus, 46.781637,15.539059, zoom 17. Hero fotografie: Leibnitz - Schloss Seggau (a).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 3840×2201 (thumbnail). Zdroje: https://newsroom.leibnitz.at/wp-content/uploads/2025/02/OBK-LEIBNITZ-2024.pdf ; https://seggau.com/en/castle/ ; https://commons.wikimedia.org/wiki/File:Leibnitz_-_Schloss_Seggau_%28a%29.JPG",
       "created_from": "SEO_SEQUENCE.md item 384; seven-language city landing page"
+    },
+    {
+      "id": "at-murau",
+      "name": "Murau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/murau",
+      "source_file": "functions/[lang]/places/austria/murau.js",
+      "coordinates": {
+        "lat": 47.1106,
+        "lon": 14.1694
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Murau",
+        "de": "Murau",
+        "en": "Murau",
+        "es": "Murau",
+        "fr": "Murau",
+        "it": "Murau",
+        "nl": "Murau"
+      },
+      "aliases": [
+        "Murau",
+        "Stadtgemeinde Murau",
+        "Murau, Steiermark",
+        "Murau, Styria",
+        "Murau, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku, správní centrum okresu Murau; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Ulrich von Liechtenstein založil sídlo kolem roku 1270; první doložená zmínka je z tohoto období. Městská práva získalo 7. 9. 1298. Středověké město se rozvíjelo na obou březích řeky Mur; na jižním břehu vznikly Nový trh a hrad Grünfels. Dnešní renesanční zámek byl vystavěn v letech 1628–1643 hrabětem Georgem Ludwigem ze Schwarzenbergu na místě staršího hradu. Gotický farní kostel sv. Matouše má počátky kolem roku 1284; dochovaly se části hradeb a dvě městské brány. Reprezentativní bod: 47.1106,14.1694; mapový výřez 47.1106,14.1694, zoom 16. Hero fotografie: Murau - Schloss (a).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4790×3594. Zdroje: https://www.murau.gv.at/geschichte-murau ; https://www.murau.gv.at/schloss-murau ; https://www.murau.gv.at/stadtpfarrkirche1 ; https://www.bda.gv.at/dam/jcr:b593ab80-8109-47ef-9ba7-4d29d32308ab/Murau_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Murau_-_Schloss_(a).JPG",
+      "created_from": "SEO_SEQUENCE.md item 387; seven-language city landing page"
     }
   ],
   "version": 837
