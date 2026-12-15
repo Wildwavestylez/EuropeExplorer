@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-blumau",
+      "name": "Bad Blumau",
+      "route": "/places/austria/bad-blumau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.11667,
+        "lon": 16.05
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Blumau",
+        "de": "Bad Blumau",
+        "en": "Bad Blumau",
+        "es": "Bad Blumau",
+        "fr": "Bad Blumau",
+        "it": "Bad Blumau",
+        "nl": "Bad Blumau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bad-fischau-brunn",
       "name": "Bad Fischau-Brunn",
       "route": "/places/austria/bad-fischau-brunn",
