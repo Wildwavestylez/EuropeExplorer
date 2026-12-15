@@ -27,6 +27,7 @@ test("Herzogenburg has seven localized SSR pages and global discovery data",asyn
  assert.equal(destination.deployment_verified,false);
  assert.equal(relationShard.destination_id,destination.id);
  for(const lang of locales)assert.equal(relationShard.locales[lang]?.length,8,lang+" has eight nearest destinations");
+ for(const lang of locales){const peers=relationShard.locales[lang];assert.ok(peers.every(peer=>peer.id!==destination.id),lang+" excludes itself");assert.deepEqual(peers.map(peer=>peer.distance_km),[...peers].map(peer=>peer.distance_km).sort((a,b)=>a-b),lang+" peers are distance ordered");}
  assert.deepEqual(destination.coordinates,{lat:48.28521,lon:15.69537});
  assert.deepEqual(destination.supported_languages,locales);
  assert.ok(region.destination_ids.includes(destination.id));
