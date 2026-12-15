@@ -30,6 +30,9 @@ test('Voitsberg has seven localized SSR city pages and global discovery data', a
   assert.equal(destinationPhotos.photos?.['at-voitsberg']?.license, 'CC BY-SA 4.0')
   for (const locale of ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']) {
     assert.equal(relationShard.locales?.[locale]?.length, 8, locale + ' has eight nearest destinations')
+    const neighbourIds = relationShard.locales[locale].map(item => item.id)
+    assert.equal(new Set(neighbourIds).size, 8, locale + ' nearest destinations are unique')
+    assert.ok(!neighbourIds.includes('at-voitsberg'), locale + ' discovery excludes the current destination')
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/austria/voitsberg'), locale + ': sitemap entry')
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
@@ -40,6 +43,7 @@ test('Voitsberg has seven localized SSR city pages and global discovery data', a
     assert.ok(html.includes('Herzi Pinki') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and licence')
     assert.ok(html.includes('width="4916" height="3456"'), locale + ' uncropped hero image dimensions')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' global discovery section')
+    for (const neighbour of relationShard.locales[locale]) assert.ok(html.includes('href="/' + locale + neighbour.route + '"'), locale + ' links to ' + neighbour.id)
     assert.doesNotMatch(html, /destination-local-landmarks/, locale + ' no invented local landmark cluster')
     const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)?.[1] || ''
     const plainStory = story.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
