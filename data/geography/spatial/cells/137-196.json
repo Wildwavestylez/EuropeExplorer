@@ -200,8 +200,8 @@
       "country_code": "AT",
       "type": "city",
       "coordinates": {
-        "lat": 47.169295,
-        "lon": 16.006871
+        "lat": 47.169939,
+        "lon": 16.008828
       },
       "supported_languages": [
         "cs",
@@ -437,6 +437,37 @@
         "fr": "Frauenkirchen",
         "it": "Frauenkirchen",
         "nl": "Frauenkirchen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-friedberg",
+      "name": "Friedberg",
+      "route": "/places/austria/friedberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.44156,
+        "lon": 16.05785
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedberg",
+        "de": "Friedberg",
+        "en": "Friedberg",
+        "es": "Friedberg",
+        "fr": "Friedberg",
+        "it": "Friedberg",
+        "nl": "Friedberg"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
