@@ -1,5 +1,5 @@
 {
-  "registry_version": 808,
+  "registry_version": 809,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -1010,6 +1010,54 @@
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Fischaturm na Hauptplatz 48.118910,16.611170; mapový výřez zoom 16. Město leží na soutoku Fischy a Dunaje. Římský kastel Aequinoctium je uváděn jako předpokládaný, nikoli archeologicky potvrzený. Fischaturm je dominantou a sídlem vlastivědného muzea; letecká historie souvisí s k. u. k. Militär-Aëronautische Anstalt 1908–1918.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-gaming",
+      "name": "Gaming",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gaming",
+      "source_file": "functions/[lang]/places/austria/gaming.js",
+      "coordinates": {
+        "lat": 47.92281,
+        "lon": 15.08101
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gaming",
+        "de": "Gaming",
+        "en": "Gaming",
+        "es": "Gaming",
+        "fr": "Gaming",
+        "it": "Gaming",
+        "nl": "Gaming"
+      },
+      "aliases": [
+        "Gaming",
+        "Gaming, Austria",
+        "Gaming, Lower Austria",
+        "Gaming, Niederösterreich",
+        "Gaming, Mostviertel",
+        "Kartause Gaming",
+        "Marienthron"
+      ],
+      "editorial_notes": "Samostatná městská destinace a tržní obec v údolí horní Erlaufy v Mostviertelu, v okrese Scheibbs. Sídlo se v pramenech objevuje kolem roku 1260. Jeho dějiny zásadně utvářela kartouza Marienthron, založená roku 1330 vévodou Albrechtem II. a Johankou z Pfirtu; klášterní kostel byl vysvěcen roku 1342 a kartouza zrušena roku 1782 za Josefa II. Obec leží na historické obchodní cestě mezi štýrským Erzbergem a alpským podhůřím; v okolí se nachází Ötscher a přírodní park Ötscher-Tormäuer. Reprezentativní bod: severní část kartouzy Marienthron 47.922810,15.081010; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Gaming - Kartause (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://gaming.gv.at/Unsere_Gemeinde ; https://gaming.gv.at/Kartause_Gaming ; https://www.gedaechtnisdeslandes.at/orte/ort/gaming ; https://commons.wikimedia.org/wiki/File:Gaming_-_Kartause_(2).JPG",
+      "created_from": "SEO_SEQUENCE.md item 338"
     },
     {
       "id": "at-ganserndorf",
@@ -2970,6 +3018,53 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-puchberg-am-schneeberg",
+      "name": "Puchberg am Schneeberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/puchberg-am-schneeberg",
+      "source_file": "functions/[lang]/places/austria/puchberg-am-schneeberg.js",
+      "coordinates": {
+        "lat": 47.78956,
+        "lon": 15.91241
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Puchberg am Schneeberg",
+        "de": "Puchberg am Schneeberg",
+        "en": "Puchberg am Schneeberg",
+        "es": "Puchberg am Schneeberg",
+        "fr": "Puchberg am Schneeberg",
+        "it": "Puchberg am Schneeberg",
+        "nl": "Puchberg am Schneeberg"
+      },
+      "aliases": [
+        "Puchberg",
+        "Puchberg am Schneeberg",
+        "Puchberg am Schneeberg, Lower Austria",
+        "Puchberg am Schneeberg, Niederösterreich",
+        "Puchberg, Austria",
+        "Puchberg, Bezirk Neunkirchen"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 334",
+      "editorial_notes": "Tržní obec v okrese Neunkirchen v Dolním Rakousku, ležící v údolí pod Schneebergem (2 076 m), nejvyšším horským masivem Dolního Rakouska. Hlavní sídlo leží přibližně v 585 m n. m.; obec má dlouhou zemědělskou tradici a v 19. století se rozvinula jako letní a klimatické letovisko pro návštěvníky z Vídně. Železniční trať z Wiener Neustadtu dorazila do Puchbergu 15. dubna 1897; ozubnicová Schneebergbahn byla otevřena v úsecích Puchberg–Baumgartner 1. června a Baumgartner–Hochschneeberg 25. září 1897. Reprezentativní bod: centrum obce 47.789560, 15.912410; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Puchberg am Schneeberg.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.puchberg.at/ ; https://www.schneebergbahn.at/geschichte-historie ; https://region-schneebergland.at/gemeinden/puchberg-am-schneeberg/ ; https://www.noe.gv.at/noe/Puchberg_am_Schneeberg.html ; https://commons.wikimedia.org/wiki/File:Puchberg_am_Schneeberg.JPG."
+    },
+    {
       "id": "at-pulkau",
       "name": "Pulkau",
       "country_code": "AT",
@@ -3016,6 +3111,98 @@
       "editorial_notes": "Samostatná městská destinace na severozápadním okraji Weinviertelu, v přechodové krajině k Waldviertelu. První písemná zmínka o farnosti Pulkau pochází z roku 1080; patronátní právo přešlo roku 1155 na vídeňský Schottenstift a v této době se začal stavět kostel sv. Michaela. Vinařství je doloženo roku 1216, tržní právo Pulkau získal roku 1308 a městský znak se dvěma vinnými poháry roku 1437; městský status získal až roku 1985. Hlavní památky: románský kostel sv. Michaela s mohutnou obrannou věží, kruhový karner z 1. poloviny 13. století, historická radnice s renesančním jádrem a barokním průčelím z roku 1659 a gotický kostel Nejsvětější Krve s pozoruhodným křídlovým oltářem dokončeným kolem roku 1515. Reprezentativní mapový bod Rathausplatz/Stadtamt 48.7058,15.8594, mapový výřez zoom 16 pokrývá historické centrum a kostelní návrší. Hero fotografie: GuentherZ, GuentherZ 2015-06-04 (15) Pulkau Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.pulkau.gv.at/Tourismus/Geschichte ; https://www.pulkau.gv.at/Pfarrkirche_St_Michael_4 ; https://www.pulkau.gv.at/Kirche_zum_kostbaren_Blut_Christi_1 ; https://www.pulkau.gv.at/Karner_2 ; https://www.pulkau.gv.at/Rathaus_5 ; https://www.pulkau.gv.at/Wein_und_Obstgaerten ; https://www.bda.gv.at/dam/jcr%3Ae90bd4de-a6ef-4c67-83a2-a5bf87c27d93/Pulkau_Altstadt_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:GuentherZ_2015-06-04_(15)_Pulkau_Pfarrkirche.JPG. Hero/map framing: town hall square 48.7058,15.8594, zoom 16. Turistická organizace Weinviertel řadí Pulkau mezi své vinařské a kulturní obce a potvrzuje jeho polohu na rozhraní Waldviertelu a Weinviertelu. Zdroj: https://www.weinviertel.at/en/municipality/pulkau.",
       "created_from": "SEO_SEQUENCE.md item 300",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-raxalpe",
+      "name": "Raxalpe",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/raxalpe",
+      "source_file": "functions/[lang]/places/austria/raxalpe.js",
+      "coordinates": {
+        "lat": 47.717083,
+        "lon": 15.778416
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Raxalpe",
+        "de": "Raxalpe",
+        "en": "Rax Alps",
+        "es": "Macizo del Rax",
+        "fr": "Massif du Rax",
+        "it": "Massiccio del Rax",
+        "nl": "Raxmassief"
+      },
+      "aliases": [
+        "Rax",
+        "Raxalpe",
+        "Rax Alps",
+        "Rax-Schneeberg-Gruppe",
+        "Rax massif"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 336",
+      "editorial_notes": "Samostatná přírodní horská destinace na pomezí Dolního Rakouska a Štýrska, součást Severních vápencových Alp. Hlavní návštěvnický vstup je horní stanice Rax-Seilbahn v nadmořské výšce 1 547 m, souřadnice 47.717083, 15.778416. Lanovka z Hirschwangu byla 9. června 1926 otevřena jako první osobní visutá lanová dráha v Rakousku. Nejvyšším bodem masivu je Heukuppe (2 007 m; 47.689119, 15.689238). Vysokohorská plošina nabízí trasy k chatě Ottohaus (1 644 m), vyhlídce Höllentalaussicht a dalším chatám. Mapový deep link se zaměřuje na horní stanici a hlavní přístupovou část plošiny (zoom 12), nikoli na vzdálený vrchol Heukuppe. Hero foto: Iswoar, Raxalpe 01.JPG, Wikimedia Commons, CC BY-SA 3.0, 6000×4000. Zdroje: https://www.raxalpe.com/rax-seilbahn/historisches/wie-es-zum-bau-der-rax-seilbahn-gekommen-ist ; https://www.raxalpe.com/100jahre-raxseilbahn ; https://www.oebb.at/de/tickets-kundenkarten/freizeit-urlaub/oebb-plus/niederoesterreich/raxalpe ; https://www.outdooractive.com/en/poi/rax-schneeberg-gruppe/heukuppe-gipfel-der-rax-2007m/5680082/ ; https://commons.wikimedia.org/wiki/File:Raxalpe_01.JPG"
+    },
+    {
+      "id": "at-reichenau-an-der-rax",
+      "name": "Reichenau an der Rax",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/reichenau-an-der-rax",
+      "source_file": "functions/[lang]/places/austria/reichenau-an-der-rax.js",
+      "coordinates": {
+        "lat": 47.69985,
+        "lon": 15.83889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reichenau an der Rax",
+        "de": "Reichenau an der Rax",
+        "en": "Reichenau an der Rax",
+        "es": "Reichenau an der Rax",
+        "fr": "Reichenau an der Rax",
+        "it": "Reichenau an der Rax",
+        "nl": "Reichenau an der Rax"
+      },
+      "aliases": [
+        "Reichenau an der Rax",
+        "Reichenau/Rax",
+        "Reichenau an der Rax, Lower Austria",
+        "Reichenau an der Rax, Niederösterreich",
+        "Reichenau, Bezirk Neunkirchen"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 335",
+      "editorial_notes": "Tržní obec v okrese Neunkirchen v Dolním Rakousku, v údolí řeky Schwarza pod masivem Rax. Zámek Reichenau má počátky v závěru 12. století; sloužil jako panské sídlo, později jako správní centrum a od zemské výstavy 2003 jako kulturní a výstavní místo. Stálá expozice představuje vývoj od pravěkého a historického hornictví k mezinárodnímu lázeňskému a festivalovému místu. V 19. století se Reichenau stalo vyhledávaným cílem vídeňské letní společnosti; dnešní identitu doplňují Reichenau Festival a lanovka Rax-Seilbahn v části Hirschwang. Reprezentativní bod: Schloss Reichenau, 47.699850, 15.838890; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Reichenau an der Rax - Schloss.JPG, Wikimedia Commons, CC BY-SA 4.0, 3937×2784. Zdroje: https://www.reichenau.at/sites/schloss-reichenau ; https://www.noemuseen.at/museum/detail/schloss-reichenau/ ; https://reichenau.at/index_tourismus.html ; https://commons.wikimedia.org/wiki/File:Reichenau_an_der_Rax_-_Schloss.JPG"
     },
     {
       "id": "at-retz",
@@ -3539,6 +3726,55 @@
       "discovery_scope": "global",
       "created_from": "SEO_SEQUENCE.md item 333",
       "editorial_notes": "Obec a alpské letovisko v okrese Neunkirchen v Dolním Rakousku. Hlavní sídlo leží přibližně v 950 m n. m. a obec byla založena roku 1919. Zásadní proměnu oblasti přinesla Semmeringská železnice, postavená v letech 1848–1854 podle projektu Carla Rittera von Ghega; 41km horská trať je od roku 1998 na seznamu UNESCO. Železniční spojení podnítilo vznik hotelové a vilové kolonie od roku 1879; Südbahnhotel otevřel roku 1882 a Panhans roku 1888. Reprezentativní bod: Gemeindeamt, Hochstraße 1, 47.633130, 15.830150; mapový výřez zoom 15 se středem u obecního úřadu. Hero fotografie: Veronika.szappanos, Wikimedia Commons, Semmering, Austria.jpg, CC BY-SA 4.0. Zdroje: https://semmering.at/en/tourism/sights/ ; https://semmering.at/en/tourism/world-cultural-heritage-semmering-railway/ ; https://semmering.at/en/our-community/history/ ; https://www.niederoesterreich.gv.at/noe/Semmering.html ; https://whc.unesco.org/en/list/785 ; https://commons.wikimedia.org/wiki/File:Semmering,_Austria.jpg."
+    },
+    {
+      "id": "at-semmeringbahn-unesco",
+      "name": "Semmeringbahn – UNESCO",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/semmeringbahn-unesco",
+      "source_file": "functions/[lang]/places/austria/semmeringbahn-unesco.js",
+      "coordinates": {
+        "lat": 47.648778,
+        "lon": 15.827972
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semmeringská železnice – UNESCO",
+        "de": "Semmeringbahn – UNESCO-Welterbe",
+        "en": "Semmering Railway – UNESCO",
+        "es": "Ferrocarril de Semmering – UNESCO",
+        "fr": "Chemin de fer de Semmering – UNESCO",
+        "it": "Ferrovia del Semmering – UNESCO",
+        "nl": "Semmeringspoorweg – UNESCO"
+      },
+      "aliases": [
+        "Semmeringbahn",
+        "Semmering Railway",
+        "Semmeringeisenbahn",
+        "Semmering Railway UNESCO World Heritage",
+        "UNESCO-Welterbe Semmeringbahn",
+        "Ligne de chemin de fer de Semmering",
+        "Ferrovia del Semmering",
+        "Semmering Mountain Railway"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 337",
+      "editorial_notes": "Samostatná meziregionální železniční památka UNESCO, nikoli obec Semmering. Horská trať dlouhá 41 km mezi Gloggnitz (Dolní Rakousko) a Mürzzuschlag (Štýrsko), postavená 1848–1854 podle projektu Carla Rittera von Ghega. UNESCO zápis 1998, kritéria (ii) a (iv); 14 tunelů, 16 viaduktů a více než 100 klenutých průchodů podle UNESCO/Österreichische UNESCO-Kommission. Reprezentativní bod vlastnosti: UNESCO souřadnice 47.648778,15.827972; mapový výřez zaměřen na viadukt Kalte Rinne, 47.657130,15.805550, zoom 14. Hero fotografie: C.Stadler/Bwag, Breitenstein - Semmeringbahn, Viadukt Kalte Rinne.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://whc.unesco.org/en/list/785 ; https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/semmeringeisenbahn/ ; https://www.bda.gv.at/themen/unesco-welterbe/semmering.html ; https://commons.wikimedia.org/wiki/File:Breitenstein_-_Semmeringbahn,_Viadukt_Kalte_Rinne.JPG"
     },
     {
       "id": "at-spanish-riding-school",
@@ -26867,195 +27103,7 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-puchberg-am-schneeberg",
-      "name": "Puchberg am Schneeberg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/puchberg-am-schneeberg",
-      "source_file": "functions/[lang]/places/austria/puchberg-am-schneeberg.js",
-      "coordinates": {
-        "lat": 47.78956,
-        "lon": 15.91241
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Puchberg am Schneeberg",
-        "de": "Puchberg am Schneeberg",
-        "en": "Puchberg am Schneeberg",
-        "es": "Puchberg am Schneeberg",
-        "fr": "Puchberg am Schneeberg",
-        "it": "Puchberg am Schneeberg",
-        "nl": "Puchberg am Schneeberg"
-      },
-      "aliases": [
-        "Puchberg",
-        "Puchberg am Schneeberg",
-        "Puchberg am Schneeberg, Lower Austria",
-        "Puchberg am Schneeberg, Niederösterreich",
-        "Puchberg, Austria",
-        "Puchberg, Bezirk Neunkirchen"
-      ],
-      "discovery_scope": "global",
-      "created_from": "SEO_SEQUENCE.md item 334",
-      "editorial_notes": "Tržní obec v okrese Neunkirchen v Dolním Rakousku, ležící v údolí pod Schneebergem (2 076 m), nejvyšším horským masivem Dolního Rakouska. Hlavní sídlo leží přibližně v 585 m n. m.; obec má dlouhou zemědělskou tradici a v 19. století se rozvinula jako letní a klimatické letovisko pro návštěvníky z Vídně. Železniční trať z Wiener Neustadtu dorazila do Puchbergu 15. dubna 1897; ozubnicová Schneebergbahn byla otevřena v úsecích Puchberg–Baumgartner 1. června a Baumgartner–Hochschneeberg 25. září 1897. Reprezentativní bod: centrum obce 47.789560, 15.912410; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Puchberg am Schneeberg.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.puchberg.at/ ; https://www.schneebergbahn.at/geschichte-historie ; https://region-schneebergland.at/gemeinden/puchberg-am-schneeberg/ ; https://www.noe.gv.at/noe/Puchberg_am_Schneeberg.html ; https://commons.wikimedia.org/wiki/File:Puchberg_am_Schneeberg.JPG."
-    },
-    {
-      "id": "at-reichenau-an-der-rax",
-      "name": "Reichenau an der Rax",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/reichenau-an-der-rax",
-      "source_file": "functions/[lang]/places/austria/reichenau-an-der-rax.js",
-      "coordinates": {
-        "lat": 47.69985,
-        "lon": 15.83889
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Reichenau an der Rax",
-        "de": "Reichenau an der Rax",
-        "en": "Reichenau an der Rax",
-        "es": "Reichenau an der Rax",
-        "fr": "Reichenau an der Rax",
-        "it": "Reichenau an der Rax",
-        "nl": "Reichenau an der Rax"
-      },
-      "aliases": [
-        "Reichenau an der Rax",
-        "Reichenau/Rax",
-        "Reichenau an der Rax, Lower Austria",
-        "Reichenau an der Rax, Niederösterreich",
-        "Reichenau, Bezirk Neunkirchen"
-      ],
-      "discovery_scope": "global",
-      "created_from": "SEO_SEQUENCE.md item 335",
-      "editorial_notes": "Tržní obec v okrese Neunkirchen v Dolním Rakousku, v údolí řeky Schwarza pod masivem Rax. Zámek Reichenau má počátky v závěru 12. století; sloužil jako panské sídlo, později jako správní centrum a od zemské výstavy 2003 jako kulturní a výstavní místo. Stálá expozice představuje vývoj od pravěkého a historického hornictví k mezinárodnímu lázeňskému a festivalovému místu. V 19. století se Reichenau stalo vyhledávaným cílem vídeňské letní společnosti; dnešní identitu doplňují Reichenau Festival a lanovka Rax-Seilbahn v části Hirschwang. Reprezentativní bod: Schloss Reichenau, 47.699850, 15.838890; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Reichenau an der Rax - Schloss.JPG, Wikimedia Commons, CC BY-SA 4.0, 3937×2784. Zdroje: https://www.reichenau.at/sites/schloss-reichenau ; https://www.noemuseen.at/museum/detail/schloss-reichenau/ ; https://reichenau.at/index_tourismus.html ; https://commons.wikimedia.org/wiki/File:Reichenau_an_der_Rax_-_Schloss.JPG"
-    },
-    {
-      "id": "at-raxalpe",
-      "name": "Raxalpe",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/raxalpe",
-      "source_file": "functions/[lang]/places/austria/raxalpe.js",
-      "coordinates": {
-        "lat": 47.717083,
-        "lon": 15.778416
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Raxalpe",
-        "de": "Raxalpe",
-        "en": "Rax Alps",
-        "es": "Macizo del Rax",
-        "fr": "Massif du Rax",
-        "it": "Massiccio del Rax",
-        "nl": "Raxmassief"
-      },
-      "aliases": [
-        "Rax",
-        "Raxalpe",
-        "Rax Alps",
-        "Rax-Schneeberg-Gruppe",
-        "Rax massif"
-      ],
-      "discovery_scope": "global",
-      "created_from": "SEO_SEQUENCE.md item 336",
-      "editorial_notes": "Samostatná přírodní horská destinace na pomezí Dolního Rakouska a Štýrska, součást Severních vápencových Alp. Hlavní návštěvnický vstup je horní stanice Rax-Seilbahn v nadmořské výšce 1 547 m, souřadnice 47.717083, 15.778416. Lanovka z Hirschwangu byla 9. června 1926 otevřena jako první osobní visutá lanová dráha v Rakousku. Nejvyšším bodem masivu je Heukuppe (2 007 m; 47.689119, 15.689238). Vysokohorská plošina nabízí trasy k chatě Ottohaus (1 644 m), vyhlídce Höllentalaussicht a dalším chatám. Mapový deep link se zaměřuje na horní stanici a hlavní přístupovou část plošiny (zoom 12), nikoli na vzdálený vrchol Heukuppe. Hero foto: Iswoar, Raxalpe 01.JPG, Wikimedia Commons, CC BY-SA 3.0, 6000×4000. Zdroje: https://www.raxalpe.com/rax-seilbahn/historisches/wie-es-zum-bau-der-rax-seilbahn-gekommen-ist ; https://www.raxalpe.com/100jahre-raxseilbahn ; https://www.oebb.at/de/tickets-kundenkarten/freizeit-urlaub/oebb-plus/niederoesterreich/raxalpe ; https://www.outdooractive.com/en/poi/rax-schneeberg-gruppe/heukuppe-gipfel-der-rax-2007m/5680082/ ; https://commons.wikimedia.org/wiki/File:Raxalpe_01.JPG"
-    },
-    {
-      "id": "at-semmeringbahn-unesco",
-      "name": "Semmeringbahn – UNESCO",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/semmeringbahn-unesco",
-      "source_file": "functions/[lang]/places/austria/semmeringbahn-unesco.js",
-      "coordinates": {
-        "lat": 47.648778,
-        "lon": 15.827972
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Semmeringská železnice – UNESCO",
-        "de": "Semmeringbahn – UNESCO-Welterbe",
-        "en": "Semmering Railway – UNESCO",
-        "es": "Ferrocarril de Semmering – UNESCO",
-        "fr": "Chemin de fer de Semmering – UNESCO",
-        "it": "Ferrovia del Semmering – UNESCO",
-        "nl": "Semmeringspoorweg – UNESCO"
-      },
-      "aliases": [
-        "Semmeringbahn",
-        "Semmering Railway",
-        "Semmeringeisenbahn",
-        "Semmering Railway UNESCO World Heritage",
-        "UNESCO-Welterbe Semmeringbahn",
-        "Ligne de chemin de fer de Semmering",
-        "Ferrovia del Semmering",
-        "Semmering Mountain Railway"
-      ],
-      "discovery_scope": "global",
-      "created_from": "SEO_SEQUENCE.md item 337",
-      "editorial_notes": "Samostatná meziregionální železniční památka UNESCO, nikoli obec Semmering. Horská trať dlouhá 41 km mezi Gloggnitz (Dolní Rakousko) a Mürzzuschlag (Štýrsko), postavená 1848–1854 podle projektu Carla Rittera von Ghega. UNESCO zápis 1998, kritéria (ii) a (iv); 14 tunelů, 16 viaduktů a více než 100 klenutých průchodů podle UNESCO/Österreichische UNESCO-Kommission. Reprezentativní bod vlastnosti: UNESCO souřadnice 47.648778,15.827972; mapový výřez zaměřen na viadukt Kalte Rinne, 47.657130,15.805550, zoom 14. Hero fotografie: C.Stadler/Bwag, Breitenstein - Semmeringbahn, Viadukt Kalte Rinne.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://whc.unesco.org/en/list/785 ; https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/semmeringeisenbahn/ ; https://www.bda.gv.at/themen/unesco-welterbe/semmering.html ; https://commons.wikimedia.org/wiki/File:Breitenstein_-_Semmeringbahn,_Viadukt_Kalte_Rinne.JPG"
     }
   ],
-  "version": 808
+  "version": 809
 }
