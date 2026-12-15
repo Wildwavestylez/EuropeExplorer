@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-fuerstenfeld",
+      "name": "Fürstenfeld",
+      "route": "/places/austria/fuerstenfeld",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.050987952565755,
+        "lon": 16.07646053228659
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fürstenfeld",
+        "de": "Fürstenfeld",
+        "en": "Fürstenfeld",
+        "es": "Fürstenfeld",
+        "fr": "Fürstenfeld",
+        "it": "Fürstenfeld",
+        "nl": "Fürstenfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-guessing",
       "name": "Güssing",
       "route": "/places/austria/guessing",
