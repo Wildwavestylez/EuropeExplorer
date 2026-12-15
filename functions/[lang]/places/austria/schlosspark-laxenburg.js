@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/schlosspark-laxenburg'
-// Global natural destination: sandstone rock city in the Broumovsko landscape.
+// Global historic-area destination: the Habsburg landscape garden and palace grounds at Laxenburg.
 // Seven localized variants are checked against the shared editorial contract.
 // Each localized editorial story is kept within the 700–800 character target.
 const DESTINATION_ID = 'at-schlosspark-laxenburg'
