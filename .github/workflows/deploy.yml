@@ -62,7 +62,12 @@ jobs:
 
       - name: Install dependencies
         if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_build == 'true'
-        run: npm install
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --before=2026-12-10T00:00:00Z
+          fi
 
       - name: Synchronize spatial shards with destination registry
         id: sync
@@ -200,6 +205,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ data/geography/destination-photos.json functions/_lib/relations-loader.js functions/_lib/local-relations-loader.js
+          git add package-lock.json
           if git diff --cached --quiet; then
             echo "Generated geography shards already match the committed files."
           else
@@ -257,7 +263,12 @@ jobs:
 
       - name: Install dependencies
         if: needs.build.outputs.build_artifact != 'true'
-        run: npm install
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --before=2026-12-10T00:00:00Z
+          fi
 
       - name: Build production application
         if: needs.build.outputs.build_artifact != 'true'
