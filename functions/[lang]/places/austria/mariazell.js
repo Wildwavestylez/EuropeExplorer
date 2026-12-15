@@ -4,6 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/mariazell'
 const DESTINATION_ID = 'at-mariazell'
 const CENTER = { lat: '47.772900', lon: '15.318400', zoom: '16' }
+// The registry point identifies the town; this viewport keeps the basilica and adjacent historic centre in view.
 const SUPPORTED = ["cs","de","en","es","fr","it","nl"]
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/steiermark'
