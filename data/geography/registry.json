@@ -1,7 +1,7 @@
 {
-  "registry_version": 922,
+  "registry_version": 923,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T22:03:59.726Z",
+  "updated_at": "2026-12-15T23:45:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -31602,6 +31602,55 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-hochrindl",
+      "name": "Hochrindl",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hochrindl",
+      "source_file": "functions/[lang]/places/austria/hochrindl.js",
+      "coordinates": {
+        "lat": 46.86,
+        "lon": 13.9942
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hochrindl",
+        "de": "Hochrindl",
+        "en": "Hochrindl",
+        "es": "Hochrindl",
+        "fr": "Hochrindl",
+        "it": "Hochrindl",
+        "nl": "Hochrindl"
+      },
+      "aliases": [
+        "Hochrindl",
+        "Hochrindl Pass",
+        "Hochrindl Alm",
+        "Hochrindl-Alpl",
+        "Hochrindl-Kegel",
+        "Hochrindl-Tatermann",
+        "Bergkapelle Hochrindl",
+        "Hochrindl, Kärnten"
+      ],
+      "editorial_notes": "Samostatná přírodní horská destinace – horské sedlo a oblast alpských pastvin v Gurktalských Alpách v korutanských Nockberge; není městskou ani regionální mateřskou stránkou. Reprezentativní mapový bod: horské sedlo Hochrindl, 46.860000, 13.994200, mapový výřez zoom 14. Turistický portál Hochrindl popisuje pokračující tradici letního vyhánění dobytka na horské pastviny, cesty k Bílému kříži, Lattersteigu a Speikkofelu a krajinu borovice limby a modřínů. V zimě oblast nabízí rodinné lyžařské středisko, běžecké tratě a zimní pěší cesty. Bergkapelle Hochrindl byla postavena roku 1987 společným úsilím místních obyvatel jako místo klidu, modlitby a setkávání. Hero fotografie: Hochrindl, Hoishütte, Gurktaler Alpen, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×823. Zdroje: https://www.hochrindl.at/hochrindl-sommer/hochrindl/ ; https://www.hochrindl.at/hochrindl-sommer/wandern/ ; https://www.hochrindl.at/erlebnisse/ ; https://www.bergkapelle-hochrindl.at/index.php ; https://www.hochrindl.at/ ; https://commons.wikimedia.org/wiki/File:Hochrindl,_Hoishütte,_Gurktaler_Alpen,_Kärnten.jpg. Destination is a standalone global natural place, not a city page or parent region.",
+      "created_from": "SEO_SEQUENCE.md item 438; seven-language natural destination landing page"
     }
   ],
   "version": 854
