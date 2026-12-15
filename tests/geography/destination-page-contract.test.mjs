@@ -404,9 +404,9 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
   test('Hlohovec localized stories, castle photo attribution, map focus and Nearest 8 satisfy the destination contract', async () => {
     const route = await import(new URL('../../functions/[lang]/places/slovakia/hlohovec.js', import.meta.url))
     const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
-('../../data/geography/relations/sk-hlohovec.json', import.meta.url), 'utf8'))
+    const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-hlohovec.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
-    for (const locale of SUPPORTED_DESTINATION_LOCALES) {    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Hlohovec page returns HTTP 200 for ' + locale)
       const html = await response.text()
