@@ -1,5 +1,5 @@
 {
-  "registry_version": 856,
+  "registry_version": 857,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29047,7 +29047,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní správní centrum ve východním Štýrsku. Historie sahá k pravěkému osídlení Ringkogelu a keltskému hradišti. Kolem roku 1122 založil markrabě Leopold I. z rodu Traungauů štýrskou falc; trh pod ní je doložen roku 1128. Hartberg se stal správním a soudním centrem; roku 1286 je doložen jako civitas a městská práva získal roku 1310. Nejvýraznější památkou je pozdně románský dvoupodlažní karner z druhé poloviny 12. století s freskami. Zámek Hartberg stojí na místě někdejšího hradu Traungauů a byl přestavěn v renesančním slohu v 16.–17. století. Hartberg vstoupil roku 2009 do mezinárodní sítě Cittàslow. Reprezentativní bod a mapový výřez: Karner / Stadtpfarrkirche, 47.280460,15.969690, zoom 17. Hero fotografie: Hartberg - Karner und Stadtpfarrkirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5280×3961. Zdroje: https://www.hartberg.at/index.php?seitenId=102 ; https://www.hartberg.at/index.php?seitenId=103 ; https://www.hartberg.at/index.php?seitenId=195 ; https://www.khs.info/staedte/hartberg/ ; https://commons.wikimedia.org/wiki/File:Hartberg_-_Karner_und_Stadtpfarrkirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 382; seven-language city landing page"
+    },
+    {
+      "id": "at-judenburg",
+      "name": "Judenburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/judenburg",
+      "source_file": "functions/[lang]/places/austria/judenburg.js",
+      "coordinates": {
+        "lat": 47.168233,
+        "lon": 14.661336
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Judenburg",
+        "de": "Judenburg",
+        "en": "Judenburg",
+        "es": "Judenburg",
+        "fr": "Judenburg",
+        "it": "Judenburg",
+        "nl": "Judenburg"
+      },
+      "aliases": [
+        "Judenburg",
+        "Stadtgemeinde Judenburg",
+        "Judenburg in der Steiermark",
+        "Judenburg im Murtal"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku, v údolí Mury. Hrad na skalnatém výběžku vznikl v polovině 11. století; poprvé je doložen roku 1074 jako Judinburch. Kupecká osada mercatus Judenpurch je zmíněna roku 1103, městská práva získala kolem roku 1224 a hradby vznikly ve 13. století. Poloha na obchodní cestě mezi Benátkami a Vídní podpořila rozkvět dálkového obchodu. Město mělo výsady na obchod se surovým železem a speik a razilo judenburský gulden, významnou zlatou minci 14. století v habsburských zemích. Dominantou historického centra je Stadtturm, postavená kolem roku 1500. Reprezentativní bod: Stadtturm / Hauptplatz, 47.168233,14.661336, zoom 17. Hero fotografie: AT-78621 Stadtturm Judenburg001.JPG, Hubertl, Wikimedia Commons, CC BY-SA 4.0, 2736×3648. Zdroje: https://judenburg.gv.at/de/allgemein/Die_Geschichte_Judenburgs.asp ; https://judenburg.gv.at/de/allgemein/Chronik_der_Stadt_Judenburg.asp ; https://commons.wikimedia.org/wiki/File:AT-78621_Stadtturm_Judenburg001.JPG",
+      "created_from": "SEO_SEQUENCE.md item 383; seven-language city landing page"
     }
   ],
-  "version": 835
+  "version": 836
 }
