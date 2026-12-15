@@ -47,7 +47,8 @@ test('All seven localized pages satisfy the shared SSR contract and story length
     assert.ok(html.includes(photo), locale + ': Wikimedia Commons source')
     assert.ok(html.includes('Naturpuur') && html.includes('CC BY 4.0'), locale + ': photo attribution and licence')
     assert.ok(html.includes('"latitude":46.668702,"longitude":13.960528'), locale + ': structured coordinates')
-    assert.ok(html.includes('Carinthischer Sommer'), locale + ': festival history')
+    const festivalName = { cs: 'Carinthischer Sommer', de: 'Carinthischen Sommer', en: 'Carinthian Summer', es: 'Carinthischer Sommer', fr: 'Carinthischer Sommer', it: 'Carinthischer Sommer', nl: 'Carinthischer Sommer' }[locale]
+    assert.ok(html.includes(festivalName), locale + ': festival history')
     const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)?.[1]
     assert.ok(story, locale + ': editorial story')
     const decoded = story.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
