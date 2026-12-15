@@ -455,6 +455,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/traismauer.js', slug: '/places/austria/traismauer', name: 'Traismauer', lat: '48.349977', lon: '15.745952', mapLat: '48.349977', mapLon: '15.745952', entityType: 'City' },
   { file: 'austria/klosterneuburg.js', slug: '/places/austria/klosterneuburg', name: 'Klosterneuburg', lat: '48.307735', lon: '16.326379', mapLat: '48.307735', mapLon: '16.326379', entityType: 'City' },
   { file: 'austria/raabs-an-der-thaya.js', slug: '/places/austria/raabs-an-der-thaya', name: 'Raabs an der Thaya', lat: '48.8474', lon: '15.4934', mapLat: '48.8474', mapLon: '15.4934', entityType: 'City' },
+  { file: 'austria/gross-siegharts.js', slug: '/places/austria/gross-siegharts', name: 'Groß-Siegharts', lat: '48.79180', lon: '15.40429', mapLat: '48.7914', mapLon: '15.4057', entityType: 'City' },
   { file: 'austria/hollabrunn.js', slug: '/places/austria/hollabrunn', name: 'Hollabrunn', lat: '48.56182', lon: '16.07911', mapLat: '48.56182', mapLon: '16.07911', entityType: 'City' },
   { file: 'austria/horn.js', slug: '/places/austria/horn', name: 'Horn', lat: '48.663573', lon: '15.656300', mapLat: '48.663573', mapLon: '15.656300', entityType: 'City' },
   { file: 'austria/zwettl.js', slug: '/places/austria/zwettl', name: 'Zwettl', lat: '48.60456', lon: '15.1668', mapLat: '48.60456', mapLon: '15.1668', entityType: 'City' },

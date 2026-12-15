@@ -1,5 +1,5 @@
 {
-  "registry_version": 814,
+  "registry_version": 815,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27342,6 +27342,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Waldviertelu na severu Dolního Rakouska, u české hranice, v okrese Waidhofen an der Thaya. Hrad Raabs byl založen v poslední čtvrtině 11. století a hrad i tržní osada jsou písemně doloženy kolem roku 1100; pevnost na skalním ostrohu stojí nad soutokem Německé a Moravské Dyje. Tržní osada má trojúhelníkový půdorys a zachované části městského opevnění, jehož stavba se podle kulturní stezky datuje do konce 15. století. Puchheimové získali hrad a trh roku 1358; po zrušení vrchnostenské správy se Raabs roku 1848 stalo svobodnou obcí a roku 1926 městem. Reprezentativní bod historického centra: 48.8474,15.4934; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Raabs an der Thaya - Burg.JPG, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.raabs-thaya.gv.at/Leben_in_Raabs/Geschichte ; https://www.raabs-thaya.gv.at/Burg_Raabs_5 ; https://www.raabs-thaya.gv.at/Kulturpfad ; https://www.niederoesterreich.at/orte-und-gemeinden/a-raabs-an-der-thaya ; https://commons.wikimedia.org/wiki/File:Raabs_an_der_Thaya_-_Burg.JPG",
       "created_from": "SEO_SEQUENCE.md item 343"
+    },
+    {
+      "id": "at-gross-siegharts",
+      "name": "Groß-Siegharts",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gross-siegharts",
+      "source_file": "functions/[lang]/places/austria/gross-siegharts.js",
+      "coordinates": {
+        "lat": 48.7918,
+        "lon": 15.40429
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß-Siegharts",
+        "de": "Groß-Siegharts",
+        "en": "Groß-Siegharts",
+        "es": "Groß-Siegharts",
+        "fr": "Groß-Siegharts",
+        "it": "Groß-Siegharts",
+        "nl": "Groß-Siegharts"
+      },
+      "aliases": [
+        "Groß-Siegharts",
+        "Gross-Siegharts",
+        "Groß Siegharts",
+        "Gross Siegharts",
+        "Bandlkramerlandl",
+        "Schloss Groß-Siegharts",
+        "Groß-Siegharts, Lower Austria",
+        "Groß-Siegharts, Niederösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Waldviertelu v okrese Waidhofen an der Thaya. Sídlo je písemně doloženo v 11. století. Od počátku 18. století jej hrabě Johann Christoph Ferdinand von Mallenthein rozvíjel jako manufakturní centrum textilní výroby; povolal řemeslníky ze Švábska, Saska a Moravy a roku 1727 získalo Siegharts tržní práva. Obchodníci prodávající stuhy po habsburské monarchii dali okolí název Bandlkramerlandl. Zámek má původ ve středověkém opevněném sídle; obec jej koupila roku 1891 a od roku 1897 slouží jako radnice. V bývalé zámecké kapli jsou fresky Carla Carloneho z roku 1717. Barokní farní kostel sv. Jana Křtitele vznikl v letech 1723–1727 podle plánů Donata Felice d’Allia. Živé textilní muzeum na ploše přibližně 600 m² vystavuje kolem 1 000 exponátů a historické tkalcovské stroje. Reprezentativní souřadnice města 48.79180,15.40429; mapový střed u zámku 48.7914,15.4057, zoom 16. Hlavní fotografie: Epiktetos, Schloss Schlossplatz 1 - Groß Siegharts - 11-09-2011.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.gross-siegharts.gv.at/de/Meine_Stadt/Wissenswertes/Geschichte ; https://www.gross-siegharts.gv.at/de/Schloss_Gross-Siegharts_8 ; https://www.gross-siegharts.gv.at/de/Textilmuseum_Gross-Siegharts_2 ; https://www.siegharts.dsp.at/pfarre/30241869/informationen/pfarrkirche ; https://www.gedaechtnisdeslandes.at/orte/ort/gross-siegharts/ ; https://commons.wikimedia.org/wiki/File:Schloss_Schlossplatz_1_-_Gro%C3%9F_Siegharts_-_11-09-2011.JPG",
+      "created_from": "SEO_SEQUENCE.md item 344"
     }
   ],
   "version": 810
