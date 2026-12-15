@@ -35,7 +35,7 @@ const LANGS = {
     fact: 'Gleisdorf získal městská práva v roce 1920; železnice sem dorazila už roku 1872 a výrazně podpořila jeho růst.',
     imageAlt: 'Kostel svatého Vavřince a Mariánský sloup na hlavním náměstí v Gleisdorfu.',
     back: 'Zpět do Štýrska',
-    story: 'Im Raabtal liegt Gleisdorf an alten Wegen durch die Oststeiermark. Archäologische Funde belegen prähistorische Besiedlung und eine bedeutende römische Siedlung, die von der günstigen Lage des Tales profitierte. Die mittelalterliche Geschichte beginnt 1229 mit der Erwähnung der Kirche; 1284 wird Gleisdorf erstmals als Markt genannt. Über Jahrhunderte war die Pfarrkirche St. Laurentius das geistliche und gesellschaftliche Zentrum. Der Hauptplatz wird von der Mariensäule aus dem Jahr 1665 und historischen Bürgerhäusern geprägt; das Rathaus am Florianiplatz stammt von 1894. Der Eisenbahnanschluss von 1872 brachte neue Impulse, 1920 erhielt Gleisdorf das Stadtrecht. Der Beiname Solarstadt verweist auf das Engagement für Solarenergie und Innovation.'
+    story: 'Gleisdorf leží v údolí řeky Raab na místě, kde se odedávna křížily cesty napříč východním Štýrskem. Archeologické nálezy dokládají osídlení už v pravěku a také významnou římskou osadu, která využívala strategickou polohu zdejšího údolí. Písemná historie středověkého sídla začíná roku 1229 zmínkou o kostele; jako trh je Gleisdorf doložen roku 1284. Po staletí tvořil duchovní i společenské centrum kostel svatého Vavřince. Hlavní náměstí dnes připomíná Mariánský sloup z roku 1665 a historické měšťanské domy, zatímco radnice na Florianiplatzu pochází z roku 1894. Zásadní proměnu přinesla železnice v roce 1872 a městská práva získal Gleisdorf roku 1920. Dnešní pověst Slunečního města odkazuje na jeho dlouhodobý zájem o solární energii a inovace.'
   },
   de: {
     locale: 'de_AT', country: 'Österreich', region: 'Steiermark',
@@ -50,7 +50,7 @@ const LANGS = {
     fact: 'Gleisdorf erhielt 1920 das Stadtrecht; der Eisenbahnanschluss von 1872 gab der wirtschaftlichen Entwicklung entscheidende Impulse.',
     imageAlt: 'Stadtpfarrkirche St. Laurentius und Mariensäule am Hauptplatz von Gleisdorf.',
     back: 'Zurück zur Steiermark',
-    story: 'Gleisdorf lies in the Raab valley, where routes across Eastern Styria have met for centuries. Archaeological discoveries attest to prehistoric settlement and a significant Roman community that benefited from the valley’s location. The medieval town is first recorded in 1229 through its church; in 1284 Gleisdorf is mentioned as a market. For centuries, St Lawrence’s parish church formed the religious and social centre. The main square is marked by a Marian column from 1665 and historic burgher houses; the town hall on Florianiplatz dates from 1894. The railway arrived in 1872 and brought new momentum. Gleisdorf became a town in 1920, while its modern nickname, Solar City, reflects a commitment to solar energy and innovation.'
+    story: 'Im Raabtal liegt Gleisdorf an alten Wegen durch die Oststeiermark. Archäologische Funde belegen prähistorische Besiedlung und eine bedeutende römische Siedlung, die von der günstigen Lage des Tales profitierte. Die mittelalterliche Geschichte beginnt 1229 mit der Erwähnung der Kirche; 1284 wird Gleisdorf erstmals als Markt genannt. Über Jahrhunderte war die Pfarrkirche St. Laurentius das geistliche und gesellschaftliche Zentrum. Der Hauptplatz wird von der Mariensäule aus dem Jahr 1665 und historischen Bürgerhäusern geprägt; das Rathaus am Florianiplatz stammt von 1894. Der Eisenbahnanschluss von 1872 brachte neue Impulse, 1920 erhielt Gleisdorf das Stadtrecht. Der Beiname Solarstadt verweist auf das Engagement für Solarenergie und Innovation.'
   },
   en: {
     locale: 'en_AT', country: 'Austria', region: 'Styria',
@@ -65,7 +65,7 @@ const LANGS = {
     fact: 'Gleisdorf received town rights in 1920; the railway arrived in 1872 and helped transform its economy.',
     imageAlt: 'St Lawrence parish church and the Marian column on Gleisdorf’s main square.',
     back: 'Back to Styria',
-    story: 'Gleisdorf se encuentra en el valle del Raab, en un antiguo cruce de caminos de Estiria Oriental. Los hallazgos arqueológicos documentan asentamientos prehistóricos y una importante población romana. La historia medieval comienza en 1229 con la mención de su iglesia; en 1284 Gleisdorf aparece como mercado. Durante siglos, la iglesia de San Lorenzo fue el centro religioso y social. Hoy la plaza principal conserva la columna mariana de 1665 y casas burguesas históricas; el ayuntamiento de Florianiplatz data de 1894. El ferrocarril llegó en 1872 y favoreció el crecimiento. Gleisdorf obtuvo el título de ciudad en 1920 y su identidad actual de Ciudad Solar refleja su apuesta por la energía solar y la innovación.'
+    story: 'Gleisdorf lies in the Raab valley, where routes across Eastern Styria have met for centuries. Archaeological discoveries attest to prehistoric settlement and a significant Roman community that benefited from the valley’s location. The medieval town is first recorded in 1229 through its church; in 1284 Gleisdorf is mentioned as a market. For centuries, St Lawrence’s parish church formed the religious and social centre. The main square is marked by a Marian column from 1665 and historic burgher houses; the town hall on Florianiplatz dates from 1894. The railway arrived in 1872 and brought new momentum. Gleisdorf became a town in 1920, while its modern nickname, Solar City, reflects a commitment to solar energy and innovation.'
   },
   es: {
     locale: 'es_AT', country: 'Austria', region: 'Estiria',
@@ -80,7 +80,7 @@ const LANGS = {
     fact: 'Gleisdorf obtuvo el título de ciudad en 1920; el ferrocarril llegó en 1872 y favoreció su desarrollo económico.',
     imageAlt: 'Iglesia parroquial de San Lorenzo y columna mariana en la plaza principal de Gleisdorf.',
     back: 'Volver a Estiria',
-    story: 'Gleisdorf se situe dans la vallée de la Raab, au croisement d’anciennes routes de Styrie orientale. Les découvertes archéologiques attestent une occupation préhistorique et un important établissement romain. L’histoire médiévale commence en 1229 avec la mention de l’église ; Gleisdorf est cité comme marché en 1284. Pendant des siècles, l’église paroissiale Saint-Laurent fut le centre religieux et social. La place principale est marquée par une colonne mariale de 1665 et des maisons bourgeoises historiques ; l’hôtel de ville du Florianiplatz date de 1894. Le chemin de fer arriva en 1872 et accéléra le développement. Gleisdorf obtint le statut de ville en 1920. Son surnom de ville solaire souligne son engagement pour l’énergie solaire et l’innovation.'
+    story: 'Gleisdorf se encuentra en el valle del Raab, en un antiguo cruce de caminos de Estiria Oriental. Los hallazgos arqueológicos documentan asentamientos prehistóricos y una importante población romana. La historia medieval comienza en 1229 con la mención de su iglesia; en 1284 Gleisdorf aparece como mercado. Durante siglos, la iglesia de San Lorenzo fue el centro religioso y social. Hoy la plaza principal conserva la columna mariana de 1665 y casas burguesas históricas; el ayuntamiento de Florianiplatz data de 1894. El ferrocarril llegó en 1872 y favoreció el crecimiento. Gleisdorf obtuvo el título de ciudad en 1920 y su identidad actual de Ciudad Solar refleja su apuesta por la energía solar y la innovación.'
   },
   fr: {
     locale: 'fr_AT', country: 'Autriche', region: 'Styrie',
@@ -95,7 +95,7 @@ const LANGS = {
     fact: 'Gleisdorf obtint le statut de ville en 1920 ; le chemin de fer y arriva en 1872 et accéléra son développement.',
     imageAlt: 'Église paroissiale Saint-Laurent et colonne mariale sur la place principale de Gleisdorf.',
     back: 'Retour en Styrie',
-    story: 'Gleisdorf sorge nella valle della Raab, all’incrocio di antiche vie della Stiria orientale. I ritrovamenti archeologici attestano insediamenti preistorici e una significativa presenza romana. La storia medievale documentata inizia nel 1229 con la menzione della chiesa; nel 1284 Gleisdorf compare come mercato. Per secoli la chiesa parrocchiale di San Lorenzo fu il centro religioso e sociale. Oggi la piazza principale è caratterizzata dalla colonna mariana del 1665 e da case borghesi storiche; il municipio sul Florianiplatz risale al 1894. La ferrovia arrivò nel 1872 e diede impulso allo sviluppo. Nel 1920 Gleisdorf ottenne il titolo di città. Il soprannome di Città del Sole riflette l’impegno per l’energia solare e l’innovazione.'
+    story: 'Gleisdorf se situe dans la vallée de la Raab, au croisement d’anciennes routes de Styrie orientale. Les découvertes archéologiques attestent une occupation préhistorique et un important établissement romain. L’histoire médiévale commence en 1229 avec la mention de l’église ; Gleisdorf est cité comme marché en 1284. Pendant des siècles, l’église paroissiale Saint-Laurent fut le centre religieux et social. La place principale est marquée par une colonne mariale de 1665 et des maisons bourgeoises historiques ; l’hôtel de ville du Florianiplatz date de 1894. Le chemin de fer arriva en 1872 et accéléra le développement. Gleisdorf obtint le statut de ville en 1920. Son surnom de ville solaire souligne son engagement pour l’énergie solaire et l’innovation.'
   },
   it: {
     locale: 'it_AT', country: 'Austria', region: 'Stiria',
@@ -110,7 +110,7 @@ const LANGS = {
     fact: 'Gleisdorf ottenne il titolo di città nel 1920; la ferrovia arrivò nel 1872 e diede impulso alla sua crescita.',
     imageAlt: 'Chiesa parrocchiale di San Lorenzo e colonna mariana sulla piazza principale di Gleisdorf.',
     back: 'Torna in Stiria',
-    story: 'Gleisdorf ligt in het Raabdal, waar oude routes door Oost-Stiermarken samenkomen. Archeologische vondsten wijzen op prehistorische bewoning en een belangrijke Romeinse nederzetting. De middeleeuwse geschiedenis begint in 1229 met een vermelding van de kerk; in 1284 wordt Gleisdorf als markt genoemd. Eeuwenlang vormde de parochiekerk Sint-Laurentius het religieuze en maatschappelijke middelpunt. Op het centrale plein staan de Mariakolom uit 1665 en historische burgerhuizen; het stadhuis aan de Florianiplatz dateert uit 1894. De spoorverbinding kwam in 1872 en stimuleerde de groei. In 1920 kreeg Gleisdorf stadsrechten. De bijnaam Zonnestad verwijst naar de inzet voor zonne-energie en innovatie.'
+    story: 'Gleisdorf sorge nella valle della Raab, all’incrocio di antiche vie della Stiria orientale. I ritrovamenti archeologici attestano insediamenti preistorici e una significativa presenza romana. La storia medievale documentata inizia nel 1229 con la menzione della chiesa; nel 1284 Gleisdorf compare come mercato. Per secoli la chiesa parrocchiale di San Lorenzo fu il centro religioso e sociale. Oggi la piazza principale è caratterizzata dalla colonna mariana del 1665 e da case borghesi storiche; il municipio sul Florianiplatz risale al 1894. La ferrovia arrivò nel 1872 e diede impulso allo sviluppo. Nel 1920 Gleisdorf ottenne il titolo di città. Il soprannome di Città del Sole riflette l’impegno per l’energia solare e l’innovazione.'
   },
   nl: {
     locale: 'nl_AT', country: 'Oostenrijk', region: 'Stiermarken',
@@ -125,7 +125,7 @@ const LANGS = {
     fact: 'Gleisdorf kreeg in 1920 stadsrechten; de spoorlijn bereikte de plaats al in 1872 en stimuleerde de groei.',
     imageAlt: 'De parochiekerk Sint-Laurentius en de Mariakolom op het centrale plein van Gleisdorf.',
     back: 'Terug naar Stiermarken',
-    story: 'undefined'
+    story: 'Gleisdorf ligt in het Raabdal, waar oude routes door Oost-Stiermarken samenkomen. Archeologische vondsten wijzen op prehistorische bewoning en een belangrijke Romeinse nederzetting. De middeleeuwse geschiedenis begint in 1229 met een vermelding van de kerk; in 1284 wordt Gleisdorf als markt genoemd. Eeuwenlang vormde de parochiekerk Sint-Laurentius het religieuze en maatschappelijke middelpunt. Op het centrale plein staan de Mariakolom uit 1665 en historische burgerhuizen; het stadhuis aan de Florianiplatz dateert uit 1894. De spoorverbinding kwam in 1872 en stimuleerde de groei. In 1920 kreeg Gleisdorf stadsrechten. De bijnaam Zonnestad verwijst naar de inzet voor zonne-energie en innovatie.'
   }
 }
 
