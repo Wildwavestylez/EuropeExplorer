@@ -406,7 +406,7 @@ První společně potvrzené destinace v pořadí výroby:
 389. Voitsberg — HOTOVO
 390. Weiz — HOTOVO
 391. Aflenz — HOTOVO
-392. Kapfenberg
+392. Kapfenberg — HOTOVO
 393. Mariazell
 394. Mürzzuschlag
 395. Frohnleiten
