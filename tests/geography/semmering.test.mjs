@@ -40,7 +40,7 @@ test("Semmering has seven localized SSR city pages and correct discovery data",a
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
   assert.ok(html.includes("Veronika.szappanos")&&html.includes("CC BY-SA 4.0"),lang+" photo attribution");
   assert.ok(html.includes('width="5373" height="3004"'),lang+" uncropped photo dimensions");
-  assert.ok(html.includes("Semmering Railway")||html.includes("Semmeringbahn")||html.includes("ferrocarril")||html.includes("chemin de fer")||html.includes("ferrovia")||html.includes("spoorlijn"),lang+" railway subject");
+  assert.ok(html.includes("železnice")||html.includes("Semmering Railway")||html.includes("Semmeringbahn")||html.includes("ferrocarril")||html.includes("chemin de fer")||html.includes("ferrovia")||html.includes("spoorlijn"),lang+" railway subject");
   assert.ok(html.includes("view=map")&&html.includes("country=AT")&&html.includes("lat=47.633130")&&html.includes("lon=15.830150")&&html.includes("zoom=15"),lang+" map deep link");
   assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+destination.route),lang+" sitemap URL");
   const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
