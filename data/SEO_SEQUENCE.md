@@ -372,7 +372,7 @@ První společně potvrzené destinace v pořadí výroby:
 355. Neusiedl am See — HOTOVO
 356. Eisenstadt — HOTOVO
 357. Mattersburg — HOTOVO
-358. Oberpullendorf
+358. Oberpullendorf — HOTOVO
 359. Oberwart
 360. Güssing
 361. Jennersdorf
