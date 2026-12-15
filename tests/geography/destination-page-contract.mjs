@@ -24,6 +24,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/jennersdorf.js', slug: '/places/austria/jennersdorf', name: 'Jennersdorf', lat: '46.93741', lon: '16.14056', mapLat: '46.93721', mapLon: '16.14182', entityType: 'City' },
   { file: 'austria/rust.js', slug: '/places/austria/rust', name: 'Rust', lat: '47.8003', lon: '16.6749', mapLat: '47.8006', mapLon: '16.6747', entityType: 'City' },
   { file: 'austria/moerbisch-am-see.js', slug: '/places/austria/moerbisch-am-see', name: 'Mörbisch am See', lat: '47.75', lon: '16.66667', mapLat: '47.753853', mapLon: '16.698207', entityType: 'City' },
+  { file: 'austria/neufeld-an-der-leitha.js', slug: '/places/austria/neufeld-an-der-leitha', name: 'Neufeld an der Leitha', lat: '47.86778', lon: '16.37667', mapLat: '47.870828', mapLon: '16.378789', entityType: 'City' },
   { file: 'austria/breitenbrunn-am-neusiedler-see.js', slug: '/places/austria/breitenbrunn-am-neusiedler-see', name: 'Breitenbrunn am Neusiedler See', lat: '47.94546', lon: '16.733216', mapLat: '47.945460', mapLon: '16.733216', entityType: 'City' },
   { file: 'austria/guessing.js', slug: '/places/austria/guessing', name: 'Güssing', lat: '47.05937', lon: '16.32191', mapLat: '47.056685', mapLon: '16.323028', entityType: 'City' },
   { file: 'austria/oberpullendorf.js', slug: '/places/austria/oberpullendorf', name: 'Oberpullendorf', lat: '47.50126', lon: '16.50546', mapLat: '47.499200', mapLon: '16.506200', entityType: 'City' },
