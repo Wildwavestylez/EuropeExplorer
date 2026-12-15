@@ -446,7 +446,7 @@ První společně potvrzené destinace v pořadí výroby:
 429. Hermagor-Pressegger See — HOTOVO
 430. Klagenfurt am Wörthersee — HOTOVO
 431. Sankt Veit an der Glan — HOTOVO
-432. Spittal an der Drau
+432. Spittal an der Drau — HOTOVO
 433. Villach
 434. Völkermarkt
 435. Wolfsberg
