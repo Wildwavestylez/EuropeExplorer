@@ -423,7 +423,7 @@ První společně potvrzené destinace v pořadí výroby:
 406. Bad Schwanberg — HOTOVO
 407. Groß Sankt Florian — HOTOVO
 408. Knittelfeld — HOTOVO
-409. Spielberg
+409. Spielberg — HOTOVO
 410. Zeltweg
 411. Seckau
 412. Red Bull Ring
