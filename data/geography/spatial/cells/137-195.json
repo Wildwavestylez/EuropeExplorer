@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-muerzzuschlag",
+      "name": "Mürzzuschlag",
+      "route": "/places/austria/muerzzuschlag",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.60535,
+        "lon": 15.67238
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mürzzuschlag",
+        "de": "Mürzzuschlag",
+        "en": "Mürzzuschlag",
+        "es": "Mürzzuschlag",
+        "fr": "Mürzzuschlag",
+        "it": "Mürzzuschlag",
+        "nl": "Mürzzuschlag"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-myrafaelle",
       "name": "Myrafälle",
       "route": "/places/austria/myrafaelle",
