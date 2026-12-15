@@ -55,10 +55,11 @@ test('Neusiedl am See passes the shared destination contract in all seven locale
     assert.ok(html.includes('/' + locale + '/places/austria/burgenland'), locale + ': Burgenland breadcrumb')
     for (const alternate of languages) assert.ok(html.includes('hreflang="' + alternate + '"'), locale + ': hreflang ' + alternate)
     const storyStart = html.indexOf('<section class="story"')
-    const paragraphStart = html.indexOf('<p>', storyStart)
+    const paragraphTagStart = html.indexOf('<p', storyStart)
+    const paragraphStart = html.indexOf('>', paragraphTagStart) + 1
     const paragraphEnd = html.indexOf('</p>', paragraphStart)
-    assert.ok(storyStart >= 0 && paragraphStart >= 0 && paragraphEnd > paragraphStart, locale + ': editorial story')
-    const story = html.slice(paragraphStart + 3, paragraphEnd)
+    assert.ok(storyStart >= 0 && paragraphTagStart >= 0 && paragraphStart > paragraphTagStart && paragraphEnd > paragraphStart, locale + ': editorial story')
+    const story = html.slice(paragraphStart, paragraphEnd)
       .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     assert.ok(story.length >= 700 && story.length <= 800, locale + ': story length ' + story.length)
   }
