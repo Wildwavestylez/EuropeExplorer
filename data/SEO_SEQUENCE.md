@@ -1495,4 +1495,14 @@ První společně potvrzené destinace v pořadí výroby:
 1483. Hofgarten Coburg – samostatná SEO podstránka Coburgu; historický park propojující centrum města s pevností Veste
 1484. Ketschentor Coburg – samostatná SEO podstránka Coburgu; dochovaná historická městská brána a součást někdejšího opevnění
 1485. Münzmeisterhaus Coburg – samostatná SEO podstránka Coburgu; významný historický měšťanský dům s hrázděnou architekturou
+1486. Bad Rodach – historické lázeňské město s náměstím, městskými domy a dlouhou tradicí lázeňství
+1487. Neustadt bei Coburg – historické město s řemeslnou a hračkářskou tradicí a kostelem Stadtkirche St. Georg
+1488. Rödental – město s vévodskou historií, zámkem Rosenau a klášterním dědictvím Mönchröden
+1489. Seßlach – mimořádně zachovalé středověké město s hradbami a historickými branami
+1490. Ahorn – obec s historickými zámeckými areály Hohenstein a Ahorn
+1491. Sonnefeld – obec s významným středověkým cisterciáckým klášterním dědictvím
+1492. Schloss Rosenau – novogotický vévodský zámek v Rödentalu, rodiště prince Alberta, obklopený anglickým krajinářským parkem
+1493. Schloss Hohenstein – výrazný historický zámecký areál v obci Ahorn
+1494. Schloss Ahorn – historické šlechtické sídlo v centru obce Ahorn
+1495. Schloss Tambach – historický zámecký areál s klášterními kořeny v části Tambach u Weitramsdorfu
 <!-- SEQUENCE_END -->
