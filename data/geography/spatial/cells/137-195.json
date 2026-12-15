@@ -814,6 +814,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-vorau",
+      "name": "Vorau",
+      "route": "/places/austria/vorau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.40737,
+        "lon": 15.88919
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vorau",
+        "de": "Vorau",
+        "en": "Vorau",
+        "es": "Vorau",
+        "fr": "Vorau",
+        "it": "Vorau",
+        "nl": "Vorau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-weiz",
       "name": "Weiz",
       "route": "/places/austria/weiz",
