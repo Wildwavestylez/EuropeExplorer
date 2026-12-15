@@ -60,3 +60,5 @@ test("Hermagor hub lists Garnitzenklamm with its verified thumbnail",async()=>{
   assert.ok(html.includes("1280px-Bernd_Thaller_-_Garnitzenklamm"),lang+" verified local card image");
  }
 });
+
+// CI retrigger: verify the generated local landmark shard on the updated PR head.
