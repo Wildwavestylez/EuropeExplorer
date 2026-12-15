@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-illmitz",
+      "name": "Illmitz",
+      "route": "/places/austria/illmitz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.76108,
+        "lon": 16.80083
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Illmitz",
+        "de": "Illmitz",
+        "en": "Illmitz",
+        "es": "Illmitz",
+        "fr": "Illmitz",
+        "it": "Illmitz",
+        "nl": "Illmitz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-kirchschlag-in-der-buckligen-welt",
       "name": "Kirchschlag in der Buckligen Welt",
       "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
