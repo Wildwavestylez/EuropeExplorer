@@ -1,5 +1,5 @@
 {
-  "registry_version": 870,
+  "registry_version": 871,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29555,6 +29555,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace v severním Štýrsku v okrese Bruck-Mürzzuschlag; není mateřskou stránkou pro okolní obce ani pro Mariazellerland jako regionální oblast. Charakter města určuje poutní bazilika Mariä Geburt (Basilika Mariazell), významné mariánské poutní místo ve střední Evropě. Podle tradice vyslal opat Otker roku 1157 benediktinského mnicha Magnuse; legenda o malé „cella“ dala místu jméno. Rok 1157 je tradiční, nikoli pevně doložené datum založení. První písemná zmínka „Cella“ je z roku 1243; románská svatyně se rozvíjela do gotického kostela od poloviny 14. století a barokních přestaveb 1644–1683. Mariazell získal tržní právo roku 1344. Městská obec vznikla 1. 1. 2015 sloučením Mariazell, Gußwerk, Halltal a St. Sebastian. Reprezentativní bod města: 47.773060,15.316390; mapový výřez zaměřen na baziliku Benedictus-Platz 1, 47.772900,15.318400, zoom 16. Hero fotografie: Basilika von Mariazell.jpg, původní autor Bwag, retuš Rabanus Flavus, Wikimedia Commons, CC BY-SA 3.0 AT, 1515×1393. Zdroje: https://www.basilika-mariazell.at/site/en/info ; https://www.basilika-mariazell.at/site/de/kunstkultur/baugeschichte ; https://www.mariazell.at/mariazeller-land/geschichte/ ; https://www.mariazell.gv.at/links/wissenswertes/ ; https://www.steiermark.com/en/Hochsteiermark/Natural-and-cultural-landscapes/Mariazellerland ; https://commons.wikimedia.org/wiki/File:Basilika_von_Mariazell.jpg",
       "created_from": "SEO_SEQUENCE.md item 393; seven-language city landing page"
+    },
+    {
+      "id": "at-muerzzuschlag",
+      "name": "Mürzzuschlag",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/muerzzuschlag",
+      "source_file": "functions/[lang]/places/austria/muerzzuschlag.js",
+      "coordinates": {
+        "lat": 47.60535,
+        "lon": 15.67238
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mürzzuschlag",
+        "de": "Mürzzuschlag",
+        "en": "Mürzzuschlag",
+        "es": "Mürzzuschlag",
+        "fr": "Mürzzuschlag",
+        "it": "Mürzzuschlag",
+        "nl": "Mürzzuschlag"
+      },
+      "aliases": [
+        "Mürzzuschlag",
+        "Stadtgemeinde Mürzzuschlag",
+        "Muerzzuschlag",
+        "Mürzzuschlag, Steiermark",
+        "Mürzzuschlag, Styria",
+        "Mürzzuschlag, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v údolí Mürz v okrese Bruck-Mürzzuschlag; není mateřskou stránkou pro okolní obce. První písemná zmínka je z roku 1227 v básni Ulricha von Liechtensteina. Roku 1360 získalo železné právo; Johann H. A. Bleckmann založil na starých hamrech ocelářský podnik a roku 1912 zde byl vyvinut raný nerezový materiál. Johannes Brahms zde během pobytů 1884 a 1885 dokončil Čtvrtou symfonii. Semmeringská horská dráha byla otevřena roku 1854 a je součástí UNESCO World Heritage; v bývalých železničních halách sídlí SÜDBAHN Museum. Městská práva získal Mürzzuschlag roku 1923. Reprezentativní bod: 47.605350,15.672380 (historické centrum / Brahms-Museum); mapový výřez 47.606000,15.673000, zoom 16. Hero fotografie: Mürzzuschlag - Südbahnmuseum.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4480×2836. Zdroje: https://www.muerzzuschlag.gv.at/stadt/geschichte ; https://www.suedbahnmuseum.at/en/ ; https://brahmsmuseum.at/ ; https://whc.unesco.org/en/list/785 ; https://commons.wikimedia.org/wiki/File:M%C3%BCrzzuschlag_-_S%C3%BCdbahnmuseum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 394; seven-language city landing page"
     }
   ],
   "version": 837
