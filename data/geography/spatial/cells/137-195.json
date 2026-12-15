@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-birkfeld",
+      "name": "Birkfeld",
+      "route": "/places/austria/birkfeld",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.35457,
+        "lon": 15.69367
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Birkfeld",
+        "de": "Birkfeld",
+        "en": "Birkfeld",
+        "es": "Birkfeld",
+        "fr": "Birkfeld",
+        "it": "Birkfeld",
+        "nl": "Birkfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bruck-an-der-mur",
       "name": "Bruck an der Mur",
       "route": "/places/austria/bruck-an-der-mur",
