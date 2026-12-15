@@ -19,6 +19,7 @@ setRelationAssets({fetch:async request=>new URL(request.url).pathname.endsWith("
 test("Podersdorf am See has seven localized SSR pages and global discovery data",async()=>{
  assert.ok(destination);
  assert.equal(destination.type,"city");
+ assert.ok(destination.aliases.includes("Podersdorf/See"));
  assert.equal(destination.created_from,"SEO_SEQUENCE.md item 373; seven-language city landing page");
  assert.equal(destination.parent_id,null);
  assert.equal(destination.discovery_scope,"global");
