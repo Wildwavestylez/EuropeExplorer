@@ -1484,4 +1484,15 @@ První společně potvrzené destinace v pořadí výroby:
 1472. Weidenberg – tržní obec se zachovalou historickou horní částí, tradičními domy a markraběcími stopami
 1473. Burg Pottenstein – středověký hrad nad městem, spojený také s pobytem svaté Alžběty Durynské
 1474. Burg Rabenstein – výrazný hradní areál nad údolím Ailsbachu s dlouhou šlechtickou historií
+1475. Coburg – hlavní městská landing page samostatného statutárního města Horních Frank, s vévodskou historií, historickým centrem a mimořádným souborem památek
+1476. Veste Coburg – samostatná SEO podstránka Coburgu; monumentální středověká pevnost a jedna z nejvýznamnějších hradních dominant Frank
+1477. Schloss Ehrenburg – samostatná SEO podstránka Coburgu; bývalá vévodská rezidence s výraznou novogotickou fasádou a bohatou panovnickou historií
+1478. Schloss Callenberg – samostatná SEO podstránka Coburgu; historické vévodské sídlo spojené s rodem Sachsen-Coburg und Gotha
+1479. Marktplatz und Rathaus Coburg – samostatná SEO podstránka Coburgu; historické náměstí s renesanční radnicí a měšťanskou architekturou
+1480. Morizkirche Coburg – samostatná SEO podstránka Coburgu; významný gotický městský kostel spojený s pobytem Martina Luthera
+1481. St. Augustin Coburg – samostatná SEO podstránka Coburgu; historický kostel s vévodskou hrobkou rodu Sachsen-Coburg und Gotha
+1482. Landestheater Coburg – samostatná SEO podstránka Coburgu; reprezentativní historická divadelní budova na Schlossplatz
+1483. Hofgarten Coburg – samostatná SEO podstránka Coburgu; historický park propojující centrum města s pevností Veste
+1484. Ketschentor Coburg – samostatná SEO podstránka Coburgu; dochovaná historická městská brána a součást někdejšího opevnění
+1485. Münzmeisterhaus Coburg – samostatná SEO podstránka Coburgu; významný historický měšťanský dům s hrázděnou architekturou
 <!-- SEQUENCE_END -->
