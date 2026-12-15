@@ -1,5 +1,5 @@
 {
-  "registry_version": 823,
+  "registry_version": 824,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27718,6 +27718,54 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace – přírodní park na vápencové plošině Hohe Wand ve Vídeňských Alpách, jižní Dolní Rakousko; nejde o město ani lokální památku. Přírodní park byl založen roku 1969, rozkládá se přibližně na 2 000 ha (údaj oficiálního webu Naturpark Hohe Wand; Naturland NÖ uvádí 2 356 ha). Hohe Wand dosahuje přibližně 1 132–1 135 m; návštěvnická plošina leží na cca 1 000 m. Dominantou je Skywalk, vyhlídková terasa vysunutá nad skalní stěnu, otevřená v roce 2002; Skywalk Cinema bylo přidáno roku 2019. Za jasného počasí je výhled přes Vídeňskou nížinu k Neziderskému jezeru a maďarské rovině. Přírodní charakter tvoří přechod panonských a montánních stanovišť; na skalách lze pozorovat kozorožce alpské, mezi rostlinami je uváděna lilie zlatohlavá. Reprezentativní bod 47.830278,16.048333 je geolokace fotografie Skywalk z Wikimedia Commons a označuje vlastní vyhlídkovou terasu; mapový zoom 15. Hero foto: C.Stadler/Bwag, Skywalk Hohe Wand.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.naturpark-hohewand.at/ ; https://www.naturpark-hohewand.at/en/heavenly-views ; https://www.naturpark-hohewand.at/en/species-and-habitats ; https://www.naturparke.at/naturpark/niederoesterreich/hohe-wand/ ; https://www.naturland-noe.at/naturpark-hohe-wand ; https://commons.wikimedia.org/wiki/File:Skywalk_Hohe_Wand.JPG.",
       "created_from": "SEO_SEQUENCE.md item 351"
+    },
+    {
+      "id": "at-gross-gerungs",
+      "name": "Groß Gerungs",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gross-gerungs",
+      "source_file": "functions/[lang]/places/austria/gross-gerungs.js",
+      "coordinates": {
+        "lat": 48.57418,
+        "lon": 14.958064
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß Gerungs",
+        "de": "Groß Gerungs",
+        "en": "Groß Gerungs",
+        "es": "Groß Gerungs",
+        "fr": "Groß Gerungs",
+        "it": "Groß Gerungs",
+        "nl": "Groß Gerungs"
+      },
+      "aliases": [
+        "Gross Gerungs",
+        "Groß-Gerungs",
+        "Gross-Gerungs",
+        "Großgerungs",
+        "Grossgerungs",
+        "Gerungs",
+        "Stadtgemeinde Groß Gerungs"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Waldviertler Hochland, okres Zwettl, Dolní Rakousko. První písemná zmínka 1261 ve zřizovací listině kláštera Zwettl; farnost doložena 1295; tržní charakter 1394; městská práva 1983. Farní kostel sv. Markéty má původ ve 12./13. století a gotické rozšíření cca 1400–1450. Barokní Mariensäule na Hauptplatz pochází z roku 1697. Waldviertelbahn (760 mm) dorazila z Gmündu do Groß Gerungs 1. března 1903; trať má délku 43,1 km a vede k evropskému rozvodí Labe/Dunaje v 806 m. Pět míst Kraftarena: Kierlingstein, Opferstein, Klause/Klauskapelle, Weltkugel, Steinpyramide. Oficiální turistický portál popisuje 41 místních částí a lesnatou kopcovitou krajinu. Reprezentativní mapový bod je Mariensäule na Hauptplatz, 48.574180,14.958064; zoom 17. Hero fotografie: Gerd Eichmann, Gross Gerungs-02-2006-gje.jpg, Wikimedia Commons, CC BY-SA 4.0; rozměry 2780×1612. Zdroje: https://www.gerungs.at/Gross_Gerungs_in_Jahreszahlen ; https://www.gerungs.at/Mariensaeule ; https://www.gerungs.at/Waldviertelbahn ; https://www.gerungs.at/Freizeit_Tourismus/Freizeittipps ; https://www.waldviertel.at/gemeinde/gross-gerungs ; https://commons.wikimedia.org/wiki/File:Gross_Gerungs-02-2006-gje.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 352",
+      "discovery_scope": "global"
     }
   ],
   "version": 810
