@@ -403,7 +403,7 @@ První společně potvrzené destinace v pořadí výroby:
 386. Liezen — HOTOVO
 387. Murau — HOTOVO
 388. Feldbach — HOTOVO
-389. Voitsberg
+389. Voitsberg — HOTOVO
 390. Weiz
 391. Aflenz
 392. Kapfenberg
