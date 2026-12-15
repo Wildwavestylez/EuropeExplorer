@@ -1443,4 +1443,23 @@ První společně potvrzené destinace v pořadí výroby:
 1431. Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice
 1432. Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny
 1433. Weiden in der Oberpfalz – samostatné statutární město Horní Falce s historickým centrem, renesančním Altem Rathaus, kostely a tradicí výroby porcelánu a skla
+1434. Baunach – historické městečko na soutoku několika řek s tradičním náměstím a starými měšťanskými domy
+1435. Hallstadt – historické město severně od Bambergu s dlouhou tradicí osídlení v údolí Mohanu
+1436. Scheßlitz – historické město na okraji Fränkische Schweiz, obklopené hrady, skalami a poutními místy
+1437. Schlüsselfeld – historické město s městskými branami, tradičním centrem a vazbou na staré obchodní cesty
+1438. Ebrach – historický trh spojený s významným cisterciáckým klášterním dědictvím
+1439. Bamberg – hlavní městská landing page historického města zapsaného na seznamu UNESCO World Heritage v roce 1993
+1440. Bamberger Dom St. Peter und St. Georg – samostatná SEO podstránka Bambergu
+1441. Altes Rathaus Bamberg – samostatná SEO podstránka Bambergu
+1442. Neue Residenz Bamberg – samostatná SEO podstránka Bambergu
+1443. Alte Hofhaltung Bamberg – samostatná SEO podstránka Bambergu
+1444. Kloster St. Michael Bamberg – samostatná SEO podstránka Bambergu
+1445. Altenburg Bamberg – samostatná SEO podstránka Bambergu
+1446. Klein Venedig Bamberg – samostatná SEO podstránka Bambergu
+1447. Gärtnerstadt Bamberg – samostatná SEO podstránka Bambergu
+1448. Schloss Seehof – rokoková letní rezidence bamberských knížecích biskupů v Memmelsdorfu s parkem, kaskádami a zahradní architekturou
+1449. Schloss Weißenstein Pommersfelden – mimořádný barokní zámecký komplex vybudovaný pro knížete-biskupa Lothara Franze von Schönborn
+1450. Ehemaliges Zisterzienserkloster Ebrach – významný cisterciácký klášter založený ve 12. století s monumentálním klášterním kostelem
+1451. Giechburg – středověký hrad na výrazném kopci nad krajinou u Scheßlitz, poprvé písemně doložený roku 1125
+1452. Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století
 <!-- SEQUENCE_END -->
