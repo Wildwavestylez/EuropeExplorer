@@ -316,6 +316,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-semmeringbahn-unesco",
+      "name": "Semmeringbahn – UNESCO",
+      "route": "/places/austria/semmeringbahn-unesco",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.648778,
+        "lon": 15.827972
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semmeringská železnice – UNESCO",
+        "de": "Semmeringbahn – UNESCO-Welterbe",
+        "en": "Semmering Railway – UNESCO",
+        "es": "Ferrocarril de Semmering – UNESCO",
+        "fr": "Chemin de fer de Semmering – UNESCO",
+        "it": "Ferrovia del Semmering – UNESCO",
+        "nl": "Semmeringspoorweg – UNESCO"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
