@@ -1,7 +1,7 @@
 {
-  "registry_version": 908,
+  "registry_version": 909,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T17:43:00.000Z",
+  "updated_at": "2026-12-15T18:36:37.961Z",
   "supported_languages": [
     "cs",
     "de",
@@ -30928,7 +30928,56 @@
       "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku. Poutní místo je písemně doloženo roku 1415. Rytíř Georg Gradner zahájil v polovině 15. století výstavbu kostela, kláštera a zámku s podporou císaře Fridricha III.; františkánský klášter byl založen roku 1455. Současný barokní kostel Mariä Heimsuchung postavil Jakob Schmerlaib v letech 1678–1681. Franziskanerkogel uchovává archeologické doklady pravěkého a římského osídlení a zbytky Primaresburgu. Krajinu po zhruba dvě století ovlivňovala těžba hnědého uhlí. Reprezentativní bod 47.06250,15.06250; mapový výřez 47.064173,15.062188, zoom 16. Fotografie Wallfahrtskirche Mariä Himmelfahrt, Isiwal, Wikimedia Commons, CC BY-SA 3.0 AT. Všech sedm jazykových verzí je implementováno; geografické vztahy se generují standardním inkrementálním postupem.",
       "created_from": "SEO_SEQUENCE.md item 422; seven-language city landing page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-gleisdorf",
+      "name": "Gleisdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gleisdorf",
+      "source_file": "functions/[lang]/places/austria/gleisdorf.js",
+      "coordinates": {
+        "lat": 47.10573,
+        "lon": 15.71042
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gleisdorf",
+        "de": "Gleisdorf",
+        "en": "Gleisdorf",
+        "es": "Gleisdorf",
+        "fr": "Gleisdorf",
+        "it": "Gleisdorf",
+        "nl": "Gleisdorf"
+      },
+      "aliases": [
+        "Gleisdorf",
+        "Stadtgemeinde Gleisdorf",
+        "Gleisdorf, Steiermark",
+        "Gleisdorf, Styria",
+        "Gleisdorf, Austria",
+        "Solarstadt Gleisdorf",
+        "Gleisdorf Hauptplatz",
+        "Stadtpfarrkirche St. Laurentius Gleisdorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Weiz ve východním Štýrsku; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Poloha v údolí Raabu a na starých cestách souvisí s významným římským osídlením; archeologické nálezy dokládají také pravěkou kontinuitu. Farnost je písemně doložena roku 1229, tržní status roku 1284. Dominantou historického centra je městský farní kostel sv. Vavřince, jehož dnešní podoba navazuje na pozdně gotickou stavbu kolem roku 1500 a pozdější rozšíření v letech 1670–1672 a 1891–1894. Mariánský sloup na Hauptplatzu byl vztyčen roku 1665; radnice na Florianiplatzu pochází z roku 1894. Železniční spojení od roku 1872 podpořilo hospodářský rozvoj a městská práva Gleisdorf získal roku 1920. Současná identita Solarstadt odkazuje na solární energii a inovace. Reprezentativní mapový bod: Stadtpfarrkirche St. Laurentius, 47.10573,15.71042, zoom 16. Hero fotografie: Kirche am Hauptplatz Gleisdorf.jpg, Niki.L, Wikimedia Commons, CC BY-SA 4.0, 1678×1678. Zdroje: https://www.gleisdorf.at/ (Geschichte der Stadt auf einen Blick; Rundgänge & Touren; Stadtpfarrkirche; Rathaus-Florianiplatz; Mariensäule-Hauptplatz); https://www.steiermark.com/de/Oststeiermark/Regionen/Gleisdorf ; https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1414/Pfarre_Gleisdorf ; https://commons.wikimedia.org/wiki/File:Kirche_am_Hauptplatz_Gleisdorf.jpg",
+      "created_from": "SEO_SEQUENCE.md item 423; seven-language city landing page"
     }
   ],
-  "version": 847
+  "version": 848
 }
