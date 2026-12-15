@@ -504,6 +504,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-rust",
+      "name": "Rust",
+      "route": "/places/austria/rust",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8003,
+        "lon": 16.6749
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rust",
+        "de": "Rust",
+        "en": "Rust",
+        "es": "Rust",
+        "fr": "Rust",
+        "it": "Rust",
+        "nl": "Rust"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-wiener-neustadt",
       "name": "Wiener Neustadt",
       "route": "/places/austria/wiener-neustadt",

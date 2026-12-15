@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-rust",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ]
+  }
+}
