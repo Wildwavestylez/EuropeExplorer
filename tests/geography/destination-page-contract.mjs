@@ -355,6 +355,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/slnava.js', slug: '/places/slovakia/slnava', name: 'Sĺňava', lat: '48.55322713', lon: '17.82585001', mapLat: '48.55322713', mapLon: '17.82585001', entityType: 'BodyOfWater' },
   { file: 'slovakia/maly-dunaj-vodne-mlyny.js', slug: '/places/slovakia/maly-dunaj-vodne-mlyny', name: 'Malý Dunaj a vodní mlýny', lat: '48.04026', lon: '17.71703', mapLat: '48.04026', mapLon: '17.71703', entityType: 'TouristAttraction' },
   { file: 'czechia/snezka.js', slug: '/places/czechia/snezka', name: 'Sněžka', lat: '50.7359658', lon: '15.7396608', mapLat: '50.7359658', mapLon: '15.7396608', entityType: 'Landform' },
+  { file: 'austria/raxalpe.js', slug: '/places/austria/raxalpe', name: 'Raxalpe', lat: '47.717083', lon: '15.778416', mapLat: '47.717083', mapLon: '15.778416', entityType: 'Landform' },
   { file: 'czechia/valasske-klobouky.js', slug: '/places/czechia/valasske-klobouky', name: 'Valašské Klobouky', lat: '49.140181', lon: '18.007964', mapLat: '49.140181', mapLon: '18.007964', entityType: 'City' },
   { file: 'czechia/bilovec.js', slug: '/places/czechia/bilovec', name: 'Bílovec', lat: '49.756267', lon: '18.015792', mapLat: '49.756267', mapLon: '18.015792', entityType: 'City' },
   { file: 'czechia/frenstat-pod-radhostem.js', slug: '/places/czechia/frenstat-pod-radhostem', name: 'Frenštát pod Radhoštěm', lat: '49.548347', lon: '18.2107806', mapLat: '49.54708', mapLon: '18.21165', entityType: 'City' },
