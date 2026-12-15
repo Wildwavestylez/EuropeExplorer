@@ -429,7 +429,7 @@ První společně potvrzené destinace v pořadí výroby:
 412. Red Bull Ring — HOTOVO
 413. Bad Radkersburg — HOTOVO
 414. Fehring — HOTOVO
-415. Mureck
+415. Mureck — HOTOVO
 416. Bad Gleichenberg
 417. Straden
 418. Burg Riegersburg
