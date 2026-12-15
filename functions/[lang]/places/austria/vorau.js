@@ -3,6 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/vorau'
 const DESTINATION_ID = 'at-vorau'
+// Keep the abbey and Rathausplatz visible together in the visitor map view.
 const CENTER = { lat: '47.4045', lon: '15.8897', zoom: '15' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
