@@ -1,7 +1,7 @@
 {
-  "registry_version": 875,
+  "registry_version": 876,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T12:52:11.155Z",
+  "updated_at": "2026-12-15T12:55:24.059Z",
   "supported_languages": [
     "cs",
     "de",
@@ -29695,7 +29695,55 @@
       ],
       "editorial_notes": "Samostatná obecní a lázeňská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld; nejde o mateřskou stránku ani podstránku jiné obce. Charakter místa určuje termální areál Rogner Bad Blumau, navržený Friedensreichem Hundertwasserem jako obyvatelné Gesamtkunstwerk. Při průzkumných vrtech na konci 70. let 20. století byla v hloubce 2 843 m objevena horká voda o teplotě kolem 100 °C; projekt získal novou podobu po setkání Roberta Rognera a Hundertwassera ve Vídni 15. ledna 1992. Obec leží v krajině východního Štýrska u řeky Safen; v okolí jsou římsko-panonské mohyly. Barokní farní kostel sv. Šebestiána byl postaven v letech 1702–1703. V roce 2001 získalo Bad Blumau Evropskou cenu za obnovu vesnice a bylo uznáno jako lázeňské místo. Reprezentativní bod: 47.116670,16.050000 (centrum obce); mapový výřez 47.120000,16.047000, zoom 15. Hero fotografie: Rognerbadblumau.jpg, CarLaq, Wikimedia Commons, CC BY-SA 4.0, 3264×2448. Zdroje: https://bad-blumau.gv.at/unser-bad-blumau/zahlen-daten-und-fakten ; https://bad-blumau.gv.at/freizeit-und-tourismus/sehenswertes ; https://bad-blumau.gv.at/freizeit-und-tourismus/rogner-bad-blumau ; https://www.bad-blumau.com/region/gemeinde/ ; https://commons.wikimedia.org/wiki/File:Rognerbadblumau.jpg",
       "created_from": "SEO_SEQUENCE.md item 396; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-loipersdorf",
+      "name": "Bad Loipersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-loipersdorf",
+      "source_file": "functions/[lang]/places/austria/bad-loipersdorf.js",
+      "coordinates": {
+        "lat": 47.01454,
+        "lon": 16.10165
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Loipersdorf",
+        "de": "Bad Loipersdorf",
+        "en": "Bad Loipersdorf",
+        "es": "Bad Loipersdorf",
+        "fr": "Bad Loipersdorf",
+        "it": "Bad Loipersdorf",
+        "nl": "Bad Loipersdorf"
+      },
+      "aliases": [
+        "Bad Loipersdorf",
+        "Loipersdorf bei Fürstenfeld",
+        "Loipersdorf",
+        "Gemeinde Bad Loipersdorf",
+        "Bad Loipersdorf, Steiermark",
+        "Bad Loipersdorf, Styria",
+        "Bad Loipersdorf, Austria"
+      ],
+      "editorial_notes": "Samostatná obecní a lázeňská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld; nejde o mateřskou stránku ani o stránku samotného termálního areálu. Při hlubinném vrtu Binderberg I v roce 1972, původně zaměřeném na hledání ropy a zemního plynu, byla objevena minerální termální voda. Společnost Thermalquelle Loipersdorf vznikla roku 1975; první jednoduché lázně Schaffelbad se otevřely 15. července 1978 a hlavní termální areál 25. září 1981. Obec získala status Bäderkurort a od 1. ledna 2020 používá oficiální název Bad Loipersdorf. Starší místní historii připomíná farní kostel sv. Floriána, jehož barokní novostavba pochází z roku 1761; farnost byla zřízena roku 1790. Obec tvoří od sloučení v roce 2015 čtyři katastrální obce: Bad Loipersdorf, Dietersdorf, Gillersdorf a Stein. Reprezentativní bod obce: 47.014540,16.101650; mapový výřez zaměřen na farní kostel sv. Floriána, 47.012922,16.101151, zoom 16. Hero fotografie: Bad Loipersdorf - Therme.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 3840×2160. Zdroje: https://gemeinde.loipersdorf.at/fakten_36.htm ; https://gemeinde.loipersdorf.at/ortschronik_53.htm ; https://gemeinde.loipersdorf.at/0uploads/dateien31545.pdf#page=4 ; https://gemeinde.loipersdorf.at/0uploads/dateien31673.pdf#page=1 ; https://www.therme.at/de/die-therme/ueber-uns/ ; https://thermenland.graz-seckau.at/pfarre/93989/pfarren/badloipersdorf/geschichte ; https://commons.wikimedia.org/wiki/File:Bad_Loipersdorf_-_Therme.JPG",
+      "created_from": "SEO_SEQUENCE.md item 397; seven-language city landing page"
     }
   ],
-  "version": 838
+  "version": 839
 }
