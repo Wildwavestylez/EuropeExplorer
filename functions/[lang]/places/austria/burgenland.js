@@ -148,7 +148,7 @@ const LANGS = {
   "fr": {
     "locale": "fr_AT",
     "name": "Burgenland",
-    "title": "Burgenland – lac de Neusiedl, paysages pannonienS et vignobles | Europe Explorer",
+    "title": "Burgenland – lac de Neusiedl, paysages pannoniens et vignobles | Europe Explorer",
     "description": "Découvrez le Burgenland : le lac de Neusiedl, les zones humides du Seewinkel, Eisenstadt, les vignobles du centre et les thermes du sud.",
     "kicker": "Paysages de Pannonie entre soleil, lacs, vignobles et histoire frontalière",
     "hook": "À l’extrême est de l’Autriche, le Burgenland s’ouvre sur un vaste paysage pannonien. Au nord, le lac de Neusiedl, les roselières et les mares salées du Seewinkel dessinent le décor ; le centre alterne vignobles et collines douces, tandis que le sud se distingue par ses forêts, ses sources thermales et ses vallées paisibles. Eisenstadt, capitale régionale, conserve l’héritage culturel de la famille Esterházy.",
