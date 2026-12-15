@@ -1,5 +1,5 @@
 {
-  "registry_version": 867,
+  "registry_version": 868,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29414,7 +29414,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve východním Štýrsku, okresní město okresu Weiz; není mateřskou stránkou pro okolní obce. Hrad Weiz vznikl kolem roku 1130; roku 1147 je doložen jako Castrum Wides. Taborkirche, původně kostel sv. Tomáše, pochází z konce 12. století. Roku 1556 byl kostel obehnán obranným areálem Tabor s branou, kruhovými věžemi, hradbou a příkopem; císař Ferdinand I. udělil trhu 4. února 1560 znak s motivem opevněného kostela. Barokní bazilika na Weizbergu byla dokončena a vysvěcena roku 1776. Franz Pichler založil roku 1892 podnik, z něhož vyrostla ELIN; elektrotechnika následně utvářela moderní identitu Weizu. Weiz získal městská práva 9. prosince 1932. Reprezentativní mapový bod: Taborkirche, 47.217124,15.621594; mapový výřez zoom 16. Hero fotografie: Taborkirche Weiz.jpg, Marion Schneider & Christoph Aistleitner, Wikimedia Commons, public domain (PD-self), 2112×2816. Zdroje: https://www.weiz.at/Gemeinde/Stadtinformation_Geschichte/Stadtgeschichte_Wappen_Leitbild ; https://www.weiz.at/Tabor_1 ; https://www.tourismus-weiz.at/erleben-entdecken/wissenswertes-ueber-die-region/weiz/geschichte-personen/ ; https://commons.wikimedia.org/wiki/File:Taborkirche_Weiz.jpg Taborkirche je evidována jako chráněný památkový objekt v rakouském seznamu pod číslem 57810.",
       "created_from": "SEO_SEQUENCE.md item 390; seven-language city landing page"
+    },
+    {
+      "id": "at-aflenz",
+      "name": "Aflenz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/aflenz",
+      "source_file": "functions/[lang]/places/austria/aflenz.js",
+      "coordinates": {
+        "lat": 47.544815,
+        "lon": 15.240219
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aflenz",
+        "de": "Aflenz",
+        "en": "Aflenz",
+        "es": "Aflenz",
+        "fr": "Aflenz",
+        "it": "Aflenz",
+        "nl": "Aflenz"
+      },
+      "aliases": [
+        "Aflenz",
+        "Marktgemeinde Aflenz",
+        "Aflenz Kurort",
+        "Aflenz-Land",
+        "Aflenz, Steiermark",
+        "Aflenz, Styria",
+        "Aflenz, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Bruck-Mürzzuschlag na jižním úpatí Hochschwabu; není mateřskou stránkou pro okolní obce. Aflenz je doložen roku 1025 jako Avelniz; údolí přešlo roku 1103 pod opatství St. Lambrecht a farní práva jsou doložena od roku 1066. Tržní právo získal roku 1458. Pozdně gotický kostel sv. Petra: věž s letopočtem 1451, chór dokončen 1471; karner s gotickou horní kaplí vysvěcenou 1517. Status Luftkurort od 1920, heilklimatischer Höhenluftkurort od 1979. Dnešní obec vznikla 1. 1. 2015 sloučením Aflenz Kurort a Aflenz-Land. Reprezentativní mapový bod: farní kostel sv. Petra, 47.544815,15.240219; mapový výřez zoom 16. Hero fotografie: Parish church St. Peter, Aflenz.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0, 3008×2000. Zdroje: https://www.aflenz.gv.at/die-gemeinde/geschichte-der-gemeinde/ ; https://www.aflenz.gv.at/leben-in-aflenz/kultur/pfarrkirche-aflenz/ ; https://www.aflenz.gv.at/kurverwaltung/ ; https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Ausflugsziele/Pfarrkirche-St.Peter-zu-Aflenz_isd_289925 ; https://commons.wikimedia.org/wiki/File:Parish_church_St._Peter,_Aflenz.jpg",
+      "created_from": "SEO_SEQUENCE.md item 391; seven-language city landing page"
     }
   ],
   "version": 837
-}
+}\n
