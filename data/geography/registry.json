@@ -1,5 +1,5 @@
 {
-  "registry_version": 855,
+  "registry_version": 856,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29002,7 +29002,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní správní centrum v západním Štýrsku. Město vzniklo jako podhradní sídlo Burg Landsberg, která na skalním ostrohu nad údolím Laßnitz spravovala rozsáhlé statky salcburského arcibiskupství. Archeologické nálezy dokládají osídlení hradního návrší v neolitu. Purkrabí Friedrich von Lonsperch je doložen roku 1153, hrad roku 1188. Tržní sídlo přijalo v 18. století přívlastek Deutsch k odlišení od jiného Landsbergu. Císař Karel I. povýšil trh na město 19. října 1918. Hrad přešel roku 1932 do vlastnictví obce a dnes hostí kulturní centrum a muzeum Archeo Norico s více než 5 000 exponáty v osmi tematických expozicích. Deutschlandsberg je známý jako Schilcherstadt; okolní vinařská krajina produkuje svěží růžové víno Schilcher z modré odrůdy Blauer Wildbacher. Reprezentativní bod a mapový výřez: 46.815610,15.213510, zoom 15. Hero fotografie: Deutschlandsberg - Burg (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5120×2880. Zdroje: https://deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225344464&menuonr=225399040 ; https://www.deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225311213-1749&menuonr=225311260&sprache=1 ; https://www.deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225311212&menuonr=225311260 ; https://www.steiermark.com/de/Suedsteiermark/Staedte-Orte/Deutschlandsberg_c_841516 ; https://commons.wikimedia.org/wiki/File:Deutschlandsberg_-_Burg_%28b%29.JPG",
       "created_from": "SEO_SEQUENCE.md item 381; seven-language city landing page"
+    },
+    {
+      "id": "at-hartberg",
+      "name": "Hartberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hartberg",
+      "source_file": "functions/[lang]/places/austria/hartberg.js",
+      "coordinates": {
+        "lat": 47.28046,
+        "lon": 15.96969
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hartberg",
+        "de": "Hartberg",
+        "en": "Hartberg",
+        "es": "Hartberg",
+        "fr": "Hartberg",
+        "it": "Hartberg",
+        "nl": "Hartberg"
+      },
+      "aliases": [
+        "Hartberg",
+        "Stadtgemeinde Hartberg",
+        "Hartberg in der Steiermark",
+        "Hartberg, Oststeiermark"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní správní centrum ve východním Štýrsku. Historie sahá k pravěkému osídlení Ringkogelu a keltskému hradišti. Kolem roku 1122 založil markrabě Leopold I. z rodu Traungauů štýrskou falc; trh pod ní je doložen roku 1128. Hartberg se stal správním a soudním centrem; roku 1286 je doložen jako civitas a městská práva získal roku 1310. Nejvýraznější památkou je pozdně románský dvoupodlažní karner z druhé poloviny 12. století s freskami. Zámek Hartberg stojí na místě někdejšího hradu Traungauů a byl přestavěn v renesančním slohu v 16.–17. století. Hartberg vstoupil roku 2009 do mezinárodní sítě Cittàslow. Reprezentativní bod a mapový výřez: Karner / Stadtpfarrkirche, 47.280460,15.969690, zoom 17. Hero fotografie: Hartberg - Karner und Stadtpfarrkirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5280×3961. Zdroje: https://www.hartberg.at/index.php?seitenId=102 ; https://www.hartberg.at/index.php?seitenId=103 ; https://www.hartberg.at/index.php?seitenId=195 ; https://www.khs.info/staedte/hartberg/ ; https://commons.wikimedia.org/wiki/File:Hartberg_-_Karner_und_Stadtpfarrkirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 382; seven-language city landing page"
     }
   ],
-  "version": 834
+  "version": 835
 }
