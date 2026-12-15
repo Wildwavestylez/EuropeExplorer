@@ -1,5 +1,5 @@
 {
-  "registry_version": 841,
+  "registry_version": 842,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28459,6 +28459,51 @@
       "editorial_notes": "Tržní obec v Burgenlandu. První písemná zmínka 1232 jako Mayad, název Sancta Margareta od 1276. Vápencový lom Römersteinbruch je známý sochařským sympoziem od 1959, pašijovými hrami od 1961 a operními festivaly od 1996; římská těžba není spolehlivě doložena, dokumentovaná těžba nejpozději od 14. století. Místní kámen použit na vídeňské Ringstraße a při obnově Stephansdomu. Reprezentativní bod: GPS kontrolní bod na hlavním náměstí dle BEV, 47.802953,16.606156. Hero fotografie Römersteinbruch: Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 368; seven-language city landing page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-stegersbach",
+      "name": "Stegersbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stegersbach",
+      "source_file": "functions/[lang]/places/austria/stegersbach.js",
+      "coordinates": {
+        "lat": 47.15972,
+        "lon": 16.16639
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stegersbach",
+        "de": "Stegersbach",
+        "en": "Stegersbach",
+        "es": "Stegersbach",
+        "fr": "Stegersbach",
+        "it": "Stegersbach",
+        "nl": "Stegersbach"
+      },
+      "aliases": [
+        "Szentelek",
+        "Santalek",
+        "Schtega",
+        "Stegersbach im Burgenland"
+      ],
+      "editorial_notes": "Tržní obec v okrese Güssing v jižním Burgenlandsku. První písemná zmínka jako „Stegraifepach“ z roku 1289; maďarské jméno Szentelek doloženo roku 1333. Mýtní úřad a tržní význam doložen roku 1391, tržní právo znovu potvrzeno roku 1583. Rod Batthyányů: renesanční kastel nechal Adam Batthyány vystavět roku 1636; dnes zde sídlí regionální a telegrafní muzeum. Starý kostel sv. Jiljí a moderní kostel sv. Ducha, vysvěcený roku 1974. Termální voda objevena průzkumným vrtem roku 1989, lázně otevřeny 1998. Reprezentativní bod města: 47.15972, 16.16639 (47°09′35″ N, 16°09′59″ E, geografický bod Stegersbach dle Wikimedia Commons). Mapový výřez míří na dvojici starého a nového kostela: 47.161486, 16.159333, zoom 16 (souřadnice nové farní církve dle Wikimedia Commons). Hero fotografie „Alt und Neu Kirche Stegersbach.JPG“, Nxr-at, Wikimedia Commons, CC BY-SA 4.0, originál 6000×4000; použitý asset 1280×853. Zdroje: https://gemeinde.stegersbach.at/de/gemeinde/geschichte/ ; https://gemeinde.stegersbach.at/de/gemeinde/die-gemeinde/ ; https://www.stegersbach.at/die-region/stegersbach ; https://www.stegersbach.at/therme-stegersbach/geschichte ; https://commons.wikimedia.org/wiki/Category:Stegersbach ; https://commons.wikimedia.org/wiki/File:Alt_und_Neu_Kirche_Stegersbach.JPG",
+      "created_from": "SEO_SEQUENCE.md item 369; seven-language city landing page"
     }
   ],
   "version": 833
