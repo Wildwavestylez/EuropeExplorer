@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/aflenz.js', slug: '/places/austria/aflenz', name: 'Aflenz', lat: '47.544815', lon: '15.240219', mapLat: '47.544815', mapLon: '15.240219', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/weiz.js', slug: '/places/austria/weiz', name: 'Weiz', lat: '47.217124', lon: '15.621594', mapLat: '47.217124', mapLon: '15.621594', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/gutenstein.js', slug: '/places/austria/gutenstein', name: 'Gutenstein', lat: '47.87628', lon: '15.89073', mapLat: '47.87628', mapLon: '15.89073', entityType: 'City' },
   { file: 'austria/bad-fischau-brunn.js', slug: '/places/austria/bad-fischau-brunn', name: 'Bad Fischau-Brunn', lat: '47.83245', lon: '16.16572', mapLat: '47.832450', mapLon: '16.165720', entityType: 'City' },
