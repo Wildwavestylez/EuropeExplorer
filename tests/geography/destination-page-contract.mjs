@@ -560,6 +560,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/klagenfurt-am-woerthersee.js', slug: '/places/austria/klagenfurt-am-woerthersee', name: 'Klagenfurt am Wörthersee', lat: '46.6239717', lon: '14.3082186', mapLat: '46.6239717', mapLon: '14.3082186', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/sankt-veit-an-der-glan.js', slug: '/places/austria/sankt-veit-an-der-glan', name: 'Sankt Veit an der Glan', lat: '46.766886', lon: '14.356892', mapLat: '46.766886', mapLon: '14.356892', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/spittal-an-der-drau.js', slug: '/places/austria/spittal-an-der-drau', name: 'Spittal an der Drau', lat: '46.797775', lon: '13.495842', mapLat: '46.797775', mapLon: '13.495842', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/villach.js', slug: '/places/austria/villach', name: 'Villach', lat: '46.614560', lon: '13.847165', mapLat: '46.614560', mapLon: '13.847165', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -1,7 +1,7 @@
 {
-  "registry_version": 917,
+  "registry_version": 918,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-15T21:30:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -31362,7 +31362,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Horních Korutanech. Reprezentativní bod i mapový střed: zámek Porcia, 46.797775, 13.495842, zoom 17. Počátky města souvisejí se špitálem s kostelem, který hrabata z Ortenburgu založila roku 1191 u řeky Lieser na obchodní cestě mezi Benátkami a Augsburgem; trh je doložen roku 1242. Gabriel ze Salamanky zahájil roku 1533 stavbu renesančního zámku Porcia s arkádovým nádvořím, dnes kulturním centrem města a sídlem Muzea lidové kultury. Dalšími významnými stavbami jsou městský zámek Khevenhüllerů, farní kostel a bývalý špitál Spittl. Tauernská železnice byla otevřena roku 1909; Spittal získal městská práva roku 1930 a rozvinul se v kulturní a správní centrum Horních Korutan. Hero fotografie: Schloss Porcia Spittal 01.jpg, Helmlechner, Wikimedia Commons, CC0 1.0, 960×640. Zdroje: https://www.spittal-drau.at/buergerservice/geschichte-und-chronik ; https://www.spittal-drau.at/kultur/sehenswuerdigkeiten ; https://www.kaernten.at/reiseziele/orte/spittal-an-der-drau/ ; https://commons.wikimedia.org/wiki/File:Schloss_Porcia_Spittal_01.jpg",
       "created_from": "SEO_SEQUENCE.md item 432; seven-language city landing page"
+    },
+    {
+      "id": "at-villach",
+      "name": "Villach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/villach",
+      "source_file": "functions/[lang]/places/austria/villach.js",
+      "coordinates": {
+        "lat": 46.61456,
+        "lon": 13.847165
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Villach",
+        "de": "Villach",
+        "en": "Villach",
+        "es": "Villach",
+        "fr": "Villach",
+        "it": "Villach",
+        "nl": "Villach"
+      },
+      "aliases": [
+        "Villach",
+        "Villach in Kärnten",
+        "Villach, Carinthia",
+        "Villach, Austria",
+        "Villaco"
+      ],
+      "editorial_notes": "Samostatná městská destinace a druhé největší město Korutan; nikoli regionální rozcestník. Reprezentativní bod a mapový střed: Hauptplatz, 46.614560, 13.847165, zoom 17. Listina z roku 878 zmiňuje most přes Drávu jako hraniční bod; královský dvůr Villach je doložen roku 979. Oblast připadla roku 1007 biskupství v Bamberku a zůstala v jeho držení do roku 1759. Mostní osada získala tržní privilegia roku 1060 a roku 1240 je Villach poprvé výslovně označen jako město. Farní kostel sv. Jakuba je doložen roku 1136; jeho 94m věž je nejvyšší přístupnou kostelní věží Korutan. Roku 1348 město zasáhlo ničivé zemětřesení. Jižní dráha dorazila roku 1864 a vytvořila z Villachu významný železniční uzel; roku 1932 získal status statutárního města. Hero fotografie: Stadtpfarrkirche Sankt Jakob Villach 2026-01-21 01.jpg, Leonhard Lenz, Wikimedia Commons, CC0 1.0, 960×639. Zdroje: https://villach.at/getmedia/a7ebaa25-d44a-4e06-8c9f-188fd1d22f15/Statistisches_Jahrbuch_Villach.pdf.aspx ; https://www.visitvillach.at/de/villach-stadt/info/stadtpfarrkirche-st-jakob.html ; https://www.outdooractive.com/de/poi/region-villach/villacher-hauptplatz/8958855/ ; https://commons.wikimedia.org/wiki/File:Stadtpfarrkirche_Sankt_Jakob_Villach_2026-01-21_01.jpg",
+      "created_from": "SEO_SEQUENCE.md item 433; seven-language city landing page"
     }
   ],
-  "version": 852
+  "version": 853
 }
