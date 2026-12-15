@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-liezen",
+      "name": "Liezen",
+      "route": "/places/austria/liezen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.56667,
+        "lon": 14.23333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liezen",
+        "de": "Liezen",
+        "en": "Liezen",
+        "es": "Liezen",
+        "fr": "Liezen",
+        "it": "Liezen",
+        "nl": "Liezen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-waidhofen-an-der-ybbs",
       "name": "Waidhofen an der Ybbs",
       "route": "/places/austria/waidhofen-an-der-ybbs",
