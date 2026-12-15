@@ -1,7 +1,7 @@
 {
-  "registry_version": 919,
+  "registry_version": 920,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T22:00:00+01:00",
+  "updated_at": "2026-12-15T21:18:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -31458,7 +31458,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní město v jižních Korutanech. Reprezentativní bod i mapový střed: Hauptplatz, 46.659700, 14.634150, zoom 17. Tržní osada u kostela sv. Ruprechta je doložena na počátku 12. století; most přes Drávu vznikl roku 1217 a vévoda Bernard ze Spanheimu založil roku 1231 nové opevněné sídlo. Dne 16. srpna 1252 je Völkermarkt poprvé výslovně doložen jako město. Farní kostel sv. Máří Magdalény se začal stavět roku 1240 jako románská bazilika a po požáru roku 1308 byl přestavěn v pozdně gotické podobě. Stará radnice na Dolním náměstí byla dokončena roku 1499 a zachovala si podloubí s arkádami. Zdroje: https://voelkermarkt.gv.at/unser-voelkermarkt/ueber-die-gemeinde ; https://voelkermarkt.gv.at/buergerservice/tourismus ; https://geschichtsverein.ktn.gv.at/DE/repos/files/geschichtsverein/import/export231822_inuse%282%29/Dateien/pdf/Ausflugtipps_201516/Voelkermarkt.pdf ; https://mapcarta.com/36798052 ; https://commons.wikimedia.org/wiki/File:V%C3%B6lkermarkt,_kerk_positie1_foto1_2011-07-22_12.50.jpg. Hero fotografie: Völkermarkt, kerk positie1 foto1 2011-07-22 12.50.jpg, Michielverbeek, Wikimedia Commons, CC BY-SA 3.0, 960×1280.",
       "created_from": "SEO_SEQUENCE.md item 434; seven-language city landing page"
+    },
+    {
+      "id": "at-wolfsberg",
+      "name": "Wolfsberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wolfsberg",
+      "source_file": "functions/[lang]/places/austria/wolfsberg.js",
+      "coordinates": {
+        "lat": 46.8409996,
+        "lon": 14.8441
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wolfsberg",
+        "de": "Wolfsberg",
+        "en": "Wolfsberg",
+        "es": "Wolfsberg",
+        "fr": "Wolfsberg",
+        "it": "Wolfsberg",
+        "nl": "Wolfsberg"
+      },
+      "aliases": [
+        "Wolfsberg",
+        "Wolfsberg im Lavanttal",
+        "Wolfsberg, Kärnten",
+        "Wolfsberg, Carinthia",
+        "Wolfsberg, Austria",
+        "Bezirkshauptstadt Wolfsberg",
+        "Stadtgemeinde Wolfsberg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v údolí Lavanttal, nikoli mateřská stránka okolních sídel. Reprezentativní bod a mapový střed: Rathausplatz / historické centrum, 46.8409996, 14.8441000, zoom 17. Hrad Wolfsberg je písemně doložen 29. března 1178 jako Wolfsperch; roku 1331 udělil bamberský biskup Werntho městu městská práva. Panství zůstalo v držení bamberského biskupství do roku 1759, kdy je koupila Marie Terezie. Roku 1846 získal zámek Hugo Henckel von Donnersmarck a vídeňští architekti Johann Romano a August Schwendenwein jej přestavěli do anglického tudorovského stylu. Pozdně románská Stadtpfarrkirche St. Markus je doložena roku 1216; její věž dosahuje 72 metrů. Mariensäule na Hoher Platz byla vztyčena roku 1718 po slibu obyvatel během morové epidemie. Zdroje: https://www.wolfsberg.at/sites/stadtgeschichte ; https://www.wolfsberg.at/sites/fakten-und-zahlen ; https://www.wolfsberg.at/wo-leben/freizeit-und-tourismus/stadtfuehrungen ; https://www.kaernten.at/sehenswertes/burgen-und-schloesser/schloss-wolfsberg/ ; https://www.kath-kirche-kaernten.at/pfarren/kirche/C3282/pfarrkirche-wolfsberg ; https://commons.wikimedia.org/wiki/File:Wolfsberg_(K%C3%A4rnten)_-_Schloss_(b).JPG. Hero fotografie: Wolfsberg (Kärnten) - Schloss (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×640.",
+      "discovery_scope": "global"
     }
   ],
-  "version": 853
+  "version": 854
 }

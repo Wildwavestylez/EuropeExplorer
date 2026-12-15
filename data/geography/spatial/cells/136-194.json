@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-wolfsberg",
+      "name": "Wolfsberg",
+      "route": "/places/austria/wolfsberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8409996,
+        "lon": 14.8441
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wolfsberg",
+        "de": "Wolfsberg",
+        "en": "Wolfsberg",
+        "es": "Wolfsberg",
+        "fr": "Wolfsberg",
+        "it": "Wolfsberg",
+        "nl": "Wolfsberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
