@@ -567,6 +567,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/volkermarkt.js', slug: '/places/austria/volkermarkt', name: 'Völkermarkt', lat: '46.659700', lon: '14.634150', mapLat: '46.659700', mapLon: '14.634150', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/ossiacher-see-stift-ossiach.js', slug: '/places/austria/ossiacher-see-stift-ossiach', name: 'Ossiacher See & Stift Ossiach', lat: '46.668702', lon: '13.960528', mapLat: '46.668702', mapLon: '13.960528', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/turracher-hoehe.js', slug: '/places/austria/turracher-hoehe', name: 'Turracher Höhe', lat: '46.915861', lon: '13.880556', mapLat: '46.915861', mapLon: '13.880556', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/garnitzenklamm.js', slug: '/places/austria/garnitzenklamm', name: 'Garnitzenklamm', lat: '46.596986', lon: '13.351422', mapLat: '46.596986', mapLon: '13.351422', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

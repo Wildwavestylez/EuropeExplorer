@@ -1,7 +1,7 @@
 {
-  "registry_version": 925,
+  "registry_version": 926,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T22:53:05.075Z",
+  "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -31747,7 +31747,54 @@
       ],
       "editorial_notes": "Samostatná městská/destinace stránka pro obec Lesachtal a stejnojmenné horní údolí Gailu v okrese Hermagor; nejde o město ani o celý širší východotyrolský Lesachtal. Obec zahrnuje 190,7479 km² a k 1. 1. 2026 měla 1 266 obyvatel. Správním sídlem je Liesing (cca 46.6925, 12.8161; mapový výřez zoom 11). Současná obec vznikla 1. 1. 1973 sloučením Maria Luggau, St. Lorenzen im Lesachtal, Liesing a Birnbaum; dřívější obec St. Jakob im Lesachtal byla přičleněna ke Kötschach-Mauthen. Krajinu horního Gailtalu svírají Karnské Alpy a Lienzské Dolomity. Tradiční výroba chleba (obilí, mlýny, domácí pece) byla roku 2010 zapsána do rakouského inventáře nehmotného kulturního dědictví UNESCO. Maria Luggau je významným poutním místem s bazilikou; Liesing je správním centrem. Hero fotografie: Gesamtansicht Lesachtal mit StLorenzen-Klebas-Liesing.jpg, Trichterlilie, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://lesachtal.gv.at/unser-lesachtal/ueber-die-gemeinde ; https://lesachtal.gv.at/fileadmin/lesachtal/Allerlei/Chronik_und_Infos_zum_Gemeindewappen.pdf ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/bread-making-in-the-lesach-valley ; https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000021 ; https://commons.wikimedia.org/wiki/File:Gesamtansicht_Lesachtal_mit_StLorenzen-Klebas-Liesing.jpg",
       "created_from": "SEO_SEQUENCE.md item 440; seven-language city landing page"
+    },
+    {
+      "id": "at-garnitzenklamm",
+      "name": "Garnitzenklamm",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/garnitzenklamm",
+      "source_file": "functions/[lang]/places/austria/garnitzenklamm.js",
+      "coordinates": {
+        "lat": 46.596986,
+        "lon": 13.351422
+      },
+      "parent_id": "at-hermagor-pressegger-see",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garnitzenklamm",
+        "de": "Garnitzenklamm",
+        "en": "Garnitzenklamm",
+        "es": "Garnitzenklamm",
+        "fr": "Garnitzenklamm",
+        "it": "Garnitzenklamm",
+        "nl": "Garnitzenklamm"
+      },
+      "aliases": [
+        "Garnitzenklamm",
+        "Garnitzen Gorge",
+        "Garnitzen Gorge Trail",
+        "Naturdenkmal Garnitzenklamm"
+      ],
+      "editorial_notes": "Samostatná přírodní a turistická landmark stránka soutěsky u Möderndorfu v obci Hermagor-Pressegger See. Reprezentativní bod 46.596986, 13.351422 odpovídá ověřenému fotografickému bodu uvnitř soutěsky; mapový výřez zoom 15. Garnitzenbach vytvořil přibližně 4,5 km dlouhou soutěsku v Karnských Alpách. Geologická trasa má 12 zastavení; některé horniny u vstupu jsou staré stovky milionů let. Dolní úsek zpřístupnila Alpenvereinssektion Hermagor roku 1891 a kolem roku 1900 byla soutěska průchozí v celé délce. Území bylo v roce 1976 vyhlášeno přírodní památkou. Stezka má exponované úseky, mosty a lávky; vyžaduje jistý krok a kontrolu aktuálního stavu. Hero foto: Bernd Thaller - Garnitzenklamm (50275461938).jpg, Bernd Thaller, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.garnitzenklamm.at/info ; https://www.garnitzenklamm.at/touren ; https://www.nassfeld.at/en/Tour/Garnitzenklamm_t_35130 ; https://kaernten.orf.at/radio/stories/3321287/ ; https://commons.wikimedia.org/wiki/File:Bernd_Thaller_-_Garnitzenklamm_(50275461938).jpg",
+      "created_from": "SEO_SEQUENCE.md item 441; seven-language landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 854
+  "version": 855
 }
