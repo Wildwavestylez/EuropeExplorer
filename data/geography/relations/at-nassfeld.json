@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-nassfeld",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiašské jezero a klášter Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 53
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 59
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "de": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See und Stift Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 53
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 59
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "en": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lake Ossiach and Ossiach Abbey",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 53
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 59
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "es": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago Ossiach y abadía de Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 53
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 59
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lac d’Ossiach et abbaye d’Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 53
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 59
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "it": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago di Ossiach e abbazia di Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 53
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 59
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See en abdij van Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 53
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 59
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 79
+      }
+    ]
+  }
+}
