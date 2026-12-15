@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-murau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      }
+    ],
+    "de": [
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      }
+    ],
+    "en": [
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      }
+    ],
+    "es": [
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      }
+    ],
+    "it": [
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 105
+      }
+    ]
+  }
+}
