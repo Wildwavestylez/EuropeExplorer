@@ -49,7 +49,7 @@ test('the combined cave destination renders seven localized pages with map, phot
     assert.ok(html.includes('https://www.grasslhoehle.at/'), lang + ': Grasslhöhle official link')
     assert.ok(html.includes('https://www.tourismus-weiz.at/natur-aktiv/wandern-laufen/wandern/naaser-hoehlenweg/'), lang + ': connecting trail link')
     assert.ok(html.includes('"@type":"TouristAttraction"'), lang + ': structured destination data')
-    assert.ok(html.includes('country=AT&lat=47.249108&lon=15.550264&zoom=15'), lang + ': map focuses between both caves')
+    assert.ok(html.includes('country=AT&amp;lat=47.249108&amp;lon=15.550264&amp;zoom=15'), lang + ': map focuses between both caves')
     assert.ok(html.includes('id="destination-discovery"'), lang + ': global discovery section')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang + ': exactly eight nearest destinations')
 
