@@ -36,6 +36,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/lilienfeld.js', slug: '/places/austria/lilienfeld', name: 'Lilienfeld', lat: '48.012670', lon: '15.598510', mapLat: '48.012670', mapLon: '15.598510', entityType: 'City' },
   { file: 'austria/krems-an-der-donau.js', slug: '/places/austria/krems-an-der-donau', name: 'Krems an der Donau', lat: '48.409840', lon: '15.596460', mapLat: '48.409840', mapLon: '15.596460', entityType: 'City' },
   { file: 'austria/korneuburg.js', slug: '/places/austria/korneuburg', name: 'Korneuburg', lat: '48.343920', lon: '16.333770', mapLat: '48.343920', mapLon: '16.333770', entityType: 'City' },
+  { file: 'austria/burg-liechtenstein.js', slug: '/places/austria/burg-liechtenstein', name: 'Liechtenstein Castle', lat: '48.092720', lon: '16.270370', mapLat: '48.092720', mapLon: '16.270370', entityType: 'TouristAttraction' },
   // Standalone abbey landmark; deliberately has no parent town node.
   { file: 'austria/stift-heiligenkreuz.js', slug: '/places/austria/stift-heiligenkreuz', name: 'Klášter Heiligenkreuz', lat: '48.055100', lon: '16.131220', mapLat: '48.055100', mapLon: '16.131220', entityType: 'TouristAttraction' },
   { file: 'austria/stift-lilienfeld.js', slug: '/places/austria/stift-lilienfeld', name: 'Zisterzienserstift Lilienfeld', lat: '48.012944', lon: '15.598833', mapLat: '48.012944', mapLon: '15.598833', entityType: 'TouristAttraction' },
