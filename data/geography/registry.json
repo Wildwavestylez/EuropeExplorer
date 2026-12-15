@@ -1,5 +1,5 @@
 {
-  "registry_version": 862,
+  "registry_version": 863,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29322,6 +29322,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, okresní město Südoststeiermark; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. První písemná zmínka jako Velwinbach pochází z roku 1188; roku 1265 je doložen jako knížecí trh. Po útoku Andrease Baumkirchera roku 1469 vznikl opevněný Tabor jako útočiště. Při vpádu hajduků roku 1605 byl trh zničen, Tabor odolal; později vzniklo opevnění se třemi branami. Před radnicí stojí Steinerner Metzen, kamenná obilní míra z 15. století používaná jako vzor ve východním Štýrsku. Železnice dorazila 1873, definitivní městský status získal Feldbach 1884. Dominantou centra je farní kostel sv. Leonarda s barevnou samostatnou věží; vila Hold, dnes radnice, pochází z roku 1892. Reprezentativní bod: 46.9545,15.88845; mapový výřez 46.9545,15.88845, zoom 17. Hero fotografie: Feldbach - Zentrum mit Villa Hold und Kirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4720×2881. Zdroje: https://feldbach.gv.at/neue-stadt-feldbach/portrait/geschichte/ ; https://www.umwelt.steiermark.at/cms/beitrag/10025423/686638/ ; https://tabor-feldbach.at/sammlung/stadtgeschichte/ ; https://commons.wikimedia.org/wiki/File:Feldbach_-_Zentrum_mit_Villa_Hold_und_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 388; seven-language city landing page"
+    },
+    {
+      "id": "at-voitsberg",
+      "name": "Voitsberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/voitsberg",
+      "source_file": "functions/[lang]/places/austria/voitsberg.js",
+      "coordinates": {
+        "lat": 47.049231,
+        "lon": 15.150093
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Voitsberg",
+        "de": "Voitsberg",
+        "en": "Voitsberg",
+        "es": "Voitsberg",
+        "fr": "Voitsberg",
+        "it": "Voitsberg",
+        "nl": "Voitsberg"
+      },
+      "aliases": [
+        "Voitsberg",
+        "Stadtgemeinde Voitsberg",
+        "Voitsberg, Steiermark",
+        "Voitsberg, Styria",
+        "Voitsberg, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku, okresní město Voitsberg; nejde o mateřskou stránku pro okolní obce ani podstránku jiné obce. Sídlo Zederniza je doloženo roku 1103; hrad Obervoitsberg se začal stavět před rokem 1170 a roku 1183 je uváděn jako castrum Voitesperch. Pod hradem vzniklo plánovitě založené tržiště; roku 1245 je Voitsberg doložen jako forum et civitas, trh a město. Středověké město obchodovalo se železem, solí a vínem. Výrazné historické jádro tvoří Hauptplatz s měšťanskými domy, kostel sv. Michaela s pozdně románským jádrem ze 13. století a kostel sv. Josefa, vystavěný v letech 1690–1708 jako klášterní kostel. Zřícenina Obervoitsberg připomíná hradní počátky; Schloss Greißenegg a park s Grafenteich tvoří další historickou lokalitu. V 19. století město proměnil hnědouhelný průmysl, železnice a továrny. Radnice na Hauptplatzu má podobu Kunsthaus Rathaus s uměleckým řešením Arika Brauera. Reprezentativní bod: 47.049231,15.150093 (Rathaus / Hauptplatz); mapový výřez zoom 17. Hero fotografie: Rathaus Voitsberg from Schlossberg.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 4.0, 4916×3456. Zdroje: https://voitsberg.gv.at/de/tourismus/geschichte.html ; https://voitsberg.gv.at/de/tourismus/stadtrundgang.html ; https://commons.wikimedia.org/wiki/File:Rathaus_Voitsberg_from_Schlossberg.jpg",
+      "created_from": "SEO_SEQUENCE.md item 389; seven-language city landing page"
     }
   ],
   "version": 837
