@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-semmering",
+      "name": "Semmering",
+      "route": "/places/austria/semmering",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.63313,
+        "lon": 15.83015
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semmering",
+        "de": "Semmering",
+        "en": "Semmering",
+        "es": "Semmering",
+        "fr": "Semmering",
+        "it": "Semmering",
+        "nl": "Semmering"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
