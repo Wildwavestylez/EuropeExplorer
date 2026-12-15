@@ -396,7 +396,7 @@ První společně potvrzené destinace v pořadí výroby:
 379. Štýrsko – regionální rozcestník — HOTOVO
 380. Bruck an der Mur — HOTOVO
 381. Deutschlandsberg — HOTOVO
-382. Hartberg
+382. Hartberg — HOTOVO
 383. Judenburg
 384. Leibnitz
 385. Leoben
