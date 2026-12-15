@@ -1,5 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const requested = process.env.EE_CONTRACT_SLUGS
@@ -373,6 +375,8 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
   test('Galanta localized stories, Renaissance manor photo and generated Nearest 8 satisfy the destination contract', async () => {
     const route = await import(new URL('../../functions/[lang]/places/slovakia/galanta.js', import.meta.url))
     const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-galanta.json', import.meta.url), 'utf8'))
+    setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Galanta page returns HTTP 200 for ' + locale)
@@ -456,6 +460,8 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
   test('Smolenice Castle and Driny Cave combined destination satisfies the seven-locale contract', async () => {
     const route = await import(new URL('../../functions/[lang]/places/slovakia/smolenice.js', import.meta.url))
     const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-smolenice.json', import.meta.url), 'utf8'))
+    setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Smolenice page returns HTTP 200 for ' + locale)
