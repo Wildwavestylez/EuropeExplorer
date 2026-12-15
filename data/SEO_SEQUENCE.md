@@ -349,7 +349,7 @@ První společně potvrzené destinace v pořadí výroby:
 332. Seegrotte Hinterbrühl — HOTOVO
 333. Semmering — HOTOVO
 334. Puchberg am Schneeberg — HOTOVO
-335. Reichenau an der Rax
+335. Reichenau an der Rax — HOTOVO
 336. Raxalpe
 337. Semmeringbahn – UNESCO
 338. Gaming
