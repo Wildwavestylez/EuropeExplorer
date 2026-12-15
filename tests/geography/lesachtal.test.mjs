@@ -33,3 +33,5 @@ test('Lesachtal is a standalone global destination across seven locales', async 
     assert.ok(story.length >= 700 && story.length <= 800, lang + ' story length is ' + story.length)
   }
 })
+
+// CI retrigger: keep the Lesachtal contract covered while rerunning branch validation.
