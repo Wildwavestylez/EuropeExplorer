@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-gutenstein",
+      "name": "Gutenstein",
+      "route": "/places/austria/gutenstein",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.87628,
+        "lon": 15.89073
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gutenstein",
+        "de": "Gutenstein",
+        "en": "Gutenstein",
+        "es": "Gutenstein",
+        "fr": "Gutenstein",
+        "it": "Gutenstein",
+        "nl": "Gutenstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-lunz-am-see",
       "name": "Lunz am See",
       "route": "/places/austria/lunz-am-see",
