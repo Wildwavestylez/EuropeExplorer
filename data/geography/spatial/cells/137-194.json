@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-spielberg",
+      "name": "Spielberg",
+      "route": "/places/austria/spielberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.216667,
+        "lon": 14.783333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spielberg",
+        "de": "Spielberg",
+        "en": "Spielberg",
+        "es": "Spielberg",
+        "fr": "Spielberg",
+        "it": "Spielberg",
+        "nl": "Spielberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-waidhofen-an-der-ybbs",
       "name": "Waidhofen an der Ybbs",
       "route": "/places/austria/waidhofen-an-der-ybbs",
