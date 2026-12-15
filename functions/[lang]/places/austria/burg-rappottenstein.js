@@ -1,3 +1,4 @@
+// Standalone landmark page; intentionally no parent town landing page.
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
