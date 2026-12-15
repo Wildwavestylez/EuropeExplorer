@@ -426,7 +426,7 @@ První společně potvrzené destinace v pořadí výroby:
 409. Spielberg — HOTOVO
 410. Zeltweg — HOTOVO
 411. Seckau — HOTOVO
-412. Red Bull Ring
+412. Red Bull Ring — HOTOVO
 413. Bad Radkersburg
 414. Fehring
 415. Mureck
