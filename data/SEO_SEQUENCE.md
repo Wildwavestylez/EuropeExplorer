@@ -386,7 +386,7 @@ První společně potvrzené destinace v pořadí výroby:
 369. Stegersbach — HOTOVO
 370. Burg Forchtenstein — HOTOVO
 371. Frauenkirchen — HOTOVO
-372. Illmitz
+372. Illmitz — HOTOVO
 373. Podersdorf am See
 374. Lockenhaus
 375. Lutzmannsburg
