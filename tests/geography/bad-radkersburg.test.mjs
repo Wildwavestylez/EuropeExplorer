@@ -30,7 +30,7 @@ test("Bad Radkersburg renders seven-language SSR pages with map, metadata, photo
   for(const locale of languages) assert.ok(html.includes('hreflang="'+locale+'"'),l+": alternate "+locale);
   assert.ok(html.includes('href="/'+l+'/places/austria"'),l+": country breadcrumb");
   assert.ok(html.includes('href="/'+l+'/places/austria/steiermark"'),l+": region breadcrumb");
-  assert.ok(html.includes('view=map&amp;country=AT&amp;lat=46.68773&amp;lon=15.98644&amp;zoom=16&amp;lang='+l),l+": map deep link");
+  assert.ok(html.includes('view=map&amp;country=AT&amp;lat=46.68773&amp;lon=15.98644&amp;zoom=17&amp;lang='+l),l+": map deep link");
   assert.ok(html.includes('type="application/ld+json"'),l+": structured data");
   assert.ok(html.includes('"@type":"City"'),l+": City schema");
   assert.ok(html.includes('"@type":"BreadcrumbList"'),l+": breadcrumb schema");
@@ -45,10 +45,10 @@ test("Bad Radkersburg renders seven-language SSR pages with map, metadata, photo
  }
 });
 test("Bad Radkersburg hero photo metadata is complete and licensed",()=>{
- assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Abtei_Bad Radkersburg_NW-Ansicht_01.jpg'"));
- assert.ok(source.includes("author: 'C.Stadler/Bwag'"));
- assert.ok(source.includes("license: 'CC BY-SA 4.0'"));
- assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'"));
+ assert.ok(source.includes("\"filePage\": \"https://commons.wikimedia.org/wiki/File:Bad_Radkersburg_-_Altstadt.JPG\""));
+ assert.ok(source.includes("\"author\": \"C.Stadler/Bwag\""));
+ assert.ok(source.includes("\"license\": \"CC BY-SA 4.0\""));
+ assert.ok(source.includes("\"licenseUrl\": \"https://creativecommons.org/licenses/by-sa/4.0/\""));
  assert.ok(source.includes('loading="eager"')); assert.ok(source.includes("object-fit:contain"));
 });
 test("Bad Radkersburg has eight nearest destinations in each supported locale",()=>{
