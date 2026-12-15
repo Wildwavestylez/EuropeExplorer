@@ -501,6 +501,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'austria/seegrotte-hinterbruehl.js', slug: '/places/austria/seegrotte-hinterbruehl', name: 'Seegrotte Hinterbrühl', lat: '48.086190', lon: '16.257220', mapLat: '48.086190', mapLon: '16.257220', entityType: 'TouristAttraction' },
   { file: 'austria/kirchschlag-in-der-buckligen-welt.js', slug: '/places/austria/kirchschlag-in-der-buckligen-welt', name: 'Kirchschlag in der Buckligen Welt', lat: '47.5023', lon: '16.29644', mapLat: '47.5023', mapLon: '16.29644', entityType: 'City' },
+  { file: 'austria/loretto.js', slug: '/places/austria/loretto', name: 'Loretto', lat: '47.914381', lon: '16.516171', mapLat: '47.914381', mapLon: '16.516171', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
