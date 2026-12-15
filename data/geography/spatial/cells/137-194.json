@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-judenburg",
+      "name": "Judenburg",
+      "route": "/places/austria/judenburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.168233,
+        "lon": 14.661336
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Judenburg",
+        "de": "Judenburg",
+        "en": "Judenburg",
+        "es": "Judenburg",
+        "fr": "Judenburg",
+        "it": "Judenburg",
+        "nl": "Judenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-waidhofen-an-der-ybbs",
       "name": "Waidhofen an der Ybbs",
       "route": "/places/austria/waidhofen-an-der-ybbs",
