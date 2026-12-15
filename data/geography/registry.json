@@ -1,5 +1,5 @@
 {
-  "registry_version": 838,
+  "registry_version": 839,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28324,6 +28324,50 @@
       ],
       "editorial_notes": "Samostatná obec a vinařská destinace na západním břehu Neziderského jezera v okrese Eisenstadt-Umgebung, Burgenland. Reprezentativní bod obce pro globální geografickou síť: 47.75000, 16.66667 (GeoNames place coordinate). Mapový výřez záměrně míří na hlavní návštěvnickou oblast Seefestspiele / Seebühne: 47.753853, 16.698207, zoom 16 (oficiální příjezdové souřadnice Seefestspiele). Obec je poprvé písemně doložena roku 1254 jako possessio Megyes; do roku 1921 se používal název Fertőmeggyes. Historické Hofgassen s protáhlými vinařskými usedlostmi, lisovnami a sklepy, zvýšenými obytnými patry a krytými arkádovými schodišti patří ke kulturní krajině Fertő–Neusiedler See zapsané na seznamu UNESCO od roku 2001. Pěvec Herbert Alsen založil Seefestspiele Mörbisch roku 1957; jeviště na jezeře je nejvýraznější návštěvnickou dominantou. Víno zůstává významnou součástí identity a krajiny. Hero fotografie: Mörbisch am See, Blick zur Seebühne.jpg, Dguendel, Wikimedia Commons, CC BY 3.0, 4268×2650 (zobrazený asset 1280×795). Zdroje: https://moerbisch.gv.at/geschichte ; https://moerbisch.gv.at/gemeindeinformationen ; https://www.burgenland.info/en/erleben/kultur/kulturfestivals/seefestspiele-moerbisch ; https://www.seefestspiele-moerbisch.at/en/bilder/ ; https://www.bda.gv.at/dam/jcr%3A258ff90a-ee00-48aa-b017-39da99c62b0a/Moerbisch_Ensemble.pdf ; https://www.geonames.org/2771219/moerbisch-am-see.html ; https://www.seefestspiele-moerbisch.at/rund-um-die-seefestspiele/erlebnis-seebuehne/anreise-parken/ ; https://commons.wikimedia.org/wiki/File:M%C3%B6rbisch_am_See,_Blick_zur_Seeb%C3%BChne.jpg",
       "created_from": "SEO_SEQUENCE.md item 365; seven-language city landing page"
+    },
+    {
+      "id": "at-neufeld-an-der-leitha",
+      "name": "Neufeld an der Leitha",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/neufeld-an-der-leitha",
+      "source_file": "functions/[lang]/places/austria/neufeld-an-der-leitha.js",
+      "coordinates": {
+        "lat": 47.86778,
+        "lon": 16.37667
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neufeld an der Leitha",
+        "de": "Neufeld an der Leitha",
+        "en": "Neufeld an der Leitha",
+        "es": "Neufeld an der Leitha",
+        "fr": "Neufeld an der Leitha",
+        "it": "Neufeld an der Leitha",
+        "nl": "Neufeld an der Leitha"
+      },
+      "aliases": [
+        "Neufeld",
+        "Neufeld/L.",
+        "Lajtaújfalu"
+      ],
+      "editorial_notes": "Samostatná Stadtgemeinde na severu Burgenlandu u řeky Leitha, v okrese Eisenstadt-Umgebung. Reprezentativní bod města: 47.86778, 16.37667 (47°52′04″ N, 16°22′36″ E; souřadnice města uvedené v geografickém přehledu Wikimedia Commons). Mapový výřez míří na hodinovou věž Uhrturm, výraznou připomínku průmyslového rozvoje: 47.870828, 16.378789 (ověřená GPS poloha fotografie věže na Wikimedia Commons), zoom 16. Osadu založil hrabě von Nádasdy v letech 1648–1653. Na počátku 19. století bylo v oblasti objeveno hnědé uhlí; železniční spojení podpořilo průmyslový rozvoj, roku 1886 zde otevřela chemická továrna a později jutová továrna. Povrchový hnědouhelný důl byl definitivně uzavřen roku 1932; po ukončení čerpání se těžební jáma naplnila vodou a vzniklo dnešní Neufelder See. Hodinová věž připomíná průmyslovou minulost, městský park a jezero dnešní rekreační charakter města. Neufeld získal status Marktgemeinde roku 1987 a Stadtgemeinde roku 1997. Hero fotografie: 20160807 Neufeld Leitha Uhrturm.jpg, Giacomo1970, Wikimedia Commons, CC BY-SA 3.0, 2448×2448 (zobrazený asset 1280×1280). Zdroje: https://neufeld-leitha.at/ueber-neufeld/neufeld-im-wandel-der-zeit/geschichte ; https://www.erlebnisarena-neufeld.at/ ; https://www.neufelder-see.at/ ; https://commons.wikimedia.org/wiki/Category:Neufeld_an_der_Leitha ; https://commons.wikimedia.org/wiki/File:20160807_Neufeld_Leitha_Uhrturm.jpg",
+      "created_from": "SEO_SEQUENCE.md item 366; seven-language city landing page"
     }
   ],
   "version": 833
