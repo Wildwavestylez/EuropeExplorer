@@ -2,6 +2,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/poellau'
+// Seven complete localized SSR variants; Pöllau is a standalone town page.
 const DESTINATION_ID = 'at-poellau'
 const CENTER = { lat: '47.301627', lon: '15.833877', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
