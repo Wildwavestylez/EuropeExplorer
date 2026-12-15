@@ -131,6 +131,15 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
         runBuild = true
         hasApplicationChange = true
         reasons.push('production relation-loader guard changed; validating runtime integration and production build')
+      } else if (file === 'tests/geography/helpers/mock-relation-assets.mjs') {
+        add('no-legacy-relation-imports.test.mjs')
+        add('pages-functions-relations.test.mjs')
+        add('destination-discovery.test.mjs')
+        add('poysdorf.test.mjs')
+        add('relations-assets.test.mjs')
+        runBuild = true
+        hasApplicationChange = true
+        reasons.push('shared relation asset test shim changed; validating loader, asset publishing and destination SSR without unrelated city audits')
       } else if (name === 'relation-shard-fixture.mjs') {
         runFullGeography = true
         reasons.push('shared relation test fixture changed')

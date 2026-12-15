@@ -1,3 +1,4 @@
+// Shared test shim for the Pages ASSETS-backed relation shard loader.
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'

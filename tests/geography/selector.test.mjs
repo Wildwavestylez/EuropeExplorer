@@ -66,6 +66,20 @@ test('the production legacy-relation guard validates runtime integration and pro
   assert.equal(plan.runFullGeography, false)
 })
 
+test('the shared relation asset test shim selects only its dependent runtime and asset checks', () => {
+  const plan = selectTestPlan(['tests/geography/helpers/mock-relation-assets.mjs'])
+  assert.deepEqual(plan.tests, [
+    'destination-discovery.test.mjs',
+    'no-legacy-relation-imports.test.mjs',
+    'pages-functions-relations.test.mjs',
+    'poysdorf.test.mjs',
+    'relations-assets.test.mjs'
+  ])
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
+
 test('documentation-only changes skip application checks', () => {
   const plan = selectTestPlan(['docs/CITY_LANDING_CONTENT_STANDARD.md', 'README.md'])
   assert.equal(plan.skipApplicationChecks, true)
