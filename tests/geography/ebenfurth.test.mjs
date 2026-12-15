@@ -13,6 +13,10 @@ const regions = readJson("../../data/geography/regions.json");
 const regionsSchema = readJson("../../data/geography/regions.schema.json");
 const relations = readJson("../../data/geography/relations/at-ebenfurth.json");
 const photoIndex = readJson("../../data/geography/destination-photos.json");
+const spatialManifest = readJson("../../data/geography/spatial/manifest.json");
+const sourceIndexManifest = readJson("../../data/geography/spatial/source-index/manifest.json");
+const spatialCell = readJson("../../data/geography/spatial/cells/137-196.json");
+const sourceIndexCell = readJson("../../data/geography/spatial/source-index/137-196.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const source = readFileSync(new URL("../../functions/[lang]/places/austria/ebenfurth.js", import.meta.url), "utf8");
 
@@ -100,4 +104,20 @@ test("Ebenfurth hero photo metadata is complete and included in the generated in
   assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'"));
   assert.ok(photoIndex.photos["at-ebenfurth"]);
   assert.equal(photoIndex.photos["at-ebenfurth"].author, "Wolfgang Glock");
+});
+
+test("Ebenfurth is integrated into the committed spatial and incremental source indexes", () => {
+  const destination = registry.destinations.find(item => item.id === "at-ebenfurth");
+  assert.equal(spatialManifest.source_registry_version, registry.registry_version);
+  assert.equal(spatialManifest.destination_count, 533);
+  assert.equal(sourceIndexManifest.source_registry_version, registry.registry_version);
+  assert.equal(sourceIndexManifest.source_count, 533);
+  assert.ok(spatialCell.destinations.some(item => item.id === destination.id));
+  const source = sourceIndexCell.sources.find(item => item.id === destination.id);
+  assert.ok(source);
+  assert.deepEqual(source.supported_languages, languages);
+  for (const lang of languages) assert.ok(Number.isFinite(source.eighth_distance_km_by_locale[lang]), lang + ": eighth-neighbour threshold");
+  for (const id of ["at-ebreichsdorf", "at-mannersdorf-am-leithagebirge", "at-neunkirchen", "at-wiener-neustadt"]) {
+    assert.ok(sourceIndexCell.sources.some(item => item.id === id), id + ": affected source remains indexed");
+  }
 });

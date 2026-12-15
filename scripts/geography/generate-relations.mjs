@@ -101,6 +101,7 @@ function validateSourceFiles(registry) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const registry = readJson("data/geography/registry.json");
   const rules = readJson("data/geography/rules.json");
+  // The incremental path is valid only for a one-version registry transition; keep both manifests at the immediately preceding registry version.
   // A single new independent destination uses the incremental path; it refreshes only nearest-eight shards that may be affected.
   const addIndex = process.argv.indexOf("--add");
   if (addIndex !== -1) {

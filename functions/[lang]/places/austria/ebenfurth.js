@@ -7,6 +7,7 @@ const SLUG = '/places/austria/ebenfurth'
 const DESTINATION_ID = 'at-ebenfurth'
 const CENTER = { lat: '47.87588', lon: '16.36877', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
+// City-level guide only; significant landmarks are published as independent destination pages.
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/9/98/Ebenfurth_Schloss_pic_02.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Ebenfurth_Schloss_pic_02.jpg',
