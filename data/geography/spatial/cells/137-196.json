@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-fischau-brunn",
+      "name": "Bad Fischau-Brunn",
+      "route": "/places/austria/bad-fischau-brunn",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.83245,
+        "lon": 16.16572
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Fischau-Brunn",
+        "de": "Bad Fischau-Brunn",
+        "en": "Bad Fischau-Brunn",
+        "es": "Bad Fischau-Brunn",
+        "fr": "Bad Fischau-Brunn",
+        "it": "Bad Fischau-Brunn",
+        "nl": "Bad Fischau-Brunn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bad-voeslau",
       "name": "Bad Vöslau",
       "route": "/places/austria/bad-voeslau",
