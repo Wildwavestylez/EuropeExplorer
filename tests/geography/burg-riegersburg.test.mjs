@@ -37,7 +37,7 @@ test('Burg Riegersburg renders complete localized SSR pages in all seven languag
     assert.match(html, /lat=47\.006451/, lang + ' map latitude')
     assert.match(html, /lon=15\.933270/, lang + ' map longitude')
     assert.match(html, /zoom=17/, lang + ' map zoom')
-    assert.match(html, /1280px_Burg_Riegersburg\.jpg/, lang + ' hero photo asset')
+    assert.match(html, /1280px-Burg_Riegersburg\.jpg/, lang + ' hero photo asset')
     assert.match(html, /Haeferl/, lang + ' photo author')
     assert.match(html, /CC BY-SA 4\.0/, lang + ' photo license')
     assert.match(html, /application\/ld\+json/, lang + ' structured data')
