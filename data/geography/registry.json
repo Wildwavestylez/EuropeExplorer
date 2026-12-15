@@ -1,7 +1,7 @@
 {
-  "registry_version": 876,
+  "registry_version": 877,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T12:57:56.425Z",
+  "updated_at": "2026-12-15T14:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -29743,7 +29743,53 @@
       ],
       "editorial_notes": "Samostatná obecní a lázeňská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld; nejde o mateřskou stránku ani o stránku samotného termálního areálu. Při hlubinném vrtu Binderberg I v roce 1972, původně zaměřeném na hledání ropy a zemního plynu, byla objevena minerální termální voda. Společnost Thermalquelle Loipersdorf vznikla roku 1975; první jednoduché lázně Schaffelbad se otevřely 15. července 1978 a hlavní termální areál 25. září 1981. Obec získala status Bäderkurort a od 1. ledna 2020 používá oficiální název Bad Loipersdorf. Starší místní historii připomíná farní kostel sv. Floriána, jehož barokní novostavba pochází z roku 1761; farnost byla zřízena roku 1790. Obec tvoří od sloučení v roce 2015 čtyři katastrální obce: Bad Loipersdorf, Dietersdorf, Gillersdorf a Stein. Reprezentativní bod obce: 47.014540,16.101650; mapový výřez zaměřen na farní kostel sv. Floriána, 47.012922,16.101151, zoom 16. Hero fotografie: Bad Loipersdorf - Therme.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 3840×2160. Zdroje: https://gemeinde.loipersdorf.at/fakten_36.htm ; https://gemeinde.loipersdorf.at/ortschronik_53.htm ; https://gemeinde.loipersdorf.at/0uploads/dateien31545.pdf#page=4 ; https://gemeinde.loipersdorf.at/0uploads/dateien31673.pdf#page=1 ; https://www.therme.at/de/die-therme/ueber-uns/ ; https://thermenland.graz-seckau.at/pfarre/93989/pfarren/badloipersdorf/geschichte ; https://commons.wikimedia.org/wiki/File:Bad_Loipersdorf_-_Therme.JPG",
       "created_from": "SEO_SEQUENCE.md item 397; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-waltersdorf",
+      "name": "Bad Waltersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-waltersdorf",
+      "source_file": "functions/[lang]/places/austria/bad-waltersdorf.js",
+      "coordinates": {
+        "lat": 47.169295,
+        "lon": 16.006871
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Waltersdorf",
+        "de": "Bad Waltersdorf",
+        "en": "Bad Waltersdorf",
+        "es": "Bad Waltersdorf",
+        "fr": "Bad Waltersdorf",
+        "it": "Bad Waltersdorf",
+        "nl": "Bad Waltersdorf"
+      },
+      "aliases": [
+        "Bad Waltersdorf",
+        "Marktgemeinde Bad Waltersdorf",
+        "Bad Waltersdorf, Steiermark",
+        "Bad Waltersdorf, Styria",
+        "Bad Waltersdorf, Austria"
+      ],
+      "editorial_notes": "Samostatná obecní a lázeňská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld; není mateřskou stránkou pro okolní obce. Farnost je poprvé písemně doložena roku 1170. Farní kostel sv. Markéty byl zničen během vpádu Kuruců roku 1683 a Domenico Orsolino jej obnovil v letech 1685–1690; barokní interiér uchovává vzácnou malbu kola štěstí z konce 14. století, objevenou při restaurování roku 1990. U fary je sbírka římských kamenů. Regionální zdroje spojují starší osídlení s Kelty a Římany a středověký vznik obce s kostelem a sídlem Obermayerhofen. Roku 1975 byla při hledání ropy nalezena termální voda; Heiltherme zahájila provoz 1984 a lázeňský status byl udělen 1989. H2O Hotel-Therme-Resort se otevřel roku 2005; dnešní 2-Thermenregion vznikla ze starších obcí Waltersdorf a Sebersdorf. Reprezentativní mapový bod: historické centrum u farního kostela, 47.169295,16.006871; mapový výřez 47.169295,16.006871, zoom 17. Hero fotografie: Bad Waltersdorf, sloup a kostel.jpg, Aktron, Wikimedia Commons, CC BY 3.0, 4770×3178. Zdroje: https://badwaltersdorf.eu/die-region-bad-waltersdorf/ ; https://www.bad-waltersdorf.gv.at/unsere-marktgemeinde/kultur/pfarre-bad-waltersdorf/ ; https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Pfarrkirche-Bad-Waltersdorf_isd_2024485 ; https://commons.wikimedia.org/wiki/File:Bad_Waltersdorf,_sloup_a_kostel.jpg",
+      "created_from": "SEO_SEQUENCE.md item 398; seven-language city landing page"
     }
   ],
-  "version": 839
+  "version": 840
 }
