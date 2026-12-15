@@ -25,3 +25,14 @@ test('Perchtoldsdorf localized editorial stories, defensive tower photo and map 
     assert.ok(html.includes('1248') && html.includes('1521'), locale + ' wine and tower history facts are present')
   }
 })
+
+import { readFileSync } from 'node:fs'
+
+test('Perchtoldsdorf is indexed in all seven sitemap locales exactly once', () => {
+  const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const url = '<loc>https://europe-explorer.org/' + locale + '/places/austria/perchtoldsdorf</loc>'
+    assert.ok(sitemap.includes(url), locale + ' sitemap URL is present')
+    assert.equal(sitemap.split(url).length - 1, 1, locale + ' sitemap URL appears exactly once')
+  }
+})
