@@ -1,5 +1,5 @@
 {
-  "registry_version": 853,
+  "registry_version": 854,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28909,6 +28909,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v jižním Burgenlandsku, jedna z nejmenších městských obcí Burgenlandska. Hrad Schlaining vznikl ve 12./13. století a je poprvé písemně doložen roku 1271 jako castrum Zloynuk; roku 1289 byl dobyt v Güssinger Fehde. Andreas Baumkircher získal panství a kolem roku 1462 založil opevněné město; císařský Freibrief z roku 1462 umožnil obyvatelům volný obchod v Dolním Rakousku a Štýrsku. Zachovaný trojúhelníkový půdorys, Lange Gasse, měšťanské domy s arkádami a dlouhé úseky městských hradeb. Roku 1652 velký požár, následná obnova. Evangelický kostel na bývalé baště vznikal v letech 1782–1784. Místo patřilo do roku 1921 k Uhersku, od roku 1921 k Burgenlandsku; městská obec od roku 1991. Hrad dnes funguje jako Friedensburg, kulturní a vzdělávací centrum s mírovým muzeem; stránka města je samostatná, bez parent_id a bez samostatné landing page hradu. Reprezentativní bod i mapový výřez: historické centrum 47.323880,16.278350, zoom 16. Hero fotografie: Stadtschlaining - Ortszentrum.JPG, pohled z hradní věže na historické centrum, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4251×2834. Zdroje: https://www.stadtschlaining.at/de/Geschichte_Stadtschlaining ; https://www.stadtschlaining.at/de/Sehenswuerdigkeiten ; https://www.stadtschlaining.at/de/Gemeinde/Geschichte ; https://evang-museum.at/sehenswuerdigkeiten/stadtschlaining/ ; https://www.burgenland.at/service/museen-burgen-und-schloesser-im-burgenland/museum-detail/burg-schlaining/ ; https://commons.wikimedia.org/wiki/File:Stadtschlaining_-_Ortszentrum.JPG",
       "created_from": "SEO_SEQUENCE.md item 378; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-bruck-an-der-mur",
+      "name": "Bruck an der Mur",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bruck-an-der-mur",
+      "source_file": "functions/[lang]/places/austria/bruck-an-der-mur.js",
+      "coordinates": {
+        "lat": 47.410511,
+        "lon": 15.269728
+      },
+      "parent_id": "at-steiermark",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bruck an der Mur",
+        "de": "Bruck an der Mur",
+        "en": "Bruck an der Mur",
+        "es": "Bruck an der Mur",
+        "fr": "Bruck an der Mur",
+        "it": "Bruck an der Mur",
+        "nl": "Bruck an der Mur"
+      },
+      "aliases": [
+        "Bruck an der Mur",
+        "Bruck/Mur",
+        "Bruck an der Mur, Steiermark",
+        "Bruck, Austria",
+        "Bruck an der Mur, Styria"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní správní centrum v Horním Štýrsku na soutoku Muru a Mürzu. Archeologické nálezy dokládají dobu bronzovou; římské Poedicum leželo při cestě údolím Muru. Název prucca je doložen roku 860; roku 1263 zde Přemysl Otakar II. založil plánované město. Obchod se solí a železem přinesl rozkvět rodinám Kornmeß a Pögl. Dominantou Hauptplatzu je pozdně gotický Kornmesserhaus z let 1495–1505 s arkádami a benátsky inspirovanou lodžií; významnými orientačními prvky jsou také Železná kašna a hodinová věž na Schlossbergu. Po požáru roku 1792 následovala obnova města; železnice od roku 1844 posílila jeho dopravní a průmyslovou roli. Reprezentativní bod i mapový výřez: 47.410511,15.269728 (Hauptplatz/Kornmesserhaus), zoom 17. Hero fotografie: Bruck an der Mur Hauptplatz mit Kornmesserhaus.jpg, Marion Schneider & Christoph Aistleitner, Wikimedia Commons, CC BY-SA 2.5, 2816×2112. Zdroje: https://www.bruckmur.at/geschichte.html ; https://www.tourismus-bruckmur.at/de/kultur-stadt-land/die-stadt ; https://www.tourismus-bruckmur.at/de/kultur-stadt-land/sehenwuerdigkeiten/kornmesserhaus.html ; https://commons.wikimedia.org/wiki/File:Bruck_an_der_Mur_Hauptplatz_mit_Kornmesserhaus.jpg",
+      "created_from": "SEO_SEQUENCE.md item 380; seven-language city landing page",
       "discovery_scope": "global"
     }
   ],
