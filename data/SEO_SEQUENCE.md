@@ -359,7 +359,7 @@ První společně potvrzené destinace v pořadí výroby:
 342. Klosterneuburg — HOTOVO
 343. Raabs an der Thaya — HOTOVO
 344. Groß-Siegharts — HOTOVO
-345. Ebenfurth
+345. Ebenfurth — HOTOVO
 346. Kirchschlag in der Buckligen Welt
 347. Gutenstein
 348. Bad Fischau-Brunn
