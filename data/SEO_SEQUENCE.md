@@ -414,7 +414,7 @@ První společně potvrzené destinace v pořadí výroby:
 397. Bad Loipersdorf — HOTOVO
 398. Bad Waltersdorf — HOTOVO
 399. Friedberg — HOTOVO
-400. Fürstenfeld
+400. Fürstenfeld — HOTOVO
 401. Pöllau
 402. Stubenberg am See
 403. Vorau
