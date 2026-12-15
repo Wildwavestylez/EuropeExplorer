@@ -1,5 +1,5 @@
 {
-  "registry_version": 815,
+  "registry_version": 816,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27391,6 +27391,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Waldviertelu v okrese Waidhofen an der Thaya. Sídlo je písemně doloženo v 11. století. Od počátku 18. století jej hrabě Johann Christoph Ferdinand von Mallenthein rozvíjel jako manufakturní centrum textilní výroby; povolal řemeslníky ze Švábska, Saska a Moravy a roku 1727 získalo Siegharts tržní práva. Obchodníci prodávající stuhy po habsburské monarchii dali okolí název Bandlkramerlandl. Zámek má původ ve středověkém opevněném sídle; obec jej koupila roku 1891 a od roku 1897 slouží jako radnice. V bývalé zámecké kapli jsou fresky Carla Carloneho z roku 1717. Barokní farní kostel sv. Jana Křtitele vznikl v letech 1723–1727 podle plánů Donata Felice d’Allia. Živé textilní muzeum na ploše přibližně 600 m² vystavuje kolem 1 000 exponátů a historické tkalcovské stroje. Reprezentativní souřadnice města 48.79180,15.40429; mapový střed u zámku 48.7914,15.4057, zoom 16. Hlavní fotografie: Epiktetos, Schloss Schlossplatz 1 - Groß Siegharts - 11-09-2011.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.gross-siegharts.gv.at/de/Meine_Stadt/Wissenswertes/Geschichte ; https://www.gross-siegharts.gv.at/de/Schloss_Gross-Siegharts_8 ; https://www.gross-siegharts.gv.at/de/Textilmuseum_Gross-Siegharts_2 ; https://www.siegharts.dsp.at/pfarre/30241869/informationen/pfarrkirche ; https://www.gedaechtnisdeslandes.at/orte/ort/gross-siegharts/ ; https://commons.wikimedia.org/wiki/File:Schloss_Schlossplatz_1_-_Gro%C3%9F_Siegharts_-_11-09-2011.JPG",
       "created_from": "SEO_SEQUENCE.md item 344"
+    },
+    {
+      "id": "at-ebenfurth",
+      "name": "Ebenfurth",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ebenfurth",
+      "source_file": "functions/[lang]/places/austria/ebenfurth.js",
+      "coordinates": {
+        "lat": 47.87588,
+        "lon": 16.36877
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ebenfurth",
+        "de": "Ebenfurth",
+        "en": "Ebenfurth",
+        "es": "Ebenfurth",
+        "fr": "Ebenfurth",
+        "it": "Ebenfurth",
+        "nl": "Ebenfurth"
+      },
+      "aliases": [
+        "Ebenfurth",
+        "Ebenfurth Austria",
+        "Ebenfurth Niederösterreich",
+        "Ebenfurth Lower Austria",
+        "Schloss Ebenfurth"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Wiener Neustadt-Land v Dolním Rakousku, na řece Leitha u někdejší hranice s Uherskem. Osada je poprvé písemně doložena roku 1160; prameny z počátku 16. století ji označují jako město. Hrad byl ve 13. století za Pottendorfů přestavěn na opevněnou vodní pevnost; dnešní Schloss Ebenfurth získal renesanční a barokní podobu a uchovává fresky spojované s Franzem Antonem Maulbertschem. Ve městě působil Maltézský řád; hospodářství tvořilo zemědělství, mlýny, řemesla a později průmysl. Raab-Ödenburg-Ebenfurter Eisenbahn byla otevřena roku 1879. Reprezentativní mapový bod u zámku 47.87588,16.36877; mapový výřez zoom 16. Hero fotografie: Wolfgang Glock, Wikimedia Commons, soubor Ebenfurth Schloss pic 02.jpg, CC BY-SA 4.0. Zdroje: Stadtgemeinde Ebenfurth https://www.ebenfurth.at/system/web/zusatzseite.aspx?detailonr=226494849&menuonr=226494851 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/ebenfurth ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/ebenfurth/ ; Schloss Ebenfurth https://www.lower-austria.info/excursions/schloss-ebenfurth ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ebenfurth_Schloss_pic_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 345",
+      "discovery_scope": "global"
     }
   ],
   "version": 810
