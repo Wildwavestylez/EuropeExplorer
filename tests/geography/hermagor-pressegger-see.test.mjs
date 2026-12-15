@@ -26,6 +26,7 @@ test('Hermagor-Pressegger See is a standalone Carinthia city destination', () =>
   assert.equal(destination.route, '/places/austria/hermagor-pressegger-see')
   assert.deepEqual(destination.coordinates, { lat: 46.6267345, lon: 13.3717332 })
   assert.deepEqual(destination.supported_languages, languages)
+  assert.ok(destination.aliases.includes('Hermagor im Gailtal'))
   assert.ok(regions.regions.find(item => item.id === 'at-kaernten')?.destination_ids.includes(destination.id))
   assert.equal(destinationPhotos.photos?.[destination.id]?.author, 'Naturpuur')
   assert.equal(destinationPhotos.photos?.[destination.id]?.license, 'CC BY-SA 4.0')
