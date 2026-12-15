@@ -4,6 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/myrafaelle'
 const DESTINATION_ID = 'at-myrafaelle'
 // Myrafälle is an independent natural destination in Muggendorf, not a town landing page.
+// Focus on the central cascade area, not the wider municipality of Muggendorf.
 const CENTER = { lat: '47.914444', lon: '15.935278', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const CITY = {

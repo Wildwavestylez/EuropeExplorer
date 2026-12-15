@@ -28,6 +28,7 @@ test('Myrafälle SSR content, map coordinates, photo credit and editorial length
   assert.ok(html.includes('Aktulisert')&&html.includes('CC BY-SA 4.0'),lang+': photo attribution')
   assert.ok(html.includes('lat=47.914444')&&html.includes('lon=15.935278'),lang+': map focus')
   assert.ok(html.includes('https://www.myrafaelle.at/'),lang+': official visitor information')
+  assert.ok(!html.includes('tuernitz.gv.at'),lang+': no unrelated inherited municipality link')
   const match=html.match(/<p>([\s\S]*?)<\/p>/g)?.find(x=>x.includes('The Myrafälle')||x.includes('Myrafälle sind')||x.includes('Myrafälle sono')||x.includes('Myrafälle vormen')||x.includes('Myrafälle')||x.includes('Myrafälle'))
   const storyStart=html.indexOf('<section class="story"')
   const paraStart=html.indexOf('<p>',storyStart),paraEnd=html.indexOf('</p>',paraStart)
