@@ -1462,4 +1462,11 @@ První společně potvrzené destinace v pořadí výroby:
 1450. Ehemaliges Zisterzienserkloster Ebrach – významný cisterciácký klášter založený ve 12. století s monumentálním klášterním kostelem
 1451. Giechburg – středověký hrad na výrazném kopci nad krajinou u Scheßlitz, poprvé písemně doložený roku 1125
 1452. Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století
+1453. Bayreuth – hlavní městská landing page samostatného statutárního města Horních Frank, s markraběcí historií, barokním urbanismem a kulturním dědictvím
+1454. Hofgarten Bayreuth – volně přístupná historická zámecká zahrada v centru města, založená v 16. století a později rozšířená v markraběcí době
+1455. Hofgarten Eremitage – volně přístupný historický park Markraběnky Vilemíny s alejemi, vodními prvky, grottami a romantickými zahradními stavbami
+1456. Barockgarten Schloss Birken – bezplatně přístupná obnovená barokní zahrada s historickým čajovým pavilonem
+1457. St. Georgen Bayreuth – samostatná SEO podstránka barokní městské čtvrti s Ordenskirche, Matrosengasse a dochovanou urbanistickou strukturou
+1458. Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou
+1459. Felsengarten Sanspareil – celoročně volně přístupná historická skalní zahrada s bizarními skalními útvary, jeskyněmi a romantickým zahradním divadlem
 <!-- SEQUENCE_END -->
