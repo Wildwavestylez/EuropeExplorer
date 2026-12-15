@@ -42,7 +42,7 @@ const LANGS = {
     "distance": "cca",
     "back": "Zpět do Štýrska",
     "tag": "MAPA OBJEVOVÁNÍ",
-    "story": "Příběh Weizu sahá do středověku, kdy se v údolí řeky Weizbach rozvíjelo sídlo pod správou štýrských šlechtických rodů. Už kolem roku 1130 zde vznikl hrad, který dal místu správní význam; roku 1147 je písemně doloženo Castrum Wides. Na návrší nad dnešním hlavním náměstím stojí Taborkirche, původně kostel sv. Tomáše z konce 12. století. V 16. století ji měšťané obehnali obranným areálem Tabor s branou, věžemi a příkopem. Císař Ferdinand I. udělil Weizu roku 1560 městský znak, jehož motiv dodnes připomíná právě opevněný kostel. Jinou podobu města utváří barokní bazilika na Weizbergu, dokončená v 18. století. Ve 20. století přinesla společnost ELIN rozmach elektrotechnického průmyslu a Weiz se stal významným centrem energie a techniky. Městská práva získal roku 1932."
+    "story": "Příběh Weizu sahá do středověku, kdy se v údolí řeky Weizbach rozvíjelo sídlo pod správou štýrských šlechtických rodů. Už kolem roku 1130 zde vznikl hrad, který dal místu správní význam; roku 1147 je písemně doloženo Castrum Wides. Na návrší nad dnešním hlavním náměstím stojí Taborkirche, původně kostel sv. Tomáše z konce 12. století. V 16. století ji měšťané obehnali obranným areálem Tabor s branou, věžemi a příkopem. Císař Ferdinand I. udělil Weizu roku 1560 městský znak, jehož motiv dodnes připomíná právě opevněný kostel. Jinou podobu města utváří barokní bazilika na Weizbergu, dokončená v 18. století. Roku 1892 založil Franz Pichler podnik, z něhož vyrostla ELIN; elektrotechnika pak utvářela moderní identitu města. Městská práva získal roku 1932."
   },
   "de": {
     "locale": "de_AT",
@@ -63,7 +63,7 @@ const LANGS = {
     "distance": "ca.",
     "back": "Zurück in die Steiermark",
     "tag": "ENTDECKUNGSKARTE",
-    "story": "Weiz entwickelte sich im Mittelalter im Tal des Weizbachs unter steirischen Adelsfamilien. Um 1130 entstand eine Burg; 1147 ist das Castrum Wides urkundlich belegt. Über dem Hauptplatz steht die Taborkirche, ursprünglich die Ende des 12. Jahrhunderts errichtete Thomaskirche. Im 16. Jahrhundert befestigten Bürger das Gotteshaus mit Tor, Rundtürmen, Ringmauer und Graben zu einem Tabor. Kaiser Ferdinand I. verlieh dem Markt 1560 ein Wappen, dessen Bild bis heute an die befestigte Kirche erinnert. Ein weiteres Wahrzeichen ist die barocke Basilika am Weizberg aus dem 18. Jahrhundert. Im 20. Jahrhundert brachte ELIN den Aufschwung der Elektrotechnik; Weiz wurde zu einem Zentrum für Energie und Technologie. Das Stadtrecht erhielt der Ort 1932."
+    "story": "Weiz entwickelte sich im Mittelalter im Tal des Weizbachs unter steirischen Adelsfamilien. Um 1130 entstand eine Burg; 1147 ist das Castrum Wides urkundlich belegt. Über dem Hauptplatz steht die Taborkirche, ursprünglich die Ende des 12. Jahrhunderts errichtete Thomaskirche. Im 16. Jahrhundert befestigten Bürger das Gotteshaus mit Tor, Rundtürmen, Ringmauer und Graben zu einem Tabor. Kaiser Ferdinand I. verlieh dem Markt 1560 ein Wappen, dessen Bild bis heute an die befestigte Kirche erinnert. Ein weiteres Wahrzeichen ist die barocke Basilika am Weizberg aus dem 18. Jahrhundert. 1892 gründete Franz Pichler ein Unternehmen, aus dem ELIN hervorging; die Elektrotechnik prägte fortan die Stadt. Das Stadtrecht erhielt der Ort 1932."
   },
   "en": {
     "locale": "en_AT",
@@ -84,7 +84,7 @@ const LANGS = {
     "distance": "approx.",
     "back": "Back to Styria",
     "tag": "DISCOVERY MAP",
-    "story": "Weiz grew in the Middle Ages in the valley of the Weizbach, under Styrian noble families. A castle stood here around 1130; Castrum Wides is documented in 1147. Above the main square rises the Tabor Church, originally the Church of St Thomas, built in the late twelfth century. In the sixteenth century, citizens fortified it with a gate, round towers, a wall and a moat, creating a defensive enclosure known as a Tabor. In 1560 Emperor Ferdinand I granted the market a coat of arms that still recalls the fortified church. Another landmark is the Baroque basilica on Weizberg, completed in the eighteenth century. In the twentieth century, ELIN helped establish electrical engineering as a defining industry, making Weiz a centre for energy and technology. The town received city status in 1932."
+    "story": "Weiz grew in the Middle Ages in the valley of the Weizbach, under Styrian noble families. A castle stood here around 1130; Castrum Wides is documented in 1147. Above the main square rises the Tabor Church, originally the Church of St Thomas, built in the late twelfth century. In the sixteenth century, citizens fortified it with a gate, round towers, a wall and a moat, creating a defensive enclosure known as a Tabor. In 1560 Emperor Ferdinand I granted the market a coat of arms that still recalls the fortified church. Another landmark is the Baroque basilica on Weizberg, completed in the eighteenth century. In 1892, Franz Pichler founded the business that grew into ELIN; electrical engineering went on to shape Weiz’s modern identity. The town received city status in 1932."
   },
   "es": {
     "locale": "es_AT",
@@ -105,7 +105,7 @@ const LANGS = {
     "distance": "aprox.",
     "back": "Volver a Estiria",
     "tag": "MAPA DE DESCUBRIMIENTO",
-    "story": "Weiz creció en la Edad Media, en el valle del arroyo Weizbach y bajo familias nobles de Estiria. Hacia 1130 se levantó un castillo; el Castrum Wides aparece documentado en 1147. Sobre la plaza principal se encuentra la iglesia del Tabor, dedicada originalmente a santo Tomás y construida a finales del siglo XII. En el siglo XVI, los vecinos la fortificaron con puerta, torres, muralla y foso, creando un recinto defensivo llamado Tabor. En 1560, el emperador Fernando I concedió al mercado un escudo que aún recuerda aquella iglesia fortificada. Otro hito es la basílica barroca de Weizberg, terminada en el siglo XVIII. Durante el siglo XX, ELIN impulsó la industria electrotécnica y convirtió Weiz en un centro de energía y tecnología. La localidad obtuvo el título de ciudad en 1932."
+    "story": "Weiz creció en la Edad Media, en el valle del arroyo Weizbach y bajo familias nobles de Estiria. Hacia 1130 se levantó un castillo; el Castrum Wides aparece documentado en 1147. Sobre la plaza principal se encuentra la iglesia del Tabor, dedicada originalmente a santo Tomás y construida a finales del siglo XII. En el siglo XVI, los vecinos la fortificaron con puerta, torres, muralla y foso, creando un recinto defensivo llamado Tabor. En 1560, el emperador Fernando I concedió al mercado un escudo que aún recuerda aquella iglesia fortificada. Otro hito es la basílica barroca de Weizberg, terminada en el siglo XVIII. En 1892, Franz Pichler fundó la empresa de la que nació ELIN; la ingeniería eléctrica definiría después la identidad de Weiz. La localidad obtuvo el título de ciudad en 1932."
   },
   "fr": {
     "locale": "fr_AT",
@@ -126,7 +126,7 @@ const LANGS = {
     "distance": "env.",
     "back": "Retour en Styrie",
     "tag": "CARTE DE DÉCOUVERTE",
-    "story": "Weiz s’est développé au Moyen Âge dans la vallée du Weizbach, sous l’influence de familles nobles de Styrie. Un château y fut construit vers 1130 ; le Castrum Wides est attesté en 1147. Sur une hauteur au-dessus de la place principale se trouve l’église du Tabor, à l’origine Saint-Thomas, édifiée à la fin du XIIe siècle. Au XVIe siècle, les habitants la fortifièrent avec une porte, des tours, une enceinte et un fossé pour former un Tabor défensif. En 1560, l’empereur Ferdinand Ier accorda au marché des armoiries qui rappellent encore cette église fortifiée. La basilique baroque du Weizberg fut achevée au XVIIIe siècle. Au XXe siècle, ELIN favorisa l’essor de l’électrotechnique et fit de Weiz un centre de l’énergie et de la technologie. La localité obtint le statut de ville en 1932."
+    "story": "Weiz s’est développé au Moyen Âge dans la vallée du Weizbach, sous l’influence de familles nobles de Styrie. Un château y fut construit vers 1130 ; le Castrum Wides est attesté en 1147. Sur une hauteur au-dessus de la place principale se trouve l’église du Tabor, à l’origine Saint-Thomas, édifiée à la fin du XIIe siècle. Au XVIe siècle, les habitants la fortifièrent avec une porte, des tours, une enceinte et un fossé pour former un Tabor défensif. En 1560, l’empereur Ferdinand Ier accorda au marché des armoiries qui rappellent encore cette église fortifiée. La basilique baroque du Weizberg fut achevée au XVIIIe siècle. En 1892, Franz Pichler fonda l’entreprise qui devint ELIN ; l’électrotechnique allait ensuite façonner l’identité de Weiz. La localité obtint le statut de ville en 1932."
   },
   "it": {
     "locale": "it_AT",
@@ -147,7 +147,7 @@ const LANGS = {
     "distance": "ca.",
     "back": "Torna in Stiria",
     "tag": "MAPPA DI SCOPERTA",
-    "story": "Weiz si sviluppò nel Medioevo nella valle del torrente Weizbach, sotto l’influenza di famiglie nobili della Stiria. Intorno al 1130 fu costruito un castello; il Castrum Wides è attestato nel 1147. Su un’altura sopra la piazza principale sorge la chiesa del Tabor, in origine dedicata a San Tommaso e costruita alla fine del XII secolo. Nel XVI secolo gli abitanti la fortificarono con un portale, torri, mura e fossato, creando un complesso difensivo chiamato Tabor. Nel 1560 l’imperatore Ferdinando I concesse al mercato uno stemma che richiama ancora la chiesa fortificata. La basilica barocca sul Weizberg fu completata nel XVIII secolo. Nel Novecento ELIN favorì lo sviluppo dell’elettrotecnica e Weiz divenne un centro per energia e tecnologia. La località ottenne il titolo di città nel 1932."
+    "story": "Weiz si sviluppò nel Medioevo nella valle del torrente Weizbach, sotto l’influenza di famiglie nobili della Stiria. Intorno al 1130 fu costruito un castello; il Castrum Wides è attestato nel 1147. Su un’altura sopra la piazza principale sorge la chiesa del Tabor, in origine dedicata a San Tommaso e costruita alla fine del XII secolo. Nel XVI secolo gli abitanti la fortificarono con un portale, torri, mura e fossato, creando un complesso difensivo chiamato Tabor. Nel 1560 l’imperatore Ferdinando I concesse al mercato uno stemma che richiama ancora la chiesa fortificata. La basilica barocca sul Weizberg fu completata nel XVIII secolo. Nel 1892 Franz Pichler fondò l’impresa poi divenuta ELIN; l’elettrotecnica segnò la moderna identità di Weiz. La località ottenne il titolo di città nel 1932."
   },
   "nl": {
     "locale": "nl_AT",
@@ -168,7 +168,7 @@ const LANGS = {
     "distance": "ca.",
     "back": "Terug naar Stiermarken",
     "tag": "ONTDEKKINGSKAART",
-    "story": "Weiz groeide in de middeleeuwen in het dal van de Weizbach, onder invloed van families uit Stiermarken. Rond 1130 werd hier een burcht gebouwd; Castrum Wides wordt in 1147 schriftelijk vermeld. Boven het Hauptplatz staat de Taborkirche, oorspronkelijk de Sint-Thomaskerk uit het einde van de twaalfde eeuw. In de zestiende eeuw versterkten burgers de kerk met poort, torens, ringmuur en gracht tot een verdedigingscomplex dat Tabor werd genoemd. In 1560 verleende keizer Ferdinand I de markt een stadswapen dat nog aan de versterkte kerk herinnert. De barokke basiliek op de Weizberg werd in de achttiende eeuw voltooid. In de twintigste eeuw stimuleerde ELIN de elektrotechnische industrie en groeide Weiz uit tot een centrum voor energie en technologie. In 1932 kreeg de plaats stadsrechten."
+    "story": "Weiz groeide in de middeleeuwen in het dal van de Weizbach, onder invloed van families uit Stiermarken. Rond 1130 werd hier een burcht gebouwd; Castrum Wides wordt in 1147 schriftelijk vermeld. Boven het Hauptplatz staat de Taborkirche, oorspronkelijk de Sint-Thomaskerk uit het einde van de twaalfde eeuw. In de zestiende eeuw versterkten burgers de kerk met poort, torens, ringmuur en gracht tot een verdedigingscomplex dat Tabor werd genoemd. In 1560 verleende keizer Ferdinand I de markt een stadswapen dat nog aan de versterkte kerk herinnert. De barokke basiliek op de Weizberg werd in de achttiende eeuw voltooid. In 1892 richtte Franz Pichler het bedrijf op waaruit ELIN voortkwam; elektrotechniek bepaalde later de moderne identiteit van Weiz. In 1932 kreeg de plaats stadsrechten."
   }
 }
 
