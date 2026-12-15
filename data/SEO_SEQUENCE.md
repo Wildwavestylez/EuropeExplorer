@@ -356,7 +356,7 @@ První společně potvrzené destinace v pořadí výroby:
 339. Lunz am See — HOTOVO
 340. Herzogenburg — HOTOVO
 341. Traismauer — HOTOVO
-342. Klosterneuburg
+342. Klosterneuburg — HOTOVO
 343. Raabs an der Thaya
 344. Groß-Siegharts
 345. Ebenfurth
