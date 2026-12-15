@@ -367,8 +367,8 @@ První společně potvrzené destinace v pořadí výroby:
 351. Naturpark Hohe Wand — HOTOVO
 352. Groß Gerungs — HOTOVO
 353. Burg Rappottenstein — HOTOVO
-272. Zwettl – včetně Stift Zwettl (klášter zahrnout do městské landing page)
-354. Burgenland – regionální rozcestník
+272. Zwettl – včetně Stift Zwettl (klášter zahrnout do městské landing page) — HOTOVO
+354. Burgenland – regionální rozcestník — HOTOVO
 355. Neusiedl am See
 356. Eisenstadt
 357. Mattersburg
