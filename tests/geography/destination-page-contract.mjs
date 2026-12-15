@@ -546,6 +546,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bad-radkersburg.js', slug: '/places/austria/bad-radkersburg', name: 'Bad Radkersburg', lat: '46.68773', lon: '15.98644', mapLat: '46.68773', mapLon: '15.98644', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/mureck.js', slug: '/places/austria/mureck', name: 'Mureck', lat: '46.7075', lon: '15.77472', mapLat: '46.7075', mapLon: '15.77472', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/fehring.js', slug: '/places/austria/fehring', name: 'Fehring', lat: '46.93674', lon: '16.01109', mapLat: '46.93674', mapLon: '16.01109', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/bad-gleichenberg.js', slug: '/places/austria/bad-gleichenberg', name: 'Bad Gleichenberg', lat: '46.8729', lon: '15.90916', mapLat: '46.87290', mapLon: '15.90916', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -1,7 +1,7 @@
 {
-  "registry_version": 902,
+  "registry_version": 903,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T16:30:00.000Z",
+  "updated_at": "2026-12-15T17:10:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -339,6 +339,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani o stránku samotných termálních lázní. Prameny ve Fischau se využívaly již v římské době; první písemně doložený lázeňský provoz pochází z roku 1363. Fischau je doloženo jako trh roku 1166 a po přesunu mincovny se zde razily Fischauer Pfennige. Roku 1194 se na shromáždění svolaném Leopoldem V. rozhodlo o založení Wiener Neustadtu. Historické koupaliště bylo založeno roku 1872, rozšířeno za arcivévody Rainera a znovu otevřeno roku 1900; obec je vlastníkem od roku 1992. Bad Fischau a Brunn an der Schneebergbahn byly sloučeny roku 1970. Reprezentativní bod a mapový výřez: historické koupaliště, 47.832450, 16.165720, zoom 16. Hero fotografie: Wolfgang Glock, Bad Fischau Thermalbad Damenbad.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Gedächtnis des Landes, Ortsgeschichte Bad Fischau https://www.gedaechtnisdeslandes.at/orte/ort/bad-fischau/ ; Marktgemeinde Bad Fischau-Brunn https://bad-fischau-brunn.at/ ; Grundlagenstudie zu den Thermalquellen von Bad Fischau, 9. 11. 2022 https://www.fischauer-thermalbad.at/wp-content/uploads/2022/11/221122-Grundlagenstudie-Bad-Fischau-.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Fischau_Thermalbad_Damenbad.JPG.",
       "created_from": "SEO_SEQUENCE.md item 348"
+    },
+    {
+      "id": "at-bad-gleichenberg",
+      "name": "Bad Gleichenberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-gleichenberg",
+      "source_file": "functions/[lang]/places/austria/bad-gleichenberg.js",
+      "coordinates": {
+        "lat": 46.8729,
+        "lon": 15.90916
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Gleichenberg",
+        "de": "Bad Gleichenberg",
+        "en": "Bad Gleichenberg",
+        "es": "Bad Gleichenberg",
+        "fr": "Bad Gleichenberg",
+        "it": "Bad Gleichenberg",
+        "nl": "Bad Gleichenberg"
+      },
+      "aliases": [
+        "Bad Gleichenberg",
+        "Gleichenberg",
+        "Bad Gleichenberg, Steiermark",
+        "Bad Gleichenberg, Styria",
+        "Bad Gleichenberg, Austria",
+        "Kurort Bad Gleichenberg",
+        "Gemeinde Bad Gleichenberg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a historické lázeňské místo v okrese Südoststeiermark; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Název Gleichenberch je doložen roku 1185. Lázeňský rozvoj začal roku 1834, kdy štýrský místodržitel hrabě Mathias Constantin von Wickenburg zpřístupnil minerální prameny a založil plánovitě budovaný lázeňský areál. Místo se stalo oblíbeným cílem aristokratických hostů z habsburské monarchie. Dochované vily, lázeňské stavby, promenády a historický Kurpark připomínají biedermeierovskou éru; Curmuseum bylo založeno roku 2012. Přívlastek Bad byl připojen roku 1926. Kurpark je evidován jako památkově chráněná parková a zahradní plocha. Reprezentativní bod i mapový střed: 46.87290,15.90916 (Kurpark), zoom 16. Hero fotografie: Kurpark Bad Gleichenberg.JPG, Zeitblick, Wikimedia Commons, CC BY-SA 4.0, 6000×4000. Zdroje: https://www.bad-gleichenberg.gv.at/Historischer_Rundweg_durch_Bad_Gleichenberg ; https://www.bad-gleichenberg.steiermark.at/Allgemeine_Informationen/Geschichte/Der_Kurpark ; https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Tourenportal/Einst-und-jetzt-Historischer-Rundgang-durch-Bad-Gleichenberg_tour_1430702 ; https://commons.wikimedia.org/wiki/File:Kurpark_Bad_Gleichenberg.JPG",
+      "created_from": "SEO_SEQUENCE.md item 416; seven-language city landing page"
     },
     {
       "id": "at-bad-loipersdorf",
@@ -1750,6 +1798,52 @@
       "editorial_notes": "Samostatná přírodní destinace a přírodní památka jižně od Türnitzu v Dolním Rakousku. Soutěska na Retzbachu je přibližně 600 m dlouhá, 6–20 m široká a její skalní stěny dosahují až 100 m; průchod zabere přibližně 30 minut. Falkenschlucht a Nixhöhle byly vyhlášeny přírodní památkou roku 1957. K Nixhöhle vede asi desetiminutová odbočka, u vstupu se nachází také Innerebengrotte s celoročně tekoucím pramenem. Přístup od parkoviště Eisernes Tor vede podél Retzbachu přibližně hodinu pěšky. Reprezentativní bod 47.863360,15.443998 je ověřen geolokací fotografie Falkenschlucht na Wikimedia Commons; mapový zoom 16. Hero fotografie: Duke of W4, Falkenschlucht bei Türnitz 01 2015-06.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.tuernitz.gv.at/Tourismus/Entdecken/Falkenschlucht ; https://www.niederoesterreich.at/ausflug-freizeit/falkenschlucht-tuernitz ; https://commons.wikimedia.org/wiki/File:Falkenschlucht_bei_Türnitz_01_2015-06.jpg Protože Türnitz zatím nemá vlastní registrovanou landing page, je Falkenschlucht vedena jako samostatná destinace v globální síti objevování.",
       "created_from": "SEO_SEQUENCE.md item 321",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-fehring",
+      "name": "Fehring",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/fehring",
+      "source_file": "functions/[lang]/places/austria/fehring.js",
+      "coordinates": {
+        "lat": 46.93674,
+        "lon": 16.01109
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fehring",
+        "de": "Fehring",
+        "en": "Fehring",
+        "es": "Fehring",
+        "fr": "Fehring",
+        "it": "Fehring",
+        "nl": "Fehring"
+      },
+      "aliases": [
+        "Fehring",
+        "Fehring, Steiermark",
+        "Fehring, Styria",
+        "Fehring, Austria",
+        "Stadtgemeinde Fehring"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve východním Štýrsku nad údolím řeky Raab; nejde o mateřskou stránku pro okolní obce. Fehring je poprvé písemně doložen roku 1265, tržní právo získal roku 1362 a samostatná farnost vznikla roku 1365. Farní kostel je doložen roku 1305; pozdně gotické jádro bylo začleněno do přestavby v letech 1716–1723. Ve druhé polovině 15. století vznikl kolem kostela opevněný Tabor; dochovaly se části hradeb a brána s letopočtem 1615. Fehring byl povýšen na město roku 1962. Městský znak s borovicí udělil císař Ferdinand I. roku 1550. Reprezentativní bod a mapový výřez: Pfarrkirche Fehring/Hauptplatz, 46.93674,16.01109, zoom 17. Hero fotografie: Fehring hauptplatz.JPG, Ueb-at, Wikimedia Commons, CC BY-SA 3.0, 960×720 preview. Zdroje: https://www.fehring.at/buergerservice/historisches/ortsteilchronik-fehring ; https://www.fehring.at/tourismus/sehenswertes ; https://www.umwelt.steiermark.at/cms/beitrag/10025416/686638/ ; https://commons.wikimedia.org/wiki/File:Fehring_hauptplatz.JPG",
+      "created_from": "SEO_SEQUENCE.md item 414; seven-language city landing page"
     },
     {
       "id": "at-feldbach",
@@ -5941,6 +6035,56 @@
       "discovery_scope": "global",
       "created_from": "SEO_SEQUENCE.md item 336",
       "editorial_notes": "Samostatná přírodní horská destinace na pomezí Dolního Rakouska a Štýrska, součást Severních vápencových Alp. Hlavní návštěvnický vstup je horní stanice Rax-Seilbahn v nadmořské výšce 1 547 m, souřadnice 47.717083, 15.778416. Lanovka z Hirschwangu byla 9. června 1926 otevřena jako první osobní visutá lanová dráha v Rakousku. Nejvyšším bodem masivu je Heukuppe (2 007 m; 47.689119, 15.689238). Vysokohorská plošina nabízí trasy k chatě Ottohaus (1 644 m), vyhlídce Höllentalaussicht a dalším chatám. Mapový deep link se zaměřuje na horní stanici a hlavní přístupovou část plošiny (zoom 12), nikoli na vzdálený vrchol Heukuppe. Hero foto: Iswoar, Raxalpe 01.JPG, Wikimedia Commons, CC BY-SA 3.0, 6000×4000. Zdroje: https://www.raxalpe.com/rax-seilbahn/historisches/wie-es-zum-bau-der-rax-seilbahn-gekommen-ist ; https://www.raxalpe.com/100jahre-raxseilbahn ; https://www.oebb.at/de/tickets-kundenkarten/freizeit-urlaub/oebb-plus/niederoesterreich/raxalpe ; https://www.outdooractive.com/en/poi/rax-schneeberg-gruppe/heukuppe-gipfel-der-rax-2007m/5680082/ ; https://commons.wikimedia.org/wiki/File:Raxalpe_01.JPG"
+    },
+    {
+      "id": "at-red-bull-ring",
+      "name": "Red Bull Ring",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/red-bull-ring",
+      "source_file": "functions/[lang]/places/austria/red-bull-ring.js",
+      "coordinates": {
+        "lat": 47.219558,
+        "lon": 14.763078
+      },
+      "parent_id": "at-spielberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Red Bull Ring",
+        "de": "Red Bull Ring",
+        "en": "Red Bull Ring",
+        "es": "Red Bull Ring",
+        "fr": "Red Bull Ring",
+        "it": "Red Bull Ring",
+        "nl": "Red Bull Ring"
+      },
+      "aliases": [
+        "Österreichring",
+        "A1-Ring",
+        "Spielberg Circuit",
+        "Circuit de Spielberg",
+        "Austrian Grand Prix circuit",
+        "Formel 1 Spielberg",
+        "MotoGP Spielberg"
+      ],
+      "editorial_notes": "Samostatná památková/destinační stránka závodního areálu Red Bull Ring ve Spielbergu. Patří do lokálního clusteru mateřského města at-spielberg a nesmí vstupovat do globální evropské sítě měst. Historie navazuje na Österreichring (otevřen 1969; první rakouská Grand Prix F1 1970), přestavbu na A1-Ring (otevřen 1996; F1 návrat 1997) a znovuotevření Red Bull Ringu 15. května 2011; F1 se vrátila roku 2014. Současný okruh má přibližně 4,3 km, deset zatáček a převýšení 65 m. Reprezentativní bod 47.219558,14.763078; mapový zoom 16. Hero fotografie: Start-Ziel Red Bull Ring.jpg, Fitschy99, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.redbullring.com/en/history/ ; https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/ ; https://www.formula1.com/en/information/red-bull-ring-spielberg.1s7EC2bGta7o1thZkVPbbq ; https://global.honda/en/F1/circuit/red-bull-ring/ ; https://commons.wikimedia.org/wiki/File:Start-Ziel_Red_Bull_Ring.jpg",
+      "created_from": "SEO_SEQUENCE.md item 412",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "at-reichenau-an-der-rax",
@@ -30484,102 +30628,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-red-bull-ring",
-      "name": "Red Bull Ring",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/red-bull-ring",
-      "source_file": "functions/[lang]/places/austria/red-bull-ring.js",
-      "coordinates": {
-        "lat": 47.219558,
-        "lon": 14.763078
-      },
-      "parent_id": "at-spielberg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Red Bull Ring",
-        "de": "Red Bull Ring",
-        "en": "Red Bull Ring",
-        "es": "Red Bull Ring",
-        "fr": "Red Bull Ring",
-        "it": "Red Bull Ring",
-        "nl": "Red Bull Ring"
-      },
-      "aliases": [
-        "Österreichring",
-        "A1-Ring",
-        "Spielberg Circuit",
-        "Circuit de Spielberg",
-        "Austrian Grand Prix circuit",
-        "Formel 1 Spielberg",
-        "MotoGP Spielberg"
-      ],
-      "editorial_notes": "Samostatná památková/destinační stránka závodního areálu Red Bull Ring ve Spielbergu. Patří do lokálního clusteru mateřského města at-spielberg a nesmí vstupovat do globální evropské sítě měst. Historie navazuje na Österreichring (otevřen 1969; první rakouská Grand Prix F1 1970), přestavbu na A1-Ring (otevřen 1996; F1 návrat 1997) a znovuotevření Red Bull Ringu 15. května 2011; F1 se vrátila roku 2014. Současný okruh má přibližně 4,3 km, deset zatáček a převýšení 65 m. Reprezentativní bod 47.219558,14.763078; mapový zoom 16. Hero fotografie: Start-Ziel Red Bull Ring.jpg, Fitschy99, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.redbullring.com/en/history/ ; https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/ ; https://www.formula1.com/en/information/red-bull-ring-spielberg.1s7EC2bGta7o1thZkVPbbq ; https://global.honda/en/F1/circuit/red-bull-ring/ ; https://commons.wikimedia.org/wiki/File:Start-Ziel_Red_Bull_Ring.jpg",
-      "created_from": "SEO_SEQUENCE.md item 412",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-fehring",
-      "name": "Fehring",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/fehring",
-      "source_file": "functions/[lang]/places/austria/fehring.js",
-      "coordinates": {
-        "lat": 46.93674,
-        "lon": 16.01109
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Fehring",
-        "de": "Fehring",
-        "en": "Fehring",
-        "es": "Fehring",
-        "fr": "Fehring",
-        "it": "Fehring",
-        "nl": "Fehring"
-      },
-      "aliases": [
-        "Fehring",
-        "Fehring, Steiermark",
-        "Fehring, Styria",
-        "Fehring, Austria",
-        "Stadtgemeinde Fehring"
-      ],
-      "editorial_notes": "Samostatná městská destinace ve východním Štýrsku nad údolím řeky Raab; nejde o mateřskou stránku pro okolní obce. Fehring je poprvé písemně doložen roku 1265, tržní právo získal roku 1362 a samostatná farnost vznikla roku 1365. Farní kostel je doložen roku 1305; pozdně gotické jádro bylo začleněno do přestavby v letech 1716–1723. Ve druhé polovině 15. století vznikl kolem kostela opevněný Tabor; dochovaly se části hradeb a brána s letopočtem 1615. Fehring byl povýšen na město roku 1962. Městský znak s borovicí udělil císař Ferdinand I. roku 1550. Reprezentativní bod a mapový výřez: Pfarrkirche Fehring/Hauptplatz, 46.93674,16.01109, zoom 17. Hero fotografie: Fehring hauptplatz.JPG, Ueb-at, Wikimedia Commons, CC BY-SA 3.0, 960×720 preview. Zdroje: https://www.fehring.at/buergerservice/historisches/ortsteilchronik-fehring ; https://www.fehring.at/tourismus/sehenswertes ; https://www.umwelt.steiermark.at/cms/beitrag/10025416/686638/ ; https://commons.wikimedia.org/wiki/File:Fehring_hauptplatz.JPG",
-      "created_from": "SEO_SEQUENCE.md item 414; seven-language city landing page"
     }
   ],
   "version": 846
