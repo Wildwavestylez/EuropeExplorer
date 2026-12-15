@@ -45,7 +45,7 @@ This stopping condition is stronger than stopping after eight matches in a fixed
 
 ## Full rebuild
 
-The default `npm run geography:generate` command now uses `build-relations-spatial.mjs` and the committed spatial-cell shards. It progressively loads only the cells needed for each source and writes the per-destination relation shards plus a small runtime loader. The `prebuild` and `predev` hooks publish relation shards into `public/data/geography/relations/`; the loader fetches and caches the requested JSON from the stable Pages asset hostname instead of importing every shard into Functions. It never reads or rewrites `relations.json` or `relations-data.js`.
+The default `npm run geography:generate` command now uses `build-relations-spatial.mjs` and the committed spatial-cell shards. It progressively loads only the cells needed for each source and writes the per-destination relation shards plus a small runtime loader. The `prebuild` and `predev` hooks publish relation shards into `public/data/geography/relations/`; the root Pages middleware supplies the default `env.ASSETS` binding to the loader, which fetches and caches the requested JSON asset instead of importing every shard into Functions. It never reads or rewrites `relations.json` or `relations-data.js`.
 
 The complete real-registry parity test compares every generated relation and locale with the independent `buildRelations` oracle in `tests/geography/helpers/build-relations-oracle.mjs`. The production generator has no legacy writer or `--legacy` CLI; the oracle is imported only by tests.
 

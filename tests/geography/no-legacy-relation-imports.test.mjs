@@ -6,6 +6,7 @@ import {fileURLToPath} from "node:url";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
+import {onRequest as rootMiddleware} from "../../functions/_middleware.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const SCAN_ROOTS = [
@@ -35,9 +36,30 @@ test("runtime, geography scripts and geography tests do not import legacy relati
 });
 
 
+test("root Pages middleware wires its ASSETS binding into the relation loader", async () => {
+  let assetFetches = 0
+  await rootMiddleware({
+    request: new Request("https://europe-explorer.org/cs"),
+    env: {
+      ASSETS: {
+        fetch: async request => {
+          assetFetches += 1
+          const pathname = new URL(request.url).pathname
+          return globalThis.fetch(new URL(pathname, "https://europe-explorer.pages.dev"))
+        }
+      }
+    },
+    next: async () => new Response("ok", {headers: {"content-type": "text/plain"}})
+  })
+  const locales = await getDestinationRelations("cz-jaromer")
+  assert.ok(locales, "Pages ASSETS binding must return the relation shard")
+  assert.equal(assetFetches, 1)
+})
+
 test("generated relation loader fetches representative static relation assets without bundling shard imports", async () => {
   const loaderSource = fs.readFileSync(path.join(ROOT, "functions/_lib/relations-loader.js"), "utf8")
-  assert.match(loaderSource, /europe-explorer\.pages\.dev\/data\/geography\/relations\//)
+  assert.match(loaderSource, /RELATION_ASSET_PREFIX = ['"]\/data\/geography\/relations\//)
+  assert.match(loaderSource, /relationAssets\s*\?\s*await relationAssets\.fetch\(request\)/)
   assert.doesNotMatch(loaderSource, /import\([^)]*data\/geography\/relations/)
   for (const id of ["cz-dvur-kralove-nad-labem", "cz-jaromer", "cz-vrchlabi"]) {
     const locales = await getDestinationRelations(id);

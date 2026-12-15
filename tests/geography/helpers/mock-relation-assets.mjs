@@ -12,9 +12,7 @@ export function installRelationAssetFetch() {
     const url = input instanceof URL
       ? input
       : new URL(typeof input === 'string' ? input : input.url)
-    const match = url.hostname === ASSET_HOST
-      ? url.pathname.match(/^\/data\/geography\/relations\/([a-z0-9-]+)\.json$/)
-      : null
+    const match = url.pathname.match(/^\/data\/geography\/relations\/([a-z0-9-]+)\.json$/)
 
     if (!match) return originalFetch(input, init)
 

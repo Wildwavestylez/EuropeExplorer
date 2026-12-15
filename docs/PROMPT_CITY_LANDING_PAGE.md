@@ -19,7 +19,7 @@ Pracuj maximálně samostatně. Nezdržuj uživatele zbytečnými dotazy, pokud 
 - `npm run geography:generate` je výchozí kompletní přepočet nad prostorovými shardy. Nečte ani nepřepisuje legacy monolity `relations.json` a `relations-data.js`.
 - Po hromadných změnách registry nejprve spusť `npm run geography:spatial:build` a `npm run geography:source-index:build`, potom `npm run geography:generate`.
 - Režim `--legacy` a npm script `geography:generate:legacy` byly odstraněny. Referenční globální algoritmus je dostupný pouze testům přes `tests/geography/helpers/build-relations-oracle.mjs`.
-- Každá způsobilá destinace musí mít vlastní shard. Loader už neobsahuje mapu statických importů: načítá pouze požadovaný soubor z `https://europe-explorer.pages.dev/data/geography/relations/<destination-id>.json`. Při buildu se všechny shardy kopírují do `public/data/geography/relations/` jako statické Pages assets, nikoli do Functions bundle. Výběr sousedů zůstává globální napříč celou Evropou; rozdělení souborů nesmí omezovat geografické kandidáty podle regionu nebo státu.
+- Každá způsobilá destinace musí mít vlastní shard. Loader už neobsahuje mapu statických importů: používá výchozí Pages binding `context.env.ASSETS.fetch` a načítá pouze požadovaný soubor z `/data/geography/relations/<destination-id>.json`. Root middleware předá binding loaderu. Při buildu se všechny shardy kopírují do `public/data/geography/relations/` jako statické Pages assets, nikoli do Functions bundle. Výběr sousedů zůstává globální napříč celou Evropou; rozdělení souborů nesmí omezovat geografické kandidáty podle regionu nebo státu.
 
 Repozitář:
 `Wildwavestylez/EuropeExplorer`
