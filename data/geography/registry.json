@@ -1,7 +1,7 @@
 {
-  "registry_version": 901,
+  "registry_version": 902,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T16:20:49.604Z",
+  "updated_at": "2026-12-15T16:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -4850,6 +4850,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, správní centrum okresu Murau; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Ulrich von Liechtenstein založil sídlo kolem roku 1270; první doložená zmínka je z tohoto období. Městská práva získalo 7. 9. 1298. Středověké město se rozvíjelo na obou březích řeky Mur; na jižním břehu vznikly Nový trh a hrad Grünfels. Dnešní renesanční zámek byl vystavěn v letech 1628–1643 hrabětem Georgem Ludwigem ze Schwarzenbergu na místě staršího hradu. Gotický farní kostel sv. Matouše má počátky kolem roku 1284; dochovaly se části hradeb a dvě městské brány. Reprezentativní bod: 47.1106,14.1694; mapový výřez 47.1106,14.1694, zoom 16. Hero fotografie: Murau - Schloss (a).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4790×3594. Zdroje: https://www.murau.gv.at/geschichte-murau ; https://www.murau.gv.at/schloss-murau ; https://www.murau.gv.at/stadtpfarrkirche1 ; https://www.bda.gv.at/dam/jcr:b593ab80-8109-47ef-9ba7-4d29d32308ab/Murau_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Murau_-_Schloss_(a).JPG",
       "created_from": "SEO_SEQUENCE.md item 387; seven-language city landing page"
+    },
+    {
+      "id": "at-mureck",
+      "name": "Mureck",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mureck",
+      "source_file": "functions/[lang]/places/austria/mureck.js",
+      "coordinates": {
+        "lat": 46.7075,
+        "lon": 15.77472
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mureck",
+        "de": "Mureck",
+        "en": "Mureck",
+        "es": "Mureck",
+        "fr": "Mureck",
+        "it": "Mureck",
+        "nl": "Mureck"
+      },
+      "aliases": [
+        "Mureck",
+        "Stadtgemeinde Mureck",
+        "Mureck, Steiermark",
+        "Mureck, Styria",
+        "Mureck, Austria",
+        "Cmurek"
+      ],
+      "editorial_notes": "Samostatná městská destinace na jižním okraji Štýrska v okrese Südoststeiermark; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Vývoj sídla souvisel s hradem Obermureck na protějším břehu Mury, poprvé písemně zmíněným roku 1148. Mur byla po staletí dopravní tepnou a poháněla mlýny v dolním údolí. Farní kostel sv. Bartoloměje má tradici sahající k roku 1187; barokní stavba byla dokončena roku 1780 a zachovala starší gotickou věž. Mureck získal městská práva roku 1975. Schiffsmühle byla podle historického vzoru obnovena roku 1997 a je uváděna jako jediná tradičně postavená plovoucí a funkční lodní mlýnice ve střední Evropě. Murecker AuErlebnisWeg prochází lužní krajinou a má 11 zastavení. Reprezentativní mapový bod: Hauptplatz/Rathaus, 46.7075,15.77472; mapový výřez zoom 16. Hero fotografie: Mureck ehem Bezirksgericht Hauptplatz 14.jpg, Isiwal, Wikimedia Commons, CC BY-SA 4.0, 5575×3851. Zdroje: https://www.mureck.gv.at/geschichte/ ; https://www.mureck.gv.at/mureck-stadt/ ; https://www.mureck.gv.at/wp-content/uploads/2023/01/Geschichte_Mureck_Ergaenzung20.pdf ; https://www.mureck.gv.at/wp-content/uploads/2025/01/3b-Katholische-Pfarrkirche.pdf ; https://www.mureck.gv.at/wp-content/uploads/2025/01/6b-Schiffsmuehle.pdf ; https://www.schiffsmuehle.at/die-schiffsmuehle/ ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/steiermark/murecker-auerlebnisweg.html ; https://commons.wikimedia.org/wiki/File:Mureck_ehem_Bezirksgericht_Hauptplatz_14.jpg",
+      "created_from": "SEO_SEQUENCE.md item 415; seven-language city landing page"
     },
     {
       "id": "at-museumsquartier",
