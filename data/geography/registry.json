@@ -1,7 +1,7 @@
 {
-  "registry_version": 924,
+  "registry_version": 925,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T22:38:11.976Z",
+  "updated_at": "2026-12-15T22:53:05.075Z",
   "supported_languages": [
     "cs",
     "de",
@@ -31700,6 +31700,53 @@
       ],
       "editorial_notes": "Samostatná přírodní a rekreační destinace v Karnských Alpách na hranici Korutan a italského Furlanska-Julského Benátska; nejde o město ani o celou širší oblast Nassfeld-Pressegger See. Reprezentativní bod 46.5844,13.2708 odpovídá oblasti Nassfeld/Sonnenalpe, mapový výřez zoom 13. Průsmyk leží přibližně v 1 530 m; turistický rozvoj se institucionalizoval roku 1959 založením Verwaltungsgemeinschaft Nassfeld a výstavbou prvního vleku; hraniční přechod je celoročně otevřen od 1976. Botanickou zvláštností je wulfenia carinthiaca na úpatí Gartnerkofelu. Hero fotografie: Panorama Skigebiet Nassfeld Hermagor.jpg, Danuschka (Wikivoyage Shared), Wikimedia Commons, CC BY-SA 3.0, 1405×703. Zdroje: https://www.nassfeld.at/en ; https://www.nassfeld.at/en/Service/Nassfeld-A-Z/Skigebiet-Nassfeld_az_30249 ; https://www.nassfeld.at/en/Tour/Historical-Mile-Nassfeld-TW_N8_t_35023 ; https://www.nassfeld.at/en/Summer-World/Hike-World/Sommerbergbahnen ; https://www.nassfeld.at/PDFs/NPS/Nachhaltigkeit/passo%20a%20passo%20Fauna%20und%20Flora%20II%20von%20Dr.%20H.%20Verderber_EN.pdf ; https://commons.wikimedia.org/wiki/File:Panorama_Skigebiet_Nassfeld_Hermagor.jpg",
       "created_from": "SEO_SEQUENCE.md item 439; seven-language destination landing page"
+    },
+    {
+      "id": "at-lesachtal",
+      "name": "Lesachtal",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lesachtal",
+      "source_file": "functions/[lang]/places/austria/lesachtal.js",
+      "coordinates": {
+        "lat": 46.6925,
+        "lon": 12.8161
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lesachtal",
+        "de": "Lesachtal",
+        "en": "Lesachtal",
+        "es": "Lesachtal",
+        "fr": "Lesachtal",
+        "it": "Lesachtal",
+        "nl": "Lesachtal"
+      },
+      "aliases": [
+        "Lesachtal",
+        "Gemeinde Lesachtal",
+        "Lesachtal Valley",
+        "Lesach Valley",
+        "Lesachtal municipality",
+        "Liesing im Lesachtal"
+      ],
+      "editorial_notes": "Samostatná městská/destinace stránka pro obec Lesachtal a stejnojmenné horní údolí Gailu v okrese Hermagor; nejde o město ani o celý širší východotyrolský Lesachtal. Obec zahrnuje 190,7479 km² a k 1. 1. 2026 měla 1 266 obyvatel. Správním sídlem je Liesing (cca 46.6925, 12.8161; mapový výřez zoom 11). Současná obec vznikla 1. 1. 1973 sloučením Maria Luggau, St. Lorenzen im Lesachtal, Liesing a Birnbaum; dřívější obec St. Jakob im Lesachtal byla přičleněna ke Kötschach-Mauthen. Krajinu horního Gailtalu svírají Karnské Alpy a Lienzské Dolomity. Tradiční výroba chleba (obilí, mlýny, domácí pece) byla roku 2010 zapsána do rakouského inventáře nehmotného kulturního dědictví UNESCO. Maria Luggau je významným poutním místem s bazilikou; Liesing je správním centrem. Hero fotografie: Gesamtansicht Lesachtal mit StLorenzen-Klebas-Liesing.jpg, Trichterlilie, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://lesachtal.gv.at/unser-lesachtal/ueber-die-gemeinde ; https://lesachtal.gv.at/fileadmin/lesachtal/Allerlei/Chronik_und_Infos_zum_Gemeindewappen.pdf ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/bread-making-in-the-lesach-valley ; https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000021 ; https://commons.wikimedia.org/wiki/File:Gesamtansicht_Lesachtal_mit_StLorenzen-Klebas-Liesing.jpg",
+      "created_from": "SEO_SEQUENCE.md item 440; seven-language city landing page"
     }
   ],
   "version": 854
