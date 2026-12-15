@@ -432,7 +432,7 @@ První společně potvrzené destinace v pořadí výroby:
 415. Mureck — HOTOVO
 416. Bad Gleichenberg — HOTOVO
 417. Straden — HOTOVO
-418. Burg Riegersburg
+418. Burg Riegersburg — HOTOVO
 419. Köflach
 420. Bärnbach
 421. Ligist
