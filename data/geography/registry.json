@@ -1,7 +1,7 @@
 {
-  "registry_version": 894,
+  "registry_version": 895,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T17:15:00+01:00",
+  "updated_at": "2026-12-15T17:25:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -30305,8 +30305,8 @@
       "type": "city",
       "significance_tier": "tier_3",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/austria/zeltweg",
       "source_file": "functions/[lang]/places/austria/zeltweg.js",
@@ -30340,7 +30340,7 @@
         "Zeltweg, Styria",
         "Zeltweg, Austria"
       ],
-      "editorial_notes": "Samostatná městská destinace ve Štýrsku, v okrese Murtal a krajině Aichfeld; nejde o podstránku Spielbergu ani Knittelfeldu. Oficiální městská historie uvádí první zmínku bratrů Otto a Rudolf de Celcuic roku 1149, osadu Celtwich roku 1430, hutní podnik hraběte Huga Henckela von Donnersmarcka z roku 1848 a železniční stanici z roku 1868. Samostatná obec vznikla roku 1874 spojením Zeltwegu a Farrachu; městská práva získala roku 1966. Schloss Farrach je doložen od roku 1340, později zde fungoval pivovar a dnes slouží kulturním akcím. Reprezentativní bod i mapový výřez: Stadtpfarrkirche Herz Jesu u Hauptplatz, 47.187603,14.751625, zoom 16. Hero fotografie: Schloss Farrach.JPG, Guschi (fotograf Robert Guschelbauer), Wikimedia Commons, CC BY-SA 3.0 AT; přesný asset 960×581. Zdroje: https://zeltweg.at/de/zeltweg/Geschichte_Zeltwegs.asp?vt=0 ; https://zeltweg.at/de/zeltweg/Wappen.asp?vt=0 ; https://www.steiermark.com/de/Murtal/Region/Staedte-Orte/Zeltweg_c_841776 ; https://commons.wikimedia.org/wiki/File:Schloss_Farrach.JPG",
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku, v okrese Murtal a krajině Aichfeld; nejde o podstránku Spielbergu ani Knittelfeldu. Oficiální městská historie uvádí první zmínku bratrů Otto a Rudolf de Celcuic roku 1149, osadu Celtwich roku 1430, hutní podnik hraběte Huga Henckela von Donnersmarcka z roku 1848 a železniční stanici z roku 1868. Samostatná obec vznikla roku 1874 spojením Zeltwegu a Farrachu; městská práva získala roku 1966. Schloss Farrach je doložen od roku 1340, později zde fungoval pivovar a dnes slouží kulturním akcím. Reprezentativní bod i mapový výřez: Stadtpfarrkirche Herz Jesu u Hauptplatz, 47.187603,14.751625, zoom 16. Hero fotografie: Schloss Farrach.JPG, Guschi (fotograf Robert Guschelbauer), Wikimedia Commons, CC BY-SA 3.0 AT; přesný asset 960×581. Zdroje: https://zeltweg.at/de/zeltweg/Geschichte_Zeltwegs.asp?vt=0 ; https://zeltweg.at/de/zeltweg/Wappen.asp?vt=0 ; https://www.steiermark.com/de/Murtal/Region/Staedte-Orte/Zeltweg_c_841776 ; https://commons.wikimedia.org/wiki/File:Schloss_Farrach.JPG Produkční nasazení ověřeno přes Cloudflare Pages API: deployment d09f736e-d873-4da9-899a-ac6ad4f2766b, commit 4fe33dc0e444022f9a40ec406c441e248eec57f5, build i deploy stages success.",
       "created_from": "SEO_SEQUENCE.md item 410; seven-language city landing page"
     }
   ],
