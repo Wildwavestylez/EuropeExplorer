@@ -411,6 +411,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-oberpullendorf",
+      "name": "Oberpullendorf",
+      "route": "/places/austria/oberpullendorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.50126,
+        "lon": 16.50546
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberpullendorf",
+        "de": "Oberpullendorf",
+        "en": "Oberpullendorf",
+        "es": "Oberpullendorf",
+        "fr": "Oberpullendorf",
+        "it": "Oberpullendorf",
+        "nl": "Oberpullendorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-wiener-neustadt",
       "name": "Wiener Neustadt",
       "route": "/places/austria/wiener-neustadt",
