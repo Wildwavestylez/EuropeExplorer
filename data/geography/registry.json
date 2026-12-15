@@ -1,7 +1,7 @@
 {
-  "registry_version": 872,
+  "registry_version": 873,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-15T13:40:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -29603,6 +29603,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v údolí Mürz v okrese Bruck-Mürzzuschlag; není mateřskou stránkou pro okolní obce. První písemná zmínka je z roku 1227 v básni Ulricha von Liechtensteina. Roku 1360 získalo železné právo; Johann H. A. Bleckmann založil na starých hamrech ocelářský podnik a roku 1912 zde byl vyvinut raný nerezový materiál. Johannes Brahms zde během pobytů 1884 a 1885 dokončil Čtvrtou symfonii. Semmeringská horská dráha byla otevřena roku 1854 a je součástí UNESCO World Heritage; v bývalých železničních halách sídlí SÜDBAHN Museum. Městská práva získal Mürzzuschlag roku 1923. Reprezentativní bod: 47.605350,15.672380 (historické centrum / Brahms-Museum); mapový výřez 47.606000,15.673000, zoom 16. Hero fotografie: Mürzzuschlag - Südbahnmuseum.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4480×2836. Zdroje: https://www.muerzzuschlag.gv.at/stadt/geschichte ; https://www.suedbahnmuseum.at/en/ ; https://brahmsmuseum.at/ ; https://whc.unesco.org/en/list/785 ; https://commons.wikimedia.org/wiki/File:M%C3%BCrzzuschlag_-_S%C3%BCdbahnmuseum.JPG Discovery: globální nearest-eight síť, bez lokálního památkového clusteru.",
       "created_from": "SEO_SEQUENCE.md item 394; seven-language city landing page"
+    },
+    {
+      "id": "at-frohnleiten",
+      "name": "Frohnleiten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/frohnleiten",
+      "source_file": "functions/[lang]/places/austria/frohnleiten.js",
+      "coordinates": {
+        "lat": 47.26968,
+        "lon": 15.32444
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frohnleiten",
+        "de": "Frohnleiten",
+        "en": "Frohnleiten",
+        "es": "Frohnleiten",
+        "fr": "Frohnleiten",
+        "it": "Frohnleiten",
+        "nl": "Frohnleiten"
+      },
+      "aliases": [
+        "Frohnleiten",
+        "Stadtgemeinde Frohnleiten",
+        "Frohnleiten, Steiermark",
+        "Frohnleiten, Styria",
+        "Frohnleiten, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku v okrese Graz-Umgebung; nejde o mateřskou stránku ani podstránku jiné obce. Tržní sídlo vzniklo na konci 13. století v souvislosti s mostem přes Mur, který vybudovali hrabata z Pfannbergu na důležité obchodní cestě ke Grazu. Mur zajišťoval dopravu a voroplavbu; v 15. a 16. století se po proudu přepravovalo dřevo, železo a sůl, proti proudu víno a med. Opevněný Tabor pochází z 15. století; dnešní podoba věže je ze 17. století. Bývalý servitský klášterní kostel Nanebevzetí Panny Marie byl postaven v letech 1679–1689 a po požáru 1763 obnoven. Burg Rabenstein se tyčí na skalním ostrohu nad údolím a má téměř 900 let dlouhou historii. Volkshauspark na levém břehu Muru získal Frohnleitenu evropské ocenění za květinovou výzdobu. Železnice otevřená roku 1844 změnila dopravní roli trhu; lázeňská tradice přinesla další hospodářskou kapitolu. Status Stadtgemeinde získal Frohnleiten v roce 2001. Reprezentativní bod: 47.269680,15.324440 (historické centrum / Murfront); mapový výřez 47.269500,15.324700, zoom 17. Hero fotografie: Frohnleiten - Altstadt.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5000×2970. Zdroje: https://www.frohnleiten.com/es-begann-mit-der-bruecke/ ; https://www.frohnleiten.com/sehenswuerdigkeiten/ ; https://www.frohnleiten.com/die-schoenheitskoenigin/ ; https://commons.wikimedia.org/wiki/File:Frohnleiten_-_Altstadt.JPG",
+      "created_from": "SEO_SEQUENCE.md item 395; seven-language city landing page"
     }
   ],
   "version": 837
