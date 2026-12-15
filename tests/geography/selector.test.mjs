@@ -78,6 +78,7 @@ test('the shared relation asset test shim selects only its dependent runtime and
   assert.equal(plan.runSpatial, false)
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
+  assert.ok(plan.reasons.some(reason => reason.includes('shared relation asset test shim changed')))
 })
 
 test('documentation-only changes skip application checks', () => {

@@ -16,6 +16,7 @@ function withHtmlBody(body, response) {
 }
 
 export async function onRequest(context) {
+  // Bind Pages static assets before downstream route handlers load destination relation shards.
   if (context.env?.ASSETS) setRelationAssets(context.env.ASSETS)
   const response = await context.next()
   const contentType = response.headers.get('content-type') || ''
