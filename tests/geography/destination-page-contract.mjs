@@ -513,6 +513,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'austria/lutzmannsburg.js', slug: '/places/austria/lutzmannsburg', name: 'Lutzmannsburg', lat: '47.46377', lon: '16.64021', mapLat: '47.464863', mapLon: '16.657443', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
+  { file: 'austria/bad-tatzmannsdorf.js', slug: '/places/austria/bad-tatzmannsdorf', name: 'Bad Tatzmannsdorf', lat: '47.33489', lon: '16.22915', mapLat: '47.335251', mapLon: '16.229097', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

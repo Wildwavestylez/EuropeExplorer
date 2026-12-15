@@ -1,5 +1,5 @@
 {
-  "registry_version": 850,
+  "registry_version": 851,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28774,6 +28774,50 @@
       ],
       "editorial_notes": "Samostatná tržní obec v jihovýchodním Burgenlandsku při maďarské hranici; správní celek zahrnuje dvě místní části Lutzmannsburg a Strebersdorf. První písemná zmínka o Lutzmannsburgu pochází z roku 1156, kdy král Gejza II. daroval ves rytířům Gottfriedovi a Albrechtovi; obec už tehdy měla tržní status a je považována za nejstarší tržní obec Burgenlandska. Vinařství je písemně doloženo od roku 1218; svahy patří k oblasti Blaufränkischland. Silná evangelická komunita odráží náboženskou pestrost pohraničí. Úspěšné vrty termální vody proběhly v letech 1989/90; rodinné lázně Sonnentherme byly otevřeny 17. 9. 1994 a staly se hlavní turistickou dominantou obce. Sonnentherme je součástí městského příběhu, nikoli samostatnou SEO destinací. Souřadnice obce: 47.46377,16.64021; mapový výřez u Sonnentherme: 47.464863,16.657443, zoom 14. Hero fotografie: Sonnentherme.jpg, Kobako, Wikimedia Commons, CC BY-SA 3.0, 2747×1737. Zdroje: https://www.lutzmannsburg.eu/Gemeinde_Buergerservice/Gemeindebeschreibung/Geschichte ; https://www.lutzmannsburg.eu/Gemeinde_Buergerservice/Gemeindebeschreibung/Geographie_und_Topographie ; https://www.sonnentherme.at/en/prices-services/information/history ; https://burgenland.orf.at/v2/gemeindereport/stories/2548340/ ; https://commons.wikimedia.org/wiki/File:Sonnentherme.jpg",
       "created_from": "SEO_SEQUENCE.md item 375; seven-language municipality landing page"
+    },
+    {
+      "id": "at-bad-tatzmannsdorf",
+      "name": "Bad Tatzmannsdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-tatzmannsdorf",
+      "source_file": "functions/[lang]/places/austria/bad-tatzmannsdorf.js",
+      "coordinates": {
+        "lat": 47.33489,
+        "lon": 16.22915
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Tatzmannsdorf",
+        "de": "Bad Tatzmannsdorf",
+        "en": "Bad Tatzmannsdorf",
+        "es": "Bad Tatzmannsdorf",
+        "fr": "Bad Tatzmannsdorf",
+        "it": "Bad Tatzmannsdorf",
+        "nl": "Bad Tatzmannsdorf"
+      },
+      "aliases": [
+        "Tatzmannsdorf",
+        "Tarcsafürdő",
+        "Tarča"
+      ],
+      "editorial_notes": "Samostatná obec a lázeňské místo v jižním Burgenlandsku, tvořené třemi místními částmi Bad Tatzmannsdorf, Jormannsdorf a Sulzriegel. Lázeňská tradice je písemně doložena roku 1620: evangelický kazatel Johannes Mühlberger tehdy při pobytu v Jormannsdorfu přirovnal místní minerální pramen ke zdroji života; první lázeňský dům vznikl u pramenů kolem roku 1650. Roku 1796 nechal hrabě Anton Batthyány postavit nad hlavním pramenem klasicistní Tempel der Genesung (Chrám uzdravení). Roku 1889 přibyly rašelinové procedury; po připojení Burgenlandska k Rakousku získalo Tatzmannsdorf v roce 1926 titul Bad. Kurpark má přibližně 50 000 m² a jeho symbolem je Nymphenbrunnen. Reprezentativní bod obce: 47.33489,16.22915; mapový výřez Kurparku: 47.335251,16.229097, zoom 16. Hero fotografie: Wetschquelle v Kurparku, Haeferl, Wikimedia Commons, CC BY-SA 4.0, 5487×3658. Zdroje: https://www.bad-tatzmannsdorf.at/unsere-gemeinde/wissenswertes/ortschronik ; https://www.bad-tatzmannsdorf.at/unsere-gemeinde/wissenswertes/zahlen-und-fakten ; https://www.burgenland.info/dc/detail/POI/kurpark-22 ; https://www.reduce.at/gesundheitsresort/story-werte/werte-geschichte/ ; https://commons.wikimedia.org/wiki/File:Bad_Tatzmannsdorf_-_Kurpark_-_Wetschquelle_-_2.jpg",
+      "created_from": "SEO_SEQUENCE.md item 376; seven-language municipality landing page"
     }
   ],
   "version": 833
