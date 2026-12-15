@@ -1,5 +1,5 @@
 {
-  "registry_version": 859,
+  "registry_version": 860,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29139,6 +29139,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Horním Štýrsku na řece Mur; nejde o mateřskou stránku ani podstránku jiné obce. Historické centrum vzniklo ve 13. století v oblouku Muru; Hauptplatz je jeho dlouhodobým centrem. Schwammerlturm je poslední dochovanou branou středověkého opevnění a jeho charakteristická střecha vznikla po zemětřesení. Roku 1797 zde byly vyjednány předběžné mírové podmínky mezi Rakouskem a Francií (Preliminaries of Leoben), spojované s Eggenwaldovým zahradním domkem. Hornická škola založená roku 1835 v nedalekém Vordernbergu se stala základem dnešní Montanuniversität Leoben. Reprezentativní bod i mapový výřez: 47.380467,15.094761 (Hauptplatz), zoom 17. Hero fotografie: Leoben Hauptpl 1.jpg, Andrzej Otrębski, Wikimedia Commons, CC BY-SA 4.0, 5184×3456. Zdroje: https://www.leoben.at/en/welcome/districts-of-leoben/innenstadt/ ; https://www.leoben.at/en/service/sightseeing/ ; https://www.leoben.at/en/service/museums-galleries/ ; https://www.steiermark.com/en/Erzberg-Leoben/Activities/Excursion-destinations/City-Tour-Leoben_isd_9687323 ; https://commons.wikimedia.org/wiki/File:Leoben_Hauptpl_1.jpg",
       "created_from": "SEO_SEQUENCE.md item 385; seven-language city landing page"
+    },
+    {
+      "id": "at-liezen",
+      "name": "Liezen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/liezen",
+      "source_file": "functions/[lang]/places/austria/liezen.js",
+      "coordinates": {
+        "lat": 47.56667,
+        "lon": 14.23333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liezen",
+        "de": "Liezen",
+        "en": "Liezen",
+        "es": "Liezen",
+        "fr": "Liezen",
+        "it": "Liezen",
+        "nl": "Liezen"
+      },
+      "aliases": [
+        "Liezen",
+        "Stadtgemeinde Liezen",
+        "Liezen, Steiermark",
+        "Liezen, Austria",
+        "Liezen, Styria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v rakouském Štýrsku a správní centrum okresu Liezen; není mateřskou stránkou pro menší obce ani podstránkou jiné obce. Leží v údolí Enže na důležitém dopravním uzlu u Pyhrnského průsmyku. Farní kostel sv. Víta je doložen už roku 1150; dnešní stavba má gotické prvky. Kalvárská kaple na Salbergu vznikla přibližně v letech 1720–1730, má kruhový půdorys se čtyřmi konchami a cibulovou věžičku; výška s lucernou činí asi 15 m. Liezen získal městská práva s účinností od 1. 6. 1947; městská slavnost se konala v září 1947. Obec se 1. 1. 2015 sloučila s Weißenbach bei Liezen. Reprezentativní bod: 47.56667,14.23333 (městské centrum); mapový výřez 47.5674,14.2380, zoom 16. Hero fotografie: Liezen Kath Pfarrkirche.JPG, Isiwal, Wikimedia Commons, CC BY-SA 3.0 AT, 4288×2848. Zdroje: https://www.liezen.at/de/stadtarchiv/3f49c741-c628-7b10-678c-42b4ccf5fd1e/pfarrkirche ; https://www.liezen.at/de/stadtarchiv/0d023f57-365b-4660-ef32-0b89f2dc6fb4/stadterhebung ; https://www.liezen.at/de/stadtarchiv/09156423-696c-ed7e-0189-48eac1db080a/kalvarienbergkapelle ; https://commons.wikimedia.org/wiki/File:Liezen_Kath_Pfarrkirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 386; seven-language city landing page"
     },
     {
       "id": "at-leibnitz",
