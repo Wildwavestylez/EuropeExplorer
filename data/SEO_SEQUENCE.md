@@ -443,7 +443,7 @@ První společně potvrzené destinace v pořadí výroby:
 426. Katerloch a Grasslhöhle – společná destinace — HOTOVO
 427. Korutany – regionální rozcestník — HOTOVO
 428. Feldkirchen in Kärnten — HOTOVO
-429. Hermagor-Pressegger See
+429. Hermagor-Pressegger See — HOTOVO
 430. Klagenfurt am Wörthersee
 431. Sankt Veit an der Glan
 432. Spittal an der Drau
