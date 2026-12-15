@@ -524,6 +524,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/leoben.js', slug: '/places/austria/leoben', name: 'Leoben', lat: '47.380467', lon: '15.094761', mapLat: '47.380467', mapLon: '15.094761', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/liezen.js', slug: '/places/austria/liezen', name: 'Liezen', lat: '47.56667', lon: '14.23333', mapLat: '47.5674', mapLon: '14.2380', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/murau.js', slug: '/places/austria/murau', name: 'Murau', lat: '47.1106', lon: '14.1694', mapLat: '47.1106', mapLon: '14.1694', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/feldbach.js', slug: '/places/austria/feldbach', name: 'Feldbach', lat: '46.9545', lon: '15.88845', mapLat: '46.9545', mapLon: '15.88845', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -1,5 +1,5 @@
 {
-  "registry_version": 861,
+  "registry_version": 862,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29276,6 +29276,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, správní centrum okresu Murau; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Ulrich von Liechtenstein založil sídlo kolem roku 1270; první doložená zmínka je z tohoto období. Městská práva získalo 7. 9. 1298. Středověké město se rozvíjelo na obou březích řeky Mur; na jižním břehu vznikly Nový trh a hrad Grünfels. Dnešní renesanční zámek byl vystavěn v letech 1628–1643 hrabětem Georgem Ludwigem ze Schwarzenbergu na místě staršího hradu. Gotický farní kostel sv. Matouše má počátky kolem roku 1284; dochovaly se části hradeb a dvě městské brány. Reprezentativní bod: 47.1106,14.1694; mapový výřez 47.1106,14.1694, zoom 16. Hero fotografie: Murau - Schloss (a).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4790×3594. Zdroje: https://www.murau.gv.at/geschichte-murau ; https://www.murau.gv.at/schloss-murau ; https://www.murau.gv.at/stadtpfarrkirche1 ; https://www.bda.gv.at/dam/jcr:b593ab80-8109-47ef-9ba7-4d29d32308ab/Murau_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Murau_-_Schloss_(a).JPG",
       "created_from": "SEO_SEQUENCE.md item 387; seven-language city landing page"
+    },
+    {
+      "id": "at-feldbach",
+      "name": "Feldbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/feldbach",
+      "source_file": "functions/[lang]/places/austria/feldbach.js",
+      "coordinates": {
+        "lat": 46.9545,
+        "lon": 15.88845
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Feldbach",
+        "de": "Feldbach",
+        "en": "Feldbach",
+        "es": "Feldbach",
+        "fr": "Feldbach",
+        "it": "Feldbach",
+        "nl": "Feldbach"
+      },
+      "aliases": [
+        "Feldbach",
+        "Stadtgemeinde Feldbach",
+        "Feldbach, Steiermark",
+        "Feldbach, Styria",
+        "Feldbach, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku, okresní město Südoststeiermark; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. První písemná zmínka jako Velwinbach pochází z roku 1188; roku 1265 je doložen jako knížecí trh. Po útoku Andrease Baumkirchera roku 1469 vznikl opevněný Tabor jako útočiště. Při vpádu hajduků roku 1605 byl trh zničen, Tabor odolal; později vzniklo opevnění se třemi branami. Před radnicí stojí Steinerner Metzen, kamenná obilní míra z 15. století používaná jako vzor ve východním Štýrsku. Železnice dorazila 1873, definitivní městský status získal Feldbach 1884. Dominantou centra je farní kostel sv. Leonarda s barevnou samostatnou věží; vila Hold, dnes radnice, pochází z roku 1892. Reprezentativní bod: 46.9545,15.88845; mapový výřez 46.9545,15.88845, zoom 17. Hero fotografie: Feldbach - Zentrum mit Villa Hold und Kirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4720×2881. Zdroje: https://feldbach.gv.at/neue-stadt-feldbach/portrait/geschichte/ ; https://www.umwelt.steiermark.at/cms/beitrag/10025423/686638/ ; https://tabor-feldbach.at/sammlung/stadtgeschichte/ ; https://commons.wikimedia.org/wiki/File:Feldbach_-_Zentrum_mit_Villa_Hold_und_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 388; seven-language city landing page"
     }
   ],
   "version": 837
