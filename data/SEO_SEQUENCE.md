@@ -364,7 +364,7 @@ První společně potvrzené destinace v pořadí výroby:
 347. Gutenstein — HOTOVO
 348. Bad Fischau-Brunn — HOTOVO
 349. Bad Schönau — HOTOVO
-350. Myrafälle
+350. Myrafälle — HOTOVO
 351. Naturpark Hohe Wand
 352. Groß Gerungs
 353. Burg Rappottenstein
