@@ -6,7 +6,7 @@ const CENTER={lat:'46.757014',lon:'15.200364',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY_PATH='/places/austria'
 const REGION_PATH='/places/austria/steiermark'
-const PHOTO={src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bad Schwanberg_Rathaus.jpeg/1280px-Bad Schwanberg_Rathaus.jpeg',filePage:'https://commons.wikimedia.org/wiki/File:Bad Schwanberg_Rathaus.jpeg',author:'Josef Moser',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',width:1280,height:859}
+const PHOTO={src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/8541_Bad_Schwanberg%2C_Hauptplatz_01_2023-04-29.jpg/960px-8541_Bad_Schwanberg%2C_Hauptplatz_01_2023-04-29.jpg',filePage:'https://commons.wikimedia.org/wiki/File:8541_Bad_Schwanberg,_Hauptplatz_01_2023-04-29.jpg',author:"Hangman'sDeath",license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',width:960,height:1214}
 function escapeHtml(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))}
 const LANGS={
   "cs": {
