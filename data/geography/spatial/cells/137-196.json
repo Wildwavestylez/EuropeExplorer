@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-loretto",
+      "name": "Loretto",
+      "route": "/places/austria/loretto",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.914381,
+        "lon": 16.516171
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Loretto",
+        "de": "Loretto",
+        "en": "Loretto",
+        "es": "Loretto",
+        "fr": "Loretto",
+        "it": "Loretto",
+        "nl": "Loretto"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-mannersdorf-am-leithagebirge",
       "name": "Mannersdorf am Leithagebirge",
       "route": "/places/austria/mannersdorf-am-leithagebirge",

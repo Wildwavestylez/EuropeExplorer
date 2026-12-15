@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-loretto",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-breitenbrunn-am-neusiedler-see",
+        "name": "Breitenbrunn am Neusiedler See",
+        "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 20
+      }
+    ],
+    "de": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-breitenbrunn-am-neusiedler-see",
+        "name": "Breitenbrunn am Neusiedler See",
+        "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 20
+      }
+    ],
+    "en": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-breitenbrunn-am-neusiedler-see",
+        "name": "Breitenbrunn am Neusiedler See",
+        "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Laxenburg Palace Park",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 20
+      }
+    ],
+    "es": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-breitenbrunn-am-neusiedler-see",
+        "name": "Breitenbrunn am Neusiedler See",
+        "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parque palaciego de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 20
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-breitenbrunn-am-neusiedler-see",
+        "name": "Breitenbrunn am Neusiedler See",
+        "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parc du château de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 20
+      }
+    ],
+    "it": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-breitenbrunn-am-neusiedler-see",
+        "name": "Breitenbrunn am Neusiedler See",
+        "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parco del castello di Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 20
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mannersdorf-am-leithagebirge",
+        "name": "Mannersdorf am Leithagebirge",
+        "route": "/places/austria/mannersdorf-am-leithagebirge",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-breitenbrunn-am-neusiedler-see",
+        "name": "Breitenbrunn am Neusiedler See",
+        "route": "/places/austria/breitenbrunn-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 20
+      }
+    ]
+  }
+}
