@@ -454,7 +454,7 @@ První společně potvrzené destinace v pořadí výroby:
 437. Turracher Höhe — HOTOVO
 438. Hochrindl — HOTOVO
 439. Nassfeld — HOTOVO
-440. Lesachtal
+440. Lesachtal — HOTOVO
 441. Garnitzenklamm
 442. Mauthner Klamm
 443. Kötschach-Mauthen
