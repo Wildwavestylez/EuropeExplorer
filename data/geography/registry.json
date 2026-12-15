@@ -1,5 +1,5 @@
 {
-  "registry_version": 839,
+  "registry_version": 840,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28369,6 +28369,50 @@
       ],
       "editorial_notes": "Samostatná Stadtgemeinde na severu Burgenlandu u řeky Leitha, v okrese Eisenstadt-Umgebung. Reprezentativní bod města: 47.86778, 16.37667 (47°52′04″ N, 16°22′36″ E; souřadnice města uvedené v geografickém přehledu Wikimedia Commons). Mapový výřez míří na hodinovou věž Uhrturm, výraznou připomínku průmyslového rozvoje: 47.870828, 16.378789 (ověřená GPS poloha fotografie věže na Wikimedia Commons), zoom 16. Osadu založil hrabě von Nádasdy v letech 1648–1653. Na počátku 19. století bylo v oblasti objeveno hnědé uhlí; železniční spojení podpořilo průmyslový rozvoj, roku 1886 zde otevřela chemická továrna a později jutová továrna. Povrchový hnědouhelný důl byl definitivně uzavřen roku 1932; po ukončení čerpání se těžební jáma naplnila vodou a vzniklo dnešní Neufelder See. Hodinová věž připomíná průmyslovou minulost, městský park a jezero dnešní rekreační charakter města. Neufeld získal status Marktgemeinde roku 1987 a Stadtgemeinde roku 1997. Hero fotografie: 20160807 Neufeld Leitha Uhrturm.jpg, Giacomo1970, Wikimedia Commons, CC BY-SA 3.0, 2448×2448 (zobrazený asset 1280×1280). Zdroje: https://neufeld-leitha.at/ueber-neufeld/neufeld-im-wandel-der-zeit/geschichte ; https://www.erlebnisarena-neufeld.at/ ; https://www.neufelder-see.at/ ; https://commons.wikimedia.org/wiki/Category:Neufeld_an_der_Leitha ; https://commons.wikimedia.org/wiki/File:20160807_Neufeld_Leitha_Uhrturm.jpg",
       "created_from": "SEO_SEQUENCE.md item 366; seven-language city landing page"
+    },
+    {
+      "id": "at-purbach-am-neusiedler-see",
+      "name": "Purbach am Neusiedler See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/purbach-am-neusiedler-see",
+      "source_file": "functions/[lang]/places/austria/purbach-am-neusiedler-see.js",
+      "coordinates": {
+        "lat": 47.914722,
+        "lon": 16.693333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Purbach am Neusiedler See",
+        "de": "Purbach am Neusiedler See",
+        "en": "Purbach am Neusiedler See",
+        "es": "Purbach am Neusiedler See",
+        "fr": "Purbach am Neusiedler See",
+        "it": "Purbach am Neusiedler See",
+        "nl": "Purbach am Neusiedler See"
+      },
+      "aliases": [
+        "Purbach",
+        "Purbach am Neusiedlersee",
+        "Oppidum Feketeváros"
+      ],
+      "editorial_notes": "Město na západním břehu Neziderského jezera. První písemná zmínka 1270; kamenné opevnění se třemi branami vzniklo 1630–1634. Reprezentativní bod: historické centrum, 47.914722,16.693333. Kellergasse tvoří přibližně padesát historických vinných sklepů budovaných od roku 1873. Hero foto: Kellergasse im Purbach am Neusiedler See 01.jpg, Kstipek, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 367; seven-language city landing page"
     }
   ],
   "version": 833
