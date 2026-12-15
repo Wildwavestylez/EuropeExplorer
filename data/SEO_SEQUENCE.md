@@ -455,7 +455,7 @@ První společně potvrzené destinace v pořadí výroby:
 438. Hochrindl — HOTOVO
 439. Nassfeld — HOTOVO
 440. Lesachtal — HOTOVO
-441. Garnitzenklamm
+441. Garnitzenklamm — HOTOVO
 442. Mauthner Klamm
 443. Kötschach-Mauthen
 444. Geopark Karnische Alpen
