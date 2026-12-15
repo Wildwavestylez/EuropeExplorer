@@ -50,6 +50,8 @@ test("Bad Radkersburg hero photo metadata is complete and licensed",()=>{
  assert.ok(source.includes("\"license\": \"CC BY-SA 4.0\""));
  assert.ok(source.includes("\"licenseUrl\": \"https://creativecommons.org/licenses/by-sa/4.0/\""));
  assert.ok(source.includes('loading="eager"')); assert.ok(source.includes("object-fit:contain"));
+ assert.ok(source.includes('"width": 960'));
+ assert.ok(source.includes('"height": 579'));
 });
 test("Bad Radkersburg has eight nearest destinations in each supported locale",()=>{
  for(const l of languages) assert.equal(relations.locales[l].length,8,l);
