@@ -1,5 +1,5 @@
 {
-  "registry_version": 816,
+  "registry_version": 817,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27436,6 +27436,50 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Wiener Neustadt-Land v Dolním Rakousku, na řece Leitha u někdejší hranice s Uherskem. Osada je poprvé písemně doložena roku 1160; prameny z počátku 16. století ji označují jako město. Hrad byl ve 13. století za Pottendorfů přestavěn na opevněnou vodní pevnost; dnešní Schloss Ebenfurth získal renesanční a barokní podobu a uchovává fresky spojované s Franzem Antonem Maulbertschem. Ve městě působil Maltézský řád; hospodářství tvořilo zemědělství, mlýny, řemesla a později průmysl. Raab-Ödenburg-Ebenfurter Eisenbahn byla otevřena roku 1879. Reprezentativní mapový bod u zámku 47.87588,16.36877; mapový výřez zoom 16. Hero fotografie: Wolfgang Glock, Wikimedia Commons, soubor Ebenfurth Schloss pic 02.jpg, CC BY-SA 4.0. Zdroje: Stadtgemeinde Ebenfurth https://www.ebenfurth.at/system/web/zusatzseite.aspx?detailonr=226494849&menuonr=226494851 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/ebenfurth ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/ebenfurth/ ; Schloss Ebenfurth https://www.lower-austria.info/excursions/schloss-ebenfurth ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ebenfurth_Schloss_pic_02.jpg",
       "created_from": "SEO_SEQUENCE.md item 345",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-kirchschlag-in-der-buckligen-welt",
+      "name": "Kirchschlag in der Buckligen Welt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+      "source_file": "functions/[lang]/places/austria/kirchschlag-in-der-buckligen-welt.js",
+      "coordinates": {
+        "lat": 47.5023,
+        "lon": 16.29644
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirchschlag in der Buckligen Welt",
+        "de": "Kirchschlag in der Buckligen Welt",
+        "en": "Kirchschlag in der Buckligen Welt",
+        "es": "Kirchschlag in der Buckligen Welt",
+        "fr": "Kirchschlag in der Buckligen Welt",
+        "it": "Kirchschlag in der Buckligen Welt",
+        "nl": "Kirchschlag in der Buckligen Welt"
+      },
+      "aliases": [
+        "Kirchschlag",
+        "Kirchschlag Bucklige Welt",
+        "Kirchschlag in der Buckligen Welt"
+      ],
+      "editorial_notes": "Městská destinace v Bucklige Welt, okres Wiener Neustadt-Land, Dolní Rakousko. Místní název odkazuje na vykácení lesa na podnět kláštera Reichersberg; křestní kostel je kladen kolem roku 1170, hrad Herranda z Wildonu kolem roku 1180. Po uherském převzetí 1254 se území vrátilo Kuenringerům 1260; tržní práva kolem roku 1300. Významné městské motivy: zřícenina hradu s vyhlídkovou věží, pozdně gotický farní kostel, Hofhaus a pašijové hry od roku 1932. Reprezentativní bod centra u Hauptplatz 47.5023,16.29644. Zdroje: Stadtgemeinde Kirchschlag – Geschichte https://www.kirchschlag-bw.gv.at/Geschichte_2 ; Sehenswürdigkeiten https://www.kirchschlag-bw.gv.at/Freizeit_und_Tourismus/Sehenswuerdigkeiten ; Wiener Alpen – Passionsspiele https://www.wieneralpen.at/buckligewelt/passionsspiele ; Land Niederösterreich https://niederoesterreich.gv.at/noe/Kirchschlag_in_der_Buckligen_Welt.html ; mapový bod https://mapcarta.com/17894414 ; foto Bwag/C.Stadler, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_(1).JPG",
+      "created_from": "SEO_SEQUENCE.md item 346",
       "discovery_scope": "global"
     }
   ],
