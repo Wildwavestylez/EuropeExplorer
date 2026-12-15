@@ -223,6 +223,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-zeltweg",
+      "name": "Zeltweg",
+      "route": "/places/austria/zeltweg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.187603,
+        "lon": 14.751625
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zeltweg",
+        "de": "Zeltweg",
+        "en": "Zeltweg",
+        "es": "Zeltweg",
+        "fr": "Zeltweg",
+        "it": "Zeltweg",
+        "nl": "Zeltweg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
