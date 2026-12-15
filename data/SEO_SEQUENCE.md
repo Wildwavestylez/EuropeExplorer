@@ -1442,4 +1442,5 @@ První společně potvrzené destinace v pořadí výroby:
 1430. Stiftsbasilika und Kloster Waldsassen – monumentální barokní klášterní areál s mimořádným interiérem baziliky a cisterciáckou historií
 1431. Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice
 1432. Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny
+1433. Weiden in der Oberpfalz – samostatné statutární město Horní Falce s historickým centrem, renesančním Altem Rathaus, kostely a tradicí výroby porcelánu a skla
 <!-- SEQUENCE_END -->
