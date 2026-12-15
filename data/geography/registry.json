@@ -1,7 +1,7 @@
 {
-  "registry_version": 878,
+  "registry_version": 879,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T14:00:00Z",
+  "updated_at": "2026-12-15T13:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -29789,7 +29789,53 @@
       ],
       "editorial_notes": "Samostatná obecní a lázeňská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld; není mateřskou stránkou pro okolní obce. Farnost je poprvé písemně doložena roku 1170. Farní kostel sv. Markéty byl zničen během vpádu Kuruců roku 1683 a Domenico Orsolino jej obnovil v letech 1685–1690; barokní interiér uchovává vzácnou malbu kola štěstí z konce 14. století, objevenou při restaurování roku 1990. U fary je sbírka římských kamenů. Regionální zdroje spojují starší osídlení s Kelty a Římany a středověký vznik obce s kostelem a sídlem Obermayerhofen. Roku 1975 byla při hledání ropy nalezena termální voda; Heiltherme zahájila provoz 1984 a lázeňský status byl udělen 1989. H2O Hotel-Therme-Resort se otevřel roku 2005; dnešní 2-Thermenregion vznikla ze starších obcí Waltersdorf a Sebersdorf. Reprezentativní mapový bod: historické centrum u farního kostela, 47.169939,16.008828; mapový výřez 47.169939,16.008828, zoom 17. Hero fotografie: Bad Waltersdorf, sloup a kostel.jpg, Aktron, Wikimedia Commons, CC BY 3.0, 4770×3178. Zdroje: https://badwaltersdorf.eu/die-region-bad-waltersdorf/ ; https://www.bad-waltersdorf.gv.at/unsere-marktgemeinde/kultur/pfarre-bad-waltersdorf/ ; https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Pfarrkirche-Bad-Waltersdorf_isd_2024485 ; https://commons.wikimedia.org/wiki/File:Bad_Waltersdorf,_sloup_a_kostel.jpg",
       "created_from": "SEO_SEQUENCE.md item 398; seven-language city landing page"
+    },
+    {
+      "id": "at-friedberg",
+      "name": "Friedberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/friedberg",
+      "source_file": "functions/[lang]/places/austria/friedberg.js",
+      "coordinates": {
+        "lat": 47.44156,
+        "lon": 16.05785
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedberg",
+        "de": "Friedberg",
+        "en": "Friedberg",
+        "es": "Friedberg",
+        "fr": "Friedberg",
+        "it": "Friedberg",
+        "nl": "Friedberg"
+      },
+      "aliases": [
+        "Friedberg",
+        "Friedberg Steiermark",
+        "Friedberg Styria",
+        "Stadtgemeinde Friedberg",
+        "Friedberg, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld, na jižní straně pohoří Wechsel; nejde o mateřskou stránku ani o německý Friedberg v Bavorsku. Reprezentativní bod a mapový výřez: historický Hauptplatz, 47.441560,16.057850, zoom 17. Babenberský vévoda Leopold V. zde roku 1194 založil pohraniční pevnost k ochraně osídlení a kontrole průsmyku Wechsel; podle městské kroniky bylo na stavbu použito část výkupného za Richarda Lví srdce. Město bylo po staletí zeměpanské; opakovaně trpělo nájezdy a požáry. Téměř 200 let zde působilo soukenictví, kronika uvádí přibližně 30 mistrů. Historické jádro tvoří uzavřené hlavní náměstí, farní kostel sv. Jakuba a části městského opevnění. Hero fotografie: Friedberg Stadtplatz.jpg, Josef Moser, Wikimedia Commons, CC BY-SA 3.0, 1024×768. Zdroje: https://friedberg.gv.at/stadtgemeinde/wissenswertes/chronik ; https://www.steiermark.com/de/Oststeiermark/Regionen/Staedte-Orte/Friedberg_c_841537 ; https://www.steiermark.com/de/Oststeiermark/Themen/Kultur/Stadtleben ; https://commons.wikimedia.org/wiki/File:Friedberg_Stadtplatz.jpg",
+      "created_from": "SEO_SEQUENCE.md item 399; seven-language city landing page"
     }
   ],
-  "version": 841
+  "version": 842
 }
