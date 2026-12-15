@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-burg-rappottenstein",
+      "name": "Burg Rappottenstein",
+      "route": "/places/austria/burg-rappottenstein",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.512,
+        "lon": 15.08789
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Rappottenstein",
+        "de": "Burg Rappottenstein",
+        "en": "Rappottenstein Castle",
+        "es": "Castillo de Rappottenstein",
+        "fr": "Château de Rappottenstein",
+        "it": "Castello di Rappottenstein",
+        "nl": "Kasteel Rappottenstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-drosendorf-zissersdorf",
       "name": "Drosendorf-Zissersdorf",
       "route": "/places/austria/drosendorf-zissersdorf",
