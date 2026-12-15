@@ -1,5 +1,5 @@
 {
-  "registry_version": 846,
+  "registry_version": 847,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28641,6 +28641,50 @@
       ],
       "editorial_notes": "Samostatná trhová obec ve východním Burgenlandsku, v regionu Seewinkel na východním břehu Neziderského jezera. První písemná zmínka pochází z roku 1217 v podobě Ygmeleech; historicky se rozlišovaly Horní a Dolní Illmitz. Starší kostel sv. Martina u Kirchsee je doložen roku 1299. Základní kámen dnešního farního kostela sv. Bartoloměje v centru byl položen roku 1775, dokončen byl roku 1792. Tržní právo získal Illmitz roku 1967, národní parkovou obcí se stal roku 1993; mokřady patří do národního parku Neusiedler See–Seewinkel. Kulturní krajina Neziderského jezera je od roku 2001 na seznamu UNESCO. Moderní rozvoj vinařství začal roku 1955. Reprezentativní bod obce: 47.761080,16.800830; mapový výřez u farního kostela sv. Bartoloměje 47.760861,16.800001, zoom 16. Hero fotografie: Illmitz, Ortszentrum mit Kirche - austria.jpg, Lysippos, Wikimedia Commons, CC BY-SA 4.0, 960×599 (originál 2706×1689). Zdroje: https://www.gemeinde-illmitz.at/de/ueber-illmitz/geschichte.html ; https://www.illmitz.info/de/was-kann-ich-erleben/nationalpark.html ; https://commons.wikimedia.org/wiki/File:Illmitz,_Ortszentrum_mit_Kirche_-_austria.jpg",
       "created_from": "SEO_SEQUENCE.md item 372; seven-language city landing page"
+    },
+    {
+      "id": "at-podersdorf-am-see",
+      "name": "Podersdorf am See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/podersdorf-am-see",
+      "source_file": "functions/[lang]/places/austria/podersdorf-am-see.js",
+      "coordinates": {
+        "lat": 47.85709,
+        "lon": 16.83414
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Podersdorf am See",
+        "de": "Podersdorf am See",
+        "en": "Podersdorf am See",
+        "es": "Podersdorf am See",
+        "fr": "Podersdorf am See",
+        "it": "Podersdorf am See",
+        "nl": "Podersdorf am See"
+      },
+      "aliases": [
+        "Podersdorf",
+        "Pátfalu",
+        "Podersdorf am See Marktgemeinde"
+      ],
+      "editorial_notes": "Samostatná tržní obec na východním břehu Neziderského jezera v Seewinkelu. První písemná zmínka 1217, kdy uherský král Ondřej II. daroval majetek cisterciáckému klášteru Heiligenkreuz. V Seewinkelu se kvůli nedostatku vodních toků využívaly větrné mlýny; z někdejších sedmi v okolí se zachoval podersdorfský mlýn, přístupný veřejnosti a v soukromém vlastnictví rodiny Lentsch od roku 1849, v provozu do 1926. Maják u přístavu, vysoký přibližně 12 m, sloužil k orientaci a předávání bouřkových varování. Pobřeží je centrem koupání, plachtění a kitesurfingu; obec leží u mokřadů národního parku Neusiedler See–Seewinkel. Reprezentativní bod obce: 47.857090,16.834140; mapový výřez u majáku 47.860681,16.826933, zoom 16. Hero fotografie: Leuchtturm Podersdorf.jpg, Zamb20, Wikimedia Commons, CC BY-SA 4.0, 2016×1512. Zdroje: https://gemeindepodersdorfamsee.at/damals-und-heute/ ; https://www.podersdorfamsee.at/betriebe/leuchtturm-podersdorf/ ; https://www.burgenland.at/service/museen-burgen-und-schloesser-im-burgenland/museum-detail/windmuehle-podersdorf-am-see/ ; https://www.podersdorfamsee.at/der-see/ ; https://commons.wikimedia.org/wiki/File:Leuchtturm_Podersdorf.jpg",
+      "created_from": "SEO_SEQUENCE.md item 373; seven-language city landing page"
     }
   ],
   "version": 833
