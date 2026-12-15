@@ -1,7 +1,7 @@
 {
-  "registry_version": 918,
+  "registry_version": 919,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T21:30:00+01:00",
+  "updated_at": "2026-12-15T22:00:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -31409,6 +31409,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace a druhé největší město Korutan; nikoli regionální rozcestník. Reprezentativní bod a mapový střed: Hauptplatz, 46.614560, 13.847165, zoom 17. Listina z roku 878 zmiňuje most přes Drávu jako hraniční bod; královský dvůr Villach je doložen roku 979. Oblast připadla roku 1007 biskupství v Bamberku a zůstala v jeho držení do roku 1759. Mostní osada získala tržní privilegia roku 1060 a roku 1240 je Villach poprvé výslovně označen jako město. Farní kostel sv. Jakuba je doložen roku 1136; jeho 94m věž je nejvyšší přístupnou kostelní věží Korutan. Roku 1348 město zasáhlo ničivé zemětřesení. Jižní dráha dorazila roku 1864 a vytvořila z Villachu významný železniční uzel; roku 1932 získal status statutárního města. Hero fotografie: Stadtpfarrkirche Sankt Jakob Villach 2026-01-21 01.jpg, Leonhard Lenz, Wikimedia Commons, CC0 1.0, 960×639. Zdroje: https://villach.at/getmedia/a7ebaa25-d44a-4e06-8c9f-188fd1d22f15/Statistisches_Jahrbuch_Villach.pdf.aspx ; https://www.visitvillach.at/de/villach-stadt/info/stadtpfarrkirche-st-jakob.html ; https://www.outdooractive.com/de/poi/region-villach/villacher-hauptplatz/8958855/ ; https://commons.wikimedia.org/wiki/File:Stadtpfarrkirche_Sankt_Jakob_Villach_2026-01-21_01.jpg",
       "created_from": "SEO_SEQUENCE.md item 433; seven-language city landing page"
+    },
+    {
+      "id": "at-volkermarkt",
+      "name": "Völkermarkt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/volkermarkt",
+      "source_file": "functions/[lang]/places/austria/volkermarkt.js",
+      "coordinates": {
+        "lat": 46.6597,
+        "lon": 14.63415
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Völkermarkt",
+        "de": "Völkermarkt",
+        "en": "Völkermarkt",
+        "es": "Völkermarkt",
+        "fr": "Völkermarkt",
+        "it": "Völkermarkt",
+        "nl": "Völkermarkt"
+      },
+      "aliases": [
+        "Völkermarkt",
+        "Voelkermarkt",
+        "Velikovec",
+        "Völkermarkt in Kärnten",
+        "Völkermarkt, Carinthia",
+        "Völkermarkt, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v jižních Korutanech. Reprezentativní bod i mapový střed: Hauptplatz, 46.659700, 14.634150, zoom 17. Tržní osada u kostela sv. Ruprechta je doložena na počátku 12. století; most přes Drávu vznikl roku 1217 a vévoda Bernard ze Spanheimu založil roku 1231 nové opevněné sídlo. Dne 16. srpna 1252 je Völkermarkt poprvé výslovně doložen jako město. Farní kostel sv. Máří Magdalény se začal stavět roku 1240 jako románská bazilika a po požáru roku 1308 byl přestavěn v pozdně gotické podobě. Stará radnice na Dolním náměstí byla dokončena roku 1499 a zachovala si podloubí s arkádami. Zdroje: https://voelkermarkt.gv.at/unser-voelkermarkt/ueber-die-gemeinde ; https://voelkermarkt.gv.at/buergerservice/tourismus ; https://geschichtsverein.ktn.gv.at/DE/repos/files/geschichtsverein/import/export231822_inuse%282%29/Dateien/pdf/Ausflugtipps_201516/Voelkermarkt.pdf ; https://mapcarta.com/36798052 ; https://commons.wikimedia.org/wiki/File:V%C3%B6lkermarkt,_kerk_positie1_foto1_2011-07-22_12.50.jpg. Hero fotografie: Völkermarkt, kerk positie1 foto1 2011-07-22 12.50.jpg, Michielverbeek, Wikimedia Commons, CC BY-SA 3.0, 960×1280.",
+      "created_from": "SEO_SEQUENCE.md item 434; seven-language city landing page"
     }
   ],
   "version": 853
