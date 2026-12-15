@@ -39,7 +39,7 @@ test('Bärnbach has seven localized SSR city pages and global discovery data', a
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { locale, ...page }), [], locale + ' page contract')
     assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.070260') && html.includes('lon=15.125580') && html.includes('zoom=17'), locale + ' map deep link')
-    assert.ok(html.includes('Rathaus_Bärnbach_from_Schlossberg.jpg'), locale + ' hero photograph')
+    assert.ok(html.includes('WTK_B%C3%A4rnbach_20266534.jpg'), locale + ' hero photograph')
     assert.ok(html.includes('Z thomas') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and licence')
     assert.ok(html.includes('width="7536" height="5024"'), locale + ' uncropped hero image dimensions')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' global discovery section')
