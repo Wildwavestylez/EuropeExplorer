@@ -595,6 +595,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-weiz",
+      "name": "Weiz",
+      "route": "/places/austria/weiz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.217124,
+        "lon": 15.621594
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weiz",
+        "de": "Weiz",
+        "en": "Weiz",
+        "es": "Weiz",
+        "fr": "Weiz",
+        "it": "Weiz",
+        "nl": "Weiz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
