@@ -31,6 +31,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/neufeld-an-der-leitha.js', slug: '/places/austria/neufeld-an-der-leitha', name: 'Neufeld an der Leitha', lat: '47.86778', lon: '16.37667', mapLat: '47.870828', mapLon: '16.378789', entityType: 'City' },
   { file: 'austria/breitenbrunn-am-neusiedler-see.js', slug: '/places/austria/breitenbrunn-am-neusiedler-see', name: 'Breitenbrunn am Neusiedler See', lat: '47.94546', lon: '16.733216', mapLat: '47.945460', mapLon: '16.733216', entityType: 'City' },
   { file: 'austria/guessing.js', slug: '/places/austria/guessing', name: 'Güssing', lat: '47.05937', lon: '16.32191', mapLat: '47.056685', mapLon: '16.323028', entityType: 'City' },
+  { file: 'austria/stadtschlaining.js', slug: '/places/austria/stadtschlaining', name: 'Stadtschlaining', lat: '47.32388', lon: '16.27835', mapLat: '47.323880', mapLon: '16.278350', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/oberpullendorf.js', slug: '/places/austria/oberpullendorf', name: 'Oberpullendorf', lat: '47.50126', lon: '16.50546', mapLat: '47.499200', mapLon: '16.506200', entityType: 'City' },
   // Standalone landmark with independent global discovery; no parent town page is created.
   { file: 'austria/burg-rappottenstein.js', slug: '/places/austria/burg-rappottenstein', name: 'Burg Rappottenstein', lat: '48.512000', lon: '15.087890', mapLat: '48.512000', mapLon: '15.087890', entityType: 'TouristAttraction' },

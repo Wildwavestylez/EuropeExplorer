@@ -1,5 +1,5 @@
 {
-  "registry_version": 852,
+  "registry_version": 853,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28864,6 +28864,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace v horním údolí Pinky v jižním Burgenlandsku. První písemná zmínka z roku 860 jako ad Peinicahu; v raném středověku statek darovaný Ludvíkem Němcem salcburskému arcibiskupství. Keltské železářství a sídliště v okolí dnešního nádraží, římské mohyly. Roku 1289 zničení během Güssinger Fehde; ve 14. století tržní privilegia, roku 1397 samospráva, soudní, tržní a mýtní práva. Význam soukenictví a řemesel, později textilního průmyslu jako významného hospodářského odvětví jižního Burgenlandska. Stadtmuseum sídlí v budově ze 17. století, dříve zemský soud a radnice; expozice archeologie, církevních a posádkových dějin, hasičství a soukenictví. Reprezentativní bod a mapový výřez: Rathaus Pinkafeld, 47.372028,16.124413, zoom 16. Hero fotografie: Pinkafeld - Town hall (01).jpg, autor Steindy, Wikimedia Commons, CC BY-SA 4.0, 3000×2000. Zdroje: https://www.pinkafeld.gv.at/lieben/geschichte-tradition/stadtgeschichte/ ; https://www.pinkafeld.gv.at/lieben/geschichte-tradition/stadtmuseum/ ; https://evang-museum.at/sehenswuerdigkeiten/pinkafeld/ ; https://commons.wikimedia.org/wiki/File:Pinkafeld_-_Town_hall_(01).jpg",
       "created_from": "SEO_SEQUENCE.md item 377; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-stadtschlaining",
+      "name": "Stadtschlaining",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stadtschlaining",
+      "source_file": "functions/[lang]/places/austria/stadtschlaining.js",
+      "coordinates": {
+        "lat": 47.32388,
+        "lon": 16.27835
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stadtschlaining",
+        "de": "Stadtschlaining",
+        "en": "Stadtschlaining",
+        "es": "Stadtschlaining",
+        "fr": "Stadtschlaining",
+        "it": "Stadtschlaining",
+        "nl": "Stadtschlaining"
+      },
+      "aliases": [
+        "Stadtschlaining",
+        "Stadt Schlaining",
+        "Schlaining",
+        "Városszalónak"
+      ],
+      "editorial_notes": "Samostatná městská destinace v jižním Burgenlandsku, jedna z nejmenších městských obcí Burgenlandska. Hrad Schlaining vznikl ve 12./13. století a je poprvé písemně doložen roku 1271 jako castrum Zloynuk; roku 1289 byl dobyt v Güssinger Fehde. Andreas Baumkircher získal panství a kolem roku 1462 založil opevněné město; císařský Freibrief z roku 1462 umožnil obyvatelům volný obchod v Dolním Rakousku a Štýrsku. Zachovaný trojúhelníkový půdorys, Lange Gasse, měšťanské domy s arkádami a dlouhé úseky městských hradeb. Roku 1652 velký požár, následná obnova. Evangelický kostel na bývalé baště vznikal v letech 1782–1784. Místo patřilo do roku 1921 k Uhersku, od roku 1921 k Burgenlandsku; městská obec od roku 1991. Hrad dnes funguje jako Friedensburg, kulturní a vzdělávací centrum s mírovým muzeem; stránka města je samostatná, bez parent_id a bez samostatné landing page hradu. Reprezentativní bod i mapový výřez: historické centrum 47.323880,16.278350, zoom 16. Hero fotografie: Stadtschlaining - Ortszentrum.JPG, pohled z hradní věže na historické centrum, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4251×2834. Zdroje: https://www.stadtschlaining.at/de/Geschichte_Stadtschlaining ; https://www.stadtschlaining.at/de/Sehenswuerdigkeiten ; https://www.stadtschlaining.at/de/Gemeinde/Geschichte ; https://evang-museum.at/sehenswuerdigkeiten/stadtschlaining/ ; https://www.burgenland.at/service/museen-burgen-und-schloesser-im-burgenland/museum-detail/burg-schlaining/ ; https://commons.wikimedia.org/wiki/File:Stadtschlaining_-_Ortszentrum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 378; seven-language city landing page",
       "discovery_scope": "global"
     }
   ],
