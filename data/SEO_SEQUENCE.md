@@ -1505,4 +1505,12 @@ První společně potvrzené destinace v pořadí výroby:
 1493. Schloss Hohenstein – výrazný historický zámecký areál v obci Ahorn
 1494. Schloss Ahorn – historické šlechtické sídlo v centru obce Ahorn
 1495. Schloss Tambach – historický zámecký areál s klášterními kořeny v části Tambach u Weitramsdorfu
+1496. Forchheim – okresní město s historickým centrem, hrázděnou radnicí, Kaiserpfalz a dochovaným městským opevněním
+1497. Ebermannstadt – historické město na řece Wiesent s tradičním centrem, hrázděnými domy a sakrálními památkami
+1498. Gräfenberg – historické město s tradičním náměstím a dochovaným městským charakterem na okraji Fränkische Schweiz
+1499. Eggolsheim – historická tržní obec v údolí Regnitz s tradiční zástavbou a sakrálními památkami
+1500. Egloffstein – historická tržní obec v údolí Trubach s dominantou středověkého hradu
+1501. Gößweinstein – historické poutní městečko s hradem, bazilikou a výraznou polohou v krajině Fränkische Schweiz
+1502. Wallfahrtsbasilika Gößweinstein – samostatná SEO podstránka Gößweinsteinu; významná barokní poutní bazilika, dílo architekta Balthasara Neumanna
+1503. Burg Gößweinstein – samostatná SEO podstránka Gößweinsteinu; středověký hrad nad poutním městečkem s dominantní polohou nad údolím
 <!-- SEQUENCE_END -->
