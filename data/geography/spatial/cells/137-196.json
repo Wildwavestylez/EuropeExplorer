@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-burg-forchtenstein",
+      "name": "Burg Forchtenstein",
+      "route": "/places/austria/burg-forchtenstein",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.709739,
+        "lon": 16.331689
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Forchtenstein",
+        "de": "Burg Forchtenstein",
+        "en": "Forchtenstein Castle",
+        "es": "Castillo de Forchtenstein",
+        "fr": "Château de Forchtenstein",
+        "it": "Castello di Forchtenstein",
+        "nl": "Kasteel Forchtenstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-ebenfurth",
       "name": "Ebenfurth",
       "route": "/places/austria/ebenfurth",
