@@ -11,7 +11,7 @@ const destination = registry.destinations.find(item => item.id === 'at-moerbisch
 const contract = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austria/moerbisch-am-see')
 
 function extractStory(html) {
-  const match = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
+  const match = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
   assert.ok(match, 'Mörbisch editorial story must be rendered')
   return match[1]
     .replace(/&amp;/g, '&')
