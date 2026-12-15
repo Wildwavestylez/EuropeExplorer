@@ -1,5 +1,5 @@
 // Morské oko is a global natural-place page, not a local city-landmark child.
-// Krásna Hôrka landmark is included in the seven-locale shared page contract.
+// Krásna Hôrka landmark and the Nassfeld natural-place destination are included in the seven-locale shared page contract.
 export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
 
 /**
@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/nassfeld.js', slug: '/places/austria/nassfeld', name: 'Nassfeld', lat: '46.5844', lon: '13.2708', mapLat: '46.5844', mapLon: '13.2708', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/baernbach.js', slug: '/places/austria/baernbach', name: 'Bärnbach', lat: '47.070260', lon: '15.125580', mapLat: '47.070260', mapLon: '15.125580', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/ligist.js', slug: '/places/austria/ligist', name: 'Ligist', lat: '46.99309', lon: '15.20795', mapLat: '46.99309', mapLon: '15.20795', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/aflenz.js', slug: '/places/austria/aflenz', name: 'Aflenz', lat: '47.544815', lon: '15.240219', mapLat: '47.544815', mapLon: '15.240219', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },

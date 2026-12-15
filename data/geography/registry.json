@@ -1,7 +1,7 @@
 {
-  "registry_version": 923,
+  "registry_version": 924,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T22:23:29.647Z",
+  "updated_at": "2026-12-15T22:38:11.976Z",
   "supported_languages": [
     "cs",
     "de",
@@ -31651,6 +31651,55 @@
       ],
       "editorial_notes": "Samostatná přírodní horská destinace – horské sedlo a oblast alpských pastvin v Gurktalských Alpách v korutanských Nockberge; není městskou ani regionální mateřskou stránkou. Reprezentativní mapový bod: horské sedlo Hochrindl, 46.860000, 13.994200, mapový výřez zoom 14. Turistický portál Hochrindl popisuje pokračující tradici letního vyhánění dobytka na horské pastviny, cesty k Bílému kříži, Lattersteigu a Speikkofelu a krajinu borovice limby a modřínů. V zimě oblast nabízí rodinné lyžařské středisko, běžecké tratě a zimní pěší cesty. Bergkapelle Hochrindl byla postavena roku 1987 společným úsilím místních obyvatel jako místo klidu, modlitby a setkávání. Hero fotografie: Hochrindl, Hoishütte, Gurktaler Alpen, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×823. Zdroje: https://www.hochrindl.at/hochrindl-sommer/hochrindl/ ; https://www.hochrindl.at/hochrindl-sommer/wandern/ ; https://www.hochrindl.at/erlebnisse/ ; https://www.bergkapelle-hochrindl.at/index.php ; https://www.hochrindl.at/ ; https://commons.wikimedia.org/wiki/File:Hochrindl,_Hoishütte,_Gurktaler_Alpen,_Kärnten.jpg. Destination is a standalone global natural place, not a city page or parent region.",
       "created_from": "SEO_SEQUENCE.md item 438; seven-language natural destination landing page"
+    },
+    {
+      "id": "at-nassfeld",
+      "name": "Nassfeld",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/nassfeld",
+      "source_file": "functions/[lang]/places/austria/nassfeld.js",
+      "coordinates": {
+        "lat": 46.5844,
+        "lon": 13.2708
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nassfeld",
+        "de": "Nassfeld",
+        "en": "Nassfeld",
+        "es": "Nassfeld",
+        "fr": "Nassfeld",
+        "it": "Nassfeld",
+        "nl": "Nassfeld"
+      },
+      "aliases": [
+        "Nassfeld",
+        "Naßfeld",
+        "Nassfeldpass",
+        "Nassfeld Pass",
+        "Passo di Pramollo",
+        "Pramollo",
+        "Sonnenalpe Nassfeld",
+        "Nassfeld ski area"
+      ],
+      "editorial_notes": "Samostatná přírodní a rekreační destinace v Karnských Alpách na hranici Korutan a italského Furlanska-Julského Benátska; nejde o město ani o celou širší oblast Nassfeld-Pressegger See. Reprezentativní bod 46.5844,13.2708 odpovídá oblasti Nassfeld/Sonnenalpe, mapový výřez zoom 13. Průsmyk leží přibližně v 1 530 m; turistický rozvoj se institucionalizoval roku 1959 založením Verwaltungsgemeinschaft Nassfeld a výstavbou prvního vleku; hraniční přechod je celoročně otevřen od 1976. Botanickou zvláštností je wulfenia carinthiaca na úpatí Gartnerkofelu. Hero fotografie: Panorama Skigebiet Nassfeld Hermagor.jpg, Danuschka (Wikivoyage Shared), Wikimedia Commons, CC BY-SA 3.0, 1405×703. Zdroje: https://www.nassfeld.at/en ; https://www.nassfeld.at/en/Service/Nassfeld-A-Z/Skigebiet-Nassfeld_az_30249 ; https://www.nassfeld.at/en/Tour/Historical-Mile-Nassfeld-TW_N8_t_35023 ; https://www.nassfeld.at/en/Summer-World/Hike-World/Sommerbergbahnen ; https://www.nassfeld.at/PDFs/NPS/Nachhaltigkeit/passo%20a%20passo%20Fauna%20und%20Flora%20II%20von%20Dr.%20H.%20Verderber_EN.pdf ; https://commons.wikimedia.org/wiki/File:Panorama_Skigebiet_Nassfeld_Hermagor.jpg",
+      "created_from": "SEO_SEQUENCE.md item 439; seven-language destination landing page"
     }
   ],
   "version": 854

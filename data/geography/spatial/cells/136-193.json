@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-nassfeld",
+      "name": "Nassfeld",
+      "route": "/places/austria/nassfeld",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.5844,
+        "lon": 13.2708
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nassfeld",
+        "de": "Nassfeld",
+        "en": "Nassfeld",
+        "es": "Nassfeld",
+        "fr": "Nassfeld",
+        "it": "Nassfeld",
+        "nl": "Nassfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-ossiacher-see-stift-ossiach",
       "name": "Ossiacher See a Stift Ossiach – společná destinace",
       "route": "/places/austria/ossiacher-see-stift-ossiach",
