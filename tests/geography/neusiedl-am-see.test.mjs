@@ -53,6 +53,7 @@ test('Neusiedl am See passes the shared destination contract in all seven locale
     assert.ok(html.includes('Neusiedl_am_See,_Ausztria_-_panoramio.jpg'), locale + ': Tabor hero image')
     assert.ok(html.includes('SamuT') && html.includes('CC BY 3.0'), locale + ': image attribution')
     assert.ok(html.includes('/' + locale + '/places/austria/burgenland'), locale + ': Burgenland breadcrumb')
+    assert.ok(html.includes('zoom=16&lang=' + locale), locale + ': city-centre map zoom')
     for (const alternate of languages) assert.ok(html.includes('hreflang="' + alternate + '"'), locale + ': hreflang ' + alternate)
     const storyStart = html.indexOf('<section class="story"')
     const paragraphTagStart = html.indexOf('<p', storyStart)

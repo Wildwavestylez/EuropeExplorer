@@ -5,7 +5,7 @@ import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/neusiedl-am-see'
 const DESTINATION_ID = 'at-neusiedl-am-see'
-const CENTER = { lat: '47.950200', lon: '16.841300', zoom: '15' }
+const CENTER = { lat: '47.950200', lon: '16.841300', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neusiedl_am_See,_Ausztria_-_panoramio.jpg?width=1800',
