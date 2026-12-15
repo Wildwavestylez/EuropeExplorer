@@ -7,6 +7,8 @@ import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestin
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-moerbisch-am-see.json', import.meta.url), 'utf8'))
+const photoIndex = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 const destination = registry.destinations.find(item => item.id === 'at-moerbisch-am-see')
 const contract = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austria/moerbisch-am-see')
 
@@ -31,6 +33,9 @@ test('Mörbisch am See renders the seven-language destination contract, lake-sta
   assert.deepEqual(destination.coordinates, { lat: 47.75, lon: 16.66667 })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.ok(contract, 'Mörbisch is included in the shared seven-locale page contract')
+  assert.deepEqual(Object.keys(relations.locales), SUPPORTED_DESTINATION_LOCALES, 'global relation shard covers all seven locales')
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
+  assert.deepEqual(photoIndex.photos['at-moerbisch-am-see'], { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/M%C3%B6rbisch_am_See%2C_Blick_zur_Seeb%C3%BChne.jpg/1280px-M%C3%B6rbisch_am_See%2C_Blick_zur_Seeb%C3%BChne.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:M%C3%B6rbisch_am_See,_Blick_zur_Seeb%C3%BChne.jpg', author: 'Dguendel', license: 'CC BY 3.0', licenseUrl: 'https://creativecommons.org/licenses/by/3.0/' }, 'verified hero photo metadata is in the generated image index')
 
   const route = await import(new URL('../../functions/[lang]/places/austria/moerbisch-am-see.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
