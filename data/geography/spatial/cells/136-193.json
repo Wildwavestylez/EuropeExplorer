@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-turracher-hoehe",
+      "name": "Turracher Höhe",
+      "route": "/places/austria/turracher-hoehe",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.915861,
+        "lon": 13.880556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turracher Höhe",
+        "de": "Turracher Höhe",
+        "en": "Turracher Höhe",
+        "es": "Turracher Höhe",
+        "fr": "Turracher Höhe",
+        "it": "Turracher Höhe",
+        "nl": "Turracher Höhe"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-villach",
       "name": "Villach",
       "route": "/places/austria/villach",

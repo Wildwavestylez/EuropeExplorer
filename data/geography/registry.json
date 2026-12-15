@@ -1,7 +1,7 @@
 {
-  "registry_version": 921,
+  "registry_version": 922,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T21:46:48.757Z",
+  "updated_at": "2026-12-15T22:03:59.726Z",
   "supported_languages": [
     "cs",
     "de",
@@ -8532,6 +8532,55 @@
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku na Dunaji. Městská historie uvádí římský jezdecký tábor Comagena v 1. století n. l.; název Tullina je písemně doložen roku 859 a městská práva byla udělena roku 1270. Město je rodištěm malíře Egona Schieleho, narozeného 12. června 1890 v bytě svého otce, přednosty železniční stanice. Reprezentativní bod: Rathausplatz 48.331151,16.053163; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Tulln - Römerturm.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.tulln.at/erleben/stadt-kultur/tullns-bewegte-geschichte ; https://www.tulln.at/erleben/footer/tulln-fuer/kulturliebhaber ; https://www.tulln.at/en/experience/the-danube-promenade-1 ; https://commons.wikimedia.org/wiki/File:Tulln_-_R%C3%B6merturm.JPG .",
       "created_from": "SEO_SEQUENCE.md item 269",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-turracher-hoehe",
+      "name": "Turracher Höhe",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/turracher-hoehe",
+      "source_file": "functions/[lang]/places/austria/turracher-hoehe.js",
+      "coordinates": {
+        "lat": 46.915861,
+        "lon": 13.880556
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turracher Höhe",
+        "de": "Turracher Höhe",
+        "en": "Turracher Höhe",
+        "es": "Turracher Höhe",
+        "fr": "Turracher Höhe",
+        "it": "Turracher Höhe",
+        "nl": "Turracher Höhe"
+      },
+      "aliases": [
+        "Turracherhöhe",
+        "Turracher Höhe Pass",
+        "Turracher Pass",
+        "Turracher See",
+        "Turracher Schwarzsee",
+        "Turracher Grünsee",
+        "Turrach",
+        "Turracher Nockberge"
+      ],
+      "editorial_notes": "Samostatná přírodní horská destinace – horské sedlo a turistická oblast v Gurktalských Alpách na hranici Korutan a Štýrska; bez jediné rodičovské regionální stránky. Reprezentativní bod 46.915861,13.880556 vychází z GPS souřadnic uváděných místním turistickým webem; mapový výřez používá zoom 13, aby zahrnul horské sedlo a soustavu tří jezer. Turracher See (1 763 m), Schwarzsee a Grünsee tvoří základ okružní naučné trasy Drei-Seen-Weg; rakouské ministerstvo uvádí délku 8 km, přibližně 3 hodiny a převýšení 200 m. Krajinu charakterizují lesy borovice limby (Zirbe) a horské louky Nockberge. V zimě je oblast lyžařským střediskem s vysokohorskými sjezdovkami, běžeckými trasami a zimními pěšími cestami. Nedaleká obec Turrach uchovává hornickou a železářskou historii; Montanmuseum Holz und Eisen připomíná přibližně 250 let této tradice a uvádí, že zde roku 1863 vznikla ocel Bessemerovým postupem jako první na evropském kontinentu. Hero fotografie: Turracher Höhe – Turracher See und Schwarzsee.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×776. Zdroje: https://www.turracher.com/de/kontakt-de/ ; https://www.visitcarinthia.at/destinations/places/turracher-hoehe/ ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/kaernten/dreiseenrundweg-turracher-hoehe.html ; https://www.turracherhoehe.at/de/lp/wanderparadies ; https://www.steirischemuseen.at/m/Museum/223/class=%22link%22 ; https://www.stadl-predlitz.gv.at/montanmuseum-turrach.html ; https://commons.wikimedia.org/wiki/File:Turracher_H%C3%B6he_-_Turracher_See_(1.763_m_%C3%BC.A)._und_Schwarzsee_(1.841_m_%C3%BC.A.).jpg. Protože Turracher Höhe leží na hranici dvou spolkových zemí, nemá jedinou regionální rodičovskou stránku; zůstává samostatnou destinací v globální síti objevování.",
+      "created_from": "SEO_SEQUENCE.md item 437"
     },
     {
       "id": "at-vienna",
