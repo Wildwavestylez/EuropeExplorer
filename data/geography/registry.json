@@ -1,5 +1,5 @@
 {
-  "registry_version": 864,
+  "registry_version": 865,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29368,6 +29368,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, okresní město Voitsberg; nejde o mateřskou stránku pro okolní obce ani podstránku jiné obce. Sídlo Zederniza je doloženo roku 1103; hrad Obervoitsberg se začal stavět před rokem 1170 a roku 1183 je uváděn jako castrum Voitesperch. Pod hradem vzniklo plánovitě založené tržiště; roku 1245 je Voitsberg doložen jako forum et civitas, trh a město. Středověké město obchodovalo se železem, solí a vínem. Výrazné historické jádro tvoří Hauptplatz s měšťanskými domy, kostel sv. Michaela s pozdně románským jádrem ze 13. století a kostel sv. Josefa, vystavěný v letech 1690–1708 jako klášterní kostel. Zřícenina Obervoitsberg připomíná hradní počátky; Schloss Greißenegg a park s Grafenteich tvoří další historickou lokalitu. V 19. století město proměnil hnědouhelný průmysl, železnice a továrny. Radnice na Hauptplatzu má podobu Kunsthaus Rathaus s uměleckým řešením Arika Brauera. Reprezentativní bod: 47.049231,15.150093 (Rathaus / Hauptplatz); mapový výřez zoom 17. Hero fotografie: Rathaus Voitsberg from Schlossberg.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 4.0, 4916×3456. Zdroje: https://voitsberg.gv.at/de/tourismus/geschichte.html ; https://voitsberg.gv.at/de/tourismus/stadtrundgang.html ; https://commons.wikimedia.org/wiki/File:Rathaus_Voitsberg_from_Schlossberg.jpg Discovery: globální nearest-eight síť; bez lokálního landmark clusteru.",
       "created_from": "SEO_SEQUENCE.md item 389; seven-language city landing page"
+    },
+    {
+      "id": "at-weiz",
+      "name": "Weiz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weiz",
+      "source_file": "functions/[lang]/places/austria/weiz.js",
+      "coordinates": {
+        "lat": 47.217124,
+        "lon": 15.621594
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weiz",
+        "de": "Weiz",
+        "en": "Weiz",
+        "es": "Weiz",
+        "fr": "Weiz",
+        "it": "Weiz",
+        "nl": "Weiz"
+      },
+      "aliases": [
+        "Weiz",
+        "Stadtgemeinde Weiz",
+        "Weiz, Steiermark",
+        "Weiz, Styria",
+        "Weiz, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve východním Štýrsku, okresní město okresu Weiz; není mateřskou stránkou pro okolní obce. Hrad Weiz vznikl kolem roku 1130; roku 1147 je doložen jako Castrum Wides. Taborkirche, původně kostel sv. Tomáše, pochází z konce 12. století. Roku 1556 byl kostel obehnán obranným areálem Tabor s branou, kruhovými věžemi, hradbou a příkopem; císař Ferdinand I. udělil trhu 4. února 1560 znak s motivem opevněného kostela. Barokní bazilika na Weizbergu byla dokončena a vysvěcena roku 1776. Společnost ELIN a elektrotechnický průmysl utvářely hospodářský rozvoj města ve 20. století. Weiz získal městská práva 9. prosince 1932. Reprezentativní mapový bod: Taborkirche, 47.217124,15.621594; mapový výřez zoom 16. Hero fotografie: Taborkirche Weiz.jpg, Marion Schneider & Christoph Aistleitner, Wikimedia Commons, public domain (PD-self), 2112×2816. Zdroje: https://www.weiz.at/Gemeinde/Stadtinformation_Geschichte/Stadtgeschichte_Wappen_Leitbild ; https://www.weiz.at/Tabor_1 ; https://www.tourismus-weiz.at/erleben-entdecken/wissenswertes-ueber-die-region/weiz/geschichte-personen/ ; https://commons.wikimedia.org/wiki/File:Taborkirche_Weiz.jpg",
+      "created_from": "SEO_SEQUENCE.md item 390; seven-language city landing page"
     }
   ],
   "version": 837
