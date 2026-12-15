@@ -14,7 +14,7 @@ test('Eisenstadt is registered as a global Burgenland city', () => {
  const d=registry.destinations.find(item=>item.id==='at-eisenstadt')
  assert.ok(d);assert.equal(d.name,'Eisenstadt');assert.equal(d.type,'city');assert.equal(d.discovery_scope,'global')
  assert.equal(d.route,'/places/austria/eisenstadt');assert.equal(d.source_file,'functions/[lang]/places/austria/eisenstadt.js')
- assert.equal(d.publication_status,'source_implemented');assert.deepEqual(d.coordinates,{lat:47.84565,lon:16.52327});assert.deepEqual(d.supported_languages,languages)
+ assert.equal(d.publication_status,'published');assert.deepEqual(d.coordinates,{lat:47.84565,lon:16.52327});assert.deepEqual(d.supported_languages,languages)
  const r=regions.regions.find(item=>item.id==='at-burgenland');assert.ok(r);assert.ok(r.destination_ids.includes(d.id))
 })
 test('Eisenstadt passes the shared destination contract in all seven locales',async()=>{

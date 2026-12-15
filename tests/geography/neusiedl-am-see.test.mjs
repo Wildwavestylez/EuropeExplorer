@@ -26,7 +26,7 @@ test('Neusiedl am See is registered as a global Burgenland city', () => {
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, '/places/austria/neusiedl-am-see')
   assert.equal(destination.source_file, 'functions/[lang]/places/austria/neusiedl-am-see.js')
-  assert.equal(destination.publication_status, 'source_implemented')
+  assert.equal(destination.publication_status, 'published')
   assert.deepEqual(destination.coordinates, { lat: 47.9491367, lon: 16.8419371 })
   assert.deepEqual(destination.supported_languages, languages)
   const region = regions.regions.find(item => item.id === 'at-burgenland')
