@@ -1,5 +1,5 @@
 {
-  "registry_version": 926,
+  "registry_version": 927,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
@@ -31836,7 +31836,55 @@
         "Geotop 10 Mauthner Klamm"
       ],
       "editorial_notes": "Samostatná přírodní landmark stránka soutěsky u Mauthenu v Karnských Alpách. Reprezentativní bod 46.6356, 12.9557 odpovídá ověřenému vstupu do soutěsky (canyon start); mapový výřez zoom 15. Valentinbach prořezává páskované vápence; vstupní skalní okno tvoří přibližně čtyři metry mocná vrstva. Přední upravený úsek má asi 1,5 km. Klabautersteig je náročný terén/oddělená alpská trasa, nikoli běžné pokračování značené stezky. Obec Kötschach-Mauthen oficiálně oznámila uzavření od 1. 9. 2026 kvůli stavebním pracím nad soutěskou. Bez ověřeného licenčního fotografického assetu; hero fotografie záměrně vynechána. Zdroje: https://www.koetschach-mauthen.gv.at/posts/6a9158324817ba25714dd041 ; https://www.koemau.com/de/Summer-World/Wandern/Wandertipps ; https://www.geopark.at/fileadmin/geopark/2._Aktivitaeten/2.5._Geotope/Geopunkte_1_-_81/Geopunkt_10_Mauthner_Klamm.pdf ; https://opencanyon.org/en/canyon/66c99aef-9d8a-4647-b0fa-921dae4ad1ec",
-      "created_from": "SEO_SEQUENCE.md item 442; seven-language standalone landmark page"
+      "created_from": "SEO_SEQUENCE.md item 442; seven-language standalone landmark page",
+      "parent_id": "at-koetschach-mauthen",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-koetschach-mauthen",
+      "name": "Kötschach-Mauthen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/koetschach-mauthen",
+      "source_file": "functions/[lang]/places/austria/koetschach-mauthen.js",
+      "coordinates": {
+        "lat": 46.67837,
+        "lon": 13.00461
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kötschach-Mauthen",
+        "de": "Kötschach-Mauthen",
+        "en": "Kötschach-Mauthen",
+        "es": "Kötschach-Mauthen",
+        "fr": "Kötschach-Mauthen",
+        "it": "Kötschach-Mauthen",
+        "nl": "Kötschach-Mauthen"
+      },
+      "aliases": [
+        "Koetschach-Mauthen",
+        "Kötschach",
+        "Mauthen",
+        "Marktgemeinde Kötschach-Mauthen"
+      ],
+      "editorial_notes": "Městská landing page pro dvojí historické jádro v horním Gailtalu. Reprezentativní souřadnice 46.67837, 13.00461 odpovídají Gailtaler Dom / Pfarrkirche Kötschach; mapový výřez 46.67837, 13.00461 zoom 16. Kötschach se rozvíjel jako tržní a řemeslné centrum, Mauthen jako celní stanice na staré obchodní cestě. Mauthen je poprvé písemně doložen roku 1276, Kötschach roku 1299; sloučení obcí vstoupilo v platnost 1. 1. 1958. Gailtaler Dom: současná pozdně gotická stavba 1518–1527. Geokulturní stezka vede od kostela do Mauthenu a propojuje fosilie a kamenné památky; obecní muzeum 1915–1918 v radnici bylo otevřeno roku 1992 a dokumentuje alpskou frontu. Region je centrem Slow Food Travel. Hero fotografie: CC0 1.0, Hangman'sDeath, pohled na sídlo Kötschach-Mauthen. Zdroje: https://www.koetschach-mauthen.gv.at/unsere-gemeinde/chronik ; https://www.koetschach-mauthen.gv.at/unsere-gemeinde/ueber-die-gemeinde ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Kirchen-Pilgerweg ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Fossilienwelt/KultURSTEINE ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Museum1915-1918 ; https://www.kaernten.at/reiseziele/orte/koetschach-mauthen/ ; https://commons.wikimedia.org/wiki/File:9640_K%C3%B6tschach-Mauthen,_K%C3%B6tschach-Mauthen_01_2022-10-31.jpg",
+      "created_from": "SEO_SEQUENCE.md item 443; seven-language city landing page"
     }
   ],
   "version": 855

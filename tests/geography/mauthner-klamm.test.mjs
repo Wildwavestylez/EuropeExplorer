@@ -7,15 +7,20 @@ import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 import {readFileSync} from "node:fs";
 const locales=["cs","de","en","es","fr","it","nl"];
 const route=await import("../../functions/[lang]/places/austria/mauthner-klamm.js");
+const cityRoute=await import("../../functions/[lang]/places/austria/koetschach-mauthen.js");
 const destination=registry.destinations.find(d=>d.id==="at-mauthner-klamm");
+const city=registry.destinations.find(d=>d.id==="at-koetschach-mauthen");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
-test("Mauthner Klamm is a seven-language standalone landmark without an invented parent",async()=>{
+test("Mauthner Klamm is a standalone landmark in Kötschach-Mauthen's local landmark cluster",async()=>{
  assert.ok(destination);
+ assert.ok(city);
+ assert.equal(city.type,"city");
+ assert.equal(city.discovery_scope,"global");
  assert.equal(destination.type,"landmark");
  assert.equal(destination.discovery_scope,"local_cluster");
- assert.equal(destination.parent_id,undefined);
- assert.equal(destination.local_discovery_mode,undefined);
- assert.equal(registry.destinations.some(d=>d.id==="at-koetschach-mauthen"),false);
+ assert.equal(destination.parent_id,city.id);
+ assert.equal(destination.local_discovery_mode,"nearest_eight");
+ assert.equal(destination.local_discovery_group,"landmarks");
  assert.deepEqual(destination.coordinates,{lat:46.6356,lon:12.9557});
  assert.deepEqual(destination.supported_languages,locales);
  assert.equal(validateRegistry(registry),true);
@@ -28,12 +33,19 @@ test("Mauthner Klamm is a seven-language standalone landmark without an invented
   assert.match(html,/geschlossen|gesperrt|uzavřen|closed|cerrad|fermé|chius|gesloten/i,lang+" closure notice");
   assert.ok(html.includes("koetschach-mauthen.gv.at/posts/6a9158324817ba25714dd041"),lang+" official closure source");
   assert.ok(html.includes('href="/'+lang+'/places/austria/kaernten"'),lang+" existing regional breadcrumb");
-  assert.ok(!html.includes("koetschach-mauthen</a>"),lang+" no unimplemented town link");
   assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+destination.route),lang+" sitemap URL");
+  assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+city.route),lang+" parent city sitemap URL");
   const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
   const output=await rendered.text();
   assert.doesNotMatch(output,/id="destination-discovery"/,lang+" excluded from global discovery");
-  assert.doesNotMatch(output,/id="destination-local-cluster"|id="destination-local-landmarks"/,lang+" no false parent or local cluster navigation");
-  assert.doesNotMatch(output,new RegExp('href="/'+lang+'/places/austria/koetschach-mauthen'),lang+" no link to unimplemented parent");
+  assert.match(output,/id="destination-local-landmarks"/,lang+" local landmark navigation is injected");
+  assert.ok(output.includes('href="/'+lang+city.route+'"'),lang+" parent city link exists");
+  const hubResponse=await cityRoute.onRequestGet({params:{lang}});
+  assert.equal(hubResponse.status,200,lang+" parent city page returns 200");
+  const hubHtml=await hubResponse.text();
+  const hubRendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+city.route),next:async()=>new Response(hubHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const hubOutput=await hubRendered.text();
+  assert.match(hubOutput,/id="destination-local-landmarks"/,lang+" city hub has a dedicated landmark index");
+  assert.ok(hubOutput.includes('href="/'+lang+destination.route+'"'),lang+" city hub links to Mauthner Klamm");
  }
 });
