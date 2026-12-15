@@ -374,7 +374,7 @@ První společně potvrzené destinace v pořadí výroby:
 357. Mattersburg — HOTOVO
 358. Oberpullendorf — HOTOVO
 359. Oberwart — HOTOVO
-360. Güssing
+360. Güssing — HOTOVO
 361. Jennersdorf
 362. Rust
 363. Breitenbrunn am Neusiedler See
