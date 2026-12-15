@@ -419,7 +419,7 @@ První společně potvrzené destinace v pořadí výroby:
 402. Stubenberg am See — HOTOVO
 403. Vorau — HOTOVO
 404. Stainz — HOTOVO
-405. Eibiswald
+405. Eibiswald — HOTOVO
 406. Bad Schwanberg
 407. Groß Sankt Florian
 408. Knittelfeld
