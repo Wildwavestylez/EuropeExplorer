@@ -564,6 +564,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-voitsberg",
+      "name": "Voitsberg",
+      "route": "/places/austria/voitsberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.049231,
+        "lon": 15.150093
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Voitsberg",
+        "de": "Voitsberg",
+        "en": "Voitsberg",
+        "es": "Voitsberg",
+        "fr": "Voitsberg",
+        "it": "Voitsberg",
+        "nl": "Voitsberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
