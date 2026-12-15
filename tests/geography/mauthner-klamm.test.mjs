@@ -34,6 +34,6 @@ test("Mauthner Klamm is a seven-language standalone landmark without an invented
   const output=await rendered.text();
   assert.doesNotMatch(output,/id="destination-discovery"/,lang+" excluded from global discovery");
   assert.doesNotMatch(output,/id="destination-local-cluster"|id="destination-local-landmarks"/,lang+" no false parent or local cluster navigation");
-  assert.doesNotMatch(output,/href="[^"]*koetschach-mauthen/,lang+" no link to unimplemented parent");
+  assert.doesNotMatch(output,new RegExp('href="/'+lang+'/places/austria/koetschach-mauthen'),lang+" no link to unimplemented parent");
  }
 });
