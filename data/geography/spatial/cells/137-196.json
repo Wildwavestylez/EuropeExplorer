@@ -225,6 +225,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-guessing",
+      "name": "Güssing",
+      "route": "/places/austria/guessing",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.05937,
+        "lon": 16.32191
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Güssing",
+        "de": "Güssing",
+        "en": "Güssing",
+        "es": "Güssing",
+        "fr": "Güssing",
+        "it": "Güssing",
+        "nl": "Güssing"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-kirchschlag-in-der-buckligen-welt",
       "name": "Kirchschlag in der Buckligen Welt",
       "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
