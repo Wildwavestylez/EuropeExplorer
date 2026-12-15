@@ -348,7 +348,7 @@ První společně potvrzené destinace v pořadí výroby:
 331. Burg Liechtenstein — HOTOVO
 332. Seegrotte Hinterbrühl — HOTOVO
 333. Semmering — HOTOVO
-334. Puchberg am Schneeberg
+334. Puchberg am Schneeberg — HOTOVO
 335. Reichenau an der Rax
 336. Raxalpe
 337. Semmeringbahn – UNESCO
