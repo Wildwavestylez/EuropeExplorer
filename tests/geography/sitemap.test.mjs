@@ -66,3 +66,12 @@ test("Dürnstein is indexed in every supported locale",()=>{
  }
  assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/durnstein</loc>")).length,7,"all seven localized Dürnstein URLs are present exactly once");
 });
+
+test("Spielberg is indexed in every supported locale",()=>{
+ for(const lang of locales){
+  const url="https://europe-explorer.org/"+lang+"/places/austria/spielberg";
+  assert.ok(sitemap.includes("<loc>"+url+"</loc>"),"missing sitemap URL "+url);
+  assert.equal(sitemap.split("<loc>"+url+"</loc>").length-1,1,"duplicate sitemap URL "+url);
+ }
+ assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/spielberg</loc>")).length,7,"all seven localized Spielberg URLs are present exactly once");
+});

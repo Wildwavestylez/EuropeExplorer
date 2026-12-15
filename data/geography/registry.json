@@ -1,7 +1,7 @@
 {
-  "registry_version": 890,
+  "registry_version": 891,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T15:54:00+01:00",
+  "updated_at": "2026-12-15T16:00:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -30250,6 +30250,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, v regionu Aichfeld a okrese Murtal; nejde o mateřskou stránku ani podstránku jiné obce. Knittelfeld je poprvé doložen roku 1224 jako Chnuttelvelde a městská práva získal roku 1302. Železniční stanice na Kronprinz-Rudolf-Bahn byla otevřena roku 1868 a roku 1869 následovalo zřízení železničních dílen, které zásadně ovlivnily rozvoj města jako železničářského centra. Mariensäule na Hauptplatz připomíná slib z roku 1713 po odeznění morové epidemie. Bombardování v únoru 1945 zničilo velkou část města; poválečná obnova utvářela dnešní centrum. Reprezentativní bod i mapový výřez: Hauptplatz s Mariensäule, 47.214528,14.829627, zoom 17. Hero fotografie: Knittelfeld Hauptplatz.jpg, Ewaldm, Wikimedia Commons, CC BY-SA 3.0, zobrazená verze 960×720. Zdroje: https://knittelfeld.gv.at/infos-und-kontakte/basisinfo ; https://knittelfeld.gv.at/fileadmin/der_buergermeister_informiert/StadtgemeindeKnittelfeld_Bürgermeister-informiert_2024-02_Web.pdf#page=2 ; https://www.umwelt.steiermark.at/cms/beitrag/10025453/686638/ ; https://commons.wikimedia.org/wiki/File:Knittelfeld_Hauptplatz.jpg",
       "created_from": "SEO_SEQUENCE.md item 408; seven-language city landing page"
+    },
+    {
+      "id": "at-spielberg",
+      "name": "Spielberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/spielberg",
+      "source_file": "functions/[lang]/places/austria/spielberg.js",
+      "coordinates": {
+        "lat": 47.216667,
+        "lon": 14.783333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spielberg",
+        "de": "Spielberg",
+        "en": "Spielberg",
+        "es": "Spielberg",
+        "fr": "Spielberg",
+        "it": "Spielberg",
+        "nl": "Spielberg"
+      },
+      "aliases": [
+        "Spielberg bei Knittelfeld",
+        "Stadtgemeinde Spielberg",
+        "Spielberg, Steiermark",
+        "Spielberg, Styria",
+        "Spielberg, Austria",
+        "Red Bull Ring, Spielberg"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku, v okrese Murtal a krajině Aichfeld; nejde o mateřskou stránku ani podstránku Knittelfeldu. Oficiální turistický portál uvádí první písemné zmínky o historických sídelních oblastech Lind a Ingering v letech 860–890. Název města pochází od zámku Schloss Spielberg z roku 1570. Spielberg se stal Marktgemeinde v roce 1986 a Stadtgemeinde 1. října 2009. Österreichring byl otevřen roku 1969; první rakouská Grand Prix Formule 1 se konala v roce 1970. Po přestavbě se okruh znovu otevřel jako Red Bull Ring 15. května 2011. Reprezentativní bod města: 47.216667,14.783333. Mapový výřez je zaměřen na Red Bull Ring: 47.21972,14.76472, zoom 15. Hero fotografie: Luftaufnahme (c)Red Bull Ring.jpg, Vanessa Machelett, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.steiermark.com/de/Murtal/Region/Staedte-Orte/Spielberg_c_63895210 ; https://kultur.spielberg.at/index.php/die-gemeinde ; https://www.redbullring.com/de/red-bull-ring/geschichte/ ; https://commons.wikimedia.org/wiki/File:Luftaufnahme_(c)Red_Bull_Ring.jpg",
+      "created_from": "SEO_SEQUENCE.md item 409; seven-language city landing page"
     }
   ],
   "version": 846
