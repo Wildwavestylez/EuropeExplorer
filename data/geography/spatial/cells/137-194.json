@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-seckau",
+      "name": "Seckau",
+      "route": "/places/austria/seckau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.274635,
+        "lon": 14.787885
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seckau",
+        "de": "Seckau",
+        "en": "Seckau",
+        "es": "Seckau",
+        "fr": "Seckau",
+        "it": "Seckau",
+        "nl": "Seckau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-spielberg",
       "name": "Spielberg",
       "route": "/places/austria/spielberg",
