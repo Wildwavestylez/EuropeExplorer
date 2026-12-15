@@ -4,6 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/muerzzuschlag'
 const DESTINATION_ID = 'at-muerzzuschlag'
 const CENTER = { lat: '47.606000', lon: '15.673000', zoom: '16' }
+// This town-centre view keeps the Brahms-Haus and the historic railway quarter within reach.
 const SUPPORTED = ["cs","de","en","es","fr","it","nl"]
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/steiermark'
