@@ -379,7 +379,7 @@ První společně potvrzené destinace v pořadí výroby:
 362. Rust — HOTOVO
 363. Breitenbrunn am Neusiedler See — HOTOVO
 364. Loretto — HOTOVO
-365. Mörbisch am See
+365. Mörbisch am See — HOTOVO
 366. Neufeld an der Leitha
 367. Purbach am Neusiedler See
 368. Sankt Margarethen im Burgenland
