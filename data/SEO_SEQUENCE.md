@@ -371,7 +371,7 @@ První společně potvrzené destinace v pořadí výroby:
 354. Burgenland – regionální rozcestník — HOTOVO
 355. Neusiedl am See — HOTOVO
 356. Eisenstadt — HOTOVO
-357. Mattersburg
+357. Mattersburg — HOTOVO
 358. Oberpullendorf
 359. Oberwart
 360. Güssing
