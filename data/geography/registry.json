@@ -1,7 +1,7 @@
 {
-  "registry_version": 909,
+  "registry_version": 910,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T18:39:15.017Z",
+  "updated_at": "2026-12-15T18:48:23.253Z",
   "supported_languages": [
     "cs",
     "de",
@@ -905,6 +905,55 @@
         "Kruppstadt Berndorf"
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, v údolí Triestingu. Místní název Perindorf je písemně doložen roku 1133. Město se v 19. století proměnilo díky kovozpracujícímu průmyslu; továrna na kovové zboží vznikla roku 1843 a pod vedením Arthura Kruppa se rozvinula v mezinárodně významný podnik. Průmyslový rozvoj formoval dělnické čtvrti, školy, kostely a divadlo. Stadttheater navrhli Hermann Helmer a Ferdinand Fellner; stavba probíhala 1897–1898 a slavnostní otevření se konalo 27. 9. 1899. Výraznou dominantou města je Margaretenkirche (1910–1917, Ludwig Baumann). Berndorfer Stilklassen tvoří dvanáct školních tříd zařízených v různých historických stylech; krupp stadt museum dokumentuje dějiny průmyslu a rodiny Kruppů. Guglzipf nabízí lesní stezky a vyhlídky nad údolím. Reprezentativní bod města 47.94278,16.10361; hero map view je zaměřen na divadlo a historické jádro. Zdroje: Stadtgemeinde Berndorf – Geschichte https://www.berndorf.gv.at/Rathaus/Wissenswertes/Geschichte ; Sehenswürdigkeiten https://www.berndorf.gv.at/Tourismus_Freizeit/Kultur_Tourismus/Sonstiges_Sehenswertes ; Berndorfer Stilklassen https://www.berndorf.gv.at/Berndorfer_Stilklassen_3 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/berndorf ; Wikimedia Commons – Stadttheater Berndorf, C.Stadler/Bwag, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Berndorf_-_Stadttheater_(b).JPG."
+    },
+    {
+      "id": "at-birkfeld",
+      "name": "Birkfeld",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/birkfeld",
+      "source_file": "functions/[lang]/places/austria/birkfeld.js",
+      "coordinates": {
+        "lat": 47.35457,
+        "lon": 15.69367
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Birkfeld",
+        "de": "Birkfeld",
+        "en": "Birkfeld",
+        "es": "Birkfeld",
+        "fr": "Birkfeld",
+        "it": "Birkfeld",
+        "nl": "Birkfeld"
+      },
+      "aliases": [
+        "Birkfeld",
+        "Marktgemeinde Birkfeld",
+        "Birkfeld, Steiermark",
+        "Birkfeld, Styria",
+        "Birkfeld, Austria",
+        "Hauptplatz Birkfeld",
+        "Pfarrkirche hll. Petrus und Paulus, Birkfeld",
+        "Feistritztalbahn Birkfeld"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) ve východním Štýrsku, hospodářské středisko horního údolí Feistritz; není mateřskou stránkou pro okolní obce ani pro místní památky. Trh je písemně doložen roku 1265, privilegium získal roku 1330. Obchodní centrum s týdenními, obilnými a dobytčími trhy; kolem roku 1750 zde bylo 51 řemeslných provozů včetně 16 tkalcoven, místní Weberzunft tradici uchovává. Farní kostel sv. Petra a Pavla je doložen roku 1295 a přestavěn 1709–1715. Schloss Birkenstein vznikl v polovině 16. století z několika měšťanských domů. Feistritztalbahn z Weizu byla otevřena 14. 12. 1911. Reprezentativní mapový bod: Hauptplatz, 47.35457,15.69367, zoom 16. Hero fotografie: Birkfeld with church from gallow.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0 AT, 4928×3264. Zdroje: https://birkfeld.at/sites/birkfeld ; https://birkfeld.at/sites/pfarrkirche-birkfeld ; https://birkfeld.at/wirtschaft-und-tourismus/ausflugsziele/schloesser/schloss-birkenstein ; https://oststeiermark.at/gemeinde/birkfeld/ ; https://www.umwelt.steiermark.at/cms/beitrag/10025605/686638/ ; https://www.dokumentationszentrum-eisenbahnforschung.org/feistritztalbahn ; https://commons.wikimedia.org/wiki/File:Birkfeld_with_church_from_gallow.jpg",
+      "created_from": "SEO_SEQUENCE.md item 424; seven-language city landing page",
+      "discovery_scope": "global"
     },
     {
       "id": "at-breitenbrunn-am-neusiedler-see",
@@ -30979,5 +31028,5 @@
       "created_from": "SEO_SEQUENCE.md item 423; seven-language city landing page"
     }
   ],
-  "version": 848
+  "version": 849
 }
