@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-mureck",
+      "name": "Mureck",
+      "route": "/places/austria/mureck",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.7075,
+        "lon": 15.77472
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mureck",
+        "de": "Mureck",
+        "en": "Mureck",
+        "es": "Mureck",
+        "fr": "Mureck",
+        "it": "Mureck",
+        "nl": "Mureck"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-stainz",
       "name": "Stainz",
       "route": "/places/austria/stainz",
