@@ -1,5 +1,5 @@
 {
-  "registry_version": 736,
+  "registry_version": 737,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -1701,8 +1701,8 @@
       ],
       "type": "administrative",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/austria/burgenland",
       "source_file": "functions/[lang]/places/austria/burgenland.js",
