@@ -439,7 +439,7 @@ První společně potvrzené destinace v pořadí výroby:
 422. Maria Lankowitz — HOTOVO
 423. Gleisdorf — HOTOVO
 424. Birkfeld — HOTOVO
-425. Sankt Ruprecht an der Raab
+425. Sankt Ruprecht an der Raab — HOTOVO
 426. Katerloch a Grasslhöhle – společná destinace
 427. Korutany – regionální rozcestník
 428. Feldkirchen in Kärnten
