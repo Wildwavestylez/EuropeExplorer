@@ -345,7 +345,7 @@ První společně potvrzené destinace v pořadí výroby:
 328. Poysdorf — HOTOVO
 329. Perchtoldsdorf — HOTOVO
 330. Schlosspark Laxenburg — HOTOVO
-331. Burg Liechtenstein
+331. Burg Liechtenstein — HOTOVO
 332. Seegrotte Hinterbrühl
 333. Semmering
 334. Puchberg am Schneeberg
