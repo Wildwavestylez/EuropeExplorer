@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-hartberg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-pinkafeld",
+        "name": "Pinkafeld",
+        "route": "/places/austria/pinkafeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-oberwart",
+        "name": "Oberwart",
+        "route": "/places/austria/oberwart",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-bad-tatzmannsdorf",
+        "name": "Bad Tatzmannsdorf",
+        "route": "/places/austria/bad-tatzmannsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-stadtschlaining",
+        "name": "Stadtschlaining",
+        "route": "/places/austria/stadtschlaining",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bad-schoenau",
+        "name": "Bad Schönau",
+        "route": "/places/austria/bad-schoenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-guessing",
+        "name": "Güssing",
+        "route": "/places/austria/guessing",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "de": [
+      {
+        "id": "at-pinkafeld",
+        "name": "Pinkafeld",
+        "route": "/places/austria/pinkafeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-oberwart",
+        "name": "Oberwart",
+        "route": "/places/austria/oberwart",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-bad-tatzmannsdorf",
+        "name": "Bad Tatzmannsdorf",
+        "route": "/places/austria/bad-tatzmannsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-stadtschlaining",
+        "name": "Stadtschlaining",
+        "route": "/places/austria/stadtschlaining",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bad-schoenau",
+        "name": "Bad Schönau",
+        "route": "/places/austria/bad-schoenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-guessing",
+        "name": "Güssing",
+        "route": "/places/austria/guessing",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "en": [
+      {
+        "id": "at-pinkafeld",
+        "name": "Pinkafeld",
+        "route": "/places/austria/pinkafeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-oberwart",
+        "name": "Oberwart",
+        "route": "/places/austria/oberwart",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-bad-tatzmannsdorf",
+        "name": "Bad Tatzmannsdorf",
+        "route": "/places/austria/bad-tatzmannsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-stadtschlaining",
+        "name": "Stadtschlaining",
+        "route": "/places/austria/stadtschlaining",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bad-schoenau",
+        "name": "Bad Schönau",
+        "route": "/places/austria/bad-schoenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-guessing",
+        "name": "Güssing",
+        "route": "/places/austria/guessing",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "es": [
+      {
+        "id": "at-pinkafeld",
+        "name": "Pinkafeld",
+        "route": "/places/austria/pinkafeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-oberwart",
+        "name": "Oberwart",
+        "route": "/places/austria/oberwart",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-bad-tatzmannsdorf",
+        "name": "Bad Tatzmannsdorf",
+        "route": "/places/austria/bad-tatzmannsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-stadtschlaining",
+        "name": "Stadtschlaining",
+        "route": "/places/austria/stadtschlaining",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bad-schoenau",
+        "name": "Bad Schönau",
+        "route": "/places/austria/bad-schoenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-guessing",
+        "name": "Güssing",
+        "route": "/places/austria/guessing",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-pinkafeld",
+        "name": "Pinkafeld",
+        "route": "/places/austria/pinkafeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-oberwart",
+        "name": "Oberwart",
+        "route": "/places/austria/oberwart",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-bad-tatzmannsdorf",
+        "name": "Bad Tatzmannsdorf",
+        "route": "/places/austria/bad-tatzmannsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-stadtschlaining",
+        "name": "Stadtschlaining",
+        "route": "/places/austria/stadtschlaining",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bad-schoenau",
+        "name": "Bad Schönau",
+        "route": "/places/austria/bad-schoenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-guessing",
+        "name": "Güssing",
+        "route": "/places/austria/guessing",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "it": [
+      {
+        "id": "at-pinkafeld",
+        "name": "Pinkafeld",
+        "route": "/places/austria/pinkafeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-oberwart",
+        "name": "Oberwart",
+        "route": "/places/austria/oberwart",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-bad-tatzmannsdorf",
+        "name": "Bad Tatzmannsdorf",
+        "route": "/places/austria/bad-tatzmannsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-stadtschlaining",
+        "name": "Stadtschlaining",
+        "route": "/places/austria/stadtschlaining",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bad-schoenau",
+        "name": "Bad Schönau",
+        "route": "/places/austria/bad-schoenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-guessing",
+        "name": "Güssing",
+        "route": "/places/austria/guessing",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-pinkafeld",
+        "name": "Pinkafeld",
+        "route": "/places/austria/pinkafeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-oberwart",
+        "name": "Oberwart",
+        "route": "/places/austria/oberwart",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-bad-tatzmannsdorf",
+        "name": "Bad Tatzmannsdorf",
+        "route": "/places/austria/bad-tatzmannsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-stadtschlaining",
+        "name": "Stadtschlaining",
+        "route": "/places/austria/stadtschlaining",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bad-schoenau",
+        "name": "Bad Schönau",
+        "route": "/places/austria/bad-schoenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-guessing",
+        "name": "Güssing",
+        "route": "/places/austria/guessing",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      }
+    ]
+  }
+}
