@@ -1,5 +1,5 @@
 {
-  "registry_version": 804,
+  "registry_version": 805,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26867,7 +26867,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-puchberg-am-schneeberg",
+      "name": "Puchberg am Schneeberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/puchberg-am-schneeberg",
+      "source_file": "functions/[lang]/places/austria/puchberg-am-schneeberg.js",
+      "coordinates": {
+        "lat": 47.78956,
+        "lon": 15.91241
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Puchberg am Schneeberg",
+        "de": "Puchberg am Schneeberg",
+        "en": "Puchberg am Schneeberg",
+        "es": "Puchberg am Schneeberg",
+        "fr": "Puchberg am Schneeberg",
+        "it": "Puchberg am Schneeberg",
+        "nl": "Puchberg am Schneeberg"
+      },
+      "aliases": [
+        "Puchberg",
+        "Puchberg am Schneeberg",
+        "Puchberg am Schneeberg, Lower Austria",
+        "Puchberg am Schneeberg, Niederösterreich",
+        "Puchberg, Austria"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 334",
+      "editorial_notes": "Tržní obec v okrese Neunkirchen v Dolním Rakousku, ležící v údolí pod Schneebergem (2 076 m), nejvyšším horským masivem Dolního Rakouska. Hlavní sídlo leží přibližně v 585 m n. m.; obec má dlouhou zemědělskou tradici a v 19. století se rozvinula jako letní a klimatické letovisko pro návštěvníky z Vídně. Železniční trať z Wiener Neustadtu dorazila do Puchbergu 15. dubna 1897; ozubnicová Schneebergbahn byla otevřena v úsecích Puchberg–Baumgartner 1. června a Baumgartner–Hochschneeberg 25. září 1897. Reprezentativní bod: centrum obce 47.789560, 15.912410; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Puchberg am Schneeberg.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.puchberg.at/ ; https://www.schneebergbahn.at/geschichte-historie ; https://region-schneebergland.at/gemeinden/puchberg-am-schneeberg/ ; https://www.noe.gv.at/noe/Puchberg_am_Schneeberg.html ; https://commons.wikimedia.org/wiki/File:Puchberg_am_Schneeberg.JPG."
     }
   ],
-  "version": 716
+  "version": 805
 }
