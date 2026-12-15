@@ -1,7 +1,7 @@
 {
-  "registry_version": 882,
+  "registry_version": 883,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T13:56:00Z",
+  "updated_at": "2026-12-15T14:00:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -29926,6 +29926,50 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Pöllau ve východním Štýrsku; běžná globální destinace, nikoli mateřská stránka městského památkového clusteru. Historický trh je doložen roku 1163. Hans von Neuberg roku 1482 odkázal vodní tvrz pro založení augustiniánského kanonie; klášter byl založen roku 1504. Barokní přestavba probíhala v 17.–18. století; kostel sv. Víta s kupolí a freskami je známý jako Steirischer Petersdom. Klášter byl zrušen roku 1785. Schloss Pöllau dnes hostí kulturní instituce, výstavy a muzeum echophysics. Souřadnice mapového středu 47.301627,15.833877 odpovídají historickému Hauptplatzu; zoom 17. Hero foto: Zeitblick, Wikimedia Commons, File:Ansicht Poellau .jpg, CC BY-SA 3.0. Zdroje: https://www.marktgemeinde-poellau.at/marktgemeinde/geschichte/ ; https://www.naturpark-poellauertal.at/kultur/kirche-poellau/architektur-des-ehem-stiftes-poellau/ ; https://www.steiermark.com/en/Oststeiermark/Regions/Cities-Towns/Pollau_c_841658 ; https://commons.wikimedia.org/wiki/File:Ansicht_Poellau_.jpg",
       "created_from": "SEO_SEQUENCE.md item 401",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-stubenberg-am-see",
+      "name": "Stubenberg am See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stubenberg-am-see",
+      "source_file": "functions/[lang]/places/austria/stubenberg-am-see.js",
+      "coordinates": {
+        "lat": 47.24439,
+        "lon": 15.80198
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stubenberg am See",
+        "de": "Stubenberg am See",
+        "en": "Stubenberg am See",
+        "es": "Stubenberg am See",
+        "fr": "Stubenberg am See",
+        "it": "Stubenberg am See",
+        "nl": "Stubenberg am See"
+      },
+      "aliases": [
+        "Stubenberg am See",
+        "Stubenberg",
+        "Gemeinde Stubenberg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro obec Stubenberg am See ve východním Štýrsku; běžná globální destinace, nikoli mateřská stránka památkového clusteru. Obec leží v údolí Feistritz mezi Kulmem a Buchkogelem. Historické Schloss Stubenberg má původ ve 13. století a v 16. století bylo přestavěno na zámek. Stubenbergsee je umělá vodní plocha o rozloze přibližně 40 ha, vzniklá v letech 1968–1971 a otevřená roku 1971. V obci se dále nacházejí Schloss Schielleiten a Schloss Herberstein. Souřadnice destinace 47.24439,15.80198 odpovídají sídlu Stubenberg am See; mapový výřez 47.237,15.801 zoom 14 propojuje obec s jezerem. Hero foto: C.Stadler/Bwag, Wikimedia Commons, File:Stubenberg - See.JPG, CC BY-SA 4.0. Zdroje: https://www.stubenberg.gv.at/ ; https://www.stubenberg.gv.at/freizeit-kultur/sehenswuerdigkeiten/schloss-stubenberg/ ; https://www.stubenberg.gv.at/freizeit-kultur/aktivitaeten/stubenbergsee/ ; https://oststeiermark.at/gemeinde/stubenberg/ ; https://commons.wikimedia.org/wiki/File:Stubenberg_-_See.JPG",
+      "created_from": "SEO_SEQUENCE.md item 402",
       "discovery_scope": "global"
     }
   ],
