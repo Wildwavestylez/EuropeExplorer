@@ -591,7 +591,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
       assert.ok(html.includes('lat=46.823282') && html.includes('lon=15.315920') && html.includes('zoom=16'), 'map deep link frames the parish church and historic centre for ' + locale)
       assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
       assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Groß Sankt Florian shows exactly eight generated nearest destinations for ' + locale)
-      const story = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
+      const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
       assert.ok(story, 'Groß Sankt Florian editorial story is present for ' + locale)
       const text = story[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
       assert.ok(text.length >= 700 && text.length <= 800, locale + ' story length is ' + text.length)
