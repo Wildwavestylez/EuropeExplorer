@@ -3,6 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/weiz'
 const DESTINATION_ID = 'at-weiz'
+// The map opens on the Taborkirche above Weiz's historic main square.
 const CENTER = { lat: '47.217124', lon: '15.621594', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'

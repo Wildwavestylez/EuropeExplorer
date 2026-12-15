@@ -26,6 +26,7 @@ test('Weiz has seven localized SSR city pages and global discovery data', async 
   assert.deepEqual(destination.coordinates, { lat: 47.217124, lon: 15.621594 })
   assert.deepEqual(destination.supported_languages, ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
   assert.ok(regions.regions.find(item => item.id === 'at-steiermark')?.destination_ids.includes('at-weiz'))
+  assert.equal(destinationPhotos.photos?.['at-weiz']?.src, 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Taborkirche_Weiz.jpg')
   assert.equal(destinationPhotos.photos?.['at-weiz']?.author, 'Marion Schneider & Christoph Aistleitner')
   assert.equal(destinationPhotos.photos?.['at-weiz']?.license, 'Public domain (PD-self)')
   for (const locale of ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']) {
