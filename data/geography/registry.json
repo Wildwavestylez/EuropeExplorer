@@ -1,5 +1,5 @@
 {
-  "registry_version": 809,
+  "registry_version": 810,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -2199,6 +2199,51 @@
       "editorial_notes": "Samostatná městská destinace a nejsevernější město Rakouska v horním Waldviertelu, nikoli podstránka zámku ani jezera Herrensee. Hradní osada vzniklá jako pohraniční opěrný bod na středověké cestě do Čech je poprvé písemně doložena roku 1215; první urkundliche Stadtnennung pochází z 9. 7. 1386. Zámecký areál má středověké jádro s okrouhlou věží; fortifikace se uvádí již roku 1260, zámek je soukromým sídlem rodiny Seilern-Aspang a není veřejně přístupný. Nový zámek byl vybudován v 18. století. Litschau je spojeno s Kasparem Schrammelem (1811–1896), otcem hudebníků bratří Schrammelů; Schrammel.Klang.Festival a divadelní festival Hin & Weg se konají v kulturním prostředí Herrensee. Herrenseetheater stojí u jezera a pořádá koncerty a představení. Město má od roku 2007 status Luftkurort. Reprezentativní bod historického centra/Stadtplatz 48.944339,15.045639; mapový výřez zoom 16. Hero fotografie starého zámku Litschau, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/litschau/ ; https://www.gedaechtnisdeslandes.at/chronik/chronik/erste-urkundliche-stadtnennung-von-litschau/ ; https://www.litschau.at/Kultur_Tourismus/Schloss_Litschau ; https://www.litschau.at/Kultur_Tourismus/Luftkurort ; https://www.litschau.at/Kultur_Tourismus/Herrenseetheater ; https://www.litschau.at/Schrammel_Klang_Festival_7 ; https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Mapový výřez stránky je zaměřen na historický Stadtplatz.",
       "created_from": "SEO_SEQUENCE.md item 295",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-lunz-am-see",
+      "name": "Lunz am See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lunz-am-see",
+      "source_file": "functions/[lang]/places/austria/lunz-am-see.js",
+      "coordinates": {
+        "lat": 47.86082,
+        "lon": 15.02727
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lunz am See",
+        "de": "Lunz am See",
+        "en": "Lunz am See",
+        "es": "Lunz am See",
+        "fr": "Lunz am See",
+        "it": "Lunz am See",
+        "nl": "Lunz am See"
+      },
+      "aliases": [
+        "Lunz am See",
+        "Lunz am See, Austria",
+        "Lunz am See, Lower Austria",
+        "Lunz am See, Niederösterreich",
+        "Lunzer See"
+      ],
+      "editorial_notes": "Samostatná městská destinace a tržní obec v údolí Ybbstalu v okrese Scheibbs v Dolním Rakousku. První zmínky o sídle pocházejí z první poloviny 13. století; Lunzer See je v babenberském urbáři kolem roku 1230 uváděn jako rybí revír pod Ötscherem. Od středověku se zde zpracovávalo železo přivážené ze štýrského Erzbergu. Roku 1392 je doložen mariánský kostel, dnešní pozdně gotický farní kostel Svatých Tří králů s Madonou „Maria im goldenen Sessel“ z 15. století. Amonhaus nechal postavit Martin Ofner roku 1551; dům byl později rozšířen a zdoben sgrafity. Carl Kupelwieser založil u jezera roku 1905 biologickou stanici, předchůdkyni dnešního WasserCluster Lunz. Lunzer See je jediným přirozeným jezerem Dolního Rakouska. Reprezentativní bod historického centra u farního kostela 47.860820,15.027270; mapový výřez zoom 16. Hero fotografie: Dionysos1970, Lunz am See 2308-Pano.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/lunz-am-see/ ; https://lunz.at/ ; https://lunz.at/pfarre ; https://refugium-lunz.at/geschichten_lunzer-see_en ; https://commons.wikimedia.org/wiki/File:Lunz_am_See_2308-Pano.jpg"
     },
     {
       "id": "at-mannersdorf-am-leithagebirge",
@@ -27106,5 +27151,5 @@
       "discovery_scope": "global"
     }
   ],
-  "version": 809
+  "version": 810
 }
