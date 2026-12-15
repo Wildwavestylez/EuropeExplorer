@@ -43,7 +43,7 @@ test('All seven localized pages satisfy the shared SSR contract and story length
       mapLat: '46.668702', mapLon: '13.960528', entityType: 'Place',
       storyMinLength: 700, storyMaxLength: 800
     }), [], locale + ': shared destination page contract')
-    assert.ok(html.includes('country=AT&lat=46.668702&lon=13.960528&zoom=12&lang=' + locale), locale + ': map deep link')
+    assert.ok(html.includes('country=AT&amp;lat=46.668702&amp;lon=13.960528&amp;zoom=12&amp;lang=' + locale), locale + ': map deep link')
     assert.ok(html.includes(photo), locale + ': Wikimedia Commons source')
     assert.ok(html.includes('Naturpuur') && html.includes('CC BY 4.0'), locale + ': photo attribution and licence')
     assert.ok(html.includes('"latitude":46.668702,"longitude":13.960528'), locale + ': structured coordinates')
