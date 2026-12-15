@@ -25,7 +25,7 @@ test("Mauthner Klamm is a seven-language standalone landmark without an invented
   const html=await response.text();
   const failures=inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:"Mauthner Klamm",lat:"46.6356",lon:"12.9557",entityType:"TouristAttraction",photoPolicy:"omitted_unlicensed",storyMinLength:700,storyMaxLength:800});
   assert.deepEqual(failures,[],lang+" page contract: "+failures.join(", "));
-  assert.match(html,/geschlossen|uzavřen|closed|cerrad|fermé|chius|gesloten/i,lang+" closure notice");
+  assert.match(html,/geschlossen|gesperrt|uzavřen|closed|cerrad|fermé|chius|gesloten/i,lang+" closure notice");
   assert.ok(html.includes("koetschach-mauthen.gv.at/posts/6a9158324817ba25714dd041"),lang+" official closure source");
   assert.ok(html.includes('href="/'+lang+'/places/austria/kaernten"'),lang+" existing regional breadcrumb");
   assert.ok(!html.includes("koetschach-mauthen</a>"),lang+" no unimplemented town link");
