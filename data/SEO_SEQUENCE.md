@@ -360,7 +360,7 @@ První společně potvrzené destinace v pořadí výroby:
 343. Raabs an der Thaya — HOTOVO
 344. Groß-Siegharts — HOTOVO
 345. Ebenfurth — HOTOVO
-346. Kirchschlag in der Buckligen Welt
+346. Kirchschlag in der Buckligen Welt — HOTOVO
 347. Gutenstein
 348. Bad Fischau-Brunn
 349. Bad Schönau
