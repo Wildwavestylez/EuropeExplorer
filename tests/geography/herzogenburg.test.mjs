@@ -19,7 +19,7 @@ setRelationAssets({fetch:async request=>new URL(request.url).pathname.endsWith("
 test("Herzogenburg has seven localized SSR pages and global discovery data",async()=>{
  assert.ok(destination);
  assert.equal(destination.type,"city");
- assert.equal(destination.created_from,"SEO_SEQUENCE.md item 339");
+ assert.equal(destination.created_from,"SEO_SEQUENCE.md item 340");
  assert.equal(destination.parent_id,null);
  assert.equal(destination.discovery_scope,"global");
  assert.equal(destination.route,"/places/austria/herzogenburg");
