@@ -1429,4 +1429,17 @@ První společně potvrzené destinace v pořadí výroby:
 1417. Burg Trausnitz im Tal – historický hradní areál v údolí řeky Pfreimd
 1418. Historische Felsenkeller Schwandorf – rozsáhlý historický systém podzemních sklepů spojený s pivovarnictvím a skladováním
 1419. Schloss Guteneck – historický zámecký areál s gotickými kořeny a pozdějšími stavebními úpravami
+1420. Bärnau – historické pohraniční město s dlouhou tradicí řemesel a obchodních cest mezi Bavorskem a Čechami
+1421. Erbendorf – historické město na úpatí Steinwaldu s hornickou minulostí a tradičním městským centrem
+1422. Kemnath – historické město s dochovaným centrem, městskými branami a polohou mezi rybniční krajinou a Steinwaldem
+1423. Mitterteich – město spojené s tradiční výrobou porcelánu a keramiky a průmyslovou historií regionu
+1424. Tirschenreuth – okresní město s historickým centrem a jedinečnou tradicí rybníkářství v krajině Stiftlandu
+1425. Waldershof – město na okraji přírodního parku Steinwald s vazbami na historické hrady a žulovou krajinu
+1426. Waldsassen – historické město Stiftlandu s mimořádným cisterciáckým klášterním dědictvím
+1427. Bad Neualbenreuth – historický pohraniční trh ve Stiftlandu s tradiční venkovskou architekturou
+1428. Falkenberg – malebný historický trh sevřený kolem středověkého hradu nad řekou Waldnaab
+1429. Burg Falkenberg – středověký hrad nad obcí s historií sahající do 12. století a významnou vazbou na dějiny Stiftlandu
+1430. Stiftsbasilika und Kloster Waldsassen – monumentální barokní klášterní areál s mimořádným interiérem baziliky a cisterciáckou historií
+1431. Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice
+1432. Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny
 <!-- SEQUENCE_END -->
