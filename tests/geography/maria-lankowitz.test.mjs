@@ -38,7 +38,7 @@ test('Maria Lankowitz has seven localized SSR city pages and global discovery da
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { locale, ...page }), [], locale + ' page contract')
-    assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.06250') && html.includes('lon=15.06250') && html.includes('zoom=16'), locale + ' map deep link')
+    assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.064173') && html.includes('lon=15.062188') && html.includes('zoom=16'), locale + ' map deep link')
     assert.ok(html.includes('Maria Lankowitz_Marktort_03.jpg'), locale + ' hero photograph')
     assert.ok(html.includes('Isiwal') && html.includes('CC BY-SA 3.0 AT'), locale + ' photo attribution and licence')
     assert.ok(html.includes('width="4288" height="2848"'), locale + ' uncropped hero image dimensions')
