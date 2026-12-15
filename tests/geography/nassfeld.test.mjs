@@ -20,6 +20,7 @@ test('Nassfeld is a standalone global natural destination across seven locales',
     const response = await onRequestGet({ params: { lang } })
     assert.equal(response.status, 200, lang)
     const html = await response.text()
+    assert.ok(html.includes('/' + lang + '/places/austria/nassfeld'), 'localized canonical route is present for ' + lang)
     assert.ok(html.includes('Panorama_Skigebiet_Nassfeld_Hermagor.jpg'), 'verified Nassfeld panorama is present for ' + lang)
     assert.ok(html.includes('Danuschka'), 'photographer is credited for ' + lang)
     assert.ok(html.includes('CC BY-SA 3.0'), 'image license is credited for ' + lang)
