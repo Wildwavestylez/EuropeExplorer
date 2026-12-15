@@ -392,7 +392,7 @@ První společně potvrzené destinace v pořadí výroby:
 375. Lutzmannsburg — HOTOVO
 376. Bad Tatzmannsdorf — HOTOVO
 377. Pinkafeld — HOTOVO
-378. Stadtschlaining
+378. Stadtschlaining — HOTOVO
 379. Štýrsko – regionální rozcestník
 380. Bruck an der Mur
 381. Deutschlandsberg
