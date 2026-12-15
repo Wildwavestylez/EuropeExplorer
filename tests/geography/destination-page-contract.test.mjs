@@ -577,7 +577,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
 
 
 if (!requested || requested.includes('*') || requested.includes('/places/austria/gross-sankt-florian')) {
-  test('Groß Sankt Florian localized stories, parish church photo attribution and Nearest 8 satisfy the destination contract', async () => {
+  test('Groß Sankt Florian localized stories, parish church photo attribution and generated Nearest 8 satisfy the destination contract', async () => {
     const route = await import(new URL('../../functions/[lang]/places/austria/gross-sankt-florian.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-gross-sankt-florian.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
