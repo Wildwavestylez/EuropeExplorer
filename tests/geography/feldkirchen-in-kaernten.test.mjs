@@ -54,7 +54,7 @@ test('Feldkirchen in Kärnten renders all seven localized pages to the shared co
     })
     assert.deepEqual(failures, [], locale + ': ' + failures.join(', '))
     assert.ok(html.includes('href="/' + locale + '/places/austria/kaernten"'), locale + ' Carinthia breadcrumb')
-    assert.ok(html.includes('Feldkirchen Hauptplatz.jpg'), locale + ' image metadata')
+    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Feldkirchen_Hauptplatz.jpg'), locale + ' image metadata')
     assert.ok(html.includes('Photo: Rollroboter'), locale + ' image credit')
   }
 })
