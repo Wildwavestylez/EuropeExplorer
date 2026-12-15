@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-aflenz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "de": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "en": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lake Erlauf",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht Gorge",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "es": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Garganta Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lac Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gorges de Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "it": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gola della Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bruck-an-der-mur",
+        "name": "Bruck an der Mur",
+        "route": "/places/austria/bruck-an-der-mur",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-leoben",
+        "name": "Leoben",
+        "route": "/places/austria/leoben",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschluchtkloof",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ]
+  }
+}

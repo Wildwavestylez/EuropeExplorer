@@ -3,12 +3,28 @@
   "locales": {
     "cs": [
       {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
         "id": "at-leoben",
         "name": "Leoben",
         "route": "/places/austria/leoben",
         "country_code": "AT",
         "type": "city",
         "distance_km": 14
+      },
+      {
+        "id": "at-aflenz",
+        "name": "Aflenz",
+        "route": "/places/austria/aflenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
       },
       {
         "id": "at-weiz",
@@ -49,32 +65,32 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "at-semmering",
-        "name": "Semmering",
-        "route": "/places/austria/semmering",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 49
-      },
-      {
-        "id": "at-semmeringbahn-unesco",
-        "name": "Semmeringská železnice – UNESCO",
-        "route": "/places/austria/semmeringbahn-unesco",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 50
       }
     ],
     "de": [
       {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
         "id": "at-leoben",
         "name": "Leoben",
         "route": "/places/austria/leoben",
         "country_code": "AT",
         "type": "city",
         "distance_km": 14
+      },
+      {
+        "id": "at-aflenz",
+        "name": "Aflenz",
+        "route": "/places/austria/aflenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
       },
       {
         "id": "at-weiz",
@@ -115,25 +131,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "at-semmering",
-        "name": "Semmering",
-        "route": "/places/austria/semmering",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 49
-      },
-      {
-        "id": "at-semmeringbahn-unesco",
-        "name": "Semmeringbahn – UNESCO-Welterbe",
-        "route": "/places/austria/semmeringbahn-unesco",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 50
       }
     ],
     "en": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "at-leoben",
         "name": "Leoben",
@@ -141,6 +149,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 14
+      },
+      {
+        "id": "at-aflenz",
+        "name": "Aflenz",
+        "route": "/places/austria/aflenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
       },
       {
         "id": "at-weiz",
@@ -181,25 +197,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "at-semmering",
-        "name": "Semmering",
-        "route": "/places/austria/semmering",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 49
-      },
-      {
-        "id": "at-semmeringbahn-unesco",
-        "name": "Semmering Railway – UNESCO",
-        "route": "/places/austria/semmeringbahn-unesco",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 50
       }
     ],
     "es": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "at-leoben",
         "name": "Leoben",
@@ -207,6 +215,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 14
+      },
+      {
+        "id": "at-aflenz",
+        "name": "Aflenz",
+        "route": "/places/austria/aflenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
       },
       {
         "id": "at-weiz",
@@ -247,25 +263,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "at-semmering",
-        "name": "Semmering",
-        "route": "/places/austria/semmering",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 49
-      },
-      {
-        "id": "at-semmeringbahn-unesco",
-        "name": "Ferrocarril de Semmering – UNESCO",
-        "route": "/places/austria/semmeringbahn-unesco",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 50
       }
     ],
     "fr": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "at-leoben",
         "name": "Leoben",
@@ -273,6 +281,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 14
+      },
+      {
+        "id": "at-aflenz",
+        "name": "Aflenz",
+        "route": "/places/austria/aflenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
       },
       {
         "id": "at-weiz",
@@ -313,25 +329,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "at-semmering",
-        "name": "Semmering",
-        "route": "/places/austria/semmering",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 49
-      },
-      {
-        "id": "at-semmeringbahn-unesco",
-        "name": "Chemin de fer de Semmering – UNESCO",
-        "route": "/places/austria/semmeringbahn-unesco",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 50
       }
     ],
     "it": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "at-leoben",
         "name": "Leoben",
@@ -339,6 +347,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 14
+      },
+      {
+        "id": "at-aflenz",
+        "name": "Aflenz",
+        "route": "/places/austria/aflenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
       },
       {
         "id": "at-weiz",
@@ -379,25 +395,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "at-semmering",
-        "name": "Semmering",
-        "route": "/places/austria/semmering",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 49
-      },
-      {
-        "id": "at-semmeringbahn-unesco",
-        "name": "Ferrovia del Semmering – UNESCO",
-        "route": "/places/austria/semmeringbahn-unesco",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 50
       }
     ],
     "nl": [
+      {
+        "id": "at-kapfenberg",
+        "name": "Kapfenberg",
+        "route": "/places/austria/kapfenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "at-leoben",
         "name": "Leoben",
@@ -405,6 +413,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 14
+      },
+      {
+        "id": "at-aflenz",
+        "name": "Aflenz",
+        "route": "/places/austria/aflenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
       },
       {
         "id": "at-weiz",
@@ -445,22 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "at-semmering",
-        "name": "Semmering",
-        "route": "/places/austria/semmering",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 49
-      },
-      {
-        "id": "at-semmeringbahn-unesco",
-        "name": "Semmeringspoorweg – UNESCO",
-        "route": "/places/austria/semmeringbahn-unesco",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 50
       }
     ]
   }

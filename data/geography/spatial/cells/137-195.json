@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-aflenz",
+      "name": "Aflenz",
+      "route": "/places/austria/aflenz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.544815,
+        "lon": 15.240219
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aflenz",
+        "de": "Aflenz",
+        "en": "Aflenz",
+        "es": "Aflenz",
+        "fr": "Aflenz",
+        "it": "Aflenz",
+        "nl": "Aflenz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-annaberg",
       "name": "Annaberg",
       "route": "/places/austria/annaberg",
@@ -251,6 +282,37 @@
         "fr": "Hartberg",
         "it": "Hartberg",
         "nl": "Hartberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-kapfenberg",
+      "name": "Kapfenberg",
+      "route": "/places/austria/kapfenberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.444167,
+        "lon": 15.286389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kapfenberg",
+        "de": "Kapfenberg",
+        "en": "Kapfenberg",
+        "es": "Kapfenberg",
+        "fr": "Kapfenberg",
+        "it": "Kapfenberg",
+        "nl": "Kapfenberg"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
