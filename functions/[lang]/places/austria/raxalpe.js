@@ -18,6 +18,12 @@ const COUNTRY = {
   cs: 'Rakousko', de: 'Österreich', en: 'Austria',
   es: 'Austria', fr: 'Autriche', it: 'Austria', nl: 'Oostenrijk'
 }
+
+function escapeHtml(value = '') {
+  return String(value).replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char])
+}
 const LANGS = {
   "cs": {
     "name": "Raxalpe",
