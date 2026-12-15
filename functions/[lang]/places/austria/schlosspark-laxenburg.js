@@ -7,6 +7,7 @@ const SLUG = '/places/austria/schlosspark-laxenburg'
 // Seven localized variants are checked against the shared editorial contract.
 // Each localized editorial story is kept within the 700–800 character target.
 const DESTINATION_ID = 'at-schlosspark-laxenburg'
+// Focus on Franzensburg and the central palace pond, the park's main visitor landmark.
 const CENTER = { lat: '48.065821', lon: '16.371597', zoom: '15' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {

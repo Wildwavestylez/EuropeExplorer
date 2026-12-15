@@ -31,6 +31,7 @@ test('Schlosspark Laxenburg renders complete localized destination pages in all 
     assert.ok(html.includes('1217') && html.includes('1306') && html.includes('1783'), locale + ': destination history')
     assert.ok(html.includes('250'), locale + ': park area fact')
     assert.match(html, /id="destination-discovery"/, locale + ': generated nearest-eight discovery')
+    assert.equal((html.match(/class="destination-discovery-item"/g) || []).length, 8, locale + ': exactly eight generated nearest destinations')
     const storySection = html.indexOf('<section class="story"')
     const headingEnd = html.indexOf('</h2>', storySection)
     const paragraphStart = html.indexOf('<p>', headingEnd)
