@@ -8,6 +8,7 @@ import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestin
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
 const registry = readJson('../../data/geography/registry.json')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+// This test runs after the main-branch geography workflow has generated the destination shard.
 const relations = readJson('../../data/geography/relations/at-stegersbach.json')
 const photoIndex = readJson('../../data/geography/destination-photos.json')
 const destination = registry.destinations.find(item => item.id === 'at-stegersbach')
