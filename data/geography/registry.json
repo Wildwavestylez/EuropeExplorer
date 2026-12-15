@@ -1,7 +1,7 @@
 {
-  "registry_version": 906,
+  "registry_version": 907,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T17:06:00.000Z",
+  "updated_at": "2026-12-15T18:00:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -30780,6 +30780,56 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku; nejde o mateřskou stránku okresu ani o samostatnou stránku hřebčína Piber či termálních lázní NOVA. Köflach získal tržní právo roku 1170 od císaře Fridricha I. Barbarossy. Rozvoj uhelného revíru začal roku 1766 a otevření železnice Graz–Köflach roku 1860 urychlilo industrializaci. Městská práva získal roku 1939; velká obec vznikla roku 1952 začleněním okolních katastrálních obcí. Dnešní identitu tvoří hornické dědictví, termální areál NOVA, kulturní Kunsthaus a lipicánská tradice městské části Piber. Reprezentativní bod i mapový střed: 47.064635,15.083160 (centrum/Hauptplatz), zoom 16. Hero fotografie: Koeflach Ortsansicht von oberhalb Anton-Tax-Gasse.jpg, Man77, Wikimedia Commons, CC BY-SA 4.0, 4632×3464. Zdroje: https://www.koeflach.at/politik-verwaltung/geschichte/ ; https://www.koeflach.at/leben-in-koeflach.html ; https://www.steiermark.com/en/Region-Graz/Communities-Region-Graz/Koflach_c_841600 ; https://commons.wikimedia.org/wiki/File:Koeflach_Ortsansicht_von_oberhalb_Anton-Tax-Gasse.jpg",
       "created_from": "SEO_SEQUENCE.md item 419; seven-language city landing page"
+    },
+    {
+      "id": "at-baernbach",
+      "name": "Bärnbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/baernbach",
+      "source_file": "functions/[lang]/places/austria/baernbach.js",
+      "coordinates": {
+        "lat": 47.07026,
+        "lon": 15.12558
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bärnbach",
+        "de": "Bärnbach",
+        "en": "Bärnbach",
+        "es": "Bärnbach",
+        "fr": "Bärnbach",
+        "it": "Bärnbach",
+        "nl": "Bärnbach"
+      },
+      "aliases": [
+        "Bärnbach",
+        "Baernbach",
+        "Stadtgemeinde Bärnbach",
+        "Bärnbach, Steiermark",
+        "Bärnbach, Styria",
+        "Bärnbach, Austria",
+        "Hundertwasserkirche Bärnbach",
+        "St. Barbara Bärnbach",
+        "Stölzle Glas-Center"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku. Sklářská huť byla založena roku 1805 a rozvoj hnědouhelných ložisek u Oberdorfu přinesl průmyslovou proměnu; roku 1988 se konala štýrská zemská výstava Glas & Kohle. Bärnbach získal městská práva roku 1977. Hlavní dominantou je kostel sv. Barbory, postavený 1948–1950 a přetvořený v letech 1987–1988 podle konceptu Friedensreicha Hundertwassera ve spolupráci s architektem Manfredem Fuchsbichlerem; dvanáct bran symbolizuje ekumenismus a toleranci. Dalšími významnými místy jsou Stölzle Glas-Center s muzeem skla a renesanční Schloss Alt-Kainach s hradním muzeem. Reprezentativní bod i mapový střed: 47.070260,15.125580 (kostel sv. Barbory), zoom 17. Hero fotografie: WTK Bärnbach 20266534.jpg, Z thomas, Wikimedia Commons, CC BY-SA 4.0, 7536×5024. Zdroje: https://baernbach.gv.at/geschichte-zahlen-daten-fakten/ ; https://baernbach.gv.at/friedensreich-hundertwasser/ ; https://baernbach.gv.at/tourismus/ ; https://www.hundertwasser.at/english/oeuvre/arch/arch_st-barbara.php ; https://commons.wikimedia.org/wiki/File:WTK_B%C3%A4rnbach_20266534.jpg",
+      "created_from": "SEO_SEQUENCE.md item 420; seven-language city landing page"
     }
   ],
   "version": 846
