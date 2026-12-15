@@ -91,7 +91,9 @@ test("real registry supports a targeted incremental plan without legacy relation
 
   assert.ok(plan.diagnostics.loaded_source_count < plan.diagnostics.total_source_count);
   assert.ok(plan.diagnostics.loaded_source_cell_count < plan.diagnostics.total_source_cell_count);
-  assert.ok(plan.files["functions/_lib/relations-loader.js"].includes('"test-incremental-candidate"'));
+  const generatedLoader = plan.files["functions/_lib/relations-loader.js"];
+  assert.ok(generatedLoader.includes("RELATION_ASSET_PREFIX") && generatedLoader.includes("fetch("));
+  assert.equal(generatedLoader.includes("test-incremental-candidate"), false, "generated loader must not enumerate relation shard IDs");
   assert.equal("data/geography/relations.json" in plan.files, false);
   assert.equal("data/geography/relations-data.js" in plan.files, false);
 });

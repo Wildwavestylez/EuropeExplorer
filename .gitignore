@@ -4,3 +4,5 @@ dist
 .env.*
 !.env.example
 .DS_Store
+# Generated static relation assets are copied before Vite builds.
+public/data/geography/relations/
