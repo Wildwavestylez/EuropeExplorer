@@ -1,7 +1,7 @@
 {
-  "registry_version": 884,
+  "registry_version": 885,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T14:00:00+01:00",
+  "updated_at": "2026-12-15T15:15:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -30014,6 +30014,52 @@
       "editorial_notes": "Samostatná městská landing page pro Vorau ve východním Štýrsku; běžná globální destinace, nikoli mateřská stránka památkového clusteru. Město leží v krajině mezi masivem Wechsel a vrchem Masenberg. První písemná zmínka o místě pochází z roku 1149; augustiniánský klášter založil markrabě Otakar III. roku 1163 a Vorau získalo tržní právo roku 1280. Dominantou je barokní Stift Vorau s kostelem přestavěným v letech 1660–1662 a knihovnou dokončenou roku 1731. Historické centrum připomíná stará radnice na Rathausplatz. Reprezentativní souřadnice města 47.40737,15.88919 odpovídají radnici na Rathausplatz 43 (mapový záznam Rathausplatz 43: https://mapcarta.com/W89845586); mapový výřez 47.4045,15.8897 zoom 15 propojuje historické centrum s klášterním areálem. Hero foto: C.Stadler/Bwag, Wikimedia Commons, File:Vorau - Stift.JPG, CC BY-SA 4.0. Zdroje: https://www.vorau.at/gemeinde/historisches-ueber-vorau ; https://www.vorau.at/tourismus-freizeit ; https://www.vorau.at/tourismus-freizeit/kultur/stift ; https://www.stift-vorau.at/pfarre/4035/stiftundorden/geschichte ; https://commons.wikimedia.org/wiki/File:Vorau_-_Stift.JPG",
       "created_from": "SEO_SEQUENCE.md item 403",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-stainz",
+      "name": "Stainz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stainz",
+      "source_file": "functions/[lang]/places/austria/stainz.js",
+      "coordinates": {
+        "lat": 46.894006,
+        "lon": 15.263567
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stainz",
+        "de": "Stainz",
+        "en": "Stainz",
+        "es": "Stainz",
+        "fr": "Stainz",
+        "it": "Stainz",
+        "nl": "Stainz"
+      },
+      "aliases": [
+        "Stainz",
+        "Marktgemeinde Stainz",
+        "Stainz, Steiermark",
+        "Stainz, Styria",
+        "Stainz, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Deutschlandsberg v západním Štýrsku; nejde o mateřskou stránku ani podstránku jiné obce. Stainz je poprvé písemně doložen roku 1177 jako Stawiz. Leuthold von Wildon založil roku 1229 augustiniánské kanovnické proboštství, které utvářelo správu a soudnictví trhu; nový trh vznikl u Stainzbachu. Klášter byl zrušen roku 1785 za Josefa II. a roku 1840 jej koupil arcivévoda Jan, který zde podporoval zemědělství, ovocnářství a vinařství. Areál dnes hostí muzea Universalmuseum Joanneum včetně lovecké a zemědělské expozice. Krajinu západního Štýrska charakterizují vinice a víno Schilcher z odrůdy Blauer Wildbacher. Reprezentativní bod / historické centrum: 46.894006, 15.263567; mapový výřez 46.894006, 15.263567, zoom 16. Hero fotografie: Stainz - Schloss (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4980×2802 (zobrazena verze 1280×720). Zdroje: https://www.stainz.at/unsere-gemeinde/chronik ; https://www.stainz.at/tourismus-freizeit/schloss-stainz ; https://www.museum-joanneum.at/museen-schloss-stainz/ueber-uns/geschichte ; https://commons.wikimedia.org/wiki/File:Stainz_-_Schloss_(b).JPG",
+      "created_from": "SEO_SEQUENCE.md item 404; seven-language city landing page"
     }
   ],
   "version": 845
