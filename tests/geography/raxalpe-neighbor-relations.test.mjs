@@ -25,7 +25,8 @@ const pages=[
  {id:"at-reichenau-an-der-rax",route:"/places/austria/reichenau-an-der-rax",shard:reichenau,load:()=>import("../../functions/[lang]/places/austria/reichenau-an-der-rax.js")},
  {id:"at-semmering",route:"/places/austria/semmering",shard:semmering,load:()=>import("../../functions/[lang]/places/austria/semmering.js")}
 ];
-// The nine pre-existing source shards below were regenerated because Raxalpe entered their exact global nearest eight.\nconst shardById=Object.fromEntries(pages.map(p=>[p.id,p.shard]));
+// The nine pre-existing source shards below were regenerated because Raxalpe entered their exact global nearest eight.
+const shardById=Object.fromEntries(pages.map(p=>[p.id,p.shard]));
 setRelationAssets({fetch:async request=>{
  const id=new URL(request.url).pathname.split("/").pop().replace(/\.json$/,"");
  const shard=shardById[id];
