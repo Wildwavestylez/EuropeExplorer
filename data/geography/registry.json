@@ -1,7 +1,7 @@
 {
-  "registry_version": 892,
+  "registry_version": 893,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T16:20:00+01:00",
+  "updated_at": "2026-12-15T17:00:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -30297,6 +30297,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, v okrese Murtal a krajině Aichfeld; nejde o mateřskou stránku ani podstránku Knittelfeldu. Oficiální turistický portál uvádí první písemné zmínky o historických sídelních oblastech Lind a Ingering v letech 860–890. Název města pochází od zámku Schloss Spielberg z roku 1570. Spielberg se stal Marktgemeinde v roce 1986 a Stadtgemeinde 1. října 2009. Österreichring byl otevřen roku 1969; první rakouská Grand Prix Formule 1 se konala v roce 1970. Po přestavbě se okruh znovu otevřel jako Red Bull Ring 15. května 2011. Reprezentativní bod města: 47.216667,14.783333. Mapový výřez je zaměřen na Red Bull Ring: 47.21972,14.76472, zoom 15. Hero fotografie: Luftaufnahme (c)Red Bull Ring.jpg, Vanessa Machelett, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.steiermark.com/de/Murtal/Region/Staedte-Orte/Spielberg_c_63895210 ; https://kultur.spielberg.at/index.php/die-gemeinde ; https://www.redbullring.com/de/red-bull-ring/geschichte/ ; https://commons.wikimedia.org/wiki/File:Luftaufnahme_(c)Red_Bull_Ring.jpg",
       "created_from": "SEO_SEQUENCE.md item 409; seven-language city landing page"
+    },
+    {
+      "id": "at-zeltweg",
+      "name": "Zeltweg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/zeltweg",
+      "source_file": "functions/[lang]/places/austria/zeltweg.js",
+      "coordinates": {
+        "lat": 47.187603,
+        "lon": 14.751625
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zeltweg",
+        "de": "Zeltweg",
+        "en": "Zeltweg",
+        "es": "Zeltweg",
+        "fr": "Zeltweg",
+        "it": "Zeltweg",
+        "nl": "Zeltweg"
+      },
+      "aliases": [
+        "Stadtgemeinde Zeltweg",
+        "Zeltweg, Steiermark",
+        "Zeltweg, Styria",
+        "Zeltweg, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku, v okrese Murtal a krajině Aichfeld; nejde o podstránku Spielbergu ani Knittelfeldu. Oficiální městská historie uvádí první zmínku bratrů Otto a Rudolf de Celcuic roku 1149, osadu Celtwich roku 1430, hutní podnik hraběte Huga Henckela von Donnersmarcka z roku 1848 a železniční stanici z roku 1868. Samostatná obec vznikla roku 1874 spojením Zeltwegu a Farrachu; městská práva získala roku 1966. Schloss Farrach je doložen od roku 1340, později zde fungoval pivovar a dnes slouží kulturním akcím. Reprezentativní bod i mapový výřez: Stadtpfarrkirche Herz Jesu u Hauptplatz, 47.187603,14.751625, zoom 16. Hero fotografie: Schloss Farrach.JPG, Guschi (fotograf Robert Guschelbauer), Wikimedia Commons, CC BY-SA 3.0 AT; přesný asset 960×581. Zdroje: https://zeltweg.at/de/zeltweg/Geschichte_Zeltwegs.asp?vt=0 ; https://zeltweg.at/de/zeltweg/Wappen.asp?vt=0 ; https://www.steiermark.com/de/Murtal/Region/Staedte-Orte/Zeltweg_c_841776 ; https://commons.wikimedia.org/wiki/File:Schloss_Farrach.JPG",
+      "created_from": "SEO_SEQUENCE.md item 410; seven-language city landing page"
     }
   ],
   "version": 846
