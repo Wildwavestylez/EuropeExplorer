@@ -422,7 +422,7 @@ První společně potvrzené destinace v pořadí výroby:
 405. Eibiswald — HOTOVO
 406. Bad Schwanberg — HOTOVO
 407. Groß Sankt Florian — HOTOVO
-408. Knittelfeld
+408. Knittelfeld — HOTOVO
 409. Spielberg
 410. Zeltweg
 411. Seckau
