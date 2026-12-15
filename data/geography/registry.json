@@ -1,7 +1,7 @@
 {
-  "registry_version": 880,
+  "registry_version": 881,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T13:30:00Z",
+  "updated_at": "2026-12-15T13:45:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -29835,7 +29835,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld, na jižní straně pohoří Wechsel; nejde o mateřskou stránku ani o německý Friedberg v Bavorsku. Reprezentativní bod a mapový výřez: historický Hauptplatz, 47.441560,16.057850, zoom 17. Babenberský vévoda Leopold V. zde roku 1194 založil pohraniční pevnost k ochraně osídlení a kontrole průsmyku Wechsel; podle městské kroniky bylo na stavbu použito část výkupného za Richarda Lví srdce. Město bylo po staletí zeměpanské; opakovaně trpělo nájezdy a požáry. Téměř 200 let zde působilo soukenictví, kronika uvádí přibližně 30 mistrů. Historické jádro tvoří uzavřené hlavní náměstí, farní kostel sv. Jakuba a části městského opevnění. Hero fotografie: Friedberg Stadtplatz.jpg, Josef Moser, Wikimedia Commons, CC BY-SA 3.0, 1024×768. Zdroje: https://friedberg.gv.at/stadtgemeinde/wissenswertes/chronik ; https://www.steiermark.com/de/Oststeiermark/Regionen/Staedte-Orte/Friedberg_c_841537 ; https://www.steiermark.com/de/Oststeiermark/Themen/Kultur/Stadtleben ; https://commons.wikimedia.org/wiki/File:Friedberg_Stadtplatz.jpg",
       "created_from": "SEO_SEQUENCE.md item 399; seven-language city landing page"
+    },
+    {
+      "id": "at-fuerstenfeld",
+      "name": "Fürstenfeld",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/fuerstenfeld",
+      "source_file": "functions/[lang]/places/austria/fuerstenfeld.js",
+      "coordinates": {
+        "lat": 47.050987952565755,
+        "lon": 16.07646053228659
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fürstenfeld",
+        "de": "Fürstenfeld",
+        "en": "Fürstenfeld",
+        "es": "Fürstenfeld",
+        "fr": "Fürstenfeld",
+        "it": "Fürstenfeld",
+        "nl": "Fürstenfeld"
+      },
+      "aliases": [
+        "Fürstenfeld",
+        "Fuerstenfeld",
+        "Stadtgemeinde Fürstenfeld",
+        "Fürstenfeld, Steiermark",
+        "Fürstenfeld, Styria",
+        "Fürstenfeld, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve východním Štýrsku, okresní město Hartberg-Fürstenfeld; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Fürstenfeld vzniklo kolem roku 1170 jako zeměpanské pohraniční město; první písemná zmínka je z roku 1178. Strategická poloha na Feistritzu a cestách do Uher podpořila obchod i opevnění. Od roku 1556 vznikala podle plánů Domenica dell’Allia novověká pevnost s bastiony; zachovaly se Ungarbastei a někdejší Grazer Tor. Hauptplatz je jedním z největších štýrských náměstí; Mariánský sloup pochází z roku 1668. Pfeilburg obsahuje jádro středověké věže ze 13. století a od roku 1691 zde působila první rakouská tabáková továrna. Reprezentativní bod i mapový výřez: Hauptplatz, 47.05098795,16.07646053, zoom 17. Hero fotografie: Hauptplatz Fürstenfeld.JPG, Zeitblick, Wikimedia Commons, CC BY-SA 4.0, 1280×853. Zdroje: https://www.fuerstenfeld.gv.at/sites/stadtgeschichte ; https://www.fuerstenfeld.gv.at/sites/sehenswuerdigkeiten ; https://www.fuerstenfeld.gv.at/experience-the-city/sights ; https://commons.wikimedia.org/wiki/File:Hauptplatz_F%C3%BCrstenfeld.JPG",
+      "created_from": "SEO_SEQUENCE.md item 400; seven-language city landing page"
     }
   ],
-  "version": 843
+  "version": 844
 }
