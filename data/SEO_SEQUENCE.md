@@ -389,7 +389,7 @@ První společně potvrzené destinace v pořadí výroby:
 372. Illmitz — HOTOVO
 373. Podersdorf am See — HOTOVO
 374. Lockenhaus — HOTOVO
-375. Lutzmannsburg
+375. Lutzmannsburg — HOTOVO
 376. Bad Tatzmannsdorf
 377. Pinkafeld
 378. Stadtschlaining
