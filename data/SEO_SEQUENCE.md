@@ -395,7 +395,7 @@ První společně potvrzené destinace v pořadí výroby:
 378. Stadtschlaining — HOTOVO
 379. Štýrsko – regionální rozcestník — HOTOVO
 380. Bruck an der Mur — HOTOVO
-381. Deutschlandsberg
+381. Deutschlandsberg — HOTOVO
 382. Hartberg
 383. Judenburg
 384. Leibnitz
