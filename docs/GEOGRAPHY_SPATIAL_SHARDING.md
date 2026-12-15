@@ -30,7 +30,7 @@ data/geography/
 - `spatial/manifest.json` is a compact directory of occupied cells, their numeric bounds, shard paths, record counts, and per-locale candidate counts. It contains no full destination records.
 - A cell shard contains only the eligible destination metadata needed for discovery: stable ID, representative coordinates, supported locales, localized display names, canonical route, country code, type, and source/publication state needed for eligibility checks.
 - The source index is a compact spatial directory of source destinations and their per-locale eighth-neighbour distance thresholds. Its cell payloads contain IDs and thresholds, not full page data.
-- `relations/<destination-id>.json` remains the small, precomputed output consumed by the page renderer.
+- `relations/<destination-id>.json` remains the small, precomputed output consumed by the page renderer. The build copies these files into `public/data/geography/relations/` as static Pages assets; the Functions runtime fetches only the requested shard, keeping all relation JSON outside the 25 MiB Functions bundle.
 
 ## Exact nearest-eight search
 
@@ -45,7 +45,7 @@ This stopping condition is stronger than stopping after eight matches in a fixed
 
 ## Full rebuild
 
-The default `npm run geography:generate` command now uses `build-relations-spatial.mjs` and the committed spatial-cell shards. It progressively loads only the cells needed for each source and writes the per-destination relation shards plus the static runtime loader. It never reads or rewrites `relations.json` or `relations-data.js`.
+The default `npm run geography:generate` command now uses `build-relations-spatial.mjs` and the committed spatial-cell shards. It progressively loads only the cells needed for each source and writes the per-destination relation shards plus a small runtime loader. The `prebuild` and `predev` hooks publish relation shards into `public/data/geography/relations/`; the loader fetches and caches the requested JSON from the stable Pages asset hostname instead of importing every shard into Functions. It never reads or rewrites `relations.json` or `relations-data.js`.
 
 The complete real-registry parity test compares every generated relation and locale with the independent `buildRelations` oracle in `tests/geography/helpers/build-relations-oracle.mjs`. The production generator has no legacy writer or `--legacy` CLI; the oracle is imported only by tests.
 
@@ -86,11 +86,11 @@ The following parts of the migration are implemented and verified on `main`:
 
 1. The full spatial-shard generator matches the independent legacy global oracle across the current real registry and supported locales.
 2. Incremental-add tests verify that only the new destination and potentially displaced source shards/index cells are written; rollback behavior is covered.
-3. Runtime, geography scripts, and geography tests are checked for imports of the legacy relation monoliths. The production renderer reads per-destination shards through `functions/_lib/relations-loader.js`.
+3. Runtime, geography scripts, and geography tests are checked for imports of the legacy relation monoliths. The production renderer fetches per-destination shards as static assets through `functions/_lib/relations-loader.js`; no relation shard is bundled into Pages Functions.
 4. A dedicated Node runtime smoke test exercises every eligible relation shard, every supported locale, the discovery HTML renderer, and the destination Pages middleware. The Vite production build is also run in CI.
 5. The normal full generator and incremental-add path leave `relations.json` and `relations-data.js` untouched. The production generator has no `--legacy` branch; the comparison implementation exists only in the test helper.
 
-The Node smoke test validates the Pages Functions modules and their shard imports under Node's runtime. It does **not** claim that a live Cloudflare Pages deployment or the Cloudflare production runtime has been verified. That remains a separate deployment-level check.
+The Node smoke test validates the Pages Functions modules and their static-shard fetch contract under Node's runtime. It does **not** claim that a live Cloudflare Pages deployment or the Cloudflare production runtime has been verified. That remains a separate deployment-level check.
 
 ### Cross-border data status
 
