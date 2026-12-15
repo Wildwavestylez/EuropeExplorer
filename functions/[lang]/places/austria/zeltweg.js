@@ -8,7 +8,7 @@ const CITY={lat:47.18760,lon:14.75163}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY_PATH='/places/austria'
 const REGION_PATH='/places/austria/steiermark'
-const PHOTO={"src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Schloss_Farrach.JPG/960px-Schloss_Farrach.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Schloss_Farrach.JPG","author":"Guschi","license":"CC BY-SA 3.0 AT","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/at/deed.en","width":960,"height":640}
+const PHOTO={"src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Schloss_Farrach.JPG/960px-Schloss_Farrach.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Schloss_Farrach.JPG","author":"Guschi","license":"CC BY-SA 3.0 AT","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/at/deed.en","width":960,"height":581}
 function escapeHtml(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))}
 const LANGS={
   "cs": {
