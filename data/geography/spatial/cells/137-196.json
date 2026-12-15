@@ -814,6 +814,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-pinkafeld",
+      "name": "Pinkafeld",
+      "route": "/places/austria/pinkafeld",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.372028,
+        "lon": 16.124413
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pinkafeld",
+        "de": "Pinkafeld",
+        "en": "Pinkafeld",
+        "es": "Pinkafeld",
+        "fr": "Pinkafeld",
+        "it": "Pinkafeld",
+        "nl": "Pinkafeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-podersdorf-am-see",
       "name": "Podersdorf am See",
       "route": "/places/austria/podersdorf-am-see",
