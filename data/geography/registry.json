@@ -1,5 +1,5 @@
 {
-  "registry_version": 803,
+  "registry_version": 804,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -145,6 +145,57 @@
       "editorial_notes": "Historické tržní město v jihozápadním Dolním Rakousku a regionální centrum Mostviertelu. Farnost sv. Štěpána vznikla v 11. století; tržní právo potvrdil král Rudolf roku 1276. Železniční spojení Westbahn (1858) a Kronprinz-Rudolf-Bahn (1872) urychlilo růst; po požáru roku 1877 získalo Amstetten roku 1897 městská práva. Charakteristickými stavbami jsou radnice z roku 1898 a vodárenská věž z roku 1908. Součástí dnešní obce je Ulmerfeld s hradem, jehož výstavba začala na konci 12. století.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-annaberg",
+      "name": "Annaberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/annaberg",
+      "source_file": "functions/[lang]/places/austria/annaberg.js",
+      "coordinates": {
+        "lat": 47.871659,
+        "lon": 15.376866
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Annaberg",
+        "de": "Annaberg",
+        "en": "Annaberg",
+        "es": "Annaberg",
+        "fr": "Annaberg",
+        "it": "Annaberg",
+        "nl": "Annaberg"
+      },
+      "aliases": [
+        "Annaberg",
+        "Annaberg, Austria",
+        "Annaberg, Lower Austria",
+        "Annaberg, Niederösterreich",
+        "Annaberg in Niederösterreich",
+        "Annaberg in NÖ",
+        "Gemeinde Annaberg",
+        "Annaberg, Bezirk Lilienfeld",
+        "Annaberg im Mostviertel",
+        "Annaberg, Mostviertel Alps"
+      ],
+      "editorial_notes": "Samostatná městská destinace Annaberg v okrese Lilienfeld v Dolním Rakousku (nikoli Annaberg-Lungötz v Salcbursku ani Annaberg-Buchholz v Sasku). Obec leží v Mostviertelských Alpách a její historická identita je spjata s poutní cestou do Mariazellu. Kolem roku 1202 daroval Leopold V. Tannberg cisterciáckému klášteru v Lilienfeldu; kolem roku 1217 vznikla osada s kaplí sv. Anny, kaple byla rozšířena roku 1327 a Annaberg se stal farností roku 1380. Poutní kostel sv. Anny má gotický chór a skupinu Anny Samotřetí, tradičně připisovanou Jakobu Kaschauerovi a datovanou kolem roku 1440. V osadě Schmelz se v letech 1751–1807 těžilo stříbro. Mariazellerbahn byla otevřena roku 1907; turistiku podpořila také chata na Tirolerkogelu. Přírodní zázemí tvoří Ötscher-Tormäuer a Lassingfall. Reprezentativní mapový bod 47.871659,15.376866 odpovídá poutnímu kostelu sv. Anny v centru Annarotte; mapový výřez zoom 16. Hero fotografie: Haeferl, Annaberg - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.annaberg.gv.at/Annabergs_Geschichte ; https://www.annaberg.gv.at/Tourismus/Kirche_Religion/Kirchen/Wallfahrtskirche_Annaberg ; https://www.annaberg.gv.at/Sehenswertes ; https://noe.gv.at/noe/Annaberg.html ; https://commons.wikimedia.org/wiki/File:Annaberg_-_Ortsansicht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 317"
     },
     {
       "id": "at-bad-voeslau",
@@ -429,6 +480,55 @@
       ],
       "editorial_notes": "Městská destinace v Dolním Rakousku na řece Leitha, historicky na hranici mezi Dolními Rakousy a Uhrami. Místo je doloženo roku 1074 jako Ascherichsbrugge, městský status je doložen roku 1239. Kolem roku 1200 vzniklo plánovitě opevněné sídlo; městské zdroje uvádějí, že se dochovalo přibližně 80 % fortifikačního systému. Schloss Prugg vznikl ve 12. století jako pevnost; od roku 1625 patřil rodině Harrachů. Barokní přestavba je spojena s Johannem Lukas von Hildebrandtem, v letech 1854–1858 jej Edward Buckton Lamb upravil v romantickém tudorovském stylu. Přilehlý Harrachpark je anglický krajinářský park. Hlavní náměstí má barokní kostel Nejsvětější Trojice, mariánský sloup a historické kašny. Reprezentativní bod je na Hauptplatz 48.02605,16.77935, zoom 16; fotografie zámku zachycuje objekt na 48.02552,16.78266. Hero foto: C.Stadler/Bwag, Wikimedia Commons, soubor Bruck an der Leitha - Schloss Prugg (3).JPG, CC BY-SA 4.0. Zdroje: město Bruck an der Leitha https://www.bruck-leitha.gv.at/Historisches_2 ; https://www.bruck-leitha.gv.at/Unsere_Stadt ; https://www.bruck-leitha.gv.at/Sehenswuerdigkeiten ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bruck_an_der_Leitha_-_Schloss_Prugg_(3).JPG .",
       "created_from": "SEO_SEQUENCE.md item 255",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-burg-liechtenstein",
+      "name": "Burg Liechtenstein",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-liechtenstein",
+      "source_file": "functions/[lang]/places/austria/burg-liechtenstein.js",
+      "coordinates": {
+        "lat": 48.09272,
+        "lon": 16.27037
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Liechtenstein",
+        "de": "Burg Liechtenstein",
+        "en": "Liechtenstein Castle",
+        "es": "Castillo de Liechtenstein",
+        "fr": "Château de Liechtenstein",
+        "it": "Castello di Liechtenstein",
+        "nl": "Kasteel Liechtenstein"
+      },
+      "aliases": [
+        "Burg Liechtenstein",
+        "Liechtenstein Castle",
+        "Burg Liechtenstein Maria Enzersdorf",
+        "Liechtenstein Castle Maria Enzersdorf",
+        "Liechtenstein Castle Lower Austria",
+        "Liechtenstein Castle Austria",
+        "Liechtenstein Castle near Vienna",
+        "Burg Liechtenstein near Mödling"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace: románský hrad v obci Maria Enzersdorf, Dolní Rakousko. Počátky kolem roku 1135; Hugo z Liechtensteinu zde nechal postavit obrannou věž a kapli a je považován za předka knížecího rodu. Hrad byl opakovaně zničen při osmanských vpádech v letech 1480, 1529 a 1683. Kníže Jan I. jej získal roku 1807 a obnova pokračovala od roku 1873 v duchu historismu. Reprezentativní bod: 48.092720,16.270370, zoom 17. Hero fotografie: Maria Enzersdorf - Burg Liechtenstein (3).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mariaenzersdorf.gv.at/Burg_Liechtenstein_7 ; https://www.burgliechtenstein.eu/en/the-castle/timeline/ ; https://www.burgliechtenstein.eu/en/ ; https://commons.wikimedia.org/wiki/File:Maria_Enzersdorf_-_Burg_Liechtenstein_(3).JPG",
+      "created_from": "SEO_SEQUENCE.md item 331",
       "discovery_scope": "global"
     },
     {
@@ -767,6 +867,100 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Horn v severozápadním Dolním Rakousku, na historické obchodní cestě. Písemné zmínky o sídle pocházejí přibližně z roku 1140; Rudolf Habsburský 13. srpna 1277 potvrdil městská práva, která podle města existovala již dříve. Téměř dva kilometry dlouhé městské opevnění bylo dokončeno kolem roku 1400; dochovaný systém zahrnuje hradby, parkány, bašty a brány. Hlavní náměstí Hauptplatz je charakteristické svou rozlohou, měšťanskými domy, pranýřem, kašnami a komplexem Grätzl z 15. století. Farní kostel sv. Štěpána má románské východní věže z 12. století, raně gotický chór ze 14. století a pozdně gotickou loď z let 1491–1515; vedle kostela stojí karner ze 13. století. Krahuletzovo muzeum uchovává sbírky geologie, paleontologie a archeologie; před přibližně 22 miliony let zdejší oblast pokrývalo moře. Reprezentativní mapový bod Hauptplatz 48.64313,15.81631; mapový výřez zoom 16. Hero fotografie: Haeferl, Eggenburg - Pfarrkirche hl Stephanus und Stadtmauer.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.eggenburg.gv.at/Geschichte ; https://www.eggenburg.gv.at/Stadtmauer ; https://www.eggenburg.gv.at/Hauptplatz ; https://www.eggenburg.gv.at/Pfarrkirche_St_Stephan ; https://www.krahuletzmuseum.at/ausstellungen/ ; https://www.krahuletzmuseum.at/en/2018/11/26/fossils-witnesses-of-life/ ; https://commons.wikimedia.org/wiki/File:Eggenburg_-_Pfarrkirche_hl_Stephanus_und_Stadtmauer.jpg.",
       "created_from": "SEO_SEQUENCE.md item 301",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-erlaufsee",
+      "name": "Erlaufsee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/erlaufsee",
+      "source_file": "functions/[lang]/places/austria/erlaufsee.js",
+      "coordinates": {
+        "lat": 47.79269,
+        "lon": 15.27172
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erlaufsee",
+        "de": "Erlaufsee",
+        "en": "Lake Erlauf",
+        "es": "Lago Erlaufsee",
+        "fr": "Lac Erlaufsee",
+        "it": "Lago Erlaufsee",
+        "nl": "Erlaufsee"
+      },
+      "aliases": [
+        "Erlaufsee",
+        "Erlafsee",
+        "Lake Erlauf",
+        "Lago Erlaufsee",
+        "Lac Erlaufsee",
+        "Erlaufsee Mariazell",
+        "Erlaufsee Mitterbach"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – horské jezero na hranici Dolního Rakouska a Štýrska, přibližně 3 km severozápadně od Mariazellu a pod Gemeindealpe. Hranice spolkových zemí prochází přímo jezerem; protéká jím horní tok Große Erlauf. Vodní plocha má přibližně 58 ha, délku asi 1,5 km a maximální hloubku kolem 38 m; nadmořská výška hladiny se podle zdrojů pohybuje přibližně kolem 827–835 m. Je oblíbené pro koupání, potápění, rybaření, plavbu na člunech a pěší okruh kolem břehu. Severní břeh navazuje na evropské chráněné území Ötscher-Dürrenstein. Reprezentativní mapový bod 47.79269,15.27172 odpovídá poloze jezera podle mapových dat; mapový výřez zoom 14. Hero fotografie: Thomas2006, Erlaufsee mit Gemeindealpe.JPG, Wikimedia Commons, autor uvolnil dílo do public domain. Zdroje: https://www.erlaufsee.eu/erlaufsee.html ; https://www.naturpark-oetscher.at/en/ausflug-freizeit/lake-erlauf ; https://www.mariazell.at/sommer/der-erlaufsee/ ; https://www.ages.at/fileadmin/badegewaesser/pdf/AT2230001800140010.pdf ; https://commons.wikimedia.org/wiki/File:Erlaufsee_mit_Gemeindealpe.JPG. Protože jezero leží na hranici Dolního Rakouska a Štýrska, nemá jedinou regionální rodičovskou stránku; zůstává samostatnou destinací v globální síti objevování.",
+      "created_from": "SEO_SEQUENCE.md item 322"
+    },
+    {
+      "id": "at-falkenschlucht",
+      "name": "Falkenschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/falkenschlucht",
+      "source_file": "functions/[lang]/places/austria/falkenschlucht.js",
+      "coordinates": {
+        "lat": 47.86336,
+        "lon": 15.443998
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Falkenschlucht",
+        "de": "Falkenschlucht",
+        "en": "Falkenschlucht Gorge",
+        "es": "Garganta Falkenschlucht",
+        "fr": "Gorges de Falkenschlucht",
+        "it": "Gola della Falkenschlucht",
+        "nl": "Falkenschluchtkloof"
+      },
+      "aliases": [
+        "Falkenschlucht bei Türnitz",
+        "Falkenschlucht mit Nixluke",
+        "Falkenschlucht Türnitz",
+        "Falkenschlucht Gorge",
+        "Falkenschluchtklamm"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace a přírodní památka jižně od Türnitzu v Dolním Rakousku. Soutěska na Retzbachu je přibližně 600 m dlouhá, 6–20 m široká a její skalní stěny dosahují až 100 m; průchod zabere přibližně 30 minut. Falkenschlucht a Nixhöhle byly vyhlášeny přírodní památkou roku 1957. K Nixhöhle vede asi desetiminutová odbočka, u vstupu se nachází také Innerebengrotte s celoročně tekoucím pramenem. Přístup od parkoviště Eisernes Tor vede podél Retzbachu přibližně hodinu pěšky. Reprezentativní bod 47.863360,15.443998 je ověřen geolokací fotografie Falkenschlucht na Wikimedia Commons; mapový zoom 16. Hero fotografie: Duke of W4, Falkenschlucht bei Türnitz 01 2015-06.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.tuernitz.gv.at/Tourismus/Entdecken/Falkenschlucht ; https://www.niederoesterreich.at/ausflug-freizeit/falkenschlucht-tuernitz ; https://commons.wikimedia.org/wiki/File:Falkenschlucht_bei_Türnitz_01_2015-06.jpg Protože Türnitz zatím nemá vlastní registrovanou landing page, je Falkenschlucht vedena jako samostatná destinace v globální síti objevování.",
+      "created_from": "SEO_SEQUENCE.md item 321",
       "discovery_scope": "global"
     },
     {
@@ -1239,6 +1433,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Bruck an der Leitha v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Hauptplatz 48.147520,16.941030; mapový zoom 16. Počátky města jsou spojeny s hradem Heimenburg na Schlossbergu; tradičně uváděný rok založení je 1050. Ve 13. století vzniklo mimořádné opevnění: přibližně 2,5 km hradeb, patnáct věží a tři městské brány. Wienertor bylo postaveno kolem 1230/40 a později zvýšeno o obranná patra; Ungartor je nejstarší bránou. Město utrpělo těžký útok roku 1683. Hainburg leží mezi Vídní a Bratislavou u Dunaje a v blízkosti národního parku Donau-Auen; smlouva o jeho založení byla podepsána na Schlossbergu 27. 10. 1996. Hero fotografie: Dguendel, Hainburg an der Donau, Wienerstraße und Wiener Tor.jpg, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.hainburg-donau.gv.at/Mittelalterstadt_Hainburg_a_d_Donau ; https://www.hainburg-donau.gv.at/Gastronomie_Tourismus/Gastronomie_Tourismus/Sehenswuerdigkeiten ; https://stadtmauerstaedte.at/stadt/hainburg/ ; https://www.donau.com/ausflug-freizeit/mittelalterstadt-hainburg ; https://commons.wikimedia.org/wiki/File:Hainburg_an_der_Donau,_Wienerstraße_und_Wiener_Tor.jpg.",
       "created_from": "SEO_SEQUENCE.md item 282"
+    },
+    {
+      "id": "at-hainfeld",
+      "name": "Hainfeld",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hainfeld",
+      "source_file": "functions/[lang]/places/austria/hainfeld.js",
+      "coordinates": {
+        "lat": 48.03475,
+        "lon": 15.77316
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hainfeld",
+        "de": "Hainfeld",
+        "en": "Hainfeld",
+        "es": "Hainfeld",
+        "fr": "Hainfeld",
+        "it": "Hainfeld",
+        "nl": "Hainfeld"
+      },
+      "aliases": [
+        "Hainfeld",
+        "Hainfeld, Austria",
+        "Hainfeld, Lower Austria",
+        "Hainfeld, Niederösterreich",
+        "Hainfeld im Gölsental"
+      ],
+      "editorial_notes": "Městská destinace v okrese Lilienfeld v Dolním Rakousku, v údolí Gölsen. První písemná zmínka o názvu Hainfeld je z roku 1122; roku 1180 je v městské historii připomínán jako trh. Železářství a výroba kos se promítly do znaku uděleného Rudolfem II. roku 1583. V hostinci Zehetner se na přelomu let 1888/1889 konal pod vedením Victora Adlera sjednocovací sjezd rakouské sociální demokracie. Městská práva získal Hainfeld roku 1928. Na konci druhé světové války bylo město těžce poničeno; poškozena byla radnice v bývalé budově spořitelny a zanikl městský archiv. V roce 2014 vzniklo HAINFELD|MUSEUM a kulturní trasa Kulturmeile s 25 interaktivními zastaveními. Rathaus byl postaven v letech 1906/1907. Reprezentativní bod 48.034750,15.773160 odpovídá radnici na Hauptstraße 5 / hlavnímu náměstí; mapový výřez zoom 16. Hero fotografie: Herzi Pinki, Rathaus Hainfeld 02.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://hainfeld.gv.at/Geschichte_1 ; https://www.hainfeld.gv.at/rathaus ; https://www.hainfeld.gv.at/hainfeldmuseum ; https://www.hainfeld.gv.at/Unser_Hainfeld/Freizeit_Tourismus/Sehenswuerdigkeiten ; https://www.niederoesterreich.at/gemeinde/hainfeld ; https://commons.wikimedia.org/wiki/File:Rathaus_Hainfeld_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 315"
     },
     {
       "id": "at-hardegg",
@@ -1723,6 +1963,54 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-laa-an-der-thaya",
+      "name": "Laa an der Thaya",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/laa-an-der-thaya",
+      "source_file": "functions/[lang]/places/austria/laa-an-der-thaya.js",
+      "coordinates": {
+        "lat": 48.72096,
+        "lon": 16.38521
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Laa an der Thaya",
+        "de": "Laa an der Thaya",
+        "en": "Laa an der Thaya",
+        "es": "Laa an der Thaya",
+        "fr": "Laa an der Thaya",
+        "it": "Laa an der Thaya",
+        "nl": "Laa an der Thaya"
+      },
+      "aliases": [
+        "Laa an der Thaya",
+        "Laa",
+        "Laa an der Thaya Austria",
+        "Laa an der Thaya Lower Austria",
+        "Láva nad Dyjí",
+        "Laa an der Thaya Weinviertel",
+        "Stadt Laa an der Thaya"
+      ],
+      "editorial_notes": "Město v okrese Mistelbach v Dolním Rakousku, poblíž české hranice, v oblasti Weinviertel. Osada doložena roku 1150; ve 13. století opevněna za Babenberků a Leopolda VI. Historické centrum má pravidelný půdorys a velký Stadtplatz. Hrad Laa ze 13. století, Butterfassturm (pozdně gotická přestavba kolem 1500), zbytky městských hradeb a Reckturm. Nová radnice od Paula Pranga z let 1898–1899 v historizujícím stylu. Městské právo k vaření piva doloženo roku 1454. Reprezentativní mapový bod: Rathaus/Stadtplatz, 48.72096,16.38521, zoom 17. Hero fotografie: Burganlage 130537 in A-2136 Laa an der Thaya.jpg, Robert Heilinger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.laa.at/Leben_Wohnen/Interessantes_Wissenswertes/Geschichte ; https://www.laa.at/de/Sehenswuerdigkeiten ; https://www.laa.at/Freizeit_Kultur/Kultur/Burg_Laa/Burg-Geschichte_in_Zahlen ; https://www.laa.at/Willkommen_in_der_Burg_Laa_1 ; https://commons.wikimedia.org/wiki/File:Burganlage_130537_in_A-2136_Laa_an_der_Thaya.jpg",
+      "created_from": "SEO_SEQUENCE.md item 327",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-leobendorf",
       "name": "Leobendorf",
       "country_code": "AT",
@@ -1955,6 +2243,54 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-maria-taferl",
+      "name": "Maria Taferl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-taferl",
+      "source_file": "functions/[lang]/places/austria/maria-taferl.js",
+      "coordinates": {
+        "lat": 48.22547,
+        "lon": 15.15839
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Taferl",
+        "de": "Maria Taferl",
+        "en": "Maria Taferl",
+        "es": "Maria Taferl",
+        "fr": "Maria Taferl",
+        "it": "Maria Taferl",
+        "nl": "Maria Taferl"
+      },
+      "aliases": [
+        "Maria Taferl",
+        "Wallfahrtsort Maria Taferl",
+        "Maria Taferl pilgrimage basilica",
+        "Wallfahrtsbasilika Maria Taferl",
+        "Maria Taferl, Lower Austria",
+        "Maria Taferl, Niederösterreich",
+        "Basilika Maria Taferl"
+      ],
+      "editorial_notes": "Tržní obec a významné mariánské poutní místo na vyvýšené terase nad Dunajem v krajině Nibelungengau. Poutní tradice se váže k dubu a vyprávění o uzdravení pastýře Thomase Pachmanna roku 1633; základní kámen poutního kostela byl položen 1660 a bazilika vysvěcena 1724. Na stavbě se podíleli Georg Gerstenbrand, Carlo Lurago a Jakob Prandtauer; kopuli navrhl Prandtauer. Interiér zdobí fresky Antonia Beduzziho a oltářní obrazy Martina Johanna Schmidta (Kremser Schmidt). Reprezentativní mapový bod: poutní bazilika a historické jádro, 48.22547,15.15839, zoom 17. Hero fotografie: Maria Taferl - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.maria-taferl.gv.at/Maria_Taferl_1 ; https://www.mariataferl.at/Tourismus/Sehenswuerdigkeiten/Basilika ; https://www.basilika.at/info/baugeschichte/index.html ; https://commons.wikimedia.org/wiki/File:Maria_Taferl_-_Ortsansicht.JPG",
+      "created_from": "SEO_SEQUENCE.md item 326",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-mautern-an-der-donau",
       "name": "Mautern an der Donau",
       "country_code": "AT",
@@ -2094,6 +2430,56 @@
       "created_from": "SEO_SEQUENCE.md item 264"
     },
     {
+      "id": "at-mitterbach-am-erlaufsee",
+      "name": "Mitterbach am Erlaufsee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mitterbach-am-erlaufsee",
+      "source_file": "functions/[lang]/places/austria/mitterbach-am-erlaufsee.js",
+      "coordinates": {
+        "lat": 47.81473,
+        "lon": 15.29574
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mitterbach am Erlaufsee",
+        "de": "Mitterbach am Erlaufsee",
+        "en": "Mitterbach am Erlaufsee",
+        "es": "Mitterbach am Erlaufsee",
+        "fr": "Mitterbach am Erlaufsee",
+        "it": "Mitterbach am Erlaufsee",
+        "nl": "Mitterbach am Erlaufsee"
+      },
+      "aliases": [
+        "Mitterbach am Erlaufsee",
+        "Mitterbach",
+        "Mitterbach-Seerotte",
+        "Mitterbach, Lower Austria",
+        "Mitterbach, Niederösterreich",
+        "Gemeinde Mitterbach am Erlaufsee",
+        "Mitterbach im Bezirk Lilienfeld",
+        "Mitterbach Mariazellerland",
+        "Mitterbach Gemeindealpe"
+      ],
+      "editorial_notes": "Samostatná městská destinace Mitterbach am Erlaufsee v okrese Lilienfeld v Dolním Rakousku, v sousedství štýrského Mariazellu. Obec leží v horské krajině pod Ötscherem; hlavní sídlo je v nadmořské výšce 789 m a obecní území má přibližně 67 km². Její výraznou kulturní identitou je evangelická farnost založená roku 1784 po tolerančním patentu Josefa II.; modlitebna byla vysvěcena o Vánocích 1785 a věž přibyla roku 1849. Předcházelo tomu osídlení evangelickými dřevorubci ze Salzkammergutu od poloviny 18. století. Hlavní přírodní dominanty tvoří Gemeindealpe (1 626 m), jezero Erlaufsee a přírodní park Ötscher-Tormäuer. Mitterbach obsluhuje Mariazellerbahn a funguje jako výchozí bod pro pěší a horské aktivity. Reprezentativní mapový bod 47.814730,15.295740 odpovídá centru obce u Gemeindeamtu; mapový výřez zoom 16. Hero fotografie: Haeferl, Mitterbach am Erlaufsee - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mitterbach.at/ ; https://www.mitterbach.gv.at/ ; https://www.evangmitterbach.at/?page_id=1744 ; https://www.niederoesterreich.at/ausflug-freizeit/evangelische-pfarrkirche-mitterbach ; https://www.mariazellerbahn.at/stationen ; https://commons.wikimedia.org/wiki/File:Mitterbach_am_Erlaufsee_-_Ortsansicht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 318"
+    },
+    {
       "id": "at-moedling",
       "name": "Mödling",
       "country_code": "AT",
@@ -2139,6 +2525,56 @@
       ],
       "editorial_notes": "Významné okresní město a sídlo okresu Mödling v Dolním Rakousku na okraji Wienerwaldu, jižně od Vídně. První písemná zmínka pochází z 8. září 903 a uvádí podobu jména Medilihha. Ve 12. století bylo sídlem vedlejší větve Babenberků a významným obchodním a řemeslným centrem. Městská práva získalo 18. listopadu 1875. Dominantou historického centra je pozdně gotický trojlodní kostel sv. Otmara (St. Othmar), stavěný v letech 1454–1523; sousední románský karner je nejstarší dochovanou stavbou města. Ludwig van Beethoven pobýval v Mödlingu v letech 1818–1820 a pracoval zde mimo jiné na Missa solemnis. Arnold Schönberg žil v Bernhardgasse 6 v letech 1918–1925 a zde rozvíjel dvanáctitónovou kompoziční metodu. Reprezentativní mapový bod: historické centrum 48.085533,16.281657, zoom 17. Hero fotografie: C.Stadler/Bwag, Mödling - St.-Othmar-Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.moedling.at/Erste_urkundliche_Erwaehnung_Moedlings ; https://www.moedling.at/Pfarrkirche_St_Othmar ; https://www.moedling.at/Beethovenhaus_Hafnerhaus ; https://www.moedling.at/Schoenberg-Haus_Gedenkstock_15 ; https://commons.wikimedia.org/wiki/File:M%C3%B6dling_-_St.-Othmar-Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 265"
+    },
+    {
+      "id": "at-muckenkogel-hinteralm",
+      "name": "Muckenkogel a Hinteralm",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/muckenkogel-hinteralm",
+      "source_file": "functions/[lang]/places/austria/muckenkogel-hinteralm.js",
+      "coordinates": {
+        "lat": 47.9762,
+        "lon": 15.609
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Muckenkogel a Hinteralm",
+        "de": "Muckenkogel und Hinteralm",
+        "en": "Muckenkogel and Hinteralm",
+        "es": "Muckenkogel y Hinteralm",
+        "fr": "Muckenkogel et Hinteralm",
+        "it": "Muckenkogel e Hinteralm",
+        "nl": "Muckenkogel en Hinteralm"
+      },
+      "aliases": [
+        "Muckenkogel",
+        "Hinteralm",
+        "Hinteralpe",
+        "Muckenkogel-Hinteralm",
+        "Muckenkogel and Hinteralm",
+        "Muckenkogel und Hinteralm",
+        "Traisnerhütte",
+        "Traisner Hütte",
+        "Zdarsky-Berg Muckenkogel",
+        "Kloster Hinteralpe"
+      ],
+      "editorial_notes": "Samostatná přírodní horská destinace tvořená vrcholy Muckenkogel (1 248 m) a Hinteralm (1 313 m) v Gutensteinských Alpách nad Lilienfeldem; discovery_scope global, nikoli lokální památkový cluster. Mathias Zdarsky zde 19. března 1905 uspořádal první Torlauf (slalomový závod) v historii alpského lyžování. Mathias-Zdarsky-Panoramaweg vede od horní stanice sedačkové lanovky přes Muckenkogel a Hinteralm a vrací se přes Klosteralm, přibližně 2,5 hodiny. Od horní stanice k Traisnerhütte na Hinteralm přibližně 45 minut pěšky; z Lilienfeldu asi 2,5 hodiny. Reprezentativní mapový střed 47.9762,15.6090 (mezi vrcholy), zoom 14. Hero fotografie: WA-Wien, MuckenkogelHinteralm.jpg, Wikimedia Commons, CC BY-SA 3.0; fotografie zachycuje Muckenkogel vlevo a Traisener Hinteralm vpravo ze západu. Zdroje: https://www.sessellift-lilienfeld.at/wandern ; https://www.lilienfeld.at/Wandern_im_waldreichsten_Bezirk ; https://www.mostviertel.at/ausflug-freizeit/hinteralm-gipfel ; https://www.mostviertel.at/ausflug-freizeit/zdarsky-berg-muckenkogel-gipfel ; https://traisnerhuette.naturfreunde.at/ ; https://commons.wikimedia.org/wiki/File:MuckenkogelHinteralm.jpg"
     },
     {
       "id": "at-museumsquartier",
@@ -2285,6 +2721,201 @@
       ],
       "editorial_notes": "Významné okresní město v jižním Dolním Rakousku, na okraji Steinfeldu u vstupu řeky Schwarzy do roviny. Archeologické nálezy dokládají osídlení od doby bronzové; v období přibližně 30–400 n. l. zde existovala rozsáhlá římská osada na Blätterstraße, důležité trase mezi Podunajím a alpskými zeměmi. První písemná zmínka pochází ze 17. prosince 1094 a vztahuje se k benediktinskému klášteru ve Vornbachu; název se podle městské historie vyvinul z „bei der niuwen kirchen“ (u nového kostela). Tržní a mincovní právo bylo potvrzeno roku 1136. Dominantou historického jádra je farní kostel Nanebevzetí Panny Marie (Mariae Himmelfahrt), s románskými pozůstatky z 13. století, raně gotickou trojlodní bazilikou ze 14. století a gotickým chórem z první poloviny 15. století; interiér má významné rokokové vybavení. Historický Hauptplatz zahrnuje renesanční měšťanské domy, gotickou kašnu a sloup Nejsvětější Trojice z roku 1725. Při požáru roku 1752 byly kostel a klášter téměř jedinými nepoškozenými stavbami. Neunkirchen získal městská práva 17. srpna 1920. Reprezentativní mapový bod: kostel Nanebevzetí 47.721510,16.080310, zoom 16. Hero fotografie: Robert F. Tobler, Parish Church Neunkirchen Lower Austria from SE on 2014-03-08.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.neunkirchen.gv.at/Geschichte ; https://www.neunkirchen.gv.at/Freizeit/Tourismus/Kulturparcours ; https://www.neunkirchen.gv.at/11_Roemisch-katholische_Pfarrkirche_Mariae_Himmelfahrt ; https://www.neunkirchen.gv.at/Freizeit/Tourismus ; https://commons.wikimedia.org/wiki/File:Parish_Church_Neunkirchen_Lower_Austria_from_SE_on_2014-03-08.jpg Neunkirchen je také sídlem okresní správy (Bezirkshauptmannschaft).",
       "created_from": "SEO_SEQUENCE.md item 266"
+    },
+    {
+      "id": "at-oetschergraeben",
+      "name": "Ötschergräben",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/oetschergraeben",
+      "source_file": "functions/[lang]/places/austria/oetschergraeben.js",
+      "coordinates": {
+        "lat": 47.844479,
+        "lon": 15.251282
+      },
+      "parent_id": "at-mitterbach-am-erlaufsee",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "nature",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ötschergräben",
+        "de": "Ötschergräben",
+        "en": "Ötschergräben",
+        "es": "Gargantas del Ötscher",
+        "fr": "Gorges de l’Ötscher",
+        "it": "Gole dell’Ötscher",
+        "nl": "Ötschergräben"
+      },
+      "aliases": [
+        "Ötschergräben",
+        "Die Ötschergräben",
+        "Ötscher Gorge",
+        "Ötscher Canyons",
+        "Gorges de l’Ötscher",
+        "Gole dell’Ötscher",
+        "Ötscherklamm",
+        "Ötschergraben",
+        "Ötschergräben Wienerbruck",
+        "Ötschergräben im Naturpark",
+        "Ötschergräben Naturpark Ötscher-Tormäuer"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace v přírodním parku Ötscher-Tormäuer. Soutěsky vznikaly působením Ötscherbachu a Erlaufu po tisíciletí; charakteristické jsou vápencové stěny, peřeje, lávky a vodopády Lassingfall, Mirafall a Schleierfall. Historické stezky navazují na práci dřevorubců a plavení dřeva. Hlavní přístup vede z Wienerbrucku od Ötscher-Basis; trasa může pokračovat k Mitterbachu, odkud je možné využít Mariazellerbahn. Reprezentativní bod 47.844479,15.251282 v prostoru soutěsek je doložen geolokací fotografie Ötscherbachu; mapový zoom 15. Hero foto: Haeferl, Naturpark Ötscher-Tormäuer - Ötscherbach - 02.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.naturpark-oetscher.at/die-oetschergraeben ; https://www.mostviertel.at/en/excursions/oetschergraeben ; https://www.mariazell.at/sommer/wandern/wanderwege/otschergraben/ ; https://commons.wikimedia.org/wiki/File:Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 320"
+    },
+    {
+      "id": "at-perchtoldsdorf",
+      "name": "Perchtoldsdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/perchtoldsdorf",
+      "source_file": "functions/[lang]/places/austria/perchtoldsdorf.js",
+      "coordinates": {
+        "lat": 48.11922,
+        "lon": 16.26508
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Perchtoldsdorf",
+        "de": "Perchtoldsdorf",
+        "en": "Perchtoldsdorf",
+        "es": "Perchtoldsdorf",
+        "fr": "Perchtoldsdorf",
+        "it": "Perchtoldsdorf",
+        "nl": "Perchtoldsdorf"
+      },
+      "aliases": [
+        "Perchtoldsdorf",
+        "Perchtoldsdorf, Lower Austria",
+        "Perchtoldsdorf, Niederösterreich",
+        "Perchtoldsdorf, Austria",
+        "Petersdorf",
+        "Marktgemeinde Perchtoldsdorf"
+      ],
+      "editorial_notes": "Historická Marktgemeinde jižně od Vídně v okrese Mödling na rozhraní Vídeňského lesa a vinařské oblasti Thermenlinie. Název Perchtoldsdorf je písemně doložen kolem roku 1140, jako tržní městečko roku 1308. Dominantou historického jádra je 60 m vysoký volně stojící pozdně gotický Wehrturm; stavba začala kolem 1450 a dokončena byla 1521. Věž stojí v opevněném areálu hradu a farního kostela sv. Augustina; fortifikace pomohla obyvatelům ubránit kostelní komplex při osmanském vpádu roku 1529. Vinařství je písemně doloženo od roku 1248. Historické náměstí doplňuje radnice, gotické a renesanční měšťanské domy a barokní morový sloup. Reprezentativní mapový bod Wehrturm/Marktplatz: 48.119220,16.265080, zoom 17. Hero fotografie: Perchtoldsdorf Wehrturm.JPG, Philippschaumann, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://perchtoldsdorf.at/english/City/History ; https://www.perchtoldsdorf.at/english/City/The_Sights_of_Perchtoldsdorf ; https://www.perchtoldsdorf.at/History_of_Viticulture ; https://commons.wikimedia.org/wiki/File:Perchtoldsdorf_Wehrturm.JPG",
+      "created_from": "SEO_SEQUENCE.md item 329",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-poechlarn",
+      "name": "Pöchlarn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/poechlarn",
+      "source_file": "functions/[lang]/places/austria/poechlarn.js",
+      "coordinates": {
+        "lat": 48.2133,
+        "lon": 15.2075
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pöchlarn",
+        "de": "Pöchlarn",
+        "en": "Pöchlarn",
+        "es": "Pöchlarn",
+        "fr": "Pöchlarn",
+        "it": "Pöchlarn",
+        "nl": "Pöchlarn"
+      },
+      "aliases": [
+        "Pöchlarn",
+        "Poechlarn",
+        "Pöchlarn an der Donau",
+        "Poechlarn an der Donau",
+        "Pöchlarn, Lower Austria",
+        "Pöchlarn, Niederösterreich",
+        "Pöchlarn, Austria"
+      ],
+      "editorial_notes": "Historické město v okrese Melk na pravém břehu Dunaje, v krajině Nibelungengau. V římské době zde stálo opevněné Arelape u ústí Erlaufu; území daroval roku 832 Ludvík Němec řezenskému biskupství a jméno Bechlare je doloženo roku 1043. Město je tradičně ztotožňováno s Bechelaren z Písně o Nibelunzích, sídlem markraběte Rüdigera. V 16. století prosperovalo obchodem se železem a vínem; požár roku 1766 zničil velkou část města. Roku 1886 se zde narodil Oskar Kokoschka. Reprezentativní mapový bod: historické centrum s farním kostelem, 48.2133,15.2075, zoom 16. Hero fotografie: Pöchlarn an der Donau.jpg, Stadtgemeinde Pöchlarn, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.poechlarn.at/Stadtgeschichte ; https://www.poechlarn.at/Buergerservice/Wissenswertes ; https://www.niederoesterreich.at/gemeinde/poechlarn ; https://www.poechlarn.at/Oskar_Kokoschka_Geburtshaus ; https://commons.wikimedia.org/wiki/File:P%C3%B6chlarn_an_der_Donau.jpg",
+      "created_from": "SEO_SEQUENCE.md item 325",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-poysdorf",
+      "name": "Poysdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/poysdorf",
+      "source_file": "functions/[lang]/places/austria/poysdorf.js",
+      "coordinates": {
+        "lat": 48.66902,
+        "lon": 16.62958
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poysdorf",
+        "de": "Poysdorf",
+        "en": "Poysdorf",
+        "es": "Poysdorf",
+        "fr": "Poysdorf",
+        "it": "Poysdorf",
+        "nl": "Poysdorf"
+      },
+      "aliases": [
+        "Poysdorf",
+        "Poysdorf, Lower Austria",
+        "Poysdorf, Niederösterreich",
+        "Poysdorf, Austria",
+        "Weinstadt Poysdorf"
+      ],
+      "editorial_notes": "Město v severním Weinviertelu v okrese Mistelbach. První písemná zmínka 1194; vinařství doloženo od počátku 14. století. Riede Hermannschachern písemně doložena 1338. Tržní práva udělil Rudolf II. 4. května 1582, městská práva 1923. Dominantou je raně barokní farní kostel sv. Jana Křtitele, stavěný 1629–1635, vysvěcený 1640; věž přestavěna 1864. Historické sklepní uličky včetně Kellergstetten; Vino Versum zahájilo činnost 2007, WEIN+TRAUBEN Welt otevřena 2014. Reprezentativní mapový bod Josefsplatz, 48.66902,16.62958, zoom 17. Hero fotografie: Poysdorf - Kirche (3).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.poysdorf.at/Freizeit_Tourismus/Vino_Versum_Poysdorf_Tourismus/Geschichte_Kultur ; https://www.vinoversum.at/de/poysdorf/weinstadt-poysdorf/ ; https://www.weinviertel.at/gemeinde/poysdorf ; https://commons.wikimedia.org/wiki/File:Poysdorf_-_Kirche_(3).JPG",
+      "created_from": "SEO_SEQUENCE.md item 328"
     },
     {
       "id": "at-prater",
@@ -2529,6 +3160,53 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-schloss-grafenegg",
+      "name": "Schloss Grafenegg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schloss-grafenegg",
+      "source_file": "functions/[lang]/places/austria/schloss-grafenegg.js",
+      "coordinates": {
+        "lat": 48.4286325,
+        "lon": 15.7463439
+      },
+      "parent_id": "at-krems-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Grafenegg",
+        "de": "Schloss Grafenegg",
+        "en": "Grafenegg Castle",
+        "es": "Castillo de Grafenegg",
+        "fr": "Château de Grafenegg",
+        "it": "Castello di Grafenegg",
+        "nl": "Kasteel Grafenegg"
+      },
+      "aliases": [
+        "Schloss Grafenegg",
+        "Grafenegg Castle",
+        "Zámek Grafenegg",
+        "Castello di Grafenegg"
+      ],
+      "editorial_notes": "Samostatná památková destinace – zámek v obci Grafenegg, nikoli městská stránka. Pro navigační návrat a lokální skupinu používá nejbližší existující městskou landing page Krems an der Donau; parent_id je navigační uzel, nikoli tvrzení o administrativní příslušnosti. Osada Espersdorf s hospodářským dvorem a mlýnem je doložena roku 1294; po roce 1435 byl dvůr opevněn, kolem roku 1450 jej získal Ulrich von Grafeneck. Čtyřkřídlý areál vznikl v 17. století; hrabě August Ferdinand Breuner-Enckevoirt nechal v letech 1840–1880 pod vedením stavitele Leopolda Ernsta přestavět renesanční sídlo v romanticky historizujícím stylu. Areál zahrnuje 32hektarový krajinářský park, scénu Wolkenturm a Auditorium. Reprezentativní bod 48.4286325,15.7463439 odpovídá zámku; mapový zoom 16. Hero fotografie: Uoaei1, Grafenegg Schloss 20160819 01.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.grafenegg.com/de/schloss ; https://www.grafenegg.com/en/castle ; https://www.grafenegg.com/de/schlosspark ; https://www.grafenegg.gv.at/Buergerservice/Unser_Grafenegg ; https://www.grafenegg.gv.at/Schloss_Grafenegg ; https://commons.wikimedia.org/wiki/File:Grafenegg_Schloss_20160819_01.jpg Geografický bod byl ověřen vůči poloze chráněného objektu v datech Wikimedia Commons a nezávislým GPS záznamům.",
+      "created_from": "SEO_SEQUENCE.md item 314",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "at-schloss-hof",
       "name": "Schloss Hof",
       "country_code": "AT",
@@ -2575,6 +3253,53 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
       "created_from": "SEO_SEQUENCE.md item 292"
+    },
+    {
+      "id": "at-schlosspark-laxenburg",
+      "name": "Schlosspark Laxenburg",
+      "country_code": "AT",
+      "type": "historic_area",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schlosspark-laxenburg",
+      "source_file": "functions/[lang]/places/austria/schlosspark-laxenburg.js",
+      "coordinates": {
+        "lat": 48.065821,
+        "lon": 16.371597
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schlosspark Laxenburg",
+        "de": "Schlosspark Laxenburg",
+        "en": "Laxenburg Palace Park",
+        "es": "Parque palaciego de Laxenburg",
+        "fr": "Parc du château de Laxenburg",
+        "it": "Parco del castello di Laxenburg",
+        "nl": "Schlosspark Laxenburg"
+      },
+      "aliases": [
+        "Laxenburg Palace Park",
+        "Laxenburger Schlosspark",
+        "Laxenburg Castle Park",
+        "Schlosspark Laxenburg",
+        "Laxenburger Park",
+        "Laxenburg Palace Gardens"
+      ],
+      "editorial_notes": "Samostatná globální destinace typu historic_area pro chráněný historický krajinářský park v obci Laxenburg, okres Mödling, Dolní Rakousko. Nejstarší písemná zmínka o Laxenburgu pochází z roku 1217; Habsburkové získali areál roku 1306. Albrecht III. od konce 14. století rozšiřoval vodní hrad a budoval zahrady, rybníky a zvěřince. Za Josefa II. se park inspiroval anglickým krajinářským stylem a kolem roku 1783 byl otevřen veřejnosti. František II./I. pokračoval v přestavbě v letech 1798–1835; Franzensburg vznikla na ostrově zámeckého rybníka jako muzeum a reprezentativní stavba, nikoli obytný zámek. František Josef a Alžběta zde strávili líbánky roku 1854 v Blauer Hofu. Park má přibližně 250 ha, je památkově chráněn a součástí Natura 2000 Feuchte Ebene–Leithaauen. Reprezentativní bod: Franzensburg, 48.065821,16.371597; mapový výřez zoom 15. Hero foto: Schlosspark Laxenburg, Franzensburg 6.jpg, Anna Saini, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schloss-laxenburg.at/en/history-the-story-of-the-laxenburg-palace-complex/ ; https://www.schloss-laxenburg.at/en/highlights/ ; https://www.schloss-laxenburg.at/en/castle-park/ ; https://commons.wikimedia.org/wiki/File:Schlosspark_Laxenburg,_Franzensburg_6.jpg",
+      "created_from": "SEO_SEQUENCE.md item 330",
+      "discovery_scope": "global"
     },
     {
       "id": "at-schoenbrunn",
@@ -2722,6 +3447,98 @@
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu. Reprezentativní bod Hauptplatz 48.140330,16.477270; mapový výřez zoom 16. Římské jezdecké kastelum Ala Nova stálo na území dnešního Schwechatu; město bylo poprvé písemně zmíněno jako trh roku 1334. Franz Anton Dreher získal místní pivovar na konci 18. století; jeho syn Anton Dreher starší převedl výrobu na spodně kvašený ležák v roce 1840. Zámek Rothmühle v Rannersdorfu je doložen od 13. století; Mozart zde pobýval roku 1773 a od roku 1973 se zde konají Nestroyovy hry. Schwechat získal městská práva roku 1922, v roce 1938 byl připojen k Vídni a samostatnost obnovil roku 1954. Hero fotografie: C.Stadler/Bwag, Schwechat - Hauptplatz.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schwechat.gv.at/Geschichte ; https://www.schwechat.gv.at/Schwechats_Geschichte ; https://www.schwechat.gv.at/Das_Brauhausviertel ; https://www.schwechat.gv.at/Schloss_Rothmuehle_Geschichte ; https://commons.wikimedia.org/wiki/File:Schwechat_-_Hauptplatz.JPG.",
       "created_from": "SEO_SEQUENCE.md item 283",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-seegrotte-hinterbruehl",
+      "name": "Seegrotte Hinterbrühl",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/seegrotte-hinterbruehl",
+      "source_file": "functions/[lang]/places/austria/seegrotte-hinterbruehl.js",
+      "coordinates": {
+        "lat": 48.08619,
+        "lon": 16.25722
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seegrotte Hinterbrühl",
+        "de": "Seegrotte Hinterbrühl",
+        "en": "Seegrotte Hinterbrühl",
+        "es": "Seegrotte Hinterbrühl",
+        "fr": "Seegrotte Hinterbrühl",
+        "it": "Seegrotte Hinterbrühl",
+        "nl": "Seegrotte Hinterbrühl"
+      },
+      "aliases": [
+        "Seegrotte Hinterbrühl",
+        "Seegrotte",
+        "Schaubergwerk Seegrotte",
+        "Seegrotte Hinterbrühl show mine",
+        "Underground lake Hinterbrühl",
+        "Seegrotte Austria"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace: bývalý sádrovcový důl ve Wagnerkogelu u Hinterbrühlu v Dolním Rakousku. Těžba začala roku 1848; po průniku vody při odstřelu roku 1912 byl důl zatopen a provoz ukončen. Podzemní jezero leží přibližně 60 metrů pod povrchem a má rozlohu asi 6 200 m². Část areálu byla otevřena jako Schaubergwerk v roce 1932; za druhé světové války byly štoly využity pro skrytou výrobu letadel. Dnes jde o technickou památku navštěvovanou s průvodcem, včetně plavby lodí po jezeře. Reprezentativní bod: 48.086190,16.257220, zoom 17. Hero fotografie: Seegrotte Austria 06.JPG, Petr Vilgus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.noemuseen.at/museum/detail/schaubergwerk-seegrotte-hinterbruehl/ ; https://www.wienerwald.info/en/excursions/seegrotte-hinterbruehl ; https://www.hinterbruehl.com/Seegrotte_Hinterbruehl_-_Schaubergwerk_Seegrotte ; https://commons.wikimedia.org/wiki/File:Seegrotte_Austria_06.JPG",
+      "created_from": "SEO_SEQUENCE.md item 332",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-semmering",
+      "name": "Semmering",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/semmering",
+      "source_file": "functions/[lang]/places/austria/semmering.js",
+      "coordinates": {
+        "lat": 47.63313,
+        "lon": 15.83015
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semmering",
+        "de": "Semmering",
+        "en": "Semmering",
+        "es": "Semmering",
+        "fr": "Semmering",
+        "it": "Semmering",
+        "nl": "Semmering"
+      },
+      "aliases": [
+        "Semmering",
+        "Semmering am Pass",
+        "Semmering, Lower Austria",
+        "Semmering, Niederösterreich"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 333",
+      "editorial_notes": "Obec a alpské letovisko v okrese Neunkirchen v Dolním Rakousku. Hlavní sídlo leží přibližně v 950 m n. m. a obec byla založena roku 1919. Zásadní proměnu oblasti přinesla Semmeringská železnice, postavená v letech 1848–1854 podle projektu Carla Rittera von Ghega; 41km horská trať je od roku 1998 na seznamu UNESCO. Železniční spojení podnítilo vznik hotelové a vilové kolonie od roku 1879; Südbahnhotel otevřel roku 1882 a Panhans roku 1888. Reprezentativní bod: Gemeindeamt, Hochstraße 1, 47.633130, 15.830150; mapový výřez zoom 15. Hero fotografie: Veronika.szappanos, Wikimedia Commons, Semmering, Austria.jpg, CC BY-SA 4.0. Zdroje: https://semmering.at/en/tourism/sights/ ; https://semmering.at/en/tourism/world-cultural-heritage-semmering-railway/ ; https://semmering.at/en/our-community/history/ ; https://www.niederoesterreich.gv.at/noe/Semmering.html ; https://whc.unesco.org/en/list/785 ; https://commons.wikimedia.org/wiki/File:Semmering,_Austria.jpg."
     },
     {
       "id": "at-spanish-riding-school",
@@ -3070,6 +3887,56 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-stift-lilienfeld",
+      "name": "Zisterzienserstift Lilienfeld",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-lilienfeld",
+      "source_file": "functions/[lang]/places/austria/stift-lilienfeld.js",
+      "coordinates": {
+        "lat": 48.012944,
+        "lon": 15.598833
+      },
+      "parent_id": "at-lilienfeld",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cisterciácký klášter Lilienfeld",
+        "de": "Zisterzienserstift Lilienfeld",
+        "en": "Lilienfeld Abbey",
+        "es": "Abadía cisterciense de Lilienfeld",
+        "fr": "Abbaye cistercienne de Lilienfeld",
+        "it": "Abbazia cistercense di Lilienfeld",
+        "nl": "Cisterciënzerabdij Lilienfeld"
+      },
+      "aliases": [
+        "Zisterzienserstift Lilienfeld",
+        "Stift Lilienfeld",
+        "Lilienfeld Abbey",
+        "Cistercian Abbey of Lilienfeld",
+        "Abbaye de Lilienfeld",
+        "Abbazia di Lilienfeld",
+        "Kloster Lilienfeld"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro cisterciácké opatství v Lilienfeldu; není to druhá městská stránka. Založeno roku 1202 babenberským vévodou Leopoldem VI.; mniši přišli z Heiligenkreuzu. Bazilika je dlouhá 83 m a patří k největším kostelům Dolního Rakouska. Ve skriptoriu vznikl kolem roku 1340 rukopis Concordantiae caritatis spojený s opatem Ulrichem z Lilienfeldu. Knihovna z 18. století uchovává desítky tisíc svazků, 119 prvotisků a 226 rukopisů. Reprezentativní bod 48.012944,15.598833 odpovídá areálu opatství, potvrzený také metadaty fotografie na Wikimedia Commons; mapový zoom 17. Mateřské město a lokální památkový cluster: Lilienfeld (at-lilienfeld), skupina landmarks. Hero fotografie: Carsten Steger, Aerial image of Lilienfeld Abbey (view from the southwest).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lilienfeld_Abbey_(view_from_the_southwest).jpg",
+      "created_from": "SEO_SEQUENCE.md item 319"
+    },
+    {
       "id": "at-stockerau",
       "name": "Stockerau",
       "country_code": "AT",
@@ -3161,6 +4028,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu; účastní se globálního nearest-eight systému. Reprezentativní bod je u železničního muzea Das Heizhaus (48.325990, 16.671540), mapový výřez zoom 15. První písemná zmínka o Strasshofu pochází z roku 1115; moderní sídlo se rozvinulo kolem velkého seřaďovacího nádraží vybudovaného roku 1908. Seřaďovací provoz skončil roku 1959. V bývalém topírenském areálu působí od roku 1984 železniční muzeum Das Heizhaus, provozované 1. öSEK; hlavní budovou je historická topírna. Za druhé světové války bylo v okolí nádraží zřízeno sedm táborů nucené práce; místní Heimatmuseum sídlí v bývalé závodní kuchyni železničních zaměstnanců z roku 1918 a připomíná oběti nacistického režimu. Strasshof získal statut města v roce 2024. Hero fotografie: C.Stadler/Bwag, Strasshof - Eisenbahnmuseum.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.strasshofandernordbahn.gv.at/Unser_Strasshof/Geschichte ; https://www.strasshofandernordbahn.gv.at/Eisenbahnmuseum_-_Das_Heizhaus ; https://www.noemuseen.at/museum/detail/kulturhaus-strasshof-a-d-nordbahnheimatmuseum/ ; https://www.regionmarchfeld.at/region-marchfeld/mitgliedsgemeinden-der-region/strasshof-an-der-nordbahn/ ; https://commons.wikimedia.org/wiki/File:Strasshof_-_Eisenbahnmuseum.JPG",
       "created_from": "SEO_SEQUENCE.md item 290"
+    },
+    {
+      "id": "at-traisen",
+      "name": "Traisen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/traisen",
+      "source_file": "functions/[lang]/places/austria/traisen.js",
+      "coordinates": {
+        "lat": 48.04136,
+        "lon": 15.60919
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traisen",
+        "de": "Traisen",
+        "en": "Traisen",
+        "es": "Traisen",
+        "fr": "Traisen",
+        "it": "Traisen",
+        "nl": "Traisen"
+      },
+      "aliases": [
+        "Traisen",
+        "Traisen, Austria",
+        "Traisen, Lower Austria",
+        "Traisen, Niederösterreich",
+        "Marktgemeinde Traisen"
+      ],
+      "editorial_notes": "Městská destinace v okrese Lilienfeld v Dolním Rakousku, v údolí řeky Traisen. Název má podle obecní kroniky keltský původ v Tragisama. Místo je doloženo roku 1083, kdy se připomínají louky u řeky a dva mlýny; kostel sv. Jana existoval ve 12. století a po zničení roku 1683 byl obnoven roku 1684. Průmyslový rozvoj začal po převzetí hamru Georgem Fischerem roku 1833; od roku 1844 se vyrábějí tvarovky z temperované litiny. Železnice St. Pölten–Hainfeld byla dokončena roku 1877, Traisen získal status Marktgemeinde roku 1926. Na konci druhé světové války byl těžce poškozen. Dnešní charakter spojuje průmyslové dědictví, Via Sacra, cyklotrasy Traisental a moderní farní kostel s krucifixem ze 14. století z Annabergu. Reprezentativní mapový bod 48.041360,15.609190 odpovídá Gemeindeamt, Mariazeller Straße 78; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Traisen - Ortsansicht.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.traisen.gv.at/geschichte.php ; https://www.traisen.gv.at/fakten.php ; https://www.traisen.gv.at/gemeindeamt.php ; https://www.niederoesterreich.at/gemeinde/traisen ; https://commons.wikimedia.org/wiki/File:Traisen_-_Ortsansicht.JPG",
+      "created_from": "SEO_SEQUENCE.md item 316"
     },
     {
       "id": "at-traiskirchen",
@@ -3684,6 +4597,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
       "created_from": "SEO_SEQUENCE.md item 271",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-ybbs-an-der-donau",
+      "name": "Ybbs an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ybbs-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/ybbs-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.177373,
+        "lon": 15.084705
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ybbs an der Donau",
+        "de": "Ybbs an der Donau",
+        "en": "Ybbs an der Donau",
+        "es": "Ybbs an der Donau",
+        "fr": "Ybbs an der Donau",
+        "it": "Ybbs an der Donau",
+        "nl": "Ybbs an der Donau"
+      },
+      "aliases": [
+        "Ybbs an der Donau",
+        "Ybbs",
+        "Ybbs an der Donau, Lower Austria",
+        "Ybbs an der Donau, Niederösterreich",
+        "Ybbs, Austria",
+        "Ybbs an der Donau, Austria"
+      ],
+      "editorial_notes": "Samostatné historické město v okrese Melk v Dolním Rakousku na Dunaji. Středověké postavení vycházelo z obchodu, říční dopravy a výběru cla; roku 1274 je Ybbs doloženo mezi hlavními mýtními místy Dunaje a listina z roku 1317 je výslovně označuje za město. Historické jádro si zachovalo blízký kontakt s řekou; k reprezentativním stavbám patří gotický farní kostel dokončený roku 1512 a renesanční zámek. Elektrická tramvaj spojovala hlavní náměstí s nádražím v letech 1907–1953. Reprezentativní bod a mapový výřez: Hauptplatz, 48.177373,15.084705, zoom 17. Hero fotografie: Hauptplatz, Brunnen mit Prangermandl-Statue, Ybbs.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ybbs.gv.at/ybbs-die-stadt/leben-in-ybbs/stadtgeschichte-ybbs/ ; https://www.ybbs.gv.at/ybbs-die-stadt/historischer-ueberblick/ ; https://www.ybbs.gv.at/ybbs-die-stadt/tourismuskultur/ ; https://commons.wikimedia.org/wiki/File:Hauptplatz,_Brunnen_mit_Prangermandl-Statue,_Ybbs.jpg",
+      "created_from": "SEO_SEQUENCE.md item 324",
       "discovery_scope": "global"
     },
     {
@@ -25907,922 +26867,7 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-schloss-grafenegg",
-      "name": "Schloss Grafenegg",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/schloss-grafenegg",
-      "source_file": "functions/[lang]/places/austria/schloss-grafenegg.js",
-      "coordinates": {
-        "lat": 48.4286325,
-        "lon": 15.7463439
-      },
-      "parent_id": "at-krems-an-der-donau",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zámek Grafenegg",
-        "de": "Schloss Grafenegg",
-        "en": "Grafenegg Castle",
-        "es": "Castillo de Grafenegg",
-        "fr": "Château de Grafenegg",
-        "it": "Castello di Grafenegg",
-        "nl": "Kasteel Grafenegg"
-      },
-      "aliases": [
-        "Schloss Grafenegg",
-        "Grafenegg Castle",
-        "Zámek Grafenegg",
-        "Castello di Grafenegg"
-      ],
-      "editorial_notes": "Samostatná památková destinace – zámek v obci Grafenegg, nikoli městská stránka. Pro navigační návrat a lokální skupinu používá nejbližší existující městskou landing page Krems an der Donau; parent_id je navigační uzel, nikoli tvrzení o administrativní příslušnosti. Osada Espersdorf s hospodářským dvorem a mlýnem je doložena roku 1294; po roce 1435 byl dvůr opevněn, kolem roku 1450 jej získal Ulrich von Grafeneck. Čtyřkřídlý areál vznikl v 17. století; hrabě August Ferdinand Breuner-Enckevoirt nechal v letech 1840–1880 pod vedením stavitele Leopolda Ernsta přestavět renesanční sídlo v romanticky historizujícím stylu. Areál zahrnuje 32hektarový krajinářský park, scénu Wolkenturm a Auditorium. Reprezentativní bod 48.4286325,15.7463439 odpovídá zámku; mapový zoom 16. Hero fotografie: Uoaei1, Grafenegg Schloss 20160819 01.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.grafenegg.com/de/schloss ; https://www.grafenegg.com/en/castle ; https://www.grafenegg.com/de/schlosspark ; https://www.grafenegg.gv.at/Buergerservice/Unser_Grafenegg ; https://www.grafenegg.gv.at/Schloss_Grafenegg ; https://commons.wikimedia.org/wiki/File:Grafenegg_Schloss_20160819_01.jpg Geografický bod byl ověřen vůči poloze chráněného objektu v datech Wikimedia Commons a nezávislým GPS záznamům.",
-      "created_from": "SEO_SEQUENCE.md item 314",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-hainfeld",
-      "name": "Hainfeld",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/hainfeld",
-      "source_file": "functions/[lang]/places/austria/hainfeld.js",
-      "coordinates": {
-        "lat": 48.03475,
-        "lon": 15.77316
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hainfeld",
-        "de": "Hainfeld",
-        "en": "Hainfeld",
-        "es": "Hainfeld",
-        "fr": "Hainfeld",
-        "it": "Hainfeld",
-        "nl": "Hainfeld"
-      },
-      "aliases": [
-        "Hainfeld",
-        "Hainfeld, Austria",
-        "Hainfeld, Lower Austria",
-        "Hainfeld, Niederösterreich",
-        "Hainfeld im Gölsental"
-      ],
-      "editorial_notes": "Městská destinace v okrese Lilienfeld v Dolním Rakousku, v údolí Gölsen. První písemná zmínka o názvu Hainfeld je z roku 1122; roku 1180 je v městské historii připomínán jako trh. Železářství a výroba kos se promítly do znaku uděleného Rudolfem II. roku 1583. V hostinci Zehetner se na přelomu let 1888/1889 konal pod vedením Victora Adlera sjednocovací sjezd rakouské sociální demokracie. Městská práva získal Hainfeld roku 1928. Na konci druhé světové války bylo město těžce poničeno; poškozena byla radnice v bývalé budově spořitelny a zanikl městský archiv. V roce 2014 vzniklo HAINFELD|MUSEUM a kulturní trasa Kulturmeile s 25 interaktivními zastaveními. Rathaus byl postaven v letech 1906/1907. Reprezentativní bod 48.034750,15.773160 odpovídá radnici na Hauptstraße 5 / hlavnímu náměstí; mapový výřez zoom 16. Hero fotografie: Herzi Pinki, Rathaus Hainfeld 02.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://hainfeld.gv.at/Geschichte_1 ; https://www.hainfeld.gv.at/rathaus ; https://www.hainfeld.gv.at/hainfeldmuseum ; https://www.hainfeld.gv.at/Unser_Hainfeld/Freizeit_Tourismus/Sehenswuerdigkeiten ; https://www.niederoesterreich.at/gemeinde/hainfeld ; https://commons.wikimedia.org/wiki/File:Rathaus_Hainfeld_02.jpg",
-      "created_from": "SEO_SEQUENCE.md item 315"
-    },
-    {
-      "id": "at-traisen",
-      "name": "Traisen",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/traisen",
-      "source_file": "functions/[lang]/places/austria/traisen.js",
-      "coordinates": {
-        "lat": 48.04136,
-        "lon": 15.60919
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Traisen",
-        "de": "Traisen",
-        "en": "Traisen",
-        "es": "Traisen",
-        "fr": "Traisen",
-        "it": "Traisen",
-        "nl": "Traisen"
-      },
-      "aliases": [
-        "Traisen",
-        "Traisen, Austria",
-        "Traisen, Lower Austria",
-        "Traisen, Niederösterreich",
-        "Marktgemeinde Traisen"
-      ],
-      "editorial_notes": "Městská destinace v okrese Lilienfeld v Dolním Rakousku, v údolí řeky Traisen. Název má podle obecní kroniky keltský původ v Tragisama. Místo je doloženo roku 1083, kdy se připomínají louky u řeky a dva mlýny; kostel sv. Jana existoval ve 12. století a po zničení roku 1683 byl obnoven roku 1684. Průmyslový rozvoj začal po převzetí hamru Georgem Fischerem roku 1833; od roku 1844 se vyrábějí tvarovky z temperované litiny. Železnice St. Pölten–Hainfeld byla dokončena roku 1877, Traisen získal status Marktgemeinde roku 1926. Na konci druhé světové války byl těžce poškozen. Dnešní charakter spojuje průmyslové dědictví, Via Sacra, cyklotrasy Traisental a moderní farní kostel s krucifixem ze 14. století z Annabergu. Reprezentativní mapový bod 48.041360,15.609190 odpovídá Gemeindeamt, Mariazeller Straße 78; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Traisen - Ortsansicht.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.traisen.gv.at/geschichte.php ; https://www.traisen.gv.at/fakten.php ; https://www.traisen.gv.at/gemeindeamt.php ; https://www.niederoesterreich.at/gemeinde/traisen ; https://commons.wikimedia.org/wiki/File:Traisen_-_Ortsansicht.JPG",
-      "created_from": "SEO_SEQUENCE.md item 316"
-    },
-    {
-      "id": "at-annaberg",
-      "name": "Annaberg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/annaberg",
-      "source_file": "functions/[lang]/places/austria/annaberg.js",
-      "coordinates": {
-        "lat": 47.871659,
-        "lon": 15.376866
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Annaberg",
-        "de": "Annaberg",
-        "en": "Annaberg",
-        "es": "Annaberg",
-        "fr": "Annaberg",
-        "it": "Annaberg",
-        "nl": "Annaberg"
-      },
-      "aliases": [
-        "Annaberg",
-        "Annaberg, Austria",
-        "Annaberg, Lower Austria",
-        "Annaberg, Niederösterreich",
-        "Annaberg in Niederösterreich",
-        "Annaberg in NÖ",
-        "Gemeinde Annaberg",
-        "Annaberg, Bezirk Lilienfeld",
-        "Annaberg im Mostviertel",
-        "Annaberg, Mostviertel Alps"
-      ],
-      "editorial_notes": "Samostatná městská destinace Annaberg v okrese Lilienfeld v Dolním Rakousku (nikoli Annaberg-Lungötz v Salcbursku ani Annaberg-Buchholz v Sasku). Obec leží v Mostviertelských Alpách a její historická identita je spjata s poutní cestou do Mariazellu. Kolem roku 1202 daroval Leopold V. Tannberg cisterciáckému klášteru v Lilienfeldu; kolem roku 1217 vznikla osada s kaplí sv. Anny, kaple byla rozšířena roku 1327 a Annaberg se stal farností roku 1380. Poutní kostel sv. Anny má gotický chór a skupinu Anny Samotřetí, tradičně připisovanou Jakobu Kaschauerovi a datovanou kolem roku 1440. V osadě Schmelz se v letech 1751–1807 těžilo stříbro. Mariazellerbahn byla otevřena roku 1907; turistiku podpořila také chata na Tirolerkogelu. Přírodní zázemí tvoří Ötscher-Tormäuer a Lassingfall. Reprezentativní mapový bod 47.871659,15.376866 odpovídá poutnímu kostelu sv. Anny v centru Annarotte; mapový výřez zoom 16. Hero fotografie: Haeferl, Annaberg - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.annaberg.gv.at/Annabergs_Geschichte ; https://www.annaberg.gv.at/Tourismus/Kirche_Religion/Kirchen/Wallfahrtskirche_Annaberg ; https://www.annaberg.gv.at/Sehenswertes ; https://noe.gv.at/noe/Annaberg.html ; https://commons.wikimedia.org/wiki/File:Annaberg_-_Ortsansicht.jpg",
-      "created_from": "SEO_SEQUENCE.md item 317"
-    },
-    {
-      "id": "at-mitterbach-am-erlaufsee",
-      "name": "Mitterbach am Erlaufsee",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/mitterbach-am-erlaufsee",
-      "source_file": "functions/[lang]/places/austria/mitterbach-am-erlaufsee.js",
-      "coordinates": {
-        "lat": 47.81473,
-        "lon": 15.29574
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mitterbach am Erlaufsee",
-        "de": "Mitterbach am Erlaufsee",
-        "en": "Mitterbach am Erlaufsee",
-        "es": "Mitterbach am Erlaufsee",
-        "fr": "Mitterbach am Erlaufsee",
-        "it": "Mitterbach am Erlaufsee",
-        "nl": "Mitterbach am Erlaufsee"
-      },
-      "aliases": [
-        "Mitterbach am Erlaufsee",
-        "Mitterbach",
-        "Mitterbach-Seerotte",
-        "Mitterbach, Lower Austria",
-        "Mitterbach, Niederösterreich",
-        "Gemeinde Mitterbach am Erlaufsee",
-        "Mitterbach im Bezirk Lilienfeld",
-        "Mitterbach Mariazellerland",
-        "Mitterbach Gemeindealpe"
-      ],
-      "editorial_notes": "Samostatná městská destinace Mitterbach am Erlaufsee v okrese Lilienfeld v Dolním Rakousku, v sousedství štýrského Mariazellu. Obec leží v horské krajině pod Ötscherem; hlavní sídlo je v nadmořské výšce 789 m a obecní území má přibližně 67 km². Její výraznou kulturní identitou je evangelická farnost založená roku 1784 po tolerančním patentu Josefa II.; modlitebna byla vysvěcena o Vánocích 1785 a věž přibyla roku 1849. Předcházelo tomu osídlení evangelickými dřevorubci ze Salzkammergutu od poloviny 18. století. Hlavní přírodní dominanty tvoří Gemeindealpe (1 626 m), jezero Erlaufsee a přírodní park Ötscher-Tormäuer. Mitterbach obsluhuje Mariazellerbahn a funguje jako výchozí bod pro pěší a horské aktivity. Reprezentativní mapový bod 47.814730,15.295740 odpovídá centru obce u Gemeindeamtu; mapový výřez zoom 16. Hero fotografie: Haeferl, Mitterbach am Erlaufsee - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mitterbach.at/ ; https://www.mitterbach.gv.at/ ; https://www.evangmitterbach.at/?page_id=1744 ; https://www.niederoesterreich.at/ausflug-freizeit/evangelische-pfarrkirche-mitterbach ; https://www.mariazellerbahn.at/stationen ; https://commons.wikimedia.org/wiki/File:Mitterbach_am_Erlaufsee_-_Ortsansicht.jpg",
-      "created_from": "SEO_SEQUENCE.md item 318"
-    },
-    {
-      "id": "at-stift-lilienfeld",
-      "name": "Zisterzienserstift Lilienfeld",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/stift-lilienfeld",
-      "source_file": "functions/[lang]/places/austria/stift-lilienfeld.js",
-      "coordinates": {
-        "lat": 48.012944,
-        "lon": 15.598833
-      },
-      "parent_id": "at-lilienfeld",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Cisterciácký klášter Lilienfeld",
-        "de": "Zisterzienserstift Lilienfeld",
-        "en": "Lilienfeld Abbey",
-        "es": "Abadía cisterciense de Lilienfeld",
-        "fr": "Abbaye cistercienne de Lilienfeld",
-        "it": "Abbazia cistercense di Lilienfeld",
-        "nl": "Cisterciënzerabdij Lilienfeld"
-      },
-      "aliases": [
-        "Zisterzienserstift Lilienfeld",
-        "Stift Lilienfeld",
-        "Lilienfeld Abbey",
-        "Cistercian Abbey of Lilienfeld",
-        "Abbaye de Lilienfeld",
-        "Abbazia di Lilienfeld",
-        "Kloster Lilienfeld"
-      ],
-      "editorial_notes": "Samostatná památková landing page pro cisterciácké opatství v Lilienfeldu; není to druhá městská stránka. Založeno roku 1202 babenberským vévodou Leopoldem VI.; mniši přišli z Heiligenkreuzu. Bazilika je dlouhá 83 m a patří k největším kostelům Dolního Rakouska. Ve skriptoriu vznikl kolem roku 1340 rukopis Concordantiae caritatis spojený s opatem Ulrichem z Lilienfeldu. Knihovna z 18. století uchovává desítky tisíc svazků, 119 prvotisků a 226 rukopisů. Reprezentativní bod 48.012944,15.598833 odpovídá areálu opatství, potvrzený také metadaty fotografie na Wikimedia Commons; mapový zoom 17. Mateřské město a lokální památkový cluster: Lilienfeld (at-lilienfeld), skupina landmarks. Hero fotografie: Carsten Steger, Aerial image of Lilienfeld Abbey (view from the southwest).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lilienfeld_Abbey_(view_from_the_southwest).jpg",
-      "created_from": "SEO_SEQUENCE.md item 319"
-    },
-    {
-      "id": "at-oetschergraeben",
-      "name": "Ötschergräben",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/oetschergraeben",
-      "source_file": "functions/[lang]/places/austria/oetschergraeben.js",
-      "coordinates": {
-        "lat": 47.844479,
-        "lon": 15.251282
-      },
-      "parent_id": "at-mitterbach-am-erlaufsee",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "nature",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ötschergräben",
-        "de": "Ötschergräben",
-        "en": "Ötschergräben",
-        "es": "Gargantas del Ötscher",
-        "fr": "Gorges de l’Ötscher",
-        "it": "Gole dell’Ötscher",
-        "nl": "Ötschergräben"
-      },
-      "aliases": [
-        "Ötschergräben",
-        "Die Ötschergräben",
-        "Ötscher Gorge",
-        "Ötscher Canyons",
-        "Gorges de l’Ötscher",
-        "Gole dell’Ötscher",
-        "Ötscherklamm",
-        "Ötschergraben",
-        "Ötschergräben Wienerbruck",
-        "Ötschergräben im Naturpark",
-        "Ötschergräben Naturpark Ötscher-Tormäuer"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace v přírodním parku Ötscher-Tormäuer. Soutěsky vznikaly působením Ötscherbachu a Erlaufu po tisíciletí; charakteristické jsou vápencové stěny, peřeje, lávky a vodopády Lassingfall, Mirafall a Schleierfall. Historické stezky navazují na práci dřevorubců a plavení dřeva. Hlavní přístup vede z Wienerbrucku od Ötscher-Basis; trasa může pokračovat k Mitterbachu, odkud je možné využít Mariazellerbahn. Reprezentativní bod 47.844479,15.251282 v prostoru soutěsek je doložen geolokací fotografie Ötscherbachu; mapový zoom 15. Hero foto: Haeferl, Naturpark Ötscher-Tormäuer - Ötscherbach - 02.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.naturpark-oetscher.at/die-oetschergraeben ; https://www.mostviertel.at/en/excursions/oetschergraeben ; https://www.mariazell.at/sommer/wandern/wanderwege/otschergraben/ ; https://commons.wikimedia.org/wiki/File:Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",
-      "created_from": "SEO_SEQUENCE.md item 320"
-    },
-    {
-      "id": "at-falkenschlucht",
-      "name": "Falkenschlucht",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/falkenschlucht",
-      "source_file": "functions/[lang]/places/austria/falkenschlucht.js",
-      "coordinates": {
-        "lat": 47.86336,
-        "lon": 15.443998
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Falkenschlucht",
-        "de": "Falkenschlucht",
-        "en": "Falkenschlucht Gorge",
-        "es": "Garganta Falkenschlucht",
-        "fr": "Gorges de Falkenschlucht",
-        "it": "Gola della Falkenschlucht",
-        "nl": "Falkenschluchtkloof"
-      },
-      "aliases": [
-        "Falkenschlucht bei Türnitz",
-        "Falkenschlucht mit Nixluke",
-        "Falkenschlucht Türnitz",
-        "Falkenschlucht Gorge",
-        "Falkenschluchtklamm"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace a přírodní památka jižně od Türnitzu v Dolním Rakousku. Soutěska na Retzbachu je přibližně 600 m dlouhá, 6–20 m široká a její skalní stěny dosahují až 100 m; průchod zabere přibližně 30 minut. Falkenschlucht a Nixhöhle byly vyhlášeny přírodní památkou roku 1957. K Nixhöhle vede asi desetiminutová odbočka, u vstupu se nachází také Innerebengrotte s celoročně tekoucím pramenem. Přístup od parkoviště Eisernes Tor vede podél Retzbachu přibližně hodinu pěšky. Reprezentativní bod 47.863360,15.443998 je ověřen geolokací fotografie Falkenschlucht na Wikimedia Commons; mapový zoom 16. Hero fotografie: Duke of W4, Falkenschlucht bei Türnitz 01 2015-06.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.tuernitz.gv.at/Tourismus/Entdecken/Falkenschlucht ; https://www.niederoesterreich.at/ausflug-freizeit/falkenschlucht-tuernitz ; https://commons.wikimedia.org/wiki/File:Falkenschlucht_bei_Türnitz_01_2015-06.jpg Protože Türnitz zatím nemá vlastní registrovanou landing page, je Falkenschlucht vedena jako samostatná destinace v globální síti objevování.",
-      "created_from": "SEO_SEQUENCE.md item 321",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-erlaufsee",
-      "name": "Erlaufsee",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/erlaufsee",
-      "source_file": "functions/[lang]/places/austria/erlaufsee.js",
-      "coordinates": {
-        "lat": 47.79269,
-        "lon": 15.27172
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Erlaufsee",
-        "de": "Erlaufsee",
-        "en": "Lake Erlauf",
-        "es": "Lago Erlaufsee",
-        "fr": "Lac Erlaufsee",
-        "it": "Lago Erlaufsee",
-        "nl": "Erlaufsee"
-      },
-      "aliases": [
-        "Erlaufsee",
-        "Erlafsee",
-        "Lake Erlauf",
-        "Lago Erlaufsee",
-        "Lac Erlaufsee",
-        "Erlaufsee Mariazell",
-        "Erlaufsee Mitterbach"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace – horské jezero na hranici Dolního Rakouska a Štýrska, přibližně 3 km severozápadně od Mariazellu a pod Gemeindealpe. Hranice spolkových zemí prochází přímo jezerem; protéká jím horní tok Große Erlauf. Vodní plocha má přibližně 58 ha, délku asi 1,5 km a maximální hloubku kolem 38 m; nadmořská výška hladiny se podle zdrojů pohybuje přibližně kolem 827–835 m. Je oblíbené pro koupání, potápění, rybaření, plavbu na člunech a pěší okruh kolem břehu. Severní břeh navazuje na evropské chráněné území Ötscher-Dürrenstein. Reprezentativní mapový bod 47.79269,15.27172 odpovídá poloze jezera podle mapových dat; mapový výřez zoom 14. Hero fotografie: Thomas2006, Erlaufsee mit Gemeindealpe.JPG, Wikimedia Commons, autor uvolnil dílo do public domain. Zdroje: https://www.erlaufsee.eu/erlaufsee.html ; https://www.naturpark-oetscher.at/en/ausflug-freizeit/lake-erlauf ; https://www.mariazell.at/sommer/der-erlaufsee/ ; https://www.ages.at/fileadmin/badegewaesser/pdf/AT2230001800140010.pdf ; https://commons.wikimedia.org/wiki/File:Erlaufsee_mit_Gemeindealpe.JPG. Protože jezero leží na hranici Dolního Rakouska a Štýrska, nemá jedinou regionální rodičovskou stránku; zůstává samostatnou destinací v globální síti objevování.",
-      "created_from": "SEO_SEQUENCE.md item 322"
-    },
-    {
-      "id": "at-muckenkogel-hinteralm",
-      "name": "Muckenkogel a Hinteralm",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/muckenkogel-hinteralm",
-      "source_file": "functions/[lang]/places/austria/muckenkogel-hinteralm.js",
-      "coordinates": {
-        "lat": 47.9762,
-        "lon": 15.609
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Muckenkogel a Hinteralm",
-        "de": "Muckenkogel und Hinteralm",
-        "en": "Muckenkogel and Hinteralm",
-        "es": "Muckenkogel y Hinteralm",
-        "fr": "Muckenkogel et Hinteralm",
-        "it": "Muckenkogel e Hinteralm",
-        "nl": "Muckenkogel en Hinteralm"
-      },
-      "aliases": [
-        "Muckenkogel",
-        "Hinteralm",
-        "Hinteralpe",
-        "Muckenkogel-Hinteralm",
-        "Muckenkogel and Hinteralm",
-        "Muckenkogel und Hinteralm",
-        "Traisnerhütte",
-        "Traisner Hütte",
-        "Zdarsky-Berg Muckenkogel",
-        "Kloster Hinteralpe"
-      ],
-      "editorial_notes": "Samostatná přírodní horská destinace tvořená vrcholy Muckenkogel (1 248 m) a Hinteralm (1 313 m) v Gutensteinských Alpách nad Lilienfeldem; discovery_scope global, nikoli lokální památkový cluster. Mathias Zdarsky zde 19. března 1905 uspořádal první Torlauf (slalomový závod) v historii alpského lyžování. Mathias-Zdarsky-Panoramaweg vede od horní stanice sedačkové lanovky přes Muckenkogel a Hinteralm a vrací se přes Klosteralm, přibližně 2,5 hodiny. Od horní stanice k Traisnerhütte na Hinteralm přibližně 45 minut pěšky; z Lilienfeldu asi 2,5 hodiny. Reprezentativní mapový střed 47.9762,15.6090 (mezi vrcholy), zoom 14. Hero fotografie: WA-Wien, MuckenkogelHinteralm.jpg, Wikimedia Commons, CC BY-SA 3.0; fotografie zachycuje Muckenkogel vlevo a Traisener Hinteralm vpravo ze západu. Zdroje: https://www.sessellift-lilienfeld.at/wandern ; https://www.lilienfeld.at/Wandern_im_waldreichsten_Bezirk ; https://www.mostviertel.at/ausflug-freizeit/hinteralm-gipfel ; https://www.mostviertel.at/ausflug-freizeit/zdarsky-berg-muckenkogel-gipfel ; https://traisnerhuette.naturfreunde.at/ ; https://commons.wikimedia.org/wiki/File:MuckenkogelHinteralm.jpg"
-    },
-    {
-      "id": "at-ybbs-an-der-donau",
-      "name": "Ybbs an der Donau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ybbs-an-der-donau",
-      "source_file": "functions/[lang]/places/austria/ybbs-an-der-donau.js",
-      "coordinates": {
-        "lat": 48.177373,
-        "lon": 15.084705
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ybbs an der Donau",
-        "de": "Ybbs an der Donau",
-        "en": "Ybbs an der Donau",
-        "es": "Ybbs an der Donau",
-        "fr": "Ybbs an der Donau",
-        "it": "Ybbs an der Donau",
-        "nl": "Ybbs an der Donau"
-      },
-      "aliases": [
-        "Ybbs an der Donau",
-        "Ybbs",
-        "Ybbs an der Donau, Lower Austria",
-        "Ybbs an der Donau, Niederösterreich",
-        "Ybbs, Austria",
-        "Ybbs an der Donau, Austria"
-      ],
-      "editorial_notes": "Samostatné historické město v okrese Melk v Dolním Rakousku na Dunaji. Středověké postavení vycházelo z obchodu, říční dopravy a výběru cla; roku 1274 je Ybbs doloženo mezi hlavními mýtními místy Dunaje a listina z roku 1317 je výslovně označuje za město. Historické jádro si zachovalo blízký kontakt s řekou; k reprezentativním stavbám patří gotický farní kostel dokončený roku 1512 a renesanční zámek. Elektrická tramvaj spojovala hlavní náměstí s nádražím v letech 1907–1953. Reprezentativní bod a mapový výřez: Hauptplatz, 48.177373,15.084705, zoom 17. Hero fotografie: Hauptplatz, Brunnen mit Prangermandl-Statue, Ybbs.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ybbs.gv.at/ybbs-die-stadt/leben-in-ybbs/stadtgeschichte-ybbs/ ; https://www.ybbs.gv.at/ybbs-die-stadt/historischer-ueberblick/ ; https://www.ybbs.gv.at/ybbs-die-stadt/tourismuskultur/ ; https://commons.wikimedia.org/wiki/File:Hauptplatz,_Brunnen_mit_Prangermandl-Statue,_Ybbs.jpg",
-      "created_from": "SEO_SEQUENCE.md item 324",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-poechlarn",
-      "name": "Pöchlarn",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/poechlarn",
-      "source_file": "functions/[lang]/places/austria/poechlarn.js",
-      "coordinates": {
-        "lat": 48.2133,
-        "lon": 15.2075
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pöchlarn",
-        "de": "Pöchlarn",
-        "en": "Pöchlarn",
-        "es": "Pöchlarn",
-        "fr": "Pöchlarn",
-        "it": "Pöchlarn",
-        "nl": "Pöchlarn"
-      },
-      "aliases": [
-        "Pöchlarn",
-        "Poechlarn",
-        "Pöchlarn an der Donau",
-        "Poechlarn an der Donau",
-        "Pöchlarn, Lower Austria",
-        "Pöchlarn, Niederösterreich",
-        "Pöchlarn, Austria"
-      ],
-      "editorial_notes": "Historické město v okrese Melk na pravém břehu Dunaje, v krajině Nibelungengau. V římské době zde stálo opevněné Arelape u ústí Erlaufu; území daroval roku 832 Ludvík Němec řezenskému biskupství a jméno Bechlare je doloženo roku 1043. Město je tradičně ztotožňováno s Bechelaren z Písně o Nibelunzích, sídlem markraběte Rüdigera. V 16. století prosperovalo obchodem se železem a vínem; požár roku 1766 zničil velkou část města. Roku 1886 se zde narodil Oskar Kokoschka. Reprezentativní mapový bod: historické centrum s farním kostelem, 48.2133,15.2075, zoom 16. Hero fotografie: Pöchlarn an der Donau.jpg, Stadtgemeinde Pöchlarn, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.poechlarn.at/Stadtgeschichte ; https://www.poechlarn.at/Buergerservice/Wissenswertes ; https://www.niederoesterreich.at/gemeinde/poechlarn ; https://www.poechlarn.at/Oskar_Kokoschka_Geburtshaus ; https://commons.wikimedia.org/wiki/File:P%C3%B6chlarn_an_der_Donau.jpg",
-      "created_from": "SEO_SEQUENCE.md item 325",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-maria-taferl",
-      "name": "Maria Taferl",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/maria-taferl",
-      "source_file": "functions/[lang]/places/austria/maria-taferl.js",
-      "coordinates": {
-        "lat": 48.22547,
-        "lon": 15.15839
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Maria Taferl",
-        "de": "Maria Taferl",
-        "en": "Maria Taferl",
-        "es": "Maria Taferl",
-        "fr": "Maria Taferl",
-        "it": "Maria Taferl",
-        "nl": "Maria Taferl"
-      },
-      "aliases": [
-        "Maria Taferl",
-        "Wallfahrtsort Maria Taferl",
-        "Maria Taferl pilgrimage basilica",
-        "Wallfahrtsbasilika Maria Taferl",
-        "Maria Taferl, Lower Austria",
-        "Maria Taferl, Niederösterreich",
-        "Basilika Maria Taferl"
-      ],
-      "editorial_notes": "Tržní obec a významné mariánské poutní místo na vyvýšené terase nad Dunajem v krajině Nibelungengau. Poutní tradice se váže k dubu a vyprávění o uzdravení pastýře Thomase Pachmanna roku 1633; základní kámen poutního kostela byl položen 1660 a bazilika vysvěcena 1724. Na stavbě se podíleli Georg Gerstenbrand, Carlo Lurago a Jakob Prandtauer; kopuli navrhl Prandtauer. Interiér zdobí fresky Antonia Beduzziho a oltářní obrazy Martina Johanna Schmidta (Kremser Schmidt). Reprezentativní mapový bod: poutní bazilika a historické jádro, 48.22547,15.15839, zoom 17. Hero fotografie: Maria Taferl - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.maria-taferl.gv.at/Maria_Taferl_1 ; https://www.mariataferl.at/Tourismus/Sehenswuerdigkeiten/Basilika ; https://www.basilika.at/info/baugeschichte/index.html ; https://commons.wikimedia.org/wiki/File:Maria_Taferl_-_Ortsansicht.JPG",
-      "created_from": "SEO_SEQUENCE.md item 326",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-laa-an-der-thaya",
-      "name": "Laa an der Thaya",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/laa-an-der-thaya",
-      "source_file": "functions/[lang]/places/austria/laa-an-der-thaya.js",
-      "coordinates": {
-        "lat": 48.72096,
-        "lon": 16.38521
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Laa an der Thaya",
-        "de": "Laa an der Thaya",
-        "en": "Laa an der Thaya",
-        "es": "Laa an der Thaya",
-        "fr": "Laa an der Thaya",
-        "it": "Laa an der Thaya",
-        "nl": "Laa an der Thaya"
-      },
-      "aliases": [
-        "Laa an der Thaya",
-        "Laa",
-        "Laa an der Thaya Austria",
-        "Laa an der Thaya Lower Austria",
-        "Láva nad Dyjí",
-        "Laa an der Thaya Weinviertel",
-        "Stadt Laa an der Thaya"
-      ],
-      "editorial_notes": "Město v okrese Mistelbach v Dolním Rakousku, poblíž české hranice, v oblasti Weinviertel. Osada doložena roku 1150; ve 13. století opevněna za Babenberků a Leopolda VI. Historické centrum má pravidelný půdorys a velký Stadtplatz. Hrad Laa ze 13. století, Butterfassturm (pozdně gotická přestavba kolem 1500), zbytky městských hradeb a Reckturm. Nová radnice od Paula Pranga z let 1898–1899 v historizujícím stylu. Městské právo k vaření piva doloženo roku 1454. Reprezentativní mapový bod: Rathaus/Stadtplatz, 48.72096,16.38521, zoom 17. Hero fotografie: Burganlage 130537 in A-2136 Laa an der Thaya.jpg, Robert Heilinger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.laa.at/Leben_Wohnen/Interessantes_Wissenswertes/Geschichte ; https://www.laa.at/de/Sehenswuerdigkeiten ; https://www.laa.at/Freizeit_Kultur/Kultur/Burg_Laa/Burg-Geschichte_in_Zahlen ; https://www.laa.at/Willkommen_in_der_Burg_Laa_1 ; https://commons.wikimedia.org/wiki/File:Burganlage_130537_in_A-2136_Laa_an_der_Thaya.jpg",
-      "created_from": "SEO_SEQUENCE.md item 327",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-poysdorf",
-      "name": "Poysdorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/poysdorf",
-      "source_file": "functions/[lang]/places/austria/poysdorf.js",
-      "coordinates": {
-        "lat": 48.66902,
-        "lon": 16.62958
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Poysdorf",
-        "de": "Poysdorf",
-        "en": "Poysdorf",
-        "es": "Poysdorf",
-        "fr": "Poysdorf",
-        "it": "Poysdorf",
-        "nl": "Poysdorf"
-      },
-      "aliases": [
-        "Poysdorf",
-        "Poysdorf, Lower Austria",
-        "Poysdorf, Niederösterreich",
-        "Poysdorf, Austria",
-        "Weinstadt Poysdorf"
-      ],
-      "editorial_notes": "Město v severním Weinviertelu v okrese Mistelbach. První písemná zmínka 1194; vinařství doloženo od počátku 14. století. Riede Hermannschachern písemně doložena 1338. Tržní práva udělil Rudolf II. 4. května 1582, městská práva 1923. Dominantou je raně barokní farní kostel sv. Jana Křtitele, stavěný 1629–1635, vysvěcený 1640; věž přestavěna 1864. Historické sklepní uličky včetně Kellergstetten; Vino Versum zahájilo činnost 2007, WEIN+TRAUBEN Welt otevřena 2014. Reprezentativní mapový bod Josefsplatz, 48.66902,16.62958, zoom 17. Hero fotografie: Poysdorf - Kirche (3).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.poysdorf.at/Freizeit_Tourismus/Vino_Versum_Poysdorf_Tourismus/Geschichte_Kultur ; https://www.vinoversum.at/de/poysdorf/weinstadt-poysdorf/ ; https://www.weinviertel.at/gemeinde/poysdorf ; https://commons.wikimedia.org/wiki/File:Poysdorf_-_Kirche_(3).JPG",
-      "created_from": "SEO_SEQUENCE.md item 328"
-    },
-    {
-      "id": "at-perchtoldsdorf",
-      "name": "Perchtoldsdorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/perchtoldsdorf",
-      "source_file": "functions/[lang]/places/austria/perchtoldsdorf.js",
-      "coordinates": {
-        "lat": 48.11922,
-        "lon": 16.26508
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Perchtoldsdorf",
-        "de": "Perchtoldsdorf",
-        "en": "Perchtoldsdorf",
-        "es": "Perchtoldsdorf",
-        "fr": "Perchtoldsdorf",
-        "it": "Perchtoldsdorf",
-        "nl": "Perchtoldsdorf"
-      },
-      "aliases": [
-        "Perchtoldsdorf",
-        "Perchtoldsdorf, Lower Austria",
-        "Perchtoldsdorf, Niederösterreich",
-        "Perchtoldsdorf, Austria",
-        "Petersdorf",
-        "Marktgemeinde Perchtoldsdorf"
-      ],
-      "editorial_notes": "Historická Marktgemeinde jižně od Vídně v okrese Mödling na rozhraní Vídeňského lesa a vinařské oblasti Thermenlinie. Název Perchtoldsdorf je písemně doložen kolem roku 1140, jako tržní městečko roku 1308. Dominantou historického jádra je 60 m vysoký volně stojící pozdně gotický Wehrturm; stavba začala kolem 1450 a dokončena byla 1521. Věž stojí v opevněném areálu hradu a farního kostela sv. Augustina; fortifikace pomohla obyvatelům ubránit kostelní komplex při osmanském vpádu roku 1529. Vinařství je písemně doloženo od roku 1248. Historické náměstí doplňuje radnice, gotické a renesanční měšťanské domy a barokní morový sloup. Reprezentativní mapový bod Wehrturm/Marktplatz: 48.119220,16.265080, zoom 17. Hero fotografie: Perchtoldsdorf Wehrturm.JPG, Philippschaumann, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://perchtoldsdorf.at/english/City/History ; https://www.perchtoldsdorf.at/english/City/The_Sights_of_Perchtoldsdorf ; https://www.perchtoldsdorf.at/History_of_Viticulture ; https://commons.wikimedia.org/wiki/File:Perchtoldsdorf_Wehrturm.JPG",
-      "created_from": "SEO_SEQUENCE.md item 329",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-schlosspark-laxenburg",
-      "name": "Schlosspark Laxenburg",
-      "country_code": "AT",
-      "type": "historic_area",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/schlosspark-laxenburg",
-      "source_file": "functions/[lang]/places/austria/schlosspark-laxenburg.js",
-      "coordinates": {
-        "lat": 48.065821,
-        "lon": 16.371597
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schlosspark Laxenburg",
-        "de": "Schlosspark Laxenburg",
-        "en": "Laxenburg Palace Park",
-        "es": "Parque palaciego de Laxenburg",
-        "fr": "Parc du château de Laxenburg",
-        "it": "Parco del castello di Laxenburg",
-        "nl": "Schlosspark Laxenburg"
-      },
-      "aliases": [
-        "Laxenburg Palace Park",
-        "Laxenburger Schlosspark",
-        "Laxenburg Castle Park",
-        "Schlosspark Laxenburg",
-        "Laxenburger Park",
-        "Laxenburg Palace Gardens"
-      ],
-      "editorial_notes": "Samostatná globální destinace typu historic_area pro chráněný historický krajinářský park v obci Laxenburg, okres Mödling, Dolní Rakousko. Nejstarší písemná zmínka o Laxenburgu pochází z roku 1217; Habsburkové získali areál roku 1306. Albrecht III. od konce 14. století rozšiřoval vodní hrad a budoval zahrady, rybníky a zvěřince. Za Josefa II. se park inspiroval anglickým krajinářským stylem a kolem roku 1783 byl otevřen veřejnosti. František II./I. pokračoval v přestavbě v letech 1798–1835; Franzensburg vznikla na ostrově zámeckého rybníka jako muzeum a reprezentativní stavba, nikoli obytný zámek. František Josef a Alžběta zde strávili líbánky roku 1854 v Blauer Hofu. Park má přibližně 250 ha, je památkově chráněn a součástí Natura 2000 Feuchte Ebene–Leithaauen. Reprezentativní bod: Franzensburg, 48.065821,16.371597; mapový výřez zoom 15. Hero foto: Schlosspark Laxenburg, Franzensburg 6.jpg, Anna Saini, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schloss-laxenburg.at/en/history-the-story-of-the-laxenburg-palace-complex/ ; https://www.schloss-laxenburg.at/en/highlights/ ; https://www.schloss-laxenburg.at/en/castle-park/ ; https://commons.wikimedia.org/wiki/File:Schlosspark_Laxenburg,_Franzensburg_6.jpg",
-      "created_from": "SEO_SEQUENCE.md item 330",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-burg-liechtenstein",
-      "name": "Burg Liechtenstein",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/burg-liechtenstein",
-      "source_file": "functions/[lang]/places/austria/burg-liechtenstein.js",
-      "coordinates": {
-        "lat": 48.09272,
-        "lon": 16.27037
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Liechtenstein",
-        "de": "Burg Liechtenstein",
-        "en": "Liechtenstein Castle",
-        "es": "Castillo de Liechtenstein",
-        "fr": "Château de Liechtenstein",
-        "it": "Castello di Liechtenstein",
-        "nl": "Kasteel Liechtenstein"
-      },
-      "aliases": [
-        "Burg Liechtenstein",
-        "Liechtenstein Castle",
-        "Burg Liechtenstein Maria Enzersdorf",
-        "Liechtenstein Castle Maria Enzersdorf",
-        "Liechtenstein Castle Lower Austria",
-        "Liechtenstein Castle Austria",
-        "Liechtenstein Castle near Vienna",
-        "Burg Liechtenstein near Mödling"
-      ],
-      "editorial_notes": "Samostatná globální památková destinace: románský hrad v obci Maria Enzersdorf, Dolní Rakousko. Počátky kolem roku 1135; Hugo z Liechtensteinu zde nechal postavit obrannou věž a kapli a je považován za předka knížecího rodu. Hrad byl opakovaně zničen při osmanských vpádech v letech 1480, 1529 a 1683. Kníže Jan I. jej získal roku 1807 a obnova pokračovala od roku 1873 v duchu historismu. Reprezentativní bod: 48.092720,16.270370, zoom 17. Hero fotografie: Maria Enzersdorf - Burg Liechtenstein (3).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mariaenzersdorf.gv.at/Burg_Liechtenstein_7 ; https://www.burgliechtenstein.eu/en/the-castle/timeline/ ; https://www.burgliechtenstein.eu/en/ ; https://commons.wikimedia.org/wiki/File:Maria_Enzersdorf_-_Burg_Liechtenstein_(3).JPG",
-      "created_from": "SEO_SEQUENCE.md item 331",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-seegrotte-hinterbruehl",
-      "name": "Seegrotte Hinterbrühl",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/seegrotte-hinterbruehl",
-      "source_file": "functions/[lang]/places/austria/seegrotte-hinterbruehl.js",
-      "coordinates": {
-        "lat": 48.08619,
-        "lon": 16.25722
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Seegrotte Hinterbrühl",
-        "de": "Seegrotte Hinterbrühl",
-        "en": "Seegrotte Hinterbrühl",
-        "es": "Seegrotte Hinterbrühl",
-        "fr": "Seegrotte Hinterbrühl",
-        "it": "Seegrotte Hinterbrühl",
-        "nl": "Seegrotte Hinterbrühl"
-      },
-      "aliases": [
-        "Seegrotte Hinterbrühl",
-        "Seegrotte",
-        "Schaubergwerk Seegrotte",
-        "Seegrotte Hinterbrühl show mine",
-        "Underground lake Hinterbrühl",
-        "Seegrotte Austria"
-      ],
-      "editorial_notes": "Samostatná globální památková destinace: bývalý sádrovcový důl ve Wagnerkogelu u Hinterbrühlu v Dolním Rakousku. Těžba začala roku 1848; po průniku vody při odstřelu roku 1912 byl důl zatopen a provoz ukončen. Podzemní jezero leží přibližně 60 metrů pod povrchem a má rozlohu asi 6 200 m². Část areálu byla otevřena jako Schaubergwerk v roce 1932; za druhé světové války byly štoly využity pro skrytou výrobu letadel. Dnes jde o technickou památku navštěvovanou s průvodcem, včetně plavby lodí po jezeře. Reprezentativní bod: 48.086190,16.257220, zoom 17. Hero fotografie: Seegrotte Austria 06.JPG, Petr Vilgus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.noemuseen.at/museum/detail/schaubergwerk-seegrotte-hinterbruehl/ ; https://www.wienerwald.info/en/excursions/seegrotte-hinterbruehl ; https://www.hinterbruehl.com/Seegrotte_Hinterbruehl_-_Schaubergwerk_Seegrotte ; https://commons.wikimedia.org/wiki/File:Seegrotte_Austria_06.JPG",
-      "created_from": "SEO_SEQUENCE.md item 332",
-      "discovery_scope": "global"
     }
   ],
-  "version": 715
+  "version": 716
 }
