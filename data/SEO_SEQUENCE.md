@@ -369,7 +369,7 @@ První společně potvrzené destinace v pořadí výroby:
 353. Burg Rappottenstein — HOTOVO
 272. Zwettl – včetně Stift Zwettl (klášter zahrnout do městské landing page) — HOTOVO
 354. Burgenland – regionální rozcestník — HOTOVO
-355. Neusiedl am See
+355. Neusiedl am See — HOTOVO
 356. Eisenstadt
 357. Mattersburg
 358. Oberpullendorf
