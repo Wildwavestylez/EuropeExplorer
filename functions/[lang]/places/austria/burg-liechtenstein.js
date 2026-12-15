@@ -21,7 +21,7 @@ const T = {
     "title": "Hrad Liechtenstein – románská pevnost u Vídně | Europe Explorer",
     "description": "Objevte hrad Liechtenstein v Maria Enzersdorfu: románské počátky kolem roku 1135, historistická obnova a prohlídky.",
     "kicker": "Rodový hrad knížat z Lichtenštejna",
-    "lead": "Na skalním výběžku nad Maria Enzersdorfem se zvedá hrad, jehož počátky sahají do 12. století. Románské jádro, stopy válečných zkázu a romantická obnova 19. století vyprávějí příběh rodu Liechtensteinů.",
+    "lead": "Na skalním výběžku nad Maria Enzersdorfem se zvedá hrad, jehož počátky sahají do 12. století. Románské jádro, stopy válečných pohrom a romantická obnova 19. století vyprávějí příběh rodu Liechtensteinů.",
     "support": "Najděte přesnou polohu hradu na mapě Europe Exploreru a prozkoumejte jižní okraj Vídeňského lesa.",
     "cta": "Najít hrad na mapě",
     "storyTitle": "Od románské věže k romantickému hradu",
@@ -85,7 +85,7 @@ const T = {
     "support": "Abre la ubicación exacta del castillo en el mapa de Europe Explorer y explora el extremo sur del Bosque de Viena.",
     "cta": "Encontrar el castillo en el mapa",
     "storyTitle": "De torre románica a castillo romántico",
-    "story": "El castillo de Liechtenstein se remonta a hacia 1135, cuando Hugo de Liechtenstein levantó una torre defensiva y una capilla sobre el espolón rocoso de Lichten Stain. Se le considera antepasado de la casa principesca. Las incursiones otomanas lo devastaron en 1480, lo destruyeron en 1529 y volvieron a dañarlo en 1683. En 1807, el príncipe Juan I de Liechtenstein adquirió las ruinas e inició su restauración. Desde 1873, las obras siguieron el historicismo del siglo XIX y dieron al castillo su actual aspecto romántico. No es una fortaleza medieval intacta, sino una reconstrucción singular que conserva elementos románicos. Hoy sigue ligada a la historia de la familia principesca y puede visitarse mediante recorridos guiados.",
+    "story": "El castillo de Liechtenstein se remonta a alrededor de 1135, cuando Hugo de Liechtenstein levantó una torre defensiva y una capilla sobre el espolón rocoso de Lichten Stain. Se le considera antepasado de la casa principesca. Las incursiones otomanas lo devastaron en 1480, lo destruyeron en 1529 y volvieron a dañarlo en 1683. En 1807, el príncipe Juan I de Liechtenstein adquirió las ruinas e inició su restauración. Desde 1873, las obras siguieron el historicismo del siglo XIX y dieron al castillo su actual aspecto romántico. No es una fortaleza medieval intacta, sino una reconstrucción singular que conserva elementos románicos. Hoy sigue ligada a la historia de la familia principesca y puede visitarse mediante recorridos guiados.",
     "factLabel": "¿Sabías que…?",
     "fact": "Hugo de Liechtenstein, vinculado a la fundación del castillo hacia 1135, es considerado antepasado de la familia principesca.",
     "imageAlt": "Vista sureste del castillo de Liechtenstein sobre Maria Enzersdorf",
@@ -105,7 +105,7 @@ const T = {
     "support": "Repérez précisément le château sur la carte Europe Explorer et découvrez la lisière sud du Wienerwald.",
     "cta": "Localiser le château sur la carte",
     "storyTitle": "De la tour romane au château romantique",
-    "story": "Le château de Liechtenstein remonte à 1135 environ, lorsque Hugo de Liechtenstein fit bâtir une tour défensive et une chapelle sur l’éperon rocheux de Lichten Stain. Il est considéré comme l’ancêtre de la maison princière. Les incursions ottomanes ravagèrent le château en 1480, le détruisirent en 1529 et l’endommagent de nouveau en 1683. En 1807, le prince Jean Ier de Liechtenstein acquit les ruines et lança leur restauration. À partir de 1873, les travaux suivirent l’historicisme du XIXe siècle et donnèrent au château son apparence romantique actuelle. Ce n’est pas une forteresse médiévale intacte, mais une restauration singulière qui conserve des éléments romans. Aujourd’hui, il reste lié à l’histoire de la maison princière et se visite lors de visites guidées.",
+    "story": "Le château de Liechtenstein remonte à 1135 environ, lorsque Hugo de Liechtenstein fit bâtir une tour défensive et une chapelle sur l’éperon rocheux de Lichten Stain. Il est considéré comme l’ancêtre de la maison princière. Les incursions ottomanes ravagèrent le château en 1480, le détruisirent en 1529 et l’endommageèrent de nouveau en 1683. En 1807, le prince Jean Ier de Liechtenstein acquit les ruines et lança leur restauration. À partir de 1873, les travaux suivirent l’historicisme du XIXe siècle et donnèrent au château son apparence romantique actuelle. Ce n’est pas une forteresse médiévale intacte, mais une restauration singulière qui conserve des éléments romans. Aujourd’hui, il reste lié à l’histoire de la maison princière et se visite lors de visites guidées.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Hugo de Liechtenstein, associé à la fondation du château vers 1135, est considéré comme l’ancêtre de la famille princière.",
     "imageAlt": "Vue sud-est du château de Liechtenstein au-dessus de Maria Enzersdorf",
@@ -176,7 +176,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: t.name, item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: t.name, alternateName: ['Burg Liechtenstein', 'Liechtenstein Castle', 'Burg Liechtenstein Maria Enzersdorf'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Maria Enzersdorf, Lower Austria, Austria' }, geo: { '@type': 'GeoCoordinates', latitude: 48.092720, longitude: 16.270370 }, description: t.description, url: canonical, image: PHOTO.src },
+    { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: t.name, alternateName: ['Burg Liechtenstein', 'Liechtenstein Castle', 'Burg Liechtenstein Maria Enzersdorf'], containedInPlace: { '@type': 'Place', name: 'Maria Enzersdorf', containedInPlace: { '@type': 'AdministrativeArea', name: 'Lower Austria, Austria' } }, geo: { '@type': 'GeoCoordinates', latitude: 48.092720, longitude: 16.270370 }, description: t.description, url: canonical, image: PHOTO.src },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const html = [

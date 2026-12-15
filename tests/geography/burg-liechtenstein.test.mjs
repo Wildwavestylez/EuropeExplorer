@@ -26,6 +26,7 @@ test("Burg Liechtenstein has seven localized SSR landmark pages",async()=>{
   const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p class="story-text">(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
   assert.ok(html.includes("C.Stadler/Bwag")&&html.includes("CC BY-SA 4.0"),lang+" photo attribution");
+  assert.ok(html.includes("width=\\"1280\\" height=\\"801\\""),lang+" uncropped photo dimensions");
   assert.ok(html.includes("burgliechtenstein.eu/en/")&&html.includes("mariaenzersdorf.gv.at/Burg_Liechtenstein_7"),lang+" official sources");
   assert.ok(html.includes("view=map")&&html.includes("country=AT")&&html.includes("lat=48.092720")&&html.includes("lon=16.270370")&&html.includes("zoom=17"),lang+" map deep link");
   assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+destination.route),lang+" sitemap URL");
