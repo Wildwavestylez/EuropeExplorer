@@ -24,6 +24,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/jennersdorf.js', slug: '/places/austria/jennersdorf', name: 'Jennersdorf', lat: '46.93741', lon: '16.14056', mapLat: '46.93721', mapLon: '16.14182', entityType: 'City' },
   { file: 'austria/rust.js', slug: '/places/austria/rust', name: 'Rust', lat: '47.8003', lon: '16.6749', mapLat: '47.8006', mapLon: '16.6747', entityType: 'City' },
   { file: 'austria/frauenkirchen.js', slug: '/places/austria/frauenkirchen', name: 'Frauenkirchen', lat: '47.83605', lon: '16.92881', mapLat: '47.836050', mapLon: '16.928810', entityType: 'City' },
+  { file: 'austria/illmitz.js', slug: '/places/austria/illmitz', name: 'Illmitz', lat: '47.76108', lon: '16.80083', mapLat: '47.760861', mapLon: '16.800001', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/moerbisch-am-see.js', slug: '/places/austria/moerbisch-am-see', name: 'Mörbisch am See', lat: '47.75', lon: '16.66667', mapLat: '47.753853', mapLon: '16.698207', entityType: 'City' },
   { file: 'austria/sankt-margarethen-im-burgenland.js', slug: '/places/austria/sankt-margarethen-im-burgenland', name: 'Sankt Margarethen im Burgenland', lat: '47.802953', lon: '16.606156', mapLat: '47.802953', mapLon: '16.606156', entityType: 'City' },
   { file: 'austria/purbach-am-neusiedler-see.js', slug: '/places/austria/purbach-am-neusiedler-see', name: 'Purbach am Neusiedler See', lat: '47.914722', lon: '16.693333', mapLat: '47.914722', mapLon: '16.693333', entityType: 'City' },
@@ -510,7 +511,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/stegersbach.js', slug: '/places/austria/stegersbach', name: 'Stegersbach', lat: '47.15972', lon: '16.16639', mapLat: '47.161486', mapLon: '16.159333', entityType: 'City' },
 ])
 
-export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
+export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
   const failures = []
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
@@ -537,6 +538,15 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
     requireMatch(/class=["'][^"']*photo-credit[^"']*["']/, 'photo attribution and license')
   }
   requireMatch(/<section class=["']story["']/, 'editorial story section')
+  if (storyMinLength != null || storyMaxLength != null) {
+    const storyMatch = html.match(/<section class=["']story["'][\s\S]*?<p[^>]*>([\s\S]*?)<\/p>/)
+    if (!storyMatch) failures.push('editorial story text')
+    else {
+      const story = storyMatch[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      if (storyMinLength != null && story.length < storyMinLength) failures.push('editorial story below minimum length')
+      if (storyMaxLength != null && story.length > storyMaxLength) failures.push('editorial story above maximum length')
+    }
+  }
   requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
   requireMatch(new RegExp('"@type":"' + entityType + '"'), 'destination structured data')
   if (!html.includes('lat=' + mapLat + '&')) failures.push('destination-specific map latitude')

@@ -1,5 +1,5 @@
 {
-  "registry_version": 845,
+  "registry_version": 846,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28596,6 +28596,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve středisku Seewinkel na východním břehu Neziderského jezera. První písemná zmínka pod jménem Zenmaria pochází z roku 1324; listina z Forchtensteinu z roku 1335 dokládá tehdejší poutní význam kostela. Středověký mariánský kostel byl zničen roku 1529, uctívaný obraz však zůstal zachován. Paul Esterházy roku 1653 rozhodl o obnově kostela a znovuosídlení místa; roku 1668 získala obec tržní právo. Současná barokní bazilika Maria auf der Heide byla postavena podle plánů Francesca Martinelliho v letech 1695–1702 a roku 1990 se stala první bazilikou Burgenlandska. Reprezentativní bod a mapový výřez: bazilika / Kirchenplatz 47.836050,16.928810, zoom 17. Hero fotografie: Basilika Frauenkirchen.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×905. Zdroje: https://www.frauenkirchen.at/stadtleben-a-z/kultur-und-geschichte/ ; https://www.frauenkirchen.at/stadtleben-a-z/spiritualitaet/die-basilika-erleben/ ; https://www.frauenkirchen.at/stadtleben-a-z/kultur-und-geschichte/stadtchronik/ ; https://commons.wikimedia.org/wiki/File:Basilika_Frauenkirchen.JPG",
       "created_from": "SEO_SEQUENCE.md item 371; seven-language city landing page"
+    },
+    {
+      "id": "at-illmitz",
+      "name": "Illmitz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/illmitz",
+      "source_file": "functions/[lang]/places/austria/illmitz.js",
+      "coordinates": {
+        "lat": 47.76108,
+        "lon": 16.80083
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Illmitz",
+        "de": "Illmitz",
+        "en": "Illmitz",
+        "es": "Illmitz",
+        "fr": "Illmitz",
+        "it": "Illmitz",
+        "nl": "Illmitz"
+      },
+      "aliases": [
+        "Marktgemeinde Illmitz",
+        "Ygmeleech",
+        "Oberillmitz",
+        "Unterillmitz"
+      ],
+      "editorial_notes": "Samostatná trhová obec ve východním Burgenlandsku, v regionu Seewinkel na východním břehu Neziderského jezera. První písemná zmínka pochází z roku 1217 v podobě Ygmeleech; historicky se rozlišovaly Horní a Dolní Illmitz. Starší kostel sv. Martina u Kirchsee je doložen roku 1299. Základní kámen dnešního farního kostela sv. Bartoloměje v centru byl položen roku 1775, dokončen byl roku 1792. Tržní právo získal Illmitz roku 1967, národní parkovou obcí se stal roku 1993; mokřady patří do národního parku Neusiedler See–Seewinkel. Kulturní krajina Neziderského jezera je od roku 2001 na seznamu UNESCO. Moderní rozvoj vinařství začal roku 1955. Reprezentativní bod obce: 47.761080,16.800830; mapový výřez u farního kostela sv. Bartoloměje 47.760861,16.800001, zoom 16. Hero fotografie: Illmitz, Ortszentrum mit Kirche - austria.jpg, Lysippos, Wikimedia Commons, CC BY-SA 4.0, 960×599 (originál 2706×1689). Zdroje: https://www.gemeinde-illmitz.at/de/ueber-illmitz/geschichte.html ; https://www.illmitz.info/de/was-kann-ich-erleben/nationalpark.html ; https://commons.wikimedia.org/wiki/File:Illmitz,_Ortszentrum_mit_Kirche_-_austria.jpg",
+      "created_from": "SEO_SEQUENCE.md item 372; seven-language city landing page"
     }
   ],
   "version": 833
