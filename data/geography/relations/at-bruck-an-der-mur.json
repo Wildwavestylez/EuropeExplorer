@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-bruck-an-der-mur",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringská železnice – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 50
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxalpe",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      }
+    ],
+    "de": [
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringbahn – UNESCO-Welterbe",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 50
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxalpe",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      }
+    ],
+    "en": [
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lake Erlauf",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmering Railway – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 50
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Rax Alps",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht Gorge",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      }
+    ],
+    "es": [
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrocarril de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 50
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Macizo del Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Garganta Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lac Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Chemin de fer de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 50
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Massif du Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gorges de Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      }
+    ],
+    "it": [
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrovia del Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 50
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Massiccio del Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gola della Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringspoorweg – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 50
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxmassief",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschluchtkloof",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      }
+    ]
+  }
+}
