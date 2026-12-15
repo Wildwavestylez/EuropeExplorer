@@ -438,7 +438,7 @@ První společně potvrzené destinace v pořadí výroby:
 421. Ligist — HOTOVO
 422. Maria Lankowitz — HOTOVO
 423. Gleisdorf — HOTOVO
-424. Birkfeld
+424. Birkfeld — HOTOVO
 425. Sankt Ruprecht an der Raab
 426. Katerloch a Grasslhöhle – společná destinace
 427. Korutany – regionální rozcestník
