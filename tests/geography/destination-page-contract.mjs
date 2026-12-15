@@ -557,6 +557,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/katerloch-grasslhoehle.js', slug: '/places/austria/katerloch-grasslhoehle', name: 'Katerloch and Grassl Cave', lat: '47.249108', lon: '15.550264', mapLat: '47.249108', mapLon: '15.550264', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/hermagor-pressegger-see.js', slug: '/places/austria/hermagor-pressegger-see', name: 'Hermagor-Pressegger See', lat: '46.6267345', lon: '13.3717332', mapLat: '46.6267345', mapLon: '13.3717332', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/feldkirchen-in-kaernten.js', slug: '/places/austria/feldkirchen-in-kaernten', name: 'Feldkirchen in Kärnten', lat: '46.724159', lon: '14.091914', mapLat: '46.724159', mapLon: '14.091914', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/klagenfurt-am-woerthersee.js', slug: '/places/austria/klagenfurt-am-woerthersee', name: 'Klagenfurt am Wörthersee', lat: '46.6239717', lon: '14.3082186', mapLat: '46.6239717', mapLon: '14.3082186', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

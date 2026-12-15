@@ -1,5 +1,5 @@
 {
-  "registry_version": 914,
+  "registry_version": 915,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -764,6 +764,57 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-baernbach",
+      "name": "Bärnbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/baernbach",
+      "source_file": "functions/[lang]/places/austria/baernbach.js",
+      "coordinates": {
+        "lat": 47.07026,
+        "lon": 15.12558
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bärnbach",
+        "de": "Bärnbach",
+        "en": "Bärnbach",
+        "es": "Bärnbach",
+        "fr": "Bärnbach",
+        "it": "Bärnbach",
+        "nl": "Bärnbach"
+      },
+      "aliases": [
+        "Bärnbach",
+        "Baernbach",
+        "Stadtgemeinde Bärnbach",
+        "Bärnbach, Steiermark",
+        "Bärnbach, Styria",
+        "Bärnbach, Austria",
+        "Hundertwasserkirche Bärnbach",
+        "St. Barbara Bärnbach",
+        "Stölzle Glas-Center",
+        "Bärnbach Hundertwasser Church"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku. Sklářská huť byla založena roku 1805 a rozvoj hnědouhelných ložisek u Oberdorfu přinesl průmyslovou proměnu; roku 1988 se konala štýrská zemská výstava Glas & Kohle. Bärnbach získal městská práva roku 1977. Hlavní dominantou je kostel sv. Barbory, postavený 1948–1950 a přetvořený v letech 1987–1988 podle konceptu Friedensreicha Hundertwassera ve spolupráci s architektem Manfredem Fuchsbichlerem; dvanáct bran symbolizuje ekumenismus a toleranci. Dalšími významnými místy jsou Stölzle Glas-Center s muzeem skla a renesanční Schloss Alt-Kainach s hradním muzeem. Reprezentativní bod i mapový střed: 47.070260,15.125580 (kostel sv. Barbory), zoom 17. Hero fotografie: WTK Bärnbach 20266534.jpg, Z thomas, Wikimedia Commons, CC BY-SA 4.0, 7536×5024. Zdroje: https://baernbach.gv.at/geschichte-zahlen-daten-fakten/ ; https://baernbach.gv.at/friedensreich-hundertwasser/ ; https://baernbach.gv.at/tourismus/ ; https://www.hundertwasser.at/english/oeuvre/arch/arch_st-barbara.php ; https://commons.wikimedia.org/wiki/File:WTK_B%C3%A4rnbach_20266534.jpg",
+      "created_from": "SEO_SEQUENCE.md item 420; seven-language city landing page"
+    },
+    {
       "id": "at-basilika-sonntagberg",
       "name": "Basilika Sonntagberg",
       "country_code": "AT",
@@ -1234,6 +1285,55 @@
       "editorial_notes": "Standalone landmark page; no parent town page is created. Uses the global destination network as an independent destination."
     },
     {
+      "id": "at-burg-riegersburg",
+      "name": "Burg Riegersburg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-riegersburg",
+      "source_file": "functions/[lang]/places/austria/burg-riegersburg.js",
+      "coordinates": {
+        "lat": 47.006451,
+        "lon": 15.93327
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Riegersburg",
+        "de": "Burg Riegersburg",
+        "en": "Riegersburg Castle",
+        "es": "Castillo de Riegersburg",
+        "fr": "Château de Riegersburg",
+        "it": "Castello di Riegersburg",
+        "nl": "Burcht Riegersburg"
+      },
+      "aliases": [
+        "Burg Riegersburg",
+        "Riegersburg Castle",
+        "Riegersburg",
+        "Riegersburg Fortress",
+        "Festung Riegersburg",
+        "Hrad Riegersburg",
+        "Castello di Riegersburg",
+        "Riegersburg Castle Styria"
+      ],
+      "editorial_notes": "Samostatná památková destinace na sopečném skalním vrchu nad obcí Riegersburg v jihovýchodním Štýrsku; bez registrované mateřské městské stránky, proto zůstává samostatnou globální destinací a není vytvořena umělá mateřská stránka. Oficiální souřadnice areálu: 47°00′23.224″ N, 15°55′59.773″ E (47.006451, 15.933270), map zoom 17. Hrad je písemně doložen roku 1128 jako Ruotkerspurch. Dnešní rozsáhlou pevnostní podobu výrazně utvářela Elisabeth Katharina von Galler (Gallerin) v 17. století. Obranný celek má sedm bran, jedenáct bastionů, dva příkopy a přibližně čtyři kilometry hradeb. Roku 1822 hrad koupil v dražbě kníže Johann von Liechtenstein; zůstává v majetku rodu. Areál zahrnuje hradní muzeum, Muzeum čarodějnictví a Muzeum zbraní; přístup je možný historickou cestou nebo šikmým výtahem z roku 2003. Hero fotografie: Burg Riegersburg.jpg, Haeferl, Wikimedia Commons, CC BY-SA 4.0, 1280×853 preview. Zdroje: https://www.dieriegersburg.at/en/geschichte/ ; https://www.dieriegersburg.at/en/burg-riegersburg/ ; https://www.dieriegersburg.at/en/museen/ ; https://www.dieriegersburg.at/en/aufstieg/ ; https://www.dieriegersburg.at/en/kontakt-und-anreise/ ; https://commons.wikimedia.org/wiki/File:Burg_Riegersburg.jpg",
+      "created_from": "SEO_SEQUENCE.md item 418; seven-language landmark landing page"
+    },
+    {
       "id": "at-carnuntum",
       "name": "Římské město Carnuntum",
       "country_code": "AT",
@@ -1565,55 +1665,6 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, ve Vídeňské pánvi; reprezentativní bod Rathausplatz 47.962430,16.399633, mapový zoom 16. Osídlení je doloženo roku 1120 jako Iberrichesdorf (Gedächtnis des Landes). Vodní zámek má doložené počátky v polovině 13. století; po středověkých konfliktech byl obnoven jako renesanční zámecký areál (oficiální historie Schloss Ebreichsdorf). Textilní manufaktury vznikaly v 18. století, roku 1837 zde byla zřízena bavlnářská přádelna. Radnice je adaptovanou tovární budovou z roku 1902, původně továrnou na prýmky a stuhy; zachovala si turbínovou technologii. Ebreichsdorf byl tržní obcí od roku 1912 a městem od roku 2001. Weigelsdorf je známý sklářským uměním a muzeem Gläserne Burg; Heimatmuseum v Unterwaltersdorfu připomíná textilní minulost. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/ebreichsdorf/ ; https://www.schloss-ebreichsdorf.at/geschichte/ ; https://www.ebreichsdorf.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://4ebreichsdorf.at/rathaus/ ; fotografie Herzi Pinki, Wikimedia Commons, Ebreichsdorf Castle 01.jpg, CC BY-SA 3.0 AT: https://commons.wikimedia.org/wiki/File:Ebreichsdorf_Castle_01.jpg. SEO route is a standalone city landing page; no parent hub is assigned.",
       "created_from": "SEO_SEQUENCE.md item 279"
-    },
-    {
-      "id": "at-sankt-ruprecht-an-der-raab",
-      "name": "Sankt Ruprecht an der Raab",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/sankt-ruprecht-an-der-raab",
-      "source_file": "functions/[lang]/places/austria/sankt-ruprecht-an-der-raab.js",
-      "coordinates": {
-        "lat": 47.154004,
-        "lon": 15.66219
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sankt Ruprecht an der Raab",
-        "de": "Sankt Ruprecht an der Raab",
-        "en": "Sankt Ruprecht an der Raab",
-        "es": "Sankt Ruprecht an der Raab",
-        "fr": "Sankt Ruprecht an der Raab",
-        "it": "Sankt Ruprecht an der Raab",
-        "nl": "Sankt Ruprecht an der Raab"
-      },
-      "aliases": [
-        "St. Ruprecht an der Raab",
-        "Sankt Ruprecht/Raab",
-        "Marktgemeinde St. Ruprecht an der Raab",
-        "Sankt Ruprecht an der Raab, Steiermark",
-        "Sankt Ruprecht an der Raab, Styria",
-        "Sankt Ruprecht an der Raab, Austria",
-        "Pfarrkirche Sankt Ruprecht an der Raab",
-        "Foucault pendulum Sankt Ruprecht an der Raab"
-      ],
-      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Weiz ve východním Štýrsku; nejde o mateřskou stránku pro okolní obce ani podstránku jiné destinace. Počátky sídla se spojují s dvorem ad Rapam, písemně doloženým roku 860, kdy jej Ludvík Němec daroval salcburskému arcibiskupovi. Tržní privilegium udělil císař Fridrich III. roku 1462 na žádost seckauského biskupa. Barokní farní kostel sv. Ruperta na návrší nad náměstím vznikl v letech 1728–1737 podle návrhu místního stavitele Lorenze Statthalera; předcházely mu románský kostel kolem roku 1050 a gotická stavba z roku 1505. Před kostelem stojí venkovní Foucaultovo kyvadlo, které obec označuje za první svého druhu instalované pod širým nebem. Dnešní obec vznikla 1. 1. 2015 sloučením obcí Etzersdorf-Rollsdorf, St. Ruprecht an der Raab a Unterfladnitz. Reprezentativní bod i mapový výřez: farní kostel a Foucaultovo kyvadlo, 47.154004,15.662190, zoom 16. Hero fotografie: Pfarrkirche Sankt Ruprecht an der Raab.JPG, Ueb-at, Wikimedia Commons, CC BY-SA 3.0, 2736×3648. Zdroje: https://www.tourismus-weiz.at/geschichte-st-ruprecht/ ; https://st.ruprecht.at/gemeinde/ueberblick ; https://st.ruprecht.at/gemeinde/chronik-und-wappen ; https://st.ruprecht.at/gemeinde/zahlen-daten-fakten ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_Sankt_Ruprecht_an_der_Raab.JPG",
-      "created_from": "SEO_SEQUENCE.md item 425; seven-language city landing page",
-      "discovery_scope": "global"
     },
     {
       "id": "at-eckartsau",
@@ -1989,6 +2040,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, okresní město Südoststeiermark; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. První písemná zmínka jako Velwinbach pochází z roku 1188; roku 1265 je doložen jako knížecí trh. Po útoku Andrease Baumkirchera roku 1469 vznikl opevněný Tabor jako útočiště. Při vpádu hajduků roku 1605 byl trh zničen, Tabor odolal; později vzniklo opevnění se třemi branami. Před radnicí stojí Steinerner Metzen, kamenná obilní míra z 15. století používaná jako vzor ve východním Štýrsku. Železnice dorazila 1873, definitivní městský status získal Feldbach 1884. Dominantou centra je farní kostel sv. Leonarda s barevnou samostatnou věží; vila Hold, dnes radnice, pochází z roku 1892. Reprezentativní bod: 46.9545,15.88845; mapový výřez 46.9545,15.88845, zoom 17. Hero fotografie: Feldbach - Zentrum mit Villa Hold und Kirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4720×2881. Zdroje: https://feldbach.gv.at/neue-stadt-feldbach/portrait/geschichte/ ; https://www.umwelt.steiermark.at/cms/beitrag/10025423/686638/ ; https://tabor-feldbach.at/sammlung/stadtgeschichte/ ; https://commons.wikimedia.org/wiki/File:Feldbach_-_Zentrum_mit_Villa_Hold_und_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 388; seven-language city landing page"
+    },
+    {
+      "id": "at-feldkirchen-in-kaernten",
+      "name": "Feldkirchen in Kärnten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/feldkirchen-in-kaernten",
+      "source_file": "functions/[lang]/places/austria/feldkirchen-in-kaernten.js",
+      "coordinates": {
+        "lat": 46.724159,
+        "lon": 14.091914
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Feldkirchen in Kärnten",
+        "de": "Feldkirchen in Kärnten",
+        "en": "Feldkirchen in Kärnten",
+        "es": "Feldkirchen in Kärnten",
+        "fr": "Feldkirchen in Kärnten",
+        "it": "Feldkirchen in Kärnten",
+        "nl": "Feldkirchen in Kärnten"
+      },
+      "aliases": [
+        "Bezirkshauptstadt Feldkirchen",
+        "Feldkirchen",
+        "Feldkirchen in Karnten",
+        "Feldkirchen in Kärnten",
+        "Feldkirchen, Carinthia",
+        "Feldkirchen, Kärnten",
+        "Stadtgemeinde Feldkirchen in Kärnten"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v Korutanech, nikoli mateřská stránka pro okolní obce. Poloha: historický Hauptplatz, 46.724159, 14.091914; mapový výřez zoom 16. Římské využití zdejší dopravní trasy a listina císaře Arnulfa z roku 888 patří k nejstarším dokladům místa; Bamberger Amthof je poprvé doložen roku 1427 jako věž ve Veldkirchenu. Amthof je dnes kulturní centrum s muzeem. Farní kostel Maria im Dorn uchovává románské jádro a jeho název odkazuje k místní mariánské legendě. Feldkirchen přešlo pod Marii Terezii roku 1759 a městská práva získalo roku 1930. Hero fotografie: Feldkirchen Hauptplatz.jpg, Rollroboter, Wikimedia Commons, CC BY-SA 4.0, 960×614. Zdroje: https://www.feldkirchen.at/tourismus/service/daten-und-fakten ; https://www.feldkirchen.at/stadt-und-politik/wissenswertes/stadtchronik ; https://www.stadt.bamberg.de/Unsere-Stadt/Partnerst%C3%A4dte/Feldkirchen/ ; https://www.kath-kirche-kaernten.at/pfarren/kirche/C2940/pfarrkirche-feldkirchen ; https://commons.wikimedia.org/wiki/File:Feldkirchen_Hauptplatz.jpg",
+      "created_from": "SEO_SEQUENCE.md item 428; seven-language city landing page"
     },
     {
       "id": "at-fischamend",
@@ -2458,6 +2557,55 @@
       "editorial_notes": "Samostatná městská destinace v okrese Korneuburg na severním okraji Vídně. Městská obec má pět částí: Gerasdorf, Seyring, Kapellerfeld, Oberlisse a Föhrenhain. Gerasdorf je písemně doložen kolem roku 1200 jako Gerhartesdorf, Seyring roku 1240. Zámek Seyring získal dnešní klasicistní podobu koncem 18. století. Gerasdorf bylo roku 1938 připojeno k Vídni, roku 1954 se vrátilo do Dolního Rakouska a 1. ledna 1972 se spojilo se Seyringem. Tržní obec od roku 1992, město od roku 1999. Marchfeldkanal protéká městským územím v délce přibližně 5 km a podél něj vedou pěší a cyklistické trasy. Reprezentativní mapový bod: farní kostel sv. Petra a Pavla, 48.294840, 16.471380; zoom 17. Hero fotografie: C.Stadler/Bwag, Gerasdorf bei Wien - Kirche hll. Petrus und Paulus (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Geschichte/Chronik ; https://www.gerasdorf-wien.gv.at/Chronik ; https://www.gerasdorf-wien.gv.at/Rathaus/Wissenswertes/Statistik_Zahlen_Fakten ; https://www.erzdioezese-wien.at/Gerasdorf-Wien ; https://commons.wikimedia.org/wiki/File:Gerasdorf_bei_Wien_-_Kirche_hll._Petrus_und_Paulus_%282%29.JPG.",
       "created_from": "SEO_SEQUENCE.md item 306",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-gleisdorf",
+      "name": "Gleisdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gleisdorf",
+      "source_file": "functions/[lang]/places/austria/gleisdorf.js",
+      "coordinates": {
+        "lat": 47.10573,
+        "lon": 15.71042
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gleisdorf",
+        "de": "Gleisdorf",
+        "en": "Gleisdorf",
+        "es": "Gleisdorf",
+        "fr": "Gleisdorf",
+        "it": "Gleisdorf",
+        "nl": "Gleisdorf"
+      },
+      "aliases": [
+        "Gleisdorf",
+        "Stadtgemeinde Gleisdorf",
+        "Gleisdorf, Steiermark",
+        "Gleisdorf, Styria",
+        "Gleisdorf, Austria",
+        "Solarstadt Gleisdorf",
+        "Gleisdorf Hauptplatz",
+        "Stadtpfarrkirche St. Laurentius Gleisdorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Weiz ve východním Štýrsku; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Poloha v údolí Raabu a na starých cestách souvisí s významným římským osídlením; archeologické nálezy dokládají také pravěkou kontinuitu. Farnost je písemně doložena roku 1229, tržní status roku 1284. Dominantou historického centra je městský farní kostel sv. Vavřince, jehož dnešní podoba navazuje na pozdně gotickou stavbu kolem roku 1500 a pozdější rozšíření v letech 1670–1672 a 1891–1894. Mariánský sloup na Hauptplatzu byl vztyčen roku 1665; radnice na Florianiplatzu pochází z roku 1894. Železniční spojení od roku 1872 podpořilo hospodářský rozvoj a městská práva Gleisdorf získal roku 1920. Současná identita Solarstadt odkazuje na solární energii a inovace. Reprezentativní mapový bod: Stadtpfarrkirche St. Laurentius, 47.10573,15.71042, zoom 16. Hero fotografie: Kirche am Hauptplatz Gleisdorf.jpg, Niki.L, Wikimedia Commons, CC BY-SA 4.0, 1678×1678. Zdroje: https://www.gleisdorf.at/ (Geschichte der Stadt auf einen Blick; Rundgänge & Touren; Stadtpfarrkirche; Rathaus-Florianiplatz; Mariensäule-Hauptplatz); https://www.steiermark.com/de/Oststeiermark/Regionen/Gleisdorf ; https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1414/Pfarre_Gleisdorf ; https://commons.wikimedia.org/wiki/File:Kirche_am_Hauptplatz_Gleisdorf.jpg",
+      "created_from": "SEO_SEQUENCE.md item 423; seven-language city landing page"
     },
     {
       "id": "at-gmuend",
@@ -3120,6 +3268,54 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-hermagor-pressegger-see",
+      "name": "Hermagor-Pressegger See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hermagor-pressegger-see",
+      "source_file": "functions/[lang]/places/austria/hermagor-pressegger-see.js",
+      "coordinates": {
+        "lat": 46.6267345,
+        "lon": 13.3717332
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hermagor-Pressegger See",
+        "de": "Hermagor-Pressegger See",
+        "en": "Hermagor-Pressegger See",
+        "es": "Hermagor-Pressegger See",
+        "fr": "Hermagor-Pressegger See",
+        "it": "Hermagor-Pressegger See",
+        "nl": "Hermagor-Pressegger See"
+      },
+      "aliases": [
+        "Hermagor",
+        "Hermagor-Pressegger See",
+        "Stadtgemeinde Hermagor-Pressegger See",
+        "Hermagor-Presseggersee",
+        "Pressegger See",
+        "Bezirkshauptstadt Hermagor",
+        "Hermagor im Gailtal"
+      ],
+      "editorial_notes": "Samostatná městská destinace a sídlo okresu v dolním Gailtalu; nejde o mateřskou stránku pro 64 jednotlivých sídel. Mapový střed: Wulfeniaplatz, 46.6267345, 13.3717332, zoom 16. Farnost je poprvé doložena roku 1169, tržní právo získal Hermagor roku 1288 a městská práva roku 1930. Obec zahrnuje 64 sídel, jezero Pressegger See a horské obce směrem k Nassfeldu. Gailtalské vlastivědné muzeum sídlí na zámku Möderndorf a uchovává přes 5 000 předmětů; mezi exponáty patří zkamenělý strom starý asi 300 milionů let a Lutherova bible z roku 1541. Hero fotografie: Pressegger See 01, Naturpuur, Wikimedia Commons, CC BY-SA 4.0, 960×542. Zdroje: https://hermagor.at/buergerservice/ueber-die-gemeinde/daten-und-fakten/ ; https://www.kath-kirche-kaernten.at/pfarren/kirche/C3043/pfarrkirche-hermagor1 ; https://hermagor.at/aktuelles/details/gailtalmuseum-schatzkammer-schloss-moederndorf/ ; https://commons.wikimedia.org/wiki/File:Pressegger_See_01,_Bezirk_Hermagor,_K%C3%A4rnten.jpg",
+      "created_from": "SEO_SEQUENCE.md item 429; seven-language city landing page"
+    },
+    {
       "id": "at-herzogenburg",
       "name": "Herzogenburg",
       "country_code": "AT",
@@ -3595,6 +3791,56 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-katerloch-grasslhoehle",
+      "name": "Katerloch a Grasslhöhle",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/katerloch-grasslhoehle",
+      "source_file": "functions/[lang]/places/austria/katerloch-grasslhoehle.js",
+      "coordinates": {
+        "lat": 47.249108,
+        "lon": 15.550264
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Katerloch a Grasslhöhle",
+        "de": "Katerloch und Grasslhöhle",
+        "en": "Katerloch and Grassl Cave",
+        "es": "Katerloch y cueva Grassl",
+        "fr": "Katerloch et grotte de Grassl",
+        "it": "Katerloch e grotta Grassl",
+        "nl": "Katerloch en Grasslhöhle"
+      },
+      "aliases": [
+        "Katerloch",
+        "Grasslhöhle",
+        "Grassl Cave",
+        "Katerloch Cave",
+        "Tropfsteinhöhle Katerloch",
+        "Tropfsteinhöhle Grasslhöhle",
+        "Katerloch und Grasslhöhle",
+        "Naaser Höhlenweg",
+        "Dürntal caves"
+      ],
+      "editorial_notes": "Jedna společná přírodní destinace zahrnující dvě samostatné zpřístupněné krasové jeskyně Katerloch a Grasslhöhle v Dürntalu, obec Naas, okres Weiz, Štýrsko; nejde o městskou mateřskou stránku ani o dvě oddělené SEO stránky. Grasslhöhle byla objevena přibližně kolem roku 1750 a písemně zmíněna roku 1816; místní turistické zdroje ji označují za nejstarší rakouskou výstavní jeskyni. Katerloch je doložen nejpozději roku 1837. Od roku 1950 obě jeskyně pronajímali a zpřístupňovali Hermann a Regina Hoferovi; Grasslhöhle byla slavnostně otevřena veřejnosti v červenci 1952. V Katerlochu objevili Fantasiehalle (1952), Zauberreich a Seeparadies (1955); přírodní památkou byl prohlášen 27. 3. 1954 a jako výstavní jeskyně slavnostně otevřen 8. 6. 1958. Geologický podklad tvoří devonský Schöckelkalk starý nejméně 350 milionů let. Naaser Höhlenweg propojuje obě jeskyně okružní trasou dlouhou přibližně 7,2 km / 3 h. Souřadnice Katerloch 47.25316,15.55064; Grasslhöhle 47.2450556,15.5498889; reprezentativní bod společné destinace je střed mezi oběma vchody 47.249108,15.550264, mapový zoom 15. Hero fotografie: Katerloch.JPG, Koch Werner Klaus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.katerloch.at/index.php/10-die-hoehle ; https://www.katerloch.at/en/the-cave/geology/ ; https://www.katerloch.at/en/guided-tour/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/grasslhoehle/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/katerloch/ ; https://www.tourismus-weiz.at/natur-aktiv/wandern-laufen/wandern/naaser-hoehlenweg/ ; https://commons.wikimedia.org/wiki/File:Katerloch.JPG",
+      "created_from": "SEO_SEQUENCE.md item 426; seven-language combined cave destination page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-kirchschlag-in-der-buckligen-welt",
       "name": "Kirchschlag in der Buckligen Welt",
       "country_code": "AT",
@@ -3638,6 +3884,53 @@
       "editorial_notes": "Městská destinace v Bucklige Welt, okres Wiener Neustadt-Land, Dolní Rakousko. Místní název odkazuje na vykácení lesa na podnět kláštera Reichersberg; křestní kostel je kladen kolem roku 1170, hrad Herranda z Wildonu kolem roku 1180. Po uherském převzetí 1254 se území vrátilo Kuenringerům 1260; tržní práva kolem roku 1300. Významné městské motivy: zřícenina hradu s vyhlídkovou věží, pozdně gotický farní kostel, Hofhaus a pašijové hry od roku 1932. Reprezentativní bod centra u Hauptplatz 47.5023,16.29644. Zdroje: Stadtgemeinde Kirchschlag – Geschichte https://www.kirchschlag-bw.gv.at/Geschichte_2 ; Sehenswürdigkeiten https://www.kirchschlag-bw.gv.at/Freizeit_und_Tourismus/Sehenswuerdigkeiten ; Wiener Alpen – Passionsspiele https://www.wieneralpen.at/buckligewelt/passionsspiele ; Land Niederösterreich https://niederoesterreich.gv.at/noe/Kirchschlag_in_der_Buckligen_Welt.html ; mapový bod https://mapcarta.com/17894414 ; foto Bwag/C.Stadler, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_(1).JPG",
       "created_from": "SEO_SEQUENCE.md item 346",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-klagenfurt-am-woerthersee",
+      "name": "Klagenfurt am Wörthersee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/klagenfurt-am-woerthersee",
+      "source_file": "functions/[lang]/places/austria/klagenfurt-am-woerthersee.js",
+      "coordinates": {
+        "lat": 46.6239717,
+        "lon": 14.3082186
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klagenfurt am Wörthersee",
+        "de": "Klagenfurt am Wörthersee",
+        "en": "Klagenfurt am Wörthersee",
+        "es": "Klagenfurt am Wörthersee",
+        "fr": "Klagenfurt am Wörthersee",
+        "it": "Klagenfurt am Wörthersee",
+        "nl": "Klagenfurt am Wörthersee"
+      },
+      "aliases": [
+        "Klagenfurt",
+        "Klagenfurt am Wörthersee",
+        "Landeshauptstadt Klagenfurt",
+        "Stadt Klagenfurt",
+        "Celovec",
+        "Klagenfurt am Wörthersee, Kärnten"
+      ],
+      "editorial_notes": "Samostatná městská destinace a hlavní město spolkové země Korutany. Mapový střed: Lindwurmbrunnen na Neuer Platz, 46.6239717, 14.3082186, zoom 17. Tržní osada u Glan je doložena na konci 12. století; město bylo roku 1246 přeneseno do oblasti dnešního Alten Platz a roku 1252 získalo městská práva. Po požáru 1514 přešlo roku 1518 na korutanské stavy a stalo se zemským hlavním městem. Lindwurm byl objednán 1583, převezen na Neuer Platz 1593 a kašna s Herkulem doplněna v 17. století; Landhaus vznikl 1574–1590. Hero fotografie: Lindwurmbrunnen am Neuer Platz, Naturpuur, Wikimedia Commons, CC BY 4.0, 960×624. Zdroje: https://www.klagenfurt.at/stadtinfo/geschichte-persoenlichkeiten/historischer-ueberblick ; https://www.klagenfurt.at/stadtinfo/sehenswuerdigkeiten ; https://www.klagenfurt.at/stadtinfo/statistik ; https://www.austria.info/de-de/staedte-und-orte/klagenfurt/ ; https://commons.wikimedia.org/wiki/File:Lindwurmbrunnen,_Neuer_Platz,_Klagenfurt,_K%C3%A4rnten.jpg",
+      "created_from": "SEO_SEQUENCE.md item 430; seven-language city landing page"
     },
     {
       "id": "at-klosterneuburg",
@@ -3732,6 +4025,57 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, v regionu Aichfeld a okrese Murtal; nejde o mateřskou stránku ani podstránku jiné obce. Knittelfeld je poprvé doložen roku 1224 jako Chnuttelvelde a městská práva získal roku 1302. Železniční stanice na Kronprinz-Rudolf-Bahn byla otevřena roku 1868 a roku 1869 následovalo zřízení železničních dílen, které zásadně ovlivnily rozvoj města jako železničářského centra. Mariensäule na Hauptplatz připomíná slib z roku 1713 po odeznění morové epidemie. Bombardování v únoru 1945 zničilo velkou část města; poválečná obnova utvářela dnešní centrum. Reprezentativní bod i mapový výřez: Hauptplatz s Mariensäule, 47.214528,14.829627, zoom 17. Hero fotografie: Knittelfeld Hauptplatz.jpg, Ewaldm, Wikimedia Commons, CC BY-SA 3.0, zobrazená verze 960×720. Zdroje: https://knittelfeld.gv.at/infos-und-kontakte/basisinfo ; https://knittelfeld.gv.at/fileadmin/der_buergermeister_informiert/StadtgemeindeKnittelfeld_Bürgermeister-informiert_2024-02_Web.pdf#page=2 ; https://www.umwelt.steiermark.at/cms/beitrag/10025453/686638/ ; https://commons.wikimedia.org/wiki/File:Knittelfeld_Hauptplatz.jpg",
       "created_from": "SEO_SEQUENCE.md item 408; seven-language city landing page"
+    },
+    {
+      "id": "at-koflach",
+      "name": "Köflach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/koflach",
+      "source_file": "functions/[lang]/places/austria/koflach.js",
+      "coordinates": {
+        "lat": 47.064635,
+        "lon": 15.08316
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Köflach",
+        "de": "Köflach",
+        "en": "Köflach",
+        "es": "Köflach",
+        "fr": "Köflach",
+        "it": "Köflach",
+        "nl": "Köflach"
+      },
+      "aliases": [
+        "Köflach",
+        "Stadtgemeinde Köflach",
+        "Köflach, Steiermark",
+        "Köflach, Styria",
+        "Köflach, Austria",
+        "Thermenstadt Köflach",
+        "Lipizzanerstadt Köflach",
+        "Lipizzanerheimat Köflach",
+        "Hauptplatz Köflach",
+        "Hauptplatz in Köflach"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku; nejde o mateřskou stránku okresu ani o samostatnou stránku hřebčína Piber či termálních lázní NOVA. Köflach získal tržní právo roku 1170 od císaře Fridricha I. Barbarossy. Rozvoj uhelného revíru začal roku 1766 a otevření železnice Graz–Köflach roku 1860 urychlilo industrializaci. Městská práva získal roku 1939; velká obec vznikla roku 1952 začleněním okolních katastrálních obcí. Dnešní identitu tvoří hornické dědictví, termální areál NOVA, kulturní Kunsthaus a lipicánská tradice městské části Piber. Reprezentativní bod i mapový střed: 47.064635,15.083160 (centrum/Hauptplatz), zoom 16. Hero fotografie: Koeflach Ortsansicht von oberhalb Anton-Tax-Gasse.jpg, Man77, Wikimedia Commons, CC BY-SA 4.0, 4632×3464. Zdroje: https://www.koeflach.at/politik-verwaltung/geschichte/ ; https://www.koeflach.at/leben-in-koeflach.html ; https://www.steiermark.com/en/Region-Graz/Communities-Region-Graz/Koflach_c_841600 ; https://commons.wikimedia.org/wiki/File:Koeflach_Ortsansicht_von_oberhalb_Anton-Tax-Gasse.jpg",
+      "created_from": "SEO_SEQUENCE.md item 419; seven-language city landing page"
     },
     {
       "id": "at-korneuburg",
@@ -4112,6 +4456,56 @@
       "created_from": "SEO_SEQUENCE.md item 386; seven-language city landing page"
     },
     {
+      "id": "at-ligist",
+      "name": "Ligist",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ligist",
+      "source_file": "functions/[lang]/places/austria/ligist.js",
+      "coordinates": {
+        "lat": 46.99309,
+        "lon": 15.20795
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ligist",
+        "de": "Ligist",
+        "en": "Ligist",
+        "es": "Ligist",
+        "fr": "Ligist",
+        "it": "Ligist",
+        "nl": "Ligist"
+      },
+      "aliases": [
+        "Ligist",
+        "Marktgemeinde Ligist",
+        "Ligist Markt",
+        "Ligist, Steiermark",
+        "Ligist, Styria",
+        "Ligist, Austria",
+        "Burgruine Lubgast",
+        "Veste Lubgast",
+        "Schilcherweinstraße"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Voitsberg v západním Štýrsku; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. První písemná zmínka pochází z roku 1173 pod slovanským jménem Luibegast. Roku 1273 vysvětil salcburský arcibiskup Bernhard II. zdejší kostel; hrad Lubgast byl rytířským sídlem. Císař Fridrich III. povýšil Ligist na trh 9. prosince 1464; originál listiny se dochoval. Hamry podél potoka Ligistbach připomínají řemeslnou minulost. Na Dietenbergu jsou archeologické pozůstatky keltského výšinného sídliště z doby kolem 300 př. n. l. Vinařská identita souvisí s odrůdou Blauer Wildbacher, z níž se vyrábí růžový Schilcher; oficiální obecní chronologie uvádí její příchod do Ligistu v roce 1664. Reprezentativní mapový bod: historické centrum / Ligist Markt, 46.99309,15.20795, zoom 16. Hero fotografie: Ligist Marktort 03.jpg, pohled z hradní zříceniny na hlavní obec, Liuthalas, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://www.ligist.gv.at/gemeinde/unsere-gemeinde/ ; https://www.ligist.gv.at/gemeinde/unsere-gemeinde/chronik/geschichte/ ; https://www.ligist.gv.at/gemeinde/unsere-gemeinde/sehenswertes/ ; https://mapcarta.com/N240089139 ; https://commons.wikimedia.org/wiki/File:Ligist_Marktort_03.jpg",
+      "created_from": "SEO_SEQUENCE.md item 421; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-lilienfeld",
       "name": "Lilienfeld",
       "country_code": "AT",
@@ -4474,6 +4868,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu; globální discovery scope. Město vznikalo kolem roku 1260 jako královská fundace Přemysla Otakara II. a mělo strategickou pohraniční funkci. Středověké opevnění měřilo přibližně 3 km a mělo tři brány; části hradeb a věží se dochovaly. Zámek vznikl kolem roku 1268 jako vodní hrad a později se proměnil v barokní sídlo uherské rodiny Pálffyů; obnoven byl pro Dolnorakouskou zemskou výstavu 2022. V sousedství leží rezervace Untere Marchauen, přibližně 1 200 ha lužní krajiny, domov největší středoevropské kolonie čápů bílých hnízdících na stromech. Reprezentativní bod 48.281730,16.906690 u zámku Marchegg, mapa zoom 15. Hero fotografie: Clemens Mosch, Marchegg_Schloss.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.marchegg.at/de/Ortsspaziergang_Marchegg_1 ; https://www.schlossmarchegg.at/stadt-marchegg/ ; https://www.schlossmarchegg.at/natur/das-reservat/ ; https://www.euronatur.org/en/what-we-do/bird-conservation-in-europe/stork-villages/marchegg-austria ; https://commons.wikimedia.org/wiki/File:Marchegg_Schloss.jpg",
       "created_from": "SEO_SEQUENCE.md item 289",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-maria-lankowitz",
+      "name": "Maria Lankowitz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-lankowitz",
+      "source_file": "functions/[lang]/places/austria/maria-lankowitz.js",
+      "coordinates": {
+        "lat": 47.0625,
+        "lon": 15.0625
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Lankowitz",
+        "de": "Maria Lankowitz",
+        "en": "Maria Lankowitz",
+        "es": "Maria Lankowitz",
+        "fr": "Maria Lankowitz",
+        "it": "Maria Lankowitz",
+        "nl": "Maria Lankowitz"
+      },
+      "aliases": [
+        "Maria Lankowitz",
+        "Marktgemeinde Maria Lankowitz",
+        "Wallfahrtskirche Mariä Himmelfahrt",
+        "Franziskanerkloster Maria Lankowitz",
+        "Schloss Lankowitz",
+        "Primaresburg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku. Poutní místo je písemně doloženo roku 1415. Rytíř Georg Gradner zahájil v polovině 15. století výstavbu kostela, kláštera a zámku s podporou císaře Fridricha III.; františkánský klášter byl založen roku 1455. Současný barokní kostel Mariä Heimsuchung postavil Jakob Schmerlaib v letech 1678–1681. Franziskanerkogel uchovává archeologické doklady pravěkého a římského osídlení a zbytky Primaresburgu. Krajinu po zhruba dvě století ovlivňovala těžba hnědého uhlí. Reprezentativní bod 47.06250,15.06250; mapový výřez 47.064173,15.062188, zoom 16. Fotografie Wallfahrtskirche Mariä Himmelfahrt, Isiwal, Wikimedia Commons, CC BY-SA 3.0 AT. Všech sedm jazykových verzí je implementováno; geografické vztahy se generují standardním inkrementálním postupem.",
+      "created_from": "SEO_SEQUENCE.md item 422; seven-language city landing page",
       "discovery_scope": "global"
     },
     {
@@ -6417,6 +6858,55 @@
       ],
       "editorial_notes": "Tržní obec v Burgenlandu. První písemná zmínka 1232 jako Mayad, název Sancta Margareta od 1276. Vápencový lom Römersteinbruch je známý sochařským sympoziem od 1959, pašijovými hrami od 1961 a operními festivaly od 1996; římská těžba není spolehlivě doložena, dokumentovaná těžba nejpozději od 14. století. Místní kámen použit na vídeňské Ringstraße a při obnově Stephansdomu. Reprezentativní bod: GPS kontrolní bod na hlavním náměstí dle BEV, 47.802953,16.606156. Hero fotografie Römersteinbruch: Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 368; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-sankt-ruprecht-an-der-raab",
+      "name": "Sankt Ruprecht an der Raab",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/sankt-ruprecht-an-der-raab",
+      "source_file": "functions/[lang]/places/austria/sankt-ruprecht-an-der-raab.js",
+      "coordinates": {
+        "lat": 47.154004,
+        "lon": 15.66219
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sankt Ruprecht an der Raab",
+        "de": "Sankt Ruprecht an der Raab",
+        "en": "Sankt Ruprecht an der Raab",
+        "es": "Sankt Ruprecht an der Raab",
+        "fr": "Sankt Ruprecht an der Raab",
+        "it": "Sankt Ruprecht an der Raab",
+        "nl": "Sankt Ruprecht an der Raab"
+      },
+      "aliases": [
+        "St. Ruprecht an der Raab",
+        "Sankt Ruprecht/Raab",
+        "Marktgemeinde St. Ruprecht an der Raab",
+        "Sankt Ruprecht an der Raab, Steiermark",
+        "Sankt Ruprecht an der Raab, Styria",
+        "Sankt Ruprecht an der Raab, Austria",
+        "Pfarrkirche Sankt Ruprecht an der Raab",
+        "Foucault pendulum Sankt Ruprecht an der Raab"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Weiz ve východním Štýrsku; nejde o mateřskou stránku pro okolní obce ani podstránku jiné destinace. Počátky sídla se spojují s dvorem ad Rapam, písemně doloženým roku 860, kdy jej Ludvík Němec daroval salcburskému arcibiskupovi. Tržní privilegium udělil císař Fridrich III. roku 1462 na žádost seckauského biskupa. Barokní farní kostel sv. Ruperta na návrší nad náměstím vznikl v letech 1728–1737 podle návrhu místního stavitele Lorenze Statthalera; předcházely mu románský kostel kolem roku 1050 a gotická stavba z roku 1505. Před kostelem stojí venkovní Foucaultovo kyvadlo, které obec označuje za první svého druhu instalované pod širým nebem. Dnešní obec vznikla 1. 1. 2015 sloučením obcí Etzersdorf-Rollsdorf, St. Ruprecht an der Raab a Unterfladnitz. Reprezentativní bod i mapový výřez: farní kostel a Foucaultovo kyvadlo, 47.154004,15.662190, zoom 16. Hero fotografie: Pfarrkirche Sankt Ruprecht an der Raab.JPG, Ueb-at, Wikimedia Commons, CC BY-SA 3.0, 2736×3648. Zdroje: https://www.tourismus-weiz.at/geschichte-st-ruprecht/ ; https://st.ruprecht.at/gemeinde/ueberblick ; https://st.ruprecht.at/gemeinde/chronik-und-wappen ; https://st.ruprecht.at/gemeinde/zahlen-daten-fakten ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_Sankt_Ruprecht_an_der_Raab.JPG",
+      "created_from": "SEO_SEQUENCE.md item 425; seven-language city landing page",
       "discovery_scope": "global"
     },
     {
@@ -30778,449 +31268,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-burg-riegersburg",
-      "name": "Burg Riegersburg",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/burg-riegersburg",
-      "source_file": "functions/[lang]/places/austria/burg-riegersburg.js",
-      "coordinates": {
-        "lat": 47.006451,
-        "lon": 15.93327
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Riegersburg",
-        "de": "Burg Riegersburg",
-        "en": "Riegersburg Castle",
-        "es": "Castillo de Riegersburg",
-        "fr": "Château de Riegersburg",
-        "it": "Castello di Riegersburg",
-        "nl": "Burcht Riegersburg"
-      },
-      "aliases": [
-        "Burg Riegersburg",
-        "Riegersburg Castle",
-        "Riegersburg",
-        "Riegersburg Fortress",
-        "Festung Riegersburg",
-        "Hrad Riegersburg",
-        "Castello di Riegersburg",
-        "Riegersburg Castle Styria"
-      ],
-      "editorial_notes": "Samostatná památková destinace na sopečném skalním vrchu nad obcí Riegersburg v jihovýchodním Štýrsku; bez registrované mateřské městské stránky, proto zůstává samostatnou globální destinací a není vytvořena umělá mateřská stránka. Oficiální souřadnice areálu: 47°00′23.224″ N, 15°55′59.773″ E (47.006451, 15.933270), map zoom 17. Hrad je písemně doložen roku 1128 jako Ruotkerspurch. Dnešní rozsáhlou pevnostní podobu výrazně utvářela Elisabeth Katharina von Galler (Gallerin) v 17. století. Obranný celek má sedm bran, jedenáct bastionů, dva příkopy a přibližně čtyři kilometry hradeb. Roku 1822 hrad koupil v dražbě kníže Johann von Liechtenstein; zůstává v majetku rodu. Areál zahrnuje hradní muzeum, Muzeum čarodějnictví a Muzeum zbraní; přístup je možný historickou cestou nebo šikmým výtahem z roku 2003. Hero fotografie: Burg Riegersburg.jpg, Haeferl, Wikimedia Commons, CC BY-SA 4.0, 1280×853 preview. Zdroje: https://www.dieriegersburg.at/en/geschichte/ ; https://www.dieriegersburg.at/en/burg-riegersburg/ ; https://www.dieriegersburg.at/en/museen/ ; https://www.dieriegersburg.at/en/aufstieg/ ; https://www.dieriegersburg.at/en/kontakt-und-anreise/ ; https://commons.wikimedia.org/wiki/File:Burg_Riegersburg.jpg",
-      "created_from": "SEO_SEQUENCE.md item 418; seven-language landmark landing page"
-    },
-    {
-      "id": "at-koflach",
-      "name": "Köflach",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/koflach",
-      "source_file": "functions/[lang]/places/austria/koflach.js",
-      "coordinates": {
-        "lat": 47.064635,
-        "lon": 15.08316
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Köflach",
-        "de": "Köflach",
-        "en": "Köflach",
-        "es": "Köflach",
-        "fr": "Köflach",
-        "it": "Köflach",
-        "nl": "Köflach"
-      },
-      "aliases": [
-        "Köflach",
-        "Stadtgemeinde Köflach",
-        "Köflach, Steiermark",
-        "Köflach, Styria",
-        "Köflach, Austria",
-        "Thermenstadt Köflach",
-        "Lipizzanerstadt Köflach",
-        "Lipizzanerheimat Köflach",
-        "Hauptplatz Köflach",
-        "Hauptplatz in Köflach"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku; nejde o mateřskou stránku okresu ani o samostatnou stránku hřebčína Piber či termálních lázní NOVA. Köflach získal tržní právo roku 1170 od císaře Fridricha I. Barbarossy. Rozvoj uhelného revíru začal roku 1766 a otevření železnice Graz–Köflach roku 1860 urychlilo industrializaci. Městská práva získal roku 1939; velká obec vznikla roku 1952 začleněním okolních katastrálních obcí. Dnešní identitu tvoří hornické dědictví, termální areál NOVA, kulturní Kunsthaus a lipicánská tradice městské části Piber. Reprezentativní bod i mapový střed: 47.064635,15.083160 (centrum/Hauptplatz), zoom 16. Hero fotografie: Koeflach Ortsansicht von oberhalb Anton-Tax-Gasse.jpg, Man77, Wikimedia Commons, CC BY-SA 4.0, 4632×3464. Zdroje: https://www.koeflach.at/politik-verwaltung/geschichte/ ; https://www.koeflach.at/leben-in-koeflach.html ; https://www.steiermark.com/en/Region-Graz/Communities-Region-Graz/Koflach_c_841600 ; https://commons.wikimedia.org/wiki/File:Koeflach_Ortsansicht_von_oberhalb_Anton-Tax-Gasse.jpg",
-      "created_from": "SEO_SEQUENCE.md item 419; seven-language city landing page"
-    },
-    {
-      "id": "at-baernbach",
-      "name": "Bärnbach",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/baernbach",
-      "source_file": "functions/[lang]/places/austria/baernbach.js",
-      "coordinates": {
-        "lat": 47.07026,
-        "lon": 15.12558
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bärnbach",
-        "de": "Bärnbach",
-        "en": "Bärnbach",
-        "es": "Bärnbach",
-        "fr": "Bärnbach",
-        "it": "Bärnbach",
-        "nl": "Bärnbach"
-      },
-      "aliases": [
-        "Bärnbach",
-        "Baernbach",
-        "Stadtgemeinde Bärnbach",
-        "Bärnbach, Steiermark",
-        "Bärnbach, Styria",
-        "Bärnbach, Austria",
-        "Hundertwasserkirche Bärnbach",
-        "St. Barbara Bärnbach",
-        "Stölzle Glas-Center",
-        "Bärnbach Hundertwasser Church"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku. Sklářská huť byla založena roku 1805 a rozvoj hnědouhelných ložisek u Oberdorfu přinesl průmyslovou proměnu; roku 1988 se konala štýrská zemská výstava Glas & Kohle. Bärnbach získal městská práva roku 1977. Hlavní dominantou je kostel sv. Barbory, postavený 1948–1950 a přetvořený v letech 1987–1988 podle konceptu Friedensreicha Hundertwassera ve spolupráci s architektem Manfredem Fuchsbichlerem; dvanáct bran symbolizuje ekumenismus a toleranci. Dalšími významnými místy jsou Stölzle Glas-Center s muzeem skla a renesanční Schloss Alt-Kainach s hradním muzeem. Reprezentativní bod i mapový střed: 47.070260,15.125580 (kostel sv. Barbory), zoom 17. Hero fotografie: WTK Bärnbach 20266534.jpg, Z thomas, Wikimedia Commons, CC BY-SA 4.0, 7536×5024. Zdroje: https://baernbach.gv.at/geschichte-zahlen-daten-fakten/ ; https://baernbach.gv.at/friedensreich-hundertwasser/ ; https://baernbach.gv.at/tourismus/ ; https://www.hundertwasser.at/english/oeuvre/arch/arch_st-barbara.php ; https://commons.wikimedia.org/wiki/File:WTK_B%C3%A4rnbach_20266534.jpg",
-      "created_from": "SEO_SEQUENCE.md item 420; seven-language city landing page"
-    },
-    {
-      "id": "at-ligist",
-      "name": "Ligist",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ligist",
-      "source_file": "functions/[lang]/places/austria/ligist.js",
-      "coordinates": {
-        "lat": 46.99309,
-        "lon": 15.20795
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ligist",
-        "de": "Ligist",
-        "en": "Ligist",
-        "es": "Ligist",
-        "fr": "Ligist",
-        "it": "Ligist",
-        "nl": "Ligist"
-      },
-      "aliases": [
-        "Ligist",
-        "Marktgemeinde Ligist",
-        "Ligist Markt",
-        "Ligist, Steiermark",
-        "Ligist, Styria",
-        "Ligist, Austria",
-        "Burgruine Lubgast",
-        "Veste Lubgast",
-        "Schilcherweinstraße"
-      ],
-      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Voitsberg v západním Štýrsku; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. První písemná zmínka pochází z roku 1173 pod slovanským jménem Luibegast. Roku 1273 vysvětil salcburský arcibiskup Bernhard II. zdejší kostel; hrad Lubgast byl rytířským sídlem. Císař Fridrich III. povýšil Ligist na trh 9. prosince 1464; originál listiny se dochoval. Hamry podél potoka Ligistbach připomínají řemeslnou minulost. Na Dietenbergu jsou archeologické pozůstatky keltského výšinného sídliště z doby kolem 300 př. n. l. Vinařská identita souvisí s odrůdou Blauer Wildbacher, z níž se vyrábí růžový Schilcher; oficiální obecní chronologie uvádí její příchod do Ligistu v roce 1664. Reprezentativní mapový bod: historické centrum / Ligist Markt, 46.99309,15.20795, zoom 16. Hero fotografie: Ligist Marktort 03.jpg, pohled z hradní zříceniny na hlavní obec, Liuthalas, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://www.ligist.gv.at/gemeinde/unsere-gemeinde/ ; https://www.ligist.gv.at/gemeinde/unsere-gemeinde/chronik/geschichte/ ; https://www.ligist.gv.at/gemeinde/unsere-gemeinde/sehenswertes/ ; https://mapcarta.com/N240089139 ; https://commons.wikimedia.org/wiki/File:Ligist_Marktort_03.jpg",
-      "created_from": "SEO_SEQUENCE.md item 421; seven-language city landing page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-maria-lankowitz",
-      "name": "Maria Lankowitz",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/maria-lankowitz",
-      "source_file": "functions/[lang]/places/austria/maria-lankowitz.js",
-      "coordinates": {
-        "lat": 47.0625,
-        "lon": 15.0625
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Maria Lankowitz",
-        "de": "Maria Lankowitz",
-        "en": "Maria Lankowitz",
-        "es": "Maria Lankowitz",
-        "fr": "Maria Lankowitz",
-        "it": "Maria Lankowitz",
-        "nl": "Maria Lankowitz"
-      },
-      "aliases": [
-        "Maria Lankowitz",
-        "Marktgemeinde Maria Lankowitz",
-        "Wallfahrtskirche Mariä Himmelfahrt",
-        "Franziskanerkloster Maria Lankowitz",
-        "Schloss Lankowitz",
-        "Primaresburg"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Voitsberg v západním Štýrsku. Poutní místo je písemně doloženo roku 1415. Rytíř Georg Gradner zahájil v polovině 15. století výstavbu kostela, kláštera a zámku s podporou císaře Fridricha III.; františkánský klášter byl založen roku 1455. Současný barokní kostel Mariä Heimsuchung postavil Jakob Schmerlaib v letech 1678–1681. Franziskanerkogel uchovává archeologické doklady pravěkého a římského osídlení a zbytky Primaresburgu. Krajinu po zhruba dvě století ovlivňovala těžba hnědého uhlí. Reprezentativní bod 47.06250,15.06250; mapový výřez 47.064173,15.062188, zoom 16. Fotografie Wallfahrtskirche Mariä Himmelfahrt, Isiwal, Wikimedia Commons, CC BY-SA 3.0 AT. Všech sedm jazykových verzí je implementováno; geografické vztahy se generují standardním inkrementálním postupem.",
-      "created_from": "SEO_SEQUENCE.md item 422; seven-language city landing page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-gleisdorf",
-      "name": "Gleisdorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gleisdorf",
-      "source_file": "functions/[lang]/places/austria/gleisdorf.js",
-      "coordinates": {
-        "lat": 47.10573,
-        "lon": 15.71042
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gleisdorf",
-        "de": "Gleisdorf",
-        "en": "Gleisdorf",
-        "es": "Gleisdorf",
-        "fr": "Gleisdorf",
-        "it": "Gleisdorf",
-        "nl": "Gleisdorf"
-      },
-      "aliases": [
-        "Gleisdorf",
-        "Stadtgemeinde Gleisdorf",
-        "Gleisdorf, Steiermark",
-        "Gleisdorf, Styria",
-        "Gleisdorf, Austria",
-        "Solarstadt Gleisdorf",
-        "Gleisdorf Hauptplatz",
-        "Stadtpfarrkirche St. Laurentius Gleisdorf"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Weiz ve východním Štýrsku; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Poloha v údolí Raabu a na starých cestách souvisí s významným římským osídlením; archeologické nálezy dokládají také pravěkou kontinuitu. Farnost je písemně doložena roku 1229, tržní status roku 1284. Dominantou historického centra je městský farní kostel sv. Vavřince, jehož dnešní podoba navazuje na pozdně gotickou stavbu kolem roku 1500 a pozdější rozšíření v letech 1670–1672 a 1891–1894. Mariánský sloup na Hauptplatzu byl vztyčen roku 1665; radnice na Florianiplatzu pochází z roku 1894. Železniční spojení od roku 1872 podpořilo hospodářský rozvoj a městská práva Gleisdorf získal roku 1920. Současná identita Solarstadt odkazuje na solární energii a inovace. Reprezentativní mapový bod: Stadtpfarrkirche St. Laurentius, 47.10573,15.71042, zoom 16. Hero fotografie: Kirche am Hauptplatz Gleisdorf.jpg, Niki.L, Wikimedia Commons, CC BY-SA 4.0, 1678×1678. Zdroje: https://www.gleisdorf.at/ (Geschichte der Stadt auf einen Blick; Rundgänge & Touren; Stadtpfarrkirche; Rathaus-Florianiplatz; Mariensäule-Hauptplatz); https://www.steiermark.com/de/Oststeiermark/Regionen/Gleisdorf ; https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1414/Pfarre_Gleisdorf ; https://commons.wikimedia.org/wiki/File:Kirche_am_Hauptplatz_Gleisdorf.jpg",
-      "created_from": "SEO_SEQUENCE.md item 423; seven-language city landing page"
-    },
-    {
-      "id": "at-katerloch-grasslhoehle",
-      "name": "Katerloch a Grasslhöhle",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/katerloch-grasslhoehle",
-      "source_file": "functions/[lang]/places/austria/katerloch-grasslhoehle.js",
-      "coordinates": {
-        "lat": 47.249108,
-        "lon": 15.550264
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Katerloch a Grasslhöhle",
-        "de": "Katerloch und Grasslhöhle",
-        "en": "Katerloch and Grassl Cave",
-        "es": "Katerloch y cueva Grassl",
-        "fr": "Katerloch et grotte de Grassl",
-        "it": "Katerloch e grotta Grassl",
-        "nl": "Katerloch en Grasslhöhle"
-      },
-      "aliases": [
-        "Katerloch",
-        "Grasslhöhle",
-        "Grassl Cave",
-        "Katerloch Cave",
-        "Tropfsteinhöhle Katerloch",
-        "Tropfsteinhöhle Grasslhöhle",
-        "Katerloch und Grasslhöhle",
-        "Naaser Höhlenweg",
-        "Dürntal caves"
-      ],
-      "editorial_notes": "Jedna společná přírodní destinace zahrnující dvě samostatné zpřístupněné krasové jeskyně Katerloch a Grasslhöhle v Dürntalu, obec Naas, okres Weiz, Štýrsko; nejde o městskou mateřskou stránku ani o dvě oddělené SEO stránky. Grasslhöhle byla objevena přibližně kolem roku 1750 a písemně zmíněna roku 1816; místní turistické zdroje ji označují za nejstarší rakouskou výstavní jeskyni. Katerloch je doložen nejpozději roku 1837. Od roku 1950 obě jeskyně pronajímali a zpřístupňovali Hermann a Regina Hoferovi; Grasslhöhle byla slavnostně otevřena veřejnosti v červenci 1952. V Katerlochu objevili Fantasiehalle (1952), Zauberreich a Seeparadies (1955); přírodní památkou byl prohlášen 27. 3. 1954 a jako výstavní jeskyně slavnostně otevřen 8. 6. 1958. Geologický podklad tvoří devonský Schöckelkalk starý nejméně 350 milionů let. Naaser Höhlenweg propojuje obě jeskyně okružní trasou dlouhou přibližně 7,2 km / 3 h. Souřadnice Katerloch 47.25316,15.55064; Grasslhöhle 47.2450556,15.5498889; reprezentativní bod společné destinace je střed mezi oběma vchody 47.249108,15.550264, mapový zoom 15. Hero fotografie: Katerloch.JPG, Koch Werner Klaus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.katerloch.at/index.php/10-die-hoehle ; https://www.katerloch.at/en/the-cave/geology/ ; https://www.katerloch.at/en/guided-tour/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/grasslhoehle/ ; https://www.almenland.at/bewegen-erleben/ausflugsziele/natur/hoehlen-klammen/katerloch/ ; https://www.tourismus-weiz.at/natur-aktiv/wandern-laufen/wandern/naaser-hoehlenweg/ ; https://commons.wikimedia.org/wiki/File:Katerloch.JPG",
-      "created_from": "SEO_SEQUENCE.md item 426; seven-language combined cave destination page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-feldkirchen-in-kaernten",
-      "name": "Feldkirchen in Kärnten",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/feldkirchen-in-kaernten",
-      "source_file": "functions/[lang]/places/austria/feldkirchen-in-kaernten.js",
-      "coordinates": {
-        "lat": 46.724159,
-        "lon": 14.091914
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Feldkirchen in Kärnten",
-        "de": "Feldkirchen in Kärnten",
-        "en": "Feldkirchen in Kärnten",
-        "es": "Feldkirchen in Kärnten",
-        "fr": "Feldkirchen in Kärnten",
-        "it": "Feldkirchen in Kärnten",
-        "nl": "Feldkirchen in Kärnten"
-      },
-      "aliases": [
-        "Bezirkshauptstadt Feldkirchen",
-        "Feldkirchen",
-        "Feldkirchen in Karnten",
-        "Feldkirchen in Kärnten",
-        "Feldkirchen, Carinthia",
-        "Feldkirchen, Kärnten",
-        "Stadtgemeinde Feldkirchen in Kärnten"
-      ],
-      "editorial_notes": "Samostatná městská destinace a okresní město v Korutanech, nikoli mateřská stránka pro okolní obce. Poloha: historický Hauptplatz, 46.724159, 14.091914; mapový výřez zoom 16. Římské využití zdejší dopravní trasy a listina císaře Arnulfa z roku 888 patří k nejstarším dokladům místa; Bamberger Amthof je poprvé doložen roku 1427 jako věž ve Veldkirchenu. Amthof je dnes kulturní centrum s muzeem. Farní kostel Maria im Dorn uchovává románské jádro a jeho název odkazuje k místní mariánské legendě. Feldkirchen přešlo pod Marii Terezii roku 1759 a městská práva získalo roku 1930. Hero fotografie: Feldkirchen Hauptplatz.jpg, Rollroboter, Wikimedia Commons, CC BY-SA 4.0, 960×614. Zdroje: https://www.feldkirchen.at/tourismus/service/daten-und-fakten ; https://www.feldkirchen.at/stadt-und-politik/wissenswertes/stadtchronik ; https://www.stadt.bamberg.de/Unsere-Stadt/Partnerst%C3%A4dte/Feldkirchen/ ; https://www.kath-kirche-kaernten.at/pfarren/kirche/C2940/pfarrkirche-feldkirchen ; https://commons.wikimedia.org/wiki/File:Feldkirchen_Hauptplatz.jpg",
-      "created_from": "SEO_SEQUENCE.md item 428; seven-language city landing page"
-    },
-    {
-      "id": "at-hermagor-pressegger-see",
-      "name": "Hermagor-Pressegger See",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/hermagor-pressegger-see",
-      "source_file": "functions/[lang]/places/austria/hermagor-pressegger-see.js",
-      "coordinates": {
-        "lat": 46.6267345,
-        "lon": 13.3717332
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hermagor-Pressegger See",
-        "de": "Hermagor-Pressegger See",
-        "en": "Hermagor-Pressegger See",
-        "es": "Hermagor-Pressegger See",
-        "fr": "Hermagor-Pressegger See",
-        "it": "Hermagor-Pressegger See",
-        "nl": "Hermagor-Pressegger See"
-      },
-      "aliases": [
-        "Hermagor",
-        "Hermagor-Pressegger See",
-        "Stadtgemeinde Hermagor-Pressegger See",
-        "Hermagor-Presseggersee",
-        "Pressegger See",
-        "Bezirkshauptstadt Hermagor",
-        "Hermagor im Gailtal"
-      ],
-      "editorial_notes": "Samostatná městská destinace a sídlo okresu v dolním Gailtalu; nejde o mateřskou stránku pro 64 jednotlivých sídel. Mapový střed: Wulfeniaplatz, 46.6267345, 13.3717332, zoom 16. Farnost je poprvé doložena roku 1169, tržní právo získal Hermagor roku 1288 a městská práva roku 1930. Obec zahrnuje 64 sídel, jezero Pressegger See a horské obce směrem k Nassfeldu. Gailtalské vlastivědné muzeum sídlí na zámku Möderndorf a uchovává přes 5 000 předmětů; mezi exponáty patří zkamenělý strom starý asi 300 milionů let a Lutherova bible z roku 1541. Hero fotografie: Pressegger See 01, Naturpuur, Wikimedia Commons, CC BY-SA 4.0, 960×542. Zdroje: https://hermagor.at/buergerservice/ueber-die-gemeinde/daten-und-fakten/ ; https://www.kath-kirche-kaernten.at/pfarren/kirche/C3043/pfarrkirche-hermagor1 ; https://hermagor.at/aktuelles/details/gailtalmuseum-schatzkammer-schloss-moederndorf/ ; https://commons.wikimedia.org/wiki/File:Pressegger_See_01,_Bezirk_Hermagor,_K%C3%A4rnten.jpg",
-      "created_from": "SEO_SEQUENCE.md item 429; seven-language city landing page"
     }
   ],
   "version": 851
