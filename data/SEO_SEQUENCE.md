@@ -375,7 +375,7 @@ První společně potvrzené destinace v pořadí výroby:
 358. Oberpullendorf — HOTOVO
 359. Oberwart — HOTOVO
 360. Güssing — HOTOVO
-361. Jennersdorf
+361. Jennersdorf — HOTOVO
 362. Rust
 363. Breitenbrunn am Neusiedler See
 364. Loretto
