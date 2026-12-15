@@ -1,5 +1,5 @@
 {
-  "registry_version": 801,
+  "registry_version": 802,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26726,7 +26726,53 @@
       "editorial_notes": "Samostatná globální destinace typu historic_area pro chráněný historický krajinářský park v obci Laxenburg, okres Mödling, Dolní Rakousko. Nejstarší písemná zmínka o Laxenburgu pochází z roku 1217; Habsburkové získali areál roku 1306. Albrecht III. od konce 14. století rozšiřoval vodní hrad a budoval zahrady, rybníky a zvěřince. Za Josefa II. se park inspiroval anglickým krajinářským stylem a kolem roku 1783 byl otevřen veřejnosti. František II./I. pokračoval v přestavbě v letech 1798–1835; Franzensburg vznikla na ostrově zámeckého rybníka jako muzeum a reprezentativní stavba, nikoli obytný zámek. František Josef a Alžběta zde strávili líbánky roku 1854 v Blauer Hofu. Park má přibližně 250 ha, je památkově chráněn a součástí Natura 2000 Feuchte Ebene–Leithaauen. Reprezentativní bod: Franzensburg, 48.065821,16.371597; mapový výřez zoom 15. Hero foto: Schlosspark Laxenburg, Franzensburg 6.jpg, Anna Saini, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schloss-laxenburg.at/en/history-the-story-of-the-laxenburg-palace-complex/ ; https://www.schloss-laxenburg.at/en/highlights/ ; https://www.schloss-laxenburg.at/en/castle-park/ ; https://commons.wikimedia.org/wiki/File:Schlosspark_Laxenburg,_Franzensburg_6.jpg",
       "created_from": "SEO_SEQUENCE.md item 330",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-burg-liechtenstein",
+      "name": "Burg Liechtenstein",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-liechtenstein",
+      "source_file": "functions/[lang]/places/austria/burg-liechtenstein.js",
+      "coordinates": {
+        "lat": 48.09272,
+        "lon": 16.27037
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Liechtenstein",
+        "de": "Burg Liechtenstein",
+        "en": "Liechtenstein Castle",
+        "es": "Castillo de Liechtenstein",
+        "fr": "Château de Liechtenstein",
+        "it": "Castello di Liechtenstein",
+        "nl": "Kasteel Liechtenstein"
+      },
+      "aliases": [
+        "Burg Liechtenstein",
+        "Liechtenstein Castle",
+        "Burg Liechtenstein Maria Enzersdorf",
+        "Liechtenstein Castle Maria Enzersdorf",
+        "Liechtenstein Castle Lower Austria"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace: románský hrad v obci Maria Enzersdorf, Dolní Rakousko. Počátky kolem roku 1135; Hugo z Liechtensteinu zde nechal postavit obrannou věž a kapli a je považován za předka knížecího rodu. Hrad byl opakovaně zničen při osmanských vpádech v letech 1480, 1529 a 1683. Kníže Jan I. jej získal roku 1807 a obnova pokračovala od roku 1873 v duchu historismu. Reprezentativní bod: 48.092720,16.270370, zoom 17. Hero fotografie: Maria Enzersdorf - Burg Liechtenstein (3).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mariaenzersdorf.gv.at/Burg_Liechtenstein_7 ; https://www.burgliechtenstein.eu/en/the-castle/timeline/ ; https://www.burgliechtenstein.eu/en/ ; https://commons.wikimedia.org/wiki/File:Maria_Enzersdorf_-_Burg_Liechtenstein_(3).JPG",
+      "created_from": "SEO_SEQUENCE.md item 331",
+      "discovery_scope": "global"
     }
   ],
-  "version": 714
+  "version": 715
 }
