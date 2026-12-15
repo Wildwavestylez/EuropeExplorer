@@ -440,7 +440,7 @@ První společně potvrzené destinace v pořadí výroby:
 423. Gleisdorf — HOTOVO
 424. Birkfeld — HOTOVO
 425. Sankt Ruprecht an der Raab — HOTOVO
-426. Katerloch a Grasslhöhle – společná destinace
+426. Katerloch a Grasslhöhle – společná destinace — HOTOVO
 427. Korutany – regionální rozcestník
 428. Feldkirchen in Kärnten
 429. Hermagor-Pressegger See
