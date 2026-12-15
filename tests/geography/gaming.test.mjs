@@ -1,3 +1,4 @@
+// Focused release verification for SEO sequence item 338, including generated nearest-eight data.
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
