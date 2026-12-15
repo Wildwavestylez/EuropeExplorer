@@ -385,7 +385,7 @@ První společně potvrzené destinace v pořadí výroby:
 368. Sankt Margarethen im Burgenland — HOTOVO
 369. Stegersbach — HOTOVO
 370. Burg Forchtenstein — HOTOVO
-371. Frauenkirchen
+371. Frauenkirchen — HOTOVO
 372. Illmitz
 373. Podersdorf am See
 374. Lockenhaus
