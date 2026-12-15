@@ -1,5 +1,5 @@
 {
-  "registry_version": 851,
+  "registry_version": 852,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28818,6 +28818,52 @@
       ],
       "editorial_notes": "Samostatná obec a lázeňské místo v jižním Burgenlandsku, tvořené třemi místními částmi Bad Tatzmannsdorf, Jormannsdorf a Sulzriegel. Lázeňská tradice je písemně doložena roku 1620: evangelický kazatel Johannes Mühlberger tehdy při pobytu v Jormannsdorfu přirovnal místní minerální pramen ke zdroji života; první lázeňský dům vznikl u pramenů kolem roku 1650. Roku 1796 nechal hrabě Anton Batthyány postavit nad hlavním pramenem klasicistní Tempel der Genesung (Chrám uzdravení). Roku 1889 přibyly rašelinové procedury; po připojení Burgenlandska k Rakousku získalo Tatzmannsdorf v roce 1926 titul Bad. Kurpark má přibližně 50 000 m² a jeho symbolem je Nymphenbrunnen. Reprezentativní bod obce: 47.33489,16.22915; mapový výřez Kurparku: 47.335251,16.229097, zoom 16. Hero fotografie: Wetschquelle v Kurparku, Haeferl, Wikimedia Commons, CC BY-SA 4.0, 5487×3658. Zdroje: https://www.bad-tatzmannsdorf.at/unsere-gemeinde/wissenswertes/ortschronik ; https://www.bad-tatzmannsdorf.at/unsere-gemeinde/wissenswertes/zahlen-und-fakten ; https://www.burgenland.info/dc/detail/POI/kurpark-22 ; https://www.reduce.at/gesundheitsresort/story-werte/werte-geschichte/ ; https://commons.wikimedia.org/wiki/File:Bad_Tatzmannsdorf_-_Kurpark_-_Wetschquelle_-_2.jpg",
       "created_from": "SEO_SEQUENCE.md item 376; seven-language municipality landing page"
+    },
+    {
+      "id": "at-pinkafeld",
+      "name": "Pinkafeld",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pinkafeld",
+      "source_file": "functions/[lang]/places/austria/pinkafeld.js",
+      "coordinates": {
+        "lat": 47.372028,
+        "lon": 16.124413
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pinkafeld",
+        "de": "Pinkafeld",
+        "en": "Pinkafeld",
+        "es": "Pinkafeld",
+        "fr": "Pinkafeld",
+        "it": "Pinkafeld",
+        "nl": "Pinkafeld"
+      },
+      "aliases": [
+        "Pinkafeld",
+        "Pinkafő",
+        "Pinkafelj",
+        "Pinkaföd",
+        "Stadtgemeinde Pinkafeld"
+      ],
+      "editorial_notes": "Samostatná městská destinace v horním údolí Pinky v jižním Burgenlandsku. První písemná zmínka z roku 860 jako ad Peinicahu; v raném středověku statek darovaný Ludvíkem Němcem salcburskému arcibiskupství. Keltské železářství a sídliště v okolí dnešního nádraží, římské mohyly. Roku 1289 zničení během Güssinger Fehde; ve 14. století tržní privilegia, roku 1397 samospráva, soudní, tržní a mýtní práva. Význam soukenictví a řemesel, později textilního průmyslu jako významného hospodářského odvětví jižního Burgenlandska. Stadtmuseum sídlí v budově ze 17. století, dříve zemský soud a radnice; expozice archeologie, církevních a posádkových dějin, hasičství a soukenictví. Reprezentativní bod a mapový výřez: Rathaus Pinkafeld, 47.372028,16.124413, zoom 16. Hero fotografie: Pinkafeld - Town hall (01).jpg, autor Steindy, Wikimedia Commons, CC BY-SA 4.0, 3000×2000. Zdroje: https://www.pinkafeld.gv.at/lieben/geschichte-tradition/stadtgeschichte/ ; https://www.pinkafeld.gv.at/lieben/geschichte-tradition/stadtmuseum/ ; https://evang-museum.at/sehenswuerdigkeiten/pinkafeld/ ; https://commons.wikimedia.org/wiki/File:Pinkafeld_-_Town_hall_(01).jpg",
+      "created_from": "SEO_SEQUENCE.md item 377; seven-language city landing page",
+      "discovery_scope": "global"
     }
   ],
   "version": 833
