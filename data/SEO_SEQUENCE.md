@@ -401,7 +401,7 @@ První společně potvrzené destinace v pořadí výroby:
 384. Leibnitz — HOTOVO
 385. Leoben — HOTOVO
 386. Liezen — HOTOVO
-387. Murau
+387. Murau — HOTOVO
 388. Feldbach
 389. Voitsberg
 390. Weiz
