@@ -70,6 +70,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-gross-gerungs",
+      "name": "Groß Gerungs",
+      "route": "/places/austria/gross-gerungs",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.57418,
+        "lon": 14.958064
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß Gerungs",
+        "de": "Groß Gerungs",
+        "en": "Groß Gerungs",
+        "es": "Groß Gerungs",
+        "fr": "Groß Gerungs",
+        "it": "Groß Gerungs",
+        "nl": "Groß Gerungs"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-haag",
       "name": "Haag",
       "route": "/places/austria/haag",
