@@ -362,7 +362,7 @@ První společně potvrzené destinace v pořadí výroby:
 345. Ebenfurth — HOTOVO
 346. Kirchschlag in der Buckligen Welt — HOTOVO
 347. Gutenstein — HOTOVO
-348. Bad Fischau-Brunn
+348. Bad Fischau-Brunn — HOTOVO
 349. Bad Schönau
 350. Myrafälle
 351. Naturpark Hohe Wand
