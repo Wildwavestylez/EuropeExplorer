@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-ligist",
+      "name": "Ligist",
+      "route": "/places/austria/ligist",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.99309,
+        "lon": 15.20795
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ligist",
+        "de": "Ligist",
+        "en": "Ligist",
+        "es": "Ligist",
+        "fr": "Ligist",
+        "it": "Ligist",
+        "nl": "Ligist"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-mureck",
       "name": "Mureck",
       "route": "/places/austria/mureck",
