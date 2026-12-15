@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-mattersburg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Přírodní park Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Naturpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Hohe Wand Nature Park",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parque natural Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parc naturel Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parco naturale Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ebenfurth",
+        "name": "Ebenfurth",
+        "route": "/places/austria/ebenfurth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ebreichsdorf",
+        "name": "Ebreichsdorf",
+        "route": "/places/austria/ebreichsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kirchschlag-in-der-buckligen-welt",
+        "name": "Kirchschlag in der Buckligen Welt",
+        "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Natuurpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ]
+  }
+}

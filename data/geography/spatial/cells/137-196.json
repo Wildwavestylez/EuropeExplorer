@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-mattersburg",
+      "name": "Mattersburg",
+      "route": "/places/austria/mattersburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.738371,
+        "lon": 16.401612
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mattersburg",
+        "de": "Mattersburg",
+        "en": "Mattersburg",
+        "es": "Mattersburg",
+        "fr": "Mattersburg",
+        "it": "Mattersburg",
+        "nl": "Mattersburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-naturpark-hohe-wand",
       "name": "Naturpark Hohe Wand",
       "route": "/places/austria/naturpark-hohe-wand",
