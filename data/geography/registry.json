@@ -1,7 +1,7 @@
 {
-  "registry_version": 897,
+  "registry_version": 898,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T16:45:00+01:00",
+  "updated_at": "2026-12-15T15:58:29.346Z",
   "supported_languages": [
     "cs",
     "de",
@@ -30390,6 +30390,56 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-red-bull-ring",
+      "name": "Red Bull Ring",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/red-bull-ring",
+      "source_file": "functions/[lang]/places/austria/red-bull-ring.js",
+      "coordinates": {
+        "lat": 47.219558,
+        "lon": 14.763078
+      },
+      "parent_id": "at-spielberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Red Bull Ring",
+        "de": "Red Bull Ring",
+        "en": "Red Bull Ring",
+        "es": "Red Bull Ring",
+        "fr": "Red Bull Ring",
+        "it": "Red Bull Ring",
+        "nl": "Red Bull Ring"
+      },
+      "aliases": [
+        "Österreichring",
+        "A1-Ring",
+        "Spielberg Circuit",
+        "Circuit de Spielberg",
+        "Austrian Grand Prix circuit",
+        "Formel 1 Spielberg",
+        "MotoGP Spielberg"
+      ],
+      "editorial_notes": "Samostatná památková/destinační stránka závodního areálu Red Bull Ring ve Spielbergu. Patří do lokálního clusteru mateřského města at-spielberg a nesmí vstupovat do globální evropské sítě měst. Historie navazuje na Österreichring (otevřen 1969; první rakouská Grand Prix F1 1970), přestavbu na A1-Ring (otevřen 1996; F1 návrat 1997) a znovuotevření Red Bull Ringu 15. května 2011; F1 se vrátila roku 2014. Současný okruh má přibližně 4,3 km, deset zatáček a převýšení 65 m. Reprezentativní bod 47.219558,14.763078; mapový zoom 16. Hero fotografie: Start-Ziel Red Bull Ring.jpg, Fitschy99, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.redbullring.com/en/history/ ; https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/ ; https://www.formula1.com/en/information/red-bull-ring-spielberg.1s7EC2bGta7o1thZkVPbbq ; https://global.honda/en/F1/circuit/red-bull-ring/ ; https://commons.wikimedia.org/wiki/File:Start-Ziel_Red_Bull_Ring.jpg",
+      "created_from": "SEO_SEQUENCE.md item 412",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 846
