@@ -98,9 +98,11 @@ test("Austria country guide presents all nine federal provinces in every locale"
         ? "/places/austria/steiermark"
         : region.names.de === "Salzburg"
           ? "/places/austria/salzburg-region"
-          : region.names.de === "Burgenland"
-            ? "/places/austria/burgenland"
-            : undefined;
+          : region.names.de === "Niederösterreich"
+            ? "/places/austria/lower-austria"
+            : region.names.de === "Burgenland"
+              ? "/places/austria/burgenland"
+              : undefined;
       assert.equal(region.route, expectedRegionRoute, "Only implemented regional pages may be linked");
     }
     assert.ok(guide.locales[language].regionHeading.toLowerCase().includes(language === "cs" ? "devět" : language === "de" ? "neun" : language === "en" ? "nine" : language === "es" ? "nueve" : language === "fr" ? "neuf" : language === "it" ? "nove" : "negen"));
@@ -115,10 +117,11 @@ test("Austria country route renders nine non-linked federal-state cards in all l
     assert.equal(response.status, 200, `Austria route should render for ${language}`);
     const html = await response.text();
     assert.equal((html.match(/class="region-card"/g) || []).length, 9, `Expected nine province cards in ${language}`);
-    assert.equal((html.match(/<article class="region-card">/g) || []).length, 6, `Only six regions without a landing page remain non-clickable in ${language}`);
-    assert.equal((html.match(/<a class="region-card"/g) || []).length, 3, `Burgenland, Steiermark and Salzburg must link to their implemented regional pages in ${language}`);
+    assert.equal((html.match(/<article class="region-card">/g) || []).length, 5, `Only five regions without a landing page remain non-clickable in ${language}`);
+    assert.equal((html.match(/<a class="region-card"/g) || []).length, 4, `Burgenland, Lower Austria, Steiermark and Salzburg must link to their implemented regional pages in ${language}`);
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/steiermark">'), language + ": Steiermark region link");
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/salzburg-region">'), language + ": Salzburg region link");
+    assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/lower-austria">'), language + ": Lower Austria region link");
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/burgenland">'), language + ": Burgenland region link");
     assert.ok(html.includes('Austria') || html.includes('Österreich') || html.includes('Rakousko') || html.includes('Autriche') || html.includes('Oostenrijk') || html.includes('Austria'));
     assert.ok(html.includes('canonical'), 'SSR page should include canonical metadata');
