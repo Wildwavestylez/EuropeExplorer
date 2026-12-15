@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-gleichenberg",
+      "name": "Bad Gleichenberg",
+      "route": "/places/austria/bad-gleichenberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8729,
+        "lon": 15.90916
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Gleichenberg",
+        "de": "Bad Gleichenberg",
+        "en": "Bad Gleichenberg",
+        "es": "Bad Gleichenberg",
+        "fr": "Bad Gleichenberg",
+        "it": "Bad Gleichenberg",
+        "nl": "Bad Gleichenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bad-radkersburg",
       "name": "Bad Radkersburg",
       "route": "/places/austria/bad-radkersburg",
