@@ -27,6 +27,7 @@ test('Völkermarkt is a standalone Carinthia city destination', () => {
   assert.equal(destination.route, '/places/austria/volkermarkt')
   assert.deepEqual(destination.coordinates, { lat: 46.659700, lon: 14.634150 })
   assert.deepEqual(destination.supported_languages, languages)
+  assert.ok(destination.aliases.includes('Stadtgemeinde Völkermarkt'))
   assert.ok(regions.regions.find(item => item.id === 'at-kaernten')?.destination_ids.includes(destination.id))
   assert.equal(destinationPhotos.photos?.[destination.id]?.author, 'Michielverbeek')
   assert.equal(destinationPhotos.photos?.[destination.id]?.license, 'CC BY-SA 3.0')
