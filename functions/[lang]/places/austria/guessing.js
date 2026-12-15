@@ -8,13 +8,13 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const REGION_PATH = '/places/austria/burgenland'
 const COUNTRY_PATH = '/places/austria'
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/G%C3%BCssing_-_Burg.JPG",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/G%C3%BCssing_-_Burg.JPG/1280px-G%C3%BCssing_-_Burg.JPG",
   "filePage": "https://commons.wikimedia.org/wiki/File:G%C3%BCssing_-_Burg.JPG",
   "author": "C.Stadler/Bwag",
   "license": "CC BY-SA 3.0 AT",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
-  "width": 4961,
-  "height": 3307
+  "width": 1280,
+  "height": 853
 }
 
 function escapeHtml(value = '') {
