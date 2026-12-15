@@ -1470,4 +1470,18 @@ První společně potvrzené destinace v pořadí výroby:
 1458. Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou
 1459. Felsengarten Sanspareil – celoročně volně přístupná historická skalní zahrada s bizarními skalními útvary, jeskyněmi a romantickým zahradním divadlem
 1460. Markgräfliches Opernhaus Bayreuth – samostatná SEO podstránka města Bayreuth; mimořádně zachovalé barokní dvorní divadlo zapsané na seznam UNESCO World Heritage v roce 2012
+1461. Bad Berneck im Fichtelgebirge – historické lázeňské město s kolonádami, lázeňskými parky a hradními zříceninami
+1462. Betzenstein – malé historické město s městskou branou, věžemi a pozůstatky středověkého opevnění
+1463. Creußen – historické město proslulé tradiční kameninou a dochovaným městským jádrem
+1464. Gefrees – historické město na rozhraní Fichtelgebirge a franské krajiny
+1465. Goldkronach – historické hornické město spojené s těžbou zlata a geologickým dědictvím Fichtelgebirge
+1466. Hollfeld – historické centrum s charakteristickými barevnými domy, kostely a středověkou atmosférou
+1467. Pegnitz – historické město u pramenné oblasti řeky Pegnitz s tradičním centrem
+1468. Pottenstein – historické město pod dominantním středověkým hradem v krajině Fränkische Schweiz
+1469. Waischenfeld – historické město s dominantou Steinerner Beutel a hradem nad údolím Wiesent
+1470. Plech – tržní obec v krajině franského Jura s tradičním venkovským jádrem
+1471. Schnabelwaid – historická tržní obec na starých regionálních dopravních cestách
+1472. Weidenberg – tržní obec se zachovalou historickou horní částí, tradičními domy a markraběcími stopami
+1473. Burg Pottenstein – středověký hrad nad městem, spojený také s pobytem svaté Alžběty Durynské
+1474. Burg Rabenstein – výrazný hradní areál nad údolím Ailsbachu s dlouhou šlechtickou historií
 <!-- SEQUENCE_END -->
