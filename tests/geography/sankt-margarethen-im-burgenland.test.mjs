@@ -45,6 +45,7 @@ test('Sankt Margarethen renders seven localized pages, verified quarry photo and
     assert.ok(html.includes('lat=47.802953') && html.includes('lon=16.606156') && html.includes('zoom=16'), locale + ' map deep link focuses the main square')
     assert.ok(html.includes('1232') && html.includes('1961') && html.includes('1996') && html.includes('Römersteinbruch'), locale + ' local history and quarry story are present')
     assert.ok(html.includes('UNESCO'), locale + ' UNESCO cultural landscape is mentioned')
+    if (locale === 'en') assert.ok(html.includes('not securely documented as a Roman quarry'), 'English story avoids presenting the quarry name as proof of Roman-era extraction')
     const story = extractStory(html)
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
     assert.ok(html.includes('width="1280" height="854"'), locale + ' hero image keeps its verified natural aspect ratio')
