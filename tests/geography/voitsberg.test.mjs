@@ -38,6 +38,7 @@ test('Voitsberg has seven localized SSR city pages and global discovery data', a
     assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.049231') && html.includes('lon=15.150093') && html.includes('zoom=17'), locale + ' map deep link')
     assert.ok(html.includes('Rathaus_Voitsberg_from_Schlossberg.jpg'), locale + ' hero photograph')
     assert.ok(html.includes('Herzi Pinki') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and licence')
+    assert.ok(html.includes('width="4916" height="3456"'), locale + ' uncropped hero image dimensions')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' global discovery section')
     assert.doesNotMatch(html, /destination-local-landmarks/, locale + ' no invented local landmark cluster')
     const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)?.[1] || ''
