@@ -1,5 +1,5 @@
 {
-  "registry_version": 868,
+  "registry_version": 869,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29462,6 +29462,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Bruck-Mürzzuschlag na jižním úpatí Hochschwabu; není mateřskou stránkou pro okolní obce. Aflenz je doložen roku 1025 jako Avelniz; údolí přešlo roku 1103 pod opatství St. Lambrecht a farní práva jsou doložena od roku 1066. Tržní právo získal roku 1458. Pozdně gotický kostel sv. Petra: věž s letopočtem 1451, chór dokončen 1471; karner s gotickou horní kaplí vysvěcenou 1517. Status Luftkurort od 1920, heilklimatischer Höhenluftkurort od 1979. Dnešní obec vznikla 1. 1. 2015 sloučením Aflenz Kurort a Aflenz-Land. Reprezentativní mapový bod: farní kostel sv. Petra, 47.544815,15.240219; mapový výřez zoom 16. Hero fotografie: Parish church St. Peter, Aflenz.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0, 3008×2000. Zdroje: https://www.aflenz.gv.at/die-gemeinde/geschichte-der-gemeinde/ ; https://www.aflenz.gv.at/leben-in-aflenz/kultur/pfarrkirche-aflenz/ ; https://www.aflenz.gv.at/kurverwaltung/ ; https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Ausflugsziele/Pfarrkirche-St.Peter-zu-Aflenz_isd_289925 ; https://commons.wikimedia.org/wiki/File:Parish_church_St._Peter,_Aflenz.jpg",
       "created_from": "SEO_SEQUENCE.md item 391; seven-language city landing page"
+    },
+    {
+      "id": "at-kapfenberg",
+      "name": "Kapfenberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kapfenberg",
+      "source_file": "functions/[lang]/places/austria/kapfenberg.js",
+      "coordinates": {
+        "lat": 47.444167,
+        "lon": 15.286389
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kapfenberg",
+        "de": "Kapfenberg",
+        "en": "Kapfenberg",
+        "es": "Kapfenberg",
+        "fr": "Kapfenberg",
+        "it": "Kapfenberg",
+        "nl": "Kapfenberg"
+      },
+      "aliases": [
+        "Kapfenberg",
+        "Stadtgemeinde Kapfenberg",
+        "Kapfenberg, Steiermark",
+        "Kapfenberg, Styria",
+        "Kapfenberg, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Štýrsku; není mateřskou stránkou pro okolní obce. Hrad Oberkapfenberg vznikl přibližně kolem roku 1145 a poprvé je písemně doložen roku 1173 jako Chaffenberch. Tržní sídlo pod hradem je doloženo ve 13. století; poloha na trase údolím Mürz podporovala řemesla a obchod. Roku 1854 zde vznikla první rakouská ocelárna na kelímkovou ocel, roku 1894 koupili závod bratři Böhlerové. Městská práva získal Kapfenberg 9. května 1924. Reprezentativní mapový bod: Koloman-Wallisch-Platz, 47.444167,15.286389; mapový výřez zoom 16. Hero fotografie: Burg Oberkapfenberg Rückansicht.JPG, Andreas Garger, Wikimedia Commons, Public domain (PD-self), 1500×1125. Zdroje: https://kapfenberg.gv.at/Stadt/Chronik ; https://kapfenberg.gv.at/Stadt/Statistische_Daten ; https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Ausflugsziele/Altstadtrundgang-von-Kapfenberg_isd_2028474 ; https://www.kapfenberg-tourismus.at/tourist-info/ ; https://commons.wikimedia.org/wiki/File:Burg_Oberkapfenberg_R%C3%BCckansicht.JPG",
+      "created_from": "SEO_SEQUENCE.md item 392; seven-language city landing page"
     }
   ],
   "version": 837
