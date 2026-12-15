@@ -1,5 +1,5 @@
 {
-  "registry_version": 849,
+  "registry_version": 850,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28730,6 +28730,50 @@
       ],
       "editorial_notes": "Samostatná tržní obec v údolí Güns na úpatí Geschriebensteinu ve středním Burgenlandsku; pět místních částí. Hrad Leuca byl vystavěn kolem roku 1200 na skalním výběžku nad údolím a chránil trasy údolím Güns a dolním údolím Zöbernu; poprvé písemně doložen roku 1242. Tržní právo uděleno roku 1492. Dějiny spojeny s rody Nádasdyů a Esterházyů. Oblast je od roku 1996 součástí přeshraničního přírodního parku Geschriebenstein–Irottkö; obec nabízí pěší, cyklistické a poutní trasy a je známá mezinárodním festivalem komorní hudby. Reprezentativní bod obce: 47.40753,16.41623; mapový výřez u hradu: 47.403850,16.424420, zoom 16. Hero fotografie: Lockenhaus - Burg (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4251×2407. Zdroje: https://lockenhaus.at/unsere-marktgemeinde/wissenswertes/geschichte ; https://lockenhaus.at/unsere-marktgemeinde/information ; https://www.burgenland.info/en/dc/detail/POI/burg-lockenhaus-50 ; https://www.naturpark-geschriebenstein.at/gemeinden/ ; https://commons.wikimedia.org/wiki/File:Lockenhaus_-_Burg_(1).JPG Stránka představuje obec jako samostatnou globální destinaci; hrad je její hlavní dominanta, nikoli mateřská stránka.",
       "created_from": "SEO_SEQUENCE.md item 374; seven-language city landing page"
+    },
+    {
+      "id": "at-lutzmannsburg",
+      "name": "Lutzmannsburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lutzmannsburg",
+      "source_file": "functions/[lang]/places/austria/lutzmannsburg.js",
+      "coordinates": {
+        "lat": 47.46377,
+        "lon": 16.64021
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lutzmannsburg",
+        "de": "Lutzmannsburg",
+        "en": "Lutzmannsburg",
+        "es": "Lutzmannsburg",
+        "fr": "Lutzmannsburg",
+        "it": "Lutzmannsburg",
+        "nl": "Lutzmannsburg"
+      },
+      "aliases": [
+        "Lusman",
+        "Marktgemeinde Lutzmannsburg",
+        "Locsmánd"
+      ],
+      "editorial_notes": "Samostatná tržní obec v jihovýchodním Burgenlandsku při maďarské hranici; správní celek zahrnuje dvě místní části Lutzmannsburg a Strebersdorf. První písemná zmínka o Lutzmannsburgu pochází z roku 1156, kdy král Gejza II. daroval ves rytířům Gottfriedovi a Albrechtovi; obec už tehdy měla tržní status a je považována za nejstarší tržní obec Burgenlandska. Vinařství je písemně doloženo od roku 1218; svahy patří k oblasti Blaufränkischland. Silná evangelická komunita odráží náboženskou pestrost pohraničí. Úspěšné vrty termální vody proběhly v letech 1989/90; rodinné lázně Sonnentherme byly otevřeny 17. 9. 1994 a staly se hlavní turistickou dominantou obce. Sonnentherme je součástí městského příběhu, nikoli samostatnou SEO destinací. Souřadnice obce: 47.46377,16.64021; mapový výřez u Sonnentherme: 47.464863,16.657443, zoom 14. Hero fotografie: Sonnentherme.jpg, Kobako, Wikimedia Commons, CC BY-SA 3.0, 2747×1737. Zdroje: https://www.lutzmannsburg.eu/Gemeinde_Buergerservice/Gemeindebeschreibung/Geschichte ; https://www.lutzmannsburg.eu/Gemeinde_Buergerservice/Gemeindebeschreibung/Geographie_und_Topographie ; https://www.sonnentherme.at/en/prices-services/information/history ; https://burgenland.orf.at/v2/gemeindereport/stories/2548340/ ; https://commons.wikimedia.org/wiki/File:Sonnentherme.jpg",
+      "created_from": "SEO_SEQUENCE.md item 375; seven-language municipality landing page"
     }
   ],
   "version": 833
