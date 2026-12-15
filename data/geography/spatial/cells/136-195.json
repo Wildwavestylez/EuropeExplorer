@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-leibnitz",
+      "name": "Leibnitz",
+      "route": "/places/austria/leibnitz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.781637,
+        "lon": 15.539059
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leibnitz",
+        "de": "Leibnitz",
+        "en": "Leibnitz",
+        "es": "Leibnitz",
+        "fr": "Leibnitz",
+        "it": "Leibnitz",
+        "nl": "Leibnitz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
