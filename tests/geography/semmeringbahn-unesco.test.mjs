@@ -9,6 +9,7 @@ import { getDestinationRelations, setRelationAssets } from '../../functions/_lib
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { headers: { 'content-type': 'application/json' } }) })
 import { onRequestGet } from '../../functions/[lang]/places/austria/semmeringbahn-unesco.js'
 
+// The generated relation shard is produced by the pre-test geography sync step.
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'at-semmeringbahn-unesco'
 const slug = '/places/austria/semmeringbahn-unesco'
