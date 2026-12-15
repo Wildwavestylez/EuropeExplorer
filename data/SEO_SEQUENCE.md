@@ -404,7 +404,7 @@ První společně potvrzené destinace v pořadí výroby:
 387. Murau — HOTOVO
 388. Feldbach — HOTOVO
 389. Voitsberg — HOTOVO
-390. Weiz
+390. Weiz — HOTOVO
 391. Aflenz
 392. Kapfenberg
 393. Mariazell
