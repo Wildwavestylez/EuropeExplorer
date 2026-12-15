@@ -13,6 +13,7 @@ test('Bad Gleichenberg is a standalone global Styria city with verified Kurpark 
   assert.ok(destination)
   assert.equal(destination.route, '/places/austria/bad-gleichenberg')
   assert.equal(destination.type, 'city')
+  assert.ok(destination.aliases.includes('Kurpark Bad Gleichenberg'))
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.coordinates, { lat: 46.8729, lon: 15.90916 })

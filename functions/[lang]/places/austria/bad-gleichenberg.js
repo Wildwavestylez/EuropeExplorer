@@ -130,7 +130,7 @@ const LANGS = {
 }
 
 function mapUrl(lang) {
-  return '/' + '?' + new URLSearchParams({
+  return '/?' + new URLSearchParams({
     view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon,
     zoom: CENTER.zoom, lang
   }).toString()
