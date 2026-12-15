@@ -59,5 +59,6 @@ test('Spittal an der Drau renders all seven localized pages to the shared contra
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Schloss_Porcia_Spittal_01.jpg'), locale + ' image metadata')
     assert.ok(html.includes('https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Schloss_Porcia_Spittal_01.jpg/960px-Schloss_Porcia_Spittal_01.jpg'), locale + ' hero image URL')
     assert.ok(html.includes('Photo: Helmlechner ·'), locale + ' image credit')
+    assert.ok(html.includes('href="https://creativecommons.org/publicdomain/zero/1.0/"'), locale + ' CC0 license link')
   }
 })
