@@ -434,7 +434,7 @@ První společně potvrzené destinace v pořadí výroby:
 417. Straden — HOTOVO
 418. Burg Riegersburg — HOTOVO
 419. Köflach — HOTOVO
-420. Bärnbach
+420. Bärnbach — HOTOVO
 421. Ligist
 422. Maria Lankowitz
 423. Gleisdorf
