@@ -1,5 +1,7 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
+// Fehring is a standalone city destination, not a parent hub for surrounding municipalities.
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/fehring'
 const DESTINATION_ID = 'at-fehring'
