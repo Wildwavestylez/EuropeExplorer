@@ -520,6 +520,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/deutschlandsberg.js', slug: '/places/austria/deutschlandsberg', name: 'Deutschlandsberg', lat: '46.815610', lon: '15.213510', mapLat: '46.815610', mapLon: '15.213510', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/hartberg.js', slug: '/places/austria/hartberg', name: 'Hartberg', lat: '47.280460', lon: '15.969690', mapLat: '47.280460', mapLon: '15.969690', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/judenburg.js', slug: '/places/austria/judenburg', name: 'Judenburg', lat: '47.168233', lon: '14.661336', mapLat: '47.168233', mapLon: '14.661336', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/leibnitz.js', slug: '/places/austria/leibnitz', name: 'Leibnitz', lat: '46.781637', lon: '15.539059', mapLat: '46.781637', mapLon: '15.539059', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

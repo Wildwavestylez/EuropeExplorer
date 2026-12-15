@@ -1,5 +1,5 @@
 {
-  "registry_version": 857,
+  "registry_version": 858,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -29092,7 +29092,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Štýrsku, v údolí Mury. Hrad na skalnatém výběžku vznikl v polovině 11. století; poprvé je doložen roku 1074 jako Judinburch. Kupecká osada mercatus Judenpurch je zmíněna roku 1103, městská práva získala kolem roku 1224 a hradby vznikly ve 13. století. Poloha na obchodní cestě mezi Benátkami a Vídní podpořila rozkvět dálkového obchodu. Město mělo výsady na obchod se surovým železem a speik a razilo judenburský gulden, významnou zlatou minci 14. století v habsburských zemích. Dominantou historického centra je Stadtturm, postavená kolem roku 1500. Reprezentativní bod: Stadtturm / Hauptplatz, 47.168233,14.661336, zoom 17. Hero fotografie: AT-78621 Stadtturm Judenburg001.JPG, Hubertl, Wikimedia Commons, CC BY-SA 4.0, 2736×3648. Zdroje: https://judenburg.gv.at/de/allgemein/Die_Geschichte_Judenburgs.asp ; https://judenburg.gv.at/de/allgemein/Chronik_der_Stadt_Judenburg.asp ; https://commons.wikimedia.org/wiki/File:AT-78621_Stadtturm_Judenburg001.JPG",
       "created_from": "SEO_SEQUENCE.md item 383; seven-language city landing page"
+    },
+    {
+      "id": "at-leibnitz",
+      "name": "Leibnitz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/leibnitz",
+      "source_file": "functions/[lang]/places/austria/leibnitz.js",
+      "coordinates": {
+        "lat": 46.781637,
+        "lon": 15.539059
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leibnitz",
+        "de": "Leibnitz",
+        "en": "Leibnitz",
+        "es": "Leibnitz",
+        "fr": "Leibnitz",
+        "it": "Leibnitz",
+        "nl": "Leibnitz"
+      },
+      "aliases": [
+        "Leibnitz",
+        "Lipnizza",
+        "Stadtgemeinde Leibnitz",
+        "Leibnitz in der Steiermark"
+      ],
+      "editorial_notes": "Samostatná městská destinace v jižním Štýrsku mezi řekami Mur a Sulm. Jméno Lipnizza je poprvé písemně doloženo roku 970. Tržní osada vznikla v první polovině 12. století pod hradem salcburských arcibiskupů; její tržiště se vyvinulo v dnešní Hauptplatz. Nedaleký Frauenberg byl sídlem keltského oppida; v sousední obci Wagna se nacházelo římské město Flavia Solva, které získalo městská práva kolem roku 70 n. l. za Vespasiana. Schloss Seggau na kopci nad městem vznikl jako hrad salcburských arcibiskupů ve 12. století a roku 1218 se stal sídlem štýrských biskupů. Leibnitz získal městská práva 27. dubna 1913. Reprezentativní mapový bod: Hauptplatz / Rathaus, 46.781637,15.539059, zoom 17. Hero fotografie: Leibnitz - Schloss Seggau (a).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 3840×2201 (thumbnail). Zdroje: https://newsroom.leibnitz.at/wp-content/uploads/2025/02/OBK-LEIBNITZ-2024.pdf ; https://seggau.com/en/castle/ ; https://commons.wikimedia.org/wiki/File:Leibnitz_-_Schloss_Seggau_%28a%29.JPG",
+      "created_from": "SEO_SEQUENCE.md item 384; seven-language city landing page"
     }
   ],
-  "version": 836
+  "version": 837
 }
