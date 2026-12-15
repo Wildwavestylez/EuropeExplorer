@@ -46,7 +46,7 @@ test("Köflach renders seven-language SSR pages with map, metadata, photo and ne
  }
 });
 test("Köflach hero photo metadata is complete and licensed",()=>{
- assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Koeflach Ortsansicht von oberhalb Anton-Tax-Gasse.jpg'"));
+ assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Koeflach_Ortsansicht_von_oberhalb_Anton-Tax-Gasse.jpg'"));
  assert.ok(source.includes("author: 'Man77'"));
  assert.ok(source.includes("license: 'CC BY-SA 4.0'"));
  assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'"));

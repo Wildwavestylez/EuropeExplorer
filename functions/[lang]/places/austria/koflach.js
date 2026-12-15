@@ -39,7 +39,7 @@ const LANGS = {
   },
   de: {
     locale: 'de_AT', country: 'Österreich', region: 'Steiermark',
-    title: 'Köflach – Bergbaugeschichte, Therme und Lipizzaner | Europe Explorer',
+    title: 'Köflach – Bergbaugeschichte, Therme NOVA und Lipizzaner | Europe Explorer',
     description: 'Entdecken Sie Köflach in der Steiermark: eine Stadt mit Bergbaugeschichte, der Therme NOVA, dem Kunsthaus und der Lipizzanerzucht in Piber.',
     kicker: 'Eine Stadt zwischen Bergbauerbe und Lipizzanertradition',
     lead: 'Köflach entwickelte sich im Tal der Kainach durch Handel, Kohle und die Eisenbahn. Heute verbindet die Stadt das industrielle Erbe der Weststeiermark mit Thermenkultur, Kunst und der weltbekannten Lipizzanertradition im Ortsteil Piber.',
