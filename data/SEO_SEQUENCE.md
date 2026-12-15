@@ -444,7 +444,7 @@ První společně potvrzené destinace v pořadí výroby:
 427. Korutany – regionální rozcestník — HOTOVO
 428. Feldkirchen in Kärnten — HOTOVO
 429. Hermagor-Pressegger See — HOTOVO
-430. Klagenfurt am Wörthersee
+430. Klagenfurt am Wörthersee — HOTOVO
 431. Sankt Veit an der Glan
 432. Spittal an der Drau
 433. Villach
