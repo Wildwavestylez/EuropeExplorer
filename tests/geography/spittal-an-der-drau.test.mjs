@@ -30,6 +30,7 @@ test('Spittal an der Drau is a standalone Carinthia city destination', () => {
   assert.ok(regions.regions.find(item => item.id === 'at-kaernten')?.destination_ids.includes(destination.id))
   assert.equal(destinationPhotos.photos?.[destination.id]?.author, 'Helmlechner')
   assert.equal(destinationPhotos.photos?.[destination.id]?.license, 'CC0 1.0')
+  assert.equal(destinationPhotos.photos?.[destination.id]?.licenseUrl, 'https://creativecommons.org/publicdomain/zero/1.0/')
   for (const locale of languages) assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + destination.route), locale + ' sitemap route')
 })
 
