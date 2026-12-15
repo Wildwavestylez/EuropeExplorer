@@ -408,7 +408,7 @@ První společně potvrzené destinace v pořadí výroby:
 391. Aflenz — HOTOVO
 392. Kapfenberg — HOTOVO
 393. Mariazell — HOTOVO
-394. Mürzzuschlag
+394. Mürzzuschlag — HOTOVO
 395. Frohnleiten
 396. Bad Blumau
 397. Bad Loipersdorf
