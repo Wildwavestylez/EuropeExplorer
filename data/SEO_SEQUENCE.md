@@ -412,7 +412,7 @@ První společně potvrzené destinace v pořadí výroby:
 395. Frohnleiten — HOTOVO
 396. Bad Blumau — HOTOVO
 397. Bad Loipersdorf — HOTOVO
-398. Bad Waltersdorf
+398. Bad Waltersdorf — HOTOVO
 399. Friedberg
 400. Fürstenfeld
 401. Pöllau
