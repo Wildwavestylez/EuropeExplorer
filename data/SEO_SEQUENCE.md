@@ -373,7 +373,7 @@ První společně potvrzené destinace v pořadí výroby:
 356. Eisenstadt — HOTOVO
 357. Mattersburg — HOTOVO
 358. Oberpullendorf — HOTOVO
-359. Oberwart — HOTOVO
+359. Oberwart
 360. Güssing
 361. Jennersdorf
 362. Rust
