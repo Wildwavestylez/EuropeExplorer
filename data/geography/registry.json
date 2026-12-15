@@ -1,7 +1,7 @@
 {
-  "registry_version": 903,
+  "registry_version": 904,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T17:10:00.000Z",
+  "updated_at": "2026-12-15T16:59:01.088Z",
   "supported_languages": [
     "cs",
     "de",
@@ -7470,6 +7470,57 @@
       "editorial_notes": "Samostatná městská destinace v okrese Korneuburg v Dolním Rakousku na okraji Weinviertelu nedaleko Dunaje. První písemná zmínka pochází z roku 1012 v souvislosti se sv. Kolomanem; farnost je doložena roku 1014. Císař Friedrich III. udělil Stockerau tržní právo 5. dubna 1465. Dominantou historického centra je 88 metrů vysoká barokní věž farního kostela sv. Štěpána, vystavěná v letech 1722–1725; loď kostela následovala 1777–1778. Železniční trať z Jedlesee byla otevřena roku 1841. Stockerau se spojilo s Grafendorfem a 29. srpna 1893 získalo městský status. Básník Nikolaus Lenau zde žil u dědečka v letech 1818–1822 a podle městské historie ho mohly inspirovat okolní dunajské luhy k Schilflieder. Mapový bod Stadtpfarrkirche St. Stephan: 48.386100, 16.211300; zoom 17. Hero fotografie: C. Stadler/Bwag, Stockerau.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stockerau.at/Geschichte_der_Stadt_Stockerau ; https://www.stockerau.at/Kirchengeschichte ; https://www.stockerau.at/Stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:Stockerau.JPG.",
       "created_from": "SEO_SEQUENCE.md item 305",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-straden",
+      "name": "Straden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/straden",
+      "source_file": "functions/[lang]/places/austria/straden.js",
+      "coordinates": {
+        "lat": 46.80591,
+        "lon": 15.87064
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Straden",
+        "de": "Straden",
+        "en": "Straden",
+        "es": "Straden",
+        "fr": "Straden",
+        "it": "Straden",
+        "nl": "Straden"
+      },
+      "aliases": [
+        "Straden",
+        "Marktgemeinde Straden",
+        "Straden, Steiermark",
+        "Straden, Styria",
+        "Straden, Austria",
+        "Himmelsberg Straden",
+        "Stradener Kirchberg",
+        "Maria am Himmelsberg",
+        "Kirchenensemble Straden",
+        "Tabor Straden"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Südoststeiermark; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Dominantou je Himmelsberg se čtyřmi kostely a třemi věžemi. Farnost je doložena roku 1188 jménem faráře Henricus de Merin; Marktl je roku 1265 uveden jako forum Merein. Opevněný kostelní okrsek Tabor sloužil jako útočiště při vpádech z východu. Po požáru kolem 1460 byla farní kostel přestavěn v pozdně gotickém stylu; Straden odolal útoku hajduků 1605. Na obranné zdi se dochovala sluneční hodiny z roku 1521; kostel sv. Floriána byl vysvěcen 1686. Současná tržní obec vznikla sloučením čtyř obcí roku 2015. Reprezentativní bod i mapový střed: Himmelsberg, 46.80591,15.87064, zoom 16. Hero fotografie: Straden - Himmelsberg (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5185×2915. Zdroje: https://www.straden.gv.at/unsere-gemeinde/historisches-straden/geschichte-von-straden ; https://www.straden.gv.at/unsere-gemeinde/historisches-straden/straden-rundgang ; https://www.steiermark.com/de/Thermen-Vulkanland/Orte-in-der-Region/Straden_c_841740 ; https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Himmelsberg-Straden-mit-Pfarrkirche_isd_2130144 ; https://commons.wikimedia.org/wiki/File:Straden_-_Himmelsberg_(b).JPG",
+      "created_from": "SEO_SEQUENCE.md item 417; seven-language city landing page"
     },
     {
       "id": "at-strasshof-an-der-nordbahn",
