@@ -357,7 +357,7 @@ První společně potvrzené destinace v pořadí výroby:
 340. Herzogenburg — HOTOVO
 341. Traismauer — HOTOVO
 342. Klosterneuburg — HOTOVO
-343. Raabs an der Thaya
+343. Raabs an der Thaya — HOTOVO
 344. Groß-Siegharts
 345. Ebenfurth
 346. Kirchschlag in der Buckligen Welt
