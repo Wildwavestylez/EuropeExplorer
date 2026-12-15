@@ -17,6 +17,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/litschau.js', slug: '/places/austria/litschau', name: 'Litschau', lat: '48.944339', lon: '15.045639', mapLat: '48.944339', mapLon: '15.045639', entityType: 'City' },
   { file: 'austria/weitra.js', slug: '/places/austria/weitra', name: 'Weitra', lat: '48.7008', lon: '14.8940', mapLat: '48.7008', mapLon: '14.8940', entityType: 'City' },
   { file: 'austria/gross-gerungs.js', slug: '/places/austria/gross-gerungs', name: 'Groß Gerungs', lat: '48.574180', lon: '14.958064', mapLat: '48.574180', mapLon: '14.958064', entityType: 'City' },
+  { file: 'austria/burg-rappottenstein.js', slug: '/places/austria/burg-rappottenstein', name: 'Burg Rappottenstein', lat: '48.512000', lon: '15.087890', mapLat: '48.512000', mapLon: '15.087890', entityType: 'TouristAttraction' },
   { file: 'austria/pulkau.js', slug: '/places/austria/pulkau', name: 'Pulkau', lat: '48.7058', lon: '15.8594', mapLat: '48.7058', mapLon: '15.8594', entityType: 'City' },
   { file: 'austria/retz.js', slug: '/places/austria/retz', name: 'Retz', lat: '48.7571', lon: '15.9515', mapLat: '48.7571', mapLon: '15.9515', entityType: 'City' },
   { file: 'austria/hardegg.js', slug: '/places/austria/hardegg', name: 'Hardegg', lat: '48.8535', lon: '15.85743', mapLat: '48.8535', mapLon: '15.85743', entityType: 'City' },

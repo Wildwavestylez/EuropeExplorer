@@ -1,5 +1,5 @@
 {
-  "registry_version": 824,
+  "registry_version": 825,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27766,6 +27766,46 @@
       "editorial_notes": "Samostatná městská destinace ve Waldviertler Hochland, okres Zwettl, Dolní Rakousko. První písemná zmínka 1261 ve zřizovací listině kláštera Zwettl; farnost doložena 1295; tržní charakter 1394; městská práva 1983. Farní kostel sv. Markéty má původ ve 12./13. století a gotické rozšíření cca 1400–1450. Barokní Mariensäule na Hauptplatz pochází z roku 1697. Waldviertelbahn (760 mm) dorazila z Gmündu do Groß Gerungs 1. března 1903; trať má délku 43,1 km a vede k evropskému rozvodí Labe/Dunaje v 806 m. Pět míst Kraftarena: Kierlingstein, Opferstein, Klause/Klauskapelle, Weltkugel, Steinpyramide. Oficiální turistický portál popisuje 41 místních částí a lesnatou kopcovitou krajinu. Reprezentativní mapový bod je Mariensäule na Hauptplatz, 48.574180,14.958064; zoom 17. Hero fotografie: Gerd Eichmann, Gross Gerungs-02-2006-gje.jpg, Wikimedia Commons, CC BY-SA 4.0; rozměry 2780×1612. Zdroje: https://www.gerungs.at/Gross_Gerungs_in_Jahreszahlen ; https://www.gerungs.at/Mariensaeule ; https://www.gerungs.at/Waldviertelbahn ; https://www.gerungs.at/Freizeit_Tourismus/Freizeittipps ; https://www.waldviertel.at/gemeinde/gross-gerungs ; https://commons.wikimedia.org/wiki/File:Gross_Gerungs-02-2006-gje.jpg.",
       "created_from": "SEO_SEQUENCE.md item 352",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-burg-rappottenstein",
+      "name": "Burg Rappottenstein",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-rappottenstein",
+      "source_file": "functions/[lang]/places/austria/burg-rappottenstein.js",
+      "coordinates": {
+        "lat": 48.512,
+        "lon": 15.08789
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Rappottenstein",
+        "de": "Burg Rappottenstein",
+        "en": "Rappottenstein Castle",
+        "es": "Castillo de Rappottenstein",
+        "fr": "Château de Rappottenstein",
+        "it": "Castello di Rappottenstein",
+        "nl": "Kasteel Rappottenstein"
+      },
+      "aliases": [
+        "Rappottenstein Castle",
+        "Hrad Rappottenstein"
+      ],
+      "editorial_notes": "Standalone landmark page; no parent town page is created. Uses the global destination network as an independent destination."
     }
   ],
   "version": 810
