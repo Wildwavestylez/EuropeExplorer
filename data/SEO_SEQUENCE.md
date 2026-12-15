@@ -355,7 +355,7 @@ První společně potvrzené destinace v pořadí výroby:
 338. Gaming — HOTOVO
 339. Lunz am See — HOTOVO
 340. Herzogenburg — HOTOVO
-341. Traismauer
+341. Traismauer — HOTOVO
 342. Klosterneuburg
 343. Raabs an der Thaya
 344. Groß-Siegharts
