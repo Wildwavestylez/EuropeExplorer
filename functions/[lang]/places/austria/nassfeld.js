@@ -19,7 +19,7 @@ const COUNTRY = {
   cs: 'Rakousko', de: 'Österreich', en: 'Austria',
   es: 'Austria', fr: 'Autriche', it: 'Austria', nl: 'Oostenrijk'
 }
-const LANGS =const LANGS = {
+const LANGS =const LANGS =const LANGS = {
   "cs": {
     "locale": "cs_AT",
     "title": "Nassfeld – horský průsmyk a alpská krajina na hranici Itálie | Europe Explorer",
@@ -78,7 +78,7 @@ const LANGS =const LANGS = {
     "support": "Explora en el mapa de Europe Explorer el puerto de montaña, las cumbres cercanas y los caminos entre Austria e Italia.",
     "cta": "Explorar Nassfeld en el mapa",
     "storyTitle": "Una frontera de montaña convertida en destino para todo el año",
-    "story": "Nassfeld se encuentra en los Alpes Cárnicos, junto a la frontera entre Carintia y el Friuli-Venecia Julia italiano. 530 metros, el puerto conecta el valle del Gail con el Val Canale y ha sido durante siglos un paso natural a través de la montaña. El desarrollo turístico moderno comenzó en 1959, cuando se fundó la comunidad administrativa de Nassfeld y se instaló el primer remonte. Desde 1976, el paso fronterizo permanece abierto todo el año. El antiguo destino remoto para excursionistas se convirtió poco a poco en una zona de montaña para varias estaciones. En invierno destaca el dominio esquiable; en verano, los remontes facilitan el acceso a senderos, rutas ciclistas y pastos alpinos.",
+    "story": "Nassfeld se encuentra en los Alpes Cárnicos, junto a la frontera entre Carintia y el Friuli-Venecia Julia italiano. 530 metros, el puerto conecta el valle del Gail con el Val Canale y ha sido durante siglos un paso natural a través de la montaña. El desarrollo turístico moderno comenzó en 1959, cuando se fundó la comunidad administrativa de Nassfeld y se instaló el primer remonte. Desde 1976, el paso fronterizo permanece abierto todo el año. El antiguo destino remoto para excursionistas se convirtió poco a poco en una zona de montaña para varias estaciones. En invierno destaca el dominio esquiable; en verano, los remontes facilitan el acceso a senderos, rutas ciclistas y pastos alpinos. Esta planta es un emblema botánico del macizo.",
     "factLabel": "¿Sabías que…?",
     "fact": "La rara wulfenia de Carintia crece de forma silvestre al pie del Gartnerkofel, en Nassfeld.",
     "imageAlt": "Panorama invernal de la estación de esquí de Nassfeld y las cumbres de los Alpes Cárnicos.",
@@ -94,7 +94,7 @@ const LANGS =const LANGS = {
     "support": "Explorez sur la carte Europe Explorer le col, les sommets voisins et les itinéraires entre l’Autriche et l’Italie.",
     "cta": "Explorer Nassfeld sur la carte",
     "storyTitle": "Une frontière de montagne devenue destination toute l’année",
-    "story": "Nassfeld se trouve dans les Alpes carniques, à la frontière entre la Carinthie et le Frioul-Vénétie Julienne italien. À environ 1 530 mètres, le col relie la vallée de la Gail au Val Canale et constitue depuis longtemps un passage naturel à travers la montagne. Le développement touristique commence en 1959 avec la création de la communauté administrative de Nassfeld et l’installation du premier téléski. Depuis 1976, le passage frontalier est ouvert toute l’année. L’ancien lieu isolé fréquenté par les alpinistes est devenu une destination de montagne en plusieurs saisons. En hiver, le domaine skiable domine ; en été, les remontées donnent accès aux sentiers, itinéraires cyclables et alpages.",
+    "story": "Nassfeld se trouve dans les Alpes carniques, à la frontière entre la Carinthie et le Frioul-Vénétie Julienne italien. À environ 1 530 mètres, le col relie la vallée de la Gail au Val Canale et constitue depuis longtemps un passage naturel à travers la montagne. Le développement touristique commence en 1959 avec la création de la communauté administrative de Nassfeld et l’installation du premier téléski. Depuis 1976, le passage frontalier est ouvert toute l’année. L’ancien lieu isolé fréquenté par les alpinistes est devenu une destination de montagne en plusieurs saisons. En hiver, le domaine skiable domine ; en été, les remontées donnent accès aux sentiers, itinéraires cyclables et alpages. Cette plante est un emblème botanique du massif.",
     "factLabel": "Le saviez-vous ?",
     "fact": "La rare wulfenie de Carinthie pousse à l’état sauvage au pied du Gartnerkofel, dans la région de Nassfeld.",
     "imageAlt": "Panorama hivernal du domaine skiable de Nassfeld et des sommets des Alpes carniques.",
@@ -158,7 +158,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'Place',
       name: 'Nassfeld',
-      alternateName: ['Turracherhöhe', 'Nassfeld Pass', 'Turracher Pass', 'Turracher See'],
+      alternateName: ['Naßfeld', 'Nassfeldpass', 'Passo di Pramollo', 'Pramollo', 'Sonnenalpe Nassfeld'],
       containedInPlace: { '@type': 'Country', name: COUNTRY[lang] },
       geo: { '@type': 'GeoCoordinates', latitude: 46.5844, longitude: 13.2708 },
       description: t.description,
