@@ -1,5 +1,5 @@
 {
-  "registry_version": 836,
+  "registry_version": 837,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28228,6 +28228,52 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-loretto",
+      "name": "Loretto",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/loretto",
+      "source_file": "functions/[lang]/places/austria/loretto.js",
+      "coordinates": {
+        "lat": 47.914381,
+        "lon": 16.516171
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Loretto",
+        "de": "Loretto",
+        "en": "Loretto",
+        "es": "Loretto",
+        "fr": "Loretto",
+        "it": "Loretto",
+        "nl": "Loretto"
+      },
+      "aliases": [
+        "Loretto",
+        "Lorettom",
+        "Marktgemeinde Loretto",
+        "Maria Loretto",
+        "Wallfahrtsort Loretto"
+      ],
+      "editorial_notes": "Samostatná malá městská destinace (Marktgemeinde) v okrese Eisenstadt-Umgebung, Burgenland. Reprezentativní bod i mapový výřez: bazilika Maria Loretto, 47.914381,16.516171, zoom 17. Hans Rudolf von Stotzingen založil poutní kapli roku 1644 a umístil do ní mariánský obraz podle italského Loreta. Hrabě Franz Nádasdy položil roku 1651 základní kámen servitského kláštera a kostela; chrám byl vysvěcen 1659. Areál poškodilo osmanské vojsko roku 1683, v 18. století získal barokní podobu. Klášter byl zrušen za Josefa II. roku 1787. Papež Jan Pavel II. povýšil poutní kostel 6. 5. 1997 na basilica minor. Významným poutním dnem je 15. srpen (Mariä Himmelfahrt), kdy se koná tradiční slavnost a trh. Hero fotografie: Basilika Loretto1.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1772×1253. Zdroje: https://www.gemeinde-loretto.at/uber-loretto/pfarre/basilika ; https://www.gemeinde-loretto.at/uber-loretto/portrat/geschichte ; https://www.basilika-loretto.at/geschichte.html ; https://www.eisenstadt-tourismus.at/region-leithaland/loretto ; https://commons.wikimedia.org/wiki/File:Basilika_Loretto1.JPG",
+      "created_from": "SEO_SEQUENCE.md item 364; seven-language city landing page"
     }
   ],
   "version": 833
