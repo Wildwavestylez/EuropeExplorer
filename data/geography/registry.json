@@ -1,5 +1,5 @@
 {
-  "registry_version": 818,
+  "registry_version": 819,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27527,6 +27527,53 @@
       "editorial_notes": "Samostatná městská destinace v horním Piestingtalu v Dolním Rakousku, globální discovery_scope a bez mateřské destinace. Hrad Gutenstein nechal Babenberk Leopold VI. vystavět mezi lety 1195 a 1220; poprvé je doložen roku 1220. Fridrich Sličný zde zemřel roku 1330; tržní práva obec získala roku 1321. Dramatik Ferdinand Raimund si Gutenstein zvolil za domov, je zde pohřben (náhrobek byl slavnostně vysvěcen roku 1837) a každé léto se konají Raimundovy hry. Další dominantou je barokní poutní areál na Mariahilfbergu založený rodem Hoyos. Oficiální obecní stránka Burgruine uváděla k 23. 6. 2026 uzavření zříceniny kvůli restaurátorským pracím; návštěvníci mají ověřit aktuální stav. Reprezentativní mapový bod u Gemeindeamt/Markt 100: 47.87628, 15.89073; zoom 16. Hero fotografie: Anton-kurt, Burgruine Gutenstein.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://marktgemeinde-gutenstein.at/ ; https://marktgemeinde-gutenstein.at/burgruine-gutenstein/ ; https://marktgemeinde-gutenstein.at/ferdinand-raimund/ ; https://www.gedaechtnisdeslandes.at/orte/ort/gutenstein/ ; https://commons.wikimedia.org/wiki/File:Burgruine_Gutenstein.jpg",
       "created_from": "SEO_SEQUENCE.md item 347",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-bad-fischau-brunn",
+      "name": "Bad Fischau-Brunn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-fischau-brunn",
+      "source_file": "functions/[lang]/places/austria/bad-fischau-brunn.js",
+      "coordinates": {
+        "lat": 47.83245,
+        "lon": 16.16572
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Fischau-Brunn",
+        "de": "Bad Fischau-Brunn",
+        "en": "Bad Fischau-Brunn",
+        "es": "Bad Fischau-Brunn",
+        "fr": "Bad Fischau-Brunn",
+        "it": "Bad Fischau-Brunn",
+        "nl": "Bad Fischau-Brunn"
+      },
+      "aliases": [
+        "Bad Fischau-Brunn",
+        "Bad Fischau",
+        "Brunn an der Schneebergbahn",
+        "Bad Fischau-Brunn, Niederösterreich",
+        "Bad Fischau-Brunn, Lower Austria",
+        "Bad Fischau-Brunn, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani o stránku samotných termálních lázní. Prameny ve Fischau se využívaly již v římské době; první písemně doložený lázeňský provoz pochází z roku 1363. Fischau je doloženo jako trh roku 1166 a po přesunu mincovny se zde razily Fischauer Pfennige. Roku 1194 se na shromáždění svolaném Leopoldem V. rozhodlo o založení Wiener Neustadtu. Historické koupaliště bylo založeno roku 1872, rozšířeno za arcivévody Rainera a znovu otevřeno roku 1900; obec je vlastníkem od roku 1992. Bad Fischau a Brunn an der Schneebergbahn byly sloučeny roku 1970. Reprezentativní bod a mapový výřez: historické koupaliště, 47.832450, 16.165720, zoom 16. Hero fotografie: Wolfgang Glock, Bad Fischau Thermalbad Damenbad.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Gedächtnis des Landes, Ortsgeschichte Bad Fischau https://www.gedaechtnisdeslandes.at/orte/ort/bad-fischau/ ; Marktgemeinde Bad Fischau-Brunn https://bad-fischau-brunn.at/ ; Grundlagenstudie zu den Thermalquellen von Bad Fischau, 9. 11. 2022 https://www.fischauer-thermalbad.at/wp-content/uploads/2022/11/221122-Grundlagenstudie-Bad-Fischau-.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Fischau_Thermalbad_Damenbad.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 348"
     }
   ],
   "version": 810
