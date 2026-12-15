@@ -64,7 +64,7 @@ test('Kirchschlag renders seven localized SSR pages that satisfy the shared page
     assert.ok(html.includes('CC BY-SA 4.0') && html.includes('C.Stadler/Bwag'), lang + ': image attribution')
     assert.ok(html.includes('class="destination-discovery"'), lang + ': nearest-eight discovery')
     assert.equal((html.match(/class="destination-discovery-item"/g) || []).length, 8, lang + ': exactly eight cards')
-    const story = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
+    const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
     assert.ok(story, lang + ': editorial story')
     assert.ok(visibleText(story[1]).length >= 700 && visibleText(story[1]).length <= 800, lang + ': story length ' + visibleText(story[1]).length)
     assert.ok(sitemap.includes('https://europe-explorer.org/' + lang + page.slug), lang + ': sitemap entry')
