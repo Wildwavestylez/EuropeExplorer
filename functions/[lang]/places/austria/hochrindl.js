@@ -158,18 +158,18 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'Place',
       name: 'Hochrindl',
-      alternateName: ['Turracherhöhe', 'Hochrindl Pass', 'Turracher Pass', 'Turracher See'],
+      alternateName: ['Hochrindl Pass', 'Hochrindl Alm', 'Hochrindl-Alpl', 'Bergkapelle Hochrindl'],
       containedInPlace: { '@type': 'Country', name: COUNTRY[lang] },
-      geo: { '@type': 'GeoCoordinates', latitude: 46.915861, longitude: 13.880556 },
+      geo: { '@type': 'GeoCoordinates', latitude: 46.86, longitude: 13.9942 },
       description: t.description,
       url: canonical,
       image: PHOTO.src,
       sameAs: [
-        'https://www.turracherhoehe.at/',
-        'https://www.visitcarinthia.at/destinations/places/turracher-hoehe/',
-        'https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/kaernten/dreiseenrundweg-turracher-hoehe.html',
-        'https://www.steirischemuseen.at/m/Museum/223/class=%22link%22',
-        'https://commons.wikimedia.org/wiki/Hochrindl'
+        'https://www.hochrindl.at/',
+        'https://www.hochrindl.at/hochrindl-sommer/hochrindl/',
+        'https://www.hochrindl.at/hochrindl-sommer/wandern/',
+        'https://www.bergkapelle-hochrindl.at/index.php',
+        'https://commons.wikimedia.org/wiki/File:Hochrindl,_Hoish%C3%BCtte,_Gurktaler_Alpen,_K%C3%A4rnten.jpg'
       ]
     },
     {
