@@ -418,7 +418,7 @@ První společně potvrzené destinace v pořadí výroby:
 401. Pöllau — HOTOVO
 402. Stubenberg am See — HOTOVO
 403. Vorau — HOTOVO
-404. Stainz
+404. Stainz — HOTOVO
 405. Eibiswald
 406. Bad Schwanberg
 407. Groß Sankt Florian
