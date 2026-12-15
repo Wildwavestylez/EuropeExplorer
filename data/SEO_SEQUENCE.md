@@ -442,7 +442,7 @@ První společně potvrzené destinace v pořadí výroby:
 425. Sankt Ruprecht an der Raab — HOTOVO
 426. Katerloch a Grasslhöhle – společná destinace — HOTOVO
 427. Korutany – regionální rozcestník — HOTOVO
-428. Feldkirchen in Kärnten
+428. Feldkirchen in Kärnten — HOTOVO
 429. Hermagor-Pressegger See
 430. Klagenfurt am Wörthersee
 431. Sankt Veit an der Glan
