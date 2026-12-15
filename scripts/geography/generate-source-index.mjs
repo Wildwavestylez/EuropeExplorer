@@ -5,6 +5,7 @@ import {buildSourceIndex} from "./build-source-index.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = file => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
+// Persist full-precision eighth-neighbour distances using the canonical haversine helper; never round source-index thresholds.
 const stableJson = value => JSON.stringify(value, null, 2) + "\n";
 
 function writeAtomically(file, content) {
