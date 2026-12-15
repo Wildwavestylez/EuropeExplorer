@@ -25,6 +25,7 @@ test('Myrafälle SSR content, map coordinates, photo credit and editorial length
   const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang)
   const html=await response.text()
   assert.ok(html.includes('Wasserfall_3.jpg'),lang+': hero image')
+  assert.ok(html.includes('width="4080" height="1836"'),lang+': hero image intrinsic dimensions')
   assert.ok(html.includes('Aktulisert')&&html.includes('CC BY-SA 4.0'),lang+': photo attribution')
   assert.ok(html.includes('lat=47.914444')&&html.includes('lon=15.935278'),lang+': map focus')
   assert.ok(html.includes('https://www.myrafaelle.at/'),lang+': official visitor information')
