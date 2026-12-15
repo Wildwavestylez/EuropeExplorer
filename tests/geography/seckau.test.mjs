@@ -2,10 +2,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { onRequestGet as request } from "../../functions/[lang]/places/austria/seckau.js";
+import { setRelationAssets } from "../../functions/_lib/relations-loader.js";
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const registry = readJson("../../data/geography/registry.json");
 const regions = readJson("../../data/geography/regions.json");
 const relations = readJson("../../data/geography/relations/at-seckau.json");
+setRelationAssets({fetch: async () => new Response(JSON.stringify({destination_id:"at-seckau",locales:relations.locales}), {status:200,headers:{"content-type":"application/json"}})});
 const photos = readJson("../../data/geography/destination-photos.json").photos;
 const languages = ["cs","de","en","es","fr","it","nl"];
 const source = readFileSync(new URL("../../functions/[lang]/places/austria/seckau.js", import.meta.url), "utf8");
@@ -38,7 +40,7 @@ test("Seckau renders seven-language SSR pages with map, metadata, photo and near
   assert.ok(html.includes("CC BY-SA 4.0"),l+": license");
   const m=html.match(/<p class="story-text">([\s\S]*?)<\/p>/); assert.ok(m,l+": story");
   const story=visibleText(m[1]); assert.ok(story.length>=700&&story.length<=800,l+": story length "+story.length);
-  assert.equal((html.match(/class="related-item"/g)||[]).length,8,l+": nearest eight");
+  assert.equal((html.match(/class="destination-discovery-item"/g)||[]).length,8,l+": nearest eight");
   assert.ok(!html.includes("postal code")&&!html.includes("Postleitzahl"),l+": no postal content");
  }
 });
