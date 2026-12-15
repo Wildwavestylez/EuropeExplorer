@@ -1,5 +1,5 @@
 {
-  "registry_version": 834,
+  "registry_version": 835,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -4234,6 +4234,53 @@
       "editorial_notes": "Samostatná historická městská destinace v severním Weinviertelu, nikoli podstránka větrného mlýna ani vinných sklepů. Plánované opevněné město bylo založeno roku 1279 na křižovatce historických cest; dominantou je rozlehlý Hauptplatz s radnicí a vysokou věží, bývalými městskými branami, dominikánským klášterem a renesančními domy Verderberhaus a Sgraffitohaus. Město prosperovalo z obchodu s vínem; privilegium z roku 1458 potvrzovalo obchodní práva pro sůl, obilí a víno. Pod historickým centrem se nachází rozsáhlá síť vinných sklepů (Erlebniskeller). Retzer Windmühle: první Bockwindmühle byla postavena roku 1772 na Kalvarienbergu; Johann Bergmann koupil mlýn roku 1833 a přestavěl jej na kamennou holandskou věžovou mlýnici; mletí skončilo roku 1924, památková ochrana byla zajištěna roku 1928. Reprezentativní bod Hauptplatz 48.7571,15.9515; mapový výřez centrum 48.7571,15.9515, zoom 16. Hero fotografie: Alexander Hammer, Windmill in Retz.jpg, Wikimedia Commons, CC BY-SA 2.0. Zdroje: https://www.retz.gv.at/de/Geschichte ; https://www.retz.gv.at/de/Tourismus_und_Freizeit/Geschichte/Geschichte_der_Stadt ; https://www.retz.at/de/Tourismus_und_Freizeit/Geschichte/Die_Retzer_Windmuehlen ; https://www.retz.gv.at/de/Tourismus_und_Freizeit/Geschichte/Die_Keller_von_Retz ; https://www.niederoesterreich.at/orte-und-gemeinden/a-retz ; https://www.bda.gv.at/dam/jcr%3A953a9ef2-773a-48cc-9b21-d7959802e9c1/Retz_Altstadt_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Windmill_in_Retz.jpg.",
       "created_from": "SEO_SEQUENCE.md item 298",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-rust",
+      "name": "Rust",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/rust",
+      "source_file": "functions/[lang]/places/austria/rust.js",
+      "coordinates": {
+        "lat": 47.8003,
+        "lon": 16.6749
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rust",
+        "de": "Rust",
+        "en": "Rust",
+        "es": "Rust",
+        "fr": "Rust",
+        "it": "Rust",
+        "nl": "Rust"
+      },
+      "aliases": [
+        "Freistadt Rust",
+        "Freie Stadt Rust",
+        "Rust am Neusiedler See",
+        "Szil",
+        "Ruszt",
+        "City of Storks"
+      ],
+      "editorial_notes": "Samostatná statutární svobodná městská destinace na západním břehu Neziderského jezera v Burgenlandsku. První písemná zmínka je z roku 1317 v uherské listině pod jménem Szil. Roku 1681 císař Leopold I. povýšil Rust na svobodné královské město; obyvatelé privilegium vykoupili 60 000 zlatými a 500 vědry vína Ruster Ausbruch. Historické centrum tvoří měšťanské domy 16.–19. století s renesančními a barokními fasádami, klenutými portály a dvory; je chráněnou památkovou zónou a od roku 2001 součástí kulturní krajiny Fertő/Neziderské jezero na seznamu UNESCO. Město je známé bílými čápy hnízdícími na komínech a vinařstvím; Ruster Ausbruch má od roku 2019 DAC ochranu a označení EU PDO od 30. 4. 2024. Reprezentativní bod města: Rathausplatz/Rathaus 47.8003,16.6749; mapový výřez 47.8006,16.6747 zoom 17. Hero fotografie: Rust Störche 2.jpg, autor Liuthalas, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://www.freistadt-rust.at/gemeinde/stadtgeschichte/ ; https://www.freistadt-rust.at/en/our-town/ ; https://www.burgenland.info/en/dc/detail/POI/rust-14 ; https://www.burgenland.info/en/dc/detail/POI/old-town-of-rust ; https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/getraenke/ruster_ausbruch.html ; https://commons.wikimedia.org/wiki/File:Rust_St%C3%B6rche_2.jpg",
+      "created_from": "SEO_SEQUENCE.md item 362; seven-language city landing page"
     },
     {
       "id": "at-salzburg",

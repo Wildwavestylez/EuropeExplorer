@@ -22,6 +22,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/mattersburg.js', slug: '/places/austria/mattersburg', name: 'Mattersburg', lat: '47.738371', lon: '16.401612', mapLat: '47.739753', mapLon: '16.404618', entityType: 'City' },
   { file: 'austria/oberwart.js', slug: '/places/austria/oberwart', name: 'Oberwart', lat: '47.28762', lon: '16.21324', mapLat: '47.28762', mapLon: '16.21324', entityType: 'City' },
   { file: 'austria/jennersdorf.js', slug: '/places/austria/jennersdorf', name: 'Jennersdorf', lat: '46.93741', lon: '16.14056', mapLat: '46.93721', mapLon: '16.14182', entityType: 'City' },
+  { file: 'austria/rust.js', slug: '/places/austria/rust', name: 'Rust', lat: '47.8003', lon: '16.6749', mapLat: '47.8006', mapLon: '16.6747', entityType: 'City' },
   { file: 'austria/guessing.js', slug: '/places/austria/guessing', name: 'Güssing', lat: '47.05937', lon: '16.32191', mapLat: '47.056685', mapLon: '16.323028', entityType: 'City' },
   { file: 'austria/oberpullendorf.js', slug: '/places/austria/oberpullendorf', name: 'Oberpullendorf', lat: '47.50126', lon: '16.50546', mapLat: '47.499200', mapLon: '16.506200', entityType: 'City' },
   // Standalone landmark with independent global discovery; no parent town page is created.
