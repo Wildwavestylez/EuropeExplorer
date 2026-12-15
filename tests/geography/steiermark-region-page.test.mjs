@@ -30,6 +30,7 @@ test("Styria regional directory renders seven localized pages with photo, story,
     assert.ok(html.includes('country=AT&amp;lat=47.25&amp;lon=14.8&amp;zoom=7'), "regional map focus for " + locale);
     assert.ok(html.includes('type="application/ld+json"'));
     assert.ok(html.includes('class="hero-photo"') && html.includes('Dachstein-Brandalm-1.jpg'), "credited hero photo for " + locale);
+    assert.ok(html.includes('property="og:image:alt"') && html.includes('name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/4/48/Dachstein-Brandalm-1.jpg"'), "localized social image metadata for " + locale);
     assert.ok(html.includes('creativecommons.org/licenses/by-sa/4.0/'), "photo licence link for " + locale);
     assert.ok(html.includes('class="story"') && html.includes('id="story-heading"'), "regional editorial story for " + locale);
     assert.equal((html.match(/class="area-card"/g) || []).length, 4, "four broad geographic areas for " + locale);
