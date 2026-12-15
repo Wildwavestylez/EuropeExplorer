@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-volkermarkt",
+      "name": "Völkermarkt",
+      "route": "/places/austria/volkermarkt",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6597,
+        "lon": 14.63415
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Völkermarkt",
+        "de": "Völkermarkt",
+        "en": "Völkermarkt",
+        "es": "Völkermarkt",
+        "fr": "Völkermarkt",
+        "it": "Völkermarkt",
+        "nl": "Völkermarkt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
