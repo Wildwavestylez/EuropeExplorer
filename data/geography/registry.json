@@ -1,5 +1,5 @@
 {
-  "registry_version": 817,
+  "registry_version": 818,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -27481,6 +27481,51 @@
       ],
       "editorial_notes": "Městská destinace v Bucklige Welt, okres Wiener Neustadt-Land, Dolní Rakousko. Místní název odkazuje na vykácení lesa na podnět kláštera Reichersberg; křestní kostel je kladen kolem roku 1170, hrad Herranda z Wildonu kolem roku 1180. Po uherském převzetí 1254 se území vrátilo Kuenringerům 1260; tržní práva kolem roku 1300. Významné městské motivy: zřícenina hradu s vyhlídkovou věží, pozdně gotický farní kostel, Hofhaus a pašijové hry od roku 1932. Reprezentativní bod centra u Hauptplatz 47.5023,16.29644. Zdroje: Stadtgemeinde Kirchschlag – Geschichte https://www.kirchschlag-bw.gv.at/Geschichte_2 ; Sehenswürdigkeiten https://www.kirchschlag-bw.gv.at/Freizeit_und_Tourismus/Sehenswuerdigkeiten ; Wiener Alpen – Passionsspiele https://www.wieneralpen.at/buckligewelt/passionsspiele ; Land Niederösterreich https://niederoesterreich.gv.at/noe/Kirchschlag_in_der_Buckligen_Welt.html ; mapový bod https://mapcarta.com/17894414 ; foto Bwag/C.Stadler, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_(1).JPG",
       "created_from": "SEO_SEQUENCE.md item 346",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gutenstein",
+      "name": "Gutenstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gutenstein",
+      "source_file": "functions/[lang]/places/austria/gutenstein.js",
+      "coordinates": {
+        "lat": 47.87628,
+        "lon": 15.89073
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gutenstein",
+        "de": "Gutenstein",
+        "en": "Gutenstein",
+        "es": "Gutenstein",
+        "fr": "Gutenstein",
+        "it": "Gutenstein",
+        "nl": "Gutenstein"
+      },
+      "aliases": [
+        "Gutenstein, Niederösterreich",
+        "Gutenstein, Lower Austria",
+        "Gutenstein, Austria",
+        "Marktgemeinde Gutenstein"
+      ],
+      "editorial_notes": "Samostatná městská destinace v horním Piestingtalu v Dolním Rakousku, globální discovery_scope a bez mateřské destinace. Hrad Gutenstein nechal Babenberk Leopold VI. vystavět mezi lety 1195 a 1220; poprvé je doložen roku 1220. Fridrich Sličný zde zemřel roku 1330; tržní práva obec získala roku 1321. Dramatik Ferdinand Raimund si Gutenstein zvolil za domov; připomínají jej muzeum a Raimundovy hry. Další dominantou je barokní poutní areál na Mariahilfbergu založený rodem Hoyos. Železnice dosáhla Gutensteinu v 19. století. Reprezentativní mapový bod u Gemeindeamt/Markt 100: 47.87628, 15.89073; zoom 16. Hero fotografie: Anton-kurt, Burgruine Gutenstein.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://marktgemeinde-gutenstein.at/ ; https://marktgemeinde-gutenstein.at/burgruine-gutenstein/ ; https://www.gedaechtnisdeslandes.at/orte/ort/gutenstein/ ; https://www.niederoesterreich.at/gemeinde/gutenstein ; https://www.noe.gv.at/noe/Gutenstein.html ; https://commons.wikimedia.org/wiki/File:Burgruine_Gutenstein.jpg",
+      "created_from": "SEO_SEQUENCE.md item 347",
       "discovery_scope": "global"
     }
   ],
