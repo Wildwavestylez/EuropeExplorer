@@ -428,7 +428,7 @@ První společně potvrzené destinace v pořadí výroby:
 411. Seckau — HOTOVO
 412. Red Bull Ring — HOTOVO
 413. Bad Radkersburg — HOTOVO
-414. Fehring
+414. Fehring — HOTOVO
 415. Mureck
 416. Bad Gleichenberg
 417. Straden
