@@ -11,7 +11,7 @@ test('Nassfeld is a standalone global natural destination across seven locales',
   assert.equal(destination.type, 'natural_place')
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.parent_id, null)
-  assert.equal(destination.created_from, 'SEO_SEQUENCE.md item 439')
+  assert.equal(destination.created_from, 'SEO_SEQUENCE.md item 439; seven-language destination landing page')
   assert.deepEqual(destination.coordinates, { lat: 46.5844, lon: 13.2708 })
   assert.equal(destination.route, '/places/austria/nassfeld')
   assert.deepEqual(destination.supported_languages, locales)
