@@ -390,7 +390,7 @@ První společně potvrzené destinace v pořadí výroby:
 373. Podersdorf am See — HOTOVO
 374. Lockenhaus — HOTOVO
 375. Lutzmannsburg — HOTOVO
-376. Bad Tatzmannsdorf
+376. Bad Tatzmannsdorf — HOTOVO
 377. Pinkafeld
 378. Stadtschlaining
 379. Štýrsko – regionální rozcestník
