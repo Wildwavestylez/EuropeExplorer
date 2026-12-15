@@ -353,7 +353,7 @@ První společně potvrzené destinace v pořadí výroby:
 336. Raxalpe — HOTOVO
 337. Semmeringbahn – UNESCO — HOTOVO
 338. Gaming — HOTOVO
-339. Lunz am See
+339. Lunz am See — HOTOVO
 340. Herzogenburg
 341. Traismauer
 342. Klosterneuburg
