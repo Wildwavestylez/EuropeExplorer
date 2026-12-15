@@ -365,7 +365,7 @@ První společně potvrzené destinace v pořadí výroby:
 348. Bad Fischau-Brunn — HOTOVO
 349. Bad Schönau — HOTOVO
 350. Myrafälle — HOTOVO
-351. Naturpark Hohe Wand
+351. Naturpark Hohe Wand — HOTOVO
 352. Groß Gerungs
 353. Burg Rappottenstein
 272. Zwettl – včetně Stift Zwettl (klášter zahrnout do městské landing page)
