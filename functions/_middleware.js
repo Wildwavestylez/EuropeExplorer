@@ -1,3 +1,4 @@
+import { setRelationAssets } from './_lib/relations-loader.js'
 const UMAMI_ID = 'a2b9d8bc-8432-479e-9c6c-e7537194aa51'
 const UMAMI_SCRIPT = `<script defer src="https://cloud.umami.is/script.js" data-website-id="${UMAMI_ID}"></script>`
 const CONTROL_SCRIPT = '<script defer src="/umami-control.js"></script>'
@@ -15,6 +16,7 @@ function withHtmlBody(body, response) {
 }
 
 export async function onRequest(context) {
+  if (context.env?.ASSETS) setRelationAssets(context.env.ASSETS)
   const response = await context.next()
   const contentType = response.headers.get('content-type') || ''
 
