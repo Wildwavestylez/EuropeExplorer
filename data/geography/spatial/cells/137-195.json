@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-raxalpe",
+      "name": "Raxalpe",
+      "route": "/places/austria/raxalpe",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.717083,
+        "lon": 15.778416
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Raxalpe",
+        "de": "Raxalpe",
+        "en": "Rax Alps",
+        "es": "Macizo del Rax",
+        "fr": "Massif du Rax",
+        "it": "Massiccio del Rax",
+        "nl": "Raxmassief"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-reichenau-an-der-rax",
       "name": "Reichenau an der Rax",
       "route": "/places/austria/reichenau-an-der-rax",
