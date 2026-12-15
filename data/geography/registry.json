@@ -1,7 +1,7 @@
 {
-  "registry_version": 904,
+  "registry_version": 905,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-15T16:59:01.088Z",
+  "updated_at": "2026-12-15T17:06:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -30680,6 +30680,54 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-burg-riegersburg",
+      "name": "Burg Riegersburg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-riegersburg",
+      "source_file": "functions/[lang]/places/austria/burg-riegersburg.js",
+      "coordinates": {
+        "lat": 47.006451,
+        "lon": 15.93327
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Riegersburg",
+        "de": "Burg Riegersburg",
+        "en": "Riegersburg Castle",
+        "es": "Castillo de Riegersburg",
+        "fr": "Château de Riegersburg",
+        "it": "Castello di Riegersburg",
+        "nl": "Burcht Riegersburg"
+      },
+      "aliases": [
+        "Burg Riegersburg",
+        "Riegersburg Castle",
+        "Riegersburg",
+        "Riegersburg Fortress",
+        "Festung Riegersburg",
+        "Hrad Riegersburg",
+        "Castello di Riegersburg"
+      ],
+      "editorial_notes": "Samostatná památková destinace na sopečném skalním vrchu nad obcí Riegersburg v jihovýchodním Štýrsku; bez registrované mateřské městské stránky, proto zůstává samostatnou globální destinací a není vytvořena umělá mateřská stránka. Oficiální souřadnice areálu: 47°00′23.224″ N, 15°55′59.773″ E (47.006451, 15.933270), map zoom 17. Hrad je písemně doložen roku 1128 jako Ruotkerspurch. Dnešní rozsáhlou pevnostní podobu výrazně utvářela Elisabeth Katharina von Galler (Gallerin) v 17. století. Obranný celek má sedm bran, jedenáct bastionů, dva příkopy a přibližně čtyři kilometry hradeb. Roku 1822 hrad koupil v dražbě kníže Johann von Liechtenstein; zůstává v majetku rodu. Areál zahrnuje hradní muzeum, Muzeum čarodějnictví a Muzeum zbraní; přístup je možný historickou cestou nebo šikmým výtahem z roku 2003. Hero fotografie: Burg Riegersburg.jpg, Haeferl, Wikimedia Commons, CC BY-SA 4.0, 1280×853 preview. Zdroje: https://www.dieriegersburg.at/en/geschichte/ ; https://www.dieriegersburg.at/en/burg-riegersburg/ ; https://www.dieriegersburg.at/en/museen/ ; https://www.dieriegersburg.at/en/aufstieg/ ; https://www.dieriegersburg.at/en/kontakt-und-anreise/ ; https://commons.wikimedia.org/wiki/File:Burg_Riegersburg.jpg",
+      "created_from": "SEO_SEQUENCE.md item 418; seven-language landmark landing page"
     }
   ],
   "version": 846
