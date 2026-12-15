@@ -3,10 +3,10 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/bad-fischau-brunn'
 const DESTINATION_ID = 'at-bad-fischau-brunn'
-// Map focus is the central Hauptplatz; the hero image separately shows the castle ruins.
+// Map focus and hero image both identify the historic thermal bath; nearby streets remain in view.
 const CENTER = { lat: '47.832450', lon: '16.165720', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-// City guide: the castle ruin is a defining local landmark, not a parent destination page.
+// City guide: the thermal bath is the defining local heritage site; this remains a town-level page.
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bad_Fischau_Thermalbad_Damenbad.JPG/1280px-Bad_Fischau_Thermalbad_Damenbad.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Bad_Fischau_Thermalbad_Damenbad.JPG',
