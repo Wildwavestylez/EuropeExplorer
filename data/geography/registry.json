@@ -1,5 +1,5 @@
 {
-  "registry_version": 840,
+  "registry_version": 841,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -28413,6 +28413,52 @@
       ],
       "editorial_notes": "Město na západním břehu Neziderského jezera. První písemná zmínka 1270; kamenné opevnění se třemi branami vzniklo 1630–1634. Reprezentativní bod: historické centrum, 47.914722,16.693333. Kellergasse tvoří přibližně padesát historických vinných sklepů budovaných od roku 1873. Hero foto: Kellergasse im Purbach am Neusiedler See 01.jpg, Kstipek, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 367; seven-language city landing page"
+    },
+    {
+      "id": "at-sankt-margarethen-im-burgenland",
+      "name": "Sankt Margarethen im Burgenland",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/sankt-margarethen-im-burgenland",
+      "source_file": "functions/[lang]/places/austria/sankt-margarethen-im-burgenland.js",
+      "coordinates": {
+        "lat": 47.802953,
+        "lon": 16.606156
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sankt Margarethen im Burgenland",
+        "de": "Sankt Margarethen im Burgenland",
+        "en": "Sankt Margarethen im Burgenland",
+        "es": "Sankt Margarethen im Burgenland",
+        "fr": "Sankt Margarethen im Burgenland",
+        "it": "Sankt Margarethen im Burgenland",
+        "nl": "Sankt Margarethen im Burgenland"
+      },
+      "aliases": [
+        "Sankt Margarethen",
+        "St. Margarethen im Burgenland",
+        "St Margarethen",
+        "Szentmargitbánya",
+        "Mayad"
+      ],
+      "editorial_notes": "Tržní obec v Burgenlandu. První písemná zmínka 1232 jako Mayad, název Sancta Margareta od 1276. Vápencový lom Römersteinbruch je známý sochařským sympoziem od 1959, pašijovými hrami od 1961 a operními festivaly od 1996; římská těžba není spolehlivě doložena, dokumentovaná těžba nejpozději od 14. století. Místní kámen použit na vídeňské Ringstraße a při obnově Stephansdomu. Reprezentativní bod: GPS kontrolní bod na hlavním náměstí dle BEV, 47.802953,16.606156. Hero fotografie Römersteinbruch: Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 368; seven-language city landing page",
+      "discovery_scope": "global"
     }
   ],
   "version": 833
