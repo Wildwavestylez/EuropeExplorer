@@ -19,7 +19,7 @@ const COUNTRY = {
   cs: 'Rakousko', de: 'Österreich', en: 'Austria',
   es: 'Austria', fr: 'Autriche', it: 'Austria', nl: 'Oostenrijk'
 }
-const LANGS =const LANGS =const LANGS = {
+const LANGS = {
   "cs": {
     "locale": "cs_AT",
     "title": "Nassfeld – horský průsmyk a alpská krajina na hranici Itálie | Europe Explorer",
