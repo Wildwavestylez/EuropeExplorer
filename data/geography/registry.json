@@ -1,5 +1,5 @@
 {
-  "registry_version": 832,
+  "registry_version": 833,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -196,6 +196,102 @@
       ],
       "editorial_notes": "Samostatná městská destinace Annaberg v okrese Lilienfeld v Dolním Rakousku (nikoli Annaberg-Lungötz v Salcbursku ani Annaberg-Buchholz v Sasku). Obec leží v Mostviertelských Alpách a její historická identita je spjata s poutní cestou do Mariazellu. Kolem roku 1202 daroval Leopold V. Tannberg cisterciáckému klášteru v Lilienfeldu; kolem roku 1217 vznikla osada s kaplí sv. Anny, kaple byla rozšířena roku 1327 a Annaberg se stal farností roku 1380. Poutní kostel sv. Anny má gotický chór a skupinu Anny Samotřetí, tradičně připisovanou Jakobu Kaschauerovi a datovanou kolem roku 1440. V osadě Schmelz se v letech 1751–1807 těžilo stříbro. Mariazellerbahn byla otevřena roku 1907; turistiku podpořila také chata na Tirolerkogelu. Přírodní zázemí tvoří Ötscher-Tormäuer a Lassingfall. Reprezentativní mapový bod 47.871659,15.376866 odpovídá poutnímu kostelu sv. Anny v centru Annarotte; mapový výřez zoom 16. Hero fotografie: Haeferl, Annaberg - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.annaberg.gv.at/Annabergs_Geschichte ; https://www.annaberg.gv.at/Tourismus/Kirche_Religion/Kirchen/Wallfahrtskirche_Annaberg ; https://www.annaberg.gv.at/Sehenswertes ; https://noe.gv.at/noe/Annaberg.html ; https://commons.wikimedia.org/wiki/File:Annaberg_-_Ortsansicht.jpg",
       "created_from": "SEO_SEQUENCE.md item 317"
+    },
+    {
+      "id": "at-bad-fischau-brunn",
+      "name": "Bad Fischau-Brunn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-fischau-brunn",
+      "source_file": "functions/[lang]/places/austria/bad-fischau-brunn.js",
+      "coordinates": {
+        "lat": 47.83245,
+        "lon": 16.16572
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Fischau-Brunn",
+        "de": "Bad Fischau-Brunn",
+        "en": "Bad Fischau-Brunn",
+        "es": "Bad Fischau-Brunn",
+        "fr": "Bad Fischau-Brunn",
+        "it": "Bad Fischau-Brunn",
+        "nl": "Bad Fischau-Brunn"
+      },
+      "aliases": [
+        "Bad Fischau-Brunn",
+        "Bad Fischau",
+        "Brunn an der Schneebergbahn",
+        "Bad Fischau-Brunn, Niederösterreich",
+        "Bad Fischau-Brunn, Lower Austria",
+        "Bad Fischau-Brunn, Austria",
+        "Fischau, Niederösterreich",
+        "Fischau, Lower Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani o stránku samotných termálních lázní. Prameny ve Fischau se využívaly již v římské době; první písemně doložený lázeňský provoz pochází z roku 1363. Fischau je doloženo jako trh roku 1166 a po přesunu mincovny se zde razily Fischauer Pfennige. Roku 1194 se na shromáždění svolaném Leopoldem V. rozhodlo o založení Wiener Neustadtu. Historické koupaliště bylo založeno roku 1872, rozšířeno za arcivévody Rainera a znovu otevřeno roku 1900; obec je vlastníkem od roku 1992. Bad Fischau a Brunn an der Schneebergbahn byly sloučeny roku 1970. Reprezentativní bod a mapový výřez: historické koupaliště, 47.832450, 16.165720, zoom 16. Hero fotografie: Wolfgang Glock, Bad Fischau Thermalbad Damenbad.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Gedächtnis des Landes, Ortsgeschichte Bad Fischau https://www.gedaechtnisdeslandes.at/orte/ort/bad-fischau/ ; Marktgemeinde Bad Fischau-Brunn https://bad-fischau-brunn.at/ ; Grundlagenstudie zu den Thermalquellen von Bad Fischau, 9. 11. 2022 https://www.fischauer-thermalbad.at/wp-content/uploads/2022/11/221122-Grundlagenstudie-Bad-Fischau-.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Fischau_Thermalbad_Damenbad.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 348"
+    },
+    {
+      "id": "at-bad-schoenau",
+      "name": "Bad Schönau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-schoenau",
+      "source_file": "functions/[lang]/places/austria/bad-schoenau.js",
+      "coordinates": {
+        "lat": 47.49463,
+        "lon": 16.23432
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Schönau",
+        "de": "Bad Schönau",
+        "en": "Bad Schönau",
+        "es": "Bad Schönau",
+        "fr": "Bad Schönau",
+        "it": "Bad Schönau",
+        "nl": "Bad Schönau"
+      },
+      "aliases": [
+        "Bad Schönau",
+        "Bad Schoenau",
+        "Schönau im Gebirge",
+        "Bad Schönau, Niederösterreich",
+        "Bad Schönau, Lower Austria",
+        "Bad Schönau, Austria"
+      ],
+      "editorial_notes": "Samostatná městská/obecní destinace v Bucklige Welt, okres Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani samostatnou stránku kostela. Obec je poprvé písemně doložena roku 1264. Opevněný kostel sv. Petra a Pavla byl vystavěn kolem roku 1120; měl trojitou obrannou soustavu, obranné patro, střílny a studnu v lodi. Fresky pocházejí z roku 1320 a byly znovu odkryty roku 1987. Vrt při hledání uhlí narazil roku 1913 v hloubce 286 m na minerální pramen; chemicky byl analyzován roku 1928, koupaliště vzniklo roku 1930. Pramen byl uznán léčivým roku 1953, roku 1954 se Schönau im Gebirge přejmenovalo na Bad Schönau a roku 1973 bylo místo oficiálně uznáno jako Kurort. Mapový bod a výřez: opevněný kostel sv. Petra a Pavla, 47.494630, 16.234320, zoom 16. Hero fotografie: Steindy, Bad Schönau Pfarrkirche und Pfarrheim.jpg, Wikimedia Commons, CC BY-SA 2.0 DE. Zdroje: Kurgemeinde Bad Schönau https://www.badschoenau.at/Unsere_Gemeinde/Wissenswertes_zur_Gemeinde/Geschichte ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/bad-schoenau ; Erzdiözese Wien https://www.erzdioezese-wien.at/pages/pfarren/9366/kraftplaetze/article/110464.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Sch%C3%B6nau_Pfarrkirche_und_Pfarrheim.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 349"
     },
     {
       "id": "at-bad-voeslau",
@@ -532,6 +628,47 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-burg-rappottenstein",
+      "name": "Burg Rappottenstein",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-rappottenstein",
+      "source_file": "functions/[lang]/places/austria/burg-rappottenstein.js",
+      "coordinates": {
+        "lat": 48.512,
+        "lon": 15.08789
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Rappottenstein",
+        "de": "Burg Rappottenstein",
+        "en": "Rappottenstein Castle",
+        "es": "Castillo de Rappottenstein",
+        "fr": "Château de Rappottenstein",
+        "it": "Castello di Rappottenstein",
+        "nl": "Kasteel Rappottenstein"
+      },
+      "aliases": [
+        "Rappottenstein Castle",
+        "Hrad Rappottenstein",
+        "Burg Rappottenstein im Waldviertel"
+      ],
+      "editorial_notes": "Standalone landmark page; no parent town page is created. Uses the global destination network as an independent destination."
+    },
+    {
       "id": "at-carnuntum",
       "name": "Římské město Carnuntum",
       "country_code": "AT",
@@ -725,6 +862,52 @@
       "created_from": "SEO_SEQUENCE.md item 308"
     },
     {
+      "id": "at-ebenfurth",
+      "name": "Ebenfurth",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ebenfurth",
+      "source_file": "functions/[lang]/places/austria/ebenfurth.js",
+      "coordinates": {
+        "lat": 47.87588,
+        "lon": 16.36877
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ebenfurth",
+        "de": "Ebenfurth",
+        "en": "Ebenfurth",
+        "es": "Ebenfurth",
+        "fr": "Ebenfurth",
+        "it": "Ebenfurth",
+        "nl": "Ebenfurth"
+      },
+      "aliases": [
+        "Ebenfurth",
+        "Ebenfurth Austria",
+        "Ebenfurth Niederösterreich",
+        "Ebenfurth Lower Austria",
+        "Schloss Ebenfurth"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Wiener Neustadt-Land v Dolním Rakousku, na řece Leitha u někdejší hranice s Uherskem. Osada je poprvé písemně doložena roku 1160; prameny z počátku 16. století ji označují jako město. Hrad byl ve 13. století za Pottendorfů přestavěn na opevněnou vodní pevnost; dnešní Schloss Ebenfurth získal renesanční a barokní podobu a uchovává fresky spojované s Franzem Antonem Maulbertschem. Ve městě působil Maltézský řád; hospodářství tvořilo zemědělství, mlýny, řemesla a později průmysl. Raab-Ödenburg-Ebenfurter Eisenbahn byla otevřena roku 1879. Reprezentativní mapový bod u zámku 47.87588,16.36877; mapový výřez zoom 16. Hero fotografie: Wolfgang Glock, Wikimedia Commons, soubor Ebenfurth Schloss pic 02.jpg, CC BY-SA 4.0. Zdroje: Stadtgemeinde Ebenfurth https://www.ebenfurth.at/system/web/zusatzseite.aspx?detailonr=226494849&menuonr=226494851 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/ebenfurth ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/ebenfurth/ ; Schloss Ebenfurth https://www.lower-austria.info/excursions/schloss-ebenfurth ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ebenfurth_Schloss_pic_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 345",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-ebreichsdorf",
       "name": "Ebreichsdorf",
       "country_code": "AT",
@@ -867,6 +1050,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Horn v severozápadním Dolním Rakousku, na historické obchodní cestě. Písemné zmínky o sídle pocházejí přibližně z roku 1140; Rudolf Habsburský 13. srpna 1277 potvrdil městská práva, která podle města existovala již dříve. Téměř dva kilometry dlouhé městské opevnění bylo dokončeno kolem roku 1400; dochovaný systém zahrnuje hradby, parkány, bašty a brány. Hlavní náměstí Hauptplatz je charakteristické svou rozlohou, měšťanskými domy, pranýřem, kašnami a komplexem Grätzl z 15. století. Farní kostel sv. Štěpána má románské východní věže z 12. století, raně gotický chór ze 14. století a pozdně gotickou loď z let 1491–1515; vedle kostela stojí karner ze 13. století. Krahuletzovo muzeum uchovává sbírky geologie, paleontologie a archeologie; před přibližně 22 miliony let zdejší oblast pokrývalo moře. Reprezentativní mapový bod Hauptplatz 48.64313,15.81631; mapový výřez zoom 16. Hero fotografie: Haeferl, Eggenburg - Pfarrkirche hl Stephanus und Stadtmauer.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.eggenburg.gv.at/Geschichte ; https://www.eggenburg.gv.at/Stadtmauer ; https://www.eggenburg.gv.at/Hauptplatz ; https://www.eggenburg.gv.at/Pfarrkirche_St_Stephan ; https://www.krahuletzmuseum.at/ausstellungen/ ; https://www.krahuletzmuseum.at/en/2018/11/26/fossils-witnesses-of-life/ ; https://commons.wikimedia.org/wiki/File:Eggenburg_-_Pfarrkirche_hl_Stephanus_und_Stadtmauer.jpg.",
       "created_from": "SEO_SEQUENCE.md item 301",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-eisenstadt",
+      "name": "Eisenstadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eisenstadt",
+      "source_file": "functions/[lang]/places/austria/eisenstadt.js",
+      "coordinates": {
+        "lat": 47.84565,
+        "lon": 16.52327
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenstadt",
+        "de": "Eisenstadt",
+        "en": "Eisenstadt",
+        "es": "Eisenstadt",
+        "fr": "Eisenstadt",
+        "it": "Eisenstadt",
+        "nl": "Eisenstadt"
+      },
+      "aliases": [
+        "Eisenstadt",
+        "Kismarton",
+        "Freistadt Eisenstadt",
+        "Landeshauptstadt Eisenstadt",
+        "Stadt Eisenstadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace a hlavní město Burgenlandska. První známá písemná zmínka 1264. Roku 1648 získalo Eisenstadt status svobodného královského města; zámek přešel do vlastnictví Esterházyů a stal se kulturním centrem jejich dvora. Joseph Haydn vstoupil do služeb Esterházyů roku 1761 a přibližně tři desetiletí žil a pracoval v Eisenstadtu. Zámek Esterházy je známý Haydnsaalem; zámecký park je významnou historickou zahradou 19. století. Haydnkirche (Bergkirche) vznikala v letech 1715–1803, pod severní věží je Haydnovo mauzoleum; přilehlý Kalvarienberg byl vybudován 1701–1707. Haydnův dům v Haydngasse je jeho bývalým obydlím. Reprezentativní souřadnice města 47.84565,16.52327 (GeoNames); mapový výřez 47.846000,16.522000 zoom 16 se zaměřuje na zámek a historické jádro. Hero fotografie: Eisenstadt - Schloss Esterhazy.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0, 2308×1632. Zdroje: https://www.eisenstadt-tourismus.at/en/hotels-travelinformation/historical ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/schloss-esterhazy ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/kirchen/haydnkirche ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/haydn-haus-eisenstadt ; https://www.geonames.org/2780190/eisenstadt.html ; https://commons.wikimedia.org/wiki/File:Eisenstadt_-_Schloss_Esterhazy.JPG",
+      "created_from": "SEO_SEQUENCE.md item 356",
       "discovery_scope": "global"
     },
     {
@@ -1387,6 +1616,194 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-gross-gerungs",
+      "name": "Groß Gerungs",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gross-gerungs",
+      "source_file": "functions/[lang]/places/austria/gross-gerungs.js",
+      "coordinates": {
+        "lat": 48.57418,
+        "lon": 14.958064
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß Gerungs",
+        "de": "Groß Gerungs",
+        "en": "Groß Gerungs",
+        "es": "Groß Gerungs",
+        "fr": "Groß Gerungs",
+        "it": "Groß Gerungs",
+        "nl": "Groß Gerungs"
+      },
+      "aliases": [
+        "Gross Gerungs",
+        "Groß-Gerungs",
+        "Gross-Gerungs",
+        "Großgerungs",
+        "Grossgerungs",
+        "Gerungs",
+        "Stadtgemeinde Groß Gerungs"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Waldviertler Hochland, okres Zwettl, Dolní Rakousko. První písemná zmínka 1261 ve zřizovací listině kláštera Zwettl; farnost doložena 1295; tržní charakter 1394; městská práva 1983. Farní kostel sv. Markéty má původ ve 12./13. století a gotické rozšíření cca 1400–1450. Barokní Mariensäule na Hauptplatz pochází z roku 1697. Waldviertelbahn (760 mm) dorazila z Gmündu do Groß Gerungs 1. března 1903; trať má délku 43,1 km a vede k evropskému rozvodí Labe/Dunaje v 806 m. Pět míst Kraftarena: Kierlingstein, Opferstein, Klause/Klauskapelle, Weltkugel, Steinpyramide. Oficiální turistický portál popisuje 41 místních částí a lesnatou kopcovitou krajinu. Reprezentativní mapový bod je Mariensäule na Hauptplatz, 48.574180,14.958064; zoom 17. Hero fotografie: Gerd Eichmann, Gross Gerungs-02-2006-gje.jpg, Wikimedia Commons, CC BY-SA 4.0; rozměry 2780×1612. Zdroje: https://www.gerungs.at/Gross_Gerungs_in_Jahreszahlen ; https://www.gerungs.at/Mariensaeule ; https://www.gerungs.at/Waldviertelbahn ; https://www.gerungs.at/Freizeit_Tourismus/Freizeittipps ; https://www.waldviertel.at/gemeinde/gross-gerungs ; https://commons.wikimedia.org/wiki/File:Gross_Gerungs-02-2006-gje.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 352",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gross-siegharts",
+      "name": "Groß-Siegharts",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gross-siegharts",
+      "source_file": "functions/[lang]/places/austria/gross-siegharts.js",
+      "coordinates": {
+        "lat": 48.7918,
+        "lon": 15.40429
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß-Siegharts",
+        "de": "Groß-Siegharts",
+        "en": "Groß-Siegharts",
+        "es": "Groß-Siegharts",
+        "fr": "Groß-Siegharts",
+        "it": "Groß-Siegharts",
+        "nl": "Groß-Siegharts"
+      },
+      "aliases": [
+        "Groß-Siegharts",
+        "Gross-Siegharts",
+        "Groß Siegharts",
+        "Gross Siegharts",
+        "Bandlkramerlandl",
+        "Schloss Groß-Siegharts",
+        "Groß-Siegharts, Lower Austria",
+        "Groß-Siegharts, Niederösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Waldviertelu v okrese Waidhofen an der Thaya. Sídlo je písemně doloženo v 11. století. Od počátku 18. století jej hrabě Johann Christoph Ferdinand von Mallenthein rozvíjel jako manufakturní centrum textilní výroby; povolal řemeslníky ze Švábska, Saska a Moravy a roku 1727 získalo Siegharts tržní práva. Obchodníci prodávající stuhy po habsburské monarchii dali okolí název Bandlkramerlandl. Zámek má původ ve středověkém opevněném sídle; obec jej koupila roku 1891 a od roku 1897 slouží jako radnice. V bývalé zámecké kapli jsou fresky Carla Carloneho z roku 1717. Barokní farní kostel sv. Jana Křtitele vznikl v letech 1723–1727 podle plánů Donata Felice d’Allia. Živé textilní muzeum na ploše přibližně 600 m² vystavuje kolem 1 000 exponátů a historické tkalcovské stroje. Reprezentativní souřadnice města 48.79180,15.40429; mapový střed u zámku 48.7914,15.4057, zoom 16. Hlavní fotografie: Epiktetos, Schloss Schlossplatz 1 - Groß Siegharts - 11-09-2011.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.gross-siegharts.gv.at/de/Meine_Stadt/Wissenswertes/Geschichte ; https://www.gross-siegharts.gv.at/de/Schloss_Gross-Siegharts_8 ; https://www.gross-siegharts.gv.at/de/Textilmuseum_Gross-Siegharts_2 ; https://www.siegharts.dsp.at/pfarre/30241869/informationen/pfarrkirche ; https://www.gedaechtnisdeslandes.at/orte/ort/gross-siegharts/ ; https://commons.wikimedia.org/wiki/File:Schloss_Schlossplatz_1_-_Gro%C3%9F_Siegharts_-_11-09-2011.JPG",
+      "created_from": "SEO_SEQUENCE.md item 344"
+    },
+    {
+      "id": "at-guessing",
+      "name": "Güssing",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/guessing",
+      "source_file": "functions/[lang]/places/austria/guessing.js",
+      "coordinates": {
+        "lat": 47.05937,
+        "lon": 16.32191
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Güssing",
+        "de": "Güssing",
+        "en": "Güssing",
+        "es": "Güssing",
+        "fr": "Güssing",
+        "it": "Güssing",
+        "nl": "Güssing"
+      },
+      "aliases": [
+        "Güssing",
+        "Németújvár",
+        "Német-Újvár",
+        "Novi Grad",
+        "Stadtgemeinde Güssing"
+      ],
+      "editorial_notes": "Samostatná městská destinace a správní centrum jižního Burgenlandska. Hrad Güssing byl roku 1157 vybudován jako pevnost na vyhaslém sopečném kuželu a je nejstarším hradem Burgenlandska; roku 1524 přešel do majetku rodu Batthyányů a v 16.–17. století byl rozšířen na pevnost. Pod hradem se rozvinulo město s františkánským klášterem a bazilikou; klášterní krypta je pohřebištěm rodu Batthyányů. Farní a hřbitovní kostel sv. Jakuba má kořeny v 9. století. Stará Hofmühle hostí muzeum vystěhovalectví do Ameriky a expozici básníka Josefa Reichla. V 90. letech se Güssing proslavil projekty dálkového vytápění biomasou a obnovitelné energie. Městská práva získal roku 1973. Reprezentativní bod města: Rathaus/Hauptplatz 47.05937,16.32191; mapový výřez hradního návrší a historického centra 47.056685,16.323028 zoom 16. Hero fotografie: Güssing - Burg.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 4961×3307. Zdroje: https://www.gussing.at/index.php/historisches ; https://www.gussing.at/index.php/sehenswuerdigkeiten ; https://burgguessing.at/geschichte/ ; https://www.guessing.co.at/images/PDF-Daten/Sonstige/Guessing_Broschuere_kleiner.pdf ; https://commons.wikimedia.org/wiki/File:G%C3%BCssing_-_Burg.JPG",
+      "created_from": "SEO_SEQUENCE.md item 360; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-gutenstein",
+      "name": "Gutenstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gutenstein",
+      "source_file": "functions/[lang]/places/austria/gutenstein.js",
+      "coordinates": {
+        "lat": 47.87628,
+        "lon": 15.89073
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gutenstein",
+        "de": "Gutenstein",
+        "en": "Gutenstein",
+        "es": "Gutenstein",
+        "fr": "Gutenstein",
+        "it": "Gutenstein",
+        "nl": "Gutenstein"
+      },
+      "aliases": [
+        "Gutenstein, Niederösterreich",
+        "Gutenstein, Lower Austria",
+        "Gutenstein, Austria",
+        "Marktgemeinde Gutenstein"
+      ],
+      "editorial_notes": "Samostatná městská destinace v horním Piestingtalu v Dolním Rakousku, globální discovery_scope a bez mateřské destinace. Hrad Gutenstein nechal Babenberk Leopold VI. vystavět mezi lety 1195 a 1220; poprvé je doložen roku 1220. Fridrich Sličný zde zemřel roku 1330; tržní práva obec získala roku 1321. Dramatik Ferdinand Raimund si Gutenstein zvolil za domov, je zde pohřben (náhrobek byl slavnostně vysvěcen roku 1837) a každé léto se konají Raimundovy hry. Další dominantou je barokní poutní areál na Mariahilfbergu založený rodem Hoyos. Oficiální obecní stránka Burgruine uváděla k 23. 6. 2026 uzavření zříceniny kvůli restaurátorským pracím; návštěvníci mají ověřit aktuální stav. Reprezentativní mapový bod u Gemeindeamt/Markt 100: 47.87628, 15.89073; zoom 16. Hero fotografie: Anton-kurt, Burgruine Gutenstein.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://marktgemeinde-gutenstein.at/ ; https://marktgemeinde-gutenstein.at/burgruine-gutenstein/ ; https://marktgemeinde-gutenstein.at/ferdinand-raimund/ ; https://www.gedaechtnisdeslandes.at/orte/ort/gutenstein/ ; https://commons.wikimedia.org/wiki/File:Burgruine_Gutenstein.jpg",
+      "created_from": "SEO_SEQUENCE.md item 347",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-haag",
       "name": "Haag",
       "country_code": "AT",
@@ -1674,55 +2091,6 @@
       "created_from": "SEO_SEQUENCE.md item 340"
     },
     {
-      "id": "at-traismauer",
-      "name": "Traismauer",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/traismauer",
-      "source_file": "functions/[lang]/places/austria/traismauer.js",
-      "coordinates": {
-        "lat": 48.349977,
-        "lon": 15.745952
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Traismauer",
-        "de": "Traismauer",
-        "en": "Traismauer",
-        "es": "Traismauer",
-        "fr": "Traismauer",
-        "it": "Traismauer",
-        "nl": "Traismauer"
-      },
-      "aliases": [
-        "Traismauer",
-        "Traismauer, Austria",
-        "Traismauer, Lower Austria",
-        "Traismauer, Niederösterreich",
-        "Augustianis",
-        "Römertor Traismauer",
-        "Wiener Tor Traismauer",
-        "Hungerturm Traismauer"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese St. Pölten-Land v Dolním Rakousku, jejíž historické jádro stojí na místě římského jezdeckého kastelu Augustianis. Městský a turistický web uvádí vznik tábora v 1. století a zachované římské opevnění: Römertor (původní východní bránu) a Hungerturm/Reckturm z pozdní antiky. Römertor je výrazným symbolem města; jeho střešní nástavba a průjezdní hala jsou gotické. Místo je písemně doloženo roku 799 jako Tremsa; zámek byl po staletí správním sídlem salcburských arcibiskupů. Traismauer je součástí UNESCO světového dědictví Dunajský limes (zapsáno 2021). Reprezentativní bod Römertor 48.349977,15.745952; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Traismauer - Römertor (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.traismauer.at/Das_roemische_Traismauer ; https://tourismus.traismauer.at/Geschichte ; https://www.lower-austria.info/municipality/traismauer ; https://commons.wikimedia.org/wiki/File:Traismauer_-_R%C3%B6mertor_%281%29.JPG",
-      "created_from": "SEO_SEQUENCE.md item 341"
-    },
-    {
       "id": "at-hofburg",
       "name": "Hofburg",
       "country_code": "AT",
@@ -1964,6 +2332,98 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-kirchschlag-in-der-buckligen-welt",
+      "name": "Kirchschlag in der Buckligen Welt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
+      "source_file": "functions/[lang]/places/austria/kirchschlag-in-der-buckligen-welt.js",
+      "coordinates": {
+        "lat": 47.5023,
+        "lon": 16.29644
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirchschlag in der Buckligen Welt",
+        "de": "Kirchschlag in der Buckligen Welt",
+        "en": "Kirchschlag in der Buckligen Welt",
+        "es": "Kirchschlag in der Buckligen Welt",
+        "fr": "Kirchschlag in der Buckligen Welt",
+        "it": "Kirchschlag in der Buckligen Welt",
+        "nl": "Kirchschlag in der Buckligen Welt"
+      },
+      "aliases": [
+        "Kirchschlag",
+        "Kirchschlag Bucklige Welt",
+        "Kirchschlag in der Buckligen Welt",
+        "Kirchschlag i.d. Buckligen Welt"
+      ],
+      "editorial_notes": "Městská destinace v Bucklige Welt, okres Wiener Neustadt-Land, Dolní Rakousko. Místní název odkazuje na vykácení lesa na podnět kláštera Reichersberg; křestní kostel je kladen kolem roku 1170, hrad Herranda z Wildonu kolem roku 1180. Po uherském převzetí 1254 se území vrátilo Kuenringerům 1260; tržní práva kolem roku 1300. Významné městské motivy: zřícenina hradu s vyhlídkovou věží, pozdně gotický farní kostel, Hofhaus a pašijové hry od roku 1932. Reprezentativní bod centra u Hauptplatz 47.5023,16.29644. Zdroje: Stadtgemeinde Kirchschlag – Geschichte https://www.kirchschlag-bw.gv.at/Geschichte_2 ; Sehenswürdigkeiten https://www.kirchschlag-bw.gv.at/Freizeit_und_Tourismus/Sehenswuerdigkeiten ; Wiener Alpen – Passionsspiele https://www.wieneralpen.at/buckligewelt/passionsspiele ; Land Niederösterreich https://niederoesterreich.gv.at/noe/Kirchschlag_in_der_Buckligen_Welt.html ; mapový bod https://mapcarta.com/17894414 ; foto Bwag/C.Stadler, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_(1).JPG",
+      "created_from": "SEO_SEQUENCE.md item 346",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-klosterneuburg",
+      "name": "Klosterneuburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/klosterneuburg",
+      "source_file": "functions/[lang]/places/austria/klosterneuburg.js",
+      "coordinates": {
+        "lat": 48.307735,
+        "lon": 16.326379
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klosterneuburg",
+        "de": "Klosterneuburg",
+        "en": "Klosterneuburg",
+        "es": "Klosterneuburg",
+        "fr": "Klosterneuburg",
+        "it": "Klosterneuburg",
+        "nl": "Klosterneuburg"
+      },
+      "aliases": [
+        "Klosterneuburg",
+        "Stift Klosterneuburg",
+        "Klosterneuburg Abbey",
+        "Klosterneuburg, Austria",
+        "Klosterneuburg, Lower Austria",
+        "Nivvenburc"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku severozápadně od Vídně. Nejstarší dochovaná písemná zmínka o městě jako Nivvenburc pochází z roku 1108; městský historický přehled uvádí římské pomocné kastelum od poloviny 1. století n. l. Markrabě Leopold III. zde kolem roku 1113 založil rezidenci; základní kámen klášterního kostela položil 12. 6. 1114, roku 1133 povolal augustiniánské kanovníky. Verdunský oltář byl dokončen roku 1181, jeho 51 emailových desek bylo po požáru 1330 sestaveno do křídlového oltáře. Opatství uchovává rakouskou arcivévodskou korunu z roku 1616 a provozuje vinařství se středověkou tradicí. Reprezentativní bod Stift Klosterneuburg GPS 48.307735,16.326379 (Council of Europe Cultural Routes). Mapový výřez střed opatství, zoom 16. Hero fotografie: C.Stadler/Bwag, Klosterneuburg - Stift (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.klosterneuburg.at/Geschichte_der_Stadt_7 ; https://www.stift-klosterneuburg.at/konvent/geschichte/zeittafel/ ; https://www.stift-klosterneuburg.at/kultur/highlights/verduner-altar/ ; https://www.stift-klosterneuburg.at/kultur/highlights/ ; https://www.coe.int/en/web/cultural-routes/-/klosterneuburg-abbey ; https://commons.wikimedia.org/wiki/File:Klosterneuburg_-_Stift_%281%29.JPG",
+      "created_from": "SEO_SEQUENCE.md item 342"
     },
     {
       "id": "at-korneuburg",
@@ -2483,6 +2943,51 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-mattersburg",
+      "name": "Mattersburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mattersburg",
+      "source_file": "functions/[lang]/places/austria/mattersburg.js",
+      "coordinates": {
+        "lat": 47.738371,
+        "lon": 16.401612
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mattersburg",
+        "de": "Mattersburg",
+        "en": "Mattersburg",
+        "es": "Mattersburg",
+        "fr": "Mattersburg",
+        "it": "Mattersburg",
+        "nl": "Mattersburg"
+      },
+      "aliases": [
+        "Mattersburg",
+        "Mattersdorf",
+        "Nagymarton",
+        "Stadtgemeinde Mattersburg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Burgenlandu, správní centrum okresu Mattersburg. První písemná zmínka 1202 jako Villa Martini; právo pořádat jarmarky 1354; železniční trať Wiener Neustadt–Mattersburg otevřena 1847 a její 250 m dlouhý viadukt s 20 pilíři se stal symbolem města; městská práva od 2. 7. 1926. Gotický kostel sv. Martina poprvé doložen 1390. Historicky významná židovská obec byla za nacistické vlády vyhnána a vyvlastněna. Reprezentativní souřadnice u radnice 47.738371,16.401612; mapový výřez na viadukt 47.739753,16.404618 zoom 16. Hero fotografie: Mattersburg - Talviadukt der Mattersburger Bahn (02).jpg, autor Steindy, Wikimedia Commons, CC BY-SA 3.0, 3000×2000. Zdroje: https://mattersburg.gv.at/de/ueber-mattersburg/historisches/ ; https://mattersburg.gv.at/de/ueber-mattersburg/stadtportrait/ ; https://mattersburg.gv.at/de/stadtpfarrkirche/ ; https://mattersburg.gv.at/de/kulturpunkte/ ; https://commons.wikimedia.org/wiki/File:Mattersburg_-_Talviadukt_der_Mattersburger_Bahn_(02).jpg",
+      "created_from": "SEO_SEQUENCE.md item 357; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-mautern-an-der-donau",
       "name": "Mautern an der Donau",
       "country_code": "AT",
@@ -2869,6 +3374,101 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-myrafaelle",
+      "name": "Myrafälle",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/myrafaelle",
+      "source_file": "functions/[lang]/places/austria/myrafaelle.js",
+      "coordinates": {
+        "lat": 47.914444,
+        "lon": 15.935278
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Myrafälle",
+        "de": "Myrafälle",
+        "en": "Myra Waterfalls",
+        "es": "Cascadas de Myra",
+        "fr": "Cascades de la Myra",
+        "it": "Cascate della Myra",
+        "nl": "Myrawatervallen"
+      },
+      "aliases": [
+        "Myrafälle",
+        "Myra Falls",
+        "Myra Waterfalls",
+        "Mirafälle",
+        "Myrafälle bei Muggendorf",
+        "Wasserfälle von Muggendorf",
+        "Myra Falls (Muggendorf)"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – kaskádové vodopády a přírodní památka v obci Muggendorf, okres Wiener Neustadt-Land, Dolní Rakousko; nejde o městskou stránku. Potok Myra pramení v krasovém masivu Unterberg přibližně 7 km od vodopádů. Soustava má 14 stupňů, z toho 8 hlavních vodopádů, celkový výškový rozdíl přibližně 125 m; kaskádové pásmo je dlouhé asi 520 m. První cestopisné zmínky pocházejí z roku 1802, turisticky zpřístupněno roku 1885 Österreichischer Touristenklubem. Současná trasa má 26 dřevěných mostů/lávek a 8 schodišť; 11 tematických zastavení. Voda historicky poháněla mlýny, pily a následně turbíny malé vodní elektrárny. Reprezentativní bod 47.914444,15.935278 je ověřen geolokací fotografie Myrafälle na Wikimedia Commons; mapový zoom 16. Hero fotografie: Aktulisert, Wasserfall 3.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.myrafaelle.at/2-die-myrafaelle-das-naturdenkmal-2/ ; https://www.myrafaelle.at/geschichte/ ; https://muggendorf.gv.at/orte/myrafaelle/ ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/wander--wasserwelt-myraf%C3%A4lle-muggendorf.html ; https://commons.wikimedia.org/wiki/File:Wasserfall_3.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 350"
+    },
+    {
+      "id": "at-naturpark-hohe-wand",
+      "name": "Naturpark Hohe Wand",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/naturpark-hohe-wand",
+      "source_file": "functions/[lang]/places/austria/naturpark-hohe-wand.js",
+      "coordinates": {
+        "lat": 47.830278,
+        "lon": 16.048333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přírodní park Hohe Wand",
+        "de": "Naturpark Hohe Wand",
+        "en": "Hohe Wand Nature Park",
+        "es": "Parque natural Hohe Wand",
+        "fr": "Parc naturel Hohe Wand",
+        "it": "Parco naturale Hohe Wand",
+        "nl": "Natuurpark Hohe Wand"
+      },
+      "aliases": [
+        "Hohe Wand",
+        "Naturpark Hohe Wand",
+        "Hohe Wand Nature Park",
+        "Nature Park Hohe Wand",
+        "Parco naturale Hohe Wand",
+        "Parc naturel Hohe Wand"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – přírodní park na vápencové plošině Hohe Wand ve Vídeňských Alpách, jižní Dolní Rakousko; nejde o město ani lokální památku. Přírodní park byl založen roku 1969, rozkládá se přibližně na 2 000 ha (údaj oficiálního webu Naturpark Hohe Wand; Naturland NÖ uvádí 2 356 ha). Hohe Wand dosahuje přibližně 1 132–1 135 m; návštěvnická plošina leží na cca 1 000 m. Dominantou je Skywalk, vyhlídková terasa vysunutá nad skalní stěnu, otevřená v roce 2002; Skywalk Cinema bylo přidáno roku 2019. Za jasného počasí je výhled přes Vídeňskou nížinu k Neziderskému jezeru a maďarské rovině. Přírodní charakter tvoří přechod panonských a montánních stanovišť; na skalách lze pozorovat kozorožce alpské, mezi rostlinami je uváděna lilie zlatohlavá. Reprezentativní bod 47.830278,16.048333 je geolokace fotografie Skywalk z Wikimedia Commons a označuje vlastní vyhlídkovou terasu; mapový zoom 15. Hero foto: C.Stadler/Bwag, Skywalk Hohe Wand.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.naturpark-hohewand.at/ ; https://www.naturpark-hohewand.at/en/heavenly-views ; https://www.naturpark-hohewand.at/en/species-and-habitats ; https://www.naturparke.at/naturpark/niederoesterreich/hohe-wand/ ; https://www.naturland-noe.at/naturpark-hohe-wand ; https://commons.wikimedia.org/wiki/File:Skywalk_Hohe_Wand.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 351"
+    },
+    {
       "id": "at-neunkirchen",
       "name": "Neunkirchen",
       "country_code": "AT",
@@ -2913,6 +3513,147 @@
       ],
       "editorial_notes": "Významné okresní město v jižním Dolním Rakousku, na okraji Steinfeldu u vstupu řeky Schwarzy do roviny. Archeologické nálezy dokládají osídlení od doby bronzové; v období přibližně 30–400 n. l. zde existovala rozsáhlá římská osada na Blätterstraße, důležité trase mezi Podunajím a alpskými zeměmi. První písemná zmínka pochází ze 17. prosince 1094 a vztahuje se k benediktinskému klášteru ve Vornbachu; název se podle městské historie vyvinul z „bei der niuwen kirchen“ (u nového kostela). Tržní a mincovní právo bylo potvrzeno roku 1136. Dominantou historického jádra je farní kostel Nanebevzetí Panny Marie (Mariae Himmelfahrt), s románskými pozůstatky z 13. století, raně gotickou trojlodní bazilikou ze 14. století a gotickým chórem z první poloviny 15. století; interiér má významné rokokové vybavení. Historický Hauptplatz zahrnuje renesanční měšťanské domy, gotickou kašnu a sloup Nejsvětější Trojice z roku 1725. Při požáru roku 1752 byly kostel a klášter téměř jedinými nepoškozenými stavbami. Neunkirchen získal městská práva 17. srpna 1920. Reprezentativní mapový bod: kostel Nanebevzetí 47.721510,16.080310, zoom 16. Hero fotografie: Robert F. Tobler, Parish Church Neunkirchen Lower Austria from SE on 2014-03-08.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.neunkirchen.gv.at/Geschichte ; https://www.neunkirchen.gv.at/Freizeit/Tourismus/Kulturparcours ; https://www.neunkirchen.gv.at/11_Roemisch-katholische_Pfarrkirche_Mariae_Himmelfahrt ; https://www.neunkirchen.gv.at/Freizeit/Tourismus ; https://commons.wikimedia.org/wiki/File:Parish_Church_Neunkirchen_Lower_Austria_from_SE_on_2014-03-08.jpg Neunkirchen je také sídlem okresní správy (Bezirkshauptmannschaft).",
       "created_from": "SEO_SEQUENCE.md item 266"
+    },
+    {
+      "id": "at-neusiedl-am-see",
+      "name": "Neusiedl am See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/neusiedl-am-see",
+      "source_file": "functions/[lang]/places/austria/neusiedl-am-see.js",
+      "coordinates": {
+        "lat": 47.9491367,
+        "lon": 16.8419371
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neusiedl am See",
+        "de": "Neusiedl am See",
+        "en": "Neusiedl am See",
+        "es": "Neusiedl am See",
+        "fr": "Neusiedl am See",
+        "it": "Neusiedl am See",
+        "nl": "Neusiedl am See"
+      },
+      "aliases": [
+        "Neusiedl am See",
+        "Neusiedl",
+        "Niusidel",
+        "Sumbotheil",
+        "Nezsider",
+        "Stadtgemeinde Neusiedl am See"
+      ],
+      "editorial_notes": "Městská destinace na severním břehu Neziderského jezera, sídlo okresní správy. První známá písemná zmínka 1209 jako Sumbotheil; později Niusidel. Tržní právo 1517, městská práva 1926. Tabor-Ruine je středověká stavba ze 14./15. století; původní funkce (obytný hrad nebo obranná věž) není jistá. Roku 1708 byla opevněna během kuruckého povstání a zničena. Kalvarienberg je přírodní památka s křížovou cestou a kaplí; městská síť pěších tras přesahuje 20 km. Reprezentativní bod: Hauptplatz 47.9491367,16.8419371; mapový výřez 47.950200,16.841300 zoom 15. Hero foto: Neusiedl am See, Ausztria - panoramio.jpg, autor SamuT, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/stadtgeschichte/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/ruine-tabor/ ; https://www.neusiedlamsee.at/tourismus/sport-freizeit/wandern/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/kalvarienberg/ ; https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/zahlen-fakten/ ; https://commons.wikimedia.org/wiki/File:Neusiedl_am_See,_Ausztria_-_panoramio.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 355",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-oberpullendorf",
+      "name": "Oberpullendorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/oberpullendorf",
+      "source_file": "functions/[lang]/places/austria/oberpullendorf.js",
+      "coordinates": {
+        "lat": 47.50126,
+        "lon": 16.50546
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberpullendorf",
+        "de": "Oberpullendorf",
+        "en": "Oberpullendorf",
+        "es": "Oberpullendorf",
+        "fr": "Oberpullendorf",
+        "it": "Oberpullendorf",
+        "nl": "Oberpullendorf"
+      },
+      "aliases": [
+        "Oberpullendorf",
+        "Felsőpulya",
+        "Felsöpulya",
+        "Püllendorf",
+        "Stadtgemeinde Oberpullendorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace a správní centrum středního Burgenlandska. Území má doložené osídlení staré přibližně 7 000 let; keltské a římské železářství. Město vzniklo na konci 10. století jako uherská pohraniční strážní osada. Roku 1853 zde vznikl daňový úřad, 1854 správní úřad; město získalo městská práva roku 1975. Nejstarší dochovaná stavba je františkánská kaple z roku 1707. Raci ze Stoober Bachu se prodávali i na vídeňských trzích a dali místním přezdívku Krebsler. Jazykové tradice: německá, maďarská a chorvatská. Reprezentativní souřadnice města 47.50126,16.50546; mapový výřez historického jádra a františkánské kaple 47.499200,16.506200 zoom 16. Hero fotografie: Oberpullendorf - Franziskuskirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4287×2858. Zdroje: https://www.oberpullendorf.gv.at/rathaus-stadt/geschichte/ ; https://www.oberpullendorf.gv.at/wirtschaft-tourismus/tourismus/ ; https://www.oberpullendorf.gv.at/ ; https://commons.wikimedia.org/wiki/File:Oberpullendorf_-_Franziskuskirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 358; seven-language city landing page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-oberwart",
+      "name": "Oberwart",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/oberwart",
+      "source_file": "functions/[lang]/places/austria/oberwart.js",
+      "coordinates": {
+        "lat": 47.28762,
+        "lon": 16.21324
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberwart",
+        "de": "Oberwart",
+        "en": "Oberwart",
+        "es": "Oberwart",
+        "fr": "Oberwart",
+        "it": "Oberwart",
+        "nl": "Oberwart"
+      },
+      "aliases": [
+        "Oberwart",
+        "Fels-Eör",
+        "Felsőőr",
+        "Felsöör",
+        "Borta",
+        "Erba",
+        "Stadtgemeinde Oberwart"
+      ],
+      "editorial_notes": "Samostatná městská destinace a významné centrum jižního Burgenlandska. První písemná zmínka 1327 jako Fels-Eör; původně uherská pohraniční strážní osada. Marktrecht 1841, okresní sídlo od 1864, železniční spojení Pinkafeld–Oberwart–Szombathely od 1888. Městská práva udělena 6. 7. 1939 v době nacistického režimu; historický kontext je nutné uvádět citlivě a bez glorifikace. Roku 1921 Pál Prónay vyhlásil z balkonu okresního soudu krátce existující Leitha-Banat. Historická jazyková a kulturní rozmanitost zahrnuje německou, maďarskou, chorvatskou a romskou komunitu; za nacistického režimu byli židovští obyvatelé a Romové pronásledováni a deportováni. Reprezentativní bod: Hauptplatz/Rathaus 47.28762,16.21324; mapový výřez centra zoom 16. Hero fotografie: Oberwart - Ortszentrum.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4866×2772. Zdroje: https://www.oberwart.gv.at/stadt/stadtinformation-geschichte ; https://www.oberwart.gv.at/leben/freizeit-tourismus ; https://www.oberwart.net/ ; https://commons.wikimedia.org/wiki/File:Oberwart_-_Ortszentrum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 359; seven-language city landing page",
+      "discovery_scope": "global"
     },
     {
       "id": "at-oetschergraeben",
@@ -3255,6 +3996,54 @@
       "editorial_notes": "Samostatná městská destinace na severozápadním okraji Weinviertelu, v přechodové krajině k Waldviertelu. První písemná zmínka o farnosti Pulkau pochází z roku 1080; patronátní právo přešlo roku 1155 na vídeňský Schottenstift a v této době se začal stavět kostel sv. Michaela. Vinařství je doloženo roku 1216, tržní právo Pulkau získal roku 1308 a městský znak se dvěma vinnými poháry roku 1437; městský status získal až roku 1985. Hlavní památky: románský kostel sv. Michaela s mohutnou obrannou věží, kruhový karner z 1. poloviny 13. století, historická radnice s renesančním jádrem a barokním průčelím z roku 1659 a gotický kostel Nejsvětější Krve s pozoruhodným křídlovým oltářem dokončeným kolem roku 1515. Reprezentativní mapový bod Rathausplatz/Stadtamt 48.7058,15.8594, mapový výřez zoom 16 pokrývá historické centrum a kostelní návrší. Hero fotografie: GuentherZ, GuentherZ 2015-06-04 (15) Pulkau Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.pulkau.gv.at/Tourismus/Geschichte ; https://www.pulkau.gv.at/Pfarrkirche_St_Michael_4 ; https://www.pulkau.gv.at/Kirche_zum_kostbaren_Blut_Christi_1 ; https://www.pulkau.gv.at/Karner_2 ; https://www.pulkau.gv.at/Rathaus_5 ; https://www.pulkau.gv.at/Wein_und_Obstgaerten ; https://www.bda.gv.at/dam/jcr%3Ae90bd4de-a6ef-4c67-83a2-a5bf87c27d93/Pulkau_Altstadt_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:GuentherZ_2015-06-04_(15)_Pulkau_Pfarrkirche.JPG. Hero/map framing: town hall square 48.7058,15.8594, zoom 16. Turistická organizace Weinviertel řadí Pulkau mezi své vinařské a kulturní obce a potvrzuje jeho polohu na rozhraní Waldviertelu a Weinviertelu. Zdroj: https://www.weinviertel.at/en/municipality/pulkau.",
       "created_from": "SEO_SEQUENCE.md item 300",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-raabs-an-der-thaya",
+      "name": "Raabs an der Thaya",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/raabs-an-der-thaya",
+      "source_file": "functions/[lang]/places/austria/raabs-an-der-thaya.js",
+      "coordinates": {
+        "lat": 48.8474,
+        "lon": 15.4934
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Raabs an der Thaya",
+        "de": "Raabs an der Thaya",
+        "en": "Raabs an der Thaya",
+        "es": "Raabs an der Thaya",
+        "fr": "Raabs an der Thaya",
+        "it": "Raabs an der Thaya",
+        "nl": "Raabs an der Thaya"
+      },
+      "aliases": [
+        "Raabs an der Thaya",
+        "Raabs",
+        "Raabs/Thaya",
+        "Raabs an der Thaya, Lower Austria",
+        "Raabs an der Thaya, Niederösterreich",
+        "Burg Raabs",
+        "Burg Raabs an der Thaya"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Waldviertelu na severu Dolního Rakouska, u české hranice, v okrese Waidhofen an der Thaya. Hrad Raabs byl založen v poslední čtvrtině 11. století a hrad i tržní osada jsou písemně doloženy kolem roku 1100; pevnost na skalním ostrohu stojí nad soutokem Německé a Moravské Dyje. Tržní osada má trojúhelníkový půdorys a zachované části městského opevnění, jehož stavba se podle kulturní stezky datuje do konce 15. století. Puchheimové získali hrad a trh roku 1358; po zrušení vrchnostenské správy se Raabs roku 1848 stalo svobodnou obcí a roku 1926 městem. Reprezentativní bod historického centra: 48.8474,15.4934; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Raabs an der Thaya - Burg.JPG, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.raabs-thaya.gv.at/Leben_in_Raabs/Geschichte ; https://www.raabs-thaya.gv.at/Burg_Raabs_5 ; https://www.raabs-thaya.gv.at/Kulturpfad ; https://www.niederoesterreich.at/orte-und-gemeinden/a-raabs-an-der-thaya ; https://commons.wikimedia.org/wiki/File:Raabs_an_der_Thaya_-_Burg.JPG",
+      "created_from": "SEO_SEQUENCE.md item 343"
     },
     {
       "id": "at-raxalpe",
@@ -4502,6 +5291,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden na západním okraji Vídeňské pánve, reprezentativní bod Rathaus/Hauptplatz 48.013590,16.295410, mapový zoom 16. První písemná zmínka 1113, tržní právo 1319, povýšení na město 1927. Farnost Traiskirchen doložena 1082; kostel sv. Markéty byl po zničení opevněného kostelního areálu roku 1683 přestavěn v letech 1753–1755 podle návrhu Matthiase Gerla a vysvěcen 1774. Morový sloup na hlavním náměstí připomíná epidemii 1713 a byl vztyčen 1722. Vinařská tradice Thermenregionu, zejména odrůdy Rotgipfler a Zierfandler. Průmyslový rozvoj: přádelna česané příze v Möllersdorfu od 1824; Semperit založen 1897 a uzavřen 2002. V bývalých továrních budovách sídlí Muzeum Traiskirchen; město má také Tramway Museum s 27 historickými vozy a Franz-Kroller-Sternwarte, nejstarší veřejnou hvězdárnu Dolního Rakouska (otevřena 1967). Zdroje: https://traiskirchen.gv.at/portrait-traiskirchen/daten-fakten/ ; https://traiskirchen.gv.at/suche/pfarrkirche-st-margaretha/ ; https://traiskirchen.gv.at/kultur/ ; https://www.niederoesterreich.at/gemeinde/traiskirchen ; https://www.noemuseen.at/museum/detail/franz-kroller-sternwarte-traiskirchen/ ; fotografie C.Stadler/Bwag, Wikimedia Commons, Traiskirchen Kirche.JPG, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Traiskirchen_Kirche.JPG. Samostatná globální městská stránka, bez parent uzlu.",
       "created_from": "SEO_SEQUENCE.md item 280"
+    },
+    {
+      "id": "at-traismauer",
+      "name": "Traismauer",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/traismauer",
+      "source_file": "functions/[lang]/places/austria/traismauer.js",
+      "coordinates": {
+        "lat": 48.349977,
+        "lon": 15.745952
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traismauer",
+        "de": "Traismauer",
+        "en": "Traismauer",
+        "es": "Traismauer",
+        "fr": "Traismauer",
+        "it": "Traismauer",
+        "nl": "Traismauer"
+      },
+      "aliases": [
+        "Traismauer",
+        "Traismauer, Austria",
+        "Traismauer, Lower Austria",
+        "Traismauer, Niederösterreich",
+        "Augustianis",
+        "Römertor Traismauer",
+        "Wiener Tor Traismauer",
+        "Hungerturm Traismauer"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese St. Pölten-Land v Dolním Rakousku, jejíž historické jádro stojí na místě římského jezdeckého kastelu Augustianis. Městský a turistický web uvádí vznik tábora v 1. století a zachované římské opevnění: Römertor (původní východní bránu) a Hungerturm/Reckturm z pozdní antiky. Römertor je výrazným symbolem města; jeho střešní nástavba a průjezdní hala jsou gotické. Místo je písemně doloženo roku 799 jako Tremsa; zámek byl po staletí správním sídlem salcburských arcibiskupů. Traismauer je součástí UNESCO světového dědictví Dunajský limes (zapsáno 2021). Reprezentativní bod Römertor 48.349977,15.745952; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Traismauer - Römertor (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.traismauer.at/Das_roemische_Traismauer ; https://tourismus.traismauer.at/Geschichte ; https://www.lower-austria.info/municipality/traismauer ; https://commons.wikimedia.org/wiki/File:Traismauer_-_R%C3%B6mertor_%281%29.JPG",
+      "created_from": "SEO_SEQUENCE.md item 341"
     },
     {
       "id": "at-tulln-an-der-donau",
@@ -27247,799 +28085,7 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-klosterneuburg",
-      "name": "Klosterneuburg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/klosterneuburg",
-      "source_file": "functions/[lang]/places/austria/klosterneuburg.js",
-      "coordinates": {
-        "lat": 48.307735,
-        "lon": 16.326379
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Klosterneuburg",
-        "de": "Klosterneuburg",
-        "en": "Klosterneuburg",
-        "es": "Klosterneuburg",
-        "fr": "Klosterneuburg",
-        "it": "Klosterneuburg",
-        "nl": "Klosterneuburg"
-      },
-      "aliases": [
-        "Klosterneuburg",
-        "Stift Klosterneuburg",
-        "Klosterneuburg Abbey",
-        "Klosterneuburg, Austria",
-        "Klosterneuburg, Lower Austria",
-        "Nivvenburc"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku severozápadně od Vídně. Nejstarší dochovaná písemná zmínka o městě jako Nivvenburc pochází z roku 1108; městský historický přehled uvádí římské pomocné kastelum od poloviny 1. století n. l. Markrabě Leopold III. zde kolem roku 1113 založil rezidenci; základní kámen klášterního kostela položil 12. 6. 1114, roku 1133 povolal augustiniánské kanovníky. Verdunský oltář byl dokončen roku 1181, jeho 51 emailových desek bylo po požáru 1330 sestaveno do křídlového oltáře. Opatství uchovává rakouskou arcivévodskou korunu z roku 1616 a provozuje vinařství se středověkou tradicí. Reprezentativní bod Stift Klosterneuburg GPS 48.307735,16.326379 (Council of Europe Cultural Routes). Mapový výřez střed opatství, zoom 16. Hero fotografie: C.Stadler/Bwag, Klosterneuburg - Stift (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.klosterneuburg.at/Geschichte_der_Stadt_7 ; https://www.stift-klosterneuburg.at/konvent/geschichte/zeittafel/ ; https://www.stift-klosterneuburg.at/kultur/highlights/verduner-altar/ ; https://www.stift-klosterneuburg.at/kultur/highlights/ ; https://www.coe.int/en/web/cultural-routes/-/klosterneuburg-abbey ; https://commons.wikimedia.org/wiki/File:Klosterneuburg_-_Stift_%281%29.JPG",
-      "created_from": "SEO_SEQUENCE.md item 342"
-    },
-    {
-      "id": "at-raabs-an-der-thaya",
-      "name": "Raabs an der Thaya",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/raabs-an-der-thaya",
-      "source_file": "functions/[lang]/places/austria/raabs-an-der-thaya.js",
-      "coordinates": {
-        "lat": 48.8474,
-        "lon": 15.4934
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Raabs an der Thaya",
-        "de": "Raabs an der Thaya",
-        "en": "Raabs an der Thaya",
-        "es": "Raabs an der Thaya",
-        "fr": "Raabs an der Thaya",
-        "it": "Raabs an der Thaya",
-        "nl": "Raabs an der Thaya"
-      },
-      "aliases": [
-        "Raabs an der Thaya",
-        "Raabs",
-        "Raabs/Thaya",
-        "Raabs an der Thaya, Lower Austria",
-        "Raabs an der Thaya, Niederösterreich",
-        "Burg Raabs",
-        "Burg Raabs an der Thaya"
-      ],
-      "editorial_notes": "Samostatná městská destinace ve Waldviertelu na severu Dolního Rakouska, u české hranice, v okrese Waidhofen an der Thaya. Hrad Raabs byl založen v poslední čtvrtině 11. století a hrad i tržní osada jsou písemně doloženy kolem roku 1100; pevnost na skalním ostrohu stojí nad soutokem Německé a Moravské Dyje. Tržní osada má trojúhelníkový půdorys a zachované části městského opevnění, jehož stavba se podle kulturní stezky datuje do konce 15. století. Puchheimové získali hrad a trh roku 1358; po zrušení vrchnostenské správy se Raabs roku 1848 stalo svobodnou obcí a roku 1926 městem. Reprezentativní bod historického centra: 48.8474,15.4934; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Raabs an der Thaya - Burg.JPG, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.raabs-thaya.gv.at/Leben_in_Raabs/Geschichte ; https://www.raabs-thaya.gv.at/Burg_Raabs_5 ; https://www.raabs-thaya.gv.at/Kulturpfad ; https://www.niederoesterreich.at/orte-und-gemeinden/a-raabs-an-der-thaya ; https://commons.wikimedia.org/wiki/File:Raabs_an_der_Thaya_-_Burg.JPG",
-      "created_from": "SEO_SEQUENCE.md item 343"
-    },
-    {
-      "id": "at-gross-siegharts",
-      "name": "Groß-Siegharts",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gross-siegharts",
-      "source_file": "functions/[lang]/places/austria/gross-siegharts.js",
-      "coordinates": {
-        "lat": 48.7918,
-        "lon": 15.40429
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Groß-Siegharts",
-        "de": "Groß-Siegharts",
-        "en": "Groß-Siegharts",
-        "es": "Groß-Siegharts",
-        "fr": "Groß-Siegharts",
-        "it": "Groß-Siegharts",
-        "nl": "Groß-Siegharts"
-      },
-      "aliases": [
-        "Groß-Siegharts",
-        "Gross-Siegharts",
-        "Groß Siegharts",
-        "Gross Siegharts",
-        "Bandlkramerlandl",
-        "Schloss Groß-Siegharts",
-        "Groß-Siegharts, Lower Austria",
-        "Groß-Siegharts, Niederösterreich"
-      ],
-      "editorial_notes": "Samostatná městská destinace ve Waldviertelu v okrese Waidhofen an der Thaya. Sídlo je písemně doloženo v 11. století. Od počátku 18. století jej hrabě Johann Christoph Ferdinand von Mallenthein rozvíjel jako manufakturní centrum textilní výroby; povolal řemeslníky ze Švábska, Saska a Moravy a roku 1727 získalo Siegharts tržní práva. Obchodníci prodávající stuhy po habsburské monarchii dali okolí název Bandlkramerlandl. Zámek má původ ve středověkém opevněném sídle; obec jej koupila roku 1891 a od roku 1897 slouží jako radnice. V bývalé zámecké kapli jsou fresky Carla Carloneho z roku 1717. Barokní farní kostel sv. Jana Křtitele vznikl v letech 1723–1727 podle plánů Donata Felice d’Allia. Živé textilní muzeum na ploše přibližně 600 m² vystavuje kolem 1 000 exponátů a historické tkalcovské stroje. Reprezentativní souřadnice města 48.79180,15.40429; mapový střed u zámku 48.7914,15.4057, zoom 16. Hlavní fotografie: Epiktetos, Schloss Schlossplatz 1 - Groß Siegharts - 11-09-2011.JPG, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.gross-siegharts.gv.at/de/Meine_Stadt/Wissenswertes/Geschichte ; https://www.gross-siegharts.gv.at/de/Schloss_Gross-Siegharts_8 ; https://www.gross-siegharts.gv.at/de/Textilmuseum_Gross-Siegharts_2 ; https://www.siegharts.dsp.at/pfarre/30241869/informationen/pfarrkirche ; https://www.gedaechtnisdeslandes.at/orte/ort/gross-siegharts/ ; https://commons.wikimedia.org/wiki/File:Schloss_Schlossplatz_1_-_Gro%C3%9F_Siegharts_-_11-09-2011.JPG",
-      "created_from": "SEO_SEQUENCE.md item 344"
-    },
-    {
-      "id": "at-ebenfurth",
-      "name": "Ebenfurth",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ebenfurth",
-      "source_file": "functions/[lang]/places/austria/ebenfurth.js",
-      "coordinates": {
-        "lat": 47.87588,
-        "lon": 16.36877
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ebenfurth",
-        "de": "Ebenfurth",
-        "en": "Ebenfurth",
-        "es": "Ebenfurth",
-        "fr": "Ebenfurth",
-        "it": "Ebenfurth",
-        "nl": "Ebenfurth"
-      },
-      "aliases": [
-        "Ebenfurth",
-        "Ebenfurth Austria",
-        "Ebenfurth Niederösterreich",
-        "Ebenfurth Lower Austria",
-        "Schloss Ebenfurth"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Wiener Neustadt-Land v Dolním Rakousku, na řece Leitha u někdejší hranice s Uherskem. Osada je poprvé písemně doložena roku 1160; prameny z počátku 16. století ji označují jako město. Hrad byl ve 13. století za Pottendorfů přestavěn na opevněnou vodní pevnost; dnešní Schloss Ebenfurth získal renesanční a barokní podobu a uchovává fresky spojované s Franzem Antonem Maulbertschem. Ve městě působil Maltézský řád; hospodářství tvořilo zemědělství, mlýny, řemesla a později průmysl. Raab-Ödenburg-Ebenfurter Eisenbahn byla otevřena roku 1879. Reprezentativní mapový bod u zámku 47.87588,16.36877; mapový výřez zoom 16. Hero fotografie: Wolfgang Glock, Wikimedia Commons, soubor Ebenfurth Schloss pic 02.jpg, CC BY-SA 4.0. Zdroje: Stadtgemeinde Ebenfurth https://www.ebenfurth.at/system/web/zusatzseite.aspx?detailonr=226494849&menuonr=226494851 ; Niederösterreich Tourismus https://www.niederoesterreich.at/gemeinde/ebenfurth ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/ebenfurth/ ; Schloss Ebenfurth https://www.lower-austria.info/excursions/schloss-ebenfurth ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ebenfurth_Schloss_pic_02.jpg",
-      "created_from": "SEO_SEQUENCE.md item 345",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-kirchschlag-in-der-buckligen-welt",
-      "name": "Kirchschlag in der Buckligen Welt",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/kirchschlag-in-der-buckligen-welt",
-      "source_file": "functions/[lang]/places/austria/kirchschlag-in-der-buckligen-welt.js",
-      "coordinates": {
-        "lat": 47.5023,
-        "lon": 16.29644
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kirchschlag in der Buckligen Welt",
-        "de": "Kirchschlag in der Buckligen Welt",
-        "en": "Kirchschlag in der Buckligen Welt",
-        "es": "Kirchschlag in der Buckligen Welt",
-        "fr": "Kirchschlag in der Buckligen Welt",
-        "it": "Kirchschlag in der Buckligen Welt",
-        "nl": "Kirchschlag in der Buckligen Welt"
-      },
-      "aliases": [
-        "Kirchschlag",
-        "Kirchschlag Bucklige Welt",
-        "Kirchschlag in der Buckligen Welt",
-        "Kirchschlag i.d. Buckligen Welt"
-      ],
-      "editorial_notes": "Městská destinace v Bucklige Welt, okres Wiener Neustadt-Land, Dolní Rakousko. Místní název odkazuje na vykácení lesa na podnět kláštera Reichersberg; křestní kostel je kladen kolem roku 1170, hrad Herranda z Wildonu kolem roku 1180. Po uherském převzetí 1254 se území vrátilo Kuenringerům 1260; tržní práva kolem roku 1300. Významné městské motivy: zřícenina hradu s vyhlídkovou věží, pozdně gotický farní kostel, Hofhaus a pašijové hry od roku 1932. Reprezentativní bod centra u Hauptplatz 47.5023,16.29644. Zdroje: Stadtgemeinde Kirchschlag – Geschichte https://www.kirchschlag-bw.gv.at/Geschichte_2 ; Sehenswürdigkeiten https://www.kirchschlag-bw.gv.at/Freizeit_und_Tourismus/Sehenswuerdigkeiten ; Wiener Alpen – Passionsspiele https://www.wieneralpen.at/buckligewelt/passionsspiele ; Land Niederösterreich https://niederoesterreich.gv.at/noe/Kirchschlag_in_der_Buckligen_Welt.html ; mapový bod https://mapcarta.com/17894414 ; foto Bwag/C.Stadler, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Kirchschlag_in_der_Buckligen_Welt_-_Burgruine_(1).JPG",
-      "created_from": "SEO_SEQUENCE.md item 346",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-gutenstein",
-      "name": "Gutenstein",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gutenstein",
-      "source_file": "functions/[lang]/places/austria/gutenstein.js",
-      "coordinates": {
-        "lat": 47.87628,
-        "lon": 15.89073
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gutenstein",
-        "de": "Gutenstein",
-        "en": "Gutenstein",
-        "es": "Gutenstein",
-        "fr": "Gutenstein",
-        "it": "Gutenstein",
-        "nl": "Gutenstein"
-      },
-      "aliases": [
-        "Gutenstein, Niederösterreich",
-        "Gutenstein, Lower Austria",
-        "Gutenstein, Austria",
-        "Marktgemeinde Gutenstein"
-      ],
-      "editorial_notes": "Samostatná městská destinace v horním Piestingtalu v Dolním Rakousku, globální discovery_scope a bez mateřské destinace. Hrad Gutenstein nechal Babenberk Leopold VI. vystavět mezi lety 1195 a 1220; poprvé je doložen roku 1220. Fridrich Sličný zde zemřel roku 1330; tržní práva obec získala roku 1321. Dramatik Ferdinand Raimund si Gutenstein zvolil za domov, je zde pohřben (náhrobek byl slavnostně vysvěcen roku 1837) a každé léto se konají Raimundovy hry. Další dominantou je barokní poutní areál na Mariahilfbergu založený rodem Hoyos. Oficiální obecní stránka Burgruine uváděla k 23. 6. 2026 uzavření zříceniny kvůli restaurátorským pracím; návštěvníci mají ověřit aktuální stav. Reprezentativní mapový bod u Gemeindeamt/Markt 100: 47.87628, 15.89073; zoom 16. Hero fotografie: Anton-kurt, Burgruine Gutenstein.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://marktgemeinde-gutenstein.at/ ; https://marktgemeinde-gutenstein.at/burgruine-gutenstein/ ; https://marktgemeinde-gutenstein.at/ferdinand-raimund/ ; https://www.gedaechtnisdeslandes.at/orte/ort/gutenstein/ ; https://commons.wikimedia.org/wiki/File:Burgruine_Gutenstein.jpg",
-      "created_from": "SEO_SEQUENCE.md item 347",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-bad-fischau-brunn",
-      "name": "Bad Fischau-Brunn",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bad-fischau-brunn",
-      "source_file": "functions/[lang]/places/austria/bad-fischau-brunn.js",
-      "coordinates": {
-        "lat": 47.83245,
-        "lon": 16.16572
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Fischau-Brunn",
-        "de": "Bad Fischau-Brunn",
-        "en": "Bad Fischau-Brunn",
-        "es": "Bad Fischau-Brunn",
-        "fr": "Bad Fischau-Brunn",
-        "it": "Bad Fischau-Brunn",
-        "nl": "Bad Fischau-Brunn"
-      },
-      "aliases": [
-        "Bad Fischau-Brunn",
-        "Bad Fischau",
-        "Brunn an der Schneebergbahn",
-        "Bad Fischau-Brunn, Niederösterreich",
-        "Bad Fischau-Brunn, Lower Austria",
-        "Bad Fischau-Brunn, Austria",
-        "Fischau, Niederösterreich",
-        "Fischau, Lower Austria"
-      ],
-      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani o stránku samotných termálních lázní. Prameny ve Fischau se využívaly již v římské době; první písemně doložený lázeňský provoz pochází z roku 1363. Fischau je doloženo jako trh roku 1166 a po přesunu mincovny se zde razily Fischauer Pfennige. Roku 1194 se na shromáždění svolaném Leopoldem V. rozhodlo o založení Wiener Neustadtu. Historické koupaliště bylo založeno roku 1872, rozšířeno za arcivévody Rainera a znovu otevřeno roku 1900; obec je vlastníkem od roku 1992. Bad Fischau a Brunn an der Schneebergbahn byly sloučeny roku 1970. Reprezentativní bod a mapový výřez: historické koupaliště, 47.832450, 16.165720, zoom 16. Hero fotografie: Wolfgang Glock, Bad Fischau Thermalbad Damenbad.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Gedächtnis des Landes, Ortsgeschichte Bad Fischau https://www.gedaechtnisdeslandes.at/orte/ort/bad-fischau/ ; Marktgemeinde Bad Fischau-Brunn https://bad-fischau-brunn.at/ ; Grundlagenstudie zu den Thermalquellen von Bad Fischau, 9. 11. 2022 https://www.fischauer-thermalbad.at/wp-content/uploads/2022/11/221122-Grundlagenstudie-Bad-Fischau-.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Fischau_Thermalbad_Damenbad.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 348"
-    },
-    {
-      "id": "at-bad-schoenau",
-      "name": "Bad Schönau",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bad-schoenau",
-      "source_file": "functions/[lang]/places/austria/bad-schoenau.js",
-      "coordinates": {
-        "lat": 47.49463,
-        "lon": 16.23432
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Schönau",
-        "de": "Bad Schönau",
-        "en": "Bad Schönau",
-        "es": "Bad Schönau",
-        "fr": "Bad Schönau",
-        "it": "Bad Schönau",
-        "nl": "Bad Schönau"
-      },
-      "aliases": [
-        "Bad Schönau",
-        "Bad Schoenau",
-        "Schönau im Gebirge",
-        "Bad Schönau, Niederösterreich",
-        "Bad Schönau, Lower Austria",
-        "Bad Schönau, Austria"
-      ],
-      "editorial_notes": "Samostatná městská/obecní destinace v Bucklige Welt, okres Wiener Neustadt, Dolní Rakousko; nejde o mateřskou stránku ani samostatnou stránku kostela. Obec je poprvé písemně doložena roku 1264. Opevněný kostel sv. Petra a Pavla byl vystavěn kolem roku 1120; měl trojitou obrannou soustavu, obranné patro, střílny a studnu v lodi. Fresky pocházejí z roku 1320 a byly znovu odkryty roku 1987. Vrt při hledání uhlí narazil roku 1913 v hloubce 286 m na minerální pramen; chemicky byl analyzován roku 1928, koupaliště vzniklo roku 1930. Pramen byl uznán léčivým roku 1953, roku 1954 se Schönau im Gebirge přejmenovalo na Bad Schönau a roku 1973 bylo místo oficiálně uznáno jako Kurort. Mapový bod a výřez: opevněný kostel sv. Petra a Pavla, 47.494630, 16.234320, zoom 16. Hero fotografie: Steindy, Bad Schönau Pfarrkirche und Pfarrheim.jpg, Wikimedia Commons, CC BY-SA 2.0 DE. Zdroje: Kurgemeinde Bad Schönau https://www.badschoenau.at/Unsere_Gemeinde/Wissenswertes_zur_Gemeinde/Geschichte ; Gedächtnis des Landes https://www.gedaechtnisdeslandes.at/orte/ort/bad-schoenau ; Erzdiözese Wien https://www.erzdioezese-wien.at/pages/pfarren/9366/kraftplaetze/article/110464.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Sch%C3%B6nau_Pfarrkirche_und_Pfarrheim.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 349"
-    },
-    {
-      "id": "at-myrafaelle",
-      "name": "Myrafälle",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/myrafaelle",
-      "source_file": "functions/[lang]/places/austria/myrafaelle.js",
-      "coordinates": {
-        "lat": 47.914444,
-        "lon": 15.935278
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Myrafälle",
-        "de": "Myrafälle",
-        "en": "Myra Waterfalls",
-        "es": "Cascadas de Myra",
-        "fr": "Cascades de la Myra",
-        "it": "Cascate della Myra",
-        "nl": "Myrawatervallen"
-      },
-      "aliases": [
-        "Myrafälle",
-        "Myra Falls",
-        "Myra Waterfalls",
-        "Mirafälle",
-        "Myrafälle bei Muggendorf",
-        "Wasserfälle von Muggendorf",
-        "Myra Falls (Muggendorf)"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace – kaskádové vodopády a přírodní památka v obci Muggendorf, okres Wiener Neustadt-Land, Dolní Rakousko; nejde o městskou stránku. Potok Myra pramení v krasovém masivu Unterberg přibližně 7 km od vodopádů. Soustava má 14 stupňů, z toho 8 hlavních vodopádů, celkový výškový rozdíl přibližně 125 m; kaskádové pásmo je dlouhé asi 520 m. První cestopisné zmínky pocházejí z roku 1802, turisticky zpřístupněno roku 1885 Österreichischer Touristenklubem. Současná trasa má 26 dřevěných mostů/lávek a 8 schodišť; 11 tematických zastavení. Voda historicky poháněla mlýny, pily a následně turbíny malé vodní elektrárny. Reprezentativní bod 47.914444,15.935278 je ověřen geolokací fotografie Myrafälle na Wikimedia Commons; mapový zoom 16. Hero fotografie: Aktulisert, Wasserfall 3.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.myrafaelle.at/2-die-myrafaelle-das-naturdenkmal-2/ ; https://www.myrafaelle.at/geschichte/ ; https://muggendorf.gv.at/orte/myrafaelle/ ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/wander--wasserwelt-myraf%C3%A4lle-muggendorf.html ; https://commons.wikimedia.org/wiki/File:Wasserfall_3.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 350"
-    },
-    {
-      "id": "at-naturpark-hohe-wand",
-      "name": "Naturpark Hohe Wand",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/naturpark-hohe-wand",
-      "source_file": "functions/[lang]/places/austria/naturpark-hohe-wand.js",
-      "coordinates": {
-        "lat": 47.830278,
-        "lon": 16.048333
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Přírodní park Hohe Wand",
-        "de": "Naturpark Hohe Wand",
-        "en": "Hohe Wand Nature Park",
-        "es": "Parque natural Hohe Wand",
-        "fr": "Parc naturel Hohe Wand",
-        "it": "Parco naturale Hohe Wand",
-        "nl": "Natuurpark Hohe Wand"
-      },
-      "aliases": [
-        "Hohe Wand",
-        "Naturpark Hohe Wand",
-        "Hohe Wand Nature Park",
-        "Nature Park Hohe Wand",
-        "Parco naturale Hohe Wand",
-        "Parc naturel Hohe Wand"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace – přírodní park na vápencové plošině Hohe Wand ve Vídeňských Alpách, jižní Dolní Rakousko; nejde o město ani lokální památku. Přírodní park byl založen roku 1969, rozkládá se přibližně na 2 000 ha (údaj oficiálního webu Naturpark Hohe Wand; Naturland NÖ uvádí 2 356 ha). Hohe Wand dosahuje přibližně 1 132–1 135 m; návštěvnická plošina leží na cca 1 000 m. Dominantou je Skywalk, vyhlídková terasa vysunutá nad skalní stěnu, otevřená v roce 2002; Skywalk Cinema bylo přidáno roku 2019. Za jasného počasí je výhled přes Vídeňskou nížinu k Neziderskému jezeru a maďarské rovině. Přírodní charakter tvoří přechod panonských a montánních stanovišť; na skalách lze pozorovat kozorožce alpské, mezi rostlinami je uváděna lilie zlatohlavá. Reprezentativní bod 47.830278,16.048333 je geolokace fotografie Skywalk z Wikimedia Commons a označuje vlastní vyhlídkovou terasu; mapový zoom 15. Hero foto: C.Stadler/Bwag, Skywalk Hohe Wand.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.naturpark-hohewand.at/ ; https://www.naturpark-hohewand.at/en/heavenly-views ; https://www.naturpark-hohewand.at/en/species-and-habitats ; https://www.naturparke.at/naturpark/niederoesterreich/hohe-wand/ ; https://www.naturland-noe.at/naturpark-hohe-wand ; https://commons.wikimedia.org/wiki/File:Skywalk_Hohe_Wand.JPG.",
-      "created_from": "SEO_SEQUENCE.md item 351"
-    },
-    {
-      "id": "at-gross-gerungs",
-      "name": "Groß Gerungs",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gross-gerungs",
-      "source_file": "functions/[lang]/places/austria/gross-gerungs.js",
-      "coordinates": {
-        "lat": 48.57418,
-        "lon": 14.958064
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Groß Gerungs",
-        "de": "Groß Gerungs",
-        "en": "Groß Gerungs",
-        "es": "Groß Gerungs",
-        "fr": "Groß Gerungs",
-        "it": "Groß Gerungs",
-        "nl": "Groß Gerungs"
-      },
-      "aliases": [
-        "Gross Gerungs",
-        "Groß-Gerungs",
-        "Gross-Gerungs",
-        "Großgerungs",
-        "Grossgerungs",
-        "Gerungs",
-        "Stadtgemeinde Groß Gerungs"
-      ],
-      "editorial_notes": "Samostatná městská destinace ve Waldviertler Hochland, okres Zwettl, Dolní Rakousko. První písemná zmínka 1261 ve zřizovací listině kláštera Zwettl; farnost doložena 1295; tržní charakter 1394; městská práva 1983. Farní kostel sv. Markéty má původ ve 12./13. století a gotické rozšíření cca 1400–1450. Barokní Mariensäule na Hauptplatz pochází z roku 1697. Waldviertelbahn (760 mm) dorazila z Gmündu do Groß Gerungs 1. března 1903; trať má délku 43,1 km a vede k evropskému rozvodí Labe/Dunaje v 806 m. Pět míst Kraftarena: Kierlingstein, Opferstein, Klause/Klauskapelle, Weltkugel, Steinpyramide. Oficiální turistický portál popisuje 41 místních částí a lesnatou kopcovitou krajinu. Reprezentativní mapový bod je Mariensäule na Hauptplatz, 48.574180,14.958064; zoom 17. Hero fotografie: Gerd Eichmann, Gross Gerungs-02-2006-gje.jpg, Wikimedia Commons, CC BY-SA 4.0; rozměry 2780×1612. Zdroje: https://www.gerungs.at/Gross_Gerungs_in_Jahreszahlen ; https://www.gerungs.at/Mariensaeule ; https://www.gerungs.at/Waldviertelbahn ; https://www.gerungs.at/Freizeit_Tourismus/Freizeittipps ; https://www.waldviertel.at/gemeinde/gross-gerungs ; https://commons.wikimedia.org/wiki/File:Gross_Gerungs-02-2006-gje.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 352",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-burg-rappottenstein",
-      "name": "Burg Rappottenstein",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/burg-rappottenstein",
-      "source_file": "functions/[lang]/places/austria/burg-rappottenstein.js",
-      "coordinates": {
-        "lat": 48.512,
-        "lon": 15.08789
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Rappottenstein",
-        "de": "Burg Rappottenstein",
-        "en": "Rappottenstein Castle",
-        "es": "Castillo de Rappottenstein",
-        "fr": "Château de Rappottenstein",
-        "it": "Castello di Rappottenstein",
-        "nl": "Kasteel Rappottenstein"
-      },
-      "aliases": [
-        "Rappottenstein Castle",
-        "Hrad Rappottenstein",
-        "Burg Rappottenstein im Waldviertel"
-      ],
-      "editorial_notes": "Standalone landmark page; no parent town page is created. Uses the global destination network as an independent destination."
-    },
-    {
-      "id": "at-neusiedl-am-see",
-      "name": "Neusiedl am See",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/neusiedl-am-see",
-      "source_file": "functions/[lang]/places/austria/neusiedl-am-see.js",
-      "coordinates": {
-        "lat": 47.9491367,
-        "lon": 16.8419371
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neusiedl am See",
-        "de": "Neusiedl am See",
-        "en": "Neusiedl am See",
-        "es": "Neusiedl am See",
-        "fr": "Neusiedl am See",
-        "it": "Neusiedl am See",
-        "nl": "Neusiedl am See"
-      },
-      "aliases": [
-        "Neusiedl am See",
-        "Neusiedl",
-        "Niusidel",
-        "Sumbotheil",
-        "Nezsider",
-        "Stadtgemeinde Neusiedl am See"
-      ],
-      "editorial_notes": "Městská destinace na severním břehu Neziderského jezera, sídlo okresní správy. První známá písemná zmínka 1209 jako Sumbotheil; později Niusidel. Tržní právo 1517, městská práva 1926. Tabor-Ruine je středověká stavba ze 14./15. století; původní funkce (obytný hrad nebo obranná věž) není jistá. Roku 1708 byla opevněna během kuruckého povstání a zničena. Kalvarienberg je přírodní památka s křížovou cestou a kaplí; městská síť pěších tras přesahuje 20 km. Reprezentativní bod: Hauptplatz 47.9491367,16.8419371; mapový výřez 47.950200,16.841300 zoom 15. Hero foto: Neusiedl am See, Ausztria - panoramio.jpg, autor SamuT, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/stadtgeschichte/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/ruine-tabor/ ; https://www.neusiedlamsee.at/tourismus/sport-freizeit/wandern/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/kalvarienberg/ ; https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/zahlen-fakten/ ; https://commons.wikimedia.org/wiki/File:Neusiedl_am_See,_Ausztria_-_panoramio.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 355",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-eisenstadt",
-      "name": "Eisenstadt",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/austria/eisenstadt",
-      "source_file": "functions/[lang]/places/austria/eisenstadt.js",
-      "coordinates": {
-        "lat": 47.84565,
-        "lon": 16.52327
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eisenstadt",
-        "de": "Eisenstadt",
-        "en": "Eisenstadt",
-        "es": "Eisenstadt",
-        "fr": "Eisenstadt",
-        "it": "Eisenstadt",
-        "nl": "Eisenstadt"
-      },
-      "aliases": [
-        "Eisenstadt",
-        "Kismarton",
-        "Freistadt Eisenstadt",
-        "Landeshauptstadt Eisenstadt",
-        "Stadt Eisenstadt"
-      ],
-      "editorial_notes": "Samostatná městská destinace a hlavní město Burgenlandska. První známá písemná zmínka 1264. Roku 1648 získalo Eisenstadt status svobodného královského města; zámek přešel do vlastnictví Esterházyů a stal se kulturním centrem jejich dvora. Joseph Haydn vstoupil do služeb Esterházyů roku 1761 a přibližně tři desetiletí žil a pracoval v Eisenstadtu. Zámek Esterházy je známý Haydnsaalem; zámecký park je významnou historickou zahradou 19. století. Haydnkirche (Bergkirche) vznikala v letech 1715–1803, pod severní věží je Haydnovo mauzoleum; přilehlý Kalvarienberg byl vybudován 1701–1707. Haydnův dům v Haydngasse je jeho bývalým obydlím. Reprezentativní souřadnice města 47.84565,16.52327 (GeoNames); mapový výřez 47.846000,16.522000 zoom 16 se zaměřuje na zámek a historické jádro. Hero fotografie: Eisenstadt - Schloss Esterhazy.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0, 2308×1632. Zdroje: https://www.eisenstadt-tourismus.at/en/hotels-travelinformation/historical ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/schloss-esterhazy ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/kirchen/haydnkirche ; https://www.eisenstadt-tourismus.at/besichtigungen/sehenswuerdigkeiten/haydn-haus-eisenstadt ; https://www.geonames.org/2780190/eisenstadt.html ; https://commons.wikimedia.org/wiki/File:Eisenstadt_-_Schloss_Esterhazy.JPG",
-      "created_from": "SEO_SEQUENCE.md item 356",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-mattersburg",
-      "name": "Mattersburg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/mattersburg",
-      "source_file": "functions/[lang]/places/austria/mattersburg.js",
-      "coordinates": {
-        "lat": 47.738371,
-        "lon": 16.401612
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mattersburg",
-        "de": "Mattersburg",
-        "en": "Mattersburg",
-        "es": "Mattersburg",
-        "fr": "Mattersburg",
-        "it": "Mattersburg",
-        "nl": "Mattersburg"
-      },
-      "aliases": [
-        "Mattersburg",
-        "Mattersdorf",
-        "Nagymarton",
-        "Stadtgemeinde Mattersburg"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Burgenlandu, správní centrum okresu Mattersburg. První písemná zmínka 1202 jako Villa Martini; právo pořádat jarmarky 1354; železniční trať Wiener Neustadt–Mattersburg otevřena 1847 a její 250 m dlouhý viadukt s 20 pilíři se stal symbolem města; městská práva od 2. 7. 1926. Gotický kostel sv. Martina poprvé doložen 1390. Historicky významná židovská obec byla za nacistické vlády vyhnána a vyvlastněna. Reprezentativní souřadnice u radnice 47.738371,16.401612; mapový výřez na viadukt 47.739753,16.404618 zoom 16. Hero fotografie: Mattersburg - Talviadukt der Mattersburger Bahn (02).jpg, autor Steindy, Wikimedia Commons, CC BY-SA 3.0, 3000×2000. Zdroje: https://mattersburg.gv.at/de/ueber-mattersburg/historisches/ ; https://mattersburg.gv.at/de/ueber-mattersburg/stadtportrait/ ; https://mattersburg.gv.at/de/stadtpfarrkirche/ ; https://mattersburg.gv.at/de/kulturpunkte/ ; https://commons.wikimedia.org/wiki/File:Mattersburg_-_Talviadukt_der_Mattersburger_Bahn_(02).jpg",
-      "created_from": "SEO_SEQUENCE.md item 357; seven-language city landing page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-oberpullendorf",
-      "name": "Oberpullendorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/oberpullendorf",
-      "source_file": "functions/[lang]/places/austria/oberpullendorf.js",
-      "coordinates": {
-        "lat": 47.50126,
-        "lon": 16.50546
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Oberpullendorf",
-        "de": "Oberpullendorf",
-        "en": "Oberpullendorf",
-        "es": "Oberpullendorf",
-        "fr": "Oberpullendorf",
-        "it": "Oberpullendorf",
-        "nl": "Oberpullendorf"
-      },
-      "aliases": [
-        "Oberpullendorf",
-        "Felsőpulya",
-        "Felsöpulya",
-        "Püllendorf",
-        "Stadtgemeinde Oberpullendorf"
-      ],
-      "editorial_notes": "Samostatná městská destinace a správní centrum středního Burgenlandska. Území má doložené osídlení staré přibližně 7 000 let; keltské a římské železářství. Město vzniklo na konci 10. století jako uherská pohraniční strážní osada. Roku 1853 zde vznikl daňový úřad, 1854 správní úřad; město získalo městská práva roku 1975. Nejstarší dochovaná stavba je františkánská kaple z roku 1707. Raci ze Stoober Bachu se prodávali i na vídeňských trzích a dali místním přezdívku Krebsler. Jazykové tradice: německá, maďarská a chorvatská. Reprezentativní souřadnice města 47.50126,16.50546; mapový výřez historického jádra a františkánské kaple 47.499200,16.506200 zoom 16. Hero fotografie: Oberpullendorf - Franziskuskirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4287×2858. Zdroje: https://www.oberpullendorf.gv.at/rathaus-stadt/geschichte/ ; https://www.oberpullendorf.gv.at/wirtschaft-tourismus/tourismus/ ; https://www.oberpullendorf.gv.at/ ; https://commons.wikimedia.org/wiki/File:Oberpullendorf_-_Franziskuskirche.JPG",
-      "created_from": "SEO_SEQUENCE.md item 358; seven-language city landing page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-oberwart",
-      "name": "Oberwart",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/oberwart",
-      "source_file": "functions/[lang]/places/austria/oberwart.js",
-      "coordinates": {
-        "lat": 47.28762,
-        "lon": 16.21324
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Oberwart",
-        "de": "Oberwart",
-        "en": "Oberwart",
-        "es": "Oberwart",
-        "fr": "Oberwart",
-        "it": "Oberwart",
-        "nl": "Oberwart"
-      },
-      "aliases": [
-        "Oberwart",
-        "Fels-Eör",
-        "Felsőőr",
-        "Felsöör",
-        "Borta",
-        "Erba",
-        "Stadtgemeinde Oberwart"
-      ],
-      "editorial_notes": "Samostatná městská destinace a významné centrum jižního Burgenlandska. První písemná zmínka 1327 jako Fels-Eör; původně uherská pohraniční strážní osada. Marktrecht 1841, okresní sídlo od 1864, železniční spojení Pinkafeld–Oberwart–Szombathely od 1888. Městská práva udělena 6. 7. 1939 v době nacistického režimu; historický kontext je nutné uvádět citlivě a bez glorifikace. Roku 1921 Pál Prónay vyhlásil z balkonu okresního soudu krátce existující Leitha-Banat. Historická jazyková a kulturní rozmanitost zahrnuje německou, maďarskou, chorvatskou a romskou komunitu; za nacistického režimu byli židovští obyvatelé a Romové pronásledováni a deportováni. Reprezentativní bod: Hauptplatz/Rathaus 47.28762,16.21324; mapový výřez centra zoom 16. Hero fotografie: Oberwart - Ortszentrum.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4866×2772. Zdroje: https://www.oberwart.gv.at/stadt/stadtinformation-geschichte ; https://www.oberwart.gv.at/leben/freizeit-tourismus ; https://www.oberwart.net/ ; https://commons.wikimedia.org/wiki/File:Oberwart_-_Ortszentrum.JPG",
-      "created_from": "SEO_SEQUENCE.md item 359; seven-language city landing page",
-      "discovery_scope": "global"
     }
   ],
-  "version": 832
+  "version": 833
 }
