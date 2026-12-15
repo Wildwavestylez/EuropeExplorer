@@ -233,7 +233,8 @@ export const COUNTRY_GUIDES = {
                       "fr": "Klagenfurt, des lacs propices à la baignade et les Alpes du Sud aux frontières slovène et italienne.",
                       "it": "Klagenfurt, laghi balneabili e Alpi meridionali ai confini con Slovenia e Italia.",
                       "nl": "Klagenfurt, warme zwemmeren en de zuidelijke Alpen bij Slovenië en Italië."
-                }
+                },
+                "route": "/places/austria/kaernten"
           },
           {
                 "names": {
