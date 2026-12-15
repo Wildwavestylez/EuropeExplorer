@@ -411,6 +411,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-lockenhaus",
+      "name": "Lockenhaus",
+      "route": "/places/austria/lockenhaus",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.40753,
+        "lon": 16.41623
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lockenhaus",
+        "de": "Lockenhaus",
+        "en": "Lockenhaus",
+        "es": "Lockenhaus",
+        "fr": "Lockenhaus",
+        "it": "Lockenhaus",
+        "nl": "Lockenhaus"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-loretto",
       "name": "Loretto",
       "route": "/places/austria/loretto",
