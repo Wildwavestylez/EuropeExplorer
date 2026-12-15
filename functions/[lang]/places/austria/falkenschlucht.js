@@ -1,3 +1,5 @@
+import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/falkenschlucht'
 const DESTINATION_ID = 'at-falkenschlucht'
