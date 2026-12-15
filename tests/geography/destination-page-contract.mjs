@@ -50,6 +50,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/oberpullendorf.js', slug: '/places/austria/oberpullendorf', name: 'Oberpullendorf', lat: '47.50126', lon: '16.50546', mapLat: '47.499200', mapLon: '16.506200', entityType: 'City' },
   // Standalone landmark with independent global discovery; no parent town page is created.
   { file: 'austria/burg-rappottenstein.js', slug: '/places/austria/burg-rappottenstein', name: 'Burg Rappottenstein', lat: '48.512000', lon: '15.087890', mapLat: '48.512000', mapLon: '15.087890', entityType: 'TouristAttraction' },
+  { file: 'austria/burg-riegersburg.js', slug: '/places/austria/burg-riegersburg', name: 'Burg Riegersburg', lat: '47.006451', lon: '15.933270', mapLat: '47.006451', mapLon: '15.933270', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/pulkau.js', slug: '/places/austria/pulkau', name: 'Pulkau', lat: '48.7058', lon: '15.8594', mapLat: '48.7058', mapLon: '15.8594', entityType: 'City' },
   { file: 'austria/retz.js', slug: '/places/austria/retz', name: 'Retz', lat: '48.7571', lon: '15.9515', mapLat: '48.7571', mapLon: '15.9515', entityType: 'City' },
   { file: 'austria/hardegg.js', slug: '/places/austria/hardegg', name: 'Hardegg', lat: '48.8535', lon: '15.85743', mapLat: '48.8535', mapLon: '15.85743', entityType: 'City' },
