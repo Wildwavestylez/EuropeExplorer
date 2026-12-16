@@ -7,7 +7,7 @@ const SLUG = '/places/austria/ulrichsberg'
 const DESTINATION_ID = 'at-ulrichsberg'
 const CENTER = { lat: '48.674810', lon: '13.911200', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-// Ulrichsberg is a standalone global town destination; Stift Schlägl is featured in its story, not as a synthetic parent/child page.
+// Ulrichsberg is a standalone global town destination in the Böhmerwald; it is not a child page of Aigen-Schlägl.
 // Ulrichsberg city landing page: seven localized SSR variants and map deep link.
 const PHOTO = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/WTB_20220724_Ulrichsberg_Markt_0289.jpg/1280px-WTB_20220724_Ulrichsberg_Markt_0289.jpg",
