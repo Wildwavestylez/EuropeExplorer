@@ -580,7 +580,7 @@ První společně potvrzené destinace v pořadí výroby:
 563. Marchtrenk — HOTOVO
 564. Stadl-Paura – včetně Dreifaltigkeitskirche a tradice solné plavby — HOTOVO
 565. Lambach – včetně Stift Lambach a románských fresek — HOTOVO
-566. Wildon – historické městečko a hradní zřícenina
+566. Wildon – historické městečko a hradní zřícenina — HOTOVO
 567. Ehrenhausen an der Weinstraße – historické centrum a mauzoleum Eggenbergů
 568. Gamlitz – historické vinařské městečko
 569. Leutschach an der Weinstraße – historické centrum jižního Štýrska
