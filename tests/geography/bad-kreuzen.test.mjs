@@ -70,7 +70,8 @@ test('Bad Kreuzen renders seven localized pages to the shared destination contra
     assert.deepEqual(failures, [], locale + ': ' + failures.join(', '))
     assert.ok(html.includes('href="/' + locale + '/places/austria/upper-austria"'), locale + ': Upper Austria breadcrumb')
     assert.ok(html.includes('Wolfsschlucht'), locale + ': gorge content')
-    assert.ok(html.includes('Burg Kreuzen'), locale + ': castle content')
+    const castleLabel = locale === 'fr' ? 'château de Kreuzen' : 'Burg Kreuzen'
+    assert.ok(html.includes(castleLabel), locale + ': castle content')
     assert.ok(html.includes('Bad_Kreuzen_-_Ortsansicht.JPG'), locale + ': verified town photograph')
     assert.ok(html.includes('Photo: C.Stadler/Bwag ·'), locale + ': image attribution')
   }
