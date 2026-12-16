@@ -94,15 +94,14 @@ test("Austria country guide presents all nine federal provinces in every locale"
     for (const region of guide.regions) {
       assert.ok(region.names[language], `Missing ${language} name for ${region.names.de}`);
       assert.ok(region.descriptions[language], `Missing ${language} description for ${region.names.de}`);
-      const expectedRegionRoute = region.names.de === "Steiermark"
-        ? "/places/austria/steiermark"
-        : region.names.de === "Salzburg"
-          ? "/places/austria/salzburg-region"
-          : region.names.de === "Niederösterreich"
-            ? "/places/austria/lower-austria"
-            : region.names.de === "Burgenland"
-              ? "/places/austria/burgenland"
-              : undefined;
+      const expectedRegionRoute = ({
+        "Burgenland": "/places/austria/burgenland",
+        "Kärnten": "/places/austria/kaernten",
+        "Niederösterreich": "/places/austria/lower-austria",
+        "Oberösterreich": "/places/austria/upper-austria",
+        "Salzburg": "/places/austria/salzburg-region",
+        "Steiermark": "/places/austria/steiermark"
+      })[region.names.de];
       assert.equal(region.route, expectedRegionRoute, "Only implemented regional pages may be linked");
     }
     assert.ok(guide.locales[language].regionHeading.toLowerCase().includes(language === "cs" ? "devět" : language === "de" ? "neun" : language === "en" ? "nine" : language === "es" ? "nueve" : language === "fr" ? "neuf" : language === "it" ? "nove" : "negen"));
@@ -110,19 +109,21 @@ test("Austria country guide presents all nine federal provinces in every locale"
 });
 
 
-test("Austria country route renders nine non-linked federal-state cards in all locales", async () => {
+test("Austria country route links implemented regional guides and leaves remaining provinces informative in all locales", async () => {
   const route = await import("../../functions/[lang]/places/austria.js");
   for (const language of languages) {
     const response = await route.onRequestGet({ params: { lang: language } });
     assert.equal(response.status, 200, `Austria route should render for ${language}`);
     const html = await response.text();
     assert.equal((html.match(/class="region-card"/g) || []).length, 9, `Expected nine province cards in ${language}`);
-    assert.equal((html.match(/<article class="region-card">/g) || []).length, 5, `Only five regions without a landing page remain non-clickable in ${language}`);
-    assert.equal((html.match(/<a class="region-card"/g) || []).length, 4, `Burgenland, Lower Austria, Steiermark and Salzburg must link to their implemented regional pages in ${language}`);
+    assert.equal((html.match(/<article class="region-card">/g) || []).length, 3, `Only Tirol, Vorarlberg and Vienna remain non-clickable in ${language}`);
+    assert.equal((html.match(/<a class="region-card"/g) || []).length, 6, `Six implemented Austrian regions must link in ${language}`);
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/steiermark">'), language + ": Steiermark region link");
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/salzburg-region">'), language + ": Salzburg region link");
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/lower-austria">'), language + ": Lower Austria region link");
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/burgenland">'), language + ": Burgenland region link");
+    assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/kaernten">'), language + ": Carinthia region link");
+    assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/upper-austria">'), language + ": Upper Austria region link");
     assert.ok(html.includes('Austria') || html.includes('Österreich') || html.includes('Rakousko') || html.includes('Autriche') || html.includes('Oostenrijk') || html.includes('Austria'));
     assert.ok(html.includes('canonical'), 'SSR page should include canonical metadata');
   }
