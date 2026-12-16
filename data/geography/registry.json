@@ -1,7 +1,7 @@
 {
-  "registry_version": 975,
+  "registry_version": 976,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T08:03:33.879Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34028,6 +34028,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace Horního Rakouska na severním břehu Traunsee, v Salzkammergutu. Reprezentativní bod a mapový střed: Rathausplatz, 47.918284,13.799291, zoom 16 (ověřeno Council of Europe Cultural Routes a místním historickým průvodcem). Město je spojeno s historickým obchodem se solí; Rathausplatz býval přístavištěm solných lodí (Stadtgemeinde Gmunden). Jádro radnice pochází ze 16. století; její porcelánová zvonkohra z míšeňského porcelánu má 24 zvonů s typickým zeleně plamenným dekorem Gmundner Keramik. Schloss Ort stojí na malém ostrově v Traunsee, přístupném 123 m dlouhým mostem. Dokumentovaná historie sídla začíná u rytířů z Ort na konci 11. století; po požáru roku 1626 získalo dnešní podobu. Město vlastní zámek od roku 1995. Hero fotografie: Gmunden - Schloss Ort (1).JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×583. Zdroje: Stadtgemeinde Gmunden – Schloss Ort, https://www.gmunden.at/kultur-freizeit-tourismus/schloss-ort/ ; Stadtgemeinde Gmunden – Geschichte Schloss Ort, https://www.gmunden.at/kultur-freizeit-tourismus/schloss-ort/geschichte/ ; Stadtgemeinde Gmunden – Rathausplatz, https://www.gmunden.at/rathausplatz/ ; Stadtgemeinde Gmunden – Keramikpfad, https://www.gmunden.at/kultur-freizeit-tourismus/keramik/institutionen-infrastruktur/keramikpfad/ ; Council of Europe – Municipality of Gmunden, https://www.coe.int/en/web/cultural-routes/-/municipality-of-gmunden ; Wikimedia Commons – Gmunden - Schloss Ort (1).JPG, https://commons.wikimedia.org/wiki/File:Gmunden_-_Schloss_Ort_(1).JPG",
       "created_from": "SEO_SEQUENCE.md item 490; seven-language city landing page"
+    },
+    {
+      "id": "at-grieskirchen",
+      "name": "Grieskirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/grieskirchen",
+      "source_file": "functions/[lang]/places/austria/grieskirchen.js",
+      "coordinates": {
+        "lat": 48.23426,
+        "lon": 13.83127
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grieskirchen",
+        "de": "Grieskirchen",
+        "en": "Grieskirchen",
+        "es": "Grieskirchen",
+        "fr": "Grieskirchen",
+        "it": "Grieskirchen",
+        "nl": "Grieskirchen"
+      },
+      "aliases": [
+        "Grieskirchen",
+        "Grieskirchen, Oberösterreich",
+        "Grieskirchen, Upper Austria",
+        "Grieskirchen im Hausruckviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní centrum v Horním Rakousku, nikoli mateřská stránka menších obcí. Město leží v údolí Trattnach v krajině Landl. Farnost je doložena v 11. století; místo je uváděno jako trh roku 1327 a městská práva získalo roku 1613 za Gundakera z Polheimu. Nejstarší stavbou je Stadtpfarrkirche hl. Martin s počátky před rokem 1000; gotická stavba byla po požáru věže roku 1669 barokně přestavěna na počátku 18. století. Karbrunnen, Schwibbogen a historické měšťanské domy utvářejí centrum. Landschloss Parz zůstává součástí příběhu města; samostatnou stránku neduplikovat. Reprezentativní bod/mapový střed: Stadtpfarrkirche, 48.23426,13.83127, zoom 16. Hero fotografie: Grieskirchen - Kirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×1431. Zdroje: Stadtgemeinde Grieskirchen – Herzlich willkommen https://www.grieskirchen.at/Herzlich_willkommen_in_Grieskirchen ; Stadtgemeinde Grieskirchen – Stadtpfarrkirche https://www.grieskirchen.at/Stadtpfarrkirche ; Stadtgemeinde Grieskirchen – Zeittafel https://www.grieskirchen.at/Wirtschaft_Tourismus/Wissenswertes/Zeittafel ; Stadtgemeinde Grieskirchen – Schloss Parz https://www.grieskirchen.at/Schloss_Parz ; Wikimedia Commons – Grieskirchen - Kirche.JPG https://commons.wikimedia.org/wiki/File:Grieskirchen_-_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 491; seven-language city landing page"
     }
   ],
   "version": 874
