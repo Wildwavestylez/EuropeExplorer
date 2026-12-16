@@ -586,7 +586,7 @@ První společně potvrzené destinace v pořadí výroby:
 569. Leutschach an der Weinstraße – historické centrum jižního Štýrska — HOTOVO
 570. Flavia Solva – římské město u Wagna — HOTOVO
 571. Frauenberg bei Leibnitz – keltské a římské archeologické dědictví — HOTOVO
-572. Eisenerz – historické hornické město pod Erzbergem
+572. Eisenerz – historické hornické město pod Erzbergem — HOTOVO
 573. Trofaiach – historické město na Štýrské železné cestě
 574. Vordernberg – historické hornické městečko včetně Radwerk IV
 575. Radmer – horské údolí a poutní kostel sv. Antonína

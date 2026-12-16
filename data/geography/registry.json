@@ -1,5 +1,5 @@
 {
-  "registry_version": 1054,
+  "registry_version": 1055,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -37843,6 +37843,51 @@
       "local_discovery_group": "landmarks",
       "created_from": "SEO_SEQUENCE.md item 571; seven-language archaeological destination landing page",
       "editorial_notes": "Standalone Frauenberg archaeological site west of Leibnitz. Coordinates 46.774115,15.523193 verified by official Tempelmuseum. Finds indicate c. 6,500 years of settlement and cult activity. Celtic fortified centre and sanctuary; Roman temple precinct associated with Isis-Noreia; museum on Roman temple foundations with Mercury marble fragments, mother-goddess figurines and Celtic coins. Later Marian pilgrimage continues sacred tradition. Sources: tempelmuseum-frauenberg.at; archaeoregion.at; Bundesdenkmalamt. Photo Frauenberg bei Leibnitz 01.JPG by Wolfgang Glock, Wikimedia Commons, CC BY-SA 3.0; shows pilgrimage church/site context rather than excavation remains."
+    },
+    {
+      "id": "at-eisenerz",
+      "name": "Eisenerz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eisenerz",
+      "source_file": "functions/[lang]/places/austria/eisenerz.js",
+      "coordinates": {
+        "lat": 47.5587,
+        "lon": 14.8832
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenerz",
+        "de": "Eisenerz",
+        "en": "Eisenerz",
+        "es": "Eisenerz",
+        "fr": "Eisenerz",
+        "it": "Eisenerz",
+        "nl": "Eisenerz"
+      },
+      "aliases": [
+        "Eisenerz",
+        "Eisenerz, Steiermark",
+        "Eisenerz, Styria",
+        "Eisenerz, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace, nikoli mateřská stránka pro Erzberg ani okolní obce. Historické hornické město v údolí pod Erzbergem. Reprezentativní mapový bod: historické centrum/Altes Rathaus, přibližně 47.5587,14.8832; mapový zoom 16. Těžba železné rudy doložena v místní kronice už roku 712, město získalo tržní právo 1294. Bergmannsplatz s Altes Rathaus a sgrafitovou výzdobou, arkádové dvory a domy někdejších Radmeisterů; Schichtturm z roku 1581 s výhledem na centrum a Erzberg; opevněný kostel sv. Osvalda doložen 1282. Hornické zvyky a tradice železářství podél Steirische Eisenstraße zapsány do rakouského nehmotného kulturního dědictví UNESCO 2018. Hero foto: Eisenerz (6).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vaerzberg.at/chronik/ ; https://www.eisenerz.at/system/web/gelbeseite.aspx?detailonr=225175588&menuonr=224962753&sprache=1 ; https://www.eisenerz.at/system/web/gemeindebetrieb.aspx?detailonr=225068972&menuonr=225067796&sprache=1 ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/traditions-of-the-miners-and-iron-smelters-along-the-steirische-eisenstrasse-styrian-iron-route ; https://commons.wikimedia.org/wiki/File:Eisenerz_(6).JPG",
+      "created_from": "SEO_SEQUENCE.md item 572; seven-language city landing page"
     }
   ],
   "version": 1050
