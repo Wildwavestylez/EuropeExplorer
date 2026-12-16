@@ -1,7 +1,7 @@
 {
-  "registry_version": 966,
+  "registry_version": 967,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T07:00:00Z",
+  "updated_at": "2026-12-16",
   "supported_languages": [
     "cs",
     "de",
@@ -5254,6 +5254,52 @@
       ],
       "editorial_notes": "Významné okresní město v údolí Traisen, jehož vývoj zásadně ovlivnilo cisterciácké opatství založené roku 1202 babenberským vévodou Leopoldem VI. Klášterní bazilika je 83 m dlouhá a patří k největším kostelům Dolního Rakouska. Ve středověkém skriptoriu vznikl rukopis Concordantiae caritatis opata Ulricha z Lilienfeldu. Pečeť potvrzovací listiny z roku 1230 je prvním oficiálním dokladem rakouského Bindenschildu. Tržní osada Marktl doložena kolem 1390; Lilienfeld získal právo městyse 1854 a statut města 1974. Reprezentativní bod klášterního areálu 48.012670,15.598510, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Lilienfeld Stiftskomplex.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.lilienfeld.at/Lilienfeld_und_seine_Geschichte ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://commons.wikimedia.org/wiki/File:Lilienfeld_Stiftskomplex.JPG",
       "created_from": "SEO_SEQUENCE.md item 262"
+    },
+    {
+      "id": "at-linz",
+      "name": "Linz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/linz",
+      "source_file": "functions/[lang]/places/austria/linz.js",
+      "coordinates": {
+        "lat": 48.305539,
+        "lon": 14.287057
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Linz",
+        "de": "Linz",
+        "en": "Linz",
+        "es": "Linz",
+        "fr": "Linz",
+        "it": "Linz",
+        "nl": "Linz"
+      },
+      "aliases": [
+        "Linz",
+        "Linec",
+        "Linz an der Donau",
+        "Landeshauptstadt Linz",
+        "Linz, Oberösterreich"
+      ],
+      "editorial_notes": "Samostatná hlavní městská destinace Horního Rakouska (tier_1); významné rakouské město na Dunaji. Reprezentativní souřadnice i mapový výřez: Hauptplatz, 48.305539, 14.287057, zoom 16. Historie oblasti sahá do pravěku; římská pevnost Lentia střežila dunajský přechod. První písemná zmínka o názvu Linz je z roku 799; městský status se ustálil ve 13. století. Hauptplatz má přibližně 13 200 m² a patří k největším uzavřeným náměstím Rakouska; sloup Nejsvětější Trojice (20 m) byl dokončen 1723. V Landhausu vyučoval Johannes Kepler matematiku v letech 1612–1626. Hero fotografie: Hauptplatz in Linz (2025).jpg, autor Brataffe, Wikimedia Commons, CC BY 4.0, 1642×1231. Zdroje: City of Linz – City History, https://stadtgeschichte.linz.at/english/11625.php ; Linz Tourism – Main Square and City Center, https://www.linztourismus.at/en/leisure/discover-linz/worth-seeing/top10/main-square-and-city-center ; Linz Tourism – Historical Sites, https://www.linztourismus.at/en/leisure/discover-linz/worth-seeing/historical-sites ; Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Hauptplatz_in_Linz_(2025).jpg",
+      "created_from": "SEO_SEQUENCE.md item 484; seven-language city landing page"
     },
     {
       "id": "at-litschau",
@@ -33717,5 +33763,5 @@
       "editorial_notes": "Samostatná přírodní horská destinace v Lavanttalských Alpách v Korutanech; Saualpe je horský hřbet mezi údolími Lavanttal a Görtschitztal, nikoli město ani podstránka Wolfsbergu. Hřeben je přibližně 30 km dlouhý a až 25 km široký. Nejvyšším vrcholem je Ladinger Spitz (2 079 m); výrazný Gertrusk dosahuje 2 044 m. Krajinu charakterizují otevřené alpské louky, žulové skalní skupiny zvané Öfen a dvě malá horská jezírka Meeraugen. Turistické trasy vedou od Gießlhütte přes Offnerhütte a Wolfsberger Hütte k vrcholům; oblastí prochází také Eisenwurzenweg / Saualpen-Höhenweg. Reprezentativní souřadnice: Ladinger Spitz, 46.863360, 14.642870; mapový výřez zoom 13. Hero fotografie: LadingerSpitz Gertrusk Kienberg.jpg, autor Niki.L, Wikimedia Commons, CC BY-SA 4.0, ověřená varianta 1280×850. Zdroje: Saualpe Tourismus, https://saualpe.com/route/ ; Österreichs Wanderdörfer, https://www.wanderdoerfer.at/wanderweg/saualpe-giesslhuette-ladingerspitz/ ; Alpenverein Villach, https://www.alpenverein.at/villach/alben/2018gal/2018_08_18_Saualpe/index.php ; Wikimedia Commons file, https://commons.wikimedia.org/wiki/File:LadingerSpitz_Gertrusk_Kienberg.jpg ; Wikimedia Commons category, https://commons.wikimedia.org/wiki/Category:Saualpe"
     }
   ],
-  "version": 869
+  "version": 870
 }
