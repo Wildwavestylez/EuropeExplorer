@@ -37,7 +37,8 @@ test('Ansfelden nearest-eight changes preserve the shared page contract for ever
   assert.equal(pages.length, affected.size, 'all destinations with regenerated relation shards are in the shared contract')
   setRelationAssets({
     fetch: async request => {
-      const id = new URL(request.url).pathname.split('/').at(-1).replace(/\\.json$/, '')
+      const filename = new URL(request.url).pathname.split('/').at(-1)
+      const id = filename.endsWith('.json') ? filename.slice(0, -5) : filename
       const file = new URL('../../data/geography/relations/' + id + '.json', import.meta.url)
       return new Response(readFileSync(file, 'utf8'), { status: 200, headers: { 'content-type': 'application/json' } })
     }
