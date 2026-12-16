@@ -1,7 +1,7 @@
 {
-  "registry_version": 976,
+  "registry_version": 977,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T08:03:33.879Z",
+  "updated_at": "2026-12-16T08:08:35.764Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34073,6 +34073,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní centrum v Horním Rakousku, nikoli mateřská stránka menších obcí. Město leží v údolí Trattnach v krajině Landl. Farnost je doložena v 11. století; místo je uváděno jako trh roku 1327 a městská práva získalo roku 1613 za Gundakera z Polheimu. Nejstarší stavbou je Stadtpfarrkirche hl. Martin s počátky před rokem 1000; gotická stavba byla po požáru věže roku 1669 barokně přestavěna na počátku 18. století. Karbrunnen, Schwibbogen a historické měšťanské domy utvářejí centrum. Landschloss Parz zůstává součástí příběhu města; samostatnou stránku neduplikovat. Reprezentativní bod/mapový střed: Stadtpfarrkirche, 48.23426,13.83127, zoom 16. Hero fotografie: Grieskirchen - Kirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×1431. Zdroje: Stadtgemeinde Grieskirchen – Herzlich willkommen https://www.grieskirchen.at/Herzlich_willkommen_in_Grieskirchen ; Stadtgemeinde Grieskirchen – Stadtpfarrkirche https://www.grieskirchen.at/Stadtpfarrkirche ; Stadtgemeinde Grieskirchen – Zeittafel https://www.grieskirchen.at/Wirtschaft_Tourismus/Wissenswertes/Zeittafel ; Stadtgemeinde Grieskirchen – Schloss Parz https://www.grieskirchen.at/Schloss_Parz ; Wikimedia Commons – Grieskirchen - Kirche.JPG https://commons.wikimedia.org/wiki/File:Grieskirchen_-_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 491; seven-language city landing page"
+    },
+    {
+      "id": "at-kirchdorf-an-der-krems",
+      "name": "Kirchdorf an der Krems",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kirchdorf-an-der-krems",
+      "source_file": "functions/[lang]/places/austria/kirchdorf-an-der-krems.js",
+      "coordinates": {
+        "lat": 47.905901,
+        "lon": 14.123402
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirchdorf an der Krems",
+        "de": "Kirchdorf an der Krems",
+        "en": "Kirchdorf an der Krems",
+        "es": "Kirchdorf an der Krems",
+        "fr": "Kirchdorf an der Krems",
+        "it": "Kirchdorf an der Krems",
+        "nl": "Kirchdorf an der Krems"
+      },
+      "aliases": [
+        "Kirchdorf an der Krems",
+        "Kirchdorf an der Krems, Oberösterreich",
+        "Kirchdorf an der Krems, Upper Austria",
+        "Kirchdorf im Kremstal"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní správní centrum v Horním Rakousku, nikoli mateřská stránka okresu. Leží v horním Kremstalu na okraji Alp. Oficiální městská historie: širší Kirchdorf-Micheldorfská kotlina a Georgenberg doloženy roku 903; kostel sv. Řehoře vysvěcen roku 1119; biskup z Bamberku udělil roku 1437 pečetní právo a povýšil místo na kvazitrh; svobodný trh od 1795; okresní správní centrum od 1868; městská práva od 1975. Historické jádro tvoří Stadtpfarrkirche hl. Gregor a Hauptplatz; Schloss Neupernstein dnes slouží jako kulturní centrum. Reprezentativní bod a mapový střed: Stadtpfarrkirche, 47.905901,14.123402, zoom 16. Hero fotografie: Stadtpfarrkirche Kirchdorf an der Krems.jpg, Christoph Waghubinger (Lewenstein), Wikimedia Commons, CC BY-SA 3.0, 960×1678. Zdroje: Stadtgemeinde Kirchdorf an der Krems – Geschichte https://www.kirchdorf.at/Unsere_Stadt/Wissenswertes/Geschichte ; Stadtgemeinde Kirchdorf – Tourismus https://www.kirchdorf.at/Unsere_Stadt/Wirtschaft_Umwelt/Tourismus ; Stadtgemeinde Kirchdorf – Kulturzentrum Schloss Neupernstein https://www.kirchdorf.at/Kulturzentrum_Schloss_Neupernstein ; Wikimedia Commons – Stadtpfarrkirche Kirchdorf an der Krems.jpg https://commons.wikimedia.org/wiki/File:Stadtpfarrkirche_Kirchdorf_an_der_Krems.jpg",
+      "created_from": "SEO_SEQUENCE.md item 492; seven-language city landing page"
     }
   ],
   "version": 874
