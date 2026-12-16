@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-althofen",
+      "name": "Althofen",
+      "route": "/places/austria/althofen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.871648,
+        "lon": 14.470154
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Althofen",
+        "de": "Althofen",
+        "en": "Althofen",
+        "es": "Althofen",
+        "fr": "Althofen",
+        "it": "Althofen",
+        "nl": "Althofen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bodental-meerauge",
       "name": "Bodental a Meerauge – společná destinace",
       "route": "/places/austria/bodental-meerauge",
