@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
-// The map viewport is anchored to the verified Anton Bruckner birthplace coordinates.
+// The map viewport is centred on Leonding's Stadtplatz and historic civic centre.
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/leonding'
