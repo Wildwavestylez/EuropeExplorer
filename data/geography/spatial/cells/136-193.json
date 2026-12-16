@@ -316,6 +316,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-weissensee",
+      "name": "Weißensee",
+      "route": "/places/austria/weissensee",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.71795,
+        "lon": 13.29024
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weißensee",
+        "de": "Weißensee",
+        "en": "Weißensee",
+        "es": "Weißensee",
+        "fr": "Weißensee",
+        "it": "Weißensee",
+        "nl": "Weißensee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
