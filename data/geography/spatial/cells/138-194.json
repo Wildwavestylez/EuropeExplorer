@@ -442,6 +442,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-mauthausen",
+      "name": "Mauthausen",
+      "route": "/places/austria/mauthausen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2409,
+        "lon": 14.51677
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mauthausen",
+        "de": "Mauthausen",
+        "en": "Mauthausen",
+        "es": "Mauthausen",
+        "fr": "Mauthausen",
+        "it": "Mauthausen",
+        "nl": "Mauthausen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-perg",
       "name": "Perg",
       "route": "/places/austria/perg",
