@@ -1,7 +1,7 @@
 {
   "registry_version": 1044,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T21:07:08.463Z",
+  "updated_at": "2026-12-16T21:25:48.450Z",
   "supported_languages": [
     "cs",
     "de",
@@ -37270,6 +37270,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Vöcklabruck, Horní Rakousko; bez mateřské landing page, účastní se globální evropské nearest-eight discovery. Historický tržní sídelní bod ve Vöcklatalu mezi Kobernaußerwaldem a Attergau; název souvisí s raně středověkou franskou kolonizací a Frankenmark. Tržní právo udělil císař Fridrich II. roku 1236. Farní kostel sv. Mikuláše je pozdně gotický, spojovaný s farářem Erasmus Kunigwiserem od 1513; po požáru 1759 následovala barokizace, věž s cibulovou střechou obnovena od 1767 s podporou pasovského knížete-biskupa Firmiana. Freskový cyklus kolem 1530 byl objeven při opravách 1959, témata Desatero, Mariina sláva, svátosti, Poslední soud. Schloss Stauff slouží jako zámek a sídlo muzea Frankomarchia věnovaného franské kolonizaci a místní historii; další místní body zahrnují poutní kostel Maria Auleiten a Heiliges Bründl. Reprezentativní bod: farní kostel sv. Mikuláše, 47.985340,13.422530, zoom 16. Hero fotografie: Frankenmarkt - Kirche (b).JPG, C. Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×744. Zdroje: Marktgemeinde Frankenmarkt – Geschichte https://www.frankenmarkt.at/Unser_Frankenmarkt/Wissenswertes/Geschichte ; Marktgemeinde Frankenmarkt – Pfarrkirche St. Nikolaus https://www.frankenmarkt.at/Pfarrkirche_St_Nikolaus ; Oberösterreich Tourismus – Frankenmarkt https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001255/frankenmarkt.html ; Wikimedia Commons – Frankenmarkt - Kirche (b).JPG https://commons.wikimedia.org/wiki/File:Frankenmarkt_-_Kirche_(b).JPG",
       "created_from": "SEO_SEQUENCE.md item 559; seven-language city landing page"
+    },
+    {
+      "id": "at-voecklamarkt",
+      "name": "Vöcklamarkt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/voecklamarkt",
+      "source_file": "functions/[lang]/places/austria/voecklamarkt.js",
+      "coordinates": {
+        "lat": 48.0027,
+        "lon": 13.48482
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vöcklamarkt",
+        "de": "Vöcklamarkt",
+        "en": "Vöcklamarkt",
+        "es": "Vöcklamarkt",
+        "fr": "Vöcklamarkt",
+        "it": "Vöcklamarkt",
+        "nl": "Vöcklamarkt"
+      },
+      "aliases": [
+        "Vöcklamarkt",
+        "Marktgemeinde Vöcklamarkt",
+        "Vöcklamarkt, Oberösterreich",
+        "Vöcklamarkt, Upper Austria",
+        "Vechelsdorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Vöcklabruck, Horní Rakousko; globální nearest-eight. První písemná zmínka 1075 jako Vechelsdorf, tržní právo 1489 a odtud pojmenování Vöcklamarkt. Římský milník nalezen u Mösendorfu 6. 12. 1865; pravděpodobně dokládá římskou trasu mezi Juvavem a Lauriacum, původní kámen je před mariánským kostelem. Farní kostel Nanebevzetí Panny Marie je pozdně gotický dvouloďní hallenkirche postavený 1439–1512/13, postupně barokizovaný 17.–18. století, věž zvýšena cca 1720 na 75/82 m (zdroje uvádějí rozdíl) a završena cibulovou helmou; fresky odhaleny rekonstrukcí 1977–81. Kalvárie severně od trhu s kostelem a pěti kaplemi byla iniciována měšťany 4. 4. 1723. Schloss Walchen renesanční, postaven 1590 H.C. Geymann, starší římská/medievalní historie lokality a fresky v evangelické kapli; stav postupně renovován. Muzeum Moserhaus: místní historie, hodinářské řemeslo, hodiny farní věže z 1770 a historický obchod. Haushamerfeld/Pfaffing je místo násilné represe selské vzpoury 15. 5. 1625 (Frankenburger Würfelspiel): místní městský zdroj popisuje 36 vybraných mužů, 16 popravených a dva omilostněné; v příběhu citlivě vynechat konkrétní počty. Mapový bod: farní kostel, 48.002700,13.484820 zoom 16. Hero fotografie: Vöcklamarkt - Kirche.JPG, C. Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×1440. Zdroje: https://www.voecklamarkt.ooe.gv.at/Sehenswuerdigkeiten ; https://www.voecklamarkt.ooe.gv.at/Der_roemische_Meilenstein ; https://www.voecklamarkt.ooe.gv.at/Kalvarienbergkirche ; https://www.voecklamarkt.ooe.gv.at/Heimathaus_u_Uhrmacherhandwerksmuseum_1 ; https://www.dioezese-linz.at/pfarre/4442/pfarrgemeinde/pfarrkirche/article/91684.html ; https://commons.wikimedia.org/wiki/File:V%C3%B6cklamarkt_-_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 560; seven-language city landing page"
     }
   ],
   "version": 892
