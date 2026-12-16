@@ -104,3 +104,12 @@ test("Aschach an der Donau is indexed in every supported locale",()=>{
  }
  assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/aschach-an-der-donau</loc>")).length,7,"all seven localized Aschach URLs are present exactly once");
 });
+
+test("Schlögener Schlinge is indexed in every supported locale",()=>{
+ for(const lang of locales){
+  const url="https://europe-explorer.org/"+lang+"/places/austria/schloegener-schlinge";
+  assert.ok(sitemap.includes("<loc>"+url+"</loc>"),"missing sitemap URL "+url);
+  assert.equal(sitemap.split("<loc>"+url+"</loc>").length-1,1,"duplicate sitemap URL "+url);
+ }
+ assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/schloegener-schlinge</loc>")).length,7,"all seven localized Schlögener Schlinge URLs are present exactly once");
+});
