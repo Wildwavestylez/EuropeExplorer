@@ -527,7 +527,7 @@ První společně potvrzené destinace v pořadí výroby:
 510. Ebensee am Traunsee — HOTOVO
 511. St. Wolfgang im Salzkammergut — HOTOVO
 512. Traunkirchen — HOTOVO
-513. Dachstein Krippenstein
+513. Dachstein Krippenstein — HOTOVO
 514. Gosauseen a Gosaukamm – společná destinace
 515. Almtal – Almsee a Cumberland Wildpark
 516. Peuerbach
