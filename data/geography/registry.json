@@ -1,7 +1,7 @@
 {
-  "registry_version": 1043,
+  "registry_version": 1044,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T20:58:00.000Z",
+  "updated_at": "2026-12-16T21:07:08.463Z",
   "supported_languages": [
     "cs",
     "de",
@@ -37177,7 +37177,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace – historické tržní městečko v okrese Vöcklabruck v Horním Rakousku, nikoli mateřská stránka pro samostatné památky či jezero. Benediktinský klášter založil bavorský vévoda Odilo roku 748 na místě staršího osídlení; klášter byl zrušen roku 1791. Bývalý klášterní kostel sv. Michaela byl vystavěn v pozdně gotické podobě a vysvěcen roku 1487, v 18. století získal barokní úpravy a roku 2005 byl povýšen na basilicu minor. Klášterní muzeum sídlí v prostorách bývalého kláštera a představuje dějiny opatství, archeologii, sakrální umění, knižní malbu a lidovou kulturu; Pfahlbaumuseum představuje neolitickou kulturu Mondsee pojmenovanou podle nálezů v oblasti jezera. Dalšími tematickými muzei jsou Mondseer Rauchhaus a muzeum Salzkammergut-Lokalbahn. Reprezentativní bod historického centra: Marktplatz, 47.855833,13.350000; mapový výřez u baziliky 47.856042,13.350028, zoom 17. Hero fotografie: Mondsee - Basilika (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 2876×2034. Zdroje: https://www.gemeinde-mondsee.at/UNSER_MONDSEE/Wissenswertes/Sehenswuerdigkeiten ; https://www.museum-mondsee.at/museen/pfahlbau-und-klostermuseum/ ; https://www.museum-mondsee.at/museen/ ; https://mondsee.salzkammergut.at/en/oesterreich-tour/detail/430001630/discover-the-treasures-of-mondsee.html ; https://commons.wikimedia.org/wiki/File:Mondsee_-_Basilika_(1).JPG",
       "created_from": "SEO_SEQUENCE.md item 557; seven-language city landing page"
+    },
+    {
+      "id": "at-st-georgen-im-attergau",
+      "name": "St. Georgen im Attergau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/st-georgen-im-attergau",
+      "source_file": "functions/[lang]/places/austria/st-georgen-im-attergau.js",
+      "coordinates": {
+        "lat": 47.93387,
+        "lon": 13.49087
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Georgen im Attergau",
+        "de": "St. Georgen im Attergau",
+        "en": "St. Georgen im Attergau",
+        "es": "St. Georgen im Attergau",
+        "fr": "St. Georgen im Attergau",
+        "it": "St. Georgen im Attergau",
+        "nl": "St. Georgen im Attergau"
+      },
+      "aliases": [
+        "St. Georgen im Attergau",
+        "Sankt Georgen im Attergau",
+        "St Georgen im Attergau",
+        "Marktgemeinde St. Georgen im Attergau",
+        "St. Georgen, Attergau",
+        "St. Georgen im Attergau, Upper Austria",
+        "St. Georgen im Attergau, Oberösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Vöcklabruck, Horní Rakousko; nemá mateřskou landing page a účastní se globální evropské discovery sítě. Farní kostel sv. Jiří je místní dominantou: kostel je doložen roku 1264, současná pozdně gotická dvouloďní síň vznikala 1389–1496, má síťovou klenbu a 72 m věž; barokní interiér zahrnuje kazatelnu z dílny Meinrada Guggenbichlera (1709–1713) a hlavní oltářní obraz Bartolomea Altomonteho (1753). Farní muzeum v bývalém Kaplanhaus/Pfarrhofu se používá od 1995, uchovává archiv, cechovní dědictví, lidovou zbožnost a nejstarší odpustkový list Horního Rakouska z roku 1299. Aignerhaus, tradiční Mittertennhaus otevřený jako muzeum roku 1999, představuje venkovský život, tkalcovství, textilie, zemědělské stroje a řemesla. Reprezentativní mapový bod i výřez: farní kostel sv. Jiří, 47.933870,13.490870, zoom 16. Hero fotografie: Kirche St Georgen im Attergau.jpg, BFK Vöcklabruck, Wikimedia Commons, CC BY-SA 2.0, ověřený náhled 960×640. Zdroje: Marktgemeinde St. Georgen im Attergau – Pfarrkirche St. Georg https://www.st-georgen-attergau.ooe.gv.at/Pfarrkirche_St_Georg_mit_Guggenbichler-Kanzel ; Attergauer Kultursommer – Pfarrkirche St. Georgen https://www.attergauer-kultursommer.at/spielstaetten/spielstaetten/pfarrkirche-st-georgen/ ; Marktgemeinde St. Georgen – Pfarrmuseum https://www.st-georgen-attergau.ooe.gv.at/Pfarrmuseum_St_Georgen ; Marktgemeinde St. Georgen – Museum Aignerhaus https://www.st-georgen-attergau.ooe.gv.at/Museum_Aignerhaus ; Wikimedia Commons – Kirche St Georgen im Attergau.jpg https://commons.wikimedia.org/wiki/File:Kirche_St_Georgen_im_Attergau.jpg",
+      "created_from": "SEO_SEQUENCE.md item 558; seven-language city landing page"
     }
   ],
-  "version": 891
+  "version": 892
 }
