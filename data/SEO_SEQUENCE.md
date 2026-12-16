@@ -530,7 +530,7 @@ První společně potvrzené destinace v pořadí výroby:
 513. Dachstein Krippenstein — HOTOVO
 514. Gosauseen a Gosaukamm – společná destinace — HOTOVO
 515. Almtal – Almsee a Cumberland Wildpark — HOTOVO
-516. Peuerbach
+516. Peuerbach — HOTOVO
 517. Bad Schallerbach
 518. Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg
 519. Schloss Aistersheim
