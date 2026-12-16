@@ -584,7 +584,7 @@ První společně potvrzené destinace v pořadí výroby:
 567. Ehrenhausen an der Weinstraße – historické centrum a mauzoleum Eggenbergů — HOTOVO
 568. Gamlitz – historické vinařské městečko — HOTOVO
 569. Leutschach an der Weinstraße – historické centrum jižního Štýrska — HOTOVO
-570. Flavia Solva – římské město u Wagna — HOTOVO
+570. Flavia Solva – římské město u Wagna
 571. Frauenberg bei Leibnitz – keltské a římské archeologické dědictví
 572. Eisenerz – historické hornické město pod Erzbergem
 573. Trofaiach – historické město na Štýrské železné cestě
