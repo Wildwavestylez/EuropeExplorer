@@ -284,3 +284,8 @@ jobs:
             exit 0
           fi
           npx --yes wrangler@4 pages deploy dist --project-name=europe-explorer --branch=main
+
+      - name: Notify IndexNow about newly published destination URLs
+        env:
+          INDEXNOW_BASE_SHA: ${{ github.event.before }}
+        run: npm run indexnow:submit
