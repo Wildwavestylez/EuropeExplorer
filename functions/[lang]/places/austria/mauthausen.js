@@ -1,5 +1,6 @@
 import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' }
+import {localLandmarkPhoto} from '../../../_lib/local-cluster-discovery.js'
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
@@ -199,7 +200,7 @@ export async function onRequestGet({ params }) {
   const discovery = await destinationDiscoveryHtml(lang, DESTINATION_ID)
   const landmarks = destinationRegistry.destinations.filter(item => item.parent_id === DESTINATION_ID && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status) && item.route && item.supported_languages?.includes(lang))
   const landmarkCards = landmarks.map(item => {
-    const photo = destinationPhotoIndex.photos?.[item.id]
+    const photo = destinationPhotoIndex.photos?.[item.id] || localLandmarkPhoto(item.id)
     const name = escapeHtml(item.localized_names?.[lang] || item.name)
     const card = '<a class="landmark-card" href="/' + lang + escapeHtml(item.route) + '"><span class="landmark-name">' + name + ' <span aria-hidden="true">↗</span></span>' + (photo ? '<img src="' + escapeHtml(photo.src) + '" alt="" loading="lazy" decoding="async" width="160" height="112">' : '') + '</a>'
     const credit = photo ? '<span class="landmark-credit">Photo: ' + escapeHtml(photo.author) + ' · <a href="' + escapeHtml(photo.filePage) + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + escapeHtml(photo.licenseUrl) + '" target="_blank" rel="license noopener noreferrer">' + escapeHtml(photo.license) + '</a></span>' : ''
