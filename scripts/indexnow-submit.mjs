@@ -8,7 +8,7 @@ const API = 'https://api.indexnow.org/indexnow'
 const BASE = process.env.INDEXNOW_BASE_SHA || ''
 
 function sitemapUrls(xml) {
-  return [...xml.matchAll(/<loc>\\s*([^<]+?)\\s*<\\/loc>/g)]
+  return [...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)]
     .map(match => match[1].trim().replaceAll('&amp;', '&'))
 }
 
