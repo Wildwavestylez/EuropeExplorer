@@ -511,7 +511,7 @@ První společně potvrzené destinace v pořadí výroby:
 494. Ried im Innkreis — HOTOVO
 495. Rohrbach-Berg — HOTOVO
 496. Schärding — HOTOVO
-497. Vöcklabruck
+497. Vöcklabruck — HOTOVO
 498. Altheim
 499. Mattighofen
 500. Doppelkirche Haigermoos
