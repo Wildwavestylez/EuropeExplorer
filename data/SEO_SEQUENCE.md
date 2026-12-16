@@ -461,7 +461,7 @@ První společně potvrzené destinace v pořadí výroby:
 444. Geopark Karnische Alpen — HOTOVO
 445. Pyramidenkogel — HOTOVO
 446. Tscheppaschlucht — HOTOVO
-447. Maria Wörth
+447. Maria Wörth — HOTOVO
 448. Bodental a Meerauge – společná destinace
 449. Maria Saal – poutní areál a katedrála
 450. Ferlach
