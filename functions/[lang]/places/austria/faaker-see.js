@@ -21,6 +21,7 @@ const PHOTO = {
 const LANGS = {
   "cs": {
     "locale": "cs_AT",
+    "name": "Faaker See",
     "title": "Faaker See – tyrkysové jezero pod Karavankami | Europe Explorer",
     "description": "Objevte Faaker See v Korutanech: tyrkysovou hladinu, zalesněný ostrov, výhled na Mittagskogel a jezerní obce.",
     "kicker": "Tyrkysové jezero v jižních Korutanech",
@@ -36,6 +37,7 @@ const LANGS = {
   },
   "de": {
     "locale": "de_AT",
+    "name": "Faaker See",
     "title": "Faaker See – türkisblauer See am Fuß der Karawanken | Europe Explorer",
     "description": "Entdecken Sie den Faaker See in Kärnten: türkisfarbenes Wasser, bewaldete Insel, Mittagskogel und Seeorte.",
     "kicker": "Türkisblauer See im südlichen Kärnten",
@@ -51,6 +53,7 @@ const LANGS = {
   },
   "en": {
     "locale": "en_AT",
+    "name": "Lake Faak",
     "title": "Lake Faak – Carinthia’s turquoise lake beneath the Karawanks | Europe Explorer",
     "description": "Discover Lake Faak in Carinthia: turquoise water, a wooded island, views of Mittagskogel and lakeside villages.",
     "kicker": "A turquoise lake in southern Carinthia",
@@ -66,6 +69,7 @@ const LANGS = {
   },
   "es": {
     "locale": "es_AT",
+    "name": "Lago Faak",
     "title": "Lago Faak – aguas turquesas al pie de las Karawanken | Europe Explorer",
     "description": "Descubra el lago Faak en Carintia: aguas turquesas, una isla boscosa, el Mittagskogel y pueblos junto al lago.",
     "kicker": "Un lago turquesa en el sur de Carintia",
@@ -81,6 +85,7 @@ const LANGS = {
   },
   "fr": {
     "locale": "fr_AT",
+    "name": "Lac de Faak",
     "title": "Lac de Faak – eaux turquoise au pied des Karawanken | Europe Explorer",
     "description": "Découvrez le lac de Faak en Carinthie : eaux turquoise, île boisée, Mittagskogel et villages riverains.",
     "kicker": "Un lac turquoise dans le sud de la Carinthie",
@@ -96,6 +101,7 @@ const LANGS = {
   },
   "it": {
     "locale": "it_AT",
+    "name": "Lago di Faak",
     "title": "Lago di Faak – acque turchesi ai piedi delle Caravanche | Europe Explorer",
     "description": "Scoprite il lago di Faak in Carinzia: acque turchesi, isola boscosa, Mittagskogel e paesi sul lago.",
     "kicker": "Un lago turchese nella Carinzia meridionale",
@@ -111,6 +117,7 @@ const LANGS = {
   },
   "nl": {
     "locale": "nl_AT",
+    "name": "Faaker See",
     "title": "Faaker See – turquoise meer aan de voet van de Karawanken | Europe Explorer",
     "description": "Ontdek de Faaker See in Karinthië: turquoise water, een bebost eiland, uitzicht op de Mittagskogel en dorpen aan het meer.",
     "kicker": "Een turquoise meer in Zuid-Karinthië",

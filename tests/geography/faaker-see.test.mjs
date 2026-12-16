@@ -53,6 +53,7 @@ test('Faaker See renders the shared SSR contract, story and licensed hero photo 
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ': SSR response')
     const html = await response.text()
+    assert.ok(html.includes('<h1>' + "Faaker See" + '</h1>') || html.includes('<h1>' + "Faaker See" + '</h1>') || html.includes('<h1>' + "Lake Faak" + '</h1>') || html.includes('<h1>' + "Lago Faak" + '</h1>') || html.includes('<h1>' + "Lac de Faak" + '</h1>') || html.includes('<h1>' + "Lago di Faak" + '</h1>'), locale + ': localized H1 is present')
     assert.deepEqual(inspectDestinationHtml(html, {
       locale, slug, name: 'Lake Faak',
       lat: '46.57778', lon: '13.925',
