@@ -1,7 +1,7 @@
 {
-  "registry_version": 1010,
+  "registry_version": 1011,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T14:10:00.000Z",
+  "updated_at": "2026-12-16T14:44:40.239Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35818,7 +35818,53 @@
       "editorial_notes": "Samostatná městská landing page pro Marktgemeinde St. Florian jižně od Lince. Reprezentativní bod 48.2062,14.3789; zoom 16 zahrnuje historické jádro a klášter. Hlavní kulturní dominantou je Augustiniánský klášter Stift St. Florian; v okolí leží také Schloss Hohenbrunn a muzeum v přírodě Sumerauerhof. Klášter byl reformován roku 1071, barokní přestavba probíhala od konce 17. století. Anton Bruckner působil ve St. Florian jako varhaník a je pohřben v kryptě pod varhanami. Zdroje: https://www.stift-st-florian.at/ ; https://guide.oberoesterreich.at/en/oesterreich-stadt-ort/detail/430001054/st-florian.html ; https://www.ooeljv.at/die-ooe-jaegerschaft/jagdmuseum-schloss-hohenbrunn/ ; https://www.ooekultur.at/location-detail/sumerauerhof. Hero foto: St. Florian - Stift (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 529",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-wilhering",
+      "name": "Wilhering",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wilhering",
+      "source_file": "functions/[lang]/places/austria/wilhering.js",
+      "coordinates": {
+        "lat": 48.32333,
+        "lon": 14.18798
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wilhering",
+        "de": "Wilhering",
+        "en": "Wilhering",
+        "es": "Wilhering",
+        "fr": "Wilhering",
+        "it": "Wilhering",
+        "nl": "Wilhering"
+      },
+      "aliases": [
+        "Wilhering",
+        "Marktgemeinde Wilhering",
+        "Wilhering, Oberösterreich",
+        "Wilhering, Upper Austria",
+        "4073 Wilhering"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Linz-Land, Horní Rakousko; nejde o mateřský hub velkého města. Reprezentativní souřadnice obce 48.32333, 14.18798; mapový výřez zoom 16. První písemná zmínka 985 podle oficiálního webu obce. Dominantou je cisterciácký klášter Stift Wilhering, založený 30. 9. 1146 Ulrichem a Cholem; kostel byl po požáru 6. 3. 1733 obnoven v rokokové podobě. Důležité jsou také klášterní park, Dunaj a zalesněný Kürnberg. Zdroje: https://www.wilhering.ooe.gv.at/Wilhering/Der_Ort/Geschichte ; https://www.wilhering.at/Wilhering/Der_Ort/Wissenswertes ; https://stiftwilhering.at/termine/stift-wilhering-gruendungstag-des-klosters-1146/ ; https://stiftwilhering.at/kloster/stiftskirche/ ; Hero foto: Wilhering Stiftskirche Fassade-3774.jpg, Isiwal, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 530; seven-language city landing page"
     }
   ],
-  "version": 885
+  "version": 886
 }
