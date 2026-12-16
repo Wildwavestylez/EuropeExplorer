@@ -614,6 +614,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/lavamund.js', slug: '/places/austria/lavamund', name: 'Lavamünd', lat: '46.642', lon: '14.94112', mapLat: '46.64200', mapLon: '14.94112', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'austria/braunau-am-inn.js', slug: '/places/austria/braunau-am-inn', name: 'Braunau am Inn', lat: '48.25744', lon: '13.03388', mapLat: '48.25744', mapLon: '13.03388', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/schaerding.js', slug: '/places/austria/schaerding', name: 'Schärding', lat: '48.45698', lon: '13.43198', mapLat: '48.45698', mapLon: '13.43198', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
