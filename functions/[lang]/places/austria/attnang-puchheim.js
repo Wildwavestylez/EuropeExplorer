@@ -1,6 +1,7 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 // Map focus: Basilica Maria Puchheim and Schloss Puchheim.
+// Seven-locale editorial content and canonical map focus.
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/attnang-puchheim'
