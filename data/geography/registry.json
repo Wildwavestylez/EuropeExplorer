@@ -1,7 +1,7 @@
 {
-  "registry_version": 1011,
+  "registry_version": 1012,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T14:44:40.239Z",
+  "updated_at": "2026-12-16T15:00:36.937Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35864,7 +35864,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Linz-Land, Horní Rakousko; nejde o mateřský hub velkého města. Reprezentativní souřadnice obce 48.32333, 14.18798; mapový výřez zoom 16. První písemná zmínka 985 podle oficiálního webu obce. Dominantou je cisterciácký klášter Stift Wilhering, založený 30. 9. 1146 Ulrichem a Cholem; kostel byl po požáru 6. 3. 1733 obnoven v rokokové podobě. Důležité jsou také klášterní park, Dunaj a zalesněný Kürnberg. Zdroje: https://www.wilhering.ooe.gv.at/Wilhering/Der_Ort/Geschichte ; https://www.wilhering.at/Wilhering/Der_Ort/Wissenswertes ; https://stiftwilhering.at/termine/stift-wilhering-gruendungstag-des-klosters-1146/ ; https://stiftwilhering.at/kloster/stiftskirche/ ; Hero foto: Wilhering Stiftskirche Fassade-3774.jpg, Isiwal, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 530; seven-language city landing page"
+    },
+    {
+      "id": "at-grein",
+      "name": "Grein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/grein",
+      "source_file": "functions/[lang]/places/austria/grein.js",
+      "coordinates": {
+        "lat": 48.227385,
+        "lon": 14.854815
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grein",
+        "de": "Grein",
+        "en": "Grein",
+        "es": "Grein",
+        "fr": "Grein",
+        "it": "Grein",
+        "nl": "Grein"
+      },
+      "aliases": [
+        "Grein",
+        "Grein an der Donau",
+        "Grein, Oberösterreich",
+        "Grein, Upper Austria",
+        "4360 Grein"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Perg, Horní Rakousko. Reprezentativní souřadnice historického centra u Stadtplatz / Stadttheater: 48.227385, 14.854815; mapový výřez 48.2270, 14.8539, zoom 16, aby zahrnoval historické náměstí i hrad Greinburg. Město doloženo 1147, městská práva 1491 udělil Fridrich III. Greinburg postaven 1488–1493; 1621 vznikly třípatrové arkády a Sala terrena. Staré Rathaus 1563; sýpka přestavěna na Stadttheater 1791, dnes nejstarší dochované a pravidelně hrané městské divadlo v Rakousku. Zdroje: https://www.grein.at/Zur_Geschichte_der_Stadt_Grein ; https://www.donauregion.at/grein.html ; https://www.schloss-greinburg.at/en/history/ ; https://www.stadttheater-grein.at/eng/town-theatre/ ; https://www.bda.gv.at/themen/ich-bin-denkmal/juni-2022.html ; Hero foto: Grein - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 531; seven-language city landing page"
     }
   ],
-  "version": 886
+  "version": 887
 }
