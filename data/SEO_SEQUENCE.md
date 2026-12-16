@@ -567,7 +567,7 @@ První společně potvrzené destinace v pořadí výroby:
 550. Bad Leonfelden – historické lázeňské město — HOTOVO
 551. Gallneukirchen — HOTOVO
 552. Steyregg – historické město včetně Schloss Steyregg — HOTOVO
-553. Ottensheim – historické dunajské městečko
+553. Ottensheim – historické dunajské městečko — HOTOVO
 554. Pesenbachtal a Kerzenstein – společná přírodní destinace
 555. Schwanenstadt
 556. Attnang-Puchheim
