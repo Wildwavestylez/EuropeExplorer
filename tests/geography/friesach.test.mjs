@@ -4,25 +4,15 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/austria/friesach.js'
-import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
+import { CURRENT_DESTINATION_PAGES, inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
-const page = {
-  file: 'friesach.js',
-  slug: '/places/austria/friesach',
-  name: 'Friesach',
-  lat: '46.952139',
-  lon: '14.405444',
-  mapLat: '46.952139',
-  mapLon: '14.405444',
-  entityType: 'City',
-  storyMinLength: 700,
-  storyMaxLength: 800
-}
+const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austria/friesach')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const destinationPhotos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 
 test('Friesach is a global Carinthian city page and satisfies the seven-locale contract', async () => {
+  assert.ok(page, 'Friesach is included in the shared destination page contract')
   const destination = registry.destinations.find(item => item.id === 'at-friesach')
   assert.ok(destination, 'Friesach exists in the destination registry')
   assert.equal(destination.route, page.slug)
