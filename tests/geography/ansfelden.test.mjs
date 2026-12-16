@@ -1,3 +1,4 @@
+// Focused city-specific checks; shared SSR requirements live in destination-page-contract.mjs.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'

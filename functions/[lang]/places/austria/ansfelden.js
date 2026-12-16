@@ -1,5 +1,7 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
+// The map viewport is anchored to the verified Anton Bruckner birthplace coordinates.
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/ansfelden'
 const DESTINATION_ID = 'at-ansfelden'
