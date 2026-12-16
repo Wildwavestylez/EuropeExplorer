@@ -496,7 +496,8 @@ První společně potvrzené destinace v pořadí výroby:
 479. Lavamünd — HOTOVO
 480. Koralpe — HOTOVO
 481. Klippitztörl — HOTOVO
-482. Saualpe483. Horní Rakousko – regionální rozcestník
+482. Saualpe — HOTOVO
+483. Horní Rakousko – regionální rozcestník
 484. Linz
 485. Steyr
 486. Wels
