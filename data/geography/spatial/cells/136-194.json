@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-eberndorf",
+      "name": "Eberndorf",
+      "route": "/places/austria/eberndorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.59257,
+        "lon": 14.6407
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eberndorf",
+        "de": "Eberndorf",
+        "en": "Eberndorf",
+        "es": "Eberndorf",
+        "fr": "Eberndorf",
+        "it": "Eberndorf",
+        "nl": "Eberndorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-feldkirchen-in-kaernten",
       "name": "Feldkirchen in Kärnten",
       "route": "/places/austria/feldkirchen-in-kaernten",
