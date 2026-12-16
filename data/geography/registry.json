@@ -1,5 +1,5 @@
 {
-  "registry_version": 967,
+  "registry_version": 968,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -9128,6 +9128,51 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-steyr",
+      "name": "Steyr",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/steyr",
+      "source_file": "functions/[lang]/places/austria/steyr.js",
+      "coordinates": {
+        "lat": 48.0391,
+        "lon": 14.4191
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Steyr",
+        "de": "Steyr",
+        "en": "Steyr",
+        "es": "Steyr",
+        "fr": "Steyr",
+        "it": "Steyr",
+        "nl": "Steyr"
+      },
+      "aliases": [
+        "Steyr",
+        "Steyr, Oberösterreich",
+        "Steyr an der Enns",
+        "Steyr an der Steyr"
+      ],
+      "editorial_notes": "Samostatná městská destinace Horního Rakouska (tier_2), statutární město. Mapa a reprezentativní souřadnice: Stadtplatz, 48.0391, 14.4191, zoom 16 (souřadnice ověřené na Commons mapě pro Stadtplatz). Město vzniklo u soutoku řek Steyr a Enns, první písemná zmínka o Styraburgu 980; Velké privilegium 1287 posílilo městská práva a obchod se železem. Stadtplatz je historické jádro; Bummerlhaus je doložen 1450 a fasáda datována 1497; Schloss Lamberg získal dnešní barokní podobu po požáru 1727. Wehrgraben zachovává kanály a dílny někdejší řemeslné čtvrti. Hero fotografie: Steyrer Stadtplatz.jpg, autor Christoph Waghubinger (Lewenstein), Wikimedia Commons, CC BY-SA 3.0, 1280×853. Zdroje: 360° Alpenland – Geschichte der Stadt Steyr, https://www.360alpenland.com/steyr.html ; Stadt Steyr – Historische Gebäude, https://www.steyr.at/Tourismus/Denkmalschutz_und_Altstadterhaltung/Historische_Gebaeude ; Visit Steyr – Stadtplatz & Bummerlhaus, https://visitsteyr.com/discover/heritage/stadtplatz/ ; Wikimedia Commons – Steyrer Stadtplatz.jpg, https://commons.wikimedia.org/wiki/File:Steyrer_Stadtplatz.jpg",
+      "created_from": "SEO_SEQUENCE.md item 485; seven-language city landing page"
     },
     {
       "id": "at-stift-goettweig",
