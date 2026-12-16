@@ -1,5 +1,5 @@
 {
-  "registry_version": 1027,
+  "registry_version": 1028,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T19:00:00.000Z",
   "supported_languages": [
@@ -36596,6 +36596,52 @@
       ],
       "editorial_notes": "Samostatná památková destinace v lokálním landmark clusteru města Engelhartszell; není městskou stránkou a nesmí vstupovat do globální evropské nearest-eight sítě. parent_id=at-engelhartszell, discovery_scope=local_cluster, local_discovery_mode=nearest_eight, local_discovery_group=landmarks. Adresa Oberranna 5, 4090 Engelhartszell, Rakousko. Reprezentativní souřadnice 48.471383, 13.773750; mapový výřez zoom 17. Pozdně antický burgus, možná známý jako STANACUM, byl vybudován přibližně před 1 700 lety jako pevný bod dunajského limesu. Téměř čtvercové jádro měřilo asi 18 × 18 m a v rozích mělo čtyři kruhové věže o průměru 8–10 m; z místa bylo možné sledovat Dunaj i vstup do údolí Ranna. Stavba vyhořela ještě v římské době; středověké budovy nad sutinami pomohly uchovat zdivo. Dnešní moderní ochranná stavba zpřístupňuje archeologické pozůstatky pomocí vyvýšené lávky. Oberranna je komponentou nadnárodní památky UNESCO Frontiers of the Roman Empire – The Danube Limes (Western Segment), zapsané roku 2021; UNESCO komponenta Oberranna – Kleinkastell, 1608ter-025. Hero foto: Burgus Oberranna Präsentation Schutzbau 2018.jpg, autor Veleius, Wikimedia Commons, CC0 1.0, originál 3264×2448; ověřený náhled 1280×960. Zdroje: Marktgemeinde Engelhartszell – Römerburgus Oberranna, https://www.engelhartszell.at/Roemerburgus_Oberranna_-_UNESCO-Weltkulturerbestaette ; OÖ Landes-Kultur GmbH – Römerburgus Oberranna, https://www.ooekultur.at/location-detail/r%C3%B6merburgus-oberranna ; Verbund Oberösterreichischer Museen – Römerburgus Oberranna, https://www.ooemuseen.at/museum/367-roemerburgus-oberranna-ooe-landes-kultur-gmbh ; UNESCO – Frontiers of the Roman Empire – The Danube Limes (Western Segment), https://whc.unesco.org/en/list/1608/maps/ ; UNESCO component documentation, https://whc.unesco.org/document/206855 ; Wikimedia Commons – Burgus Oberranna Präsentation Schutzbau 2018.jpg, https://commons.wikimedia.org/wiki/File:Burgus_Oberranna_Pr%C3%A4sentation_Schutzbau_2018.jpg",
       "created_from": "SEO_SEQUENCE.md item 545; seven-language local landmark landing page"
+    },
+    {
+      "id": "at-bad-hall",
+      "name": "Bad Hall",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-hall",
+      "source_file": "functions/[lang]/places/austria/bad-hall.js",
+      "coordinates": {
+        "lat": 48.033403,
+        "lon": 14.208658
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Hall",
+        "de": "Bad Hall",
+        "en": "Bad Hall",
+        "es": "Bad Hall",
+        "fr": "Bad Hall",
+        "it": "Bad Hall",
+        "nl": "Bad Hall"
+      },
+      "aliases": [
+        "Bad Hall",
+        "Hall",
+        "Marktgemeinde Bad Hall",
+        "Bad Hall, Oberösterreich",
+        "Bad Hall, Upper Austria"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace a tradiční lázeňské město v okrese Steyr-Land, Horní Rakousko; není mateřskou stránkou pro okolní obce ani pro samostatné památky. Reprezentativní souřadnice 48.033403,14.208658 odpovídají neoklasicistní Trinkhalle v lázeňské čtvrti a mapový deep link používá zoom 16. Hall je písemně doloženo ve 12. století a tržní práva získalo roku 1287. Jódové vlastnosti místní slané vody vedly k otevření první soukromé léčebné lázně roku 1829; roku 1855 se Bad Hall stalo hornorakouskými zemskými lázněmi. Neoklasicistní Trinkhalle byla vystavěna roku 1873 a rozšířena v letech 1928–1930 podle návrhu Clemense Holzmeistera. Kurpark má přibližně 34 ha; Bad Hall získalo městská práva roku 2001. Hero fotografie: Bad Hall Kurpromenade Trinkhalle-1438.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 1280×720 thumbnail. Zdroje: Stadtgemeinde Bad Hall – https://www.bad-hall.ooe.gv.at/system/web/fakten.aspx ; Oberösterreich Tourismus – https://www.oberoesterreich.at/regionen/oesterreich-stadt-ort/detail/430001200/bad-hall.html ; Oberösterreich Tourismus – https://guide.oberoesterreich.at/oesterreich-poi/detail/430039807/gaestezentrum.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Bad_Hall_Kurpromenade_Trinkhalle-1438.jpg",
+      "created_from": "SEO_SEQUENCE.md item 546; seven-language city landing page"
     }
   ],
   "version": 889
