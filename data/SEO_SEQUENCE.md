@@ -504,7 +504,7 @@ První společně potvrzené destinace v pořadí výroby:
 487. Braunau am Inn — HOTOVO
 488. Eferding — HOTOVO
 489. Freistadt — HOTOVO
-490. Gmunden
+490. Gmunden — HOTOVO
 491. Grieskirchen
 492. Kirchdorf an der Krems
 493. Perg
