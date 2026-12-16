@@ -1569,5 +1569,12 @@ První společně potvrzené destinace v pořadí výroby:
 1556. Weißenstadt – historické město s tradiční zástavbou, starými hospodářskými sklepy a kulturní krajinou horního údolí Ohře
 1557. Luisenburg-Felsenlabyrinth – mimořádné žulové skalní město a Národní přírodní památka s jedinečným geologickým i kulturním příběhem
 1558. Katharinenberg bei Wunsiedel – pozůstatky středověkého poutního kostela sv. Kateřiny a historická parková krajina na výrazném vrchu
+1559. Rothenburg ob der Tauber – mimořádně zachovalé středověké město s městskými hradbami, věžemi, branami a jedinečným historickým centrem
+1560. Dinkelsbühl – výjimečně dochované středověké město s hradbami, městskými branami a pozoruhodným kostelem sv. Jiří
+1561. Feuchtwangen – historické město s bývalým benediktinským klášterem, románským ambitem a významným tržištěm
+1562. Wolframs-Eschenbach – opevněné středověké město s historickými branami a kulturním odkazem básníka Wolframa von Eschenbach
+1563. Herrieden – historické město s klášterními kořeny, kolegiátním kostelem a dochovaným historickým jádrem v údolí Altmühl
+1564. Festung Lichtenau – mohutná renesanční pevnost spojená s dějinami svobodného říšského města Norimberku
+1565. Römerpark Ruffenhofen – archeologická lokalita římského vojenského tábora na hranici římského Limes, součást světového dědictví UNESCO
 <!-- SEQUENCE_END -->
 
