@@ -1,5 +1,5 @@
 {
-  "registry_version": 1025,
+  "registry_version": 1026,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T19:00:00.000Z",
   "supported_languages": [
@@ -36489,6 +36489,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace Marktgemeinde Engelhartszell na pravém břehu horního Dunaje v okrese Schärding; parent_id=null, discovery_scope=global. Reprezentativní bod města: Marktplatz 61 / Marktgemeindeamt, 48.505735, 13.733079. Mapový výřez 48.502600, 13.733700, zoom 15 záměrně zahrnuje historické centrum, Stift Engelszell a sousední Engelhartszeller Donau-Welt s Mini-Donau. První písemná zmínka 27. 10. 1194 souvisí s mýtní stanicí; roku 1293 je místo doloženo jako trh a založeno cisterciácké opatství biskupem Wernhardem z Prambachu. Klášter byl zrušen 1786, trapisté se vrátili 1925 a Engelszell bylo povýšeno na opatství 1931. Rokokový klášterní kostel Nanebevzetí Panny Marie byl postaven 1754–1764, věž měří 76 m. Trappistická komunita skončila 2023; diecéze Linec převzala správu a areál v roce 2025, zatímco provoz gastronomie, pivovaru a výroby likérů pokračuje pod samostatným podnikem. Mini-Donau představuje šest úseků Dunaje od pramene k ústí, vodní hrací stanice a velké akvárium s dunajskými rybami včetně jeseterů. Hero foto: Engelhartszell - Stift Engelszell.jpg, Wolfgang Sauber, Wikimedia Commons, CC BY-SA 4.0, 1280×960. Zdroje: Marktgemeinde Engelhartszell – 725 Jahre Stift Engelszell & Markt Engelhartszell, https://www.engelhartszell.at/725_Jahre_Stift_Engelszell_Markt_Engelhartszell ; Marktgemeinde Engelhartszell – Engelhartszeller Donau-Welt täglich geöffnet, https://www.engelhartszell.at/Engelhartszeller_Donau-Welt_geoeffnet_ ; Marktgemeinde Engelhartszell – Wassererlebnis Mini-Donau, https://www.engelhartszell.at/1_Station_Donau-Welt_-_Wassererlebnis_Mini-Donau_1 ; Diözese Linz – Übernahme des Stiftes Engelszell, 28. 10. 2025, https://www.dioezese-linz.at/dl/nnMkJKJLonmmnJqx4kJK/2025_10_28_Zukunft_des_Stiftes_Engelszell_PA_pdf ; Oberösterreich Tourismus – Engelhartszell, https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001174/engelhartszell.html ; Wikimedia Commons – Engelhartszell - Stift Engelszell.jpg, https://commons.wikimedia.org/wiki/File:Engelhartszell_-_Stift_Engelszell.jpg",
       "created_from": "SEO_SEQUENCE.md item 543; seven-language city landing page"
+    },
+    {
+      "id": "at-andorf",
+      "name": "Andorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/andorf",
+      "source_file": "functions/[lang]/places/austria/andorf.js",
+      "coordinates": {
+        "lat": 48.371525,
+        "lon": 13.577788
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Andorf",
+        "de": "Andorf",
+        "en": "Andorf",
+        "es": "Andorf",
+        "fr": "Andorf",
+        "it": "Andorf",
+        "nl": "Andorf"
+      },
+      "aliases": [
+        "Andorf",
+        "Marktgemeinde Andorf",
+        "Andorf, Oberösterreich",
+        "Andorf, Upper Austria",
+        "Innviertler Freilichtmuseum Brunnbauerhof",
+        "Brunnbauerhof",
+        "Großpichl",
+        "Ammandorf"
+      ],
+      "editorial_notes": "Samostatná městská destinace Marktgemeinde Andorf v údolí řeky Pram v okrese Schärding, Horní Rakousko; parent_id=null, discovery_scope=global. Reprezentativní bod města: farní kostel sv. Štěpána, 48.371525, 13.577788; mapový výřez 48.371525, 13.577788, zoom 16. První doložená písemná zmínka o Andorfu a podobě názvu Ammandorf pochází z roku 1126. Obec byla povýšena na tržní městečko roku 1951. Farní kostel sv. Štěpána má gotický chór a spodní část věže; barokní loď postavil Georg Türk ze Schärdingu v letech 1760–1762. Innviertler Freilichtmuseum Brunnbauerhof se nachází v části Großpichl, na adrese Großpichl 4. Jde o typický čtyřstranný statek Innviertelu, jehož nejstarší část je starší než 200 let a zachovala se téměř v nezměněném stavebním stavu. V roce 1994 se stal prvním skanzenem Innviertelu a je součástí Pramtaler Museumsstraße. Hero fotografie: Andorf - Pfarrkirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×905. Zdroje: Marktgemeinde Andorf – Geschichte, https://www.andorf.ooe.gv.at/Andorfer_Vielfalt/Wissenswert/Geschichte ; Marktgemeinde Andorf – Zeittafel, https://www.andorf.ooe.gv.at/Zeittafel ; Marktgemeinde Andorf – Innviertler Freilichtmuseum Brunnbauerhof, https://www.andorf.ooe.gv.at/Kultur_Tourismus/Sehenswert_bestaunen/Brunnbauerhof ; Tourismusverein Andorf, https://tourismus-andorf.at/ ; Land Oberösterreich – Andorf, https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=20602 ; Bundesdenkmalamt – Denkmalliste Oberösterreich 2025, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/_Ober%C3%B6sterreich_DML_2025.pdf ; Wikimedia Commons – Andorf - Pfarrkirche.JPG, https://commons.wikimedia.org/wiki/File:Andorf_-_Pfarrkirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 544; seven-language city landing page"
     }
   ],
   "version": 889
