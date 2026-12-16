@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-feistritz-ob-bleiburg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}
