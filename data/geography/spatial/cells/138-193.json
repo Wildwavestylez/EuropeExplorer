@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-andorf",
+      "name": "Andorf",
+      "route": "/places/austria/andorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.371525,
+        "lon": 13.577788
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Andorf",
+        "de": "Andorf",
+        "en": "Andorf",
+        "es": "Andorf",
+        "fr": "Andorf",
+        "it": "Andorf",
+        "nl": "Andorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-aurolzmunster",
       "name": "Aurolzmünster",
       "route": "/places/austria/aurolzmunster",
