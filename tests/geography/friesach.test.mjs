@@ -10,6 +10,7 @@ const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austr
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const destinationPhotos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
 test('Friesach is a global Carinthian city page and satisfies the seven-locale contract', async () => {
   assert.ok(page, 'Friesach is included in the shared destination page contract')
@@ -24,6 +25,7 @@ test('Friesach is a global Carinthian city page and satisfies the seven-locale c
   assert.ok(region?.destination_ids.includes('at-friesach'), 'Friesach belongs to the implemented Carinthia region')
   assert.equal(destinationPhotos.photos?.['at-friesach']?.author, 'Herzi Pinki')
   assert.equal(destinationPhotos.photos?.['at-friesach']?.license, 'CC BY-SA 3.0 AT')
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + page.slug), 'Friesach is included in the sitemap for ' + locale)
 
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
