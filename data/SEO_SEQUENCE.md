@@ -508,7 +508,7 @@ První společně potvrzené destinace v pořadí výroby:
 491. Grieskirchen — HOTOVO
 492. Kirchdorf an der Krems — HOTOVO
 493. Perg — HOTOVO
-494. Ried im Innkreis
+494. Ried im Innkreis — HOTOVO
 495. Rohrbach-Berg
 496. Schärding
 497. Vöcklabruck
