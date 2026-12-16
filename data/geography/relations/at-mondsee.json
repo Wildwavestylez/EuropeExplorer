@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "at-mondsee-lake",
+        "name": "Mondsee – jezero a přírodní krajina",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 0
+      },
+      {
         "id": "at-st-georgen-im-attergau",
         "name": "St. Georgen im Attergau",
         "route": "/places/austria/st-georgen-im-attergau",
@@ -17,6 +25,30 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 15
+      },
+      {
+        "id": "at-attersee",
+        "name": "Attersee – jezero a kulturní krajina Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
       },
       {
         "id": "at-salzburg",
@@ -33,42 +65,18 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-voecklabruck",
-        "name": "Vöcklabruck",
-        "route": "/places/austria/voecklabruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-bad-goisern-am-hallstaettersee",
-        "name": "Bad Goisern am Hallstättersee",
-        "route": "/places/austria/bad-goisern-am-hallstaettersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-attnang-puchheim",
-        "name": "Attnang-Puchheim",
-        "route": "/places/austria/attnang-puchheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
       }
     ],
     "de": [
       {
+        "id": "at-mondsee-lake",
+        "name": "Mondsee – See und Naturlandschaft",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 0
+      },
+      {
         "id": "at-st-georgen-im-attergau",
         "name": "St. Georgen im Attergau",
         "route": "/places/austria/st-georgen-im-attergau",
@@ -85,6 +93,30 @@
         "distance_km": 15
       },
       {
+        "id": "at-attersee",
+        "name": "Attersee – See und Kulturlandschaft des Attergaus",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
         "id": "at-salzburg",
         "name": "Salzburg",
         "route": "/places/austria/salzburg",
@@ -99,42 +131,18 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-voecklabruck",
-        "name": "Vöcklabruck",
-        "route": "/places/austria/voecklabruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-bad-goisern-am-hallstaettersee",
-        "name": "Bad Goisern am Hallstättersee",
-        "route": "/places/austria/bad-goisern-am-hallstaettersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-attnang-puchheim",
-        "name": "Attnang-Puchheim",
-        "route": "/places/austria/attnang-puchheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
       }
     ],
     "en": [
       {
+        "id": "at-mondsee-lake",
+        "name": "Lake Mondsee and its natural landscape",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 0
+      },
+      {
         "id": "at-st-georgen-im-attergau",
         "name": "St. Georgen im Attergau",
         "route": "/places/austria/st-georgen-im-attergau",
@@ -149,6 +157,30 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 15
+      },
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lake and cultural landscape of Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
       },
       {
         "id": "at-salzburg",
@@ -165,41 +197,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-voecklabruck",
-        "name": "Vöcklabruck",
-        "route": "/places/austria/voecklabruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-bad-goisern-am-hallstaettersee",
-        "name": "Bad Goisern am Hallstättersee",
-        "route": "/places/austria/bad-goisern-am-hallstaettersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-attnang-puchheim",
-        "name": "Attnang-Puchheim",
-        "route": "/places/austria/attnang-puchheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
       }
     ],
     "es": [
+      {
+        "id": "at-mondsee-lake",
+        "name": "Lago Mondsee y su paisaje natural",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 0
+      },
       {
         "id": "at-st-georgen-im-attergau",
         "name": "St. Georgen im Attergau",
@@ -215,6 +223,30 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 15
+      },
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lago y paisaje cultural de Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
       },
       {
         "id": "at-salzburg",
@@ -231,41 +263,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-voecklabruck",
-        "name": "Vöcklabruck",
-        "route": "/places/austria/voecklabruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-bad-goisern-am-hallstaettersee",
-        "name": "Bad Goisern am Hallstättersee",
-        "route": "/places/austria/bad-goisern-am-hallstaettersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-attnang-puchheim",
-        "name": "Attnang-Puchheim",
-        "route": "/places/austria/attnang-puchheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
       }
     ],
     "fr": [
+      {
+        "id": "at-mondsee-lake",
+        "name": "Lac de Mondsee et paysage naturel",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 0
+      },
       {
         "id": "at-st-georgen-im-attergau",
         "name": "St. Georgen im Attergau",
@@ -281,6 +289,30 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 15
+      },
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lac et paysage culturel de l’Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
       },
       {
         "id": "at-salzburg",
@@ -297,41 +329,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-voecklabruck",
-        "name": "Vöcklabruck",
-        "route": "/places/austria/voecklabruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-bad-goisern-am-hallstaettersee",
-        "name": "Bad Goisern am Hallstättersee",
-        "route": "/places/austria/bad-goisern-am-hallstaettersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-attnang-puchheim",
-        "name": "Attnang-Puchheim",
-        "route": "/places/austria/attnang-puchheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
       }
     ],
     "it": [
+      {
+        "id": "at-mondsee-lake",
+        "name": "Lago Mondsee e paesaggio naturale",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 0
+      },
       {
         "id": "at-st-georgen-im-attergau",
         "name": "St. Georgen im Attergau",
@@ -347,6 +355,30 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 15
+      },
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lago e paesaggio culturale dell’Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
       },
       {
         "id": "at-salzburg",
@@ -363,41 +395,17 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-voecklabruck",
-        "name": "Vöcklabruck",
-        "route": "/places/austria/voecklabruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-bad-goisern-am-hallstaettersee",
-        "name": "Bad Goisern am Hallstättersee",
-        "route": "/places/austria/bad-goisern-am-hallstaettersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-attnang-puchheim",
-        "name": "Attnang-Puchheim",
-        "route": "/places/austria/attnang-puchheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
       }
     ],
     "nl": [
+      {
+        "id": "at-mondsee-lake",
+        "name": "Mondsee en het natuurlijke landschap",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 0
+      },
       {
         "id": "at-st-georgen-im-attergau",
         "name": "St. Georgen im Attergau",
@@ -415,6 +423,30 @@
         "distance_km": 15
       },
       {
+        "id": "at-attersee",
+        "name": "Attersee – meer en cultuurlandschap van Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
         "id": "at-salzburg",
         "name": "Salzburg",
         "route": "/places/austria/salzburg",
@@ -429,38 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-voecklabruck",
-        "name": "Vöcklabruck",
-        "route": "/places/austria/voecklabruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-bad-goisern-am-hallstaettersee",
-        "name": "Bad Goisern am Hallstättersee",
-        "route": "/places/austria/bad-goisern-am-hallstaettersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-attnang-puchheim",
-        "name": "Attnang-Puchheim",
-        "route": "/places/austria/attnang-puchheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 32
       }
     ]
   }
