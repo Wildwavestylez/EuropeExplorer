@@ -1,5 +1,5 @@
 {
-  "registry_version": 928,
+  "registry_version": 929,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
@@ -31931,7 +31931,51 @@
       "editorial_notes": "Samostatná přírodní/geologická destinace, nikoli město ani mateřská stránka obcí. Přibližně 827 km² v jihozápadních Korutanech u hranice s Itálií, osm obcí, Karnské a Gailtalské Alpy a jižní část Lienzských Dolomit. Oficiální geopark uvádí přibližně 80–81 geotopů a osm geotrailů; návštěvnické centrum je v Dellachu im Gailtal. Geologické hodnoty: prvohorní fosilie a vrstvy staré téměř 500 milionů let, Periadriatická linie a Gailtalské poruchové pásmo; významné lokality zahrnují Zollnersee, zkamenělý les u Laasu a soutěsky. Reprezentativní mapový bod i deep-link focus: Geopark Besucherzentrum, Dellach/Gail 65, 46.662504,13.079027; zoom 9 pro rozsáhlé území. Hero foto: Zollnersee.jpg, GeKo15 (Gerald Köstl), Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.geopark-karnische-alpen.at/UEberblick.907.0.html ; https://www.geopark-karnische-alpen.at/Geotope.2702.0.html ; https://www.geopark-karnische-alpen.at/Geoparkzentrum.998.0.html ; https://www.geopark-karnische-alpen.at/Anreise.943.0.html ; https://www.geoparcoalpicarniche.org/en/the-geopark/the-geotrac-project/geopark-karnische-alpen/ ; https://commons.wikimedia.org/wiki/File:Zollnersee.jpg",
       "created_from": "SEO_SEQUENCE.md item 444; seven-language natural destination landing page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-pyramidenkogel",
+      "name": "Pyramidenkogel",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pyramidenkogel",
+      "source_file": "functions/[lang]/places/austria/pyramidenkogel.js",
+      "coordinates": {
+        "lat": 46.60901,
+        "lon": 14.14494
+      },
+      "parent_id": null,
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pyramidenkogel",
+        "de": "Pyramidenkogel",
+        "en": "Pyramidenkogel",
+        "es": "Pyramidenkogel",
+        "fr": "Pyramidenkogel",
+        "it": "Pyramidenkogel",
+        "nl": "Pyramidenkogel"
+      },
+      "aliases": [
+        "Aussichtsturm Pyramidenkogel",
+        "Pyramidenkogel Tower",
+        "Pyramidenkogel Observation Tower"
+      ],
+      "editorial_notes": "Samostatná landmark stránka pro rozhlednu na vrcholu Pyramidenkogelu v obci Keutschach am See, jižně od Wörthersee. Nejde o město. Vzhledem k tomu, že Keutschach am See nemá v registru vlastní mateřskou landing page a pravidlo dovoluje mateřské stránky jen pro velká města, zůstává stránka dočasně jako neparentovaný local_cluster záznam bez lokálního nearest_eight; nesmí vstupovat do globální sítě ani dostávat smyšlený parent. Věž otevřena 2013, celková výška 100 m včetně antény, nejvyšší plošina 70,56 m; summit cca 851 m n. m. Konstrukce: 16 elipticky uspořádaných lepených modřínových nosníků, ocelové prstence a diagonální vzpěry; architekti Markus Klaura a Dietmar Kaden. Reprezentativní bod věže 46.609010,14.144940; mapový zoom 15. Hero foto: Keutschach am See - Aussichtsturm Pyramidenkogel (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.pyramidenkogel.info/en/ ; https://www.pyramidenkogel.info/en/viewing-tower/ ; https://koer-kaernten.at/projekt/aussichtsturm-pyramidenkogel ; https://commons.wikimedia.org/wiki/File:Keutschach_am_See_-_Aussichtsturm_Pyramidenkogel_(b).JPG",
+      "created_from": "SEO_SEQUENCE.md item 445; seven-language standalone landmark destination page"
     }
   ],
-  "version": 856
+  "version": 857
 }
