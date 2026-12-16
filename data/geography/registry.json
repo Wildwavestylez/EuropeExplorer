@@ -1,7 +1,7 @@
 {
-  "registry_version": 947,
+  "registry_version": 948,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T22:05:00.000Z",
+  "updated_at": "2026-12-16T04:24:37.070Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32822,6 +32822,54 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-faaker-see",
+      "name": "Faaker See – korutanské jezero",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/faaker-see",
+      "source_file": "functions/[lang]/places/austria/faaker-see.js",
+      "coordinates": {
+        "lat": 46.57778,
+        "lon": 13.925
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Faaker See",
+        "de": "Faaker See",
+        "en": "Lake Faak",
+        "es": "Lago Faak",
+        "fr": "Lac de Faak",
+        "it": "Lago di Faak",
+        "nl": "Faaker See"
+      },
+      "aliases": [
+        "Faaker See",
+        "Lake Faak",
+        "Faak Lake",
+        "Lago di Faak",
+        "Lac de Faak",
+        "Baško jezero",
+        "Faaker See Kärnten"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – jezero Faaker See v jižních Korutanech u Villachu; nejde o město ani podstránku některé z obcí na břehu. Jezero má plochu přibližně 2,2 km², délku kolem 2,3 km, šířku přibližně 1,7 km a maximální hloubku okolo 30 m; hladina leží přibližně 554–555 m n. m. Charakteristická tyrkysová barva, zalesněný ostrov a výhled na Mittagskogel v Karavankách určují jeho krajinnou identitu. Pobřeží náleží obcím Finkenstein am Faaker See a Villach; významná sídla u jezera zahrnují Faak am See, Egg a Drobollach. Region je známý koupáním, šetrnými vodními sporty bez motorových člunů, pěší turistikou a cyklistikou. Reprezentativní bod jezera 46.57778,13.925; mapový výřez zoom 13. Hero fotografie: 001 Faaker See lake and Karawanks mountains in Carinthia, Austria.jpg, Marek Ślusarczyk (Tupungato), Wikimedia Commons, CC BY 3.0, 1280×959. Zdroje: Kärnten Tourismus https://www.kaernten.at/seen/faaker-see/ ; Region Villach https://www.visitvillach.at/de/faaker-see.html ; Österreichischer Seenatlas https://www.bmluk.gv.at/dam/jcr:00069352-0320-4544-b6a4-320325dcfd86/Seenatlas_2005.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:001_Faaker_See_lake_and_Karawanks_mountains_in_Carinthia,_Austria.jpg",
+      "created_from": "SEO_SEQUENCE.md item 464"
     }
   ],
   "version": 860
