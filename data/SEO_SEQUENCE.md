@@ -574,7 +574,7 @@ První společně potvrzené destinace v pořadí výroby:
 557. Mondsee – historické městečko včetně baziliky sv. Michaela, bývalého kláštera a muzeí — HOTOVO
 558. St. Georgen im Attergau — HOTOVO
 559. Frankenmarkt — HOTOVO
-560. Vöcklamarkt
+560. Vöcklamarkt — HOTOVO
 561. Attersee – jezero a kulturní krajina Attergau
 562. Mondsee – jezero a jeho přírodní krajina
 563. Marchtrenk
