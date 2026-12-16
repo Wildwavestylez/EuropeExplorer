@@ -233,7 +233,16 @@ export default function App() {
   const [error, setError] = useState('')
   const [query, setQuery] = useState('')
   const [lang, setLang] = useState(() => initialMapLink?.lang || getInitialLanguage())
+  const [dailyHighlight, setDailyHighlight] = useState(null)
   useEffect(() => { document.documentElement.lang = lang }, [lang])
+  useEffect(() => {
+    let cancelled = false
+    fetch('/api/highlight')
+      .then(response => response.ok ? response.json() : null)
+      .then(payload => { if (!cancelled) setDailyHighlight(payload?.highlight || null) })
+      .catch(() => { if (!cancelled) setDailyHighlight(null) })
+    return () => { cancelled = true }
+  }, [])
   const [selected, setSelected] = useState(null)
   const [selectedFact, setSelectedFact] = useState(null)
   const [randomFocusPoint, setRandomFocusPoint] = useState(null)
@@ -620,6 +629,11 @@ export default function App() {
         <h1>{({cs:'Kam se dnes podíváme?',de:'Wohin geht deine Entdeckungsreise heute?',en:'Where will you explore today?',es:'¿Adónde vamos hoy?',fr:'Où partir à la découverte aujourd’hui ?',it:'Dove andiamo oggi?',nl:'Waar ga je vandaag op ontdekking?'})[lang] || 'Where will you explore today?'}</h1>
         <p>{({cs:'Objevuj zajímavá místa, příběhy a skrytá zákoutí Evropy.',de:'Entdecke besondere Orte, lokale Geschichten und verborgene Winkel Europas.',en:'Discover remarkable places, local stories and hidden corners of Europe.',es:'Descubre lugares interesantes, historias y rincones escondidos de Europa.',fr:'Explorez des lieux remarquables, des histoires et des recoins cachés d’Europe.',it:'Scopri luoghi interessanti, storie e angoli nascosti d’Europa.',nl:'Ontdek bijzondere plekken, lokale verhalen en verborgen hoekjes van Europa.'})[lang] || 'Discover remarkable places, local stories and hidden corners of Europe.'}</p>
       </div>
+      {dailyHighlight?.route && <a className="welcome-highlight" href={`/${dailyHighlight.language || lang}${dailyHighlight.route}`} data-umami-event="daily_highlight_opened">
+        <span className="welcome-highlight-kicker">{({cs:'Tip dne',de:'Highlight des Tages',en:'Highlight of the Day',es:'Destino del día',fr:'À la une du jour',it:'In evidenza del giorno',nl:'Uitgelicht van de dag'})[lang] || 'Highlight of the Day'}</span>
+        <strong>{dailyHighlight.localized_names?.[lang] || dailyHighlight.localized_names?.en || dailyHighlight.name}</strong>
+        <ArrowUpRight size={20}/>
+      </a>}
       </div>
       <div className="welcome-actions">
       <div className="welcome-options">
