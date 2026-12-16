@@ -11,6 +11,13 @@ const pages = !requested || requested.includes('*')
   ? CURRENT_DESTINATION_PAGES
   : CURRENT_DESTINATION_PAGES.filter(page => requested.includes(page.slug))
 
+// The new city route is checked before its focused photo/network test below.
+// Seed its generated shard here so the shared SSR contract never makes a live asset request.
+if (requested?.includes('/places/austria/bad-leonfelden')) {
+  const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-bad-leonfelden.json', import.meta.url), 'utf8'))
+  setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
+}
+
 if (requested && !requested.includes('*') && pages.length !== requested.length) {
   const found = new Set(pages.map(page => page.slug))
   const missing = requested.filter(slug => !found.has(slug))
