@@ -671,6 +671,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/engelhartszell.js', slug: '/places/austria/engelhartszell', name: 'Engelhartszell', lat: '48.505735', lon: '13.733079', mapLat: '48.502600', mapLon: '13.733700', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/pesenbachtal-kerzenstein.js', slug: '/places/austria/pesenbachtal-kerzenstein', name: 'Pesenbachtal a Kerzenstein', lat: '48.387778', lon: '14.055', mapLat: '48.387778', mapLon: '14.055', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/schwanenstadt.js', slug: '/places/austria/schwanenstadt', name: 'Schwanenstadt', lat: '48.05425', lon: '13.772583', mapLat: '48.05425', mapLon: '13.772583', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/attnang-puchheim.js', slug: '/places/austria/attnang-puchheim', name: 'Attnang-Puchheim', lat: '47.99964', lon: '13.71428', mapLat: '47.99964', mapLon: '13.71428', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
