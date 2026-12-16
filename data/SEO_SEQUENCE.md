@@ -481,7 +481,7 @@ První společně potvrzené destinace v pořadí výroby:
 464. Faaker See — HOTOVO
 465. Gerlitzen Alpe — HOTOVO
 466. Naturpark Dobratsch a Villacher Alpenstraße – společná destinace — HOTOVO
-467. Dreiländereck – trojmezí Rakousko–Slovinsko–Itálie
+467. Dreiländereck – trojmezí Rakousko–Slovinsko–Itálie — HOTOVO
 468. Terra Mystica a Terra Montana – společná destinace
 469. Bunkermuseum Wurzenpass
 470. Rosegg – zámek, Tierpark a labyrint
