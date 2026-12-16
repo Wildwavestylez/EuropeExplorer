@@ -1,7 +1,7 @@
 {
-  "registry_version": 949,
+  "registry_version": 950,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T00:00:00.000Z",
+  "updated_at": "2026-12-16",
   "supported_languages": [
     "cs",
     "de",
@@ -32917,7 +32917,55 @@
       ],
       "editorial_notes": "Samostatná horská přírodní destinace Gerlitzen Alpe nad severním břehem jezera Ossiacher See v Korutanech; nejde o město ani podstránku obce Treffen či Arriach. Vrchol dosahuje 1 911 m (některé topografické zdroje uvádějí 1 909 m). Horský hřeben nabízí panoramatický výhled na korutanskou jezerní krajinu, Nockberge, Vysoké Taury, Karnské Alpy a Karavanky. Lanovky z Annenheimu zpřístupňují vrcholovou oblast, na svazích jsou značené turistické trasy, horské chaty a lyžařské sjezdovky; hora je také známým místem paraglidingu. Reprezentativní bod vrcholu 46.69476,13.91433; mapový výřez zoom 13. Hero fotografie: Blick von der Gerlitzen über den Ossiacher See im Nebel, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×723. Zdroje: Gerlitzen official https://www.gerlitzen.com/en/hiking ; Region Villach https://www.visitvillach.at/en/gerlitzen-alpe-mountain-experience.html ; Österreichischer Alpenverein https://www.alpenverein.at/gerlitzenhuette/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Blick_von_der_Gerlitzen_über_den_Ossiacher_See_im_Nebel,_Kärnten.jpg",
       "created_from": "SEO_SEQUENCE.md item 465"
+    },
+    {
+      "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+      "name": "Naturpark Dobratsch a Villacher Alpenstraße – společná destinace",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+      "source_file": "functions/[lang]/places/austria/naturpark-dobratsch-villacher-alpenstrasse.js",
+      "coordinates": {
+        "lat": 46.59327,
+        "lon": 13.710724
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Naturpark Dobratsch a Villacher Alpenstraße",
+        "de": "Naturpark Dobratsch und Villacher Alpenstraße",
+        "en": "Dobratsch Nature Park and Villach Alpine Road",
+        "es": "Parque natural del Dobratsch y carretera alpina de Villach",
+        "fr": "Parc naturel du Dobratsch et route alpine de Villach",
+        "it": "Parco naturale del Dobratsch e strada alpina di Villach",
+        "nl": "Naturpark Dobratsch en Villacher Alpenstraße"
+      },
+      "aliases": [
+        "Naturpark Dobratsch",
+        "Dobratsch Nature Park",
+        "Dobrač",
+        "Villacher Alpenstraße",
+        "Villach Alpine Road",
+        "Villacher Alpe",
+        "Dobratsch und Villacher Alpenstraße"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 466",
+      "editorial_notes": "Samostatná společná přírodní destinace spojující Naturpark Dobratsch a panoramatickou Villacher Alpenstraße, nikoli město ani lokální památkový cluster. Přírodní park byl vyhlášen 24. 9. 2002 jako první přírodní park v Korutanech a zahrnuje chráněné přírodní a krajinné oblasti Dobratsch, Schütt a Warmbad Villach. Dobratsch dosahuje 2 166 m; jižní svahy zahrnují rozsáhlé sesuvové území. Villacher Alpenstraße vede z Villach-Möltschach na Rosstratte, měří 16,5 km, překonává přibližně 1 200 m převýšení a končí ve výšce 1 732 m. Podél trasy jsou vyhlídky, Skywalk nad Rote Wand, alpská zahrada Villacher Alpe (10 000 m², přibližně 800 alpských rostlin) a naučné stezky. Reprezentativní bod mapy Rosstratte 46.59327,13.710724, zoom 12. Hero fotografie: Dobratsch Naturpark Villach, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0, 1280×822. Zdroje: Naturpark Dobratsch https://www.naturpark-dobratsch.at/ ; Naturpark Ausflugsziele https://www.naturpark-dobratsch.at/ausflugsziele-im-naturpark-dobratsch/ ; Villacher Alpenstraße https://www.villacher-alpenstrasse.at/en ; Region Villach https://www.visitvillach.at/en/naturpark-dobratsch.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Dobratsch_Naturpark_Villach,_Kärnten.jpg"
     }
   ],
-  "version": 860
+  "version": 861
 }
