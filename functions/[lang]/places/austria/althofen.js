@@ -151,7 +151,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'City',
       name: 'Althofen',
-      alternateName: ['Althofen in Kärnten', 'Breže'],
+      alternateName: ['Althofen in Kärnten', 'Altenhofen'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Sankt Veit an der Glan, Carinthia, Austria' },
       address: { '@type': 'PostalAddress', addressLocality: 'Althofen', addressRegion: 'Carinthia', addressCountry: 'AT' },
       geo: { '@type': 'GeoCoordinates', latitude: 46.871648, longitude: 14.470154 },
