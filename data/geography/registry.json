@@ -1,7 +1,7 @@
 {
-  "registry_version": 934,
+  "registry_version": 935,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T02:30:00Z",
+  "updated_at": "2026-12-16T22:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32254,6 +32254,52 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace – jezero Wörthersee a jeho letoviska mezi Klagenfurtem a Veldenem; nejde o město ani podstránku Klagenfurtu či některé z obcí na břehu. Jezero má plochu přibližně 19,39 km², délku 16,5 km, maximální hloubku 85,2 m a obvod pobřeží kolem 42 km; hladina leží přibližně 439 m n. m. Tyrkysové zbarvení souvisí s obsahem uhličitanu vápenatého, hloubkou a rozptylem světla. Významná letoviska: Velden, Pörtschach, Krumpendorf, Maria Wörth a Klagenfurt; severní břeh je známý promenádami a vilami Belle Époque. Rozvoj letní turistiky urychlilo železniční spojení Klagenfurt–Villach otevřené roku 1864; oblast přitahovala také Johannese Brahmse, Gustava Mahlera a Albana Berga. Reprezentativní bod jezera 46.625,14.15278; mapový výřez zoom 12. Hero fotografie: Blick zum Gebirge der Karawanken und Wörthersee, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1500×878. Zdroje: Austria Tourism https://www.austria.info/en-us/locations/lake-woerthersee/ ; Wörthersee Tourismus https://www.woerthersee.com/en/service/tourismusinformationen ; Wörthersee Info https://www.woerthersee.info/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Blick_zum_Gebirge_der_Karawanken_und_W%C3%B6rthersee%2C_K%C3%A4rnten.jpg.",
       "created_from": "SEO_SEQUENCE.md item 451"
+    },
+    {
+      "id": "at-friesach",
+      "name": "Friesach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/friesach",
+      "source_file": "functions/[lang]/places/austria/friesach.js",
+      "coordinates": {
+        "lat": 46.952139,
+        "lon": 14.405444
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friesach",
+        "de": "Friesach",
+        "en": "Friesach",
+        "es": "Friesach",
+        "fr": "Friesach",
+        "it": "Friesach",
+        "nl": "Friesach"
+      },
+      "aliases": [
+        "Friesach",
+        "Friesach in Kärnten",
+        "Friesach im Metnitztal",
+        "Friesach Carinthia",
+        "Breže"
+      ],
+      "editorial_notes": "Samostatná městská destinace, nikoli podstránka některé z korutanských památek; parent_id null a discovery_scope global. Friesach se vyvinul z dvojitého tržiště kolem roku 1180 na území salcburského a gurkského panství. Význam získal díky obchodním cestám a těžbě stříbra; je spojen s mincí Friesacher Pfennig. První městské opevnění vznikalo v první polovině 13. století; historické jádro dodnes vymezují hradby, věže, brány a vodní příkop. Nad městem leží hradní areály Petersberg a Geiersberg, Virgilienberg připomíná církevní moc salcburských arcibiskupů. Současný projekt Burgbau Friesach demonstruje středověké stavební techniky bez moderních strojů. Reprezentativní bod historického centra 46.952139,14.405444; mapový zoom 16. Hero fotografie: Granary and city moat, Friesach.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×857. Zdroje: https://friesach.gv.at/ueber-die-gemeinde ; https://friesach.gv.at/buergerservice/tourismus ; https://www.kaernten.at/reiseziele/orte/friesach/ ; https://www.bda.gv.at/dam/jcr:85eec72f-652e-422f-aca0-987113876d05/Friesach_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Granary_and_city_moat,_Friesach.jpg",
+      "created_from": "SEO_SEQUENCE.md item 452; seven-language standalone city landing page"
     }
   ],
   "version": 857
