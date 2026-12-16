@@ -1,5 +1,5 @@
 {
-  "registry_version": 929,
+  "registry_version": 930,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
@@ -31975,6 +31975,53 @@
       ],
       "editorial_notes": "Samostatná landmark stránka pro rozhlednu na vrcholu Pyramidenkogelu v obci Keutschach am See, jižně od Wörthersee. Nejde o město. Vzhledem k tomu, že Keutschach am See nemá v registru vlastní mateřskou landing page a pravidlo dovoluje mateřské stránky jen pro velká města, zůstává stránka dočasně jako neparentovaný local_cluster záznam bez lokálního nearest_eight; nesmí vstupovat do globální sítě ani dostávat smyšlený parent. Věž otevřena 2013, celková výška 100 m včetně antény, nejvyšší plošina 70,56 m; summit cca 851 m n. m. Konstrukce: 16 elipticky uspořádaných lepených modřínových nosníků, ocelové prstence a diagonální vzpěry; architekti Markus Klaura a Dietmar Kaden. Reprezentativní bod věže 46.609010,14.144940; mapový zoom 15. Hero foto: Keutschach am See - Aussichtsturm Pyramidenkogel (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.pyramidenkogel.info/en/ ; https://www.pyramidenkogel.info/en/viewing-tower/ ; https://koer-kaernten.at/projekt/aussichtsturm-pyramidenkogel ; https://commons.wikimedia.org/wiki/File:Keutschach_am_See_-_Aussichtsturm_Pyramidenkogel_(b).JPG",
       "created_from": "SEO_SEQUENCE.md item 445; seven-language standalone landmark destination page"
+    },
+    {
+      "id": "at-tscheppaschlucht",
+      "name": "Tscheppaschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/tscheppaschlucht",
+      "source_file": "functions/[lang]/places/austria/tscheppaschlucht.js",
+      "coordinates": {
+        "lat": 46.4864,
+        "lon": 14.2722
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tscheppaschlucht",
+        "de": "Tscheppaschlucht",
+        "en": "Tscheppaschlucht",
+        "es": "Tscheppaschlucht",
+        "fr": "Tscheppaschlucht",
+        "it": "Tscheppaschlucht",
+        "nl": "Tscheppaschlucht"
+      },
+      "aliases": [
+        "Čepa",
+        "Tscheppaschlucht gorge",
+        "Tscheppaschlucht Klamm",
+        "Tscheppaschlucht Ferlach",
+        "Loiblbach gorge",
+        "Gola della Tscheppa"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – soutěska v údolí Loibltal u Ferlachu, nikoli město ani podstránka Ferlachu. Nezakládat mateřskou vazbu: Ferlach je v SEO sekvenci až jako samostatná položka 450 a pravidlo mateřských stránek se vztahuje pouze na velká města. Potok Loiblbach vyhloubil vápencové a dolomitické horniny Karavanek; návštěvnická trasa měří přibližně 4,4 km, vede po zabezpečených stezkách, schodech, žebřících a mostech, hlavní vodopád Tschaukofall má výšku 26 m, trasa obsahuje více než 300 schodů a její čistá pěší doba je přibližně 1,5–3 hodiny. Reprezentativní bod soutěsky 46.486400,14.272200; mapový zoom 14. Hero foto: Tscheppaschlucht Loiblbach gorge 12072008 51.jpg, Johann Jaritz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.tscheppaschlucht-ferlach.at/ ; https://www.tscheppaschlucht-ferlach.at/ueber-uns/highlights/ ; https://www.tscheppaschlucht-ferlach.at/anfahrt/ ; https://www.tscheppaschlucht-ferlach.at/preise/ ; https://commons.wikimedia.org/wiki/File:Tscheppaschlucht_Loiblbach_gorge_12072008_51.jpg",
+      "created_from": "SEO_SEQUENCE.md item 446; seven-language standalone natural-place landing page"
     }
   ],
   "version": 857
