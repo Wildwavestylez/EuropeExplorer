@@ -1,7 +1,7 @@
 {
-  "registry_version": 919,
+  "registry_version": 920,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "supported_languages": [
     "cs",
     "de",
@@ -1801,6 +1801,7 @@
       "route": "/places/austria/kaernten",
       "source_file": "functions/[lang]/places/austria/kaernten.js",
       "destination_ids": [
+        "at-bodental-meerauge",
         "at-feldkirchen-in-kaernten",
         "at-hermagor-pressegger-see",
         "at-klagenfurt-am-woerthersee",
