@@ -489,7 +489,6 @@ První společně potvrzené destinace v pořadí výroby:
 472. Eberndorf — HOTOVO
 473. Bad Eisenkappel (Eisenkappel-Vellach) — HOTOVO
 474. Feistritz ob Bleiburg — HOTOVO
-474. Feistritz ob Bleiburg
 475. Griffen – městečko, hrad a krápníková jeskyně
 476. Bad St. Leonhard im Lavanttal
 477. St. Andrä im Lavanttal
