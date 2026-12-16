@@ -22,7 +22,7 @@ function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
 
-const LANGS = {
+const LANGS ={
   "cs": {
     "locale": "cs_AT",
     "region": "Štýrsko",
@@ -67,7 +67,7 @@ const LANGS = {
     "relatedIntro": "Entdecken Sie weitere Orte in der Umgebung und in Europa.",
     "landmarksHeading": "Sehenswürdigkeiten in Eisenerz",
     "landmarksIntro": "Eigene Führer zu den bedeutenden Orten der Stadt werden nach und nach ergänzt.",
-    "story": "Eisenerz liegt in einem engen Gebirgstal am Fuß des Erzbergs, dessen terrassierte Flanken wie ein riesiger Tagebau wirken. Eisenerz wurde hier bereits im frühen Mittelalter gewonnen; die örtliche Chronik nennt 712 als frühe schriftliche Erwähnung des Abbaus. Das Eisen prägte nicht nur die Wirtschaft, sondern auch das Stadtbild. Am Bergmannsplatz steht das Alte Rathaus mit Sgraffitodekor, daneben erinnern Arkadenhöfe und prächtige Häuser an die früheren Radmeister. Der 1581 errichtete Schichtturm eröffnet den Blick über die Dächer der Stadt und hinauf zum Erzberg. Über der Altstadt erhebt sich die mächtige Wehrkirche St. Oswald, deren Vorgänger bereits im 13. Jahrhundert erwähnt wurde."
+    "story": "Eisenerz liegt in einem engen Gebirgstal am Fuß des Erzbergs, dessen terrassierte Flanken wie ein riesiger Tagebau wirken. Eisenerz wurde hier bereits im frühen Mittelalter gewonnen; die örtliche Chronik nennt 712 als frühe schriftliche Erwähnung des Abbaus. Das Eisen prägte nicht nur die Wirtschaft, sondern auch das Stadtbild. Am Bergmannsplatz steht das Alte Rathaus mit Sgraffitodekor, daneben erinnern Arkadenhöfe und prächtige Häuser an die früheren Radmeister. Der 1581 errichtete Schichtturm eröffnet den Blick über die Dächer der Stadt und hinauf zum Erzberg. Über der Altstadt erhebt sich die mächtige Wehrkirche St. Oswald, deren Vorgänger bereits im 13. Jahrhundert erwähnt wurde. Noch heute prägt der Berg die Identität des Ortes und der gesamten Eisenstraße."
   },
   "en": {
     "locale": "en_AT",
@@ -159,7 +159,7 @@ const LANGS = {
     "relatedIntro": "Scopri altri luoghi nei dintorni e in tutta Europa.",
     "landmarksHeading": "Monumenti e luoghi di Eisenerz",
     "landmarksIntro": "Le guide dedicate ai principali luoghi della città saranno aggiunte gradualmente.",
-    "story": "Eisenerz sorge in una stretta valle alpina ai piedi dell’Erzberg, le cui terrazze ricordano una gigantesca miniera a cielo aperto. Il minerale di ferro veniva estratto già nell’alto Medioevo; la cronaca locale indica il 712 come antica testimonianza scritta dell’attività. Questa ricchezza ha modellato l’economia e l’aspetto della città. Attorno a Bergmannsplatz, il vecchio municipio mostra decorazioni a sgraffito, mentre cortili porticati e dimore ricordano gli antichi imprenditori minerari. La torre Schichtturm, costruita nel 1581, offre una vista sui tetti e sull’Erzberg. Sopra il centro si innalza la poderosa chiesa fortificata di San Osvaldo, citata già nel XIII secolo."
+    "story": "Eisenerz sorge in una stretta valle alpina ai piedi dell’Erzberg, le cui terrazze ricordano una gigantesca miniera a cielo aperto. Il minerale di ferro veniva estratto già nell’alto Medioevo; la cronaca locale indica il 712 come antica testimonianza scritta dell’attività. Questa ricchezza ha modellato l’economia e l’aspetto della città. Attorno a Bergmannsplatz, il vecchio municipio mostra decorazioni a sgraffito, mentre cortili porticati e dimore ricordano gli antichi imprenditori minerari. La torre Schichtturm, costruita nel 1581, offre una vista sui tetti e sull’Erzberg. Sopra il centro si innalza la poderosa chiesa fortificata di San Osvaldo, citata già nel XIII secolo. Ancora oggi la montagna definisce l’identità della città e dell’intera Via del Ferro."
   },
   "nl": {
     "locale": "nl_AT",
