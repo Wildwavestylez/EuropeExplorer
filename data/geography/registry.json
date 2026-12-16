@@ -1,7 +1,7 @@
 {
-  "registry_version": 1007,
+  "registry_version": 1008,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T13:29:30.000Z",
+  "updated_at": "2026-12-16T13:45:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35679,6 +35679,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Anton-Bruckner-Geburtshaus / Anton-Bruckner-Museum, Augustinerstraße 3, 48.209443, 14.291004, zoom 17. Anton Bruckner se zde narodil 4. 9. 1824 v tehdejším školním domě; rodina zde žila do roku 1837. Bývalá škola dnes hostí Anton-Bruckner-Museum s osobními předměty, rukopisy a nástroji. Dalšími místními prvky jsou farní kostel sv. Valentina, barokní farní dvůr a přibližně devítikilometrová Symfonická stezka do St. Florianu. Hero fotografie: Anton-Bruckner-Geburtshaus Ansfelden.jpg, autor Laser632, Wikimedia Commons, CC BY-SA 3.0 AT, 960×807. Zdroje: Stadtgemeinde Ansfelden – Anton Bruckner, https://www.ansfelden.at/freizeit-sport-und-kultur/anton-bruckner ; Stadtgemeinde Ansfelden – Sehenswürdigkeiten, https://www.ansfelden.at/freizeit-sport-und-kultur/sehenswuerdigkeiten ; Stadtgemeinde Ansfelden – Symphoniewanderweg, https://www.ansfelden.at/freizeit-kultur-sport/wanderwege/symphoniewanderweg ; Wikimedia Commons – Anton-Bruckner-Geburtshaus Ansfelden.jpg, https://commons.wikimedia.org/wiki/File:Anton-Bruckner-Geburtshaus_Ansfelden.jpg",
       "created_from": "SEO_SEQUENCE.md item 526; seven-language city landing page"
+    },
+    {
+      "id": "at-leonding",
+      "name": "Leonding",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/leonding",
+      "source_file": "functions/[lang]/places/austria/leonding.js",
+      "coordinates": {
+        "lat": 48.2796,
+        "lon": 14.2487
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leonding",
+        "de": "Leonding",
+        "en": "Leonding",
+        "es": "Leonding",
+        "fr": "Leonding",
+        "it": "Leonding",
+        "nl": "Leonding"
+      },
+      "aliases": [
+        "Leonding",
+        "Stadtgemeinde Leonding",
+        "Leonding, Oberösterreich",
+        "Leonding, Upper Austria",
+        "4060 Leonding"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Stadtplatz / kostel sv. Michaela a 44er Haus, 48.2796, 14.2487, zoom 17. Název Leonding je písemně doložen na počátku 11. století; archeologické nálezy dokládají osídlení od doby kamenné a bronzové po římskou éru. Kostel sv. Michaela, radnice a 44er Haus tvoří historické centrum. 44er Haus bylo dokončeno roku 1832 jako škola; 8. 7. 1850 zde vznikla první obecní správa, dnes budova hostí galerii současného umění. Turm 9 je jednou z maximiliánských pevnostních věží systému kolem Lince, budovaného ve 30. letech 19. století. Na dnešním území Leondingu stálo původně devět věží, čtyři se dochovaly; Turm 9 hostí městské muzeum od roku 1999. Město má kulturní stezky: Stadtwanderweg (4 km), Turmwanderweg (6,2 km) a Kürnbergwanderweg. Hero fotografie: Linzer Turmlinie Turm 9.jpg, autor Dralon, Wikimedia Commons, CC BY-SA 2.0, 3272×1673. Zdroje: Stadt Leonding – Über Leonding, https://www.leonding.at/service/ueber-leonding ; Stadt Leonding – Kulturwanderwege, https://www.leonding.at/kultur-events/kulturwanderwege ; Oberösterreich Tourismus – Leonding, https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001053/leonding.html ; Wikimedia Commons – Linzer Turmlinie Turm 9.jpg, https://commons.wikimedia.org/wiki/File:Linzer_Turmlinie_Turm_9.jpg",
+      "created_from": "SEO_SEQUENCE.md item 527; seven-language city landing page"
     }
   ],
   "version": 885
