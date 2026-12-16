@@ -10,6 +10,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/weissensee.js', slug: '/places/austria/weissensee', name: 'Weißensee', lat: '46.71795', lon: '13.29024', mapLat: '46.71795', mapLon: '13.29024', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/bad-kleinkirchheim.js', slug: '/places/austria/bad-kleinkirchheim', name: 'Bad Kleinkirchheim', lat: '46.813762', lon: '13.792475', mapLat: '46.813762', mapLon: '13.792475', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/millstaetter-see-stift-millstatt.js', slug: '/places/austria/millstaetter-see-stift-millstatt', name: 'Lake Millstatt and Millstatt Abbey', lat: '46.794167', lon: '13.581667', mapLat: '46.794167', mapLon: '13.581667', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/maria-woerth.js', slug: '/places/austria/maria-woerth', name: 'Maria Wörth', lat: '46.617742', lon: '14.163542', mapLat: '46.617742', mapLon: '14.163542', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/maria-saal.js', slug: '/places/austria/maria-saal', name: 'Maria Saal', lat: '46.681147', lon: '14.346264', mapLat: '46.681147', mapLon: '14.346264', entityType: 'Church', storyMinLength: 700, storyMaxLength: 800 },
