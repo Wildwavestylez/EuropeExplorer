@@ -1,5 +1,6 @@
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/schwarzenbersky-plavebni-kanal'
+// Independent cross-border landmark: the canal spans several settlements and has no single parent city.
 const CENTER = { lat: '48.8190775', lon: '13.8729061', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY = {
