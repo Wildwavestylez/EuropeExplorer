@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-spital-am-pyhrn",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Národní park Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almtal – Almsee a Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Cisterciácký klášter Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "de": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Nationalpark Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almtal – Almsee und Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Stift Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "en": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Kalkalpen National Park",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Alm Valley – Almsee and Cumberland Wildlife Park",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Schlierbach Abbey",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "es": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Parque nacional Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Valle del Alm – Almsee y Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abadía de Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Parc national des Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Vallée de l’Alm – Almsee et Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abbaye de Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "it": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Parco nazionale Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Valle dell’Alm – Almsee e Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abbazia di Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Nationaal Park Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almdal – Almsee en Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abdij van Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ]
+  }
+}
