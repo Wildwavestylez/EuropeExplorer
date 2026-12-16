@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-schloss-hartheim",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögener Schlinge",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögener Schlinge",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögen Oxbow",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Meandro de Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Méandre de Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Meandro di Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögenbocht",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}
