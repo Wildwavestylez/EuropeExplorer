@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-almtal-almsee-cumberland-wildpark",
+      "name": "Almtal – Almsee a Cumberland Wildpark",
+      "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.7794,
+        "lon": 13.952
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Almtal – Almsee a Cumberland Wildpark",
+        "de": "Almtal – Almsee und Cumberland Wildpark",
+        "en": "Alm Valley – Almsee and Cumberland Wildlife Park",
+        "es": "Valle del Alm – Almsee y Cumberland Wildpark",
+        "fr": "Vallée de l’Alm – Almsee et Cumberland Wildpark",
+        "it": "Valle dell’Alm – Almsee e Cumberland Wildpark",
+        "nl": "Almdal – Almsee en Cumberland Wildpark"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bad-goisern-am-hallstaettersee",
       "name": "Bad Goisern am Hallstättersee",
       "route": "/places/austria/bad-goisern-am-hallstaettersee",
