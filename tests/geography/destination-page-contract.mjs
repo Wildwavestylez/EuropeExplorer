@@ -653,6 +653,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/nationalpark-kalkalpen.js', slug: '/places/austria/nationalpark-kalkalpen', name: 'Kalkalpen National Park', lat: '47.79', lon: '14.3736', mapLat: '47.79', mapLon: '14.3736', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/spital-am-pyhrn.js', slug: '/places/austria/spital-am-pyhrn', name: 'Spital am Pyhrn', lat: '47.66638', lon: '14.34141', mapLat: '47.666380', mapLon: '14.341410', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/enns.js', slug: '/places/austria/enns', name: 'Enns', lat: '48.214234', lon: '14.479530', mapLat: '48.214234', mapLon: '14.479530', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/obernberg-am-inn.js', slug: '/places/austria/obernberg-am-inn', name: 'Obernberg am Inn', lat: '48.321698', lon: '13.335509', mapLat: '48.321698', mapLon: '13.335509', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -1,7 +1,7 @@
 {
-  "registry_version": 1017,
+  "registry_version": 1018,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T16:00:00.000Z",
+  "updated_at": "2026-12-16T16:08:14.546Z",
   "supported_languages": [
     "cs",
     "de",
@@ -804,6 +804,54 @@
       "discovery_scope": "global",
       "created_from": "SEO_SEQUENCE.md item 458; seven-language standalone city landing page",
       "editorial_notes": "Samostatná městská stránka obce Bad Kleinkirchheim; nejde o mateřskou stránku jiného místa ani o samostatnou stránku termálních lázní. Reprezentativní bod je v centrální části obce (46.813762, 13.792475), mapový zoom 15. Obecní údaje: 74,05 km², 1 657 obyvatel (1/2025), 1 087 m n. m., devět sídel. První písemná zmínka o Chirchem je z roku 1166; kaple sv. Kateřiny nad termálním pramenem v části Bach byla postavena roku 1492. Bad Kleinkirchheim je známé také lyžařskými závody Světového poháru a Franzem Klammerem. Hero fotografie: Bkk st kathrein.jpg, Popie, Wikimedia Commons, CC BY-SA 3.0, 1677×1602. Zdroje: https://bad-kleinkirchheim.gv.at/unser-bad-kleinkirchheim/ueber-die-gemeinde ; https://www.visitcarinthia.at/destinations/places/bad-kleinkirchheim/ ; https://www.seeundberg.at/user_upload_BKK/user_upload/Dokumente/Pressetexte/Sommer_2020/2020_Sommer_Daten_Fakten_Bad_Kleinkirchheim.pdf ; https://commons.wikimedia.org/wiki/File:Bkk_st_kathrein.jpg"
+    },
+    {
+      "id": "at-bad-kreuzen",
+      "name": "Bad Kreuzen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-kreuzen",
+      "source_file": "functions/[lang]/places/austria/bad-kreuzen.js",
+      "coordinates": {
+        "lat": 48.26658,
+        "lon": 14.80741
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kreuzen",
+        "de": "Bad Kreuzen",
+        "en": "Bad Kreuzen",
+        "es": "Bad Kreuzen",
+        "fr": "Bad Kreuzen",
+        "it": "Bad Kreuzen",
+        "nl": "Bad Kreuzen"
+      },
+      "aliases": [
+        "Bad Kreuzen",
+        "Marktgemeinde Bad Kreuzen",
+        "Bad Kreuzen, Oberösterreich",
+        "Bad Kreuzen, Upper Austria",
+        "Bad Kreuzen, Austria",
+        "Kurort Bad Kreuzen",
+        "Bad Kreuzen Marktgemeinde"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Perg v Horním Rakousku; není rodičem okolních sídel ani samostatných landmark stránek. Kreuzen je doloženo roku 1147, tržní právo získalo roku 1482 a označení Bad se používá od 1973; vodoléčebný ústav vznikl 1846. Wolfsschlucht byla místem historických vodních procedur a dnes jí vede přírodní a kulturní naučná stezka. Burg Kreuzen má podle tradice počátky kolem roku 900, první majitel Pilgrim von Creutzen je doložen 1125; rozsáhlý požár ji poškodil 1880 a část areálu byla obnovena. Reprezentativní bod centra: 48.266580,14.807410; mapový výřez zoom 14 zahrnuje obec i hradní a soutěskovou oblast. Hero fotografie: Bad Kreuzen - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4800×2700. Zdroje: https://bad-kreuzen.at/Geschichte_des_Ortes ; https://www.bad-kreuzen.at/Unser_Bad_Kreuzen/Tourismus_Wandern ; https://www.burg-kreuzen.at/geschichte/ ; https://www.wolfsschlucht.at/geschichte/ ; https://www.wolfsschlucht.at/ ; https://commons.wikimedia.org/wiki/File:Bad_Kreuzen_-_Ortsansicht.JPG",
+      "created_from": "SEO_SEQUENCE.md item 535; seven-language city landing page"
     },
     {
       "id": "at-bad-loipersdorf",
@@ -7886,6 +7934,55 @@
       "created_from": "SEO_SEQUENCE.md item 532; seven-language city landing page"
     },
     {
+      "id": "at-mauthausen-memorial",
+      "name": "Mauthausen Memorial",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mauthausen-memorial",
+      "source_file": "functions/[lang]/places/austria/mauthausen-memorial.js",
+      "coordinates": {
+        "lat": 48.25754,
+        "lon": 14.50064
+      },
+      "parent_id": "at-mauthausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Památník Mauthausen",
+        "de": "KZ-Gedenkstätte Mauthausen",
+        "en": "Mauthausen Memorial",
+        "es": "Memorial de Mauthausen",
+        "fr": "Mémorial de Mauthausen",
+        "it": "Memoriale di Mauthausen",
+        "nl": "Mauthausen Memorial"
+      },
+      "aliases": [
+        "KZ-Gedenkstätte Mauthausen",
+        "Mauthausen Memorial",
+        "Mauthausen Concentration Camp Memorial",
+        "KZ Mauthausen",
+        "Gedenkstätte Mauthausen",
+        "Mauthausen Memorial Site"
+      ],
+      "editorial_notes": "Samostatná pamětní a vzdělávací destinace v lokálním památkovém clusteru města Mauthausen; nejde o městskou stránku ani součást globální evropské nearest-eight sítě. Reprezentativní bod označuje hlavní vstupní budovu areálu, 48.25754, 14.50064; mapový deep link používá zoom 17. Nacistický koncentrační tábor fungoval v letech 1938–1945 a Mauthausen byl centrem systému více než 40 pobočných táborů. Oficiální instituce uvádí přibližně 190 000 vězněných a nejméně 90 000 zavražděných. Sovětské okupační úřady předaly areál Rakouské republice 20. 6. 1947; veřejný památník byl otevřen roku 1949. Síň jmen byla otevřena roku 2013. Hero fotografie: Eingangsgebäude mit Haupttor KZ Mauthausen 2014.jpg, Dnalor 01, Wikimedia Commons, CC BY-SA 3.0 AT, 3194×2566. Zdroje: https://www.mauthausen-memorial.org/en/Visit/The-Mauthausen-Memorial ; https://www.mauthausen-memorial.org/en/History/History-of-the-Memorial/History-of-the-Mauthausen-Memorial ; https://www.mauthausen-memorial.org/en/Visit/Visitor-Information ; https://www.mauthausen-memorial.org/en/Visit/Visitor-Information/How-to-get-here ; https://commons.wikimedia.org/wiki/File:Eingangsgeb%C3%A4ude_mit_Haupttor_KZ_Mauthausen_2014.jpg",
+      "created_from": "SEO_SEQUENCE.md item 533",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "at-mauthner-klamm",
       "name": "Mauthner Klamm",
       "country_code": "AT",
@@ -8886,6 +8983,53 @@
       "editorial_notes": "Městská destinace na severním břehu Neziderského jezera, sídlo okresní správy. První známá písemná zmínka 1209 jako Sumbotheil; později Niusidel. Tržní právo 1517, městská práva 1926. Tabor-Ruine je středověká stavba ze 14./15. století; původní funkce (obytný hrad nebo obranná věž) není jistá. Roku 1708 byla opevněna během kuruckého povstání a zničena. Kalvarienberg je přírodní památka s křížovou cestou a kaplí; městská síť pěších tras přesahuje 20 km. Reprezentativní bod: Hauptplatz 47.9491367,16.8419371; mapový výřez 47.950200,16.841300 zoom 15. Hero foto: Neusiedl am See, Ausztria - panoramio.jpg, autor SamuT, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/stadtgeschichte/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/ruine-tabor/ ; https://www.neusiedlamsee.at/tourismus/sport-freizeit/wandern/ ; https://www.neusiedlamsee.at/tourismus/kunst-kultur/kalvarienberg/ ; https://www.neusiedlamsee.at/stadtleben/infos-zur-stadt/zahlen-fakten/ ; https://commons.wikimedia.org/wiki/File:Neusiedl_am_See,_Ausztria_-_panoramio.jpg.",
       "created_from": "SEO_SEQUENCE.md item 355",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-obernberg-am-inn",
+      "name": "Obernberg am Inn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/obernberg-am-inn",
+      "source_file": "functions/[lang]/places/austria/obernberg-am-inn.js",
+      "coordinates": {
+        "lat": 48.321698,
+        "lon": 13.335509
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Obernberg am Inn",
+        "de": "Obernberg am Inn",
+        "en": "Obernberg am Inn",
+        "es": "Obernberg am Inn",
+        "fr": "Obernberg am Inn",
+        "it": "Obernberg am Inn",
+        "nl": "Obernberg am Inn"
+      },
+      "aliases": [
+        "Obernberg am Inn",
+        "Obernberg",
+        "Markt Obernberg",
+        "Obernberg am Inn, Oberösterreich",
+        "Obernberg am Inn, Upper Austria",
+        "Obernberg am Inn, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Ried im Innkreis v Horním Rakousku, bez mateřské stránky pro malé obce. Historické prameny obce uvádějí pevnost Obernperge roku 955, přechod pod pasovské biskupství roku 1192 a tržní právo roku 1276. Velký požár roku 1640 zničil téměř celý trh a kostel; dnešní náměstí charakterizují barokní a rokokové fasády domů Wörndlehaus, Apothekerhaus a Schiffmeisterhaus spojené s Johannem Baptistou Modlerem. Burg Obernberg dnes zahrnuje Kunsthaus, zahradu, sokolnictví a vyhlídkovou věž eINNblick. Anton Reidinger zde působil jako kněz a napsal píseň „Es wird scho glei dumpa“. Reprezentativní bod historického náměstí: 48.321698, 13.335509; mapový výřez zoom 17. Hero fotografie: Obernberg aI Marktplatz mit Kirche.jpg, Isiwal, Wikimedia Commons, CC BY-SA 3.0 AT, 6000×4000; použitý náhled 1280×853. Zdroje: https://www.obernberg.at/Leben_in_Obernberg/Geschichtliches/Geschichtliche_Jahreszahlen ; https://www.oberoesterreich.at/service/reise-ideen/oesterreich-stadt-ort/detail/430001108/obernberg-am-inn.html ; https://commons.wikimedia.org/wiki/File:Obernberg_aI_Marktplatz_mit_Kirche.jpg",
+      "created_from": "SEO_SEQUENCE.md item 536; seven-language city landing page"
     },
     {
       "id": "at-oberpullendorf",
@@ -36007,103 +36151,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-mauthausen-memorial",
-      "name": "Mauthausen Memorial",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/mauthausen-memorial",
-      "source_file": "functions/[lang]/places/austria/mauthausen-memorial.js",
-      "coordinates": {
-        "lat": 48.25754,
-        "lon": 14.50064
-      },
-      "parent_id": "at-mauthausen",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Památník Mauthausen",
-        "de": "KZ-Gedenkstätte Mauthausen",
-        "en": "Mauthausen Memorial",
-        "es": "Memorial de Mauthausen",
-        "fr": "Mémorial de Mauthausen",
-        "it": "Memoriale di Mauthausen",
-        "nl": "Mauthausen Memorial"
-      },
-      "aliases": [
-        "KZ-Gedenkstätte Mauthausen",
-        "Mauthausen Memorial",
-        "Mauthausen Concentration Camp Memorial",
-        "KZ Mauthausen",
-        "Gedenkstätte Mauthausen",
-        "Mauthausen Memorial Site"
-      ],
-      "editorial_notes": "Samostatná pamětní a vzdělávací destinace v lokálním památkovém clusteru města Mauthausen; nejde o městskou stránku ani součást globální evropské nearest-eight sítě. Reprezentativní bod označuje hlavní vstupní budovu areálu, 48.25754, 14.50064; mapový deep link používá zoom 17. Nacistický koncentrační tábor fungoval v letech 1938–1945 a Mauthausen byl centrem systému více než 40 pobočných táborů. Oficiální instituce uvádí přibližně 190 000 vězněných a nejméně 90 000 zavražděných. Sovětské okupační úřady předaly areál Rakouské republice 20. 6. 1947; veřejný památník byl otevřen roku 1949. Síň jmen byla otevřena roku 2013. Hero fotografie: Eingangsgebäude mit Haupttor KZ Mauthausen 2014.jpg, Dnalor 01, Wikimedia Commons, CC BY-SA 3.0 AT, 3194×2566. Zdroje: https://www.mauthausen-memorial.org/en/Visit/The-Mauthausen-Memorial ; https://www.mauthausen-memorial.org/en/History/History-of-the-Memorial/History-of-the-Mauthausen-Memorial ; https://www.mauthausen-memorial.org/en/Visit/Visitor-Information ; https://www.mauthausen-memorial.org/en/Visit/Visitor-Information/How-to-get-here ; https://commons.wikimedia.org/wiki/File:Eingangsgeb%C3%A4ude_mit_Haupttor_KZ_Mauthausen_2014.jpg",
-      "created_from": "SEO_SEQUENCE.md item 533",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-bad-kreuzen",
-      "name": "Bad Kreuzen",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bad-kreuzen",
-      "source_file": "functions/[lang]/places/austria/bad-kreuzen.js",
-      "coordinates": {
-        "lat": 48.26658,
-        "lon": 14.80741
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Kreuzen",
-        "de": "Bad Kreuzen",
-        "en": "Bad Kreuzen",
-        "es": "Bad Kreuzen",
-        "fr": "Bad Kreuzen",
-        "it": "Bad Kreuzen",
-        "nl": "Bad Kreuzen"
-      },
-      "aliases": [
-        "Bad Kreuzen",
-        "Marktgemeinde Bad Kreuzen",
-        "Bad Kreuzen, Oberösterreich",
-        "Bad Kreuzen, Upper Austria",
-        "Bad Kreuzen, Austria",
-        "Kurort Bad Kreuzen",
-        "Bad Kreuzen Marktgemeinde"
-      ],
-      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Perg v Horním Rakousku; není rodičem okolních sídel ani samostatných landmark stránek. Kreuzen je doloženo roku 1147, tržní právo získalo roku 1482 a označení Bad se používá od 1973; vodoléčebný ústav vznikl 1846. Wolfsschlucht byla místem historických vodních procedur a dnes jí vede přírodní a kulturní naučná stezka. Burg Kreuzen má podle tradice počátky kolem roku 900, první majitel Pilgrim von Creutzen je doložen 1125; rozsáhlý požár ji poškodil 1880 a část areálu byla obnovena. Reprezentativní bod centra: 48.266580,14.807410; mapový výřez zoom 14 zahrnuje obec i hradní a soutěskovou oblast. Hero fotografie: Bad Kreuzen - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4800×2700. Zdroje: https://bad-kreuzen.at/Geschichte_des_Ortes ; https://www.bad-kreuzen.at/Unser_Bad_Kreuzen/Tourismus_Wandern ; https://www.burg-kreuzen.at/geschichte/ ; https://www.wolfsschlucht.at/geschichte/ ; https://www.wolfsschlucht.at/ ; https://commons.wikimedia.org/wiki/File:Bad_Kreuzen_-_Ortsansicht.JPG",
-      "created_from": "SEO_SEQUENCE.md item 535; seven-language city landing page"
     }
   ],
   "version": 887
