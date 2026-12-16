@@ -18,7 +18,7 @@ const destination = registry.destinations.find(item => item.id === id)
 const contract = CURRENT_DESTINATION_PAGES.find(item => item.slug === slug)
 const photo = 'https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Meerauge_20180624_03.jpg'
 
-test('Ossiacher See and Stift Ossiach are one independent global destination cluster', () => {
+test('Bodental and Meerauge are one independent global destination cluster', () => {
   assert.ok(destination)
   assert.equal(destination.name, 'Bodental a Meerauge – společná destinace')
   assert.equal(destination.type, 'destination_cluster')
@@ -48,7 +48,7 @@ test('All seven localized pages satisfy the shared SSR contract and story length
     assert.ok(html.includes('Uoaei1') && html.includes('CC BY-SA 4.0'), locale + ': photo attribution and licence')
     assert.ok(html.includes('"latitude":46.471775,"longitude":14.217741'), locale + ': structured coordinates')
     const destinationFact = 'Märchenwiese'
-    assert.ok(html.includes(destinationFact), locale + ': festival history')
+    assert.ok(html.includes(destinationFact), locale + ': local valley destination fact')
     const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)?.[1]
     assert.ok(story, locale + ': editorial story')
     const decoded = story.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
@@ -59,7 +59,7 @@ test('All seven localized pages satisfy the shared SSR contract and story length
   }
 })
 
-test('Ossiacher See and Stift Ossiach participate in the Europe-wide nearest-eight network', async () => {
+test('Bodental and Meerauge participate in the Europe-wide nearest-eight network', async () => {
   assert.deepEqual(Object.keys(relations.locales), SUPPORTED_DESTINATION_LOCALES)
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.equal(relations.locales[locale].length, 8, locale + ': eight global neighbours')
@@ -74,11 +74,11 @@ test('The verified lake-and-abbey photograph is present in the generated destina
     filePage: photo,
     author: 'Uoaei1',
     license: 'CC BY-SA 4.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
   })
 })
 
-test('Ossiacher See and Stift Ossiach have all seven localized sitemap URLs', () => {
+test('Bodental and Meerauge have all seven localized sitemap URLs', () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale)
   }
