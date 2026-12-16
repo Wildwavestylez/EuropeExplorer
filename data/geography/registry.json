@@ -1,7 +1,7 @@
 {
-  "registry_version": 1006,
+  "registry_version": 1007,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T13:30:00.000Z",
+  "updated_at": "2026-12-16T13:25:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35633,6 +35633,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace Enns v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické náměstí Hauptplatz u Stadtturm: 48.214234, 14.479530, map zoom 17 (souřadnice objektu doložené metadaty fotografie Wikimedia Commons). Římský legionářský tábor Lauriacum měl stavbu dokončenou roku 205; město Enns získalo 22. dubna 1212 městské právo a dochovaná listina je nejstarším zachovaným městským právním dokumentem Rakouska. Opevnění začalo vznikat 1193/94. Stadtturm vysoký téměř 60 m byl postaven jako zvonice a strážní věž v letech 1564–1568, architektonicky spojuje pozdní gotiku a renesanci; na galerii vede 157 schodů. Bývalá radnice na Hauptplatz 19 hostí Museum Lauriacum. Hero fotografie: Enns - Hauptplatz mit Stadtturm.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×677. Mapové pokrytí této oblasti nebylo v dostupných projektových datech doloženo, proto support text používá stav not_mapped. Zdroje: Stadtgemeinde Enns – Stadtgeschichte, https://www.enns.at/Unser_Enns/Stadtgeschichte ; Ennser Museen – Museum Lauriacum, https://enns-museen.at/ ; Wikimedia Commons – Enns - Hauptplatz mit Stadtturm.JPG, https://commons.wikimedia.org/wiki/File:Enns_-_Hauptplatz_mit_Stadtturm.JPG",
       "created_from": "SEO_SEQUENCE.md item 525; seven-language city landing page"
+    },
+    {
+      "id": "at-ansfelden",
+      "name": "Ansfelden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ansfelden",
+      "source_file": "functions/[lang]/places/austria/ansfelden.js",
+      "coordinates": {
+        "lat": 48.209443,
+        "lon": 14.291004
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ansfelden",
+        "de": "Ansfelden",
+        "en": "Ansfelden",
+        "es": "Ansfelden",
+        "fr": "Ansfelden",
+        "it": "Ansfelden",
+        "nl": "Ansfelden"
+      },
+      "aliases": [
+        "Ansfelden",
+        "Ansfelden, Oberösterreich",
+        "Ansfelden, Upper Austria",
+        "Stadtgemeinde Ansfelden",
+        "4052 Ansfelden"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Anton-Bruckner-Geburtshaus / Anton-Bruckner-Museum, Augustinerstraße 3, 48.209443, 14.291004, zoom 17. Anton Bruckner se zde narodil 4. 9. 1824 v tehdejším školním domě; rodina zde žila do roku 1837. Bývalá škola dnes hostí Anton-Bruckner-Museum s osobními předměty, rukopisy a nástroji. Dalšími místními prvky jsou farní kostel sv. Valentina, barokní farní dvůr a přibližně devítikilometrová Symfonická stezka do St. Florianu. Hero fotografie: Anton-Bruckner-Geburtshaus Ansfelden.jpg, autor Laser632, Wikimedia Commons, CC BY-SA 3.0 AT, 960×807. Zdroje: Stadtgemeinde Ansfelden – Anton Bruckner, https://www.ansfelden.at/freizeit-sport-und-kultur/anton-bruckner ; Stadtgemeinde Ansfelden – Sehenswürdigkeiten, https://www.ansfelden.at/freizeit-sport-und-kultur/sehenswuerdigkeiten ; Stadtgemeinde Ansfelden – Symphoniewanderweg, https://www.ansfelden.at/freizeit-kultur-sport/wanderwege/symphoniewanderweg ; Wikimedia Commons – Anton-Bruckner-Geburtshaus Ansfelden.jpg, https://commons.wikimedia.org/wiki/File:Anton-Bruckner-Geburtshaus_Ansfelden.jpg",
+      "created_from": "SEO_SEQUENCE.md item 526; seven-language city landing page"
     }
   ],
   "version": 885
