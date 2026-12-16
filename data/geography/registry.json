@@ -1,7 +1,7 @@
 {
-  "registry_version": 959,
+  "registry_version": 960,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T06:40:00+01:00",
+  "updated_at": "2026-12-16T07:10:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -33395,6 +33395,52 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 475; seven-language city landing page",
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Völkermarkt v jižních Korutanech, nikoli mateřská stránka pro menší sídla ani samostatná stránka památky. Místo je písemně doloženo roku 822 jako Crivina, tehdy majetek kláštera Innichen. Hrad Griffen byl vybudován bamberkými biskupy pravděpodobně v první polovině 12. století; poprvé je doložen roku 1160. Griffenská krápníková jeskyně se nachází uvnitř Schlossbergu, byla objevena v závěru druhé světové války a zpřístupněna roku 1956; nálezy kostí jeskynních medvědů, obřích jelenů a srstnatých nosorožců a ohnišť dokládají dávnou faunu a lidskou přítomnost. Jeskyně je známá barevností krápníků. Griffen je rodištěm spisovatele Petera Handkeho; jeho archiv a výstava jsou ve Stift Griffen. Vyhlídková plošina Jauntalblick ze skla a oceli byla otevřena v květnu 2024 přímo nad skalní stěnou Schlossbergu. Reprezentativní bod města: 46.70444,14.73278; mapový výřez zaměřen na Schlossberg: 46.70396,14.73067, zoom 15. Hero fotografie: Griffen - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený 1280×739 thumbnail. Zdroje: https://www.griffen.gv.at/Peter_Handke/Griffen/Griffen_Geschichte ; https://www.griffen.gv.at/Schlossberg_Griffen_1 ; https://www.kaernten.at/reiseziele/orte/griffen/ ; https://commons.wikimedia.org/wiki/File:Griffen_-_Ortsansicht.JPG"
+    },
+    {
+      "id": "at-bad-st-leonhard-im-lavanttal",
+      "name": "Bad St. Leonhard im Lavanttal",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+      "source_file": "functions/[lang]/places/austria/bad-st-leonhard-im-lavanttal.js",
+      "coordinates": {
+        "lat": 46.963203,
+        "lon": 14.78986
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad St. Leonhard im Lavanttal",
+        "de": "Bad St. Leonhard im Lavanttal",
+        "en": "Bad St. Leonhard im Lavanttal",
+        "es": "Bad St. Leonhard im Lavanttal",
+        "fr": "Bad St. Leonhard im Lavanttal",
+        "it": "Bad St. Leonhard im Lavanttal",
+        "nl": "Bad St. Leonhard im Lavanttal"
+      },
+      "aliases": [
+        "Bad Sankt Leonhard im Lavanttal",
+        "Bad St. Leonhard i. Lav.",
+        "St. Leonhard im Lavanttal",
+        "Bad Sankt Leonhard",
+        "Bad St Leonhard"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 476; seven-language city landing page",
+      "editorial_notes": "Samostatná městská destinace v horním Lavanttal, okrese Wolfsberg v Korutanech; nikoli mateřská stránka pro menší sídla ani samostatná stránka památky. Město vzniklo kolem kostela sv. Leonarda založeného biskupem Ottou z Bamberku na počátku 12. století. První písemná zmínka o farnosti pochází z roku 1287; listina z roku 1311 uvádí hrad a město St. Leonhard. Biskup Heinrich von Bamberg udělil městu práva 22. července 1325. Pozdně středověký rozkvět podpořila těžba zlata a stříbra v okolí, která přilákala i augsburské Fuggerovy. Gotický kostel sv. Leonarda vznikal ve 14. a 15. století; cenná vitrážová okna, pozdně gotický oltář sv. Anny z roku 1513 a železný řetěz kolem kostela jsou jeho charakteristické prvky. Zřícenina Gomarn připomíná hradní ochranu města. Reprezentativní bod: 46.963203,14.789860 (Hauptplatz); mapový výřez: 46.9630,14.7950, zoom 15. Hero fotografie: Bad St Leonhard i Lavanttal.JPG, Niki.L, Wikimedia Commons, CC BY-SA 4.0, ověřený thumbnail 1280×960. Zdroje: https://bad-st-leonhard-i-lav.at/unser-bad-st-leonhard/chronik ; https://bad-st-leonhard-i-lav.at/buergerservice/tourismus ; https://bad-st-leonhard-i-lav.at/unser-bad-st-leonhard/ueber-die-gemeinde ; https://lavanttal.at/region/kaernten/lavanttal/bad-st-leonhard/ ; https://commons.wikimedia.org/wiki/File:Bad_St_Leonhard_i_Lavanttal.JPG"
     }
   ],
   "version": 865
