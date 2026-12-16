@@ -529,53 +529,62 @@
 .welcome-actions .welcome-option small{color:#91a2ae}
 
 
-/* Daily Highlight is a direct landing-page link anchored to the bottom of the hero image. */
+/* Compact destination highlight, aligned with the homepage action buttons. */
 .welcome-highlight{
-  position:absolute;
-  left:9%;
-  right:9%;
-  bottom:22px;
-  z-index:2;
-  min-height:58px;
+  width:min(100%,940px);
+  min-height:76px;
+  margin:0 auto 16px;
   display:grid;
-  grid-template-columns:1fr auto;
+  grid-template-columns:minmax(0,1fr) 116px 22px;
   align-items:center;
-  gap:2px 14px;
-  padding:10px 16px;
-  border:1px solid rgba(226,177,119,.82);
-  border-radius:8px;
+  gap:16px;
+  padding:8px 10px 8px 18px;
+  border:1px solid rgba(226,177,119,.72);
+  border-radius:4px;
   color:#fff4e5;
   text-decoration:none;
-  background:rgba(13,29,43,.88);
-  box-shadow:0 8px 26px rgba(0,0,0,.24);
-  backdrop-filter:blur(8px);
+  background:#17283a;
+  box-shadow:0 6px 18px rgba(0,0,0,.18);
+  transition:border-color .18s,background .18s,transform .18s;
 }
+.welcome-highlight:hover{
+  border-color:#f0c58f;
+  background:#1d3144;
+  transform:translateY(-1px);
+}
+.welcome-highlight-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
 .welcome-highlight-kicker{
-  grid-column:1;
   color:#e7b77e;
-  font-size:10px;
+  font-size:9px;
   font-weight:700;
   letter-spacing:.16em;
   line-height:1.35;
   text-transform:uppercase;
 }
 .welcome-highlight strong{
-  grid-column:1;
+  color:#f4f1e9;
   font-size:16px;
-  line-height:1.3;
+  line-height:1.25;
   font-weight:650;
 }
-.welcome-highlight>svg{
-  grid-column:2;
-  grid-row:1 / span 2;
-  color:#e7b77e;
+.welcome-highlight img{
+  display:block;
+  width:116px;
+  height:58px;
+  object-fit:cover;
+  border-radius:2px;
 }
-.welcome-highlight:hover{
-  border-color:#f0c58f;
-  background:rgba(24,43,59,.96);
-}
+.welcome-highlight>svg{color:#e7b77e;flex:none}
+.welcome-actions .welcome-options{margin-top:0}
 @media(max-width:700px){
-  .welcome-hero{padding-bottom:106px}
-  .welcome-highlight{left:20px;right:20px;bottom:18px;min-height:60px;padding:10px 14px}
-  .welcome-highlight strong{font-size:15px}
+  .welcome-highlight{
+    min-height:68px;
+    grid-template-columns:minmax(0,1fr) 94px 18px;
+    gap:10px;
+    margin-bottom:14px;
+    padding:7px 9px 7px 13px;
+  }
+  .welcome-highlight img{width:94px;height:52px}
+  .welcome-highlight strong{font-size:14px}
+  .welcome-highlight-kicker{font-size:8px}
 }
