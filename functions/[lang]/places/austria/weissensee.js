@@ -32,7 +32,8 @@ const LANGS = {
     "factLabel": "Věděli jste?",
     "fact": "Naturpark Weißensee byl vyhlášen Korutany 9. května 2006. Jeho území zahrnuje přibližně 7 640 hektarů chráněné krajiny.",
     "imageAlt": "Letecký pohled na dlouhé jezero Weißensee zasazené mezi zalesněné alpské svahy.",
-    "back": "Zpět na Europe Explorer"
+    "back": "Zpět na Europe Explorer",
+    "story": "Weißensee je jméno obce i jezera, které jí dalo tvář. Hlavní sídlo Techendorf leží na západním konci vodní plochy, přibližně 930 metrů nad mořem, mezi zalesněnými svahy Gailtalských Alp. Jezero měří asi 11,7 kilometru, dosahuje hloubky 99 metrů a jeho 23 kilometrů břehů zůstává zhruba ze dvou třetin nezastavěných. Ochrana krajiny je základem zdejšího Naturparku, vyhlášeného Korutany v roce 2006. Podél jezera nevede souvislá silnice; některé úseky jsou dostupné pěšky, na kole nebo lodí. Techendorf spojuje obě strany mostem a tvoří přirozené centrum obce. V létě láká průzračná voda a horské stezky, v zimě se za vhodných podmínek hladina mění v přírodní ledovou plochu. Weißensee tak spojuje živé sídlo s chráněnou alpskou krajinou."
   },
   "de": {
     "locale": "de_AT",
@@ -47,7 +48,8 @@ const LANGS = {
     "factLabel": "Schon gewusst?",
     "fact": "Der Naturpark Weißensee wurde am 9. Mai 2006 vom Land Kärnten eingerichtet. Sein Gebiet umfasst rund 7.640 Hektar geschützte Landschaft.",
     "imageAlt": "Luftbild des langgestreckten Weißensees zwischen bewaldeten alpinen Berghängen.",
-    "back": "Zurück zu Europe Explorer"
+    "back": "Zurück zu Europe Explorer",
+    "story": "Weißensee ist der Name einer Gemeinde und ihres Sees. Hauptort Techendorf liegt am Westende des Sees auf etwa 930 Metern Höhe in den Gailtaler Alpen. Der See ist rund 11,7 Kilometer lang, 99 Meter tief und hat 23 Kilometer Ufer, von denen etwa zwei Drittel unverbaut sind. Diese Landschaft prägt den Naturpark Weißensee, den Kärnten 2006 eingerichtet hat. Eine durchgehende Uferstraße gibt es nicht; manche Abschnitte erreicht man zu Fuß, mit dem Rad oder per Schiff. In Techendorf verbindet eine Brücke beide Ufer und macht den Ort zum Mittelpunkt der Gemeinde. Im Sommer locken klares Wasser und Bergwege, im Winter kann sich der See bei passender Witterung in eine Natureisfläche verwandeln. Weißensee verbindet einen lebendigen Wohnort mit geschützter Alpenlandschaft."
   },
   "en": {
     "locale": "en_AT",
@@ -62,7 +64,8 @@ const LANGS = {
     "factLabel": "Did you know?",
     "fact": "The Weißensee Nature Park was designated by the state of Carinthia on 9 May 2006. It covers around 7,640 hectares of protected landscape.",
     "imageAlt": "Aerial view of long Lake Weißensee set among wooded Alpine slopes.",
-    "back": "Back to Europe Explorer"
+    "back": "Back to Europe Explorer",
+    "story": "Weißensee is both the name of a Carinthian municipality and the lake. Its main village, Techendorf, lies at the lake’s western end, about 930 metres above sea level in the Gailtal Alps. The water stretches for roughly 11.7 kilometres, is 99 metres deep and has 23 kilometres of shoreline, around two-thirds of which remains undeveloped. Carinthia designated the Weißensee Nature Park in 2006. No continuous road follows the shore, so some stretches are reached on foot, by bicycle or by boat. A bridge at Techendorf connects the two sides and makes it the village centre. In summer, clear water and mountain paths draw visitors; in winter, suitable conditions can turn the frozen lake into a natural skating area. Weißensee is a community in a protected Alpine landscape."
   },
   "es": {
     "locale": "es_AT",
@@ -77,7 +80,8 @@ const LANGS = {
     "factLabel": "¿Sabía que…?",
     "fact": "El estado de Carintia declaró el Parque Natural de Weißensee el 9 de mayo de 2006. Abarca unas 7.640 hectáreas de paisaje protegido.",
     "imageAlt": "Vista aérea del alargado lago Weißensee entre laderas alpinas boscosas.",
-    "back": "Volver a Europe Explorer"
+    "back": "Volver a Europe Explorer",
+    "story": "Weißensee es el nombre de un municipio de Carintia y de su lago. Techendorf, su localidad principal, está al oeste del lago, a unos 930 metros de altitud, en los Alpes del valle del Gail. El lago mide unos 11,7 kilómetros, alcanza 99 metros de profundidad y cuenta con 23 kilómetros de orilla, con cerca de dos tercios sin urbanizar. Carintia declaró parque natural este entorno en 2006. No existe una carretera continua junto al agua y algunos tramos se alcanzan a pie, en bicicleta o en barco. En Techendorf, un puente une ambas márgenes y centra el municipio. En verano destacan el agua transparente y los senderos; en invierno, si las condiciones lo permiten, el lago helado se convierte en pista natural. Weißensee une comunidad y paisaje protegido."
   },
   "fr": {
     "locale": "fr_AT",
@@ -92,7 +96,8 @@ const LANGS = {
     "factLabel": "Le saviez-vous ?",
     "fact": "Le Land de Carinthie a créé le parc naturel de Weißensee le 9 mai 2006. Il couvre environ 7 640 hectares de paysage protégé.",
     "imageAlt": "Vue aérienne du long lac Weißensee niché entre des versants alpins boisés.",
-    "back": "Retour à Europe Explorer"
+    "back": "Retour à Europe Explorer",
+    "story": "Weißensee désigne une commune de Carinthie et de son lac. Techendorf, village principal, se trouve à l’ouest du lac, vers 930 mètres d’altitude dans les Alpes de la vallée de la Gail. Le lac s’étire sur environ 11,7 kilomètres, atteint 99 mètres de profondeur et possède 23 kilomètres de rives, dont près des deux tiers restent non bâtis. La préservation de ce paysage est au cœur du parc naturel de Weißensee, créé par la Carinthie en 2006. Aucune route continue ne longe le lac ; certains secteurs se rejoignent à pied, à vélo ou en bateau. À Techendorf, un pont relie les deux rives et en fait le centre communal. L’été attire pour l’eau claire et les sentiers ; l’hiver, le lac gelé peut accueillir le patinage. Weißensee associe communauté vivante et paysage protégé."
   },
   "it": {
     "locale": "it_AT",
@@ -107,7 +112,8 @@ const LANGS = {
     "factLabel": "Lo sapevi?",
     "fact": "Il Land Carinzia ha istituito il Parco Naturale Weißensee il 9 maggio 2006. L’area comprende circa 7.640 ettari di paesaggio protetto.",
     "imageAlt": "Veduta aerea del lungo lago Weißensee tra i versanti alpini ricoperti di boschi.",
-    "back": "Torna a Europe Explorer"
+    "back": "Torna a Europe Explorer",
+    "story": "Weißensee è il nome di un comune della Carinzia e del suo lago. Techendorf, centro principale, sorge a ovest del lago, a circa 930 metri nelle Alpi della valle della Gail. Il lago si estende per circa 11,7 chilometri, raggiunge 99 metri di profondità e presenta 23 chilometri di rive, per circa due terzi prive di edificazioni. La Carinzia ha istituito qui un parco naturale nel 2006. Non esiste una strada continua lungo tutto il perimetro e alcuni tratti si raggiungono a piedi, in bicicletta o in battello. A Techendorf un ponte collega le sponde e ne fa il centro comunale. L’estate offre acqua limpida e sentieri; in inverno il lago ghiacciato può diventare una pista naturale. Weißensee unisce comunità e paesaggio protetto."
   },
   "nl": {
     "locale": "nl_AT",
@@ -122,7 +128,8 @@ const LANGS = {
     "factLabel": "Wist je dat?",
     "fact": "De deelstaat Karinthië riep het Naturpark Weißensee op 9 mei 2006 uit. Het omvat ongeveer 7.640 hectare beschermd landschap.",
     "imageAlt": "Luchtfoto van de langgerekte Weißensee tussen beboste Alpenglooiingen.",
-    "back": "Terug naar Europe Explorer"
+    "back": "Terug naar Europe Explorer",
+    "story": "Weißensee is zowel de naam van een gemeente in Karinthië en van het meer. Techendorf, de hoofdplaats, ligt aan de westkant van het meer op ongeveer 930 meter hoogte in de Gailtaler Alpen. Het meer is circa 11,7 kilometer lang, bereikt een diepte van 99 meter en heeft 23 kilometer oever, waarvan ongeveer twee derde onbebouwd is gebleven. Karinthië riep het gebied in 2006 uit tot natuurpark. Er loopt geen doorlopende weg langs de oever; sommige delen zijn te voet, per fiets of per boot bereikbaar. Bij Techendorf verbindt een brug beide oevers en maakt het dorp tot gemeentecentrum. De zomer biedt helder water en bergpaden; in de winter kan het meer een natuurlijke ijsbaan worden. Weißensee verbindt een levende gemeenschap met beschermd Alpenlandschap."
   }
 }
 
