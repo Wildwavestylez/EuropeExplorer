@@ -535,6 +535,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-schwanenstadt",
+      "name": "Schwanenstadt",
+      "route": "/places/austria/schwanenstadt",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.05425,
+        "lon": 13.772583
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwanenstadt",
+        "de": "Schwanenstadt",
+        "en": "Schwanenstadt",
+        "es": "Schwanenstadt",
+        "fr": "Schwanenstadt",
+        "it": "Schwanenstadt",
+        "nl": "Schwanenstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-stift-reichersberg",
       "name": "Stift Reichersberg",
       "route": "/places/austria/stift-reichersberg",

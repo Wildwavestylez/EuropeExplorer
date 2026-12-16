@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-schwanenstadt",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Schloss Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "de": [
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Schloss Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "en": [
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Aistersheim Castle",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "es": [
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Castillo de Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Château d’Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "it": [
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Castello di Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Kasteel Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ]
+  }
+}
