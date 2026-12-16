@@ -61,7 +61,7 @@ test('All seven Ottensheim pages satisfy localized SSR, map, town panorama photo
       entityType:'City',storyMinLength:700,storyMaxLength:800
     }), [], lang + ' shared page contract')
     assert.ok(html.includes('country=AT&amp;lat=' + mapLat + '&amp;lon=' + mapLon + '&amp;zoom=16&amp;lang=' + lang), lang + ' map deep link')
-    assert.ok(html.includes(photoSrc) && html.includes('C.Stadler/Bwag') && html.includes('CC BY-SA 4.0'), lang + ' castle hero photo attribution')
+    assert.ok(html.includes(photoSrc) && html.includes('C.Stadler/Bwag') && html.includes('CC BY-SA 4.0'), lang + ' town panorama hero photo attribution')
     assert.ok(html.includes(photoPage) && html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), lang + ' Commons and license links')
     assert.ok(html.includes('href="/' + lang + '/places/austria"'), lang + ' country breadcrumb')
     assert.ok(html.includes('href="/' + lang + '/places/austria/upper-austria"'), lang + ' regional breadcrumb')
