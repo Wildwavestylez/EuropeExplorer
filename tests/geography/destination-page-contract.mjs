@@ -670,6 +670,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/schwarzenbersky-plavebni-kanal.js', slug: '/places/czechia/schwarzenbersky-plavebni-kanal', name: 'Schwarzenberský plavební kanál', lat: '48.8190775', lon: '13.8729061', mapLat: '48.8190775', mapLon: '13.8729061', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/engelhartszell.js', slug: '/places/austria/engelhartszell', name: 'Engelhartszell', lat: '48.505735', lon: '13.733079', mapLat: '48.502600', mapLon: '13.733700', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/pesenbachtal-kerzenstein.js', slug: '/places/austria/pesenbachtal-kerzenstein', name: 'Pesenbachtal a Kerzenstein', lat: '48.387778', lon: '14.055', mapLat: '48.387778', mapLon: '14.055', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/schwanenstadt.js', slug: '/places/austria/schwanenstadt', name: 'Schwanenstadt', lat: '48.05425', lon: '13.772583', mapLat: '48.05425', mapLon: '13.772583', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
