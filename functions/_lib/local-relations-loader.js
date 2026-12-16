@@ -17,6 +17,7 @@ const loaders = {
   "at-oetschergraeben": () => import("../../data/geography/local-relations/at-oetschergraeben.json", { assert: { type: "json" } }),
   "at-prater": () => import("../../data/geography/local-relations/at-prater.json", { assert: { type: "json" } }),
   "at-red-bull-ring": () => import("../../data/geography/local-relations/at-red-bull-ring.json", { assert: { type: "json" } }),
+  "at-roemerburgus-oberranna": () => import("../../data/geography/local-relations/at-roemerburgus-oberranna.json", { assert: { type: "json" } }),
   "at-schloss-grafenegg": () => import("../../data/geography/local-relations/at-schloss-grafenegg.json", { assert: { type: "json" } }),
   "at-schloss-hof": () => import("../../data/geography/local-relations/at-schloss-hof.json", { assert: { type: "json" } }),
   "at-schoenbrunn": () => import("../../data/geography/local-relations/at-schoenbrunn.json", { assert: { type: "json" } }),
