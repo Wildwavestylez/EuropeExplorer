@@ -655,6 +655,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/enns.js', slug: '/places/austria/enns', name: 'Enns', lat: '48.214234', lon: '14.479530', mapLat: '48.214234', mapLon: '14.479530', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/obernberg-am-inn.js', slug: '/places/austria/obernberg-am-inn', name: 'Obernberg am Inn', lat: '48.321698', lon: '13.335509', mapLat: '48.321698', mapLon: '13.335509', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/aurolzmunster.js', slug: '/places/austria/aurolzmunster', name: 'Aurolzmünster', lat: '48.249557', lon: '13.455938', mapLat: '48.249557', mapLon: '13.455938', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/stift-reichersberg.js', slug: '/places/austria/stift-reichersberg', name: 'Reichersberg Abbey', lat: '48.337278', lon: '13.360667', mapLat: '48.337278', mapLon: '13.360667', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
