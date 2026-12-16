@@ -27,67 +27,9 @@
         "distance_km": 21
       },
       {
-        "id": "at-woerthersee",
-        "name": "Wörthersee",
-        "route": "/places/austria/woerthersee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 22
-      },
-      {
-        "id": "at-maria-woerth",
-        "name": "Maria Wörth",
-        "route": "/places/austria/maria-woerth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-volkermarkt",
-        "name": "Völkermarkt",
-        "route": "/places/austria/volkermarkt",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-ferlach",
-        "name": "Ferlach",
-        "route": "/places/austria/ferlach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "at-hochrindl",
-        "name": "Hochrindl",
-        "route": "/places/austria/hochrindl",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 29
-      }
-    ],
-    "de": [
-      {
-        "id": "at-maria-saal",
-        "name": "Maria Saal",
-        "route": "/places/austria/maria-saal",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 10
-      },
-      {
-        "id": "at-klagenfurt-am-woerthersee",
-        "name": "Klagenfurt am Wörthersee",
-        "route": "/places/austria/klagenfurt-am-woerthersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-feldkirchen-in-kaernten",
-        "name": "Feldkirchen in Kärnten",
-        "route": "/places/austria/feldkirchen-in-kaernten",
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
         "country_code": "AT",
         "type": "city",
         "distance_km": 21
@@ -123,14 +65,72 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
       },
       {
-        "id": "at-hochrindl",
-        "name": "Hochrindl",
-        "route": "/places/austria/hochrindl",
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 29
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       }
     ],
     "en": [
@@ -154,6 +154,14 @@
         "id": "at-feldkirchen-in-kaernten",
         "name": "Feldkirchen in Kärnten",
         "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
         "country_code": "AT",
         "type": "city",
         "distance_km": 21
@@ -189,14 +197,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "at-hochrindl",
-        "name": "Hochrindl",
-        "route": "/places/austria/hochrindl",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 29
       }
     ],
     "es": [
@@ -220,6 +220,14 @@
         "id": "at-feldkirchen-in-kaernten",
         "name": "Feldkirchen in Kärnten",
         "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
         "country_code": "AT",
         "type": "city",
         "distance_km": 21
@@ -255,14 +263,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "at-hochrindl",
-        "name": "Hochrindl",
-        "route": "/places/austria/hochrindl",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 29
       }
     ],
     "fr": [
@@ -286,6 +286,14 @@
         "id": "at-feldkirchen-in-kaernten",
         "name": "Feldkirchen in Kärnten",
         "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
         "country_code": "AT",
         "type": "city",
         "distance_km": 21
@@ -321,14 +329,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "at-hochrindl",
-        "name": "Hochrindl",
-        "route": "/places/austria/hochrindl",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 29
       }
     ],
     "it": [
@@ -352,6 +352,14 @@
         "id": "at-feldkirchen-in-kaernten",
         "name": "Feldkirchen in Kärnten",
         "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
         "country_code": "AT",
         "type": "city",
         "distance_km": 21
@@ -387,14 +395,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "at-hochrindl",
-        "name": "Hochrindl",
-        "route": "/places/austria/hochrindl",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 29
       }
     ],
     "nl": [
@@ -418,6 +418,14 @@
         "id": "at-feldkirchen-in-kaernten",
         "name": "Feldkirchen in Kärnten",
         "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
         "country_code": "AT",
         "type": "city",
         "distance_km": 21
@@ -453,14 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "at-hochrindl",
-        "name": "Hochrindl",
-        "route": "/places/austria/hochrindl",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 29
       }
     ]
   }
