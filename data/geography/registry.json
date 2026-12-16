@@ -1,5 +1,5 @@
 {
-  "registry_version": 957,
+  "registry_version": 958,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -33301,6 +33301,53 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 473",
       "editorial_notes": "Samostatná městská destinace: Bad Eisenkappel (slovinsky Železna Kapla), hlavní sídlo širší Marktgemeinde Eisenkappel-Vellach. Nejde o mateřskou stránku pro samostatné památky ani o stránku pro celé rozsáhlé obecní území. Název odvozen od kaple doložené kolem roku 1050; tržní osada se rozvinula při Seebergstraße a jako trh je doložena v letech 1267/68. Historický obchod se železem a solí, vodní železářské hamry od 15. století, později těžba rudy. Obec Vellach vznikla 1850, Eisenkappel přejmenováno 1890 a obce sloučeny 1939. Hlavní dominanty městského jádra: hlavní náměstí a pozdně gotický farní kostel sv. Michaela. Poutní kostel Maria Dorn je spojen s lidovou tradicí Kirchleintragen / Ante Pante, která se koná před Hromnicemi; místní tradice ji spojuje s povodní 1180. Obec je známá jako nejjižnější lázeňské a klimatické lázeňské místo Rakouska. Obirské jeskyně zpřístupněny veřejnosti roku 1987, zmiňovány jako přírodní zajímavost oblasti, bez samostatné SEO stránky. Mapový střed: Hauptplatz Bad Eisenkappel 46.486803,14.593232, zoom 17. Hero fotografie: Bad Eisenkappel Ortskern NW-Ansicht 07042022 2411.jpg, Johann Jaritz, Wikimedia Commons, CC BY-SA 4.0, 7360×4912. Zdroje: https://regionalinfo.at/gemeinden/eisenkappel-vellach/ ; https://www.kaernten.at/reiseziele/orte/bad-eisenkappel/ ; https://kulturdreieck-suedkaernten.at/Kulturstandorte/Bad_eisenkappel.html ; https://commons.wikimedia.org/wiki/File:Bad_Eisenkappel_Ortskern_NW-Ansicht_07042022_2411.jpg"
+    },
+    {
+      "id": "at-feistritz-ob-bleiburg",
+      "name": "Feistritz ob Bleiburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/feistritz-ob-bleiburg",
+      "source_file": "functions/[lang]/places/austria/feistritz-ob-bleiburg.js",
+      "coordinates": {
+        "lat": 46.57882,
+        "lon": 14.74368
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Feistritz ob Bleiburg",
+        "de": "Feistritz ob Bleiburg",
+        "en": "Feistritz ob Bleiburg",
+        "es": "Feistritz ob Bleiburg",
+        "fr": "Feistritz ob Bleiburg",
+        "it": "Feistritz ob Bleiburg",
+        "nl": "Feistritz ob Bleiburg"
+      },
+      "aliases": [
+        "Feistritz ob Bleiburg",
+        "Bistrica pri Pliberku",
+        "Marktgemeinde Feistritz ob Bleiburg",
+        "Feistritz ob Bleiburg, Kärnten",
+        "Feistritz ob Bleiburg, Carinthia",
+        "Feistritz ob Bleiburg, Austria"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 474; seven-language city landing page",
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Völkermarkt v jižních Korutanech, nikoli mateřská stránka pro okolní obce ani podstránka památky. Slovinský název: Bistrica pri Pliberku. Obec zahrnuje 15 sídel; hlavním a správním centrem je St. Michael ob Bleiburg, zatímco stejnojmenná ves Feistritz se rozvinula podél potoka a vodních mlýnů. Bronzový nástroj nalezený u pramene Feistritz dokládá osídlení v době popelnicových polí. Na Katharinakogelu byly roku 1952 zjištěny pozůstatky opevněného sídla ze 7.–5. století př. n. l.; roku 1999 zde bylo nalezeno nejstarší dosud známé zlato v Korutanech. Na svahu Petzen vedla římská cesta z 1. století n. l. Regionální ekonomiku utvářely kovárny, mlýny a pily; první sedačková lanovka na Petzen byla vybudována roku 1967. Pirkdorfer See je uměle vytvořené jezero vzniklé v polovině 80. let 20. století na místě mokřadu. Správní centrum St. Michael ob Bleiburg: 46.578820,14.743680; mapový výřez zoom 16. Hero fotografie: AUA 020.jpg, Hloswiki, Wikimedia Commons, CC0 1.0, 2048×1536. Zdroje: https://feistritz-bleiburg.gv.at/en/our-municipality/about-the-municipality ; https://feistritz-bleiburg.gv.at/en/citizen-service/sport-leisure-and-tourism ; https://feistritz-bleiburg.gv.at/fileadmin/feistritz_ob_bleiburg/user_upload/Entwicklungskonzwpt.pdf ; https://commons.wikimedia.org/wiki/File:AUA_020.jpg"
     }
   ],
   "version": 865
