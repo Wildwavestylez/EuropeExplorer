@@ -35,7 +35,9 @@ const LANGS = {
     "storyTitle": "Bývalé biskupské sídlo mezi katedrálou a poutní bazilikou",
     "imageAlt": "Poutní bazilika Maria Loreto se dvěma věžemi ve městě St. Andrä im Lavanttal.",
     "back": "Zpět do Korutan",
-    "story": "Na terase nad řekou Lavant se po staletí soustředil duchovní život dolního Lavanttalu. Kostel sv. Ondřeje patří k nejstarším sakrálním místům Korutan a písemně je doložen už roku 890. Když zde roku 1228 vzniklo biskupství Lavant, stal se katedrálou a St. Andrä sídlem biskupů až do roku 1859. Jako město je místo doloženo roku 1289; roku 1339 získalo právo na opevnění. Z někdejších hradeb zůstaly úseky zdiva i východní brána. Druhou dominantou je poutní bazilika Maria Loreto ze 17. století, povýšená roku 2014 na basilica minor. V její loretské kapli se uctívá Černá Madona. Bývalá katedrála, středověké opevnění a mariánské poutní místo dodnes vyprávějí příběh města, v němž se po staletí prolínaly církevní dějiny s životem údolí."
+    "story": "Na terase nad řekou Lavant se po staletí soustředil duchovní život dolního Lavanttalu. Kostel sv. Ondřeje patří k nejstarším sakrálním místům Korutan a písemně je doložen už roku 890. Když zde roku 1228 vzniklo biskupství Lavant, stal se katedrálou a St. Andrä sídlem biskupů až do roku 1859. Jako město je místo doloženo roku 1289; roku 1339 získalo právo na opevnění. Z někdejších hradeb zůstaly úseky zdiva i východní brána. Druhou dominantou je poutní bazilika Maria Loreto ze 17. století, povýšená roku 2014 na basilica minor. V její loretské kapli se uctívá Černá Madona. Bývalá katedrála, středověké opevnění a mariánské poutní místo dodnes vyprávějí příběh města, v němž se po staletí prolínaly církevní dějiny s životem údolí.",
+    "factLabel": "Zajímavost:",
+    "fact": "Kostel sv. Ondřeje sloužil jako katedrála biskupství Lavant více než šest století."
   },
   "de": {
     "locale": "de_AT",
@@ -50,7 +52,9 @@ const LANGS = {
     "storyTitle": "Eine Bischofsstadt zwischen Dom und Wallfahrtsbasilika",
     "imageAlt": "Die Wallfahrtsbasilika Maria Loreto mit ihren beiden Türmen in St. Andrä im Lavanttal.",
     "back": "Zurück nach Kärnten",
-    "story": "Auf einer Terrasse über der Lavant lag über Jahrhunderte das geistliche Zentrum des unteren Lavanttals. Die Kirche St. Andreas zählt zu Kärntens ältesten Sakralbauten und ist bereits 890 urkundlich belegt. Mit der Gründung des Bistums Lavant 1228 wurde sie zur Kathedrale und St. Andrä zum Bischofssitz – bis 1859. Als Stadt erscheint der Ort 1289 in einer Urkunde; 1339 erhielt der Salzburger Erzbischof das Recht, ihn zu befestigen. Reste der Stadtmauer und das östliche Stadttor erinnern an diese Epoche. Das Stadtbild prägt auch die Wallfahrtskirche Maria Loreto aus dem 17. Jahrhundert. Sie wurde 2014 zur Basilica minor erhoben; in ihrer Loreto-Kapelle wird die Schwarze Madonna verehrt. Dom, Stadtmauer und Marienheiligtum erzählen von Kirchengeschichte und dem Leben im Tal."
+    "story": "Auf einer Terrasse über der Lavant lag über Jahrhunderte das geistliche Zentrum des unteren Lavanttals. Die Kirche St. Andreas zählt zu Kärntens ältesten Sakralbauten und ist bereits 890 urkundlich belegt. Mit der Gründung des Bistums Lavant 1228 wurde sie zur Kathedrale und St. Andrä zum Bischofssitz – bis 1859. Als Stadt erscheint der Ort 1289 in einer Urkunde; 1339 erhielt der Salzburger Erzbischof das Recht, ihn zu befestigen. Reste der Stadtmauer und das östliche Stadttor erinnern an diese Epoche. Das Stadtbild prägt auch die Wallfahrtskirche Maria Loreto aus dem 17. Jahrhundert. Sie wurde 2014 zur Basilica minor erhoben; in ihrer Loreto-Kapelle wird die Schwarze Madonna verehrt. Dom, Stadtmauer und Marienheiligtum erzählen von Kirchengeschichte und dem Leben im Tal.",
+    "factLabel": "Wissenswert:",
+    "fact": "Die Andreaskirche war mehr als sechs Jahrhunderte lang Kathedrale des Bistums Lavant."
   },
   "en": {
     "locale": "en_AT",
@@ -65,7 +69,9 @@ const LANGS = {
     "storyTitle": "A former bishop’s seat between cathedral and pilgrimage shrine",
     "imageAlt": "The twin-towered pilgrimage Basilica of Maria Loreto in St. Andrä im Lavanttal.",
     "back": "Back to Carinthia",
-    "story": "For centuries, a terrace above the Lavant was the spiritual centre of the lower Lavant Valley. The Church of St Andrew is among Carinthia’s oldest sacred sites and is documented in 890. When the Diocese of Lavant was founded in 1228, the church became its cathedral and St. Andrä the bishops’ seat until 1859. The town is recorded in 1289; in 1339, the Archbishop of Salzburg received permission to fortify it. Surviving wall sections and the eastern town gate recall that medieval past. Another defining landmark is the seventeenth-century pilgrimage church of Maria Loreto, raised to minor basilica status in 2014. Its Loreto Chapel houses the revered Black Madonna. The former cathedral, town defences and shrine reflect the town’s ecclesiastical past."
+    "story": "For centuries, a terrace above the Lavant was the spiritual centre of the lower Lavant Valley. The Church of St Andrew is among Carinthia’s oldest sacred sites and is documented in 890. When the Diocese of Lavant was founded in 1228, the church became its cathedral and St. Andrä the bishops’ seat until 1859. The town is recorded in 1289; in 1339, the Archbishop of Salzburg received permission to fortify it. Surviving wall sections and the eastern town gate recall that medieval past. Another defining landmark is the seventeenth-century pilgrimage church of Maria Loreto, raised to minor basilica status in 2014. Its Loreto Chapel houses the revered Black Madonna. The former cathedral, town defences and shrine reflect the town’s ecclesiastical past.",
+    "factLabel": "Did you know?",
+    "fact": "The Church of St Andrew served as the cathedral of the Diocese of Lavant for more than six centuries."
   },
   "es": {
     "locale": "es_AT",
@@ -80,7 +86,9 @@ const LANGS = {
     "storyTitle": "Una antigua sede episcopal entre catedral y santuario",
     "imageAlt": "La basílica de peregrinación Maria Loreto, con sus dos torres, en St. Andrä im Lavanttal.",
     "back": "Volver a Carintia",
-    "story": "Durante siglos, una terraza sobre el río Lavant fue el centro espiritual del valle bajo. La iglesia de San Andrés figura entre los templos más antiguos de Carintia y está documentada en el año 890. Al fundarse la diócesis de Lavant en 1228, se convirtió en catedral y St. Andrä pasó a ser residencia episcopal hasta 1859. La localidad aparece como ciudad en 1289; en 1339 el arzobispo de Salzburgo obtuvo el derecho a fortificarla. Algunos tramos de muralla y la puerta oriental aún recuerdan aquel pasado medieval. Otra gran referencia es la iglesia de peregrinación Maria Loreto, construida en el siglo XVII y elevada a basílica menor en 2014. En su capilla de Loreto se venera la Virgen Negra. La catedral, las murallas y el santuario cuentan la historia religiosa de la ciudad."
+    "story": "Durante siglos, una terraza sobre el río Lavant fue el centro espiritual del valle bajo. La iglesia de San Andrés figura entre los templos más antiguos de Carintia y está documentada en el año 890. Al fundarse la diócesis de Lavant en 1228, se convirtió en catedral y St. Andrä pasó a ser residencia episcopal hasta 1859. La localidad aparece como ciudad en 1289; en 1339 el arzobispo de Salzburgo obtuvo el derecho a fortificarla. Algunos tramos de muralla y la puerta oriental aún recuerdan aquel pasado medieval. Otra gran referencia es la iglesia de peregrinación Maria Loreto, construida en el siglo XVII y elevada a basílica menor en 2014. En su capilla de Loreto se venera la Virgen Negra. La catedral, las murallas y el santuario cuentan la historia religiosa de la ciudad.",
+    "factLabel": "Un dato histórico:",
+    "fact": "La iglesia de San Andrés fue catedral de la diócesis de Lavant durante más de seis siglos."
   },
   "fr": {
     "locale": "fr_AT",
@@ -95,7 +103,9 @@ const LANGS = {
     "storyTitle": "Une ancienne cité épiscopale entre cathédrale et sanctuaire",
     "imageAlt": "La basilique de pèlerinage Maria Loreto et ses deux tours à St. Andrä im Lavanttal.",
     "back": "Retour en Carinthie",
-    "story": "Pendant des siècles, une terrasse dominant la Lavant fut le centre spirituel de la basse vallée. L’église Saint-André compte parmi les plus anciens sanctuaires de Carinthie et est attestée dès 890. À la fondation du diocèse de Lavant en 1228, elle devint cathédrale et St. Andrä siège épiscopal jusqu’en 1859. La localité est mentionnée comme ville en 1289 ; en 1339, l’archevêque de Salzbourg obtint le droit de la fortifier. Des fragments de remparts et la porte orientale rappellent encore cette époque. Autre monument emblématique, l’église de pèlerinage Maria Loreto date du XVIIe siècle et fut élevée au rang de basilique mineure en 2014. Sa chapelle de Lorette abrite la Vierge noire, toujours vénérée. Cathédrale, remparts et sanctuaire racontent l’histoire religieuse de la ville."
+    "story": "Pendant des siècles, une terrasse dominant la Lavant fut le centre spirituel de la basse vallée. L’église Saint-André compte parmi les plus anciens sanctuaires de Carinthie et est attestée dès 890. À la fondation du diocèse de Lavant en 1228, elle devint cathédrale et St. Andrä siège épiscopal jusqu’en 1859. La localité est mentionnée comme ville en 1289 ; en 1339, l’archevêque de Salzbourg obtint le droit de la fortifier. Des fragments de remparts et la porte orientale rappellent encore cette époque. Autre monument emblématique, l’église de pèlerinage Maria Loreto date du XVIIe siècle et fut élevée au rang de basilique mineure en 2014. Sa chapelle de Lorette abrite la Vierge noire, toujours vénérée. Cathédrale, remparts et sanctuaire racontent l’histoire religieuse de la ville.",
+    "factLabel": "À retenir :",
+    "fact": "L’église Saint-André fut la cathédrale du diocèse de Lavant pendant plus de six siècles."
   },
   "it": {
     "locale": "it_AT",
@@ -110,7 +120,9 @@ const LANGS = {
     "storyTitle": "Un’antica sede vescovile tra cattedrale e santuario",
     "imageAlt": "La basilica di pellegrinaggio Maria Loreto con le sue due torri a St. Andrä im Lavanttal.",
     "back": "Torna in Carinzia",
-    "story": "Per secoli una terrazza sopra la Lavant fu il centro spirituale della bassa valle. La chiesa di Sant’Andrea è tra i più antichi luoghi sacri della Carinzia ed è documentata già nell’890. Con la fondazione della diocesi di Lavant nel 1228, divenne cattedrale e St. Andrä sede dei vescovi fino al 1859. La località è attestata come città nel 1289; nel 1339 l’arcivescovo di Salisburgo ottenne il diritto di fortificarla. Tratti delle mura e la porta orientale ricordano ancora il passato medievale. Un altro simbolo è la chiesa di pellegrinaggio Maria Loreto, costruita nel XVII secolo e elevata a basilica minore nel 2014. Nella cappella di Loreto è venerata la Madonna Nera. Cattedrale, mura e santuario raccontano la storia religiosa della città."
+    "story": "Per secoli una terrazza sopra la Lavant fu il centro spirituale della bassa valle. La chiesa di Sant’Andrea è tra i più antichi luoghi sacri della Carinzia ed è documentata già nell’890. Con la fondazione della diocesi di Lavant nel 1228, divenne cattedrale e St. Andrä sede dei vescovi fino al 1859. La località è attestata come città nel 1289; nel 1339 l’arcivescovo di Salisburgo ottenne il diritto di fortificarla. Tratti delle mura e la porta orientale ricordano ancora il passato medievale. Un altro simbolo è la chiesa di pellegrinaggio Maria Loreto, costruita nel XVII secolo e elevata a basilica minore nel 2014. Nella cappella di Loreto è venerata la Madonna Nera. Cattedrale, mura e santuario raccontano la storia religiosa della città.",
+    "factLabel": "Da sapere:",
+    "fact": "La chiesa di Sant’Andrea fu cattedrale della diocesi di Lavant per oltre sei secoli."
   },
   "nl": {
     "locale": "nl_AT",
@@ -125,7 +137,9 @@ const LANGS = {
     "storyTitle": "Een voormalige bisschopszetel tussen kathedraal en bedevaartskerk",
     "imageAlt": "De bedevaartbasiliek Maria Loreto met haar twee torens in St. Andrä im Lavanttal.",
     "back": "Terug naar Karinthië",
-    "story": "Eeuwenlang was een terras boven de Lavant het geestelijke middelpunt van het lagere Lavantdal. De Sint-Andreaskerk behoort tot de oudste religieuze plaatsen van Karinthië en wordt al in 890 vermeld. Toen in 1228 het bisdom Lavant werd gesticht, werd de kerk een kathedraal en St. Andrä de bisschopszetel, tot 1859. De plaats wordt in 1289 als stad genoemd; in 1339 kreeg de aartsbisschop van Salzburg het recht haar te versterken. Resten van de stadsmuur en de oostelijke stadspoort herinneren aan die middeleeuwse tijd. Een tweede herkenningspunt is de zeventiende-eeuwse bedevaartskerk Maria Loreto, die in 2014 tot basilica minor werd verheven. In de Loreto-kapel wordt de Zwarte Madonna vereerd. Kathedraal, stadsmuur en Mariabedevaart vertellen over de kerkelijke geschiedenis van de stad."
+    "story": "Eeuwenlang was een terras boven de Lavant het geestelijke middelpunt van het lagere Lavantdal. De Sint-Andreaskerk behoort tot de oudste religieuze plaatsen van Karinthië en wordt al in 890 vermeld. Toen in 1228 het bisdom Lavant werd gesticht, werd de kerk een kathedraal en St. Andrä de bisschopszetel, tot 1859. De plaats wordt in 1289 als stad genoemd; in 1339 kreeg de aartsbisschop van Salzburg het recht haar te versterken. Resten van de stadsmuur en de oostelijke stadspoort herinneren aan die middeleeuwse tijd. Een tweede herkenningspunt is de zeventiende-eeuwse bedevaartskerk Maria Loreto, die in 2014 tot basilica minor werd verheven. In de Loreto-kapel wordt de Zwarte Madonna vereerd. Kathedraal, stadsmuur en Mariabedevaart vertellen over de kerkelijke geschiedenis van de stad.",
+    "factLabel": "Wist je dat?",
+    "fact": "De Sint-Andreaskerk was ruim zes eeuwen lang de kathedraal van het bisdom Lavant."
   }
 }
 
@@ -169,7 +183,7 @@ export async function onRequestGet({ params }) {
       image: PHOTO.src,
       alternateName: ['St. Andrä', 'Sankt Andrä im Lavanttal', 'St. Andrä/Lavanttal'],
       sameAs: ['https://st-andrae.info/en/geschichte/', 'https://st-andrae.info/en/historische-bauwerke/', 'https://www.kaernten.at/reiseziele/orte/st-andrae-im-lavanttal/', PHOTO.filePage],
-      geo: { '@type': 'GeoCoordinates', latitude: 46.8409996, longitude: 14.8441000 }
+      geo: { '@type': 'GeoCoordinates', latitude: 46.76829, longitude: 14.81991 }
     },
     {
       '@context': 'https://schema.org',

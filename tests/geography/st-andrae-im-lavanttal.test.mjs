@@ -55,6 +55,7 @@ test('St. Andrä renders all seven localized pages to the shared contract', asyn
     assert.ok(html.includes('https://upload.wikimedia.org/wikipedia/commons/b/b0/Sankt_Andrae_Lavanttal_Maria_Loreto.jpg'), locale + ' hero image URL')
     assert.ok(html.includes('Photo: Hubert Isopp ·'), locale + ' image credit')
     assert.ok(html.includes('lat=46.76506&lon=14.82304&zoom=16&lang=' + locale), locale + ' map deep link')
+    assert.ok(html.includes('"latitude":46.76829,"longitude":14.81991'), locale + ' structured-data coordinates')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' nearest-eight section')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' renders eight discovery cards')
   }
