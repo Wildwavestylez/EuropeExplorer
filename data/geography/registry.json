@@ -1,5 +1,5 @@
 {
-  "registry_version": 1022,
+  "registry_version": 1023,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T17:20:00.000Z",
   "supported_languages": [
@@ -36343,6 +36343,53 @@
       ],
       "editorial_notes": "Samostatná globální městská destinace menšího městečka; bez mateřské stránky. Stift Schlägl je hlavním historickým a kulturním tématem městské landing page, nikoli samostatnou child stránkou. Reprezentativní bod: Marktplatz Aigen-Schlägl, 48.645978,13.971228. Mapový výřez je vystředěn mezi historickým centrem a opatstvím Stift Schlägl. Obec vznikla 1. května 2015 sloučením Aigen im Mühlkreis a Schlägl. První klášterní pokus Kalhocha von Falkenstein kolem 1204 náležel cisterciákům a zanikl; 9. července 1218 byla fundace předána premonstrátům, dnešní areál se budoval od poloviny 13. století. Po selském povstání a požáru 1626 následovala obnova pod opatem Martinem Greysingem; roku 1657 bylo Stift Schlägl povýšeno na opatství. Klášterní kostel má gotickou stavební strukturu a barokní interiér; pivovarnická tradice opatství sahá nejméně do 16. století a pivovar ji uvádí od roku 1580. Hlavní fotografie: Stift Schlägl Gesamtansicht.jpg, Thomas Ledl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.aigen-schlaegl.at/Leben_in_Aigen-Schlaegl/Zahlen_und_Fakten ; https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10108 ; https://www.stift-schlaegl.at/das-stift/historisches/ ; https://www.stift-schlaegl.at/das-stift/ ; https://www.stiftsbrauerei-schlaegl.at/uber-schlagl/ ; https://www.bda.gv.at/dam/jcr%3A587fb4be-3a4b-413f-a4c3-8b6df69d83a0/Schlaegl_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Stift_Schlägl_Gesamtansicht.jpg",
       "created_from": "SEO_SEQUENCE.md item 540; seven-language city landing page"
+    },
+    {
+      "id": "at-ulrichsberg",
+      "name": "Ulrichsberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ulrichsberg",
+      "source_file": "functions/[lang]/places/austria/ulrichsberg.js",
+      "coordinates": {
+        "lat": 48.67481,
+        "lon": 13.9112
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ulrichsberg",
+        "de": "Ulrichsberg",
+        "en": "Ulrichsberg",
+        "es": "Ulrichsberg",
+        "fr": "Ulrichsberg",
+        "it": "Ulrichsberg",
+        "nl": "Ulrichsberg"
+      },
+      "aliases": [
+        "Ulrichsberg",
+        "Marktgemeinde Ulrichsberg",
+        "Ulrichsberg im Mühlkreis",
+        "Ulrichsberg, Oberösterreich",
+        "Ulrichsberg, Upper Austria",
+        "Ulrichsberg, Böhmerwald",
+        "Ulrichsberg, Bohemian Forest"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace Marktgemeinde Ulrichsberg v okrese Rohrbach, bez nadřazené městské stránky (parent_id=null). Reprezentativní bod i mapový střed: Marktplatz / pohled na Pfarrkirche hl. Ulrich, 48.674810, 13.911200, zoom 16. Podle Oberösterreich Tourismus založil osadu roku 1325 probošt Ulrich ze Stift Schlägl „im Urwald auf dem Ulrichsberge“; roku 1929 získala tržní práva. Farní kostel sv. Ulricha má gotické základy z let přibližně 1450–1510 a roku 1825 byl rozšířen. Heimat- und Kulturhaus sídlí v bývalé radnici z roku 1660; muzeum skla uchovává více než 600 exponátů a dokumentuje zaniklou sklářskou výrobu regionu včetně Sonnenwaldu. Kulturní současnost reprezentují Jazzatelier a mezinárodní festival Kaleidophon. Okolní krajina uchovává drobné zemědělské vesnice a úzké pásy polí na okraji Böhmerwaldu. Hlavní fotografie: WTB 20220724 Ulrichsberg Markt 0289.jpg, pohled od radnice ke kostelu, Z thomas, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001167/ulrichsberg.html ; https://www.ulrichsberg.at/Unser_Ulrichsberg/Tourismus/Sehenswuerdigkeiten ; https://www.ulrichsberg.at/Pfarrkirche_Ulrichsberg ; https://www.ooemuseen.at/museum/102-heimat-und-kulturhaus-ulrichsberg ; https://commons.wikimedia.org/wiki/File:WTB_20220724_Ulrichsberg_Markt_0289.jpg"
     }
   ],
   "version": 889
