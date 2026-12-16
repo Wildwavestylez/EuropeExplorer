@@ -470,7 +470,7 @@ První společně potvrzené destinace v pořadí výroby:
 453. Althofen — HOTOVO
 454. Burg Hochosterwitz — HOTOVO
 455. Dom zu Gurk — HOTOVO
-456. Millstätter See a Stift Millstatt – společná destinace
+456. Millstätter See a Stift Millstatt – společná destinace — HOTOVO
 457. Weißensee
 458. Bad Kleinkirchheim
 459. Gmünd in Kärnten
