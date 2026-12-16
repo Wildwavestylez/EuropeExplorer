@@ -127,7 +127,7 @@ nl:{hubTitle:"Ontdek de bezienswaardigheden van Svidník",hubIntro:"Speciale gid
 
 };
 const OETSCHERGRABEN_PHOTO={src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg/1280px-Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",alt:"The Ötscherbach flowing through the rocky Ötschergräben gorge",credit:"Haeferl",filePage:"https://commons.wikimedia.org/wiki/File:Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"};
-export export function localLandmarkPhoto(id){return id==="at-oetschergraeben"?OETSCHERGRABEN_PHOTO:LANDMARK_PHOTOS[id]||null;}
+export function localLandmarkPhoto(id){return id==="at-oetschergraeben"?OETSCHERGRABEN_PHOTO:LANDMARK_PHOTOS[id]||null;}
 const MITTERBACH_NATURE_COPY={
 cs:{hubTitle:"Objevujte přírodní místa v okolí Mitterbachu",hubIntro:"Samostatní průvodci po soutěskách, jezerech a dalších přírodních místech pod Ötscherem.",memberTitle:"Další přírodní místa v okolí Mitterbachu",memberIntro:"Pokračujte k dalším přírodním cílům v okolí nebo se vraťte na průvodce Mitterbachem.",parent:"Zpět na průvodce Mitterbachem",label:"Přírodní místo"},
 de:{hubTitle:"Naturziele rund um Mitterbach entdecken",hubIntro:"Eigene Reiseführer zu Schluchten, Seen und weiteren Naturorten am Ötscher.",memberTitle:"Weitere Naturziele rund um Mitterbach",memberIntro:"Entdecken Sie weitere Naturziele in der Umgebung oder kehren Sie zum Mitterbach-Reiseführer zurück.",parent:"Zurück zum Mitterbach-Reiseführer",label:"Naturziel"},
