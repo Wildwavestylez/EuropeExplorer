@@ -491,7 +491,7 @@ První společně potvrzené destinace v pořadí výroby:
 474. Feistritz ob Bleiburg — HOTOVO
 475. Griffen – městečko, hrad a krápníková jeskyně — HOTOVO
 476. Bad St. Leonhard im Lavanttal — HOTOVO
-477. St. Andrä im Lavanttal
+477. St. Andrä im Lavanttal — HOTOVO
 478. St. Paul im Lavanttal – včetně kláštera Stift St. Paul
 479. Lavamünd
 480. Koralpe
