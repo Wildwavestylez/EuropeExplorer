@@ -1,7 +1,7 @@
 {
-  "registry_version": 977,
+  "registry_version": 978,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T08:08:35.764Z",
+  "updated_at": "2026-12-16T08:12:53.224Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34118,6 +34118,50 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní správní centrum v Horním Rakousku, nikoli mateřská stránka okresu. Leží v horním Kremstalu na okraji Alp. Oficiální městská historie: širší Kirchdorf-Micheldorfská kotlina a Georgenberg doloženy roku 903; kostel sv. Řehoře vysvěcen roku 1119; biskup z Bamberku udělil roku 1437 pečetní právo a povýšil místo na kvazitrh; svobodný trh od 1795; okresní správní centrum od 1868; městská práva od 1975. Historické jádro tvoří Stadtpfarrkirche hl. Gregor a Hauptplatz; Schloss Neupernstein dnes slouží jako kulturní centrum. Reprezentativní bod a mapový střed: Stadtpfarrkirche, 47.905901,14.123402, zoom 16. Hero fotografie: Stadtpfarrkirche Kirchdorf an der Krems.jpg, Christoph Waghubinger (Lewenstein), Wikimedia Commons, CC BY-SA 3.0, 960×1678. Zdroje: Stadtgemeinde Kirchdorf an der Krems – Geschichte https://www.kirchdorf.at/Unsere_Stadt/Wissenswertes/Geschichte ; Stadtgemeinde Kirchdorf – Tourismus https://www.kirchdorf.at/Unsere_Stadt/Wirtschaft_Umwelt/Tourismus ; Stadtgemeinde Kirchdorf – Kulturzentrum Schloss Neupernstein https://www.kirchdorf.at/Kulturzentrum_Schloss_Neupernstein ; Wikimedia Commons – Stadtpfarrkirche Kirchdorf an der Krems.jpg https://commons.wikimedia.org/wiki/File:Stadtpfarrkirche_Kirchdorf_an_der_Krems.jpg",
       "created_from": "SEO_SEQUENCE.md item 492; seven-language city landing page"
+    },
+    {
+      "id": "at-perg",
+      "name": "Perg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/perg",
+      "source_file": "functions/[lang]/places/austria/perg.js",
+      "coordinates": {
+        "lat": 48.250019,
+        "lon": 14.63336
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Perg",
+        "de": "Perg",
+        "en": "Perg",
+        "es": "Perg",
+        "fr": "Perg",
+        "it": "Perg",
+        "nl": "Perg"
+      },
+      "aliases": [
+        "Perg, Oberösterreich",
+        "Perg, Upper Austria",
+        "Perg, Austria"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Perg v Horním Rakousku; není mateřskou stránkou okresu Perg. Historie města je spojena s mlýnskými kameny: král Přemysl Otakar II. udělil roku 1269 obchodní privilegia; první písemná zmínka o Perger Steinbrecher pochází z roku 1391 a pergerské mlýnské kameny se rozšířily po střední Evropě. Farní kostel sv. Jakuba je doložen roku 1363 a přestavěn v pozdně gotickém stylu; Kalvarienbergkirche – stavbu rozhodla městská rada roku 1734, dokončena 1754 a vysvěcena 23. 6. 1765. Erdstall Ratgöbluckn je 106m systém středověkých chodeb a komor využívaný jako úkryt. Městská práva Perg získal 21. 4. 1969. Reprezentativní bod/mapový střed: Stadtpfarrkirche / Hauptplatz, 48.250019,14.633360, zoom 16. Hero fotografie: Kalvarienbergkirche Perg.jpg, Pfeifferfranz, Wikimedia Commons, CC BY-SA 3.0, 960×1280. Zdroje: Stadtgemeinde Perg – Geschichte https://www.perg.at/stadt-perg/zahlen-fakten/geschichte-der-stadt-perg/ ; Stadtgemeinde Perg – Stadtpfarrkirche und Kalvarienbergkirche https://www.perg.at/stadt-perg/sehenswuerdigkeiten/stadtpfarrkirche-und-kalvarienbergkirche/ ; Stadtgemeinde Perg – Erdstall https://www.perg.at/stadt-perg/sehenswuerdigkeiten/erdstall/ ; Stadtmarketing Perg – Museen und Sehenswertes https://www.stadtmarketing-perg.at/tourismus/museen-und-sehenswertes/ ; Wikimedia Commons – Kalvarienbergkirche Perg.jpg https://commons.wikimedia.org/wiki/File:Kalvarienbergkirche_Perg.jpg",
+      "created_from": "SEO_SEQUENCE.md item 493; seven-language city landing page"
     }
   ],
   "version": 874
