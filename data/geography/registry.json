@@ -1,5 +1,5 @@
 {
-  "registry_version": 1049,
+  "registry_version": 1050,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -37598,6 +37598,55 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 566; seven-language city landing page",
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Leibnitz, jižní Štýrsko, u soutoku Mur a Kainach mezi Grazem a Leibnitzem. Schlossberg má archeologicky doloženou sídelní kontinuitu přes 6 500 let; v 10. a 11. století zde Hengistburg představoval centrum Karantanské marky, předchůdkyně Štýrska. Na kopci existovalo několik středověkých hradů, část současně a část postupně; zůstaly ruiny Alt-Wildon (Römerturm/Pfeilturm/Heidenturm) a Neu-Wildon. Nový horní hrad je doložen roku 1260 jako Novum Castrum; jeho pozdější areál zničil blesk roku 1810. Obyvatelé pod hradem jsou jako měšťané doloženi roku 1252, trh roku 1295. Farní kostel sv. Magdalény je poprvé písemně doložen roku 1252; barokní přestavba Franzem Isidorem Carlone proběhla 1671–1676, rokokový hlavní oltář vznikl 1766. Wildoner Badesee leží pod historickým centrem. Mapový bod 46.8838,15.5145, zoom 15. Hero photo vynechána: nalezené obrázky ruin mají zdroj/licenci neověřenou pro přímé použití; žádný obrázek ani atribuce se nevydává za licencovaný asset. Zdroje: https://www.steiermark.com/de/Suedsteiermark/Staedte-Orte/Wildon-in-der-Suedsteiermark-Oesterreich_c_841773 ; https://www.wildon.gv.at/hengistmuseum1 ; https://www.wildon.gv.at/wanderwege1 ; https://archaeoregion.at/en/the-wildon-schlossberg-a-strategic-key-site/ ; https://www.aeiou.at/aeiou.encyclop.w/w710755_en.htm ; https://www.austria-forum.org/af/Wissenssammlungen/Burgen_und_Schl%C3%B6sser/Steiermark/Wildon%2C_Burgruine ; https://www.pfarre-wildon.at/seiten/zeitung/pdf_alt/13.pdf ; https://commons.wikimedia.org/wiki/File:Wildoner_Berg_01.jpg"
+    },
+    {
+      "id": "at-ehrenhausen-an-der-weinstrasse",
+      "name": "Ehrenhausen an der Weinstraße",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+      "source_file": "functions/[lang]/places/austria/ehrenhausen-an-der-weinstrasse.js",
+      "coordinates": {
+        "lat": 46.7255,
+        "lon": 15.5865
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ehrenhausen an der Weinstraße",
+        "de": "Ehrenhausen an der Weinstraße",
+        "en": "Ehrenhausen an der Weinstraße",
+        "es": "Ehrenhausen an der Weinstraße",
+        "fr": "Ehrenhausen an der Weinstraße",
+        "it": "Ehrenhausen an der Weinstraße",
+        "nl": "Ehrenhausen an der Weinstraße"
+      },
+      "aliases": [
+        "Ehrenhausen",
+        "Ehrenhausen an der Weinstrasse",
+        "Ehrenhausen, Styria",
+        "Ehrenhausen, Austria",
+        "Markt Ehrenhausen",
+        "Eggenberger Mausoleum",
+        "Mausoleum Ruprecht von Eggenberg",
+        "Schloss Ehrenhausen"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 567; seven-language destination landing page",
+      "editorial_notes": "Historická Marktgemeinde Ehrenhausen an der Weinstraße v okrese Leibnitz v jižním Štýrsku, u Mury poblíž slovinských hranic a na vstupu do Südsteirische Weinstraße. Historické centrum s Marktplatzem, Schloss Ehrenhausen (první písemná zmínka 1240, přestavba kolem 1552 a vazby na Eggenbergy) a farním kostelem pozdně barokního charakteru (1752–1755). Na umělé terase Schlossbergu stojí manýristické mauzoleum Ruprechta von Eggenberg, císařského polního velitele a vítěze bitvy u Sisaku 1593. Stavba započala kolem 1609 podle konceptu připisovaného Giovannimu Pietru de Pomis, budována Johannem Walterem; pokračovala po přerušení a byla dokončena s výzdobou 1680–1691, vysvěcena 1693. Centrální půdorys, kupole, portál jako vítězný oblouk a monumentální sochy strážců hrobky. Reprezentativní mapový bod 46.7255,15.5865, zoom 16 na historické centrum a mausoleum. Hero foto: Thomas Dietrich, Wikimedia Commons, Mausoleum Ehrenhausen.jpg, public domain; exact original image URL verified from Commons file page. Sources: https://www.ehrenhausen-gv.at/ ; https://www.ehrenhausen-gv.at/ortsarchiv/ ; https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Ausflugsziele/Mausoleum-der-Eggenberger_isd_60569 ; https://www.steiermark.com/de/Suedsteiermark/Staedte-Orte/Ehrenhausen-an-der-Weinstrasse-Oesterreich_c_841522 ; https://denkmalfreunde.com/eggenberger-mausoleum/ ; https://www.aeiou.at/aeiou.encyclop.e/e251585.htm ; https://commons.wikimedia.org/wiki/File:Mausoleum_Ehrenhausen.jpg"
     }
   ],
   "version": 1050
