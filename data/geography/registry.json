@@ -1,7 +1,7 @@
 {
-  "registry_version": 939,
+  "registry_version": 940,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T23:50:00.000Z",
+  "updated_at": "2026-12-16T23:59:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32492,6 +32492,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-weissensee",
+      "name": "Weißensee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weissensee",
+      "source_file": "functions/[lang]/places/austria/weissensee.js",
+      "coordinates": {
+        "lat": 46.71795,
+        "lon": 13.29024
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weißensee",
+        "de": "Weißensee",
+        "en": "Weißensee",
+        "es": "Weißensee",
+        "fr": "Weißensee",
+        "it": "Weißensee",
+        "nl": "Weißensee"
+      },
+      "aliases": [
+        "Gemeinde Weißensee",
+        "Weißensee lake",
+        "Lake Weissensee",
+        "Naturpark Weißensee",
+        "Techendorf",
+        "Weissensee, Kärnten"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "editorial_notes": "Samostatná stránka obce Weißensee, jejímž hlavním sídlem je Techendorf; současně vysvětluje vztah obce k jezeru Weißensee a Naturparku. Nejde o samostatnou stránku jezera ani o mateřskou stránku jiné obce. Reprezentativní souřadnice míří do Techendorfu (46.71795, 13.29024), hlavního sídla obce; mapový výřez zoom 14. Faktické údaje: jezero 11,7 km dlouhé, až 99 m hluboké, 23 km břehů zhruba ze dvou třetin nezastavěných; přírodní park vyhlášen 9. 5. 2006 a má přibližně 7 640 ha. Hero fotografie: Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kaernten.at/seen/weissensee/ ; https://www.weissensee.com/de/Summer-World/Outdoor-Relax-World/Naturpark ; https://www.naturparke.at/naturpark/kaernten/weissensee/ ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Wei%C3%9Fensee%2C_Carinthia_%28view_from_the_southeast%29.jpg"
     }
   ],
   "version": 858
