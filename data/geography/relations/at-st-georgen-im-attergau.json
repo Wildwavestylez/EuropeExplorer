@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-st-georgen-im-attergau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwanenstadt",
+        "name": "Schwanenstadt",
+        "route": "/places/austria/schwanenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwanenstadt",
+        "name": "Schwanenstadt",
+        "route": "/places/austria/schwanenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwanenstadt",
+        "name": "Schwanenstadt",
+        "route": "/places/austria/schwanenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwanenstadt",
+        "name": "Schwanenstadt",
+        "route": "/places/austria/schwanenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwanenstadt",
+        "name": "Schwanenstadt",
+        "route": "/places/austria/schwanenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwanenstadt",
+        "name": "Schwanenstadt",
+        "route": "/places/austria/schwanenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwanenstadt",
+        "name": "Schwanenstadt",
+        "route": "/places/austria/schwanenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}
