@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-friesach",
+      "name": "Friesach",
+      "route": "/places/austria/friesach",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.952139,
+        "lon": 14.405444
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friesach",
+        "de": "Friesach",
+        "en": "Friesach",
+        "es": "Friesach",
+        "fr": "Friesach",
+        "it": "Friesach",
+        "nl": "Friesach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-klagenfurt-am-woerthersee",
       "name": "Klagenfurt am Wörthersee",
       "route": "/places/austria/klagenfurt-am-woerthersee",
