@@ -1,7 +1,7 @@
 {
-  "registry_version": 1009,
+  "registry_version": 1010,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T13:45:00.000Z",
+  "updated_at": "2026-12-16T14:10:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35771,6 +35771,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní mapový bod je Schloss Traun a historické jádro: 48.218779, 14.237105, zoom 17. Název Traun je doložen kolem roku 790 jako „dru“, patrně keltské označení řeky; osada je doložena v listině z let 813–824. Vodní hrad Schloss Traun je písemně doložen roku 1113, v 16. století byl přestavěn v renesančním stylu a roku 1725 získal barokní podobu. Obec historicky spojovala rybolov a mlýny; od poloviny 19. století se rozvíjel textilní a papírenský průmysl. Městský farní kostel byl postaven roku 1882. Traun získal městská práva 21. května 1973. Dnes tvoří Schloss Traun, park a sousední Spinnerei kulturní areál. Hlavní fotografie: Wasserschloss Traun.jpg, autor Traungeher, Wikimedia Commons, CC BY-SA 4.0, 4032×2268. Zdroje: Stadt Traun – Geschichte der Stadt Traun, https://www.traun.ooe.gv.at/Geschichte_der_Stadt_Traun ; Stadt Traun – Daten & Fakten, https://www.traun.gv.at/BUeRGERSERVICE/Wissenswertes/Daten_Fakten ; Kulturpark Traun – Geschichte des Schlosses, https://schloss.kulturpark.at/service/geschichte/ ; Stadt Traun – KulturHaus spinnerei, https://www.traun.at/KulturHaus_spinnerei_2 ; Wikimedia Commons – Wasserschloss Traun.jpg, https://commons.wikimedia.org/wiki/File:Wasserschloss_Traun.jpg",
       "created_from": "SEO_SEQUENCE.md item 528; seven-language city landing page"
+    },
+    {
+      "id": "at-st-florian",
+      "name": "St. Florian",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/st-florian",
+      "source_file": "functions/[lang]/places/austria/st-florian.js",
+      "coordinates": {
+        "lat": 48.2062,
+        "lon": 14.3789
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Florian",
+        "de": "St. Florian",
+        "en": "St. Florian",
+        "es": "St. Florian",
+        "fr": "St. Florian",
+        "it": "St. Florian",
+        "nl": "St. Florian"
+      },
+      "aliases": [
+        "St. Florian",
+        "Sankt Florian",
+        "St Florian",
+        "Sankt Florian bei Linz"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde St. Florian jižně od Lince. Reprezentativní bod 48.2062,14.3789; zoom 16 zahrnuje historické jádro a klášter. Hlavní kulturní dominantou je Augustiniánský klášter Stift St. Florian; v okolí leží také Schloss Hohenbrunn a muzeum v přírodě Sumerauerhof. Klášter byl reformován roku 1071, barokní přestavba probíhala od konce 17. století. Anton Bruckner působil ve St. Florian jako varhaník a je pohřben v kryptě pod varhanami. Zdroje: https://www.stift-st-florian.at/ ; https://guide.oberoesterreich.at/en/oesterreich-stadt-ort/detail/430001054/st-florian.html ; https://www.ooeljv.at/die-ooe-jaegerschaft/jagdmuseum-schloss-hohenbrunn/ ; https://www.ooekultur.at/location-detail/sumerauerhof. Hero foto: St. Florian - Stift (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 529",
+      "discovery_scope": "global"
     }
   ],
   "version": 885
