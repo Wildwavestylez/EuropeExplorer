@@ -1,7 +1,7 @@
 {
-  "registry_version": 999,
+  "registry_version": 1000,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T00:00:00.000Z",
+  "updated_at": "2026-12-16T12:40:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -35306,6 +35306,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-schloss-aistersheim",
+      "name": "Schloss Aistersheim",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schloss-aistersheim",
+      "source_file": "functions/[lang]/places/austria/schloss-aistersheim.js",
+      "coordinates": {
+        "lat": 48.18641,
+        "lon": 13.73989
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Aistersheim",
+        "de": "Schloss Aistersheim",
+        "en": "Aistersheim Castle",
+        "es": "Castillo de Aistersheim",
+        "fr": "Château d’Aistersheim",
+        "it": "Castello di Aistersheim",
+        "nl": "Kasteel Aistersheim"
+      },
+      "aliases": [
+        "Schloss Aistersheim",
+        "Wasserschloss Aistersheim",
+        "Aistersheim Castle",
+        "Aistersheim Water Castle",
+        "Château d’Aistersheim",
+        "Castello di Aistersheim"
+      ],
+      "editorial_notes": "Samostatná historická památka bez mateřského městského landing-page uzlu; obec Aistersheim nemá v aktuální SEO sekvenci vlastní mateřskou stránku. Zámek je soukromé renesanční vodní sídlo, nikoli běžné muzeum nebo ticketed atrakce. Počátky kolem roku 1150 jsou spojovány s minnesängrem Dietmarem von Aist; areál měl pohraniční obrannou roli, byl napaden roku 1471 a dobyt po osmidenním obléhání roku 1620. Renesanční podoba se ustálila kolem roku 1603: dvoupatrové arkády, schodiště, gotické portály, třípatrová hmota a okrouhlé nárožní věže. Objekt stojí na dřevěných pilotech a je obklopen vodou; přístup zajišťují dva mosty. Reprezentativní bod 48.18641,13.73989 odpovídá poloze zámku podle geolokace Wikimedia Commons. Hero fotografie: Aistersheim - Schloss.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 800×533, beze změn. Zdroje: Wasserschloss Aistersheim – Historie https://www.wasserschloss-aistersheim.at/historie ; Wasserschloss Aistersheim – Schloss https://www.wasserschloss-aistersheim.at/schloss ; Oberösterreich Tourismus https://www.oberoesterreich.at/oesterreich-poi/detail/400208/wasserschloss-aistersheim.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aistersheim_-_Schloss.JPG",
+      "created_from": "SEO_SEQUENCE.md item 519; seven-language independent landmark page"
     }
   ],
   "version": 883
