@@ -1,5 +1,5 @@
 {
-  "registry_version": 1008,
+  "registry_version": 1009,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T13:45:00.000Z",
   "supported_languages": [
@@ -35725,6 +35725,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Stadtplatz / kostel sv. Michaela a 44er Haus, 48.2796, 14.2487, zoom 17. Název Leonding je písemně doložen na počátku 11. století; archeologické nálezy dokládají osídlení od doby kamenné a bronzové po římskou éru. Kostel sv. Michaela, radnice a 44er Haus tvoří historické centrum. 44er Haus bylo dokončeno roku 1832 jako škola; 8. 7. 1850 zde vznikla první obecní správa, dnes budova hostí galerii současného umění. Turm 9 je jednou z maximiliánských pevnostních věží systému kolem Lince, budovaného ve 30. letech 19. století. Na dnešním území Leondingu stálo původně devět věží, čtyři se dochovaly; Turm 9 hostí městské muzeum od roku 1999. Město má kulturní stezky: Stadtwanderweg (4 km), Turmwanderweg (6,2 km) a Kürnbergwanderweg. Hero fotografie: Linzer Turmlinie Turm 9.jpg, autor Dralon, Wikimedia Commons, CC BY-SA 2.0, 3272×1673. Zdroje: Stadt Leonding – Über Leonding, https://www.leonding.at/service/ueber-leonding ; Stadt Leonding – Kulturwanderwege, https://www.leonding.at/kultur-events/kulturwanderwege ; Oberösterreich Tourismus – Leonding, https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001053/leonding.html ; Wikimedia Commons – Linzer Turmlinie Turm 9.jpg, https://commons.wikimedia.org/wiki/File:Linzer_Turmlinie_Turm_9.jpg Fotografie Turm 9 zachycuje objekt na souřadnicích 48.286244, 14.261750; mapový CTA zůstává zaměřen na Stadtplatz.",
       "created_from": "SEO_SEQUENCE.md item 527; seven-language city landing page"
+    },
+    {
+      "id": "at-traun",
+      "name": "Traun",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/traun",
+      "source_file": "functions/[lang]/places/austria/traun.js",
+      "coordinates": {
+        "lat": 48.218779,
+        "lon": 14.237105
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traun",
+        "de": "Traun",
+        "en": "Traun",
+        "es": "Traun",
+        "fr": "Traun",
+        "it": "Traun",
+        "nl": "Traun"
+      },
+      "aliases": [
+        "Traun",
+        "Stadtgemeinde Traun",
+        "Traun, Oberösterreich",
+        "Traun, Upper Austria",
+        "4050 Traun"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní mapový bod je Schloss Traun a historické jádro: 48.218779, 14.237105, zoom 17. Název Traun je doložen kolem roku 790 jako „dru“, patrně keltské označení řeky; osada je doložena v listině z let 813–824. Vodní hrad Schloss Traun je písemně doložen roku 1113, v 16. století byl přestavěn v renesančním stylu a roku 1725 získal barokní podobu. Obec historicky spojovala rybolov a mlýny; od poloviny 19. století se rozvíjel textilní a papírenský průmysl. Městský farní kostel byl postaven roku 1882. Traun získal městská práva 21. května 1973. Dnes tvoří Schloss Traun, park a sousední Spinnerei kulturní areál. Hlavní fotografie: Wasserschloss Traun.jpg, autor Traungeher, Wikimedia Commons, CC BY-SA 4.0, 4032×2268. Zdroje: Stadt Traun – Geschichte der Stadt Traun, https://www.traun.ooe.gv.at/Geschichte_der_Stadt_Traun ; Stadt Traun – Daten & Fakten, https://www.traun.gv.at/BUeRGERSERVICE/Wissenswertes/Daten_Fakten ; Kulturpark Traun – Geschichte des Schlosses, https://schloss.kulturpark.at/service/geschichte/ ; Stadt Traun – KulturHaus spinnerei, https://www.traun.at/KulturHaus_spinnerei_2 ; Wikimedia Commons – Wasserschloss Traun.jpg, https://commons.wikimedia.org/wiki/File:Wasserschloss_Traun.jpg",
+      "created_from": "SEO_SEQUENCE.md item 528; seven-language city landing page"
     }
   ],
   "version": 885
