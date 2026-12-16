@@ -61,7 +61,7 @@ test('The five existing nearest-eight neighbours affected by Weyer retain correc
  shards.set('at-weyer', shard)
  setRelationAssets({
   fetch: async request => {
-   const id = new URL(request.url).pathname.split('/').pop().replace(/\\.json$/, '')
+   const id = new URL(request.url).pathname.split('/').pop().replace(/\.json$/, '')
    const data = shards.get(id)
    return data
     ? new Response(JSON.stringify(data), { headers: { 'content-type': 'application/json' } })
