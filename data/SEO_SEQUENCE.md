@@ -494,7 +494,7 @@ První společně potvrzené destinace v pořadí výroby:
 477. St. Andrä im Lavanttal — HOTOVO
 478. St. Paul im Lavanttal – včetně kláštera Stift St. Paul — HOTOVO
 479. Lavamünd — HOTOVO
-480. Koralpe
+480. Koralpe — HOTOVO
 481. Klippitztörl
 482. Saualpe483. Horní Rakousko – regionální rozcestník
 484. Linz
