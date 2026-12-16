@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/millstaetter-see-stift-millstatt.js', slug: '/places/austria/millstaetter-see-stift-millstatt', name: 'Lake Millstatt and Millstatt Abbey', lat: '46.794167', lon: '13.581667', mapLat: '46.794167', mapLon: '13.581667', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/maria-woerth.js', slug: '/places/austria/maria-woerth', name: 'Maria Wörth', lat: '46.617742', lon: '14.163542', mapLat: '46.617742', mapLon: '14.163542', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/maria-saal.js', slug: '/places/austria/maria-saal', name: 'Maria Saal', lat: '46.681147', lon: '14.346264', mapLat: '46.681147', mapLon: '14.346264', entityType: 'Church', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/ferlach.js', slug: '/places/austria/ferlach', name: 'Ferlach', lat: '46.525544', lon: '14.299842', mapLat: '46.525544', mapLon: '14.299842', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
