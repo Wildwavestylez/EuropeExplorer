@@ -29,6 +29,7 @@ test('Weißensee is a standalone municipality destination in the global network'
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, slug)
+  assert.ok(destination.aliases.includes('Weissensee Nature Park, Carinthia'))
   assert.equal(destination.publication_status, 'source_implemented')
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.deepEqual(destination.coordinates, { lat: 46.71795, lon: 13.29024 })
