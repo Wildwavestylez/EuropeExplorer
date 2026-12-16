@@ -36,6 +36,8 @@ test('Gmünd in Kärnten is a separate standalone city in the global network', (
   const lowerAustriaGmuend = registry.destinations.find(item => item.id === 'at-gmuend')
   assert.equal(lowerAustriaGmuend.route, '/places/austria/gmuend')
   assert.deepEqual(lowerAustriaGmuend.coordinates, { lat: 48.772891, lon: 14.985475 })
+  assert.ok(!destination.editorial_notes.includes('Gmünd in Niederösterreich'), 'new Carinthian destination must remain distinct')
+  assert.ok(!destination.route.includes('/gmuend\' '), 'Carinthian route must not collide with Lower Austrian Gmünd')
 })
 
 test('Gmünd in Kärnten has eight global nearest destinations and seven sitemap routes', async () => {
