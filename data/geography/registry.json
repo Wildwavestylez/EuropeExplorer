@@ -1,7 +1,7 @@
 {
-  "registry_version": 984,
+  "registry_version": 985,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T10:30:00.000Z",
+  "updated_at": "2026-12-16T09:50:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -34434,6 +34434,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Braunau, Innviertel, Horní Rakousko; nejde o mateřskou stránku okresu ani podstránku jiné obce. Reprezentativní mapový bod v historickém centru u Stadtplatz / Propsteipfarrkirche: 48.106667, 13.149444; zoom 16. Osídlení oblasti dokládají nálezy z doby halštatské a římské. Roku 757 zde vznikla královská falc; roku 1007 byl Mattiggau darován bamberskému biskupství. Zámek Mattighofen je písemně doložen roku 788 jako vévodský hospodářský dvůr; dnešní italsky ovlivněnou podobu získal roku 1799. Stadtplatz je dlouhý přes 300 metrů a má barevné vysoké štítové fasády typické pro styl Inn-Salzach, které historicky pomáhaly omezovat šíření požárů. Roku 1436 založil rytíř Hans Kuchler kolegiátní kapitulu; roku 1986 bylo Mattighofen povýšeno na město. Hlavní fotografie: Pfarrkirche Mattighofen 2025.jpg, autor Gartxoak, Wikimedia Commons, CC BY-SA 4.0, 1280×964. Zdroje: Stadtgemeinde Mattighofen – Geschichtliches https://www.mattighofen.at/Tourismus_Kultur_Sport/Mattighofen/Geschichtliches ; Stadtgemeinde Mattighofen – Sehenswürdigkeiten https://www.mattighofen.at/Tourismus_Kultur_Sport/Mattighofen/Sehenswuerdigkeiten ; Oberösterreich Tourismus – Mattighofen https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430000900/mattighofen.html ; Wikimedia Commons – Pfarrkirche Mattighofen 2025.jpg https://commons.wikimedia.org/wiki/File:Pfarrkirche_Mattighofen_2025.jpg",
       "created_from": "SEO_SEQUENCE.md item 499; seven-language city landing page"
+    },
+    {
+      "id": "at-doppelkirche-haigermoos",
+      "name": "Doppelkirche Haigermoos",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/doppelkirche-haigermoos",
+      "source_file": "functions/[lang]/places/austria/doppelkirche-haigermoos.js",
+      "coordinates": {
+        "lat": 48.044364,
+        "lon": 12.882136
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dvojkostelí Haigermoos",
+        "de": "Doppelkirche Haigermoos",
+        "en": "Haigermoos Double Church",
+        "es": "Iglesia doble de Haigermoos",
+        "fr": "Église double de Haigermoos",
+        "it": "Chiesa doppia di Haigermoos",
+        "nl": "Dubbelkerk van Haigermoos"
+      },
+      "aliases": [
+        "Doppelkirche Haigermoos",
+        "Pfarrkirche Haigermoos",
+        "Pfarrkirche Hll. Petrus und Paulus",
+        "Saints Peter and Paul Church",
+        "Haigermoos Double Church",
+        "Église double de Haigermoos"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřského uzlu; Haigermoos je malá obec, proto se nevytváří mateřská městská landing page. Pozdně gotická dvojkostelní stavba vznikla kolem poloviny 15. století v reakci na svažitý terén: dvoulodní Unterkirche zasazená do svahu a jednolodní Oberkirche nad ní. Horní kostel je zasvěcen sv. Petru a Pavlovi, dolní sv. Janu. Neomítnuté tufové zdivo, pozdně gotické klenby a kamenné portály. Věž vysoká přibližně 50 m byla po zásahu bleskem roku 1775 obnovena roku 1776. Reprezentativní souřadnice 48.044364,12.882136 podle polohy památky na Wikimedia Commons; mapový zoom 17. Hero fotografie: Pfarrkirche Haigermoos 03.jpg, Werner100359, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.dioezese-linz.at/pfarre/4117/ueber/einrichtungen/article/142540.html ; https://www.oberoesterreich.at/oesterreich-poi/detail/400533/pfarrkirche-doppelkirche.html ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_Haigermoos_03.jpg",
+      "created_from": "SEO_SEQUENCE.md item 500"
     }
   ],
   "version": 878
