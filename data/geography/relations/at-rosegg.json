@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-rosegg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiašské jezero a klášter Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental a Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 20
+      }
+    ],
+    "de": [
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See und Stift Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental und Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 20
+      }
+    ],
+    "en": [
+      {
+        "id": "at-faaker-see",
+        "name": "Lake Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lake Ossiach and Ossiach Abbey",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lake Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental and the Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 20
+      }
+    ],
+    "es": [
+      {
+        "id": "at-faaker-see",
+        "name": "Lago Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago Ossiach y abadía de Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental y Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 20
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-faaker-see",
+        "name": "Lac de Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lac d’Ossiach et abbaye d’Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lac Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Mont Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental et Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 20
+      }
+    ],
+    "it": [
+      {
+        "id": "at-faaker-see",
+        "name": "Lago di Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago di Ossiach e abbazia di Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental e Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 20
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See en abdij van Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental en het Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 20
+      }
+    ]
+  }
+}
