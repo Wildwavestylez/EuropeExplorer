@@ -1,7 +1,7 @@
 {
-  "registry_version": 988,
+  "registry_version": 989,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T09:34:35.462Z",
+  "updated_at": "2026-12-16T09:44:26.418Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34620,6 +34620,51 @@
       ],
       "editorial_notes": "Samostatná historická a pietní destinace bez mateřského městského uzlu; obec Hartheim je součástí Alkoven v okrese Eferding, přibližně 18 km západně od Lince. Jde o renesanční zámek, nikoli o běžnou ticketed atrakci: místo má vlastní významnou paměťovou a vzdělávací roli. Hrad je doložen roku 1287; dnešní renesanční podoba vznikla na počátku 17. století. Roku 1898 zde Hornorakouský zemský dobročinný spolek zřídil zařízení péče o lidi s postižením. Po nacistickém převzetí Rakouska byl spolek vyvlastněn a v letech 1940–1944 se zámek stal jedním ze šesti vražedných center Aktion T4; zavražděno zde bylo přibližně 30 000 lidí s postižením či duševním onemocněním, vězňů koncentračních táborů a nuceně nasazených. První pietní místnosti vznikly roku 1969; Lern- und Gedenkort Schloss Hartheim byl otevřen roku 2003 a zahrnuje památník a výstavu „Wert des Lebens“. Reprezentativní mapový bod: 48.28103, 14.11387, Schlossstraße 1, 4072 Alkoven. Hlavní fotografie: Alkoven Schloss Hartheim 2005-08-18 3589.jpg, autor Dralon, Wikimedia Commons, CC BY-SA 2.5, 1280×1099. Zdroje: https://www.schloss-hartheim.at/en/ ; https://www.schloss-hartheim.at/en/memorial-exhibition/memorial ; https://www.schloss-hartheim.at/en/memorial-exhibition/historic-site/history-up-to-1940 ; https://www.schloss-hartheim.at/en/memorial-exhibition/historic-site/euthanasia-centre-1940-1944 ; https://www.bmi.gv.at/magazin/2025_05_06/12_historische_angelegenheiten.html ; https://www.outdooractive.com/de/poi/donau-oberoesterreich/lern-und-gedenkort-schloss-hartheim/807912027/ ; https://commons.wikimedia.org/wiki/File:Alkoven_Schloss_Hartheim_2005-08-18_3589.jpg",
       "created_from": "SEO_SEQUENCE.md item 503; seven-language independent memorial landmark page"
+    },
+    {
+      "id": "at-pregarten",
+      "name": "Pregarten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pregarten",
+      "source_file": "functions/[lang]/places/austria/pregarten.js",
+      "coordinates": {
+        "lat": 48.35498,
+        "lon": 14.5308
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pregarten",
+        "de": "Pregarten",
+        "en": "Pregarten",
+        "es": "Pregarten",
+        "fr": "Pregarten",
+        "it": "Pregarten",
+        "nl": "Pregarten"
+      },
+      "aliases": [
+        "Pregarten",
+        "Pregarten, Oberösterreich",
+        "Stadt Pregarten",
+        "Pregarten im Mühlviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace Horního Rakouska v okrese Freistadt. Reprezentativní bod a mapový střed: historické centrum u Stadtplatz, 48.35498, 14.53080, zoom 16. První písemná zmínka pochází z roku 1230; roku 1356 je Pregarten doložen jako prosperující trh. Ležel na obchodní cestě z Mauthausenu do Freistadtu. Plátenictví a tkalcovství patřily k tradičním řemeslům. První hornorakouská kameninová továrna fungovala v dnešní Bruckmühle v letech 1905–1925. Novogotický kostel sv. Anny navrhl Otto Schirmer a byl postaven v letech 1893–1897. Městská práva získal Pregarten 31. 5. 2003. Hero fotografie: Stadtzentrum Pregarten.jpg, autor Lukas Weingartner, Wikimedia Commons, CC BY-SA 4.0, 1280×853. Zdroje: Land Oberösterreich – Pregarten https://www2.land-oberoesterreich.gv.at/internetgeschichte/Start.jsp?oerok=40614 ; Oberösterreich Tourismus – Pregarten https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430000951/pregarten.html ; Museum Pregarten https://www.museumpregarten.at/ ; Verbund Oberösterreichischer Museen – Museum Pregarten https://www.ooemuseen.at/museum/1-museum-pregarten ; Diocese Linz – Kirchenführer Pregarten https://www.dioezese-linz.at/dl/LsrtJLJnNlKJqx4KJK/Kirchenfuehrer_pdf ; Wikimedia Commons – Stadtzentrum Pregarten.jpg https://commons.wikimedia.org/wiki/File:Stadtzentrum_Pregarten.jpg",
+      "created_from": "SEO_SEQUENCE.md item 504; seven-language city landing page"
     }
   ],
   "version": 878
