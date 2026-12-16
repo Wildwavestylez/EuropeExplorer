@@ -1,7 +1,7 @@
 {
-  "registry_version": 944,
+  "registry_version": 945,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T03:45:25.733Z",
+  "updated_at": "2026-12-16T03:57:42.185Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32683,6 +32683,52 @@
         "Malta Hochalmstraße und Kölnbreinsperre"
       ],
       "editorial_notes": "Samostatná společná přírodní a technická destinace, nikoli mateřská stránka obce Malta. Spojuje 14,4 km dlouhou panoramatickou Malta Hochalmstraße s vodopády, skalními tunely a serpentinami a s Kölnbreinspeicher a 200 m vysokou obloukovou hrází Kölnbreinsperre. Přehrada je součástí soustavy přečerpávacích vodních elektráren Malta-Reißeck; návštěvnické nabídky zahrnují výstavu, komentované prohlídky hráze a vyhlídku Airwalk. Reprezentativní bod 47.0790,13.3380 leží u hráze; zoom 13 zachycuje závěrečnou vysokohorskou oblast silnice a přehradu. Hero fotografie: Kölnbreinsperre.jpg, Franz Egger, Wikimedia Commons, CC BY-SA 3.0, 1280×960. Zdroje: VERBUND https://visit.verbund.com/en/malta ; Kärnten Werbung https://www.kaernten.at/sehenswertes/ausflugsziele-mit-qualitaetszertifikat/malta-hochalmstrasse/ ; VERBUND Malta-Hauptstufe https://power.verbund.com/de/detailseiten/Malta-Hauptstufe ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Kölnbreinsperre.jpg"
+    },
+    {
+      "id": "at-raggaschlucht",
+      "name": "Raggaschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/raggaschlucht",
+      "source_file": "functions/[lang]/places/austria/raggaschlucht.js",
+      "coordinates": {
+        "lat": 46.92883,
+        "lon": 13.14099
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Raggaschlucht",
+        "de": "Raggaschlucht",
+        "en": "Ragga Gorge (Raggaschlucht)",
+        "es": "Garganta de Ragga (Raggaschlucht)",
+        "fr": "Gorge de la Ragga (Raggaschlucht)",
+        "it": "Gola della Ragga (Raggaschlucht)",
+        "nl": "Raggakloof (Raggaschlucht)"
+      },
+      "aliases": [
+        "Ragga Gorge",
+        "Raggaschlucht gorge",
+        "Ragga-Klamm",
+        "Gorge Raggaschlucht",
+        "Raggaschlucht natural monument"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace a přírodní památka v obci Flattach, v údolí Mölltal v Korutanech; není městskou stránkou ani podřízenou památkovou stránkou Flattach. Potok Raggabach vyhloubil soutěsku do skalního masivu; návštěvnická trasa vede po dřevěných lávkách, je dlouhá přibližně 800 m a překonává asi 200 výškových metrů. Soutěska byla zpřístupněna roku 1882 a přírodní památkou je od roku 1978. Geologická naučná stezka má 12 zastavení; průchod soutěskou je jednosměrný odspodu vzhůru, návrat lesní cestou, celý okruh trvá asi 1,5 hodiny. Reprezentativní bod 46.92883,13.14099 odpovídá OSM bodu ticket_office/tourism=attraction u vstupu; mapa zoom 15. Hero fotografie: Raggaschlucht.jpg, H. Raab (Vesta), Wikimedia Commons, CC BY-SA 4.0, ověřený thumbnail 960×1440. Zdroje: oficiální web Raggaschlucht https://raggaschlucht.info/en/the-gorge/ ; visitor information https://raggaschlucht.info/en/visitor-information/ ; Kärnten Card https://www.kaerntencard.at/sommer/en/betriebe/raggaschlucht-gorge/ ; souřadnice OSM/Mapcarta https://mapcarta.com/de/N7810330985 ; fotografie https://commons.wikimedia.org/wiki/File:Raggaschlucht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 461"
     }
   ],
   "version": 860
