@@ -525,7 +525,7 @@ První společně potvrzené destinace v pořadí výroby:
 508. Hallstatt — HOTOVO
 509. Bad Goisern am Hallstättersee — HOTOVO
 510. Ebensee am Traunsee — HOTOVO
-511. St. Wolfgang im Salzkammergut
+511. St. Wolfgang im Salzkammergut — HOTOVO
 512. Traunkirchen
 513. Dachstein Krippenstein
 514. Gosauseen a Gosaukamm – společná destinace
