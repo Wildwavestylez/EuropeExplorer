@@ -1,5 +1,5 @@
 {
-  "registry_version": 974,
+  "registry_version": 975,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
@@ -33984,7 +33984,51 @@
       "editorial_notes": "Samostatná městská destinace v Mühlviertelu, Horní Rakousko, poblíž české hranice. Město vzniklo na počátku 13. století jako plánovaná osada Babenberků, patrně za Leopolda VI., a při založení získalo městská a tržní práva. Privilegia z let 1277 (Stapelrecht) a 1363 (Meilenrecht) upevnila jeho roli obchodního centra. Prosperitu přinášel obchod se solí a železem, později pivovarnictví a příze. Po požárech 1507 a 1516 se obnovila podoba historického jádra, které dodnes obklopují středověké hradby, příkop, věže a brány. Na Hauptplatzu stojí Katharinenmünster, pětilodní bazilika poprvé doložená roku 1288; městský portál ji označuje za jedinou pětilodní baziliku v Rakousku. Nad městem se zvedá přibližně 50 m vysoký bergfried bývalého hradu, dnes spojený s Mühlviertler Schlossmuseum. Reprezentativní bod města: 48.5113,14.5048; mapový výřez Hauptplatz, zoom 17. Hero fotografie: Hauptplatz Freistadt.jpg, autor Hjanko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadtgemeinde Freistadt – City history, https://www.freistadt.at/system/web/sonderseite.aspx?detailonr=218840683&menuonr=218840683&sprache=2 ; Stadtgemeinde Freistadt – Churches, https://www.freistadt.at/system/web/sonderseite.aspx?detailonr=222371749&menuonr=222371749&sprache=2 ; Oberösterreich Tourismus – Freistadt, https://www.oberoesterreich.at/regionen/orte-staedte/staedte-und-orte/oesterreich-stadt-ort/detail/430000938/freistadt.html ; Oberösterreich Tourismus – Stadtbefestigung und Stadtgraben, https://www.oberoesterreich.at/oesterreich-poi/detail/401628/stadtbefestigung-und-stadtgraben.html ; Wikimedia Commons – Hauptplatz Freistadt.jpg, https://commons.wikimedia.org/wiki/File:Hauptplatz_Freistadt.jpg",
       "created_from": "SEO_SEQUENCE.md item 489",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-gmunden",
+      "name": "Gmunden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gmunden",
+      "source_file": "functions/[lang]/places/austria/gmunden.js",
+      "coordinates": {
+        "lat": 47.918284,
+        "lon": 13.799291
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gmunden",
+        "de": "Gmunden",
+        "en": "Gmunden",
+        "es": "Gmunden",
+        "fr": "Gmunden",
+        "it": "Gmunden",
+        "nl": "Gmunden"
+      },
+      "aliases": [
+        "Gmunden",
+        "Gmunden am Traunsee",
+        "Gmunden, Oberösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace Horního Rakouska na severním břehu Traunsee, v Salzkammergutu. Reprezentativní bod a mapový střed: Rathausplatz, 47.918284,13.799291, zoom 16 (ověřeno Council of Europe Cultural Routes a místním historickým průvodcem). Město je spojeno s historickým obchodem se solí; Rathausplatz býval přístavištěm solných lodí (Stadtgemeinde Gmunden). Jádro radnice pochází ze 16. století; její porcelánová zvonkohra z míšeňského porcelánu má 24 zvonů s typickým zeleně plamenným dekorem Gmundner Keramik. Schloss Ort stojí na malém ostrově v Traunsee, přístupném 123 m dlouhým mostem. Dokumentovaná historie sídla začíná u rytířů z Ort na konci 11. století; po požáru roku 1626 získalo dnešní podobu. Město vlastní zámek od roku 1995. Hero fotografie: Gmunden - Schloss Ort (1).JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×583. Zdroje: Stadtgemeinde Gmunden – Schloss Ort, https://www.gmunden.at/kultur-freizeit-tourismus/schloss-ort/ ; Stadtgemeinde Gmunden – Geschichte Schloss Ort, https://www.gmunden.at/kultur-freizeit-tourismus/schloss-ort/geschichte/ ; Stadtgemeinde Gmunden – Rathausplatz, https://www.gmunden.at/rathausplatz/ ; Stadtgemeinde Gmunden – Keramikpfad, https://www.gmunden.at/kultur-freizeit-tourismus/keramik/institutionen-infrastruktur/keramikpfad/ ; Council of Europe – Municipality of Gmunden, https://www.coe.int/en/web/cultural-routes/-/municipality-of-gmunden ; Wikimedia Commons – Gmunden - Schloss Ort (1).JPG, https://commons.wikimedia.org/wiki/File:Gmunden_-_Schloss_Ort_(1).JPG",
+      "created_from": "SEO_SEQUENCE.md item 490; seven-language city landing page"
     }
   ],
-  "version": 873
+  "version": 874
 }
