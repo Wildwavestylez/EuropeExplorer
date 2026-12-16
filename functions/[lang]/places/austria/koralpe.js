@@ -4,6 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/koralpe'
 const DESTINATION_ID = 'at-koralpe'
 // The hero photograph is the Koralpenhaus below the Großer Speikkogel.
+// Koralpe is published as a standalone natural destination, not a city hub.
 const CENTER = { lat: '46.786907', lon: '14.971948', zoom: '13' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
