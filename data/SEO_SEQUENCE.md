@@ -548,7 +548,7 @@ První společně potvrzené destinace v pořadí výroby:
 531. Grein – historické město, Greinburg a Stadttheater — HOTOVO
 532. Mauthausen – město a jeho historické centrum — HOTOVO
 533. Mauthausen Memorial – samostatná pamětní a vzdělávací destinace — HOTOVO
-534. Burg Clam – včetně Klamschlucht
+534. Burg Clam – včetně Klamschlucht — HOTOVO
 535. Bad Kreuzen – městečko, Burg Kreuzen a Wolfsschlucht
 536. Obernberg am Inn
 537. Aurolzmünster – včetně Schloss Aurolzmünster
