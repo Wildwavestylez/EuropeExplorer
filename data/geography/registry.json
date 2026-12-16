@@ -1,7 +1,7 @@
 {
-  "registry_version": 1039,
+  "registry_version": 1040,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T20:32:00.000Z",
+  "updated_at": "2026-12-16T20:50:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -37034,6 +37034,53 @@
       ],
       "editorial_notes": "Samostatná společná přírodní destinace spojující chráněné údolí Pesenbachu a jeho nejvýraznější skalní útvar Kerzenstein; nejde o město ani podstránku Feldkirchen an der Donau a nemá mateřskou stránku. Pesenbachtal leží na jižním okraji Českého masivu v Horním Rakousku; přírodní rezervací bylo vyhlášeno roku 1963 a má přibližně 250 ha. Potok vytvořil úzké erozní údolí v tvrdých horninách (Weinsberger Granit a hrubozrnná rula); v korytě jsou tůně, kaskády, malé vodopády, Blaue Gasse a Teufelsbottiche. Kerzenstein je přibližně 12,5 m vysoká skalní formace, symbol rezervace. Reprezentativní bod 48.387778,14.055000 odpovídá lokalitě Kerzenstein uvedené ve vodohospodářském průzkumu Pesenbachu; mapový výřez zoom 14. Klasická okružní trasa Pesenbachtal–Kerzenstein vychází od Waldbad Bad Mühllacken; oficiální turistické informace uvádějí horský charakter značené stezky, nutnost jistého kroku, kondice a pevné obuvi a absenci zimní údržby. Po silných deštích a povodních mohou být části stezky hůře průchodné. Hero fotografie: Feldkirchen ad Donau Bad Mühllacken Pesenbachtal Kerzenstein-9609.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 960×1443. Zdroje: Land Oberösterreich – Naturschutzdatenbank Pesenbachtal https://e-gov.ooe.gv.at/ndbinternet/NDBInternetGenisysDetail.jsp?genisysInventarNr=N022&mod=Gen ; Marktgemeinde Feldkirchen an der Donau – Pesenbachtal https://www.feldkirchen-donau.at/Pesenbachtal_Naturschutzgebiet ; Donau Oberösterreich – Rastplatz Kerzenstein https://www.oberoesterreich.at/regionen/donauregion/oesterreich-poi/detail/430002423/rastplatz-kerzenstein.html ; Oberösterreich Tourismus – Pesenbachtal-Kerzenstein https://www.oberoesterreich.at/oesterreich-tour/detail/430008105/pesenbachtal-kerzenstein.html ; Kerzenstein coordinates reference: Fischotter im Mühlviertel, Pesenbach/Kerzenstein location https://www.ybbs-aesche.at/wp-content/uploads/2015/02/Fischotter_Kranz_2003.pdf ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Feldkirchen_ad_Donau_Bad_M%C3%BChllacken_Pesenbachtal_Kerzenstein-9609.jpg",
       "created_from": "SEO_SEQUENCE.md item 554; seven-language standalone natural-place landing page"
+    },
+    {
+      "id": "at-schwanenstadt",
+      "name": "Schwanenstadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schwanenstadt",
+      "source_file": "functions/[lang]/places/austria/schwanenstadt.js",
+      "coordinates": {
+        "lat": 48.05425,
+        "lon": 13.772583
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwanenstadt",
+        "de": "Schwanenstadt",
+        "en": "Schwanenstadt",
+        "es": "Schwanenstadt",
+        "fr": "Schwanenstadt",
+        "it": "Schwanenstadt",
+        "nl": "Schwanenstadt"
+      },
+      "aliases": [
+        "Schwanenstadt",
+        "Schwanenstadt Oberösterreich",
+        "Schwanenstadt Upper Austria",
+        "Stadt Schwanenstadt",
+        "Schwanenstadt Austria",
+        "Tergolape"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Vöcklabruck v Horním Rakousku; nemá mateřskou stránku a účastní se globální evropské sítě. Historické jádro a reprezentativní mapový bod jsou u průjezdní městské věže Stadtturm, 48.05425,13.772583; zoom 17. Schwanenstadt získal městská práva 11. srpna 1627 od Adama hraběte z Herberstorffu; město připravuje připomenutí 400 let v roce 2027. Osídlení sahá do římské doby; stanice Tergolape je spojována s oblastí, přesná poloha zůstává nejistá. Historický Stadtplatz, Rathaus a Stadtturm jsou památkově chráněné; věž dnes hostí výstavy. Stadtpfarrkirche St. Michael byla vysvěcena roku 1902 v novogotickém slohu podle návrhu Matthäuse Schlagera; její věž měří 78 m a uvnitř je pozdně gotická Madona kolem roku 1470. Pausinger-Villa hostí Heimatmuseum s archeologickými nálezy. Dvanáct malovaných dřevěných postav Franzosenzaun v Traunfallgasse připomíná ostřelování města roku 1809. Hero fotografie: Schwanenstadt Stadttor.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0, 960×1388. Zdroje: Stadtgemeinde Schwanenstadt – Stadtpfarrkirche St. Michael https://www.schwanenstadt.at/Stadtpfarrkirche_St_Michael ; Stadtgemeinde Schwanenstadt – 400 Jahre Schwanenstadt https://www.schwanenstadt.at/400_Jahre_Schwanenstadt_1 ; Stadtgemeinde Schwanenstadt – Franzosenzaun https://www.schwanenstadt.at/Franzosenzaun ; Regionalinfo/Statistik Austria https://regionalinfo.at/gemeinden/schwanenstadt/ ; Oberösterreich Tourismus https://guide.oberoesterreich.at/en/oesterreich-stadt-ort/detail/430001283/schwanenstadt.html ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr%3A620622dd-6804-4974-bd0e-d9769d180e33/O%C3%96_2024_5953POS_formatiert.pdf#page=167 ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Schwanenstadt_Stadttor.JPG",
+      "created_from": "SEO_SEQUENCE.md item 555; seven-language city landing page"
     }
   ],
   "version": 890
