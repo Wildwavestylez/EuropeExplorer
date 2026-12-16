@@ -1,5 +1,5 @@
 {
-  "registry_version": 1048,
+  "registry_version": 1049,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -37457,7 +37457,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-stadl-paura",
+      "name": "Stadl-Paura",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stadl-paura",
+      "source_file": "functions/[lang]/places/austria/stadl-paura.js",
+      "coordinates": {
+        "lat": 48.0837,
+        "lon": 13.8587
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stadl-Paura",
+        "de": "Stadl-Paura",
+        "en": "Stadl-Paura",
+        "es": "Stadl-Paura",
+        "fr": "Stadl-Paura",
+        "it": "Stadl-Paura",
+        "nl": "Stadl-Paura"
+      },
+      "aliases": [
+        "Stadl-Paura",
+        "Stadl Paura",
+        "Stadl-Paura, Oberösterreich",
+        "Stadl-Paura, Upper Austria",
+        "Stadl-Paura, Austria"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 564; seven-language city landing page",
+      "editorial_notes": "Samostatná městská destinace ve Wels-Land na soutoku Traunu a Ageru, Horní Rakousko. Stadl-Paura je od roku 1311 spojeno se solnou plavbou po Traunu; sůl ze Salzkammergut se překládala do Salzstadeln a pokračovala k Dunaji. Historické solné sklady byly odstraněny roku 1916; nové Salzstadeln vznikly na původním místě v rámci projektu po téměř století a slouží jako loděnice i kulturní prostor. Schiffleutmuseum a tematická stezka připomínají lodníky, stavbu plavidel a Gegenzug – tažení lodí proti proudu. Dreifaltigkeitskirche postavil Johann Michael Prunner v letech 1714–1725 na votivní slib opata Maximiliana Pagla po morové epidemii roku 1713; trojúhelník a kruh, tři vchody, oltáře a varhany symbolizují Nejsvětější Trojici. Reprezentativní mapový bod v centru Stadl-Paura, 48.0837,13.8587, zoom 15. Hero photo: municipal Stadl-Paura website image of Dreifaltigkeitskirche, reuse/license to be checked; use only if validated. Sources: https://www.stadl-paura.at/Dreifaltigkeitskirche_3 ; https://www.stadl-paura.at/Salzstadln ; https://www.stift-lambach.at/dreifaltigkeitskirche-stadl-paura/ ; https://www.oberoesterreich.at/oesterreich-tour/detail/430008248/salzschifffahrt.html"
     }
   ],
-  "version": 1047
+  "version": 1048
 }
