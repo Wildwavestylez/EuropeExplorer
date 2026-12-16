@@ -235,6 +235,7 @@ export default function App() {
   const [lang, setLang] = useState(() => initialMapLink?.lang || getInitialLanguage())
   const dailyHighlight = {
     route: '/places/czechia/prague/castle',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg',
     names: { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es: 'Castillo de Praga', fr: 'Château de Prague', it: 'Castello di Praga', nl: 'Praagse Burcht' }
   }
   useEffect(() => { document.documentElement.lang = lang }, [lang])
