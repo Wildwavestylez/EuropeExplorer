@@ -541,7 +541,7 @@ První společně potvrzené destinace v pořadí výroby:
 524. Spital am Pyhrn — HOTOVO
 525. Enns — HOTOVO
 526. Ansfelden – včetně odkazu na Antona Brucknera — HOTOVO
-527. Leonding
+527. Leonding — HOTOVO
 528. Traun
 529. St. Florian – včetně Stift St. Florian, Schloss Hohenbrunn a Sumerauerhof
 530. Wilhering – včetně Stift Wilhering
