@@ -1,7 +1,7 @@
 {
-  "registry_version": 973,
+  "registry_version": 974,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T08:43:00+01:00",
+  "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -33940,7 +33940,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Horním Rakousku, nikoli mateřská stránka menších obcí ani samostatná stránka památky. Město leží severně od Dunaje v úrodné oblasti Eferdinger Becken. Osada založená Bavory kolem roku 500 byla poprvé písemně zmíněna roku 1067 a městská práva získal roku 1222. Roku 1367 přešlo panství na hrabata ze Schaunbergu, od roku 1559 je spojeno s rodem Starhembergů. Stadtplatz si uchovává středověký půdorys; trojlodní městský kostel sv. Hippolyta byl přestavěn v pozdně gotickém stylu od roku 1451 a dokončen v základní podobě roku 1505. Zámek Starhemberg je další výraznou dominantou a sídlí v něm městské muzeum. Reprezentativní bod i mapový střed: Stadtplatz, 48.30858,14.02339, zoom 16. Hero fotografie: Eferding Stadtplatz-5142.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, ověřená varianta 1280×852. Zdroje: Stadtgemeinde Eferding – Geschichte von Eferding, https://eferding.at/Geschichte_von_Eferding ; Stadtgemeinde Eferding – Eferdings Kirchen, https://eferding.at/Unsere_Stadt/Wissenswertes/Geschichte_Leitbild/Eferdings_Kirchen ; Land Oberösterreich – Geschichte und Geografie, https://www.land-oberoesterreich.gv.at/141064.htm ; Donau Oberösterreich Tourismus – Eferding, https://www.donauregion.at/eferding.html ; Wikimedia Commons – Eferding Stadtplatz-5142.jpg, https://commons.wikimedia.org/wiki/File:Eferding_Stadtplatz-5142.jpg",
       "created_from": "SEO_SEQUENCE.md item 488; seven-language city landing page"
+    },
+    {
+      "id": "at-freistadt",
+      "name": "Freistadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/freistadt",
+      "source_file": "functions/[lang]/places/austria/freistadt.js",
+      "coordinates": {
+        "lat": 48.5113,
+        "lon": 14.5048
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freistadt",
+        "de": "Freistadt",
+        "en": "Freistadt",
+        "es": "Freistadt",
+        "fr": "Freistadt",
+        "it": "Freistadt",
+        "nl": "Freistadt"
+      },
+      "aliases": [
+        "Frienstat",
+        "Freistadt im Mühlviertel",
+        "Freistadt in Oberösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Mühlviertelu, Horní Rakousko, poblíž české hranice. Město vzniklo na počátku 13. století jako plánovaná osada Babenberků, patrně za Leopolda VI., a při založení získalo městská a tržní práva. Privilegia z let 1277 (Stapelrecht) a 1363 (Meilenrecht) upevnila jeho roli obchodního centra. Prosperitu přinášel obchod se solí a železem, později pivovarnictví a příze. Po požárech 1507 a 1516 se obnovila podoba historického jádra, které dodnes obklopují středověké hradby, příkop, věže a brány. Na Hauptplatzu stojí Katharinenmünster, pětilodní bazilika poprvé doložená roku 1288; městský portál ji označuje za jedinou pětilodní baziliku v Rakousku. Nad městem se zvedá přibližně 50 m vysoký bergfried bývalého hradu, dnes spojený s Mühlviertler Schlossmuseum. Reprezentativní bod města: 48.5113,14.5048; mapový výřez Hauptplatz, zoom 17. Hero fotografie: Hauptplatz Freistadt.jpg, autor Hjanko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadtgemeinde Freistadt – City history, https://www.freistadt.at/system/web/sonderseite.aspx?detailonr=218840683&menuonr=218840683&sprache=2 ; Stadtgemeinde Freistadt – Churches, https://www.freistadt.at/system/web/sonderseite.aspx?detailonr=222371749&menuonr=222371749&sprache=2 ; Oberösterreich Tourismus – Freistadt, https://www.oberoesterreich.at/regionen/orte-staedte/staedte-und-orte/oesterreich-stadt-ort/detail/430000938/freistadt.html ; Oberösterreich Tourismus – Stadtbefestigung und Stadtgraben, https://www.oberoesterreich.at/oesterreich-poi/detail/401628/stadtbefestigung-und-stadtgraben.html ; Wikimedia Commons – Hauptplatz Freistadt.jpg, https://commons.wikimedia.org/wiki/File:Hauptplatz_Freistadt.jpg",
+      "created_from": "SEO_SEQUENCE.md item 489",
+      "discovery_scope": "global"
     }
   ],
-  "version": 872
+  "version": 873
 }

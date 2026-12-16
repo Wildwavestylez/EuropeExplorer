@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/freistadt.js', slug: '/places/austria/freistadt', name: 'Freistadt', lat: '48.5113', lon: '14.5048', mapLat: '48.5113', mapLon: '14.5048', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/eferding.js', slug: '/places/austria/eferding', name: 'Eferding', lat: '48.30858', lon: '14.02339', mapLat: '48.30858', mapLon: '14.02339', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'austria/weissensee.js', slug: '/places/austria/weissensee', name: 'Weißensee', lat: '46.71795', lon: '13.29024', mapLat: '46.71795', mapLon: '13.29024', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
