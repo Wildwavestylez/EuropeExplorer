@@ -1,7 +1,7 @@
 {
-  "registry_version": 942,
+  "registry_version": 943,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T03:32:40.991Z",
+  "updated_at": "2026-12-16T03:43:16.306Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32636,7 +32636,54 @@
       "editorial_notes": "Samostatná městská destinace v Korutanech, odlišná od již existujícího Gmünd v Dolním Rakousku (at-gmuend). Leží na soutoku řek Malta a Lieser. První písemná zmínka 1252, městská práva 1346; historické centrum si zachovalo středověké ulice a čtyři městské brány. V letech 1944–1950 zde v okolí působila konstrukční kancelář Ferdinanda Porsche a vznikal Porsche 356. Od počátku 90. let se rozvíjí jako Künstlerstadt s galeriemi a ateliéry. Reprezentativní bod: Unteres Stadttor 46.906370,13.534130, zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, Gmünd in Kärnten - Unteres Stadttor (2).JPG, CC BY-SA 4.0. Zdroje: https://stadtgmuend.at/unser-gmuend-in-kaernten/portrait-der-stadt ; https://stadtgmuend.at/unser-gmuend-in-kaernten/geschichte-der-stadt ; https://www.kaernten.at/reiseziele/orte/gmuend/ ; https://commons.wikimedia.org/wiki/File:Gmünd_in_Kärnten_-_Unteres_Stadttor_(2).JPG .",
       "created_from": "SEO_SEQUENCE.md item 459",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+      "name": "Malta Hochalmstraße a Kölnbreinsperre – společná destinace",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+      "source_file": "functions/[lang]/places/austria/malta-hochalmstrasse-koelnbreinsperre.js",
+      "coordinates": {
+        "lat": 47.079,
+        "lon": 13.338
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malta Hochalmstraße a Kölnbreinsperre",
+        "de": "Malta Hochalmstraße und Kölnbreinsperre",
+        "en": "Malta High Alpine Road and Kölnbrein Dam",
+        "es": "Carretera alpina de Malta y presa de Kölnbrein",
+        "fr": "Route alpine de Malta et barrage de Kölnbrein",
+        "it": "Strada alpina di Malta e diga di Kölnbrein",
+        "nl": "Malta Hochalmstraße en Kölnbreindam"
+      },
+      "aliases": [
+        "Malta Hochalmstraße",
+        "Malta High Alpine Road",
+        "Kölnbreinsperre",
+        "Kölnbrein Dam",
+        "Kölnbreinspeicher",
+        "Malta Hochalmstraße-Kölnbreinsperre",
+        "Malta Hochalmstraße und Kölnbreinsperre"
+      ],
+      "editorial_notes": "Samostatná společná přírodní a technická destinace, nikoli mateřská stránka obce Malta. Spojuje 14,4 km dlouhou panoramatickou Malta Hochalmstraße s vodopády, skalními tunely a serpentinami a s Kölnbreinspeicher a 200 m vysokou obloukovou hrází Kölnbreinsperre. Přehrada je součástí soustavy přečerpávacích vodních elektráren Malta-Reißeck; návštěvnické nabídky zahrnují výstavu, komentované prohlídky hráze a vyhlídku Airwalk. Reprezentativní bod 47.0790,13.3380 leží u hráze; zoom 13 zachycuje závěrečnou vysokohorskou oblast silnice a přehradu. Hero fotografie: Kölnbreinsperre.jpg, Franz Egger, Wikimedia Commons, CC BY-SA 3.0, 1280×960. Zdroje: VERBUND https://visit.verbund.com/en/malta ; Kärnten Werbung https://www.kaernten.at/sehenswertes/ausflugsziele-mit-qualitaetszertifikat/malta-hochalmstrasse/ ; VERBUND Malta-Hauptstufe https://power.verbund.com/de/detailseiten/Malta-Hauptstufe ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Kölnbreinsperre.jpg"
     }
   ],
-  "version": 858
+  "version": 859
 }
