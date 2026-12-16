@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-enns",
+      "name": "Enns",
+      "route": "/places/austria/enns",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.214234,
+        "lon": 14.47953
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Enns",
+        "de": "Enns",
+        "en": "Enns",
+        "es": "Enns",
+        "fr": "Enns",
+        "it": "Enns",
+        "nl": "Enns"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-freistadt",
       "name": "Freistadt",
       "route": "/places/austria/freistadt",
