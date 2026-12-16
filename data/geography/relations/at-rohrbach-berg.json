@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-rohrbach-berg",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 20
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 20
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 20
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 20
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 20
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 20
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 20
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      }
+    ]
+  }
+}
