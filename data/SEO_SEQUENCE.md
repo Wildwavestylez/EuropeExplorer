@@ -510,7 +510,7 @@ První společně potvrzené destinace v pořadí výroby:
 493. Perg — HOTOVO
 494. Ried im Innkreis — HOTOVO
 495. Rohrbach-Berg — HOTOVO
-496. Schärding
+496. Schärding — HOTOVO
 497. Vöcklabruck
 498. Altheim
 499. Mattighofen
