@@ -4,7 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 // Seven localized editorial versions, a verified landmark photo, and global nearest-eight discovery.
 
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/austria/frankenmarkt'
+const SLUG = '/places/austria/voecklamarkt'
 const DESTINATION_ID = 'at-voecklamarkt'
 const CENTER = { lat: '48.002700', lon: '13.484820', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
