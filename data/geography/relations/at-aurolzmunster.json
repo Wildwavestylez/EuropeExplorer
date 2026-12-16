@@ -19,69 +19,11 @@
         "distance_km": 12
       },
       {
-        "id": "at-haag-am-hausruck",
-        "name": "Haag am Hausruck",
-        "route": "/places/austria/haag-am-hausruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "at-altheim",
-        "name": "Altheim",
-        "route": "/places/austria/altheim",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schloss-aistersheim",
-        "name": "Schloss Aistersheim",
-        "route": "/places/austria/schloss-aistersheim",
+        "id": "at-stift-reichersberg",
+        "name": "Klášter Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
         "country_code": "AT",
         "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "at-schaerding",
-        "name": "Schärding",
-        "route": "/places/austria/schaerding",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-peuerbach",
-        "name": "Peuerbach",
-        "route": "/places/austria/peuerbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      }
-    ],
-    "de": [
-      {
-        "id": "at-ried-im-innkreis",
-        "name": "Ried im Innkreis",
-        "route": "/places/austria/ried-im-innkreis",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 5
-      },
-      {
-        "id": "at-obernberg-am-inn",
-        "name": "Obernberg am Inn",
-        "route": "/places/austria/obernberg-am-inn",
-        "country_code": "AT",
-        "type": "city",
         "distance_km": 12
       },
       {
@@ -123,14 +65,72 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
+      }
+    ],
+    "de": [
       {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Stift Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Schloss Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "en": [
@@ -148,6 +148,14 @@
         "route": "/places/austria/obernberg-am-inn",
         "country_code": "AT",
         "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Reichersberg Abbey",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
         "distance_km": 12
       },
       {
@@ -189,14 +197,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
       }
     ],
     "es": [
@@ -214,6 +214,14 @@
         "route": "/places/austria/obernberg-am-inn",
         "country_code": "AT",
         "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abadía de Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
         "distance_km": 12
       },
       {
@@ -255,14 +263,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
       }
     ],
     "fr": [
@@ -280,6 +280,14 @@
         "route": "/places/austria/obernberg-am-inn",
         "country_code": "AT",
         "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abbaye de Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
         "distance_km": 12
       },
       {
@@ -321,14 +329,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
       }
     ],
     "it": [
@@ -346,6 +346,14 @@
         "route": "/places/austria/obernberg-am-inn",
         "country_code": "AT",
         "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abbazia di Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
         "distance_km": 12
       },
       {
@@ -387,14 +395,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
       }
     ],
     "nl": [
@@ -412,6 +412,14 @@
         "route": "/places/austria/obernberg-am-inn",
         "country_code": "AT",
         "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abdij Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
         "distance_km": 12
       },
       {
@@ -453,14 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
       }
     ]
   }
