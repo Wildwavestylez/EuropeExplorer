@@ -1,7 +1,7 @@
 {
-  "registry_version": 1005,
+  "registry_version": 1006,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T13:14:53.944Z",
+  "updated_at": "2026-12-16T13:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35588,6 +35588,51 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Spital am Pyhrn v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické centrum u bývalého kláštera a barokního kolegiátního kostela: 47.666380,14.341410; mapový výřez zoom 16. Obecní historie uvádí založení špitálu bamberským biskupem Ottou II. roku 1190 u soutoku Teichl a Trattenbach, přeměnu na kolegiátní klášter roku 1418, vysvěcení barokního kostela roku 1736 po 22 letech stavby a zrušení kláštera roku 1807. Obecní kulturní stránka vyzdvihuje fresky Bartolomea Altomonteho a kované chórové zábradlí Ferdinanda Lindermayra. Soutěska Dr. Vogelgesang byla turisticky zpřístupněna roku 1906, zničena povodní 1913 a obnovena 1926. Hero fotografie: Stiftskirche Spital am Pyhrn.jpg, Josef Gradinger, Wikimedia Commons, CC0 1.0, ověřený náhled 960×641; snímek zachycuje dominantní dvojvěžový barokní kostel. Zdroje: https://www.spital-pyhrn.at/Verwaltung/Ortsgeschichte ; https://www.spital-pyhrn.at/Kultur_in_Spital ; https://www.spital-pyhrn.at/Stiftskirche_Gruft_und_Schatzkammer ; https://www.spital-pyhrn.at/Dr_Vogelgesang-Klamm ; https://commons.wikimedia.org/wiki/File:Stiftskirche_Spital_am_Pyhrn.jpg",
       "created_from": "SEO_SEQUENCE.md item 524; seven-language city landing page"
+    },
+    {
+      "id": "at-enns",
+      "name": "Enns",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/enns",
+      "source_file": "functions/[lang]/places/austria/enns.js",
+      "coordinates": {
+        "lat": 48.214234,
+        "lon": 14.47953
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Enns",
+        "de": "Enns",
+        "en": "Enns",
+        "es": "Enns",
+        "fr": "Enns",
+        "it": "Enns",
+        "nl": "Enns"
+      },
+      "aliases": [
+        "Enns",
+        "Enns, Oberösterreich",
+        "Enns, Upper Austria",
+        "Stadt Enns"
+      ],
+      "editorial_notes": "Samostatná městská destinace Enns v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické náměstí Hauptplatz u Stadtturm: 48.214234, 14.479530, map zoom 17 (souřadnice objektu doložené metadaty fotografie Wikimedia Commons). Římský legionářský tábor Lauriacum měl stavbu dokončenou roku 205; město Enns získalo 22. dubna 1212 městské právo a dochovaná listina je nejstarším zachovaným městským právním dokumentem Rakouska. Opevnění začalo vznikat 1193/94. Stadtturm vysoký téměř 60 m byl postaven jako zvonice a strážní věž v letech 1564–1568, architektonicky spojuje pozdní gotiku a renesanci; na galerii vede 157 schodů. Bývalá radnice na Hauptplatz 19 hostí Museum Lauriacum. Hero fotografie: Enns - Hauptplatz mit Stadtturm.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×677. Mapové pokrytí této oblasti nebylo v dostupných projektových datech doloženo, proto support text používá stav not_mapped. Zdroje: Stadtgemeinde Enns – Stadtgeschichte, https://www.enns.at/Unser_Enns/Stadtgeschichte ; Ennser Museen – Museum Lauriacum, https://enns-museen.at/ ; Wikimedia Commons – Enns - Hauptplatz mit Stadtturm.JPG, https://commons.wikimedia.org/wiki/File:Enns_-_Hauptplatz_mit_Stadtturm.JPG",
+      "created_from": "SEO_SEQUENCE.md item 525; seven-language city landing page"
     }
   ],
   "version": 885
