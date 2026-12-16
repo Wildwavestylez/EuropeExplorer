@@ -150,6 +150,54 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "at-almtal-almsee-cumberland-wildpark",
+      "name": "Almtal – Almsee a Cumberland Wildpark",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+      "source_file": "functions/[lang]/places/austria/almtal-almsee-cumberland-wildpark.js",
+      "coordinates": {
+        "lat": 47.7794,
+        "lon": 13.952
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Almtal – Almsee a Cumberland Wildpark",
+        "de": "Almtal – Almsee und Cumberland Wildpark",
+        "en": "Alm Valley – Almsee and Cumberland Wildlife Park",
+        "es": "Valle del Alm – Almsee y Cumberland Wildpark",
+        "fr": "Vallée de l’Alm – Almsee et Cumberland Wildpark",
+        "it": "Valle dell’Alm – Almsee e Cumberland Wildpark",
+        "nl": "Almdal – Almsee en Cumberland Wildpark"
+      },
+      "aliases": [
+        "Almtal",
+        "Alm Valley",
+        "Almsee",
+        "Cumberland Wildpark",
+        "Cumberland Wildlife Park Grünau",
+        "Almtal Almsee",
+        "Grünau im Almtal natural area"
+      ],
+      "editorial_notes": "Samostatná společná přírodní destinace údolí Almtal mezi Almsee a Cumberland Wildparkem; není mateřskou stránkou obce Grünau a nevytváří samostatnou SEO stránku placené atrakce. Reprezentativní bod 47.7794,13.9520 je orientační střed mezi Almsee (47.75189,13.95697) a Cumberland Wildparkem (47.806873,13.947029); mapový zoom 12 zachycuje obě části společné destinace. Almsee leží na severním okraji Totes Gebirge, je součástí chráněné přírodní krajiny, je přibližně 2,3 km dlouhé a 700 m široké a je pramenem řeky Alm, která pokračuje k Traunu a Dunaji. Cumberland Wildpark založila roku 1970 Herzog von Cumberland Stiftung; od roku 2009 jej provozuje neziskový spolek. Hero fotografie: Grünau im Almtal - Almsee.JPG, autor C. Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 960×594, bez úprav. Zdroje: Land Oberösterreich – Almsee, Natur- und Landschaftsschutzgebiet https://www.oberoesterreich.at/aktivitaeten/sommer/wandern/alle-wanderwege/oesterreich-poi/detail/402188/almsee-natur-und-landschaftsschutzgebiet.html ; Land Oberösterreich – Almsee nature reserve https://www.land-oberoesterreich.gv.at/files/naturschutz_db/Sokoloff_Wandererlebnis_ooe_Schutzgebiete.pdf#page=125 ; Cumberland Wildpark – official information https://www.wildpark.at/ ; Cumberland Wildpark – founding history https://wildpark.at/wp-content/themes/wildpark/img/Folder19.pdf ; Traunsee-Almtal tourism – Cumberland Wildpark https://traunsee-almtal.salzkammergut.at/en/oesterreich-poi/detail/401866/cumberland-wildlife-park-gruenau.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Gr%C3%BCnau_im_Almtal_-_Almsee.JPG",
+      "created_from": "SEO_SEQUENCE.md item 515; seven-language joint natural-destination landing page"
+    },
+    {
       "id": "at-altheim",
       "name": "Altheim",
       "country_code": "AT",
