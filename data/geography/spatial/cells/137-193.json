@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-gosauseen-gosaukamm",
+      "name": "Gosauseen a Gosaukamm – společná destinace",
+      "route": "/places/austria/gosauseen-gosaukamm",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.532596,
+        "lon": 13.502389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gosauseen a Gosaukamm",
+        "de": "Gosauseen und Gosaukamm",
+        "en": "Gosau Lakes and Gosaukamm",
+        "es": "Lagos de Gosau y Gosaukamm",
+        "fr": "Lacs de Gosau et Gosaukamm",
+        "it": "Laghi di Gosau e Gosaukamm",
+        "nl": "Gosauseen en Gosaukamm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hallstatt",
       "name": "Hallstatt",
       "route": "/places/austria/hallstatt",
