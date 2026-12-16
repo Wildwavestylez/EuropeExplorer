@@ -1,7 +1,7 @@
 {
-  "registry_version": 930,
+  "registry_version": 931,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T00:50:00Z",
+  "updated_at": "2026-12-16T01:15:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32066,6 +32066,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace na poloostrově v jižní části Wörthersee. Reprezentativní souřadnice: historický kostelní areál Maria Wörth, 46.617742, 14.163542. Kostel Panny Marie je doložen kolem roku 875; biskup Otto I. z Freisingu založil v letech 1146–1150 kolegiátní klášter a menší zimní kostel byl vysvěcen roku 1155. Obě stavby byly obnoveny po požáru roku 1399; hlavní kostel získal gotickou podobu a později barokní interiér. Ostrov se s pevninou spojil zanesením úžiny kolem roku 1770. Hero fotografie: Maria Wörth – Kirchen.jpg, Neithan90, Wikimedia Commons, Public domain (PD-self), 1280×898. Zdroje: https://www.maria-woerth.gv.at/en/the-history/ ; https://www.maria-woerth.gv.at/geschichte-von-maria-woerth/ ; https://commons.wikimedia.org/wiki/File:Maria_W%C3%B6rth_-_Kirchen.jpg",
       "created_from": "SEO_SEQUENCE.md item 447; seven-language city landing page"
+    },
+    {
+      "id": "at-bodental-meerauge",
+      "name": "Bodental a Meerauge – společná destinace",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bodental-meerauge",
+      "source_file": "functions/[lang]/places/austria/bodental-meerauge.js",
+      "coordinates": {
+        "lat": 46.471775,
+        "lon": 14.217741
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bodental a Meerauge",
+        "de": "Bodental und Meerauge",
+        "en": "Bodental and the Meerauge",
+        "es": "Bodental y Meerauge",
+        "fr": "Bodental et Meerauge",
+        "it": "Bodental e Meerauge",
+        "nl": "Bodental en het Meerauge"
+      },
+      "aliases": [
+        "Bodental",
+        "Meerauge",
+        "Meerauge im Bodental",
+        "Bodental Valley",
+        "Märchenwiese",
+        "Meerauge Bodental"
+      ],
+      "editorial_notes": "Společná přírodní destinace spojující vysokohorské údolí Bodental, ledovcové jezírko Meerauge a horskou louku Märchenwiese v Karavankách. Meerauge leží přibližně 1 052 m n. m.; prohlubeň vznikla po roztátí ledovcového mrtvého ledu a jezírko je napájeno prameny vystupujícími na dně. Tyrkysové až modrozelené zbarvení souvisí se světlem a vlastnostmi vody. Místní pověst vypráví o povozu s voly, jehož jho se mělo objevit v Bledském jezeře. Hlavní fotografie: Ferlach Bodental Meerauge 20180624 03.jpg, Uoaei1, Wikimedia Commons, CC BY-SA 4.0, 1280×748. Zdroje: Stadtgemeinde Ferlach https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038134&menuonr=225038132&sprache=1 ; Kärnten Werbung https://www.kaernten.at/motorrad/sehenswertes/naturerlebnisse/meerauge-bodental/ ; Visit Klagenfurt https://www.visitklagenfurt.at/de/sehenswertes-und-ausfluege/ausflugsziele-in-der-umgebung/bodental/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Meerauge_20180624_03.jpg"
     }
   ],
   "version": 857
