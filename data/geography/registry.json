@@ -1,7 +1,7 @@
 {
-  "registry_version": 941,
+  "registry_version": 942,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T23:59:47.000Z",
+  "updated_at": "2026-12-16T03:32:40.991Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32589,6 +32589,53 @@
       "discovery_scope": "global",
       "created_from": "SEO_SEQUENCE.md item 458; seven-language standalone city landing page",
       "editorial_notes": "Samostatná městská stránka obce Bad Kleinkirchheim; nejde o mateřskou stránku jiného místa ani o samostatnou stránku termálních lázní. Reprezentativní bod je v centrální části obce (46.813762, 13.792475), mapový zoom 15. Obecní údaje: 74,05 km², 1 657 obyvatel (1/2025), 1 087 m n. m., devět sídel. První písemná zmínka o Chirchem je z roku 1166; kaple sv. Kateřiny nad termálním pramenem v části Bach byla postavena roku 1492. Bad Kleinkirchheim je známé také lyžařskými závody Světového poháru a Franzem Klammerem. Hero fotografie: Bkk st kathrein.jpg, Popie, Wikimedia Commons, CC BY-SA 3.0, 1677×1602. Zdroje: https://bad-kleinkirchheim.gv.at/unser-bad-kleinkirchheim/ueber-die-gemeinde ; https://www.visitcarinthia.at/destinations/places/bad-kleinkirchheim/ ; https://www.seeundberg.at/user_upload_BKK/user_upload/Dokumente/Pressetexte/Sommer_2020/2020_Sommer_Daten_Fakten_Bad_Kleinkirchheim.pdf ; https://commons.wikimedia.org/wiki/File:Bkk_st_kathrein.jpg"
+    },
+    {
+      "id": "at-gmuend-in-kaernten",
+      "name": "Gmünd in Kärnten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gmuend-in-kaernten",
+      "source_file": "functions/[lang]/places/austria/gmuend-in-kaernten.js",
+      "coordinates": {
+        "lat": 46.90637,
+        "lon": 13.53413
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gmünd in Kärnten",
+        "de": "Gmünd in Kärnten",
+        "en": "Gmünd in Kärnten",
+        "es": "Gmünd in Kärnten",
+        "fr": "Gmünd in Kärnten",
+        "it": "Gmünd in Kärnten",
+        "nl": "Gmünd in Kärnten"
+      },
+      "aliases": [
+        "Gmünd in Kärnten",
+        "Gmünd, Carinthia",
+        "Gmünd, Kärnten",
+        "Künstlerstadt Gmünd",
+        "Gmünd an der Malta und Lieser",
+        "Porsche Gmünd"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Korutanech, odlišná od již existujícího Gmünd v Dolním Rakousku (at-gmuend). Leží na soutoku řek Malta a Lieser. První písemná zmínka 1252, městská práva 1346; historické centrum si zachovalo středověké ulice a čtyři městské brány. V letech 1944–1950 zde v okolí působila konstrukční kancelář Ferdinanda Porsche a vznikal Porsche 356. Od počátku 90. let se rozvíjí jako Künstlerstadt s galeriemi a ateliéry. Reprezentativní bod: Unteres Stadttor 46.906370,13.534130, zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, Gmünd in Kärnten - Unteres Stadttor (2).JPG, CC BY-SA 4.0. Zdroje: https://stadtgmuend.at/unser-gmuend-in-kaernten/portrait-der-stadt ; https://stadtgmuend.at/unser-gmuend-in-kaernten/geschichte-der-stadt ; https://www.kaernten.at/reiseziele/orte/gmuend/ ; https://commons.wikimedia.org/wiki/File:Gmünd_in_Kärnten_-_Unteres_Stadttor_(2).JPG .",
+      "created_from": "SEO_SEQUENCE.md item 459",
+      "discovery_scope": "global"
     }
   ],
   "version": 858
