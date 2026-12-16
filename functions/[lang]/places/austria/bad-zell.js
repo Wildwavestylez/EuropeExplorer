@@ -68,7 +68,7 @@ const LANGS = {
     locale: 'es_AT', country: 'Austria', region: 'Alta Austria',
     title: 'Bad Zell – villa histórica y balneario en el Mühlviertel | Europe Explorer',
     description: 'Descubre Bad Zell, en Alta Austria: la iglesia tardogótica de san Juan Bautista, la plaza del mercado y el manantial de Hedwigsbründl.',
-    kicker: 'Un antiguo mercado marcado por sus aguas termales',
+    kicker: 'Un antiguo mercado marcado por sus manantiales medicinales',
     lead: 'Bad Zell conserva el ambiente tranquilo de una antigua villa de mercado entre las colinas del Mühlviertel. Sobre la plaza se alza su iglesia tardogótica, mientras que el manantial Hedwigsbründl recuerda la tradición de peregrinación y bienestar del lugar.',
     support: 'Explora el centro histórico, la iglesia y los bosques del Parque Natural del Mühlviertel en el mapa de Europe Explorer.',
     cta: 'Explorar Bad Zell en el mapa',
@@ -82,7 +82,7 @@ const LANGS = {
     locale: 'fr_AT', country: 'Autriche', region: 'Haute-Autriche',
     title: 'Bad Zell – bourg historique et station thermale du Mühlviertel | Europe Explorer',
     description: 'Découvrez Bad Zell en Haute-Autriche : son église gothique tardive, sa place du marché et la source de pèlerinage Hedwigsbründl.',
-    kicker: 'Un ancien marché façonné par ses sources thermales',
+    kicker: 'Un ancien marché façonné par ses sources reconnues pour leurs vertus thérapeutiques',
     lead: 'Bad Zell a conservé le calme d’un ancien bourg marchand dans les collines du Mühlviertel. Son église gothique tardive domine la place, tandis que la source Hedwigsbründl rappelle la tradition de pèlerinage à l’origine de son identité thermale.',
     support: 'Explorez le centre historique, l’église et les forêts du parc naturel du Mühlviertel sur la carte Europe Explorer.',
     cta: 'Explorer Bad Zell sur la carte',
@@ -90,7 +90,7 @@ const LANGS = {
     factLabel: 'Le saviez-vous ?', fact: 'L’ancien marché de Zell prit le nom de Bad Zell en octobre 1976, avec le développement de la station thermale.',
     imageAlt: 'Église paroissiale gothique tardive Saint-Jean-Baptiste dominant les toits de Bad Zell',
     back: 'Retour au guide de Haute-Autriche',
-    story: 'Bad Zell se niche dans les collines du Mühlviertel oriental. Au-dessus du Kettenbach se dresse l’église gothique tardive dédiée à saint Jean-Baptiste, attestée vers 1260 ; Zell devint paroisse en 1366. Le nom apparaît dans les archives dès 1208 ; la tradition locale évoque des moines de Ratisbonne. Au croisement de cinq routes, un marché se développa autour d’une place au nord de l’église. Hedwigsbründl est liée aux pèlerinages et aux récits d’eaux bienfaisantes. Son environnement fut étudié à partir de 1953 ; deux autres sources furent reconnues comme thermales en 1971. Un établissement de cure fut construit entre 1974 et 1976 ; en octobre 1976, l’ancien marché prit le nom de Bad Zell. Aujourd’hui, le bourg unit mémoire marchande, thermalisme et forêts du parc naturel du Mühlviertel.'
+    story: 'Bad Zell se niche dans les collines du Mühlviertel oriental. Au-dessus du Kettenbach se dresse l’église gothique tardive dédiée à saint Jean-Baptiste, attestée vers 1260 ; Zell devint paroisse en 1366. Le nom apparaît dans les archives dès 1208 ; la tradition locale évoque des moines de Ratisbonne. Au croisement de cinq routes, un marché se développa autour d’une place au nord de l’église. Hedwigsbründl est liée aux pèlerinages et aux récits d’eaux bienfaisantes. Son environnement fut étudié à partir de 1953 ; deux autres sources furent reconnues comme eaux médicinales en 1971. Un établissement de cure fut construit entre 1974 et 1976 ; en octobre 1976, l’ancien marché prit le nom de Bad Zell. Aujourd’hui, le bourg unit mémoire marchande, thermalisme et forêts du parc naturel du Mühlviertel.'
   },
   it: {
     locale: 'it_AT', country: 'Austria', region: 'Alta Austria',
