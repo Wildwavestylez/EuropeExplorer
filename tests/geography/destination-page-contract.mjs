@@ -604,6 +604,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/st-paul-im-lavanttal.js', slug: '/places/austria/st-paul-im-lavanttal', name: 'St. Paul im Lavanttal', lat: '46.699906', lon: '14.877206', mapLat: '46.699906', mapLon: '14.877206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/lavamund.js', slug: '/places/austria/lavamund', name: 'Lavamünd', lat: '46.642', lon: '14.94112', mapLat: '46.64200', mapLon: '14.94112', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
+  { file: 'austria/braunau-am-inn.js', slug: '/places/austria/braunau-am-inn', name: 'Braunau am Inn', lat: '48.25744', lon: '13.03388', mapLat: '48.25744', mapLon: '13.03388', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -1,5 +1,5 @@
 {
-  "registry_version": 970,
+  "registry_version": 971,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
@@ -1144,6 +1144,51 @@
         "Meerauge Bodental"
       ],
       "editorial_notes": "Společná přírodní destinace spojující vysokohorské údolí Bodental, ledovcové jezírko Meerauge a horskou louku Märchenwiese v Karavankách. Meerauge leží přibližně 1 052 m n. m.; prohlubeň vznikla po roztátí ledovcového mrtvého ledu a jezírko je napájeno prameny vystupujícími na dně. Tyrkysové až modrozelené zbarvení souvisí se světlem a vlastnostmi vody. Místní pověst vypráví o povozu s voly, jehož jho se mělo objevit v Bledském jezeře. Hlavní fotografie: Ferlach Bodental Meerauge 20180624 03.jpg, Uoaei1, Wikimedia Commons, CC BY-SA 4.0, 1280×748. Zdroje: Stadtgemeinde Ferlach https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038134&menuonr=225038132&sprache=1 ; Kärnten Werbung https://www.kaernten.at/motorrad/sehenswertes/naturerlebnisse/meerauge-bodental/ ; Visit Klagenfurt https://www.visitklagenfurt.at/de/sehenswertes-und-ausfluege/ausflugsziele-in-der-umgebung/bodental/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Meerauge_20180624_03.jpg"
+    },
+    {
+      "id": "at-braunau-am-inn",
+      "name": "Braunau am Inn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/braunau-am-inn",
+      "source_file": "functions/[lang]/places/austria/braunau-am-inn.js",
+      "coordinates": {
+        "lat": 48.25744,
+        "lon": 13.03388
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Braunau am Inn",
+        "de": "Braunau am Inn",
+        "en": "Braunau am Inn",
+        "es": "Braunau am Inn",
+        "fr": "Braunau am Inn",
+        "it": "Braunau am Inn",
+        "nl": "Braunau am Inn"
+      },
+      "aliases": [
+        "Braunau am Inn",
+        "Braunau",
+        "Braunau, Oberösterreich",
+        "Braunau, Innviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace Innviertelu v Horním Rakousku, statutární město na řece Inn u hranice s Bavorskem. Reprezentativní bod a mapový střed: Stadtpfarrkirche St. Stephan / Stadtplatz, 48.25744, 13.03388, zoom 16 (souřadnice objektu kostela podle Wikimedia Commons). Město je poprvé písemně doloženo jako město roku 1260; záznam nařizuje opravu hradeb a stavbu mostu přes Inn. Po požáru 1380/81 bylo obnoveno. Základní kámen kostela sv. Štěpána položen 1439, stavba 87m věže zahájena 1492. Ruský vojenský tábor u Braunau na podzim 1805 je zmíněn v Tolstého Vojně a míru. Město otevřeně reflektuje narození Adolfa Hitlera (1889); pamětní kámen z roku 1989 připomíná oběti nacismu a hlásí se k míru, svobodě a demokracii. Hero fotografie: Braunau am Inn Stadtplatz St. Stephan 453.jpg, autor GFreihalter, Wikimedia Commons, CC BY-SA 4.0, 1280×853. Zdroje: Stadt Braunau – Stadtgeschichte, https://www.braunau.at/Unsere_Stadt/Geschichte/Stadtgeschichte ; Stadt Braunau – 1260–1503, https://www.braunau.at/Unsere_Stadt/Geschichte/Stadtgeschichte/1260_-_1503 ; Stadt Braunau – Verantwortung Geschichte, https://www.braunau.at/Unsere_Stadt/Geschichte/Verantwortung_Geschichte ; Stadt Braunau – Stadterlebnisweg, https://www.braunau.at/Unsere_Stadt/Freizeit_Tourismus/Tourismus/Stadterlebnisweg ; Wikimedia Commons – Braunau am Inn Stadtplatz St. Stephan 453.jpg, https://commons.wikimedia.org/wiki/File:Braunau_am_Inn_Stadtplatz_St._Stephan_453.jpg",
+      "created_from": "SEO_SEQUENCE.md item 487; seven-language city landing page"
     },
     {
       "id": "at-breitenbrunn-am-neusiedler-see",
