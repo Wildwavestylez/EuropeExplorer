@@ -1,5 +1,5 @@
 {
-  "registry_version": 1053,
+  "registry_version": 1054,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -37792,6 +37792,57 @@
       ],
       "editorial_notes": "Samostatná archeologická destinace, nikoli mateřská stránka Wagna nebo Leibnitz. Flavia Solva leží u dnešního Wagna v jižním Štýrsku na západním břehu Mur. Přibližně roku 70 n. l. za císaře Vespasiana získala municipální práva; jde o jedinou římskou městskou lokalitu na území dnešního Štýrska a významný římský archeologický areál Norika. Městský plán tvořily pravoúhlé ulice a pravidelné insulae; archeologicky jsou doloženy obytné části, dílny, hrobová pole a amfiteátr s dřevěným hledištěm, jehož počátky spadají do 1. poloviny 2. století. Lokalita je venku celoročně přístupná; expozice Universalmuseum Joanneum vysvětluje výzkum a někdejší rozsah města. Reprezentativní bod: 46.768972,15.568722 (Digital Atlas of the Roman Empire); mapový střed: 46.76915,15.56931 zoom 17. Hero image Flavia Solva (1).JPG, Norbert Radtke (Dramburg), Wikimedia Commons CC BY-SA 3.0, 1920×1440. Sources: https://www.museum-joanneum.at/flavia-solva/ueber-uns/geschichte ; https://archaeoregion.at/flavia-solva/ ; https://www.oeaw.ac.at/en/oeai/research/historical-archaeology/individual-research/research-on-the-urbanisation-of-norican-cities-flavia-solva-and-ovilava ; https://imperium.ahlfeldt.se/places/10769.html ; https://commons.wikimedia.org/wiki/File:Flavia_Solva_(1).JPG",
       "created_from": "SEO_SEQUENCE.md item 570; seven-language archaeological destination landing page"
+    },
+    {
+      "id": "at-frauenberg-bei-leibnitz",
+      "name": "Frauenberg bei Leibnitz",
+      "country_code": "AT",
+      "type": "archaeological_site",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/frauenberg-bei-leibnitz",
+      "source_file": "functions/[lang]/places/austria/frauenberg-bei-leibnitz.js",
+      "coordinates": {
+        "lat": 46.774115,
+        "lon": 15.523193
+      },
+      "parent_id": "at-leibnitz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frauenberg bei Leibnitz",
+        "de": "Frauenberg bei Leibnitz",
+        "en": "Frauenberg near Leibnitz",
+        "es": "Frauenberg cerca de Leibnitz",
+        "fr": "Frauenberg près de Leibnitz",
+        "it": "Frauenberg presso Leibnitz",
+        "nl": "Frauenberg bij Leibnitz"
+      },
+      "aliases": [
+        "Frauenberg bei Leibnitz",
+        "Tempelmuseum Frauenberg",
+        "Tempelbezirk Frauenberg",
+        "Roman temple Frauenberg",
+        "Celtic sanctuary Frauenberg",
+        "Frauenberg archaeological site",
+        "Isis Noreia temple",
+        "Leibnitz Frauenberg"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "SEO_SEQUENCE.md item 571; seven-language archaeological destination landing page",
+      "editorial_notes": "Standalone Frauenberg archaeological site west of Leibnitz. Coordinates 46.774115,15.523193 verified by official Tempelmuseum. Finds indicate c. 6,500 years of settlement and cult activity. Celtic fortified centre and sanctuary; Roman temple precinct associated with Isis-Noreia; museum on Roman temple foundations with Mercury marble fragments, mother-goddess figurines and Celtic coins. Later Marian pilgrimage continues sacred tradition. Sources: tempelmuseum-frauenberg.at; archaeoregion.at; Bundesdenkmalamt. Photo Frauenberg bei Leibnitz 01.JPG by Wolfgang Glock, Wikimedia Commons, CC BY-SA 3.0; shows pilgrimage church/site context rather than excavation remains."
     }
   ],
   "version": 1050
