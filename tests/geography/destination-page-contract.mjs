@@ -590,6 +590,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bodental-meerauge.js', slug: '/places/austria/bodental-meerauge', name: 'Bodental & Meerauge', lat: '46.471775', lon: '14.217741', mapLat: '46.471775', mapLon: '14.217741', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'austria/terra-mystica-terra-montana.js', slug: '/places/austria/terra-mystica-terra-montana', name: 'Terra Mystica and Terra Montana', lat: '46.6289', lon: '13.64863', mapLat: '46.6289', mapLon: '13.64863', entityType: 'Museum', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/bunkermuseum-wurzenpass.js', slug: '/places/austria/bunkermuseum-wurzenpass', name: 'Bunkermuseum Wurzenpass', lat: '46.53523', lon: '13.74665', mapLat: '46.53523', mapLon: '13.74665', entityType: 'Museum', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
