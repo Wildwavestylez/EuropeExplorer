@@ -35,6 +35,8 @@ test('Peuerbach is registered as a global Upper Austrian city destination', () =
   assert.equal(destination.route, '/places/austria/peuerbach')
   assert.deepEqual(destination.coordinates, { lat: 48.34418, lon: 13.77099 })
   assert.deepEqual(destination.supported_languages, languages)
+  assert.deepEqual(Object.keys(relationShard.locales).sort(), languages)
+  for (const lang of languages) assert.equal(relationShard.locales[lang].length, 8, lang + ': eight generated nearest destinations')
   const region = regions.regions.find(item => item.id === 'at-upper-austria')
   assert.ok(region)
   assert.ok(region.destination_ids.includes('at-peuerbach'))
