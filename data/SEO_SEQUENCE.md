@@ -518,7 +518,7 @@ První společně potvrzené destinace v pořadí výroby:
 501. Aschach an der Donau — HOTOVO
 502. Schlögener Schlinge — HOTOVO
 503. Schloss Hartheim — HOTOVO
-504. Pregarten
+504. Pregarten — HOTOVO
 505. Bad Zell
 506. Bad Ischl
 507. Laakirchen
