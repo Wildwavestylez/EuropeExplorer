@@ -7,7 +7,7 @@ const SLUG = '/places/austria/mondsee'
 const DESTINATION_ID = 'at-mondsee'
 const CENTER = { lat: '47.856042', lon: '13.350028', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-// Mondsee city landing page: seven localized SSR variants and map deep link.
+// Mondsee city landing page: seven localized SSR variants, independent city identity and map deep link.
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mondsee_-_Basilika_%281%29.JPG/960px-Mondsee_-_Basilika_%281%29.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Mondsee_-_Basilika_(1).JPG',
