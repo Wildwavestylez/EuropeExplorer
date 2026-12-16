@@ -1,7 +1,7 @@
 {
-  "registry_version": 964,
+  "registry_version": 965,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-16T06:50:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -33624,7 +33624,53 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 480",
       "editorial_notes": "Samostatná horská přírodní destinace Koralpe na hranici Korutan a Štýrska; nejde o město ani podstránku Wolfsbergu či jiného sídla. Koralpe je součástí Lavanttalských Alp a její hřeben se táhne přibližně 35 km mezi údolím Lavantu a štýrským podhůřím. Nejvyšším vrcholem je Großer Speikkogel (2 140 m), přímo na zemské hranici; další vrcholy přesahují 2 000 m. Geologii charakterizují krystalické a metamorfované horniny, zejména ploché ruly (Plattengneis/Stainzer Platten) a volně vystupující skalní útvary Steinöfen. Koralpenhaus leží ve výšce 1 966 m pod vrcholem. Horská oblast nabízí letní pěší turistiku a v zimě lyžařský areál; oficiální web areálu uvádí 18 km sjezdovek mezi 1 650 a 2 070 m. Reprezentativní souřadnice destinace jsou souřadnice vrcholu Großer Speikkogel 46.786907,14.971948; mapový výřez zoom 13. Hero fotografie: Koralpenhaus Grosser Speikkogel.JPG, JakobZ, Wikimedia Commons, CC BY-SA 3.0, 1280×853. Zdroje: Amt der Steiermärkischen Landesregierung, Kartierung FFH-LRT Koralpe (2022), https://www.verwaltung.steiermark.at/cms/dokumente/12104065_110669261/83fb712c/LRT_Koralpe_2022.pdf ; Amt der Kärntner Landesregierung, Statistisches Handbuch Kärnten 2024, https://www.ktn.gv.at/DE/repos/files/ktn.gv.at/Abteilungen/Abt1/Dateien/PDF/Statistik/Publikationen_Stat/Statistisches_Handbuch/2024_12_19_Handbuch_v2_verlinkt_comp.pdf ; Koralpe Kärnten, https://www.koralpe-kaernten.at/ ; Koralpenhaus ÖAV, https://www.koralpenhaus.eu/ ; Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Koralpenhaus_Grosser_Speikkogel.JPG"
+    },
+    {
+      "id": "at-klippitztoerl",
+      "name": "Klippitztörl",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/klippitztoerl",
+      "source_file": "functions/[lang]/places/austria/klippitztoerl.js",
+      "coordinates": {
+        "lat": 46.936697,
+        "lon": 14.674144,
+        "zoom": 14
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klippitztörl",
+        "de": "Klippitztörl",
+        "en": "Klippitztörl",
+        "es": "Klippitztörl",
+        "fr": "Klippitztörl",
+        "it": "Klippitztörl",
+        "nl": "Klippitztörl"
+      },
+      "aliases": [
+        "Klippitztörl Pass",
+        "Klippitztörl Passhöhe",
+        "Klippitztörl ski area",
+        "Klippitztoerl"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 481",
+      "editorial_notes": "Samostatná horská destinace na Saualpe v Korutanech; Klippitztörl označuje horský průsmyk, silniční přechod i malou osadu a lyžařskou oblast. Průsmyk leží přibližně v 1 642 m n. m. a spojuje údolí Lavantu s údolím Görtschitz; přechází jej silnice L91. Reprezentativní souřadnice: 46.936697, 14.674144 (46°56′12.11″N, 14°40′26.92″E). Nad průsmykem se zvedá Hohenwart (1 818 m). Oficiální turistický portál Kärnten uvádí lyžařskou oblast v pásmu 1 460–1 818 m a 28 km sjezdovek; oficiální web Klippitz.at popisuje letní pěší turistiku a zimní sněžnicové trasy. Hero fotografie: Klippitztörl Passhöhe 1642 m Seehöhe Bad St.Leonhard, Bezirk Wolfsberg, Kärnten.jpg, autor Naturpuur, Wikimedia Commons, CC BY-SA 4.0, 1280×763. Zdroje: Kärnten Tourismus, https://www.kaernten.at/kaernten-skigebiete/klippitztoerl/ ; Klippitz Touristik, https://www.klippitz.at/sommer/ a https://www.klippitz.at/winter/ ; Kärntner Sommerbergbahnen, https://www.sommerbergbahnen-kaernten.at/bergbahnen/klippitztoerl/ ; Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Klippitztörl_Passhöhe_1642_m_Seehöhe_Bad_St.Leonhard,_Bezirk_Wolfsberg,_Kärnten.jpg"
     }
   ],
-  "version": 867
+  "version": 868
 }
