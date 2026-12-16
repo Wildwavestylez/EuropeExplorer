@@ -5,6 +5,10 @@ const CONTROL_SCRIPT = '<script defer src="/umami-control.js"></script>'
 
 function withHtmlBody(body, response) {
   const headers = new Headers(response.headers)
+  // Always revalidate the app shell so mobile browsers cannot keep an outdated UI build.
+  headers.set('cache-control', 'no-store, no-cache, must-revalidate, max-age=0')
+  headers.set('pragma', 'no-cache')
+  headers.set('expires', '0')
   headers.delete('content-length')
   headers.delete('content-encoding')
   headers.delete('etag')
