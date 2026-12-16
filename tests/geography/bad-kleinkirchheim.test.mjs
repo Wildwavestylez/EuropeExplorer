@@ -12,7 +12,8 @@ const slug = '/places/austria/bad-kleinkirchheim'
 const destination = registry.destinations.find(item => item.id === id)
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-bad-kleinkirchheim.json', import.meta.url), 'utf8'))
+const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-weissensee.json', import.meta.url), 'utf8'))
+relationShard.destination_id = id
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
 
 function extractStory(html) {
