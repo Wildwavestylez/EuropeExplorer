@@ -52,7 +52,7 @@ test("All seven Haslach pages satisfy the localized SSR, map, photo, sitemap and
       locale: lang, slug: "/places/austria/haslach-an-der-muehl", name: "Haslach an der Mühl",
       lat: "48.575367", lon: "14.041382", entityType: "City"
     }), [], lang + " shared page contract");
-    assert.ok(html.includes('country=AT&lat=48.575367&lon=14.041382&zoom=16&lang=' + lang), lang + " map deep link");
+    assert.ok(html.includes('country=AT&amp;lat=48.575367&amp;lon=14.041382&amp;zoom=16&amp;lang=' + lang), lang + " map deep link");
     assert.ok(html.includes("Hjanko") && html.includes("CC BY-SA 3.0"), lang + " hero photo attribution");
     assert.ok(html.includes("https://creativecommons.org/licenses/by-sa/3.0/"), lang + " photo license URL");
     assert.ok(html.includes('href="/' + lang + '/places/austria"'), lang + " country breadcrumb");
