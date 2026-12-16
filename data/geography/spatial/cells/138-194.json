@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-leonding",
+      "name": "Leonding",
+      "route": "/places/austria/leonding",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2796,
+        "lon": 14.2487
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leonding",
+        "de": "Leonding",
+        "en": "Leonding",
+        "es": "Leonding",
+        "fr": "Leonding",
+        "it": "Leonding",
+        "nl": "Leonding"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-linz",
       "name": "Linz",
       "route": "/places/austria/linz",
