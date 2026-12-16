@@ -1,5 +1,5 @@
 {
-  "registry_version": 998,
+  "registry_version": 999,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T09:53:54.105Z",
   "supported_languages": [
@@ -35029,6 +35029,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani landmark. Reprezentativní mapový bod je farní kostel Mariä Krönung a historické jádro: 47.845858, 13.791616, zoom 16.5. Benediktinský klášter byl založen v první třetině 11. století, pravděpodobně kolem roku 1020; lokalita byla důležitým náboženským, kulturním a hospodářským centrem Salzkammergutu. Po požáru 1632 vznikl dnešní barokní kostel, vysvěcený 1652. Hlavní dílo Fischerkanzel (1753) zobrazuje zázračný rybolov apoštolů, autor neznámý. Johannesbergkapelle sv. Jana Křtitele je poprvé písemně doložena 1354; Johannesberg je přírodní památka se starým tisovým porostem. Hlavní fotografie: Traunkirchen - Johannesberg mit Kapelle hl Johannes der Täufer.jpg, autor Haeferl, Wikimedia Commons, CC BY-SA 4.0, thumbnail 960×640. Zdroje: Diözese Linz – Pfarre Traunkirchen https://www.dioezese-linz.at/pfarre/4530/pfarrgemeinden/pfarrgemeinden/article/90985.html ; Salzkammergut Kultur – 1000 Jahre Kloster Traunkirchen https://www.salzkammergutkultur.at/1000-jahre-kloster/artikel/detail/4888/von-der-einoede-zur-kulturlandschaft.html ; Salzkammergut Tourismus – Via Historica https://www.salzkammergut.at/oesterreich-tour/detail/430001407/themenweg-via-historica-1-etappe-in-traunkirchen.html ; Wikimedia Commons – Traunkirchen - Johannesberg mit Kapelle hl Johannes der Täufer.jpg https://commons.wikimedia.org/wiki/File:Traunkirchen_-_Johannesberg_mit_Kapelle_hl_Johannes_der_T%C3%A4ufer.jpg",
       "created_from": "SEO_SEQUENCE.md item 512; seven-language city landing page"
+    },
+    {
+      "id": "at-dachstein-krippenstein",
+      "name": "Dachstein Krippenstein",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/dachstein-krippenstein",
+      "source_file": "functions/[lang]/places/austria/dachstein-krippenstein.js",
+      "coordinates": {
+        "lat": 47.522861,
+        "lon": 13.690292
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dachstein Krippenstein",
+        "de": "Dachstein Krippenstein",
+        "en": "Dachstein Krippenstein",
+        "es": "Dachstein Krippenstein",
+        "fr": "Dachstein Krippenstein",
+        "it": "Dachstein Krippenstein",
+        "nl": "Dachstein Krippenstein"
+      },
+      "aliases": [
+        "Dachstein Krippenstein",
+        "Krippenstein",
+        "Dachstein-Krippenstein",
+        "Dachstein plateau",
+        "Krippenstein plateau",
+        "Dachstein Salzkammergut"
+      ],
+      "editorial_notes": "Samostatná globální přírodní a horská destinace nad Obertraunem v Horním Rakousku; není to město ani lokální památka přiřazená k městskému hubu. Reprezentativní bod 47.522861,13.690292 odpovídá horní stanici Krippensteinu / poloze ověřené u fotografie pořízené z horní stanice; mapový zoom 13 zachycuje vrcholovou oblast a náhorní plošinu. Horní stanice lanovky je ve výšce 2 108 m; k vyhlídkové plošině 5fingers vede přibližně 25minutová pěší cesta. Oblast zahrnuje vysokohorskou vápencovou krasovou plošinu, jeskynní systémy, horské trasy a výhledy na ledovcový masiv Dachsteinu. Kulturní krajina Hallstatt-Dachstein / Salzkammergut je na seznamu UNESCO od roku 1997; zahrnuje území Horního Rakouska, Štýrska a Salcburska. Hlavní fotografie: Dachstein from Krippenstein 2018.jpg, autor Stefan Kasberger, Wikimedia Commons, CC BY-SA 4.0, thumbnail 960×720. Zdroje: Dachstein Salzkammergut – Obertraun at the foot of the Krippenstein https://dachstein.salzkammergut.at/en/visitor-information/our-world-heritage/artikel/detail/8618/obertraun-at-the-foot-of-the-krippenstein.html ; Dachstein Salzkammergut official https://www.dachstein-salzkammergut.com/en ; UNESCO World Heritage Centre https://whc.unesco.org/en/list/806/ ; Austrian UNESCO Commission https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/hallstatt-dachstein/salzkammergut ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Dachstein_from_Krippenstein_2018.jpg",
+      "created_from": "SEO_SEQUENCE.md item 513; seven-language natural-destination landing page"
     }
   ],
   "version": 883
