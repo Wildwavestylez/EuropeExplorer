@@ -562,7 +562,7 @@ První společně potvrzené destinace v pořadí výroby:
 545. Römerburgus Oberranna – UNESCO Donaulimes — HOTOVO
 546. Bad Hall – lázeňské město — HOTOVO
 547. Weyer – historické městečko — HOTOVO
-548. Losenstein – městečko a hrad
+548. Losenstein – městečko a hrad — HOTOVO
 549. Garsten – bývalý klášter a barokní kostel
 550. Bad Leonfelden – historické lázeňské město
 551. Gallneukirchen
