@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-burg-clam",
+      "name": "Burg Clam",
+      "route": "/places/austria/burg-clam",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.22092,
+        "lon": 14.77848
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Clam",
+        "de": "Burg Clam",
+        "en": "Clam Castle",
+        "es": "Castillo de Clam",
+        "fr": "Château de Clam",
+        "it": "Castello di Clam",
+        "nl": "Burg Clam"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-eferding",
       "name": "Eferding",
       "route": "/places/austria/eferding",
