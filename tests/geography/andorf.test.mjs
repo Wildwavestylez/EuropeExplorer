@@ -1,3 +1,4 @@
+// Targeted SSR and map contract for the Andorf city landing page.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
