@@ -1,5 +1,5 @@
 {
-  "registry_version": 963,
+  "registry_version": 964,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -33576,7 +33576,53 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 479",
       "editorial_notes": "Samostatná městská destinace Lavamünd v okrese Wolfsberg, Korutany. Městečko leží na soutoku Lavantu a Drávy. Trh založili štýrští hrabata z Pfannbergu na výběžku mezi řekami v letech 1240–1250; první písemný doklad pochází z roku 1334. V centru stojí barokní Marktkirche sv. Jana Křtitele; na návrší je Dreifaltigkeitskirche z roku 1690, založená jako poděkování za propuštění hraběte z tureckého zajetí. Řeky jsou důležité pro vodní energetiku; Lavamündem procházejí Drauradweg R1 a Lavantradweg R10. Reprezentativní mapové souřadnice městského centra 46.64200,14.94112; zoom 16. Hero fotografie zachycuje soutok Lavantu a Drávy, autor JJ55, Wikimedia Commons, public domain. Zdroje: https://lavamuend.at/geschichte/ ; https://lavamuend.at/sehenswuerdigkeiten/ ; https://lavamuend.at/tourismus/ ; https://www.kaernten.at/reiseziele/orte/lavamuend/ ; https://commons.wikimedia.org/wiki/File:Muendung_der_Lavant_in_die_Drau.JPG"
+    },
+    {
+      "id": "at-koralpe",
+      "name": "Koralpe",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/koralpe",
+      "source_file": "functions/[lang]/places/austria/koralpe.js",
+      "coordinates": {
+        "lat": 46.786907,
+        "lon": 14.971948
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Koralpe",
+        "de": "Koralpe",
+        "en": "Koralpe",
+        "es": "Koralpe",
+        "fr": "Koralpe",
+        "it": "Koralpe",
+        "nl": "Koralpe"
+      },
+      "aliases": [
+        "Koralm",
+        "Koralpe Mountains",
+        "Großer Speikkogel",
+        "Koralpe Kärnten",
+        "Koralpe Steiermark"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 480",
+      "editorial_notes": "Samostatná horská přírodní destinace Koralpe na hranici Korutan a Štýrska; nejde o město ani podstránku Wolfsbergu či jiného sídla. Koralpe je součástí Lavanttalských Alp a její hřeben se táhne přibližně 35 km mezi údolím Lavantu a štýrským podhůřím. Nejvyšším vrcholem je Großer Speikkogel (2 140 m), přímo na zemské hranici; další vrcholy přesahují 2 000 m. Geologii charakterizují krystalické a metamorfované horniny, zejména ploché ruly (Plattengneis/Stainzer Platten) a volně vystupující skalní útvary Steinöfen. Koralpenhaus leží ve výšce 1 966 m pod vrcholem. Horská oblast nabízí letní pěší turistiku a v zimě lyžařský areál; oficiální web areálu uvádí 18 km sjezdovek mezi 1 650 a 2 070 m. Reprezentativní souřadnice destinace jsou souřadnice vrcholu Großer Speikkogel 46.786907,14.971948; mapový výřez zoom 13. Hero fotografie: Koralpenhaus Grosser Speikkogel.JPG, JakobZ, Wikimedia Commons, CC BY-SA 3.0, 1280×853. Zdroje: Amt der Steiermärkischen Landesregierung, Kartierung FFH-LRT Koralpe (2022), https://www.verwaltung.steiermark.at/cms/dokumente/12104065_110669261/83fb712c/LRT_Koralpe_2022.pdf ; Amt der Kärntner Landesregierung, Statistisches Handbuch Kärnten 2024, https://www.ktn.gv.at/DE/repos/files/ktn.gv.at/Abteilungen/Abt1/Dateien/PDF/Statistik/Publikationen_Stat/Statistisches_Handbuch/2024_12_19_Handbuch_v2_verlinkt_comp.pdf ; Koralpe Kärnten, https://www.koralpe-kaernten.at/ ; Koralpenhaus ÖAV, https://www.koralpenhaus.eu/ ; Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Koralpenhaus_Grosser_Speikkogel.JPG"
     }
   ],
-  "version": 866
+  "version": 867
 }
