@@ -22,7 +22,7 @@ const PHOTO = {
 const T = {
   cs: {
     locale: 'cs_CZ', name: 'Schwarzenberský plavební kanál',
-    title: 'Schwarzenberský plavební kanál – technický div Šumavy | Europe Explorer',
+    title: 'Schwarzenberský kanál – technické dědictví Šumavy | Europe Explorer',
     description: 'Poznejte Schwarzenberský plavební kanál: vodní dílo Josefa Rosenauera, které překonalo evropské rozvodí a dopravovalo šumavské dřevo do Vídně.',
     kicker: 'Vodní cesta, která překonala evropské rozvodí',
     lead: 'Na Šumavě vzniklo dílo, které dokázalo odvádět vodu přes hlavní evropské rozvodí a dopravovat dřevo z horských lesů až k Dunaji.',
@@ -32,12 +32,12 @@ const T = {
     factLabel: 'Věděli jste?',
     fact: 'Tunel pod Jelenskou horou měřil původně přibližně 419 metrů a vznikl při druhé etapě stavby v letech 1821–1823.',
     imageAlt: 'Kamenný portál tunelu Schwarzenberského plavebního kanálu u Jeleních Vrchů',
-    story: 'Schwarzenberský plavební kanál vznikl z potřeby dopravit dřevo z odlehlých šumavských lesů do měst, kde ho byl nedostatek. Lesní inženýr Josef Rosenauer předložil svůj odvážný návrh schwarzenberskému panství v 70. letech 18. století; stavba začala roku 1789. Starší úsek byl dokončen roku 1793 a v letech 1821–1823 přibyla nová část s tunelem pod Jelenskou horou. Tunel u Jeleních Vrchů, původně dlouhý asi 419 metrů, patří k nejpůsobivějším místům celé trasy. Kanál o délce přibližně 44 kilometrů překonal hlavní evropské rozvodí: vodu z povodí Vltavy přivedl k řece Große Mühl a dále do Dunaje, po němž dřevo mířilo do Vídně. Kamenné koryto, stavidla, propusti a akvadukty dnes připomínají mimořádnou technickou vynalézavost i náročnou práci lidí v šumavských lesích.',
+    story: 'Schwarzenberský plavební kanál vznikl z potřeby dopravit dřevo z odlehlých šumavských lesů do měst, kde palivové dřevo chybělo. Lesní inženýr Josef Rosenauer předložil svůj odvážný návrh schwarzenberskému panství v 70. letech 18. století; stavba začala roku 1789. Starší úsek byl dokončen roku 1793 a v letech 1821–1823 přibyla nová část s tunelem pod Jelenskou horou. Tunel u Jeleních Vrchů, původně dlouhý asi 419 metrů, patří k nejpůsobivějším místům celé trasy. Kanál o délce přibližně 44 kilometrů překonal hlavní evropské rozvodí: vodu z povodí Vltavy přivedl k řece Große Mühl a dále do Dunaje, po němž dřevo mířilo do Vídně. Kamenné koryto, stavidla, propusti a akvadukty dnes připomínají mimořádnou technickou vynalézavost i náročnou práci lidí v šumavských lesích.',
     back: 'Zpět do Jižních Čech'
   },
   de: {
     locale: 'de_DE', name: 'Schwarzenbergscher Schwemmkanal',
-    title: 'Schwarzenbergscher Schwemmkanal – Meisterwerk im Böhmerwald | Europe Explorer',
+    title: 'Schwarzenbergscher Schwemmkanal im Böhmerwald | Europe Explorer',
     description: 'Entdecken Sie den Schwarzenbergschen Schwemmkanal: Rosenauers Wasserbauwerk über die europäische Wasserscheide und einstiger Holzweg nach Wien.',
     kicker: 'Ein Wasserweg über die europäische Wasserscheide',
     lead: 'Im Böhmerwald entstand ein Wasserbauwerk, das Holz aus den Bergwäldern über die Hauptwasserscheide bis zur Donau brachte.',
@@ -52,7 +52,7 @@ const T = {
   },
   en: {
     locale: 'en_US', name: 'Schwarzenberg Canal',
-    title: 'Schwarzenberg Canal – an engineering landmark in Šumava | Europe Explorer',
+    title: 'Schwarzenberg Canal in the Bohemian Forest | Europe Explorer',
     description: 'Discover the Schwarzenberg Canal, Josef Rosenauer’s remarkable waterway across the European watershed, once used to float timber towards Vienna.',
     kicker: 'A waterway that crossed the European watershed',
     lead: 'In the Bohemian Forest, an ingenious canal carried timber from mountain forests across the continental divide and towards the Danube.',
@@ -67,7 +67,7 @@ const T = {
   },
   es: {
     locale: 'es_ES', name: 'Canal de Schwarzenberg',
-    title: 'Canal de Schwarzenberg – ingeniería histórica de Šumava | Europe Explorer',
+    title: 'Canal de Schwarzenberg en Šumava | Europe Explorer',
     description: 'Descubre el canal de Schwarzenberg, la obra de Josef Rosenauer que cruzó la divisoria europea para transportar madera hacia el Danubio y Viena.',
     kicker: 'Un canal que cruzó la divisoria europea',
     lead: 'En los bosques de Šumava se construyó una vía de agua capaz de salvar la divisoria continental y llevar madera hasta el Danubio.',
@@ -82,7 +82,7 @@ const T = {
   },
   fr: {
     locale: 'fr_FR', name: 'Canal de flottage Schwarzenberg',
-    title: 'Canal Schwarzenberg – prouesse technique de la Šumava | Europe Explorer',
+    title: 'Canal Schwarzenberg dans la Šumava | Europe Explorer',
     description: 'Découvrez le canal Schwarzenberg, conçu par Josef Rosenauer pour franchir la ligne de partage des eaux et acheminer le bois vers le Danube.',
     kicker: 'Un canal au-delà de la ligne de partage des eaux',
     lead: 'Dans la forêt de Bohême, un ouvrage ingénieux a permis de transporter le bois des montagnes en franchissant la grande ligne de partage des eaux.',
@@ -97,7 +97,7 @@ const T = {
   },
   it: {
     locale: 'it_IT', name: 'Canale di Schwarzenberg',
-    title: 'Canale di Schwarzenberg – ingegneria storica della Selva Boema | Europe Explorer',
+    title: 'Canale di Schwarzenberg nella Selva Boema | Europe Explorer',
     description: 'Scopri il canale di Schwarzenberg, l’opera di Josef Rosenauer che superò lo spartiacque europeo per trasportare legname verso il Danubio.',
     kicker: 'Un canale oltre lo spartiacque europeo',
     lead: 'Nella Selva Boema fu realizzata una via d’acqua capace di superare lo spartiacque continentale e portare il legname fino al Danubio.',
@@ -112,7 +112,7 @@ const T = {
   },
   nl: {
     locale: 'nl_NL', name: 'Schwarzenbergkanaal',
-    title: 'Schwarzenbergkanaal – technisch erfgoed in het Bohemer Woud | Europe Explorer',
+    title: 'Schwarzenbergkanaal in het Bohemer Woud | Europe Explorer',
     description: 'Ontdek het Schwarzenbergkanaal, het ingenieuze waterwerk van Josef Rosenauer dat de Europese waterscheiding overstak op weg naar de Donau.',
     kicker: 'Een kanaal over de Europese waterscheiding',
     lead: 'In het Bohemer Woud werd een waterweg aangelegd die hout uit bergbossen over de waterscheiding naar de Donau kon voeren.',
