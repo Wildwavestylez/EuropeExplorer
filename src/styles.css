@@ -436,3 +436,7 @@
 /* SEO destination markers share the existing fact cluster group. */
 .seo-destination-pin{background:transparent;border:0;display:flex;align-items:flex-start;justify-content:center;overflow:visible}
 .seo-destination-pin img{display:block;width:38px;height:48px;max-width:none;filter:drop-shadow(0 2px 3px #101c2bcc)}
+
+
+/* Keep the welcome landscape visible higher on the mobile welcome screen. */
+@media(max-width:700px){.welcome-screen{background-position:center 72%}}
