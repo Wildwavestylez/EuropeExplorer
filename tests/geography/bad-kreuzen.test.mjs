@@ -78,8 +78,8 @@ test('Bad Kreuzen renders seven localized pages to the shared destination contra
 
 test('Bad Kreuzen hero photograph metadata is complete and verified', () => {
   assert.ok(source.includes('https://commons.wikimedia.org/wiki/File:Bad_Kreuzen_-_Ortsansicht.JPG'))
-  assert.ok(source.includes('"author": "C.Stadler/Bwag"'))
-  assert.ok(source.includes('"license": "CC BY-SA 4.0"'))
+  assert.ok(source.includes("author: 'C.Stadler/Bwag'"))
+  assert.ok(source.includes("license: 'CC BY-SA 4.0'"))
   assert.ok(source.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
   assert.ok(source.includes('loading="eager"'))
   assert.ok(source.includes('object-fit:contain'))
