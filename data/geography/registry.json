@@ -1,7 +1,7 @@
 {
-  "registry_version": 985,
+  "registry_version": 986,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T09:50:00+01:00",
+  "updated_at": "2026-12-16T09:17:49.082Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34480,6 +34480,51 @@
       ],
       "editorial_notes": "Samostatná landmark destinace bez mateřského uzlu; Haigermoos je malá obec, proto se nevytváří mateřská městská landing page. Pozdně gotická dvojkostelní stavba vznikla kolem poloviny 15. století v reakci na svažitý terén: dvoulodní Unterkirche zasazená do svahu a jednolodní Oberkirche nad ní. Horní kostel je zasvěcen sv. Petru a Pavlovi, dolní sv. Janu. Neomítnuté tufové zdivo, pozdně gotické klenby a kamenné portály. Věž vysoká přibližně 50 m byla po zásahu bleskem roku 1775 obnovena roku 1776. Reprezentativní souřadnice 48.044364,12.882136 podle polohy památky na Wikimedia Commons; mapový zoom 17. Hero fotografie: Pfarrkirche Haigermoos 03.jpg, Werner100359, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.dioezese-linz.at/pfarre/4117/ueber/einrichtungen/article/142540.html ; https://www.oberoesterreich.at/oesterreich-poi/detail/400533/pfarrkirche-doppelkirche.html ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_Haigermoos_03.jpg",
       "created_from": "SEO_SEQUENCE.md item 500"
+    },
+    {
+      "id": "at-aschach-an-der-donau",
+      "name": "Aschach an der Donau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/aschach-an-der-donau",
+      "source_file": "functions/[lang]/places/austria/aschach-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.3678,
+        "lon": 14.0258
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aschach an der Donau",
+        "de": "Aschach an der Donau",
+        "en": "Aschach an der Donau",
+        "es": "Aschach an der Donau",
+        "fr": "Aschach an der Donau",
+        "it": "Aschach an der Donau",
+        "nl": "Aschach an der Donau"
+      },
+      "aliases": [
+        "Aschach",
+        "Aschach, Oberösterreich",
+        "Aschach an der Donau, Upper Austria",
+        "Aschach an der Donau, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Eferding, Horní Rakousko; nejde o mateřskou stránku okresu ani podstránku jiné obce. Reprezentativní mapový bod v historickém centru u Kurzwernhartplatz a dunajské promenády: 48.3678, 14.0258; mapový výřez zoom 16. Aschach je písemně doložen roku 777, kdy listina kláštera Kremsmünster zmiňuje dva vinohrady; jako trh je uváděn v letech 1210–1221. Roku 1512 udělil Maxmilián I. obci tržní znak s vinnou révou. Historické centrum tvoří barevné měšťanské domy s gotickými, renesančními a barokními prvky a náměstí otevřené k Dunaji, které sloužilo jako přístaviště. Místní hospodářství spojovalo obchod s vínem, stavbu dřevěných lodí a rybolov; tradici připomíná Schopper- und Fischermuseum. Farní kostel sv. Jana Křtitele pochází z 16. století a později jej citlivě upravil Clemens Holzmeister. Schloss Aschach byl sídlem hrabat z Harrachu. Hlavní fotografie: Aschach-04-2006-gje.jpg, autor Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0, 1280×853. Zdroje: Marktgemeinde Aschach – Historisches https://www.aschach.at/Historisches ; Tourismusverein Aschach – Sehenswürdigkeiten https://tourismus-aschach.at/sehenswuerdigkeiten-in-aschach/ ; Donausteig – Aschach, Wein, Maut und Schiffsbau https://www.donauregion.at/fileadmin/user_upload/danube/Wandern/PDFs/1_N05_StMartin-Aschach_Tagebuch_neu.pdf ; Wikimedia Commons – Aschach-04-2006-gje.jpg https://commons.wikimedia.org/wiki/File:Aschach-04-2006-gje.jpg",
+      "created_from": "SEO_SEQUENCE.md item 501; seven-language city landing page"
     }
   ],
   "version": 878
