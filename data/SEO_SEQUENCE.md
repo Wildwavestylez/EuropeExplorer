@@ -572,7 +572,7 @@ První společně potvrzené destinace v pořadí výroby:
 555. Schwanenstadt — HOTOVO
 556. Attnang-Puchheim — HOTOVO
 557. Mondsee – historické městečko včetně baziliky sv. Michaela, bývalého kláštera a muzeí — HOTOVO
-558. St. Georgen im Attergau
+558. St. Georgen im Attergau — HOTOVO
 559. Frankenmarkt
 560. Vöcklamarkt
 561. Attersee – jezero a kulturní krajina Attergau
