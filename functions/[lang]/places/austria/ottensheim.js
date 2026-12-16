@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/austria/steyregg'
+const SLUG = '/places/austria/ottensheim'
 const DESTINATION_ID = 'at-ottensheim'
 const CENTER = { lat: '48.332170', lon: '14.175590', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
