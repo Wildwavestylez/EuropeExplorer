@@ -5,6 +5,9 @@ import registry from '../../data/geography/registry.json' assert { type: 'json' 
 import regions from '../../data/geography/regions.json' assert { type: 'json' }
 import { onRequestGet } from '../../functions/[lang]/places/czechia/schwarzenbersky-plavebni-kanal.js'
 import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
+
+installRelationAssetFetch()
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const id = 'cz-schwarzenbersky-plavebni-kanal'
