@@ -1,5 +1,5 @@
 {
-  "registry_version": 980,
+  "registry_version": 981,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T08:30:00.000Z",
   "supported_languages": [
@@ -34255,7 +34255,53 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro sloučenou městskou obec Rohrbach-Berg v Horním Rakousku, bez mateřské vazby (parent_id null) a se scope global. Rohrbach leží na historických cestách mezi Podunajím a Čechami; osídlení a obchodní zastávka se rozvíjely kolem roku 1000. Trh byl plánovitě založen kolem roku 1200 čtyřiačtyřiceti původními měšťany, jako trh doložen roku 1320; listina se ztratila během husitských válek a vévoda Albrecht obnovil tržní práva roku 1459. Obchod se solí (do roku 1750), dobytkem, chmelem, lnem a kůžemi podpořil růst místa jako centra Horního Mühlviertelu. Berg je poprvé písemně doložen roku 1231; šlechtický rod Pergerů a později Rödernů zde měl hrad, z něhož se zachovala věž a části hradeb s renesančním portálem. Poutní kostel Maria Trost vznikl v 17. století po slibu Wolfdietricha von Rödern, že jej postaví, pokud bude zámek během třicetileté války ušetřen; podle obecní historie švédské vojsko minulo Berg v husté mlze. Rohrbach získal městská práva roku 1986. Dne 1. 5. 2015 se spojila městská obec Rohrbach a obec Berg bei Rohrbach do nové městské obce Rohrbach-Berg. Historické centrum a mapový střed Stadtplatz / Rathaus: 48.5724,13.9908; zoom 16. Hero fotografie: Stadtplatz Rohrbach OÖ 2.jpg, autor Hjanko, Wikimedia Commons, CC BY-SA 3.0, originál 3390×2034, ověřený náhled 960×576. Zdroje: Stadtgemeinde Rohrbach-Berg – Geschichte Rohrbach https://www.rohrbach-berg.at/Rohrbach_1 ; Stadtgemeinde Rohrbach-Berg – Geschichte Berg https://www.rohrbach-berg.at/Buergerservice/Geschichte/Berg ; Stadtgemeinde Rohrbach-Berg – Stadtführungen https://www.rohrbach-berg.at/Stadtfuehrungen ; Land Oberösterreich – Geschichte und Geografie Rohrbach-Berg https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=11222 ; Erlebnisregion Mühlviertel – Rohrbach-Berg https://www.muehlviertel.at/en/our-communities/oesterreich-stadt-ort/detail/430001133/rohrbach-berg.html ; Oberösterreich Tourismus – Stadtpfarrkirche Rohrbach-Berg https://www.oberoesterreich.at/sehenswertes/stifte-kloester-und-kirchen/oesterreich-poi/detail/430000900/stadtpfarrkirche-rohrbach-berg.html ; Wikimedia Commons – Stadtplatz Rohrbach OÖ 2.jpg https://commons.wikimedia.org/wiki/File:Stadtplatz_Rohrbach_O%C3%96_2.jpg",
       "created_from": "SEO_SEQUENCE.md item 495; seven-language city landing page"
+    },
+    {
+      "id": "at-schaerding",
+      "name": "Schärding",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schaerding",
+      "source_file": "functions/[lang]/places/austria/schaerding.js",
+      "coordinates": {
+        "lat": 48.45698,
+        "lon": 13.43198
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schärding",
+        "de": "Schärding",
+        "en": "Schärding",
+        "es": "Schärding",
+        "fr": "Schärding",
+        "it": "Schärding",
+        "nl": "Schärding"
+      },
+      "aliases": [
+        "Schärding, Oberösterreich",
+        "Schaerding",
+        "Schärding am Inn",
+        "Schärding, Austria",
+        "Schärding, Upper Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Schärding v Horním Rakousku, nikoli mateřská stránka okresu ani podstránka jiné obce; parent_id null a discovery_scope global. Osada Scardinga je v pasovské listině doložena v letech 804–806. Poloha na Innu podpořila středověkou lodní dopravu a obchod se solí, obilím, vínem, rudami, sklem, dobytkem a textilem. Nejvýraznější dominantou je Silberzeile na Oberer Stadtplatz: řada 17 barevných štítových domů; pastelové barvy jsou spojovány s historickými cechovními barvami. Město mělo strategický význam a jeho vláda střídala bavorské a rakouské rody. Od Frieden von Schärding (1369) do Frieden von Teschen (1779) patřily Schärding a Innviertel Bavorsku; roku 1779 přešly k Rakousku. Války a požáry poškodily historické jádro, zvláště napoleonské události roku 1809; ochrana staroměstských domů začala postupně roku 1966. Reprezentativní bod a mapový střed: Silberzeile / Oberer Stadtplatz, 48.456980,13.431980, zoom 17. Hero fotografie: Schärding - Obere Stadtplatz bzw. die Silberzeile.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×507. Zdroje: Stadtgemeinde Schärding – Geschichte https://www.schaerding.ooe.gv.at/Geschichte ; Stadt Schärding – Barockstadt und Sehenswürdigkeiten https://www.schaerding.at/ ; Wikimedia Commons – Schärding - Obere Stadtplatz bzw. die Silberzeile.JPG https://commons.wikimedia.org/wiki/File:Sch%C3%A4rding_-_Obere_Stadtplatz_bzw._die_Silberzeile.JPG",
+      "created_from": "SEO_SEQUENCE.md item 496; seven-language city landing page"
     }
   ],
-  "version": 874
+  "version": 875
 }
