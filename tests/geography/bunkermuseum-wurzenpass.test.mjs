@@ -54,6 +54,8 @@ test('All seven localized pages satisfy the shared SSR contract and editorial st
     assert.ok(html.includes('width="1500" height="875"'), locale + ': natural photo dimensions')
     assert.ok(html.includes('href="/' + locale + '/places/austria"'), locale + ': country breadcrumb')
     assert.ok(html.includes('href="/' + locale + '/places/austria/kaernten"'), locale + ': Carinthia breadcrumb')
+    assert.ok(html.includes('href="https://bunkermuseum.at/"'), locale + ': official visitor-information link')
+    assert.ok(html.includes('Krainberg 73, 9587 Riegersdorf, Austria'), locale + ': verified visitor address')
   }
 })
 
