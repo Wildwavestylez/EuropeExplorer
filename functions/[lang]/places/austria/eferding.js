@@ -27,7 +27,7 @@ const LANGS = {
     "country": "Rakousko",
     "region": "Horní Rakousko",
     "title": "Eferding – jedno z nejstarších rakouských měst a jeho gotické srdce | Europe Explorer",
-    "description": "Objevte Eferding, město s právy od roku 1222, středověkým Stadtplatzem, gotickým dómem sv. Hippolyta a zámkem Starhemberg.",
+    "description": "Objevte Eferding, město s právy od roku 1222, středověkým Stadtplatzem, gotickým kostelem sv. Hippolyta a zámkem Starhemberg.",
     "kicker": "Středověké město, kde se potkává gotika s příběhem starých rodů",
     "lead": "Eferding patří k nejstarším rakouským městům. Jeho dlouhý Stadtplatz, gotický kostel sv. Hippolyta a zámek Starhemberg připomínají dobu, kdy se zde po staletí střetávaly zájmy pasovských biskupů, Schaunbergů a Starhembergů.",
     "support": "Prozkoumejte historické centrum Eferdingu, jeho kostely i další místa Horního Rakouska na mapě Europe Exploreru.",
@@ -37,7 +37,7 @@ const LANGS = {
     "fact": "Eferding získal městská práva už roku 1222 a jeho Stadtplatz si dodnes uchovává základní podobu založenou ve 13. století.",
     "imageAlt": "Historický Stadtplatz v Eferdingu s kašnou a řadou měšťanských domů",
     "back": "Zpět na průvodce Horním Rakouskem",
-    "story": "Eferding leží v úrodné krajině severně od Dunaje a jeho minulost sahá až do římské doby. Samotné město se vyvinulo z raně středověké osady, kterou písemné prameny poprvé připomínají roku 1067. Už v roce 1222 získalo městská práva a jeho protáhlý Stadtplatz dodnes uchovává základní půdorys středověkého tržiště. Roku 1367 přešlo panství na hrabata ze Schaunbergu a od roku 1559 je spojeno s rodem Starhembergů. Nejvýraznější památkou je trojlodní kostel svatého Hippolyta, jehož pozdně gotická přestavba začala roku 1451 a základní podobu získal roku 1505. Pozdější barokní úpravy proměnily část interiéru, aniž potlačily jeho gotickou strukturu. Nedaleký zámek Starhemberg připomíná šlechtické dějiny města a dnes hostí také městské muzeum."
+    "story": "Eferding leží v úrodné krajině severně od Dunaje a jeho kořeny sahají do raného středověku. Samotné město se vyvinulo z raně středověké osady, kterou písemné prameny poprvé připomínají roku 1067. Už v roce 1222 získalo městská práva a jeho protáhlý Stadtplatz dodnes uchovává základní půdorys středověkého tržiště. Roku 1367 přešlo panství na hrabata ze Schaunbergu a od roku 1559 je spojeno s rodem Starhembergů. Nejvýraznější památkou je trojlodní kostel svatého Hippolyta, jehož pozdně gotická přestavba začala roku 1451 a základní podobu získal roku 1505. Pozdější barokní úpravy proměnily část interiéru, aniž potlačily jeho gotickou strukturu. Nedaleký zámek Starhemberg připomíná šlechtické dějiny města a dnes hostí také městské muzeum."
   },
   "de": {
     "locale": "de_AT",
@@ -105,7 +105,7 @@ const LANGS = {
     "fact": "Eferding obtint ses droits de ville en 1222 et sa place centrale conserve encore la trame de son origine médiévale.",
     "imageAlt": "La Stadtplatz historique d’Eferding avec sa fontaine et ses maisons bourgeoises",
     "back": "Retour au guide de Haute-Autriche",
-    "story": "Eferding se situe dans les terres fertiles au nord du Danube et son passé remonte à l’époque romaine. La ville s’est développée à partir d’un noyau du haut Moyen Âge mentionné pour la première fois dans un document de 1067. Elle obtint ses droits urbains en 1222, et sa longue Stadtplatz conserve encore le tracé essentiel d’un marché médiéval planifié. En 1367, la seigneurie passa aux comtes de Schaunberg, puis la famille Starhemberg marqua durablement la ville à partir de 1559. Le principal monument religieux est l’église paroissiale Saint-Hippolyte, vaste édifice à trois nefs dont la reconstruction gothique tardive commença en 1451 et prit sa forme essentielle en 1505. Des transformations baroques ultérieures enrichirent certaines parties de l’intérieur."
+    "story": "Eferding se situe dans les terres fertiles au nord du Danube et ses origines remontent au haut Moyen Âge. La ville s’est développée à partir d’un noyau du haut Moyen Âge mentionné pour la première fois dans un document de 1067. Elle obtint ses droits urbains en 1222, et sa longue Stadtplatz conserve encore le tracé essentiel d’un marché médiéval planifié. En 1367, la seigneurie passa aux comtes de Schaunberg, puis la famille Starhemberg marqua durablement la ville à partir de 1559. Le principal monument religieux est l’église paroissiale Saint-Hippolyte, vaste édifice à trois nefs dont la reconstruction gothique tardive commença en 1451 et prit sa forme essentielle en 1505. Des transformations baroques ultérieures enrichirent certaines parties de l’intérieur."
   },
   "it": {
     "locale": "it_AT",
