@@ -614,11 +614,14 @@ export default function App() {
     </div>}
 
     {!activeMode ? <section className="welcome-screen">
+      <div className="welcome-hero">
       <div className="welcome-orbit" aria-hidden="true"><div className="welcome-globe"><span /><i /><b /></div><small>EUROPE / DISCOVER</small></div>
       <div className="welcome-copy"><div className="eyebrow"><span />{lang === 'cs' ? 'EVROPA PLNÁ OBJEVŮ' : (copy[lang] || copy.en).eyebrow.toUpperCase()}</div>
         <h1>{({cs:'Kam se dnes podíváme?',de:'Wohin geht deine Entdeckungsreise heute?',en:'Where will you explore today?',es:'¿Adónde vamos hoy?',fr:'Où partir à la découverte aujourd’hui ?',it:'Dove andiamo oggi?',nl:'Waar ga je vandaag op ontdekking?'})[lang] || 'Where will you explore today?'}</h1>
         <p>{({cs:'Objevuj zajímavá místa, příběhy a skrytá zákoutí Evropy.',de:'Entdecke besondere Orte, lokale Geschichten und verborgene Winkel Europas.',en:'Discover remarkable places, local stories and hidden corners of Europe.',es:'Descubre lugares interesantes, historias y rincones escondidos de Europa.',fr:'Explorez des lieux remarquables, des histoires et des recoins cachés d’Europe.',it:'Scopri luoghi interessanti, storie e angoli nascosti d’Europa.',nl:'Ontdek bijzondere plekken, lokale verhalen en verborgen hoekjes van Europa.'})[lang] || 'Discover remarkable places, local stories and hidden corners of Europe.'}</p>
       </div>
+      </div>
+      <div className="welcome-actions">
       <div className="welcome-options">
         <button className="welcome-option" data-umami-event="nearby_discovery_started" onClick={startWithLocation}><span className="welcome-icon"><MapPin size={21}/></span><span><strong>{lang === 'cs' ? 'Moje aktuální poloha' : lang === 'de' ? 'Mein aktueller Standort' : lang === 'nl' ? 'Mijn huidige locatie' : 'My current location'}</strong><small>{lang === 'cs' ? 'Objevuj zajímavosti v okolí' : lang === 'de' ? 'Entdecke Sehenswürdigkeiten in deiner Nähe' : lang === 'nl' ? 'Ontdek bijzondere plekken in de buurt' : 'Discover highlights nearby'}</small></span><ArrowUpRight size={18}/></button>
         <form className="welcome-option welcome-search" onSubmit={searchIntroPlace}><span className="welcome-icon"><Search size={21}/></span><span className="welcome-search-fields"><strong>{lang === 'cs' ? 'Vyhledat místo' : lang === 'de' ? 'Ort suchen' : lang === 'nl' ? 'Zoek een plaats' : 'Search for a place'}</strong><input value={introSearch} onChange={e => setIntroSearch(e.target.value)} placeholder={lang === 'cs' ? 'Město, obec nebo PSČ…' : lang === 'de' ? 'Stadt, Ort oder Postleitzahl…' : lang === 'nl' ? 'Stad, dorp of postcode…' : 'City, town or postal code…'} /></span><button type="submit" aria-label={lang === 'de' ? 'Suchen' : lang === 'nl' ? 'Zoeken' : 'Search'}><ArrowUpRight size={18}/></button></form>
@@ -627,6 +630,7 @@ export default function App() {
       </div>
       {introMessage && <p className="welcome-message" role="status">{introMessage}</p>}
       <div className="welcome-foot"><span><i/> {lang === 'cs' ? 'EVROPA ČEKÁ NA OBJEVENÍ' : lang === 'de' ? 'EUROPA WARTET DARAUF, ENTDECKT ZU WERDEN' : lang === 'nl' ? 'EUROPA WACHT OM ONTDEKT TE WORDEN' : 'EUROPE IS WAITING TO BE DISCOVERED'}</span><span>01 — 04</span></div>
+      </div>
     </section> : <>
     <section className="hero">
       <div className="hero-copy">
