@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-voecklabruck",
+      "name": "Vöcklabruck",
+      "route": "/places/austria/voecklabruck",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.00861,
+        "lon": 13.65583
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vöcklabruck",
+        "de": "Vöcklabruck",
+        "en": "Vöcklabruck",
+        "es": "Vöcklabruck",
+        "fr": "Vöcklabruck",
+        "it": "Vöcklabruck",
+        "nl": "Vöcklabruck"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
