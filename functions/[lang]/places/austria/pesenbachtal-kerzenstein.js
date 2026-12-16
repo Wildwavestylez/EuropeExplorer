@@ -179,7 +179,7 @@ export async function onRequestGet({ params }) {
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const breadcrumb = '<nav aria-label="Breadcrumb" class="crumb"><a href="/' + lang + '/places/austria">' + escapeHtml(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + '/places/austria/upper-austria">' + escapeHtml(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + escapeHtml(CITY[lang]) + '</span></nav>'
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'Landform', name: CITY[lang], alternateName: ['Pesenbachtal', 'Kerzenstein', 'Pesenbach Valley'], description: t.description, url: canonical, image: PHOTO.src, containedInPlace: { '@type': 'AdministrativeArea', name: t.region }, geo: { '@type': 'GeoCoordinates', latitude: 48.387778, longitude: 14.055 } },
+    { '@context': 'https://schema.org', '@type': 'Place', name: CITY[lang], alternateName: ['Pesenbachtal', 'Kerzenstein', 'Pesenbach Valley'], description: t.description, url: canonical, image: PHOTO.src, containedInPlace: { '@type': 'AdministrativeArea', name: t.region }, geo: { '@type': 'GeoCoordinates', latitude: 48.387778, longitude: 14.055 } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + '/places/austria' },
       { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + '/places/austria/upper-austria' },
