@@ -39,6 +39,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-ansfelden",
+      "name": "Ansfelden",
+      "route": "/places/austria/ansfelden",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.209443,
+        "lon": 14.291004
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ansfelden",
+        "de": "Ansfelden",
+        "en": "Ansfelden",
+        "es": "Ansfelden",
+        "fr": "Ansfelden",
+        "it": "Ansfelden",
+        "nl": "Ansfelden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-aschach-an-der-donau",
       "name": "Aschach an der Donau",
       "route": "/places/austria/aschach-an-der-donau",
