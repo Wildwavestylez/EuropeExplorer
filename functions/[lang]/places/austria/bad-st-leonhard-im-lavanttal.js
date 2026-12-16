@@ -40,7 +40,7 @@ const LANGS = {
     "back": "Zpět na Korutany",
     "region": "Korutany",
     "country": "Rakousko",
-    "story": "Údolím Lavanttal procházela už v římské době důležitá cesta směrem přes Obdacherské sedlo do Štýrska. St. Leonhard vyrostl u kostela zasvěceného svatému Leonardovi, který zde nechal na počátku 12. století založit biskup Otto z Bamberku. Pod ochranou hradu Gomarn se osada proměnila v město: městská práva udělil biskup Jindřich Bamberk 22. července 1325. Pozdní středověk přinesl rozkvět díky těžbě zlata a stříbra v okolních horách; zdejší bohatství přilákalo i augsburské Fuggerovy. Nejvýraznější památkou je gotický kostel sv. Leonarda, budovaný ve 14. a 15. století. Jeho vzácná vitrážová okna, pozdně gotický oltář svaté Anny z roku 1513 a železný řetěz kolem stavby vyprávějí o poutní tradici i řemeslném umění kraje. Nad městem připomíná středověké sídlo zřícenina Gomarn."
+    "story": "Údolím Lavanttal procházela už v římské době důležitá cesta směrem přes Obdacherské sedlo do Štýrska. St. Leonhard vyrostl u kostela zasvěceného svatému Leonardovi, který zde nechal na počátku 12. století založit biskup Otto z Bamberku. Pod ochranou hradu Gomarn se osada proměnila v město: městská práva udělil biskup Jindřich z Bamberku 22. července 1325. Pozdní středověk přinesl rozkvět díky těžbě zlata a stříbra v okolních horách; zdejší bohatství přilákalo i augsburské Fuggerovy. Nejvýraznější památkou je gotický kostel sv. Leonarda, budovaný ve 14. a 15. století. Jeho vzácná vitrážová okna, pozdně gotický oltář svaté Anny z roku 1513 a železný řetěz kolem stavby vyprávějí o poutní tradici i řemeslném umění kraje. Nad městem připomíná středověké sídlo zřícenina Gomarn."
   },
   "de": {
     "locale": "de_AT",
