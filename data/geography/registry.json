@@ -1,7 +1,7 @@
 {
-  "registry_version": 946,
+  "registry_version": 947,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T04:10:00.000Z",
+  "updated_at": "2026-12-16T22:00:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -433,6 +433,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace a historické lázeňské místo v okrese Südoststeiermark; není mateřskou stránkou pro okolní obce ani podstránkou jiné obce. Název Gleichenberch je doložen roku 1185. Lázeňský rozvoj začal roku 1834, kdy štýrský místodržitel hrabě Mathias Constantin von Wickenburg zpřístupnil minerální prameny a založil plánovitě budovaný lázeňský areál. Místo se stalo oblíbeným cílem aristokratických hostů z habsburské monarchie. Dochované vily, lázeňské stavby, promenády a historický Kurpark připomínají biedermeierovskou éru; Curmuseum bylo založeno roku 2012. Přívlastek Bad byl připojen roku 1926. Kurpark je evidován jako památkově chráněná parková a zahradní plocha. Reprezentativní bod i mapový střed: 46.87290,15.90916 (Kurpark), zoom 16. Hero fotografie: Kurpark Bad Gleichenberg.JPG, Zeitblick, Wikimedia Commons, CC BY-SA 4.0, 6000×4000. Zdroje: https://www.bad-gleichenberg.gv.at/Historischer_Rundweg_durch_Bad_Gleichenberg ; https://www.bad-gleichenberg.steiermark.at/Allgemeine_Informationen/Geschichte/Der_Kurpark ; https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Tourenportal/Einst-und-jetzt-Historischer-Rundgang-durch-Bad-Gleichenberg_tour_1430702 ; https://commons.wikimedia.org/wiki/File:Kurpark_Bad_Gleichenberg.JPG",
       "created_from": "SEO_SEQUENCE.md item 416; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-kleinkirchheim",
+      "name": "Bad Kleinkirchheim",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-kleinkirchheim",
+      "source_file": "functions/[lang]/places/austria/bad-kleinkirchheim.js",
+      "coordinates": {
+        "lat": 46.813762,
+        "lon": 13.792475
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kleinkirchheim",
+        "de": "Bad Kleinkirchheim",
+        "en": "Bad Kleinkirchheim",
+        "es": "Bad Kleinkirchheim",
+        "fr": "Bad Kleinkirchheim",
+        "it": "Bad Kleinkirchheim",
+        "nl": "Bad Kleinkirchheim"
+      },
+      "aliases": [
+        "Bad Kleinkirchheim, Kärnten",
+        "Bad Kleinkirchheim, Carinthia",
+        "Kleinkirchheim",
+        "Sankt Oswald",
+        "Thermalquelle St. Kathrein",
+        "Kathreinkapelle",
+        "Nockberge"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 458; seven-language standalone city landing page",
+      "editorial_notes": "Samostatná městská stránka obce Bad Kleinkirchheim; nejde o mateřskou stránku jiného místa ani o samostatnou stránku termálních lázní. Reprezentativní bod je v centrální části obce (46.813762, 13.792475), mapový zoom 15. Obecní údaje: 74,05 km², 1 657 obyvatel (1/2025), 1 087 m n. m., devět sídel. První písemná zmínka o Chirchem je z roku 1166; kaple sv. Kateřiny nad termálním pramenem v části Bach byla postavena roku 1492. Bad Kleinkirchheim je známé také lyžařskými závody Světového poháru a Franzem Klammerem. Hero fotografie: Bkk st kathrein.jpg, Popie, Wikimedia Commons, CC BY-SA 3.0, 1677×1602. Zdroje: https://bad-kleinkirchheim.gv.at/unser-bad-kleinkirchheim/ueber-die-gemeinde ; https://www.visitcarinthia.at/destinations/places/bad-kleinkirchheim/ ; https://www.seeundberg.at/user_upload_BKK/user_upload/Dokumente/Pressetexte/Sommer_2020/2020_Sommer_Daten_Fakten_Bad_Kleinkirchheim.pdf ; https://commons.wikimedia.org/wiki/File:Bkk_st_kathrein.jpg"
     },
     {
       "id": "at-bad-loipersdorf",
@@ -3031,6 +3079,53 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-gmuend-in-kaernten",
+      "name": "Gmünd in Kärnten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gmuend-in-kaernten",
+      "source_file": "functions/[lang]/places/austria/gmuend-in-kaernten.js",
+      "coordinates": {
+        "lat": 46.90637,
+        "lon": 13.53413
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gmünd in Kärnten",
+        "de": "Gmünd in Kärnten",
+        "en": "Gmünd in Kärnten",
+        "es": "Gmünd in Kärnten",
+        "fr": "Gmünd in Kärnten",
+        "it": "Gmünd in Kärnten",
+        "nl": "Gmünd in Kärnten"
+      },
+      "aliases": [
+        "Gmünd in Kärnten",
+        "Gmünd, Carinthia",
+        "Gmünd, Kärnten",
+        "Künstlerstadt Gmünd",
+        "Gmünd an der Malta und Lieser",
+        "Porsche Gmünd"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Korutanech, odlišná od již existujícího Gmünd v Dolním Rakousku (at-gmuend). Leží na soutoku řek Malta a Lieser. První písemná zmínka 1252, městská práva 1346; historické centrum si zachovalo středověké ulice a čtyři městské brány. V letech 1944–1950 zde v okolí působila konstrukční kancelář Ferdinanda Porsche a vznikal Porsche 356. Od počátku 90. let se rozvíjí jako Künstlerstadt s galeriemi a ateliéry. Reprezentativní bod: Unteres Stadttor 46.906370,13.534130, zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, Gmünd in Kärnten - Unteres Stadttor (2).JPG, CC BY-SA 4.0. Zdroje: https://stadtgmuend.at/unser-gmuend-in-kaernten/portrait-der-stadt ; https://stadtgmuend.at/unser-gmuend-in-kaernten/geschichte-der-stadt ; https://www.kaernten.at/reiseziele/orte/gmuend/ ; https://commons.wikimedia.org/wiki/File:Gmünd_in_Kärnten_-_Unteres_Stadttor_(2).JPG .",
+      "created_from": "SEO_SEQUENCE.md item 459",
+      "discovery_scope": "global"
+    },
+    {
       "id": "at-graz",
       "name": "Graz",
       "country_code": "AT",
@@ -3073,6 +3168,53 @@
         "Graz, Steiermark"
       ],
       "editorial_notes": "Štýrské hlavní město poprvé písemně doložené roku 1128/29; název vychází ze slovanského Gradec („malý hrad“) a odkazuje na rané opevnění na Schlossbergu. Městská práva získalo roku 1230. V 15. století bylo rezidenčním městem císaře Fridricha III.; univerzita byla založena roku 1585 a Johannes Kepler zde působil v letech 1594–1599. Při demolici pevnosti roku 1809 obyvatelé vykoupili zachování Uhrturmu a zvonové věže. Historické centrum je na seznamu UNESCO od roku 1999; areál byl roku 2010 rozšířen o Schloss Eggenberg. Reprezentativní bod a mapový výřez míří na Hauptplatz a historické centrum; hlavní hero fotografie zachycuje Uhrturm na Schlossbergu."
+    },
+    {
+      "id": "at-groppensteinschlucht",
+      "name": "Groppensteinschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/groppensteinschlucht",
+      "source_file": "functions/[lang]/places/austria/groppensteinschlucht.js",
+      "coordinates": {
+        "lat": 46.94014,
+        "lon": 13.185761
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groppensteinschlucht",
+        "de": "Groppensteinschlucht",
+        "en": "Groppenstein Gorge",
+        "es": "Garganta de Groppenstein",
+        "fr": "Gorge de Groppenstein",
+        "it": "Gola di Groppenstein",
+        "nl": "Groppensteinschlucht"
+      },
+      "aliases": [
+        "Groppenstein Gorge",
+        "Groppenstein Gorge Obervellach",
+        "Groppensteinschlucht Obervellach",
+        "Groppensteinfall",
+        "Zechnerfall",
+        "Raufenfall"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace u Obervellachu v Korutanech, nikoli mateřská stránka obce Obervellach ani samostatná stránka hradu Groppenstein. Soutěska Mallnitzbachu je přístupná od historického mýtního domu (Mautturm) v Raufenu. Oficiální návštěvnická trasa měří přibližně 2,5 km, překonává asi 230 m výškového rozdílu a trvá zhruba 1,5 hodiny; je středně náročná a vyžaduje pevnou obuv a jistý krok. Vede po mostech a lávkách kolem Raufenfallu a Groppensteinfallu k horní skalní stezce u Zechnerfallu; návrat mimo soutěsku vede kolem hradu Groppenstein. Historický Mautturm připomíná středověkou obchodní cestu přes Korntauern do oblasti Gastein; mýtní věž fungovala od druhé poloviny 13. do první poloviny 16. století. Soutěska leží v geologickém Tauernském okně. Reprezentativní bod 46.940140,13.185761 u vstupu Raufen 3, Obervellach, zoom 15. Hero fotografie Zechnerfall.jpg, H. Raab (Vesta), Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×1440. Zdroje: oficiální web https://www.groppensteinschlucht.at/en/ ; informace https://www.groppensteinschlucht.at/en/information/ ; mapa trasy https://www.groppensteinschlucht.at/en/map/ ; souřadnice https://www.outdooractive.com/en/poi/nationalpark-hohe-tauern/groppensteinschlucht-raufen-raeuflach-obervellach/1693413/ ; fotografie https://commons.wikimedia.org/wiki/File:Zechnerfall.jpg",
+      "created_from": "SEO_SEQUENCE.md item 462"
     },
     {
       "id": "at-gross-enzersdorf",
@@ -3642,6 +3784,52 @@
       "editorial_notes": "Samostatná městská destinace v severním Waldviertelu, nikoli podstránka hradu ani přírodního parku. Sídlo se pravděpodobně rozvíjelo kolem vodního hradu založeného kolem roku 1160; první písemná zmínka o Heidenreichsteinu pochází z roku 1205. Roku 1369 je doloženo jako trh s erbem a městskou pečetí. Historický Stadtplatz byl založen koncem 13. století v ose Burg–Kirche a zachoval si původní půdorys. Farní kostel navazuje na románskou baziliku z konce 12. či počátku 13. století; loď byla po požáru znovu postavena roku 1628, věž pochází z let 1753–1755. Přírodní park Heidenreichsteiner Moor má přibližně 30 ha; vegetační historie rašeliniště přesahuje 10 000 let. Naturpark vznikl roku 1989, naučná stezka byla otevřena roku 1979. Další místní motivy: historické rybníkářství a Waldviertler Karpfen, Käsemacherwelt otevřená roku 2012, žulové skalní útvary včetně Hängender Stein. Reprezentativní bod historického centra 48.865800,15.122400; mapový výřez zoom 16. Hero fotografie jižní pohled na vodní hrad, autor C.Stadler/Bwag, Wikimedia Commons, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Heidenreichstein_-_Burg_(b).JPG. Zdroje: https://www.heidenreichstein.gv.at/Tourismus_Freizeit/Start/Allgemeine_Information ; https://www.heidenreichstein.gv.at/Historischer_Stadtplatz_Heidenreichstein ; https://www.heidenreichstein.gv.at/system/web/sonderseite.aspx?detailonr=222351111&menuonr=222351111 ; https://www.naturpark-heidenreichsteiner-moor.at/geschichte-nphm ; https://www.heidenreichstein.gv.at/Naturpark_Heidenreichsteiner_Moor_5 ; https://www.kaesemacher.at/en/kaesemacherwelt ; https://commons.wikimedia.org/wiki/File:Heidenreichstein_-_Burg_(b).JPG.",
       "created_from": "SEO_SEQUENCE.md item 294",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-heiligenblut-am-grossglockner",
+      "name": "Heiligenblut am Großglockner",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/heiligenblut-am-grossglockner",
+      "source_file": "functions/[lang]/places/austria/heiligenblut-am-grossglockner.js",
+      "coordinates": {
+        "lat": 47.03937,
+        "lon": 12.84141
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heiligenblut am Großglockner",
+        "de": "Heiligenblut am Großglockner",
+        "en": "Heiligenblut am Großglockner",
+        "es": "Heiligenblut am Großglockner",
+        "fr": "Heiligenblut am Großglockner",
+        "it": "Heiligenblut am Großglockner",
+        "nl": "Heiligenblut am Großglockner"
+      },
+      "aliases": [
+        "Heiligenblut",
+        "Glocknerdorf",
+        "Heiligenblut am Großglockner",
+        "Heiligenblut, Kärnten",
+        "Heiligenblut, Carinthia"
+      ],
+      "editorial_notes": "Samostatná městská/turistická destinace v západních Korutanech pod Großglocknerem; nejde o mateřskou stránku pro další obce ani o samostatnou památkovou stránku kostela. Obec má 193,5 km², jedenáct sídel, 964 obyvatel (leden 2025) a leží v nadmořské výšce 1 301 m. Identitu místa utváří pozdně gotický poutní kostel sv. Vincence, legenda o Bricciovi a relikvii Kristovy krve, Národní park Vysoké Taury a jižní přístup na Großglocknerskou vysokohorskou silnici. Kostel je poprvé písemně zmíněn roku 1253; pouť k „Heiligen Bluet“ je doložena roku 1273 a dnešní kostel byl otevřen 1. 11. 1491. Legenda o Bricciovi a událostech kolem roku 914 je tradicí, nikoli ověřeným datem založení obce. Reprezentativní bod 47.039370,12.841410 odpovídá poutnímu kostelu sv. Vincence a poloze záznamu chráněné památky; mapa zoom 15. Hero fotografie Heiligenblut am Großglockner (2).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený thumbnail 3840×2560. Zdroje: https://heiligenblut.gv.at/unser-heiligenblut/ueber-die-gemeinde ; https://heiligenblut.gv.at/buergerservice/tourismus-und-freizeit ; https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Großglockner_(2).JPG",
+      "created_from": "SEO_SEQUENCE.md item 463"
     },
     {
       "id": "at-hermagor-pressegger-see",
@@ -5295,6 +5483,53 @@
       ],
       "editorial_notes": "Samostatná tržní obec v jihovýchodním Burgenlandsku při maďarské hranici; správní celek zahrnuje dvě místní části Lutzmannsburg a Strebersdorf. První písemná zmínka o Lutzmannsburgu pochází z roku 1156, kdy král Gejza II. daroval ves rytířům Gottfriedovi a Albrechtovi; obec už tehdy měla tržní status a je považována za nejstarší tržní obec Burgenlandska. Vinařství je písemně doloženo od roku 1218; svahy patří k oblasti Blaufränkischland. Silná evangelická komunita odráží náboženskou pestrost pohraničí. Úspěšné vrty termální vody proběhly v letech 1989/90; rodinné lázně Sonnentherme byly otevřeny 17. 9. 1994 a staly se hlavní turistickou dominantou obce. Sonnentherme je součástí městského příběhu, nikoli samostatnou SEO destinací. Souřadnice obce: 47.46377,16.64021; mapový výřez u Sonnentherme: 47.464863,16.657443, zoom 14. Hero fotografie: Sonnentherme.jpg, Kobako, Wikimedia Commons, CC BY-SA 3.0, 2747×1737. Zdroje: https://www.lutzmannsburg.eu/Gemeinde_Buergerservice/Gemeindebeschreibung/Geschichte ; https://www.lutzmannsburg.eu/Gemeinde_Buergerservice/Gemeindebeschreibung/Geographie_und_Topographie ; https://www.sonnentherme.at/en/prices-services/information/history ; https://burgenland.orf.at/v2/gemeindereport/stories/2548340/ ; https://commons.wikimedia.org/wiki/File:Sonnentherme.jpg",
       "created_from": "SEO_SEQUENCE.md item 375; seven-language municipality landing page"
+    },
+    {
+      "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+      "name": "Malta Hochalmstraße a Kölnbreinsperre – společná destinace",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+      "source_file": "functions/[lang]/places/austria/malta-hochalmstrasse-koelnbreinsperre.js",
+      "coordinates": {
+        "lat": 47.079,
+        "lon": 13.338
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malta Hochalmstraße a Kölnbreinsperre",
+        "de": "Malta Hochalmstraße und Kölnbreinsperre",
+        "en": "Malta High Alpine Road and Kölnbrein Dam",
+        "es": "Carretera alpina de Malta y presa de Kölnbrein",
+        "fr": "Route alpine de Malta et barrage de Kölnbrein",
+        "it": "Strada alpina di Malta e diga di Kölnbrein",
+        "nl": "Malta Hochalmstraße en Kölnbreindam"
+      },
+      "aliases": [
+        "Malta Hochalmstraße",
+        "Malta High Alpine Road",
+        "Kölnbreinsperre",
+        "Kölnbrein Dam",
+        "Kölnbreinspeicher",
+        "Malta Hochalmstraße-Kölnbreinsperre",
+        "Malta Hochalmstraße und Kölnbreinsperre"
+      ],
+      "editorial_notes": "Samostatná společná přírodní a technická destinace, nikoli mateřská stránka obce Malta. Spojuje 14,4 km dlouhou panoramatickou Malta Hochalmstraße s vodopády, skalními tunely a serpentinami a s Kölnbreinspeicher a 200 m vysokou obloukovou hrází Kölnbreinsperre. Přehrada je součástí soustavy přečerpávacích vodních elektráren Malta-Reißeck; návštěvnické nabídky zahrnují výstavu, komentované prohlídky hráze a vyhlídku Airwalk. Reprezentativní bod 47.0790,13.3380 leží u hráze; zoom 13 zachycuje závěrečnou vysokohorskou oblast silnice a přehradu. Hero fotografie: Kölnbreinsperre.jpg, Franz Egger, Wikimedia Commons, CC BY-SA 3.0, 1280×960. Zdroje: VERBUND https://visit.verbund.com/en/malta ; Kärnten Werbung https://www.kaernten.at/sehenswertes/ausflugsziele-mit-qualitaetszertifikat/malta-hochalmstrasse/ ; VERBUND Malta-Hauptstufe https://power.verbund.com/de/detailseiten/Malta-Hauptstufe ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Kölnbreinsperre.jpg"
     },
     {
       "id": "at-mannersdorf-am-leithagebirge",
@@ -7371,6 +7606,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve Waldviertelu na severu Dolního Rakouska, u české hranice, v okrese Waidhofen an der Thaya. Hrad Raabs byl založen v poslední čtvrtině 11. století a hrad i tržní osada jsou písemně doloženy kolem roku 1100; pevnost na skalním ostrohu stojí nad soutokem Německé a Moravské Dyje. Tržní osada má trojúhelníkový půdorys a zachované části městského opevnění, jehož stavba se podle kulturní stezky datuje do konce 15. století. Puchheimové získali hrad a trh roku 1358; po zrušení vrchnostenské správy se Raabs roku 1848 stalo svobodnou obcí a roku 1926 městem. Reprezentativní bod historického centra: 48.8474,15.4934; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Raabs an der Thaya - Burg.JPG, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.raabs-thaya.gv.at/Leben_in_Raabs/Geschichte ; https://www.raabs-thaya.gv.at/Burg_Raabs_5 ; https://www.raabs-thaya.gv.at/Kulturpfad ; https://www.niederoesterreich.at/orte-und-gemeinden/a-raabs-an-der-thaya ; https://commons.wikimedia.org/wiki/File:Raabs_an_der_Thaya_-_Burg.JPG",
       "created_from": "SEO_SEQUENCE.md item 343"
+    },
+    {
+      "id": "at-raggaschlucht",
+      "name": "Raggaschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/raggaschlucht",
+      "source_file": "functions/[lang]/places/austria/raggaschlucht.js",
+      "coordinates": {
+        "lat": 46.92883,
+        "lon": 13.14099
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Raggaschlucht",
+        "de": "Raggaschlucht",
+        "en": "Ragga Gorge (Raggaschlucht)",
+        "es": "Garganta de Ragga (Raggaschlucht)",
+        "fr": "Gorge de la Ragga (Raggaschlucht)",
+        "it": "Gola della Ragga (Raggaschlucht)",
+        "nl": "Raggakloof (Raggaschlucht)"
+      },
+      "aliases": [
+        "Ragga Gorge",
+        "Raggaschlucht gorge",
+        "Ragga-Klamm",
+        "Gorge Raggaschlucht",
+        "Raggaschlucht natural monument"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace a přírodní památka v obci Flattach, v údolí Mölltal v Korutanech; není městskou stránkou ani podřízenou památkovou stránkou Flattach. Potok Raggabach vyhloubil soutěsku do skalního masivu; návštěvnická trasa vede po dřevěných lávkách, je dlouhá přibližně 800 m a překonává asi 200 výškových metrů. Soutěska byla zpřístupněna roku 1882 a přírodní památkou je od roku 1978. Geologická naučná stezka má 12 zastavení; průchod soutěskou je jednosměrný odspodu vzhůru, návrat lesní cestou, celý okruh trvá asi 1,5 hodiny. Reprezentativní bod 46.92883,13.14099 odpovídá OSM bodu ticket_office/tourism=attraction u vstupu; mapa zoom 15. Hero fotografie: Raggaschlucht.jpg, H. Raab (Vesta), Wikimedia Commons, CC BY-SA 4.0, ověřený thumbnail 960×1440. Zdroje: oficiální web Raggaschlucht https://raggaschlucht.info/en/the-gorge/ ; visitor information https://raggaschlucht.info/en/visitor-information/ ; Kärnten Card https://www.kaerntencard.at/sommer/en/betriebe/raggaschlucht-gorge/ ; souřadnice OSM/Mapcarta https://mapcarta.com/de/N7810330985 ; fotografie https://commons.wikimedia.org/wiki/File:Raggaschlucht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 461"
     },
     {
       "id": "at-raxalpe",
@@ -9942,6 +10223,55 @@
       ],
       "editorial_notes": "Tradiční vinařská obec v srdci Wachau na Dunaji. Místo je doloženo roku 1258 jako Liechtenchyrchen v souvislosti s Alberem z Kuenringu. Dominantou je opevněný kostel Nanebevzetí Panny Marie; stavba má středověké jádro, hlavní věž byla dokončena roku 1502 a měla obrannou funkci. Pod kostelem stojí Teisenhoferhof, gotický objekt doložený roku 1335, rozšířený Heinrichem Teisenhoferem v letech 1439–1465 a později přestavěný v renesančním stylu. Obec zahrnuje Joching, Wösendorf a St. Michael; vinařství a ryzlink patří k místní identitě. Wachau je součástí světového dědictví UNESCO od roku 2000. Reprezentativní bod: kostel 48.398070,15.470230, mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Weißenkirchen in der Wachau - Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 3.0 at. Zdroje: https://www.weissenkirchen-wachau.at/ueber-weissenkirchen/herz-der-wachau/wissenswertes ; https://www.weissenkirchen-wachau.at/teisenhoferhof/infos-anreise/geschichtliches ; https://www.weissenkirchen-wachau.at/en/heart-of-the-wachau/heart-of-the-wachau/villages ; https://whc.unesco.org/en/list/970 ; https://commons.wikimedia.org/wiki/File:Wei%C3%9Fenkirchen_in_der_Wachau_-_Pfarrkirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 309"
+    },
+    {
+      "id": "at-weissensee",
+      "name": "Weißensee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weissensee",
+      "source_file": "functions/[lang]/places/austria/weissensee.js",
+      "coordinates": {
+        "lat": 46.71795,
+        "lon": 13.29024
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weißensee",
+        "de": "Weißensee",
+        "en": "Weißensee",
+        "es": "Weißensee",
+        "fr": "Weißensee",
+        "it": "Weißensee",
+        "nl": "Weißensee"
+      },
+      "aliases": [
+        "Gemeinde Weißensee",
+        "Weißensee lake",
+        "Lake Weissensee",
+        "Naturpark Weißensee",
+        "Techendorf",
+        "Weissensee, Kärnten",
+        "Weissensee Nature Park, Carinthia",
+        "Weißensee municipality, Carinthia"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "editorial_notes": "Samostatná stránka obce Weißensee, jejímž hlavním sídlem je Techendorf; současně vysvětluje vztah obce k jezeru Weißensee a Naturparku. Nejde o samostatnou stránku jezera ani o mateřskou stránku jiné obce. Reprezentativní souřadnice míří do Techendorfu (46.71795, 13.29024), hlavního sídla obce; mapový výřez zoom 14. Faktické údaje: jezero 11,7 km dlouhé, až 99 m hluboké, 23 km břehů zhruba ze dvou třetin nezastavěných; přírodní park vyhlášen 9. 5. 2006 a má přibližně 7 640 ha. Hero fotografie: Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kaernten.at/seen/weissensee/ ; https://www.weissensee.com/de/Summer-World/Outdoor-Relax-World/Naturpark ; https://www.naturparke.at/naturpark/kaernten/weissensee/ ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Wei%C3%9Fensee%2C_Carinthia_%28view_from_the_southeast%29.jpg"
     },
     {
       "id": "at-weitra",
@@ -32492,290 +32822,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-weissensee",
-      "name": "Weißensee",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/weissensee",
-      "source_file": "functions/[lang]/places/austria/weissensee.js",
-      "coordinates": {
-        "lat": 46.71795,
-        "lon": 13.29024
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weißensee",
-        "de": "Weißensee",
-        "en": "Weißensee",
-        "es": "Weißensee",
-        "fr": "Weißensee",
-        "it": "Weißensee",
-        "nl": "Weißensee"
-      },
-      "aliases": [
-        "Gemeinde Weißensee",
-        "Weißensee lake",
-        "Lake Weissensee",
-        "Naturpark Weißensee",
-        "Techendorf",
-        "Weissensee, Kärnten",
-        "Weissensee Nature Park, Carinthia",
-        "Weißensee municipality, Carinthia"
-      ],
-      "discovery_scope": "global",
-      "created_from": "seo_sequence",
-      "editorial_notes": "Samostatná stránka obce Weißensee, jejímž hlavním sídlem je Techendorf; současně vysvětluje vztah obce k jezeru Weißensee a Naturparku. Nejde o samostatnou stránku jezera ani o mateřskou stránku jiné obce. Reprezentativní souřadnice míří do Techendorfu (46.71795, 13.29024), hlavního sídla obce; mapový výřez zoom 14. Faktické údaje: jezero 11,7 km dlouhé, až 99 m hluboké, 23 km břehů zhruba ze dvou třetin nezastavěných; přírodní park vyhlášen 9. 5. 2006 a má přibližně 7 640 ha. Hero fotografie: Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kaernten.at/seen/weissensee/ ; https://www.weissensee.com/de/Summer-World/Outdoor-Relax-World/Naturpark ; https://www.naturparke.at/naturpark/kaernten/weissensee/ ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Wei%C3%9Fensee%2C_Carinthia_%28view_from_the_southeast%29.jpg"
-    },
-    {
-      "id": "at-bad-kleinkirchheim",
-      "name": "Bad Kleinkirchheim",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bad-kleinkirchheim",
-      "source_file": "functions/[lang]/places/austria/bad-kleinkirchheim.js",
-      "coordinates": {
-        "lat": 46.813762,
-        "lon": 13.792475
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Kleinkirchheim",
-        "de": "Bad Kleinkirchheim",
-        "en": "Bad Kleinkirchheim",
-        "es": "Bad Kleinkirchheim",
-        "fr": "Bad Kleinkirchheim",
-        "it": "Bad Kleinkirchheim",
-        "nl": "Bad Kleinkirchheim"
-      },
-      "aliases": [
-        "Bad Kleinkirchheim, Kärnten",
-        "Bad Kleinkirchheim, Carinthia",
-        "Kleinkirchheim",
-        "Sankt Oswald",
-        "Thermalquelle St. Kathrein",
-        "Kathreinkapelle",
-        "Nockberge"
-      ],
-      "discovery_scope": "global",
-      "created_from": "SEO_SEQUENCE.md item 458; seven-language standalone city landing page",
-      "editorial_notes": "Samostatná městská stránka obce Bad Kleinkirchheim; nejde o mateřskou stránku jiného místa ani o samostatnou stránku termálních lázní. Reprezentativní bod je v centrální části obce (46.813762, 13.792475), mapový zoom 15. Obecní údaje: 74,05 km², 1 657 obyvatel (1/2025), 1 087 m n. m., devět sídel. První písemná zmínka o Chirchem je z roku 1166; kaple sv. Kateřiny nad termálním pramenem v části Bach byla postavena roku 1492. Bad Kleinkirchheim je známé také lyžařskými závody Světového poháru a Franzem Klammerem. Hero fotografie: Bkk st kathrein.jpg, Popie, Wikimedia Commons, CC BY-SA 3.0, 1677×1602. Zdroje: https://bad-kleinkirchheim.gv.at/unser-bad-kleinkirchheim/ueber-die-gemeinde ; https://www.visitcarinthia.at/destinations/places/bad-kleinkirchheim/ ; https://www.seeundberg.at/user_upload_BKK/user_upload/Dokumente/Pressetexte/Sommer_2020/2020_Sommer_Daten_Fakten_Bad_Kleinkirchheim.pdf ; https://commons.wikimedia.org/wiki/File:Bkk_st_kathrein.jpg"
-    },
-    {
-      "id": "at-gmuend-in-kaernten",
-      "name": "Gmünd in Kärnten",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gmuend-in-kaernten",
-      "source_file": "functions/[lang]/places/austria/gmuend-in-kaernten.js",
-      "coordinates": {
-        "lat": 46.90637,
-        "lon": 13.53413
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gmünd in Kärnten",
-        "de": "Gmünd in Kärnten",
-        "en": "Gmünd in Kärnten",
-        "es": "Gmünd in Kärnten",
-        "fr": "Gmünd in Kärnten",
-        "it": "Gmünd in Kärnten",
-        "nl": "Gmünd in Kärnten"
-      },
-      "aliases": [
-        "Gmünd in Kärnten",
-        "Gmünd, Carinthia",
-        "Gmünd, Kärnten",
-        "Künstlerstadt Gmünd",
-        "Gmünd an der Malta und Lieser",
-        "Porsche Gmünd"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Korutanech, odlišná od již existujícího Gmünd v Dolním Rakousku (at-gmuend). Leží na soutoku řek Malta a Lieser. První písemná zmínka 1252, městská práva 1346; historické centrum si zachovalo středověké ulice a čtyři městské brány. V letech 1944–1950 zde v okolí působila konstrukční kancelář Ferdinanda Porsche a vznikal Porsche 356. Od počátku 90. let se rozvíjí jako Künstlerstadt s galeriemi a ateliéry. Reprezentativní bod: Unteres Stadttor 46.906370,13.534130, zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, Gmünd in Kärnten - Unteres Stadttor (2).JPG, CC BY-SA 4.0. Zdroje: https://stadtgmuend.at/unser-gmuend-in-kaernten/portrait-der-stadt ; https://stadtgmuend.at/unser-gmuend-in-kaernten/geschichte-der-stadt ; https://www.kaernten.at/reiseziele/orte/gmuend/ ; https://commons.wikimedia.org/wiki/File:Gmünd_in_Kärnten_-_Unteres_Stadttor_(2).JPG .",
-      "created_from": "SEO_SEQUENCE.md item 459",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-malta-hochalmstrasse-koelnbreinsperre",
-      "name": "Malta Hochalmstraße a Kölnbreinsperre – společná destinace",
-      "country_code": "AT",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
-      "source_file": "functions/[lang]/places/austria/malta-hochalmstrasse-koelnbreinsperre.js",
-      "coordinates": {
-        "lat": 47.079,
-        "lon": 13.338
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Malta Hochalmstraße a Kölnbreinsperre",
-        "de": "Malta Hochalmstraße und Kölnbreinsperre",
-        "en": "Malta High Alpine Road and Kölnbrein Dam",
-        "es": "Carretera alpina de Malta y presa de Kölnbrein",
-        "fr": "Route alpine de Malta et barrage de Kölnbrein",
-        "it": "Strada alpina di Malta e diga di Kölnbrein",
-        "nl": "Malta Hochalmstraße en Kölnbreindam"
-      },
-      "aliases": [
-        "Malta Hochalmstraße",
-        "Malta High Alpine Road",
-        "Kölnbreinsperre",
-        "Kölnbrein Dam",
-        "Kölnbreinspeicher",
-        "Malta Hochalmstraße-Kölnbreinsperre",
-        "Malta Hochalmstraße und Kölnbreinsperre"
-      ],
-      "editorial_notes": "Samostatná společná přírodní a technická destinace, nikoli mateřská stránka obce Malta. Spojuje 14,4 km dlouhou panoramatickou Malta Hochalmstraße s vodopády, skalními tunely a serpentinami a s Kölnbreinspeicher a 200 m vysokou obloukovou hrází Kölnbreinsperre. Přehrada je součástí soustavy přečerpávacích vodních elektráren Malta-Reißeck; návštěvnické nabídky zahrnují výstavu, komentované prohlídky hráze a vyhlídku Airwalk. Reprezentativní bod 47.0790,13.3380 leží u hráze; zoom 13 zachycuje závěrečnou vysokohorskou oblast silnice a přehradu. Hero fotografie: Kölnbreinsperre.jpg, Franz Egger, Wikimedia Commons, CC BY-SA 3.0, 1280×960. Zdroje: VERBUND https://visit.verbund.com/en/malta ; Kärnten Werbung https://www.kaernten.at/sehenswertes/ausflugsziele-mit-qualitaetszertifikat/malta-hochalmstrasse/ ; VERBUND Malta-Hauptstufe https://power.verbund.com/de/detailseiten/Malta-Hauptstufe ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Kölnbreinsperre.jpg"
-    },
-    {
-      "id": "at-raggaschlucht",
-      "name": "Raggaschlucht",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/raggaschlucht",
-      "source_file": "functions/[lang]/places/austria/raggaschlucht.js",
-      "coordinates": {
-        "lat": 46.92883,
-        "lon": 13.14099
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Raggaschlucht",
-        "de": "Raggaschlucht",
-        "en": "Ragga Gorge (Raggaschlucht)",
-        "es": "Garganta de Ragga (Raggaschlucht)",
-        "fr": "Gorge de la Ragga (Raggaschlucht)",
-        "it": "Gola della Ragga (Raggaschlucht)",
-        "nl": "Raggakloof (Raggaschlucht)"
-      },
-      "aliases": [
-        "Ragga Gorge",
-        "Raggaschlucht gorge",
-        "Ragga-Klamm",
-        "Gorge Raggaschlucht",
-        "Raggaschlucht natural monument"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace a přírodní památka v obci Flattach, v údolí Mölltal v Korutanech; není městskou stránkou ani podřízenou památkovou stránkou Flattach. Potok Raggabach vyhloubil soutěsku do skalního masivu; návštěvnická trasa vede po dřevěných lávkách, je dlouhá přibližně 800 m a překonává asi 200 výškových metrů. Soutěska byla zpřístupněna roku 1882 a přírodní památkou je od roku 1978. Geologická naučná stezka má 12 zastavení; průchod soutěskou je jednosměrný odspodu vzhůru, návrat lesní cestou, celý okruh trvá asi 1,5 hodiny. Reprezentativní bod 46.92883,13.14099 odpovídá OSM bodu ticket_office/tourism=attraction u vstupu; mapa zoom 15. Hero fotografie: Raggaschlucht.jpg, H. Raab (Vesta), Wikimedia Commons, CC BY-SA 4.0, ověřený thumbnail 960×1440. Zdroje: oficiální web Raggaschlucht https://raggaschlucht.info/en/the-gorge/ ; visitor information https://raggaschlucht.info/en/visitor-information/ ; Kärnten Card https://www.kaerntencard.at/sommer/en/betriebe/raggaschlucht-gorge/ ; souřadnice OSM/Mapcarta https://mapcarta.com/de/N7810330985 ; fotografie https://commons.wikimedia.org/wiki/File:Raggaschlucht.jpg",
-      "created_from": "SEO_SEQUENCE.md item 461"
-    },
-    {
-      "id": "at-groppensteinschlucht",
-      "name": "Groppensteinschlucht",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/groppensteinschlucht",
-      "source_file": "functions/[lang]/places/austria/groppensteinschlucht.js",
-      "coordinates": {
-        "lat": 46.94014,
-        "lon": 13.185761
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Groppensteinschlucht",
-        "de": "Groppensteinschlucht",
-        "en": "Groppenstein Gorge",
-        "es": "Garganta de Groppenstein",
-        "fr": "Gorge de Groppenstein",
-        "it": "Gola di Groppenstein",
-        "nl": "Groppensteinschlucht"
-      },
-      "aliases": [
-        "Groppenstein Gorge",
-        "Groppenstein Gorge Obervellach",
-        "Groppensteinschlucht Obervellach",
-        "Groppensteinfall",
-        "Zechnerfall",
-        "Raufenfall"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace u Obervellachu v Korutanech, nikoli mateřská stránka obce Obervellach ani samostatná stránka hradu Groppenstein. Soutěska Mallnitzbachu je přístupná od historického mýtního domu (Mautturm) v Raufenu. Oficiální návštěvnická trasa měří přibližně 2,5 km, překonává asi 230 m výškového rozdílu a trvá zhruba 1,5 hodiny; je středně náročná a vyžaduje pevnou obuv a jistý krok. Vede po mostech a lávkách kolem Raufenfallu a Groppensteinfallu k horní skalní stezce u Zechnerfallu; návrat mimo soutěsku vede kolem hradu Groppenstein. Historický Mautturm připomíná středověkou obchodní cestu přes Korntauern do oblasti Gastein; mýtní věž fungovala od druhé poloviny 13. do první poloviny 16. století. Soutěska leží v geologickém Tauernském okně. Reprezentativní bod 46.940140,13.185761 u vstupu Raufen 3, Obervellach, zoom 15. Hero fotografie Zechnerfall.jpg, H. Raab (Vesta), Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×1440. Zdroje: oficiální web https://www.groppensteinschlucht.at/en/ ; informace https://www.groppensteinschlucht.at/en/information/ ; mapa trasy https://www.groppensteinschlucht.at/en/map/ ; souřadnice https://www.outdooractive.com/en/poi/nationalpark-hohe-tauern/groppensteinschlucht-raufen-raeuflach-obervellach/1693413/ ; fotografie https://commons.wikimedia.org/wiki/File:Zechnerfall.jpg",
-      "created_from": "SEO_SEQUENCE.md item 462"
     }
   ],
   "version": 860
