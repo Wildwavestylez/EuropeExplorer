@@ -1,5 +1,5 @@
 {
-  "registry_version": 953,
+  "registry_version": 954,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -33108,7 +33108,56 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 469",
       "editorial_notes": "Samostatná muzejní destinace na průsmyku Wurzenpass v obci Arnoldstein, nikoli městská stránka ani součást mateřské stránky Arnoldsteinu. Dochovaná část rakouského obranného systému studené války; výstavba začala roku 1963, areál byl v pohotovosti mimo jiné v letech 1968 a 1991 a z operační pohotovosti byl vyřazen roku 2002. Poslední velitel Andreas Scherer se zasadil o zachování a muzeum bylo otevřeno v srpnu 2005. Areál má 11 400 m², návštěvnický okruh vede zákopy a spojovacími chodbami kolem sedmi zachovaných bunkrů. Leží na B109 asi 2,5 km od slovinské hranice. Reprezentativní souřadnice 46.535230,13.746650; mapový výřez zoom 16. Hero fotografie: Anlage Sperrstellung Wurzenpass.jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://bunkermuseum.at/ ; https://www.visitvillach.at/de/bunkermuseum-wurzenpass.html ; https://www.bmi.gv.at/magazinfiles/2019/05_06/bunkermuseum_wurzenpass.pdf ; https://commons.wikimedia.org/wiki/File:Anlage_Sperrstellung_Wurzenpass.jpg"
+    },
+    {
+      "id": "at-rosegg",
+      "name": "Rosegg",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/rosegg",
+      "source_file": "functions/[lang]/places/austria/rosegg.js",
+      "coordinates": {
+        "lat": 46.591494,
+        "lon": 14.024287
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rosegg",
+        "de": "Rosegg",
+        "en": "Rosegg",
+        "es": "Rosegg",
+        "fr": "Rosegg",
+        "it": "Rosegg",
+        "nl": "Rosegg"
+      },
+      "aliases": [
+        "Rosegg",
+        "Schloss Rosegg",
+        "Tierpark Rosegg",
+        "Labyrinth Rosegg",
+        "Schloss, Tierpark & Labyrinth Rosegg",
+        "Rosegg Castle",
+        "Rosegg Wildlife Park",
+        "Rosegg Maze"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 470",
+      "editorial_notes": "Jedna samostatná společná destinace zahrnující Schloss Rosegg, Tierpark Rosegg a zahradní labyrint mezi zámkem a parkem; nejde o mateřskou stránku obce Rosegg ani o tři duplicitní stránky. Zámek byl vystavěn roku 1772 jako letní sídlo hraběte Franze Xavera Wolfganga von Orsini-Rosenberg; od roku 1831 je v majetku rodu Liechtensteinů. Dnes slouží kulturním akcím a zámecké kavárně. Tierpark byl založen roku 1970 v historickém areálu někdejšího knížecího loveckého parku. Zahradní labyrint mezi zámkem a Tierparkem byl otevřen v červenci 2001; více než 3 000 habrů vytváří na ploše 2 400 m² přibližně kilometr dlouhou cestu s centrální věží. Reprezentativní souřadnice návštěvnického areálu 46.591494,14.024287; mapový výřez zoom 16. Hero fotografie: Schloss Rosegg, Lukretia, Anwesen der Familie von und zu Liechtenstein, mit einem begehbaren Labyrinth, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0, 4319×2479. Zdroje: https://www.rosegg.at/ ; https://www.rosegg.at/oeffnungszeiten-preise/ ; https://www.rosegg.at/kontakt-tierpark-schloss/ ; https://rosegg.gv.at/de_de/tourismus/ ; https://www.kaernten.at/sehenswertes/burgen-und-schloesser/schloss-rosegg/ ; https://commons.wikimedia.org/wiki/File:Schloss_Rosegg,_Lukretia,_Anwesen_der_Familie_von_und_zu_Liechtenstein,_mit_einem_begehbaren_Labyrinth,_Kärnten.jpg"
     }
   ],
-  "version": 863
+  "version": 864
 }
