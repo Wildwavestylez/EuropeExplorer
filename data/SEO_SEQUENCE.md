@@ -582,7 +582,7 @@ První společně potvrzené destinace v pořadí výroby:
 565. Lambach – včetně Stift Lambach a románských fresek — HOTOVO
 566. Wildon – historické městečko a hradní zřícenina — HOTOVO
 567. Ehrenhausen an der Weinstraße – historické centrum a mauzoleum Eggenbergů — HOTOVO
-568. Gamlitz – historické vinařské městečko
+568. Gamlitz – historické vinařské městečko — HOTOVO
 569. Leutschach an der Weinstraße – historické centrum jižního Štýrska
 570. Flavia Solva – římské město u Wagna
 571. Frauenberg bei Leibnitz – keltské a římské archeologické dědictví
