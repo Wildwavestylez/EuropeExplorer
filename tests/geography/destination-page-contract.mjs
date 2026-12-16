@@ -595,6 +595,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bleiburg.js', slug: '/places/austria/bleiburg', name: 'Bleiburg', lat: '46.589648', lon: '14.798373', mapLat: '46.589648', mapLon: '14.798373', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/eberndorf.js', slug: '/places/austria/eberndorf', name: 'Eberndorf', lat: '46.592570', lon: '14.640700', mapLat: '46.592570', mapLon: '14.640700', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bad-eisenkappel.js', slug: '/places/austria/bad-eisenkappel', name: 'Bad Eisenkappel', lat: '46.486803', lon: '14.593232', mapLat: '46.486803', mapLon: '14.593232', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },  { file: 'austria/feistritz-ob-bleiburg.js', slug: '/places/austria/feistritz-ob-bleiburg', name: 'Feistritz ob Bleiburg', lat: '46.57882', lon: '14.74368', mapLat: '46.57882', mapLon: '14.74368', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/griffen.js', slug: '/places/austria/griffen', name: 'Griffen', lat: '46.70444', lon: '14.73278', mapLat: '46.70396', mapLon: '14.73067', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
 
