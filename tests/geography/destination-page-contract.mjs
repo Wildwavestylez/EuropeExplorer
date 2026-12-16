@@ -599,6 +599,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bad-st-leonhard-im-lavanttal.js', slug: '/places/austria/bad-st-leonhard-im-lavanttal', name: 'Bad St. Leonhard im Lavanttal', lat: '46.963203', lon: '14.789860', mapLat: '46.9630', mapLon: '14.7950', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/st-andrae-im-lavanttal.js', slug: '/places/austria/st-andrae-im-lavanttal', name: 'St. Andrä im Lavanttal', lat: '46.76829', lon: '14.81991', mapLat: '46.76506', mapLon: '14.82304', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/st-paul-im-lavanttal.js', slug: '/places/austria/st-paul-im-lavanttal', name: 'St. Paul im Lavanttal', lat: '46.699906', lon: '14.877206', mapLat: '46.699906', mapLon: '14.877206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/lavamund.js', slug: '/places/austria/lavamund', name: 'Lavamünd', lat: '46.642', lon: '14.94112', mapLat: '46.64200', mapLon: '14.94112', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
 
