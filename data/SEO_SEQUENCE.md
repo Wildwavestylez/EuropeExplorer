@@ -549,7 +549,7 @@ První společně potvrzené destinace v pořadí výroby:
 532. Mauthausen – město a jeho historické centrum — HOTOVO
 533. Mauthausen Memorial – samostatná pamětní a vzdělávací destinace — HOTOVO
 534. Burg Clam – včetně Klamschlucht — HOTOVO
-535. Bad Kreuzen – městečko, Burg Kreuzen a Wolfsschlucht
+535. Bad Kreuzen – městečko, Burg Kreuzen a Wolfsschlucht — HOTOVO
 536. Obernberg am Inn
 537. Aurolzmünster – včetně Schloss Aurolzmünster
 538. Stift Reichersberg
