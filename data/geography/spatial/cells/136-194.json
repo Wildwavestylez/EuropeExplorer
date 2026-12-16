@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-bleiburg",
+      "name": "Bleiburg",
+      "route": "/places/austria/bleiburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.589648,
+        "lon": 14.798373
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bleiburg",
+        "de": "Bleiburg",
+        "en": "Bleiburg",
+        "es": "Bleiburg",
+        "fr": "Bleiburg",
+        "it": "Bleiburg",
+        "nl": "Bleiburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bodental-meerauge",
       "name": "Bodental a Meerauge – společná destinace",
       "route": "/places/austria/bodental-meerauge",
