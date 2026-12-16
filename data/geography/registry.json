@@ -1,7 +1,7 @@
 {
-  "registry_version": 1021,
+  "registry_version": 1022,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T17:08:56.518Z",
+  "updated_at": "2026-12-16T17:20:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36298,7 +36298,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace – historická Marktgemeinde v horním Mühlviertelu na soutoku Große Mühl a Steinerne Mühl, bez mateřské stránky menší obce (parent_id=null). Reprezentativní bod i mapový střed: Marktplatz/Rathaus, 48.575367,14.041382, zoom 16. První písemná zmínka 1256. Textilní tradice a obchod s plátnem utvářely místo po staletí; tkalcovnu Vonwiller založil roku 1833 švýcarský podnikatel, jemné žakárové látky se vyvážely již před rokem 1900. Po uzavření továrny roku 1999 areál koupila obec a přeměnila jej v kulturní centrum. Webereimuseum bylo založeno 1971, roku 2012 přesunuto do Textilen Zentrum Haslach a v roce 2014 získalo Österreichischer Museumspreis; expozice mapuje zpracování lnu až po Jacquardmaschine. Mechanische Klangfabrik představuje přibližně 150 hudebních automatů a orchestrionů; sbírku sestavil bývalý majitel textilní továrny Erwin Rechberger a roku 2005 ji koupila spolková země. Heimathaus sídlí od roku 1927 v Alter Turm, části opevnění budovaného 1483–1487. Další místní muzea zahrnují Kaufmannsmuseum s rekonstruovaným obchodem kolem roku 1920. Reprezentativní fotografie: Haslach Fabrik.JPG, Hjanko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Webereimuseum ; https://www.haslach.ooe.gv.at/Mechanische_Klangfabrik ; https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Heimathaus_im_Alten_Turm ; https://www.haslach.ooe.gv.at/Sehenswuerdigkeiten_1 ; https://textile-kultur-haslach.at/de/textiles_zentrum_haslach ; https://www.ooemuseen.at/museum/234-webereimuseum-im-textilen-zentrum-haslach ; https://commons.wikimedia.org/wiki/File:Haslach_Fabrik.JPG",
       "created_from": "SEO_SEQUENCE.md item 539; seven-language city landing page"
+    },
+    {
+      "id": "at-aigen-schlaegl",
+      "name": "Aigen-Schlägl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/aigen-schlaegl",
+      "source_file": "functions/[lang]/places/austria/aigen-schlaegl.js",
+      "coordinates": {
+        "lat": 48.645978,
+        "lon": 13.971228
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aigen-Schlägl",
+        "de": "Aigen-Schlägl",
+        "en": "Aigen-Schlägl",
+        "es": "Aigen-Schlägl",
+        "fr": "Aigen-Schlägl",
+        "it": "Aigen-Schlägl",
+        "nl": "Aigen-Schlägl"
+      },
+      "aliases": [
+        "Aigen im Mühlkreis",
+        "Schlägl",
+        "Aigen-Schlaegl",
+        "Marktgemeinde Aigen-Schlägl"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace menšího městečka; bez mateřské stránky. Stift Schlägl je hlavním historickým a kulturním tématem městské landing page, nikoli samostatnou child stránkou. Reprezentativní bod: Marktplatz Aigen-Schlägl, 48.645978,13.971228. Mapový výřez je vystředěn mezi historickým centrem a opatstvím Stift Schlägl. Obec vznikla 1. května 2015 sloučením Aigen im Mühlkreis a Schlägl. První klášterní pokus Kalhocha von Falkenstein kolem 1204 náležel cisterciákům a zanikl; 9. července 1218 byla fundace předána premonstrátům, dnešní areál se budoval od poloviny 13. století. Po selském povstání a požáru 1626 následovala obnova pod opatem Martinem Greysingem; roku 1657 bylo Stift Schlägl povýšeno na opatství. Klášterní kostel má gotickou stavební strukturu a barokní interiér; pivovarnická tradice opatství sahá nejméně do 16. století a pivovar ji uvádí od roku 1580. Hlavní fotografie: Stift Schlägl Gesamtansicht.jpg, Thomas Ledl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.aigen-schlaegl.at/Leben_in_Aigen-Schlaegl/Zahlen_und_Fakten ; https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10108 ; https://www.stift-schlaegl.at/das-stift/historisches/ ; https://www.stift-schlaegl.at/das-stift/ ; https://www.stiftsbrauerei-schlaegl.at/uber-schlagl/ ; https://www.bda.gv.at/dam/jcr%3A587fb4be-3a4b-413f-a4c3-8b6df69d83a0/Schlaegl_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Stift_Schlägl_Gesamtansicht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 540; seven-language city landing page"
     }
   ],
-  "version": 888
+  "version": 889
 }
