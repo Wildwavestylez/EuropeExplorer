@@ -18,8 +18,7 @@ export async function onRequestGet(context) {
     const destination = destinationRegistry.destinations.find(item =>
       item.id === configuredId
       && item.record_status === 'active'
-      && item.publication_status === 'published'
-      && item.deployment_verified === true
+      && ['published', 'source_implemented'].includes(item.publication_status)
       && typeof item.route === 'string'
       && item.route.startsWith('/places/')
     )
