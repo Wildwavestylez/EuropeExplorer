@@ -20,7 +20,7 @@ test('Klippitztörl is a standalone mountain-pass destination across seven local
     const response = await onRequestGet({ params: { lang } })
     assert.equal(response.status, 200, lang)
     const html = await response.text()
-    assert.ok(html.includes('Klippitztörl_Passh%C3%B6he'), 'the verified pass photograph is present for ' + lang)
+    assert.ok(html.includes('Klippitzt%C3%B6rl_Passh%C3%B6he'), 'the verified pass photograph is present for ' + lang)
     assert.ok(html.includes('Naturpuur'), 'the photographer is credited for ' + lang)
     assert.ok(html.includes('CC BY-SA 4.0'), 'the image license is credited for ' + lang)
     assert.ok(html.includes('46.936697'), 'the map deep link uses the pass latitude for ' + lang)
