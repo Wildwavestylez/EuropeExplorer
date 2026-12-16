@@ -49,6 +49,7 @@ test('Reichersberg renders seven localized SSR pages with verified image and map
     assert.ok(html.includes('https://www.stift-reichersberg.at/'),locale+' official abbey source')
     assert.ok(html.includes('view=map')&&html.includes('lat=48.337278')&&html.includes('lon=13.360667')&&html.includes('zoom=17'),locale+' map deep link')
     assert.ok(html.includes('id="destination-discovery"'),locale+' global discovery section')
+    assert.ok(html.includes('name="robots" content="index,follow,max-image-preview:large"'),locale+' indexable SEO policy')
   }
 })
 
