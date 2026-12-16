@@ -380,6 +380,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-koralpe",
+      "name": "Koralpe",
+      "route": "/places/austria/koralpe",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.786907,
+        "lon": 14.971948
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Koralpe",
+        "de": "Koralpe",
+        "en": "Koralpe",
+        "es": "Koralpe",
+        "fr": "Koralpe",
+        "it": "Koralpe",
+        "nl": "Koralpe"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-lavamund",
       "name": "Lavamünd",
       "route": "/places/austria/lavamund",
