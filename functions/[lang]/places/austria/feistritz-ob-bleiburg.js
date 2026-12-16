@@ -23,7 +23,7 @@ const LANGS = {
     "region": "Korutany",
     "title": "Feistritz ob Bleiburg – dvojjazyčná obec pod horou Petzen | Europe Explorer",
     "description": "Objevte Feistritz ob Bleiburg v Korutanech: dávné stopy na Katharinakogelu, dvojjazyčnou kulturu, Petzen a jezero Pirkdorfer See.",
-    "kicker": "Dvojjazyčné Jauntal pod vrcholy Petzen",
+    "kicker": "Dvojjazyčné Jauntal pod horou Petzen",
     "lead": "Feistritz ob Bleiburg spojuje slovinské a německé kulturní dědictví jižních Korutan. Patnáct místních částí se rozkládá od údolí Jauntal až k horským svahům Petzen; správním centrem je St. Michael ob Bleiburg.",
     "support": "Prozkoumejte St. Michael, historické stopy v krajině a okolí Petzen na mapě Europe Exploreru.",
     "cta": "Prozkoumat Feistritz na mapě",
