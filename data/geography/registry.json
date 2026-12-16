@@ -1,7 +1,7 @@
 {
-  "registry_version": 1028,
+  "registry_version": 1029,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T19:00:00.000Z",
+  "updated_at": "2026-12-16T19:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36642,6 +36642,52 @@
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace a tradiční lázeňské město v okrese Steyr-Land, Horní Rakousko; není mateřskou stránkou pro okolní obce ani pro samostatné památky. Reprezentativní souřadnice 48.033403,14.208658 odpovídají neoklasicistní Trinkhalle v lázeňské čtvrti a mapový deep link používá zoom 16. Hall je písemně doloženo ve 12. století a tržní práva získalo roku 1287. Jódové vlastnosti místní slané vody vedly k otevření první soukromé léčebné lázně roku 1829; roku 1855 se Bad Hall stalo hornorakouskými zemskými lázněmi. Neoklasicistní Trinkhalle byla vystavěna roku 1873 a rozšířena v letech 1928–1930 podle návrhu Clemense Holzmeistera. Kurpark má přibližně 34 ha; Bad Hall získalo městská práva roku 2001. Hero fotografie: Bad Hall Kurpromenade Trinkhalle-1438.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 1280×720 thumbnail. Zdroje: Stadtgemeinde Bad Hall – https://www.bad-hall.ooe.gv.at/system/web/fakten.aspx ; Oberösterreich Tourismus – https://www.oberoesterreich.at/regionen/oesterreich-stadt-ort/detail/430001200/bad-hall.html ; Oberösterreich Tourismus – https://guide.oberoesterreich.at/oesterreich-poi/detail/430039807/gaestezentrum.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Bad_Hall_Kurpromenade_Trinkhalle-1438.jpg",
       "created_from": "SEO_SEQUENCE.md item 546; seven-language city landing page"
+    },
+    {
+      "id": "at-weyer",
+      "name": "Weyer",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weyer",
+      "source_file": "functions/[lang]/places/austria/weyer.js",
+      "coordinates": {
+        "lat": 47.857478,
+        "lon": 14.664486
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weyer",
+        "de": "Weyer",
+        "en": "Weyer",
+        "es": "Weyer",
+        "fr": "Weyer",
+        "it": "Weyer",
+        "nl": "Weyer"
+      },
+      "aliases": [
+        "Weyer",
+        "Weyer an der Enns",
+        "Weyer Markt",
+        "Marktgemeinde Weyer",
+        "Weyer, Oberösterreich"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace historického tržního jádra Weyer v okrese Steyr-Land, Horní Rakousko; nejde o mateřskou stránku všech míst v rozlehlé správní obci. Souřadnice 47.857478,14.664486 odpovídají historickému Marktplatz a bývalému Marktgericht (Rathaus, Marktplatz 8); mapa zoom 16. První písemná zmínka o Weyer je z roku 1259 při vysvěcení filiálního kostela sv. Jana; vévoda Albrecht III. potvrdil týdenní trh roku 1390. V 15. a 16. století bylo Weyer nazýváno „goldenes Märktl“ díky železářskému obchodu a hamrům. Dne 9. září 1532 byl trh vypleněn a vypálen. Wolf Egerer nechal Egererův zámek vystavět roku 1561; císař Ferdinand I. udělil trhu erb 2. května 1564. Hero fotografie: Weyer (OÖ) - Kirche.JPG, pohled na jihovýchodní stranu farního kostela sv. Jana Evangelisty; autor C.Stadler/Bwag, CC BY-SA 4.0, Wikimedia Commons, thumbnail 1280×900. Zdroje: Marktgemeinde Weyer – https://www.weyer.eu/Geschichte_Wappen ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-stadt-ort/detail/430001218/weyer.html ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-location/detail/430023137/egerer-castle-weyer.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Weyer_(O%C3%96)_-_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 547; seven-language city landing page"
     }
   ],
   "version": 889
