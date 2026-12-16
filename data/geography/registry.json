@@ -1,7 +1,7 @@
 {
-  "registry_version": 1002,
+  "registry_version": 1003,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T12:33:58.870Z",
+  "updated_at": "2026-12-16T12:54:25.909Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35445,6 +35445,52 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Windischgarsten v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Reprezentativní bod je historické tržiště/Marktplatz: 47.721809,14.328436. Obecní historie uvádí římskou stanici Gabromagus na Via Norica (2. až počátek 5. století), vznik správního dvorce kolem roku 800, pobyt císaře Fridricha Barbarossy na Květnou neděli 1170, tržní status doložený 1383, týdenní trh od 1444 a kostel sv. Jakuba z roku 1462. Windischgarsten je od roku 1964 Luftkurort. Leží v nadmořské výšce přibližně 602 m mezi Haller Mauern, Sengsengebirge a Totes Gebirge na okraji národního parku Kalkalpen, v regionu Pyhrn-Priel. Hero fotografie: Windischgarsten - Panorama in Richtung WSW.JPG, pohled z panoramatické věže na Wurbauerkogel na městečko a Totes Gebirge; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, preview 960×640, bez úprav. Zdroje: Marktgemeinde Windischgarsten – Daten und Fakten / Geschichte https://www.windischgarsten.at/Unsere_Gemeinde/Daten_und_Fakten ; Oberösterreich Tourismus – Windischgarsten https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001041/windischgarsten-tradition-trifft-moderne.html ; Marktplatz coordinates https://www.outdooractive.com/de/poi/pyhrn-priel-region/marktplatz-windischgarsten-mit-marktbrunnen/804462017/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Windischgarsten_-_Panorama_in_Richtung_WSW.JPG",
       "created_from": "SEO_SEQUENCE.md item 521; seven-language city landing page"
+    },
+    {
+      "id": "at-stift-schlierbach",
+      "name": "Stift Schlierbach",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-schlierbach",
+      "source_file": "functions/[lang]/places/austria/stift-schlierbach.js",
+      "coordinates": {
+        "lat": 47.936111,
+        "lon": 14.126944
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cisterciácký klášter Schlierbach",
+        "de": "Stift Schlierbach",
+        "en": "Schlierbach Abbey",
+        "es": "Abadía de Schlierbach",
+        "fr": "Abbaye de Schlierbach",
+        "it": "Abbazia di Schlierbach",
+        "nl": "Abdij van Schlierbach"
+      },
+      "aliases": [
+        "Stift Schlierbach",
+        "Zisterzienserstift Schlierbach",
+        "Schlierbach Abbey",
+        "Abbaye de Schlierbach",
+        "Abbazia di Schlierbach",
+        "Abdij van Schlierbach"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez vlastní mateřské městské landing page; parent_id=null a discovery_scope=global. Původně hradní sídlo; jméno Schlierbach doloženo 927, ženský cisterciácký klášter založil Eberhard V. von Wallsee roku 1355. Po 64 letech přerušení řeholního života obnoveno cisterciáky z Rein roku 1620. Barokní přestavba na konci 17. století spojená s rodinou Carlone. Významné části: klášterní kostel, Bernardisaal, knihovna; současné instituce zahrnují sklářskou dílnu, vzdělávací centrum a bio-sýrárnu. Souřadnice areálu 47.936111,14.126944. Hero fotografie: Blick auf Stift Schlierbach 1.jpg, Christoph Waghubinger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-schlierbach.at/geschichte-des-klosters/ ; https://www.bda.gv.at/dam/jcr%3Afcee7039-6657-430d-b056-19b1cbc127a6/Schlierbach_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Blick_auf_Stift_Schlierbach_1.jpg"
     }
   ],
   "version": 885
