@@ -1,5 +1,5 @@
 {
-  "registry_version": 993,
+  "registry_version": 994,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T09:53:54.105Z",
   "supported_languages": [
@@ -34847,7 +34847,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani podstránku jiné obce. Reprezentativní mapový bod je historické Marktplatz: 47.5622, 13.6490, zoom 16 (souřadnice ověřené v turistickém regionálním portálu Dachstein Salzkammergut). Hallstatt je součástí kulturní krajiny Hallstatt-Dachstein / Salzkammergut zapsané na seznam UNESCO v roce 1997. Pravěká těžba soli je doložena už kolem roku 1500 př. n. l.; zdejší pohřebiště a nálezy z období přibližně 800–400 př. n. l. daly jméno hallstattské kultuře. V dole byla nalezena dřevěná schodišťová konstrukce z doby bronzové datovaná přibližně do roku 1344 př. n. l. Obec byla po požáru roku 1750 obnovena v pozdně barokní podobě. Hlavní fotografie: Hallstatt village and mountain reflections on Lake Hallstatt, Austria.jpg, autor Gopavasanth, Wikimedia Commons, CC BY 4.0, 960×720. Zdroje: UNESCO World Heritage Centre – Hallstatt-Dachstein / Salzkammergut https://whc.unesco.org/en/list/806/ ; Naturhistorisches Museum Wien – Hallstatt archaeological site https://www.nhm.at/hallstatt/en/site ; Dachstein Salzkammergut – Hallstatt https://dachstein.salzkammergut.at/en/visitor-information/our-world-heritage/oesterreich-stadt-ort/detail/430000973/hallstatt.html ; Dachstein Salzkammergut – The history of Hallstatt https://dachstein.salzkammergut.at/en/visitor-information/our-world-heritage/artikel/detail/8606/history-of-hallstatt.html ; Salzwelten – Hallstatt https://www.salzwelten.at/en/hallstatt/discover-experience ; Wikimedia Commons – Hallstatt village and mountain reflections on Lake Hallstatt, Austria.jpg https://commons.wikimedia.org/wiki/File:Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt,_Austria.jpg",
       "created_from": "SEO_SEQUENCE.md item 508; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-goisern-am-hallstaettersee",
+      "name": "Bad Goisern am Hallstättersee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-goisern-am-hallstaettersee",
+      "source_file": "functions/[lang]/places/austria/bad-goisern-am-hallstaettersee.js",
+      "coordinates": {
+        "lat": 47.64186,
+        "lon": 13.61698
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Goisern am Hallstättersee",
+        "de": "Bad Goisern am Hallstättersee",
+        "en": "Bad Goisern am Hallstättersee",
+        "es": "Bad Goisern am Hallstättersee",
+        "fr": "Bad Goisern am Hallstättersee",
+        "it": "Bad Goisern am Hallstättersee",
+        "nl": "Bad Goisern am Hallstättersee"
+      },
+      "aliases": [
+        "Bad Goisern am Hallstättersee",
+        "Bad Goisern",
+        "Goisern",
+        "Bad Goisern, Oberösterreich",
+        "Bad Goisern at Lake Hallstatt"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani podstránku jiné obce. Mapový střed: 47.64186, 13.61698, zoom 15.5; souřadnice reprezentativního bodu v zastavěném jádru jsou ověřeny v geolokačních metadatech letecké fotografie Bad Goisern - Ortsansicht (a).JPG (Wikimedia Commons). Obec leží v údolí Traun mezi Hallstätter See a Dachsteinem. První písemná zmínka kolem roku 1325 jako Gebisharn; solanka nalezena kolem roku 1290; stavba solankového potrubí přes Goisern do Ebensee začala roku 1595. Jódosirný pramen byl náhodně objeven při vrtání roku 1874; lázeňský status od 1931, tržní obec od 1952, přívlastek Bad od 1955, úplný název Bad Goisern am Hallstättersee od 2008. Místní řemeslnou tradici reprezentují horské boty Goiserer a obec tvoří historické jádro a přibližně třicet dalších částí. Hlavní fotografie: Bad Goisern - Ortsansicht (a).JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×540. Zdroje: Marktgemeinde Bad Goisern – Zahlen & Fakten https://www.bad-goisern.ooe.gv.at/Gemeindeamt/Wissenswertes/Zahlen_Fakten ; Dachstein Salzkammergut – The history of Bad Goisern https://dachstein.salzkammergut.at/en/visitor-information/our-world-heritage/artikel/detail/8600/history-of-bad-goisern.html ; Dachstein Salzkammergut – Bad Goisern at Lake Hallstatt https://dachstein.salzkammergut.at/en/visitor-information/our-world-heritage/oesterreich-stadt-ort/detail/430000966/bad-goisern-at-lake-hallstatt.html ; Wikimedia Commons – Bad Goisern - Ortsansicht (a).JPG https://commons.wikimedia.org/wiki/File:Bad_Goisern_-_Ortsansicht_(a).JPG",
+      "created_from": "SEO_SEQUENCE.md item 509; seven-language city landing page"
     }
   ],
-  "version": 881
+  "version": 882
 }
