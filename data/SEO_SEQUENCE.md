@@ -1531,3 +1531,4 @@ První společně potvrzené destinace v pořadí výroby:
 1518. Theater Hof – významná divadelní a kulturní instituce města s vlastním historickým příběhem
 1519. Bürgerpark Theresienstein Hof – rozsáhlý historický městský park s krajinářskou a zahradní hodnotou
 <!-- SEQUENCE_END -->
+
