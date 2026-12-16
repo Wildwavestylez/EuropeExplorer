@@ -1,5 +1,5 @@
 {
-  "registry_version": 1026,
+  "registry_version": 1027,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T19:00:00.000Z",
   "supported_languages": [
@@ -36539,6 +36539,60 @@
       ],
       "editorial_notes": "Samostatná městská destinace Marktgemeinde Andorf v údolí řeky Pram v okrese Schärding, Horní Rakousko; parent_id=null, discovery_scope=global. Reprezentativní bod města: farní kostel sv. Štěpána, 48.371525, 13.577788; mapový výřez 48.371525, 13.577788, zoom 16. První doložená písemná zmínka o Andorfu a podobě názvu Ammandorf pochází z roku 1126. Obec byla povýšena na tržní městečko roku 1951. Farní kostel sv. Štěpána má gotický chór a spodní část věže; barokní loď postavil Georg Türk ze Schärdingu v letech 1760–1762. Innviertler Freilichtmuseum Brunnbauerhof se nachází v části Großpichl, na adrese Großpichl 4. Jde o typický čtyřstranný statek Innviertelu, jehož nejstarší část je starší než 200 let a zachovala se téměř v nezměněném stavebním stavu. V roce 1994 se stal prvním skanzenem Innviertelu a je součástí Pramtaler Museumsstraße. Hero fotografie: Andorf - Pfarrkirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×905. Zdroje: Marktgemeinde Andorf – Geschichte, https://www.andorf.ooe.gv.at/Andorfer_Vielfalt/Wissenswert/Geschichte ; Marktgemeinde Andorf – Zeittafel, https://www.andorf.ooe.gv.at/Zeittafel ; Marktgemeinde Andorf – Innviertler Freilichtmuseum Brunnbauerhof, https://www.andorf.ooe.gv.at/Kultur_Tourismus/Sehenswert_bestaunen/Brunnbauerhof ; Tourismusverein Andorf, https://tourismus-andorf.at/ ; Land Oberösterreich – Andorf, https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=20602 ; Bundesdenkmalamt – Denkmalliste Oberösterreich 2025, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/_Ober%C3%B6sterreich_DML_2025.pdf ; Wikimedia Commons – Andorf - Pfarrkirche.JPG, https://commons.wikimedia.org/wiki/File:Andorf_-_Pfarrkirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 544; seven-language city landing page"
+    },
+    {
+      "id": "at-roemerburgus-oberranna",
+      "name": "Römerburgus Oberranna",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/roemerburgus-oberranna",
+      "source_file": "functions/[lang]/places/austria/roemerburgus-oberranna.js",
+      "coordinates": {
+        "lat": 48.471383,
+        "lon": 13.77375
+      },
+      "parent_id": "at-engelhartszell",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Römerburgus Oberranna",
+        "de": "Römerburgus Oberranna",
+        "en": "Oberranna Roman Fort",
+        "es": "Fuerte romano de Oberranna",
+        "fr": "Fort romain d’Oberranna",
+        "it": "Forte romano di Oberranna",
+        "nl": "Romeins fort Oberranna"
+      },
+      "aliases": [
+        "Römerburgus Oberranna",
+        "Burgus Oberranna",
+        "Oberranna",
+        "Kleinkastell Oberranna",
+        "Oberranna – Kleinkastell",
+        "Stanacum",
+        "STANACUM",
+        "Roman Fort Oberranna",
+        "Roman burgus Oberranna",
+        "UNESCO Donaulimes Oberranna",
+        "Danube Limes Oberranna"
+      ],
+      "editorial_notes": "Samostatná památková destinace v lokálním landmark clusteru města Engelhartszell; není městskou stránkou a nesmí vstupovat do globální evropské nearest-eight sítě. parent_id=at-engelhartszell, discovery_scope=local_cluster, local_discovery_mode=nearest_eight, local_discovery_group=landmarks. Adresa Oberranna 5, 4090 Engelhartszell, Rakousko. Reprezentativní souřadnice 48.471383, 13.773750; mapový výřez zoom 17. Pozdně antický burgus, možná známý jako STANACUM, byl vybudován přibližně před 1 700 lety jako pevný bod dunajského limesu. Téměř čtvercové jádro měřilo asi 18 × 18 m a v rozích mělo čtyři kruhové věže o průměru 8–10 m; z místa bylo možné sledovat Dunaj i vstup do údolí Ranna. Stavba vyhořela ještě v římské době; středověké budovy nad sutinami pomohly uchovat zdivo. Dnešní moderní ochranná stavba zpřístupňuje archeologické pozůstatky pomocí vyvýšené lávky. Oberranna je komponentou nadnárodní památky UNESCO Frontiers of the Roman Empire – The Danube Limes (Western Segment), zapsané roku 2021; UNESCO komponenta Oberranna – Kleinkastell, 1608ter-025. Hero foto: Burgus Oberranna Präsentation Schutzbau 2018.jpg, autor Veleius, Wikimedia Commons, CC0 1.0, originál 3264×2448; ověřený náhled 1280×960. Zdroje: Marktgemeinde Engelhartszell – Römerburgus Oberranna, https://www.engelhartszell.at/Roemerburgus_Oberranna_-_UNESCO-Weltkulturerbestaette ; OÖ Landes-Kultur GmbH – Römerburgus Oberranna, https://www.ooekultur.at/location-detail/r%C3%B6merburgus-oberranna ; Verbund Oberösterreichischer Museen – Römerburgus Oberranna, https://www.ooemuseen.at/museum/367-roemerburgus-oberranna-ooe-landes-kultur-gmbh ; UNESCO – Frontiers of the Roman Empire – The Danube Limes (Western Segment), https://whc.unesco.org/en/list/1608/maps/ ; UNESCO component documentation, https://whc.unesco.org/document/206855 ; Wikimedia Commons – Burgus Oberranna Präsentation Schutzbau 2018.jpg, https://commons.wikimedia.org/wiki/File:Burgus_Oberranna_Pr%C3%A4sentation_Schutzbau_2018.jpg",
+      "created_from": "SEO_SEQUENCE.md item 545; seven-language local landmark landing page"
     }
   ],
   "version": 889
