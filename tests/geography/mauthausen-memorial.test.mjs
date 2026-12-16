@@ -33,7 +33,7 @@ test("Mauthausen Memorial and its parent-city card render in all seven locales",
   assert.ok(html.includes('lat=48.25754&'),lang+": memorial latitude");
   assert.ok(html.includes('lon=14.50064&'),lang+": memorial longitude");
   assert.ok(html.includes("Eingangsgeb%C3%A4ude_mit_Haupttor_KZ_Mauthausen_2014.jpg"),lang+": verified hero image");
-  assert.ok(html.includes("Dnalor 01"),lang+": image attribution");
+  assert.ok(html.includes("Dnalor 01"),lang+": image attribution");\n  assert.ok(html.includes('width="3194" height="2566"'),lang+": original image dimensions");
   assert.ok(html.includes("CC BY-SA 3.0 AT"),lang+": image licence");
   const story=html.match(/<section class="story"[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1]||"";
   const decoded=story.replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
