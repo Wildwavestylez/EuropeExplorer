@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-st-wolfgang-im-salzkammergut",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      }
+    ]
+  }
+}
