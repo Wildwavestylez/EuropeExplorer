@@ -58,6 +58,7 @@ test('Reichersberg global relation shard contains eight unique nearest destinati
     assert.equal(peers.length,8,locale+' nearest-eight count')
     assert.equal(new Set(peers.map(peer=>peer.id)).size,8,locale+' unique peers')
     assert.ok(peers.every(peer=>peer.id!=='at-stift-reichersberg'),locale+' excludes self')
+    assert.ok(peers.every(peer=>peer.route.startsWith('/places/')&&peer.name),locale+' contains localized public routes and names')
     assert.deepEqual(peers.map(peer=>peer.distance_km),[...peers.map(peer=>peer.distance_km)].sort((a,b)=>a-b),locale+' nearest-first order')
   }
 })
