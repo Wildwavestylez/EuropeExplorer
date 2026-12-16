@@ -1,5 +1,5 @@
 {
-  "registry_version": 990,
+  "registry_version": 991,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T09:53:54.105Z",
   "supported_languages": [
@@ -34710,6 +34710,50 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) ve východním Mühlviertelu, okres Freistadt, Horní Rakousko. Reprezentativní bod historického Marktplatz u Prangeru: 48.34998, 14.66932, zoom 16; souřadnice odpovídají jádru tržiště a blízkému farnímu kostelu. Jméno Zell je doloženo roku 1208; místní historie spojuje počátky osídlení s mnichy z Řezna po roce 1000. Kostel sv. Jana Křtitele je doložen kolem roku 1260, Zell se stal samostatnou farností roku 1366 a pozdně gotická stavba byla později rozšířena a částečně barokizována. Trh vznikl na křižovatce pěti dálkových cest. Hedwigsbründl je dlouhodobým poutním místem; prameny byly zkoumány od roku 1953 a dvě další byly roku 1971 uznány jako léčivé zdroje. Lázeňské zařízení vzniklo v letech 1974–1976 a v říjnu 1976 přijal Markt Zell jméno Bad Zell. Přírodní park Mühlviertel je součástí současného krajinného a turistického kontextu. Hero fotografie: Bad Zell 1.jpg (farní kostel sv. Jana Křtitele), autor Fr.Maximilian, Wikimedia Commons, CC BY-SA 2.0 DE, 1280×960. Zdroje: Marktgemeinde Bad Zell – Ortsentwicklung https://www.badzell.at/Ortsentwicklung ; Marktgemeinde Bad Zell – Pfarrkirche https://www.badzell.at/Pfarrkirche_Bad_Zell ; Oberösterreich Tourismus – Parish Church https://www.upperaustria.com/en/oesterreich-poi/detail/400041/parish-church.html ; Oberösterreich Tourismus – Cella Hedwigsbründl Spring https://guide.oberoesterreich.at/en/oesterreich-poi/detail/400014/cella-hedwigsbruendl-spring.html ; Kulturforum Bad Zell https://www.kulturforum-badzell.at/ ; Wikimedia Commons – Bad Zell 1.jpg https://commons.wikimedia.org/wiki/File:Bad_Zell_1.jpg",
       "created_from": "SEO_SEQUENCE.md item 505; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-ischl",
+      "name": "Bad Ischl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-ischl",
+      "source_file": "functions/[lang]/places/austria/bad-ischl.js",
+      "coordinates": {
+        "lat": 47.711186,
+        "lon": 13.623425
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Ischl",
+        "de": "Bad Ischl",
+        "en": "Bad Ischl",
+        "es": "Bad Ischl",
+        "fr": "Bad Ischl",
+        "it": "Bad Ischl",
+        "nl": "Bad Ischl"
+      },
+      "aliases": [
+        "Bad Ischl",
+        "Bad Ischl, Oberösterreich",
+        "Kaiserstadt Bad Ischl"
+      ],
+      "editorial_notes": "Samostatná městská destinace Horního Rakouska v údolí Traun, v regionu Salzkammergut. Reprezentativní mapový bod a střed: Trinkhalle, Auböckplatz 5, 47.711186, 13.623425, zoom 16 (souřadnice objektu ověřeny v metadatech fotografie Wikimedia Commons a oficiální adrese turistického svazu). Místo je písemně doloženo roku 1262 jako Ischelen provincia. První solankové koupele zde lékaři Josef Götz a Franz Wirer zavedli roku 1823; Trinkhalle byla postavena 1829–1831 jako solanková lázeňská budova. V letech 1849–1914 zde trávil léto císař František Josef I.; roku 1853 se zde zasnoubil s Alžbětou Bavorskou. V Kaiservilla podepsal 28. 7. 1914 manifest An meine Völker. Bad Ischl získalo označení Bad roku 1906 a statut města roku 1940. Hero fotografie: Bad Ischl - Trinkhalle.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 1280×835. Zdroje: Tourismusverband Salzkammergut – Geschichte, https://badischl.salzkammergut.at/en/welcome-to-bad-ischl/geschichte.html ; Tourismusverband Salzkammergut – Trinkhalle, https://badischl.salzkammergut.at/en/oesterreich-location/detail/430001286/trinkhalle.html ; Austria Tourism – Bad Ischl, https://www.austria.info/en-gb/locations/bad-ischl/ ; Wikimedia Commons – Bad Ischl - Trinkhalle.JPG, https://commons.wikimedia.org/wiki/File:Bad_Ischl_-_Trinkhalle.JPG",
+      "created_from": "SEO_SEQUENCE.md item 506; seven-language city landing page"
     }
   ],
   "version": 879
