@@ -521,7 +521,7 @@ První společně potvrzené destinace v pořadí výroby:
 504. Pregarten — HOTOVO
 505. Bad Zell — HOTOVO
 506. Bad Ischl — HOTOVO
-507. Laakirchen
+507. Laakirchen — HOTOVO
 508. Hallstatt
 509. Bad Goisern am Hallstättersee
 510. Ebensee am Traunsee
