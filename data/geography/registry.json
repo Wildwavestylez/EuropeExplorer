@@ -1,5 +1,5 @@
 {
-  "registry_version": 1052,
+  "registry_version": 1053,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -37745,6 +37745,52 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 569; seven-language historical centre landing page",
       "editorial_notes": "Samostatná Marktgemeinde Leutschach an der Weinstraße v okrese Leibnitz v jižním Štýrsku, reprezentativní bod historického hlavního sídla Leutschach 46.66778,15.46842, zoom 16. Historické tržiště s domy převážně 17.–19. století je chráněné jako Ortsbildschutzgebiet; státní stránka Ortsbild Leutschach popisuje hlavní ulici rozšiřující se v centrum do tržiště, na jehož jižním konci stojí farní kostel sv. Mikuláše, písemně doložený 1250. Farnost se osamostatnila kolem 1170; kostel byl přestavěn 1908–1911, hlavní oltář 1911, boční kaple má gotickou křtitelnici na románském hlavicovém sloupu. Dva římské kamenné lvy u tržiště jsou připomínkou antické pohřební výzdoby. Altes Rathaus na Hauptplatz 10 a Kniely-Haus jsou památkově chráněné. V roce 2015 vznikla současná obec sloučením Leutschach, Schlossberg, Eichberg-Trautenburg a Glanz an der Weinstraße. Vinařská obec na Südsteirische Weinstraße poblíž Slovinska; region má vedle vinařství také chmelařskou tradici. Hero foto: Leutschach an der Weinstraße.jpg, autor Nxr-at, Wikimedia Commons, 3823×2549, CC BY-SA 4.0, originální soubor a licence ověřeny na Commons. Sources: https://www.leutschach-weinstrasse.gv.at/ ; https://www.leutschach-weinstrasse.gv.at/sites/pfarrkirche-leutschach/ ; https://www.umwelt.steiermark.at/cms/beitrag/10025464/686638/ ; https://www.austria-forum.org/af/AEIOU/Leutschach_an_der_Weinstra%C3%9Fe ; https://www.suedsteiermark.at/informationsbueros/1006/leutschach-an-der-weinstra-e-urlaubsregion-leutschach/ ; https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf#page=137 ; https://commons.wikimedia.org/wiki/File:Leutschach_an_der_Weinstra%C3%9Fe.jpg"
+    },
+    {
+      "id": "at-flavia-solva",
+      "name": "Flavia Solva",
+      "country_code": "AT",
+      "type": "archaeological_site",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/flavia-solva",
+      "source_file": "functions/[lang]/places/austria/flavia-solva.js",
+      "coordinates": {
+        "lat": 46.768972,
+        "lon": 15.568722
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Flavia Solva",
+        "de": "Flavia Solva",
+        "en": "Flavia Solva",
+        "es": "Flavia Solva",
+        "fr": "Flavia Solva",
+        "it": "Flavia Solva",
+        "nl": "Flavia Solva"
+      },
+      "aliases": [
+        "Flavia Solva",
+        "Wagna",
+        "Römerstadt Flavia Solva",
+        "Flavia Solva bei Leibnitz",
+        "Flavia Solva Roman city"
+      ],
+      "editorial_notes": "Samostatná archeologická destinace, nikoli mateřská stránka Wagna nebo Leibnitz. Flavia Solva leží u dnešního Wagna v jižním Štýrsku na západním břehu Mur. Přibližně roku 70 n. l. za císaře Vespasiana získala municipální práva; jde o jedinou římskou městskou lokalitu na území dnešního Štýrska a významný římský archeologický areál Norika. Městský plán tvořily pravoúhlé ulice a pravidelné insulae; archeologicky jsou doloženy obytné části, dílny, hrobová pole a amfiteátr s dřevěným hledištěm, jehož počátky spadají do 1. poloviny 2. století. Lokalita je venku celoročně přístupná; expozice Universalmuseum Joanneum vysvětluje výzkum a někdejší rozsah města. Reprezentativní bod: 46.768972,15.568722 (Digital Atlas of the Roman Empire); mapový střed: 46.76915,15.56931 zoom 17. Hero image Flavia Solva (1).JPG, Norbert Radtke (Dramburg), Wikimedia Commons CC BY-SA 3.0, 1920×1440. Sources: https://www.museum-joanneum.at/flavia-solva/ueber-uns/geschichte ; https://archaeoregion.at/flavia-solva/ ; https://www.oeaw.ac.at/en/oeai/research/historical-archaeology/individual-research/research-on-the-urbanisation-of-norican-cities-flavia-solva-and-ovilava ; https://imperium.ahlfeldt.se/places/10769.html ; https://commons.wikimedia.org/wiki/File:Flavia_Solva_(1).JPG",
+      "created_from": "SEO_SEQUENCE.md item 570; seven-language archaeological destination landing page"
     }
   ],
   "version": 1050
