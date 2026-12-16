@@ -558,7 +558,7 @@ První společně potvrzené destinace v pořadí výroby:
 541. Ulrichsberg — HOTOVO
 542. Schwarzenberský plavební kanál — HOTOVO
 543. Engelhartszell – včetně Stift Engelszell a Mini-Donau — HOTOVO
-544. Andorf – včetně Innviertler Freilichtmuseum Brunnbauerhof
+544. Andorf – včetně Innviertler Freilichtmuseum Brunnbauerhof — HOTOVO
 545. Römerburgus Oberranna – UNESCO Donaulimes
 546. Bad Hall – lázeňské město
 547. Weyer – historické městečko
