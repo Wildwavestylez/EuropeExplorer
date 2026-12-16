@@ -1,7 +1,7 @@
 {
-  "registry_version": 1041,
+  "registry_version": 1042,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T20:55:00.000Z",
+  "updated_at": "2026-12-16T20:47:27.777Z",
   "supported_languages": [
     "cs",
     "de",
@@ -96,6 +96,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Bruck-Mürzzuschlag na jižním úpatí Hochschwabu; není mateřskou stránkou pro okolní obce. Aflenz je doložen roku 1025 jako Avelniz; údolí přešlo roku 1103 pod opatství St. Lambrecht a farní práva jsou doložena od roku 1066. Tržní právo získal roku 1458. Pozdně gotický kostel sv. Petra: věž s letopočtem 1451, chór dokončen 1471; karner s gotickou horní kaplí vysvěcenou 1517. Status Luftkurort od 1920, heilklimatischer Höhenluftkurort od 1979. Dnešní obec vznikla 1. 1. 2015 sloučením Aflenz Kurort a Aflenz-Land. Reprezentativní mapový bod: farní kostel sv. Petra, 47.544815,15.240219; mapový výřez zoom 16. Hero fotografie: Parish church St. Peter, Aflenz.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0, 3008×2000. Zdroje: https://www.aflenz.gv.at/die-gemeinde/geschichte-der-gemeinde/ ; https://www.aflenz.gv.at/leben-in-aflenz/kultur/pfarrkirche-aflenz/ ; https://www.aflenz.gv.at/kurverwaltung/ ; https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Ausflugsziele/Pfarrkirche-St.Peter-zu-Aflenz_isd_289925 ; https://commons.wikimedia.org/wiki/File:Parish_church_St._Peter,_Aflenz.jpg",
       "created_from": "SEO_SEQUENCE.md item 391; seven-language city landing page"
+    },
+    {
+      "id": "at-aigen-schlaegl",
+      "name": "Aigen-Schlägl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/aigen-schlaegl",
+      "source_file": "functions/[lang]/places/austria/aigen-schlaegl.js",
+      "coordinates": {
+        "lat": 48.645978,
+        "lon": 13.971228
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aigen-Schlägl",
+        "de": "Aigen-Schlägl",
+        "en": "Aigen-Schlägl",
+        "es": "Aigen-Schlägl",
+        "fr": "Aigen-Schlägl",
+        "it": "Aigen-Schlägl",
+        "nl": "Aigen-Schlägl"
+      },
+      "aliases": [
+        "Aigen im Mühlkreis",
+        "Schlägl",
+        "Aigen-Schlaegl",
+        "Marktgemeinde Aigen-Schlägl"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace menšího městečka; bez mateřské stránky. Stift Schlägl je hlavním historickým a kulturním tématem městské landing page, nikoli samostatnou child stránkou. Reprezentativní bod: Marktplatz Aigen-Schlägl, 48.645978,13.971228. Mapový výřez je vystředěn mezi historickým centrem a opatstvím Stift Schlägl. Obec vznikla 1. května 2015 sloučením Aigen im Mühlkreis a Schlägl. První klášterní pokus Kalhocha von Falkenstein kolem 1204 náležel cisterciákům a zanikl; 9. července 1218 byla fundace předána premonstrátům, dnešní areál se budoval od poloviny 13. století. Po selském povstání a požáru 1626 následovala obnova pod opatem Martinem Greysingem; roku 1657 bylo Stift Schlägl povýšeno na opatství. Klášterní kostel má gotickou stavební strukturu a barokní interiér; pivovarnická tradice opatství sahá nejméně do 16. století a pivovar ji uvádí od roku 1580. Hlavní fotografie: Stift Schlägl Gesamtansicht.jpg, Thomas Ledl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.aigen-schlaegl.at/Leben_in_Aigen-Schlaegl/Zahlen_und_Fakten ; https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10108 ; https://www.stift-schlaegl.at/das-stift/historisches/ ; https://www.stift-schlaegl.at/das-stift/ ; https://www.stiftsbrauerei-schlaegl.at/uber-schlagl/ ; https://www.bda.gv.at/dam/jcr%3A587fb4be-3a4b-413f-a4c3-8b6df69d83a0/Schlaegl_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Stift_Schlägl_Gesamtansicht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 540; seven-language city landing page"
     },
     {
       "id": "at-albertina",
@@ -332,6 +377,56 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-andorf",
+      "name": "Andorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/andorf",
+      "source_file": "functions/[lang]/places/austria/andorf.js",
+      "coordinates": {
+        "lat": 48.371525,
+        "lon": 13.577788
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Andorf",
+        "de": "Andorf",
+        "en": "Andorf",
+        "es": "Andorf",
+        "fr": "Andorf",
+        "it": "Andorf",
+        "nl": "Andorf"
+      },
+      "aliases": [
+        "Andorf",
+        "Marktgemeinde Andorf",
+        "Andorf, Oberösterreich",
+        "Andorf, Upper Austria",
+        "Innviertler Freilichtmuseum Brunnbauerhof",
+        "Brunnbauerhof",
+        "Großpichl",
+        "Ammandorf",
+        "Andorf im Innviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace Marktgemeinde Andorf v údolí řeky Pram v okrese Schärding, Horní Rakousko; parent_id=null, discovery_scope=global. Reprezentativní bod města: farní kostel sv. Štěpána, 48.371525, 13.577788; mapový výřez 48.371525, 13.577788, zoom 16. První doložená písemná zmínka o Andorfu a podobě názvu Ammandorf pochází z roku 1126. Obec byla povýšena na tržní městečko roku 1951. Farní kostel sv. Štěpána má gotický chór a spodní část věže; barokní loď postavil Georg Türk ze Schärdingu v letech 1760–1762. Innviertler Freilichtmuseum Brunnbauerhof se nachází v části Großpichl, na adrese Großpichl 4. Jde o typický čtyřstranný statek Innviertelu, jehož nejstarší část je starší než 200 let a zachovala se téměř v nezměněném stavebním stavu. V roce 1994 se stal prvním skanzenem Innviertelu a je součástí Pramtaler Museumsstraße. Hero fotografie: Andorf - Pfarrkirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×905. Zdroje: Marktgemeinde Andorf – Geschichte, https://www.andorf.ooe.gv.at/Andorfer_Vielfalt/Wissenswert/Geschichte ; Marktgemeinde Andorf – Zeittafel, https://www.andorf.ooe.gv.at/Zeittafel ; Marktgemeinde Andorf – Innviertler Freilichtmuseum Brunnbauerhof, https://www.andorf.ooe.gv.at/Kultur_Tourismus/Sehenswert_bestaunen/Brunnbauerhof ; Tourismusverein Andorf, https://tourismus-andorf.at/ ; Land Oberösterreich – Andorf, https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=20602 ; Bundesdenkmalamt – Denkmalliste Oberösterreich 2025, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/_Ober%C3%B6sterreich_DML_2025.pdf ; Wikimedia Commons – Andorf - Pfarrkirche.JPG, https://commons.wikimedia.org/wiki/File:Andorf_-_Pfarrkirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 544; seven-language city landing page"
+    },
+    {
       "id": "at-annaberg",
       "name": "Annaberg",
       "country_code": "AT",
@@ -472,6 +567,100 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Eferding, Horní Rakousko; nejde o mateřskou stránku okresu ani podstránku jiné obce. Reprezentativní mapový bod v historickém centru u Kurzwernhartplatz a dunajské promenády: 48.3678, 14.0258; mapový výřez zoom 16. Aschach je písemně doložen roku 777, kdy listina kláštera Kremsmünster zmiňuje dva vinohrady; jako trh je uváděn v letech 1210–1221. Roku 1512 udělil Maxmilián I. obci tržní znak s vinnou révou. Historické centrum tvoří barevné měšťanské domy s gotickými, renesančními a barokními prvky a náměstí otevřené k Dunaji, které sloužilo jako přístaviště. Místní hospodářství spojovalo obchod s vínem, stavbu dřevěných lodí a rybolov; tradici připomíná Schopper- und Fischermuseum. Farní kostel sv. Jana Křtitele pochází z 16. století a později jej citlivě upravil Clemens Holzmeister. Schloss Aschach byl sídlem hrabat z Harrachu. Hlavní fotografie: Aschach-04-2006-gje.jpg, autor Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0, 1280×853. Zdroje: Marktgemeinde Aschach – Historisches https://www.aschach.at/Historisches ; Tourismusverein Aschach – Sehenswürdigkeiten https://tourismus-aschach.at/sehenswuerdigkeiten-in-aschach/ ; Donausteig – Aschach, Wein, Maut und Schiffsbau https://www.donauregion.at/fileadmin/user_upload/danube/Wandern/PDFs/1_N05_StMartin-Aschach_Tagebuch_neu.pdf ; Wikimedia Commons – Aschach-04-2006-gje.jpg https://commons.wikimedia.org/wiki/File:Aschach-04-2006-gje.jpg",
       "created_from": "SEO_SEQUENCE.md item 501; seven-language city landing page"
+    },
+    {
+      "id": "at-attnang-puchheim",
+      "name": "Attnang-Puchheim",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/attnang-puchheim",
+      "source_file": "functions/[lang]/places/austria/attnang-puchheim.js",
+      "coordinates": {
+        "lat": 47.99964,
+        "lon": 13.71428
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Attnang-Puchheim",
+        "de": "Attnang-Puchheim",
+        "en": "Attnang-Puchheim",
+        "es": "Attnang-Puchheim",
+        "fr": "Attnang-Puchheim",
+        "it": "Attnang-Puchheim",
+        "nl": "Attnang-Puchheim"
+      },
+      "aliases": [
+        "Attnang-Puchheim",
+        "Attnang",
+        "Puchheim",
+        "Attnang-Puchheim Oberösterreich",
+        "Attnang-Puchheim Upper Austria",
+        "Stadtgemeinde Attnang-Puchheim"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Vöcklabruck v Horním Rakousku; není podstránkou sousedního města a patří do globální evropské discovery sítě. Dvě historicky odlišná sídla spojila železniční stanice: Puchheim je poprvé doložen roku 1136, Attnang roku 1242; stanice od roku 1890 nesla název Attnang-Puchheim a roku 1912 se podle ní přejmenovala obec. Schloss Puchheim získal po požáru roku 1585 renesanční podobu. Maximilian von Österreich-Este povolal roku 1851 redemptoristy; poutní bazilika Maria Puchheim byla postavena 1886–1890 a roku 1951 povýšena na basilicu minor. Attnang se rozvíjel jako železniční uzel po propojení tratí Westbahn a Salzkammergutbahn. Centrum bylo těžce zasaženo ve druhé světové válce a následně obnoveno; obec získala městská práva roku 1990. Reprezentativní mapový bod i střed: bazilika Maria Puchheim, 47.999640,13.714280, zoom 16. Hero fotografie: Attnang-Puchheim - Basilika Maria Puchheim.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×720. Zdroje: Stadtgemeinde Attnang-Puchheim – Geschichte https://www.attnang-puchheim.at/gemeindeinformationen/ ; Stadt Puchheim – Attnang-Puchheim https://www.puchheim.de/stadtleben/portrait/partnerstaedte/attnang-puchheim-sterreich ; Wikimedia Commons – Basilika Maria Puchheim https://commons.wikimedia.org/wiki/File:Attnang-Puchheim_-_Basilika_Maria_Puchheim.JPG",
+      "created_from": "SEO_SEQUENCE.md item 556; seven-language city landing page"
+    },
+    {
+      "id": "at-aurolzmunster",
+      "name": "Aurolzmünster",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/aurolzmunster",
+      "source_file": "functions/[lang]/places/austria/aurolzmunster.js",
+      "coordinates": {
+        "lat": 48.249557,
+        "lon": 13.455938
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aurolzmünster",
+        "de": "Aurolzmünster",
+        "en": "Aurolzmünster",
+        "es": "Aurolzmünster",
+        "fr": "Aurolzmünster",
+        "it": "Aurolzmünster",
+        "nl": "Aurolzmünster"
+      },
+      "aliases": [
+        "Aurolzmünster",
+        "Aurolzmunster",
+        "Aurolzmuenster",
+        "Marktgemeinde Aurolzmünster",
+        "Schloss Aurolzmünster",
+        "Innviertler Versailles"
+      ],
+      "editorial_notes": "Samostatná městská destinace Horního Rakouska v okrese Ried im Innkreis; Schloss Aurolzmünster je součástí této stránky, nikoli duplicitní samostatnou destinací. Reprezentativní bod a mapový střed: vodní zámek v centru, 48.249557, 13.455938, zoom 16. Obecní historie spojuje počátky osídlení s mnichy z Niederaltaich kolem roku 800; název je doložen roku 1150 a tržní právo bylo uděleno roku 1406. Zámek je doložen jako panské sídlo roku 1472; po požáru byl na přelomu 17. a 18. století přestavěn v bavorském baroku. Zahrada s vodními prvky a oranžerií mu dala přezdívku Innviertler Versailles; vodní příkopy zůstaly. Hero fotografie: Aurolzmünster - Schloß - Panorama.jpg, autor HaSt, Wikimedia Commons, CC BY-SA 4.0, 1280×348. Zdroje: Marktgemeinde Aurolzmünster – Geschichte https://www.aurolzmuenster.at/Unser_Ort/Wissenswertes/Geschichte ; Oberösterreich Tourismus – Aurolzmünster https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001092/aurolzmunster.html ; Innviertler Versailles – Geschichte https://www.innviertler-versailles.at/schloss/geschichte/ ; Wikimedia Commons – Aurolzmünster - Schloß - Panorama.jpg https://commons.wikimedia.org/wiki/File:Aurolzm%C3%BCnster_-_Schlo%C3%9F_-_Panorama.jpg",
+      "created_from": "SEO_SEQUENCE.md item 537; seven-language town landing page including Schloss Aurolzmünster"
     },
     {
       "id": "at-bad-blumau",
@@ -714,6 +903,52 @@
       "created_from": "SEO_SEQUENCE.md item 509; seven-language city landing page"
     },
     {
+      "id": "at-bad-hall",
+      "name": "Bad Hall",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-hall",
+      "source_file": "functions/[lang]/places/austria/bad-hall.js",
+      "coordinates": {
+        "lat": 48.033403,
+        "lon": 14.208658
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Hall",
+        "de": "Bad Hall",
+        "en": "Bad Hall",
+        "es": "Bad Hall",
+        "fr": "Bad Hall",
+        "it": "Bad Hall",
+        "nl": "Bad Hall"
+      },
+      "aliases": [
+        "Bad Hall",
+        "Hall",
+        "Marktgemeinde Bad Hall",
+        "Bad Hall, Oberösterreich",
+        "Bad Hall, Upper Austria"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace a tradiční lázeňské město v okrese Steyr-Land, Horní Rakousko; není mateřskou stránkou pro okolní obce ani pro samostatné památky. Reprezentativní souřadnice 48.033403,14.208658 odpovídají neoklasicistní Trinkhalle v lázeňské čtvrti a mapový deep link používá zoom 16. Hall je písemně doloženo ve 12. století a tržní práva získalo roku 1287. Jódové vlastnosti místní slané vody vedly k otevření první soukromé léčebné lázně roku 1829; roku 1855 se Bad Hall stalo hornorakouskými zemskými lázněmi. Neoklasicistní Trinkhalle byla vystavěna roku 1873 a rozšířena v letech 1928–1930 podle návrhu Clemense Holzmeistera. Kurpark má přibližně 34 ha; Bad Hall získalo městská práva roku 2001. Hero fotografie: Bad Hall Kurpromenade Trinkhalle-1438.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 1280×720 thumbnail. Zdroje: Stadtgemeinde Bad Hall – https://www.bad-hall.ooe.gv.at/system/web/fakten.aspx ; Oberösterreich Tourismus – https://www.oberoesterreich.at/regionen/oesterreich-stadt-ort/detail/430001200/bad-hall.html ; Oberösterreich Tourismus – https://guide.oberoesterreich.at/oesterreich-poi/detail/430039807/gaestezentrum.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Bad_Hall_Kurpromenade_Trinkhalle-1438.jpg",
+      "created_from": "SEO_SEQUENCE.md item 546; seven-language city landing page"
+    },
+    {
       "id": "at-bad-ischl",
       "name": "Bad Ischl",
       "country_code": "AT",
@@ -852,6 +1087,57 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Perg v Horním Rakousku; není rodičem okolních sídel ani samostatných landmark stránek. Kreuzen je doloženo roku 1147, tržní právo získalo roku 1482 a označení Bad se používá od 1973; vodoléčebný ústav vznikl 1846. Wolfsschlucht byla místem historických vodních procedur a dnes jí vede přírodní a kulturní naučná stezka. Burg Kreuzen má podle tradice počátky kolem roku 900, první majitel Pilgrim von Creutzen je doložen 1125; rozsáhlý požár ji poškodil 1880 a část areálu byla obnovena. Reprezentativní bod centra: 48.266580,14.807410; mapový výřez zoom 14 zahrnuje obec i hradní a soutěskovou oblast. Hero fotografie: Bad Kreuzen - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4800×2700. Zdroje: https://bad-kreuzen.at/Geschichte_des_Ortes ; https://www.bad-kreuzen.at/Unser_Bad_Kreuzen/Tourismus_Wandern ; https://www.burg-kreuzen.at/geschichte/ ; https://www.wolfsschlucht.at/geschichte/ ; https://www.wolfsschlucht.at/ ; https://commons.wikimedia.org/wiki/File:Bad_Kreuzen_-_Ortsansicht.JPG",
       "created_from": "SEO_SEQUENCE.md item 535; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-leonfelden",
+      "name": "Bad Leonfelden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-leonfelden",
+      "source_file": "functions/[lang]/places/austria/bad-leonfelden.js",
+      "coordinates": {
+        "lat": 48.52265,
+        "lon": 14.29294
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Leonfelden",
+        "de": "Bad Leonfelden",
+        "en": "Bad Leonfelden",
+        "es": "Bad Leonfelden",
+        "fr": "Bad Leonfelden",
+        "it": "Bad Leonfelden",
+        "nl": "Bad Leonfelden"
+      },
+      "aliases": [
+        "Bad Leonfelden",
+        "Leonfelden",
+        "Stadtgemeinde Bad Leonfelden",
+        "Kurort Bad Leonfelden",
+        "Bad Leonfelden, Oberösterreich",
+        "Bad Leonfelden, Upper Austria",
+        "Bad Leonfelden im Mühlviertel",
+        "Moorbad Leonfelden",
+        "Leonfelden Kurort",
+        "Moorheilbad Bad Leonfelden"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Bad Leonfelden v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické centrum u Rathaus/Hauptplatz: 48.52265,14.29294; mapový výřez zoom 16. Jméno Leonfelden je doloženo roku 1154; roku 1356 je místo doloženo jako trh s mýtem a soudní pravomocí. Solná cesta spojovala Podunají s Čechami. Po husitských vpádech získal trh kolem roku 1470 opevnění, jehož průběh připomíná Ringstraße. Franzensbad získal koncesi 28. dubna 1881; po první světové válce zanikl. Pět místních obyvatel roku 1960 iniciovalo obnovu rašelinných lázní; Leonfelden byl roku 1961 uznán lázeňským místem a roku 1962 získal jméno Bad Leonfelden. Městem je od roku 2001. Hero fotografie: Bad Leonfelden Hauptplatz Brunnen Linzer Straße.jpg, kašna na hlavním náměstí s pohledem do Linzer Straße; autor Geolina163, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×720. Zdroje: Stadtgemeinde Bad Leonfelden – Kurzgeschichte https://www.bad-leonfelden.ooe.gv.at/erLEBENswert/Wissenswertes/Geschichtliches ; Land Oberösterreich – Bad Leonfelden https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10502 ; Oberösterreich Tourismus – Moor to see https://www.oberoesterreich.at/aktivitaeten/ganzjaehrig/natur/moor-und-au/oesterreich-poi/detail/430016528/moor-to-see.html ; Oberösterreich Tourismus – Bad Leonfeldner Moor https://www.oberoesterreich.at/oesterreich-poi/detail/430024544/bad-leonfeldner-moor.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Leonfelden_Hauptplatz_Brunnen_Linzer_Stra%C3%9Fe.jpg",
+      "created_from": "SEO_SEQUENCE.md item 550; seven-language city landing page"
     },
     {
       "id": "at-bad-loipersdorf",
@@ -3070,6 +3356,56 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-engelhartszell",
+      "name": "Engelhartszell",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/engelhartszell",
+      "source_file": "functions/[lang]/places/austria/engelhartszell.js",
+      "coordinates": {
+        "lat": 48.505735,
+        "lon": 13.733079
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Engelhartszell",
+        "de": "Engelhartszell",
+        "en": "Engelhartszell",
+        "es": "Engelhartszell",
+        "fr": "Engelhartszell",
+        "it": "Engelhartszell",
+        "nl": "Engelhartszell"
+      },
+      "aliases": [
+        "Engelhartszell",
+        "Marktgemeinde Engelhartszell",
+        "Engelhartszell an der Donau",
+        "Engelhartszell, Oberösterreich",
+        "Engelhartszell, Upper Austria",
+        "Stift Engelszell",
+        "Engelszell",
+        "Mini-Donau",
+        "Engelhartszeller Donau-Welt"
+      ],
+      "editorial_notes": "Samostatná městská destinace Marktgemeinde Engelhartszell na pravém břehu horního Dunaje v okrese Schärding; parent_id=null, discovery_scope=global. Reprezentativní bod města: Marktplatz 61 / Marktgemeindeamt, 48.505735, 13.733079. Mapový výřez 48.502600, 13.733700, zoom 15 záměrně zahrnuje historické centrum, Stift Engelszell a sousední Engelhartszeller Donau-Welt s Mini-Donau. První písemná zmínka 27. 10. 1194 souvisí s mýtní stanicí; roku 1293 je místo doloženo jako trh a založeno cisterciácké opatství biskupem Wernhardem z Prambachu. Klášter byl zrušen 1786, trapisté se vrátili 1925 a Engelszell bylo povýšeno na opatství 1931. Rokokový klášterní kostel Nanebevzetí Panny Marie byl postaven 1754–1764, věž měří 76 m. Trappistická komunita skončila 2023; diecéze Linec převzala správu a areál v roce 2025, zatímco provoz gastronomie, pivovaru a výroby likérů pokračuje pod samostatným podnikem. Mini-Donau představuje šest úseků Dunaje od pramene k ústí, vodní hrací stanice a velké akvárium s dunajskými rybami včetně jeseterů. Hero foto: Engelhartszell - Stift Engelszell.jpg, Wolfgang Sauber, Wikimedia Commons, CC BY-SA 4.0, 1280×960. Zdroje: Marktgemeinde Engelhartszell – 725 Jahre Stift Engelszell & Markt Engelhartszell, https://www.engelhartszell.at/725_Jahre_Stift_Engelszell_Markt_Engelhartszell ; Marktgemeinde Engelhartszell – Engelhartszeller Donau-Welt täglich geöffnet, https://www.engelhartszell.at/Engelhartszeller_Donau-Welt_geoeffnet_ ; Marktgemeinde Engelhartszell – Wassererlebnis Mini-Donau, https://www.engelhartszell.at/1_Station_Donau-Welt_-_Wassererlebnis_Mini-Donau_1 ; Diözese Linz – Übernahme des Stiftes Engelszell, 28. 10. 2025, https://www.dioezese-linz.at/dl/nnMkJKJLonmmnJqx4kJK/2025_10_28_Zukunft_des_Stiftes_Engelszell_PA_pdf ; Oberösterreich Tourismus – Engelhartszell, https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001174/engelhartszell.html ; Wikimedia Commons – Engelhartszell - Stift Engelszell.jpg, https://commons.wikimedia.org/wiki/File:Engelhartszell_-_Stift_Engelszell.jpg",
+      "created_from": "SEO_SEQUENCE.md item 543; seven-language city landing page"
+    },
+    {
       "id": "at-enns",
       "name": "Enns",
       "country_code": "AT",
@@ -3811,6 +4147,55 @@
       "created_from": "SEO_SEQUENCE.md item 400; seven-language city landing page"
     },
     {
+      "id": "at-gallneukirchen",
+      "name": "Gallneukirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gallneukirchen",
+      "source_file": "functions/[lang]/places/austria/gallneukirchen.js",
+      "coordinates": {
+        "lat": 48.352539,
+        "lon": 14.41669
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gallneukirchen",
+        "de": "Gallneukirchen",
+        "en": "Gallneukirchen",
+        "es": "Gallneukirchen",
+        "fr": "Gallneukirchen",
+        "it": "Gallneukirchen",
+        "nl": "Gallneukirchen"
+      },
+      "aliases": [
+        "Gallneukirchen",
+        "Stadtgemeinde Gallneukirchen",
+        "Gallneukirchen, Oberösterreich",
+        "Gallneukirchen, Upper Austria",
+        "Gusenmarkt",
+        "Marktplatz Gallneukirchen",
+        "Stadtpfarrkirche St. Gallus",
+        "Evangelische Christuskirche"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Gallneukirchen v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické náměstí s kostelem sv. Galluse: 48.352539,14.416690; mapový výřez zoom 16. Gallneukirchen je písemně doloženo roku 1125; farnost patrně existovala již v 9. století. Nedaleký hrad Riedegg byl založen roku 1145 a po staletí představoval světské mocenské centrum okolí. Kostel sv. Galluse získal dnešní gotickou podobu v 15. století, dokončení se uvádí roku 1467. Roku 1562 byla zavedena luterská víra; město zůstalo protestantské do roku 1625. Katolický kněz Martin Boos zde působil v letech 1806–1816 a jeho náboženské hnutí posílilo evangelickou komunitu, z níž vyrostla škola, sociální zařízení a Evangelisches Diakoniewerk. Evangelický Kristův kostel byl postaven roku 1905. V letech 1832–1872 obcí procházela koněspřežná železnice mezi Čechami a Lincem. Městský status získalo Gallneukirchen roku 2001. Hero fotografie: Gallneukirchen Marktplatz-6139.jpg, pohled na dlážděné náměstí, věž kostela sv. Galluse a historické domy; autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×639. Zdroje: Stadtgemeinde Gallneukirchen – Chronik/Geschichte, https://www.gallneukirchen.at/stadt_er_leben/Chronik/Geschichte ; Stadtgemeinde Gallneukirchen – Chronik English, https://www.gallneukirchen.ooe.gv.at/Chronik-english ; Stadtgemeinde Gallneukirchen – Sehenswürdigkeiten, https://www.gallneukirchen.ooe.gv.at/stadt_er_leben/Tourismus_Freizeit/Sehenswuerdigkeiten ; Stadtgemeinde Gallneukirchen – Katholische Kirche St. Gallus, https://www.gallneukirchen.at/Katholische_Kirche_St_Gallus_2 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Gallneukirchen_Marktplatz-6139.jpg Reprezentativní souřadnice jsou ověřeny podle geotagu fotografie náměstí; mapový výřez proto zachycuje skutečné historické jádro, nikoli administrativní střed širšího území.",
+      "created_from": "SEO_SEQUENCE.md item 551; seven-language city landing page"
+    },
+    {
       "id": "at-gaming",
       "name": "Gaming",
       "country_code": "AT",
@@ -4001,6 +4386,55 @@
       "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v údolí řeky Kamp. Dominantou je hrad Gars v Thunau am Kamp, jedna z nejstarších hradních lokalit Rakouska, založená v 11. století. Babenberkové zde měli jedno ze svých sídel; obec uvádí pobyt Leopolda II. v letech 1075–1095. Hrad byl později přestavěn, po staletích chátrání se stal kulturním areálem a obnovená severní věž byla znovu zpřístupněna v roce 2017. Městečko je známé také jako historické letovisko: otevření Kamptalské dráhy roku 1889 usnadnilo příjezd hostů z Vídně, kolem roku 1900 patřil Gars k nejznámějším letním destinacím Dolního Rakouska a Kurpark byl otevřen roku 1908. S místem je spojen skladatel Franz von Suppè, který zde pracoval na operetě Boccaccio. Reprezentativní mapový bod centra: 48.59462,15.65692; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Gars am Kamp - Panorama.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gars.gv.at/GemeindeLeben/Gemeinde/Geschichte ; https://gars.gv.at/Burg_Gars ; https://www.gars.at/Service/Tourismus ; https://www.gars.at/GemeindeLeben/Freizeit/Kunst/Kultur/Museum ; https://commons.wikimedia.org/wiki/File:Gars_am_Kamp_-_Panorama.JPG.",
       "created_from": "SEO_SEQUENCE.md item 304",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-garsten",
+      "name": "Garsten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/garsten",
+      "source_file": "functions/[lang]/places/austria/garsten.js",
+      "coordinates": {
+        "lat": 48.02222,
+        "lon": 14.4078
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garsten",
+        "de": "Garsten",
+        "en": "Garsten",
+        "es": "Garsten",
+        "fr": "Garsten",
+        "it": "Garsten",
+        "nl": "Garsten"
+      },
+      "aliases": [
+        "Garsten",
+        "Marktgemeinde Garsten",
+        "Garsten, Oberösterreich",
+        "Garsten Abbey",
+        "Stift Garsten",
+        "Benediktinerstift Garsten",
+        "Stiftskirche Garsten",
+        "Pfarrkirche Mariae Himmelfahrt Garsten"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Marktgemeinde Garsten v okrese Steyr-Land, Horní Rakousko; nejde o samostatnou památkovou stránku klášterního kostela. Reprezentativní bod sídla 48.022220,14.407800; mapový výřez míří na bývalý klášterní kostel a historické jádro na 48.021600,14.407900, zoom 16. Garstina je doložena kolem roku 985; Otakar II. založil kolem roku 1080 kolegiátní klášter, který byl roku 1107 přeměněn na benediktinské opatství. Barokní přestavba kostela a kláštera začala roku 1677; kostel navrhl Pietro Francesco Carlone, po jeho smrti pokračovali synové Carlo Antonio a Giovanni Battista, na klášterních budovách pracoval také Jakob Prandtauer. Kostel byl vysvěcen roku 1693; interiér zdobí štuky, fresky a nizozemské gobelíny. Losensteinská kaple uchovává náhrobky šlechtického rodu. Klášter byl zrušen roku 1787 a od poloviny 19. století slouží jeho budovy jako věznice; kostel zůstal farním chrámem. Hero fotografie: Garsten Ehem.Klosterkirche Am Platzl (01).JPG, západní pohled na barokní průčelí bývalého klášterního kostela; autor Bodory Thomas, úprava jasu a kontrastu Bede735, Wikimedia Commons, CC BY-SA 3.0, ověřený náhled 960×1280. Zdroje: Marktgemeinde Garsten – Geschichte, https://www.garsten.at/Garsten_einst_und_jetzt ; Marktgemeinde Garsten – Benediktinerstift, https://www.garsten.eu/Benediktinerstift ; Oberösterreich Tourismus – Stiftskirche Garsten, https://www.oberoesterreich.at/oesterreich-poi/detail/401980/stiftskirche-garsten.html ; Stadtarchiv Steyr – Kloster Garsten, https://sais.steyr.gv.at/index.php/kloster-garsten ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Garsten_Ehem.Klosterkirche_Am_Platzl_(01).JPG",
+      "created_from": "SEO_SEQUENCE.md item 549; seven-language city landing page"
     },
     {
       "id": "at-geopark-karnische-alpen",
@@ -5266,6 +5700,57 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní správní centrum ve východním Štýrsku. Historie sahá k pravěkému osídlení Ringkogelu a keltskému hradišti. Kolem roku 1122 založil markrabě Leopold I. z rodu Traungauů štýrskou falc; trh pod ní je doložen roku 1128. Hartberg se stal správním a soudním centrem; roku 1286 je doložen jako civitas a městská práva získal roku 1310. Nejvýraznější památkou je pozdně románský dvoupodlažní karner z druhé poloviny 12. století s freskami. Zámek Hartberg stojí na místě někdejšího hradu Traungauů a byl přestavěn v renesančním slohu v 16.–17. století. Hartberg vstoupil roku 2009 do mezinárodní sítě Cittàslow. Reprezentativní bod a mapový výřez: Karner / Stadtpfarrkirche, 47.280460,15.969690, zoom 17. Hero fotografie: Hartberg - Karner und Stadtpfarrkirche.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5280×3961. Zdroje: https://www.hartberg.at/index.php?seitenId=102 ; https://www.hartberg.at/index.php?seitenId=103 ; https://www.hartberg.at/index.php?seitenId=195 ; https://www.khs.info/staedte/hartberg/ ; https://commons.wikimedia.org/wiki/File:Hartberg_-_Karner_und_Stadtpfarrkirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 382; seven-language city landing page"
+    },
+    {
+      "id": "at-haslach-an-der-muehl",
+      "name": "Haslach an der Mühl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/haslach-an-der-muehl",
+      "source_file": "functions/[lang]/places/austria/haslach-an-der-muehl.js",
+      "coordinates": {
+        "lat": 48.575367,
+        "lon": 14.041382
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haslach an der Mühl",
+        "de": "Haslach an der Mühl",
+        "en": "Haslach an der Mühl",
+        "es": "Haslach an der Mühl",
+        "fr": "Haslach an der Mühl",
+        "it": "Haslach an der Mühl",
+        "nl": "Haslach an der Mühl"
+      },
+      "aliases": [
+        "Haslach",
+        "Haslach an der Mühl",
+        "Haslach an der Muehl",
+        "Marktgemeinde Haslach an der Mühl",
+        "Haslach im Mühlkreis",
+        "Weberort Haslach",
+        "Haslach textile town",
+        "Haslach, Upper Austria",
+        "Haslach, Oberösterreich",
+        "Haslach an der Mühl, Mühlviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace – historická Marktgemeinde v horním Mühlviertelu na soutoku Große Mühl a Steinerne Mühl, bez mateřské stránky menší obce (parent_id=null). Reprezentativní bod i mapový střed: Marktplatz/Rathaus, 48.575367,14.041382, zoom 16. První písemná zmínka 1256. Textilní tradice a obchod s plátnem utvářely místo po staletí; tkalcovnu Vonwiller založil roku 1833 švýcarský podnikatel, jemné žakárové látky se vyvážely již před rokem 1900. Po uzavření továrny roku 1999 areál koupila obec a přeměnila jej v kulturní centrum. Webereimuseum bylo založeno 1971, roku 2012 přesunuto do Textilen Zentrum Haslach a v roce 2014 získalo Österreichischer Museumspreis; expozice mapuje zpracování lnu až po Jacquardmaschine. Mechanische Klangfabrik představuje přibližně 150 hudebních automatů a orchestrionů; sbírku sestavil bývalý majitel textilní továrny Erwin Rechberger a roku 2005 ji koupila spolková země. Heimathaus sídlí od roku 1927 v Alter Turm, části opevnění budovaného 1483–1487. Další místní muzea zahrnují Kaufmannsmuseum s rekonstruovaným obchodem kolem roku 1920. Reprezentativní fotografie: Haslach Fabrik.JPG, Hjanko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Webereimuseum ; https://www.haslach.ooe.gv.at/Mechanische_Klangfabrik ; https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Heimathaus_im_Alten_Turm ; https://www.haslach.ooe.gv.at/Sehenswuerdigkeiten_1 ; https://textile-kultur-haslach.at/de/textiles_zentrum_haslach ; https://www.ooemuseen.at/museum/234-webereimuseum-im-textilen-zentrum-haslach ; https://commons.wikimedia.org/wiki/File:Haslach_Fabrik.JPG",
+      "created_from": "SEO_SEQUENCE.md item 539; seven-language city landing page"
     },
     {
       "id": "at-heidenreichstein",
@@ -7290,6 +7775,56 @@
       "created_from": "SEO_SEQUENCE.md item 364; seven-language city landing page"
     },
     {
+      "id": "at-losenstein",
+      "name": "Losenstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/losenstein",
+      "source_file": "functions/[lang]/places/austria/losenstein.js",
+      "coordinates": {
+        "lat": 47.92597,
+        "lon": 14.43223
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Losenstein",
+        "de": "Losenstein",
+        "en": "Losenstein",
+        "es": "Losenstein",
+        "fr": "Losenstein",
+        "it": "Losenstein",
+        "nl": "Losenstein"
+      },
+      "aliases": [
+        "Losenstein",
+        "Losenstein im Ennstal",
+        "Marktgemeinde Losenstein",
+        "Losenstein, Oberösterreich",
+        "Burg Losenstein",
+        "Burgruine Losenstein",
+        "Losenstein Castle",
+        "Herrschaft Losenstein",
+        "Nagelschmiede Losenstein"
+      ],
+      "editorial_notes": "Samostatná městská destinace Losenstein v údolí Enže, okres Steyr-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o samostatnou stránku památky. Reprezentativní bod sídla 47.925970,14.432230; mapový výřez je vycentrován mezi historické jádro a hradní ostroh na 47.924900,14.434000, zoom 15. Hrad založili štýrští Otakarové kolem roku 1150, poprvé písemně doložen roku 1170. Roku 1252 získal Dietmar ze Steyru hrad a panství výměnou za město Steyr; jeho potomci přijali jméno Losenstein. Hrad byl opuštěn roku 1418, od poloviny 16. století chátral, roku 1692 přešel na Auerspergy a roku 1905 jej koupila Horní země k záchraně zdiva. Místní hřebíkářský cech měl řád už roku 1498. Hero fotografie: Losenstein - Burgruine.JPG, západní pohled na zříceninu hradu nad obcí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 1280×816. Zdroje: Burg Losenstein – Die Geschichte der Burg, https://www.burglosenstein.at/die-burg/die-geschichte-der-burg/ ; Gemeinde Losenstein – Zahlen und Fakten, https://www.losenstein.at/GEMEINDEAMT/Zahlen_und_Fakten ; Gemeinde Losenstein – Heimatbuch, https://losenstein.at/UNSER_LOSENSTEIN/Heimatbuch ; Bundesdenkmalamt – Denkmalliste Oberösterreich, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/O%C3%96_2024_5953POS_formatiert.pdf ; Wikimedia Commons – Losenstein - Burgruine.JPG, https://commons.wikimedia.org/wiki/File:Losenstein_-_Burgruine.JPG",
+      "created_from": "SEO_SEQUENCE.md item 548; seven-language city landing page"
+    },
+    {
       "id": "at-lunz-am-see",
       "name": "Lunz am See",
       "country_code": "AT",
@@ -9228,6 +9763,57 @@
       "editorial_notes": "Společná přírodní a kulturní destinace spojující Ossiašské jezero, třetí největší jezero Korutan, a bývalé benediktinské opatství na jeho jižním břehu. Klášter byl založen kolem roku 1024; v roce 1028 přešel pod patriarchát Aquileia. Po požáru roku 1484 byl roku 1783 zrušen a areál později sloužil mimo jiné jako kasárna a hřebčinec. Od roku 1969 se zde koná festival Carinthischer Sommer. Zdroje: Gemeinde Ossiach https://www.ossiach.gv.at/Stift_Ossiach_1 ; Visit Carinthia https://www.visitcarinthia.at/destinations/places/ossiach/ ; Kärnten Werbung https://www.kaernten.at/seen/ossiacher-see/ ."
     },
     {
+      "id": "at-ottensheim",
+      "name": "Ottensheim",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ottensheim",
+      "source_file": "functions/[lang]/places/austria/ottensheim.js",
+      "coordinates": {
+        "lat": 48.33217,
+        "lon": 14.17559
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ottensheim",
+        "de": "Ottensheim",
+        "en": "Ottensheim",
+        "es": "Ottensheim",
+        "fr": "Ottensheim",
+        "it": "Ottensheim",
+        "nl": "Ottensheim"
+      },
+      "aliases": [
+        "Ottensheim",
+        "Marktgemeinde Ottensheim",
+        "Ottensheim an der Donau",
+        "Ottensheim, Oberösterreich",
+        "Ottensheim, Upper Austria",
+        "Schloss Ottensheim",
+        "Marktplatz Ottensheim",
+        "Pfarrkirche St. Ägidius Ottensheim",
+        "Ottensheim ferry",
+        "Donaubad Ottensheim"
+      ],
+      "editorial_notes": "Samostatná městská destinace Marktgemeinde Ottensheim v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické jádro u farního kostela sv. Jiljí a Marktplatz: 48.332170,14.175590; poloha odpovídá geodatům kostela a bodu Marktplatz. Místo je písemně doloženo roku 1148; roku 1228 vévoda Leopold VI. potvrdil již existující tržní práva a udělil mýtní a celní svobody. Ottensheim je považován za nejstarší trh v Mühlviertelu. Zámek stojí na skalním ostrohu nad Dunajem; hrad byl od roku 1227 v držení Babenberků a roku 1527 jej Ferdinand I. daroval kancléři Niklasu Rabenhauptovi, který jej přestavěl na sídlo. Dnes je soukromý a veřejnosti nepřístupný. Pozdně gotický farní kostel sv. Jiljí se začal stavět roku 1467. Požár roku 1899 zničil přibližně 80 % budov městečka. Historický přívoz má dnešní podobu od roku 1964 a stále spojuje oba břehy; páteční trh na Marktplatz a promenáda u Dunaje patří k současnému životu města. Hero fotografie: Ottensheim - Ortsansicht (a).JPG, jihovýchodní pohled na město, Dunaj a Schloss Ottensheim v pozadí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Marktgemeinde Ottensheim – Ortsgeschichte, https://www.ottensheim.ooe.gv.at/system/web/fakten.aspx?detailonr=13403&menuonr=218489933&noseo=1 ; Marktgemeinde Ottensheim – Freizeitangebote/Schloss/Fähre, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Freizeitangebote ; Marktgemeinde Ottensheim – Pfarrkirche St. Ägidius, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Kirche ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Ottensheim_-_Ortsansicht_(a).JPG Map deep-link framing: historical centre and St. Ägidius church at zoom 16.",
+      "created_from": "SEO_SEQUENCE.md item 553; seven-language city landing page"
+    },
+    {
       "id": "at-perchtoldsdorf",
       "name": "Perchtoldsdorf",
       "country_code": "AT",
@@ -9317,6 +9903,54 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Perg v Horním Rakousku; není mateřskou stránkou okresu Perg. Historie města je spojena s mlýnskými kameny: král Přemysl Otakar II. udělil roku 1269 obchodní privilegia; první písemná zmínka o Perger Steinbrecher pochází z roku 1391 a pergerské mlýnské kameny se rozšířily po střední Evropě. Farní kostel sv. Jakuba je doložen roku 1363 a přestavěn v pozdně gotickém stylu; Kalvarienbergkirche – stavbu rozhodla městská rada roku 1734, dokončena 1754 a vysvěcena 23. 6. 1765. Erdstall Ratgöbluckn je 106m systém středověkých chodeb a komor využívaný jako úkryt. Městská práva Perg získal 21. 4. 1969. Reprezentativní bod/mapový střed: Stadtpfarrkirche / Hauptplatz, 48.250019,14.633360, zoom 16. Hero fotografie: Kalvarienbergkirche Perg.jpg, Pfeifferfranz, Wikimedia Commons, CC BY-SA 3.0, 960×1280. Zdroje: Stadtgemeinde Perg – Geschichte https://www.perg.at/stadt-perg/zahlen-fakten/geschichte-der-stadt-perg/ ; Stadtgemeinde Perg – Stadtpfarrkirche und Kalvarienbergkirche https://www.perg.at/stadt-perg/sehenswuerdigkeiten/stadtpfarrkirche-und-kalvarienbergkirche/ ; Stadtgemeinde Perg – Erdstall https://www.perg.at/stadt-perg/sehenswuerdigkeiten/erdstall/ ; Stadtmarketing Perg – Museen und Sehenswertes https://www.stadtmarketing-perg.at/tourismus/museen-und-sehenswertes/ ; Wikimedia Commons – Kalvarienbergkirche Perg.jpg https://commons.wikimedia.org/wiki/File:Kalvarienbergkirche_Perg.jpg",
       "created_from": "SEO_SEQUENCE.md item 493; seven-language city landing page"
+    },
+    {
+      "id": "at-pesenbachtal-kerzenstein",
+      "name": "Pesenbachtal a Kerzenstein",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pesenbachtal-kerzenstein",
+      "source_file": "functions/[lang]/places/austria/pesenbachtal-kerzenstein.js",
+      "coordinates": {
+        "lat": 48.387778,
+        "lon": 14.055
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pesenbachtal a Kerzenstein",
+        "de": "Pesenbachtal und Kerzenstein",
+        "en": "Pesenbach Valley and Kerzenstein",
+        "es": "Valle del Pesenbach y Kerzenstein",
+        "fr": "Vallée du Pesenbach et Kerzenstein",
+        "it": "Valle del Pesenbach e Kerzenstein",
+        "nl": "Pesenbachtal en Kerzenstein"
+      },
+      "aliases": [
+        "Pesenbachtal",
+        "Naturschutzgebiet Pesenbachtal",
+        "Pesenbach Valley",
+        "Kerzenstein",
+        "Kerzenstein Pesenbachtal",
+        "Pesenbachtal-Kerzenstein",
+        "Pesenbachklamm"
+      ],
+      "editorial_notes": "Samostatná společná přírodní destinace spojující chráněné údolí Pesenbachu a jeho nejvýraznější skalní útvar Kerzenstein; nejde o město ani podstránku Feldkirchen an der Donau a nemá mateřskou stránku. Pesenbachtal leží na jižním okraji Českého masivu v Horním Rakousku; přírodní rezervací bylo vyhlášeno roku 1963 a má přibližně 250 ha. Potok vytvořil úzké erozní údolí v tvrdých horninách (Weinsberger Granit a hrubozrnná rula); v korytě jsou tůně, kaskády, malé vodopády, Blaue Gasse a Teufelsbottiche. Kerzenstein je přibližně 12,5 m vysoká skalní formace, symbol rezervace. Reprezentativní bod 48.387778,14.055000 odpovídá lokalitě Kerzenstein uvedené ve vodohospodářském průzkumu Pesenbachu; mapový výřez zoom 14. Klasická okružní trasa Pesenbachtal–Kerzenstein vychází od Waldbad Bad Mühllacken; oficiální turistické informace uvádějí horský charakter značené stezky, nutnost jistého kroku, kondice a pevné obuvi a absenci zimní údržby. Po silných deštích a povodních mohou být části stezky hůře průchodné. Hero fotografie: Feldkirchen ad Donau Bad Mühllacken Pesenbachtal Kerzenstein-9609.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 960×1443. Zdroje: Land Oberösterreich – Naturschutzdatenbank Pesenbachtal https://e-gov.ooe.gv.at/ndbinternet/NDBInternetGenisysDetail.jsp?genisysInventarNr=N022&mod=Gen ; Marktgemeinde Feldkirchen an der Donau – Pesenbachtal https://www.feldkirchen-donau.at/Pesenbachtal_Naturschutzgebiet ; Donau Oberösterreich – Rastplatz Kerzenstein https://www.oberoesterreich.at/regionen/donauregion/oesterreich-poi/detail/430002423/rastplatz-kerzenstein.html ; Oberösterreich Tourismus – Pesenbachtal-Kerzenstein https://www.oberoesterreich.at/oesterreich-tour/detail/430008105/pesenbachtal-kerzenstein.html ; Kerzenstein coordinates reference: Fischotter im Mühlviertel, Pesenbach/Kerzenstein location https://www.ybbs-aesche.at/wp-content/uploads/2015/02/Fischotter_Kranz_2003.pdf ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Feldkirchen_ad_Donau_Bad_M%C3%BChllacken_Pesenbachtal_Kerzenstein-9609.jpg",
+      "created_from": "SEO_SEQUENCE.md item 554; seven-language standalone natural-place landing page"
     },
     {
       "id": "at-peuerbach",
@@ -10205,6 +10839,63 @@
       "created_from": "SEO_SEQUENCE.md item 494; seven-language city landing page"
     },
     {
+      "id": "at-roemerburgus-oberranna",
+      "name": "Römerburgus Oberranna",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/roemerburgus-oberranna",
+      "source_file": "functions/[lang]/places/austria/roemerburgus-oberranna.js",
+      "coordinates": {
+        "lat": 48.471383,
+        "lon": 13.77375
+      },
+      "parent_id": "at-engelhartszell",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Römerburgus Oberranna",
+        "de": "Römerburgus Oberranna",
+        "en": "Oberranna Roman Fort",
+        "es": "Fuerte romano de Oberranna",
+        "fr": "Fort romain d’Oberranna",
+        "it": "Forte romano di Oberranna",
+        "nl": "Romeins fort Oberranna"
+      },
+      "aliases": [
+        "Römerburgus Oberranna",
+        "Burgus Oberranna",
+        "Oberranna",
+        "Kleinkastell Oberranna",
+        "Oberranna – Kleinkastell",
+        "Stanacum",
+        "STANACUM",
+        "Roman Fort Oberranna",
+        "Roman burgus Oberranna",
+        "UNESCO Donaulimes Oberranna",
+        "Danube Limes Oberranna",
+        "Oberranna UNESCO World Heritage Site",
+        "Kleinkastell Oberranna UNESCO",
+        "Danube Limes Roman fort Oberranna"
+      ],
+      "editorial_notes": "Samostatná památková destinace v lokálním landmark clusteru města Engelhartszell; není městskou stránkou a nesmí vstupovat do globální evropské nearest-eight sítě. parent_id=at-engelhartszell, discovery_scope=local_cluster, local_discovery_mode=nearest_eight, local_discovery_group=landmarks. Adresa Oberranna 5, 4090 Engelhartszell, Rakousko. Reprezentativní souřadnice 48.471383, 13.773750; mapový výřez zoom 17. Pozdně antický burgus, možná známý jako STANACUM, byl vybudován přibližně před 1 700 lety jako pevný bod dunajského limesu. Téměř čtvercové jádro měřilo asi 18 × 18 m a v rozích mělo čtyři kruhové věže o průměru 8–10 m; z místa bylo možné sledovat Dunaj i vstup do údolí Ranna. Stavba vyhořela ještě v římské době; středověké budovy nad sutinami pomohly uchovat zdivo. Dnešní moderní ochranná stavba zpřístupňuje archeologické pozůstatky pomocí vyvýšené lávky. Oberranna je komponentou nadnárodní památky UNESCO Frontiers of the Roman Empire – The Danube Limes (Western Segment), zapsané roku 2021; UNESCO komponenta Oberranna – Kleinkastell, 1608ter-025. Hero foto: Burgus Oberranna Präsentation Schutzbau 2018.jpg, autor Veleius, Wikimedia Commons, CC0 1.0, originál 3264×2448; ověřený náhled 1280×960. Zdroje: Marktgemeinde Engelhartszell – Römerburgus Oberranna, https://www.engelhartszell.at/Roemerburgus_Oberranna_-_UNESCO-Weltkulturerbestaette ; OÖ Landes-Kultur GmbH – Römerburgus Oberranna, https://www.ooekultur.at/location-detail/r%C3%B6merburgus-oberranna ; Verbund Oberösterreichischer Museen – Römerburgus Oberranna, https://www.ooemuseen.at/museum/367-roemerburgus-oberranna-ooe-landes-kultur-gmbh ; UNESCO – Frontiers of the Roman Empire – The Danube Limes (Western Segment), https://whc.unesco.org/en/list/1608/maps/ ; UNESCO component documentation, https://whc.unesco.org/document/206855 ; Wikimedia Commons – Burgus Oberranna Präsentation Schutzbau 2018.jpg, https://commons.wikimedia.org/wiki/File:Burgus_Oberranna_Pr%C3%A4sentation_Schutzbau_2018.jpg",
+      "created_from": "SEO_SEQUENCE.md item 545; seven-language local landmark landing page"
+    },
+    {
       "id": "at-rohrbach-berg",
       "name": "Rohrbach-Berg",
       "country_code": "AT",
@@ -11056,6 +11747,53 @@
       "editorial_notes": "Samostatná městská destinace v severním Waldviertelu, nikoli podstránka přírodního parku Hochmoor ani návštěvnického centra UnterWasserReich. Jméno Schremelize je písemně doloženo roku 1179 a může souviset se slovanským označením potoka Braunau. Žulové podloží dalo městu označení Granitstadt a po generace podporovalo kamenictví a průmysl tvrdého kamene. Roku 1582 udělil císař Rudolf II. trhu erb se dvěma propletenými korunovanými hady; zámek Schrems byl postaven roku 1635. Schrems získal městská práva roku 1936. Přírodní park Hochmoor představuje obnovovaná rašeliniště a mokřadní krajinu; Himmelsleiter je dřevěná vyhlídková věž dokončená roku 2002, s plošinou přibližně 18,4 m nad okolním terénem. UnterWasserReich je návštěvnické centrum věnované vodním a mokřadním ekosystémům. Kulturní charakter doplňuje Kunstmuseum Waldviertel a Waldviertler Hoftheater v Pürbachu. Reprezentativní bod: Hauptplatz 48.7835,15.0685, zoom 16. Hero fotografie: Falk2, J35 537 Hochmoor Schrems, Himmelsleiter.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schrems.at/-/historie ; https://www.schrems.at/Stadtamt/Buergerservice/destination-schrems ; https://www.niederoesterreich.at/gemeinde/schrems ; https://www.gedaechtnisdeslandes.at/orte/ort/schrems ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/schremser-hochmoor.html ; https://commons.wikimedia.org/wiki/File:J35_537_Hochmoor_Schrems,_Himmelsleiter.jpg.",
       "created_from": "SEO_SEQUENCE.md item 296",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-schwanenstadt",
+      "name": "Schwanenstadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schwanenstadt",
+      "source_file": "functions/[lang]/places/austria/schwanenstadt.js",
+      "coordinates": {
+        "lat": 48.05425,
+        "lon": 13.772583
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwanenstadt",
+        "de": "Schwanenstadt",
+        "en": "Schwanenstadt",
+        "es": "Schwanenstadt",
+        "fr": "Schwanenstadt",
+        "it": "Schwanenstadt",
+        "nl": "Schwanenstadt"
+      },
+      "aliases": [
+        "Schwanenstadt",
+        "Schwanenstadt Oberösterreich",
+        "Schwanenstadt Upper Austria",
+        "Stadt Schwanenstadt",
+        "Schwanenstadt Austria",
+        "Tergolape"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Vöcklabruck v Horním Rakousku; nemá mateřskou stránku a účastní se globální evropské sítě. Historické jádro a reprezentativní mapový bod jsou u průjezdní městské věže Stadtturm, 48.05425,13.772583; zoom 17. Schwanenstadt získal městská práva 11. srpna 1627 od Adama hraběte z Herberstorffu; město připravuje připomenutí 400 let v roce 2027. Osídlení sahá do římské doby; stanice Tergolape je spojována s oblastí, přesná poloha zůstává nejistá. Historický Stadtplatz, Rathaus a Stadtturm jsou památkově chráněné; věž dnes hostí výstavy. Stadtpfarrkirche St. Michael byla vysvěcena roku 1902 v novogotickém slohu podle návrhu Matthäuse Schlagera; její věž měří 78 m a uvnitř je pozdně gotická Madona kolem roku 1470. Pausinger-Villa hostí Heimatmuseum s archeologickými nálezy. Dvanáct malovaných dřevěných postav Franzosenzaun v Traunfallgasse připomíná ostřelování města roku 1809. Hero fotografie: Schwanenstadt Stadttor.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0, 960×1388. Zdroje: Stadtgemeinde Schwanenstadt – Stadtpfarrkirche St. Michael https://www.schwanenstadt.at/Stadtpfarrkirche_St_Michael ; Stadtgemeinde Schwanenstadt – 400 Jahre Schwanenstadt https://www.schwanenstadt.at/400_Jahre_Schwanenstadt_1 ; Stadtgemeinde Schwanenstadt – Franzosenzaun https://www.schwanenstadt.at/Franzosenzaun ; Regionalinfo/Statistik Austria https://regionalinfo.at/gemeinden/schwanenstadt/ ; Oberösterreich Tourismus https://guide.oberoesterreich.at/en/oesterreich-stadt-ort/detail/430001283/schwanenstadt.html ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr%3A620622dd-6804-4974-bd0e-d9769d180e33/O%C3%96_2024_5953POS_formatiert.pdf#page=167 ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Schwanenstadt_Stadttor.JPG",
+      "created_from": "SEO_SEQUENCE.md item 555; seven-language city landing page"
     },
     {
       "id": "at-schwechat",
@@ -12049,6 +12787,54 @@
       "created_from": "SEO_SEQUENCE.md item 485; seven-language city landing page"
     },
     {
+      "id": "at-steyregg",
+      "name": "Steyregg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/steyregg",
+      "source_file": "functions/[lang]/places/austria/steyregg.js",
+      "coordinates": {
+        "lat": 48.285847,
+        "lon": 14.373181
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Steyregg",
+        "de": "Steyregg",
+        "en": "Steyregg",
+        "es": "Steyregg",
+        "fr": "Steyregg",
+        "it": "Steyregg",
+        "nl": "Steyregg"
+      },
+      "aliases": [
+        "Steyregg",
+        "Stadt Steyregg",
+        "Steyregg, Oberösterreich",
+        "Steyregg, Upper Austria",
+        "Schloss Steyregg",
+        "Burg Steyregg",
+        "Stadtplatz Steyregg",
+        "Stadtmauer Steyregg"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Steyregg v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod města je historický Stadtplatz: 48.285847,14.373181, souřadnice doložené záznamem Forum OÖ Geschichte pro městský model na Stadtplatz 12. Mapový výřez je samostatně vystředěn na Schloss Steyregg, objektová poloha 48.286660,14.371910, zoom 16 (Wikimedia Commons geodata). Hrad je v městské kronice doložen kolem roku 1150; město získalo tržní právo roku 1282 a městská práva roku 1482. Hrad nad městem historicky střežil dunajské a traunské vodní cesty. Dva požáry v letech 1770 a 1778 zničily velkou část původního areálu; v letech 2002–2004 byl zámek rozšířen a přeměněn na kulturní a společenské centrum s rytířským sálem a historickou zámeckou kaplí. V historickém jádru se dochovaly části městských hradeb, brána a městské náměstí; historický zážitkový okruh má 20 zastavení. Hero fotografie: Steyregg - Schloss.JPG, jihozápadní pohled na Schloss Steyregg; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Stadtgemeinde Steyregg – Stadtgeschichte, https://steyregg.at/Leben_in_Steyregg/Stadtportrait/Geschichte ; Stadtgemeinde Steyregg – Schloss Steyregg, https://www.steyregg.at/Schloss_Steyregg ; Schloss Steyregg – Geschichte, https://www.schloss-steyregg.at/geschichte-2/ ; Historischer Erlebnisweg, https://steyregg.at/Historischer_Erlebnisweg_der_Stadt_Steyregg ; Forum OÖ Geschichte – Stadtmodell Steyregg, https://www.ooegeschichte.at/forschung/kleindenkmal/110560 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Steyregg_-_Schloss.JPG"
+    },
+    {
       "id": "at-stift-goettweig",
       "name": "Stift Göttweig",
       "country_code": "AT",
@@ -12194,6 +12980,55 @@
       ],
       "editorial_notes": "Samostatná památková landing page pro cisterciácké opatství v Lilienfeldu; není to druhá městská stránka. Založeno roku 1202 babenberským vévodou Leopoldem VI.; mniši přišli z Heiligenkreuzu. Bazilika je dlouhá 83 m a patří k největším kostelům Dolního Rakouska. Ve skriptoriu vznikl kolem roku 1340 rukopis Concordantiae caritatis spojený s opatem Ulrichem z Lilienfeldu. Knihovna z 18. století uchovává desítky tisíc svazků, 119 prvotisků a 226 rukopisů. Reprezentativní bod 48.012944,15.598833 odpovídá areálu opatství, potvrzený také metadaty fotografie na Wikimedia Commons; mapový zoom 17. Mateřské město a lokální památkový cluster: Lilienfeld (at-lilienfeld), skupina landmarks. Hero fotografie: Carsten Steger, Aerial image of Lilienfeld Abbey (view from the southwest).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-lilienfeld.at/das-stift/geschichte/stift-lilienfeld ; https://www.lilienfeld.at/Zisterzienserstift_Lilienfeld ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lilienfeld_Abbey_(view_from_the_southwest).jpg",
       "created_from": "SEO_SEQUENCE.md item 319"
+    },
+    {
+      "id": "at-stift-reichersberg",
+      "name": "Stift Reichersberg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-reichersberg",
+      "source_file": "functions/[lang]/places/austria/stift-reichersberg.js",
+      "coordinates": {
+        "lat": 48.337278,
+        "lon": 13.360667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter Reichersberg",
+        "de": "Stift Reichersberg",
+        "en": "Reichersberg Abbey",
+        "es": "Abadía de Reichersberg",
+        "fr": "Abbaye de Reichersberg",
+        "it": "Abbazia di Reichersberg",
+        "nl": "Abdij Reichersberg"
+      },
+      "aliases": [
+        "Augustiner-Chorherrenstift Reichersberg",
+        "Stift Reichersberg",
+        "Reichersberg Abbey",
+        "Reichersberg Monastery",
+        "Augustinian Canons Abbey Reichersberg",
+        "Abbaye de Reichersberg",
+        "Abbazia di Reichersberg",
+        "Abdij Reichersberg"
+      ],
+      "editorial_notes": "Samostatná památková destinace – augustiniánské kanovnické opatství v obci Reichersberg, nikoli městská landing page. V registru zatím neexistuje mateřská městská destinace, proto parent_id=null a discovery_scope=global; nevytváří se neplatná lokální vazba. Podle klášterní tradice založeno roku 1084 Wernherem a Dietburgou z Reichersbergu na místě hradu, zasvěceno archandělu Michaelovi. Významný probošt Gerhoch (1132–1169); původní areál zničen požárem 1624, v 17. století barokní novostavba se dvěma dvory, arkádami a mramorovou kašnou sv. Michaela; fresky Christiana Winka. Innviertel přešel k Rakousku 1779 a klášter unikl sekularizaci; řeholní život obnoven 1816 a kanovníci zde působí dodnes. Souřadnice areálu 48.337278,13.360667 podle objektové polohy snímku Carstena Stegera a památkového záznamu BDA. Mapa zoom 17. Hero fotografie: Carsten Steger, Aerial image of Reichersberg Abbey (view from the southeast).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-reichersberg.at/geschichte-des-stifts.html ; https://www.ooemuseen.at/museum/158-augustiner-chorherrenstift-reichersberg ; https://www.bda.gv.at/dam/jcr%3A5b0fef1f-704f-40c1-8f37-9f5c57f03a86/Reichersberg_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Reichersberg_Abbey_(view_from_the_southeast).jpg SEO route is a standalone global landmark, following the existing model for independent abbey destinations without a registered parent town.",
+      "created_from": "SEO_SEQUENCE.md item 538",
+      "discovery_scope": "global"
     },
     {
       "id": "at-stift-schlierbach",
@@ -12850,6 +13685,53 @@
       ],
       "editorial_notes": "Samostatná přírodní horská destinace – horské sedlo a turistická oblast v Gurktalských Alpách na hranici Korutan a Štýrska; bez jediné rodičovské regionální stránky. Reprezentativní bod 46.915861,13.880556 vychází z GPS souřadnic uváděných místním turistickým webem; mapový výřez používá zoom 13, aby zahrnul horské sedlo a soustavu tří jezer. Turracher See (1 763 m), Schwarzsee a Grünsee tvoří základ okružní naučné trasy Drei-Seen-Weg; rakouské ministerstvo uvádí délku 8 km, přibližně 3 hodiny a převýšení 200 m. Krajinu charakterizují lesy borovice limby (Zirbe) a horské louky Nockberge. V zimě je oblast lyžařským střediskem s vysokohorskými sjezdovkami, běžeckými trasami a zimními pěšími cestami. Nedaleká obec Turrach uchovává hornickou a železářskou historii; Montanmuseum Holz und Eisen připomíná přibližně 250 let této tradice a uvádí, že zde roku 1863 vznikla ocel Bessemerovým postupem jako první na evropském kontinentu. Hero fotografie: Turracher Höhe – Turracher See und Schwarzsee.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×776. Zdroje: https://www.turracher.com/de/kontakt-de/ ; https://www.visitcarinthia.at/destinations/places/turracher-hoehe/ ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/kaernten/dreiseenrundweg-turracher-hoehe.html ; https://www.turracherhoehe.at/de/lp/wanderparadies ; https://www.steirischemuseen.at/m/Museum/223/class=%22link%22 ; https://www.stadl-predlitz.gv.at/montanmuseum-turrach.html ; https://commons.wikimedia.org/wiki/File:Turracher_H%C3%B6he_-_Turracher_See_(1.763_m_%C3%BC.A)._und_Schwarzsee_(1.841_m_%C3%BC.A.).jpg. Protože Turracher Höhe leží na hranici dvou spolkových zemí, nemá jedinou regionální rodičovskou stránku; zůstává samostatnou destinací v globální síti objevování.",
       "created_from": "SEO_SEQUENCE.md item 437"
+    },
+    {
+      "id": "at-ulrichsberg",
+      "name": "Ulrichsberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ulrichsberg",
+      "source_file": "functions/[lang]/places/austria/ulrichsberg.js",
+      "coordinates": {
+        "lat": 48.67481,
+        "lon": 13.9112
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ulrichsberg",
+        "de": "Ulrichsberg",
+        "en": "Ulrichsberg",
+        "es": "Ulrichsberg",
+        "fr": "Ulrichsberg",
+        "it": "Ulrichsberg",
+        "nl": "Ulrichsberg"
+      },
+      "aliases": [
+        "Ulrichsberg",
+        "Marktgemeinde Ulrichsberg",
+        "Ulrichsberg im Mühlkreis",
+        "Ulrichsberg, Oberösterreich",
+        "Ulrichsberg, Upper Austria",
+        "Ulrichsberg, Böhmerwald",
+        "Ulrichsberg, Bohemian Forest"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace Marktgemeinde Ulrichsberg v okrese Rohrbach, bez nadřazené městské stránky (parent_id=null). Reprezentativní bod i mapový střed: Marktplatz / pohled na Pfarrkirche hl. Ulrich, 48.674810, 13.911200, zoom 16. Podle Oberösterreich Tourismus založil osadu roku 1325 probošt Ulrich ze Stift Schlägl „im Urwald auf dem Ulrichsberge“; roku 1929 získala tržní práva. Farní kostel sv. Ulricha má gotické základy z let přibližně 1450–1510 a roku 1825 byl rozšířen. Heimat- und Kulturhaus sídlí v bývalé radnici z roku 1660; muzeum skla uchovává více než 600 exponátů a dokumentuje zaniklou sklářskou výrobu regionu včetně Sonnenwaldu. Kulturní současnost reprezentují Jazzatelier a mezinárodní festival Kaleidophon. Okolní krajina uchovává drobné zemědělské vesnice a úzké pásy polí na okraji Böhmerwaldu. Hlavní fotografie: WTB 20220724 Ulrichsberg Markt 0289.jpg, pohled od radnice ke kostelu, Z thomas, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001167/ulrichsberg.html ; https://www.ulrichsberg.at/Unser_Ulrichsberg/Tourismus/Sehenswuerdigkeiten ; https://www.ulrichsberg.at/Pfarrkirche_Ulrichsberg ; https://www.ooemuseen.at/museum/102-heimat-und-kulturhaus-ulrichsberg ; https://commons.wikimedia.org/wiki/File:WTB_20220724_Ulrichsberg_Markt_0289.jpg"
     },
     {
       "id": "at-vienna",
@@ -13603,6 +14485,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace Horního Rakouska (tier_2), statutární město. Reprezentativní bod a mapový střed: Stadtplatz, 48.15698, 14.02549, zoom 16. Wels má keltské a římské kořeny; římské Ovilava bylo správním a obchodním centrem provincie Noricum. Město je písemně doloženo jako civitas roku 1222. Z někdejších čtyř městských věží zůstal Ledererturm, poprvé zmíněný 1326, po poškození roku 1610 přestavěný v letech 1616–1619. Hrad Wels má jádro pravděpodobně z 12. století; císař Maxmilián I. zde zemřel 12. ledna 1519. Hero fotografie: Wels - Ledererturm.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×1441. Zdroje: Stadt Wels – Stadtbefestigungen, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/stadtarchiv-und-geschichte/die-stadtbefestigungen/ ; Stadt Wels – Stadtgeschichte, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/welser-stadtmuseen/burg-wels/stadtgeschichte/ ; Stadt Wels – Burg Wels, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/welser-stadtmuseen/burg-wels/gebaeude/ ; Wels Tourismus – Sehenswürdigkeiten, https://www.wels.at/welsmarketing/tourismusregion/sightseeing/sehenswuerdigkeiten.html ; Wikimedia Commons – Wels - Ledererturm.JPG, https://commons.wikimedia.org/wiki/File:Wels_-_Ledererturm.JPG",
       "created_from": "SEO_SEQUENCE.md item 486; seven-language city landing page"
+    },
+    {
+      "id": "at-weyer",
+      "name": "Weyer",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/weyer",
+      "source_file": "functions/[lang]/places/austria/weyer.js",
+      "coordinates": {
+        "lat": 47.857478,
+        "lon": 14.664486
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weyer",
+        "de": "Weyer",
+        "en": "Weyer",
+        "es": "Weyer",
+        "fr": "Weyer",
+        "it": "Weyer",
+        "nl": "Weyer"
+      },
+      "aliases": [
+        "Weyer",
+        "Weyer an der Enns",
+        "Weyer Markt",
+        "Marktgemeinde Weyer",
+        "Weyer, Oberösterreich"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace historického tržního jádra Weyer v okrese Steyr-Land, Horní Rakousko; nejde o mateřskou stránku všech míst v rozlehlé správní obci. Souřadnice 47.857478,14.664486 odpovídají historickému Marktplatz a bývalému Marktgericht (Rathaus, Marktplatz 8); mapa zoom 16. První písemná zmínka o Weyer je z roku 1259 při vysvěcení filiálního kostela sv. Jana; vévoda Albrecht III. potvrdil týdenní trh roku 1390. V 15. a 16. století bylo Weyer nazýváno „goldenes Märktl“ díky železářskému obchodu a hamrům. Dne 9. září 1532 byl trh vypleněn a vypálen. Wolf Egerer nechal Egererův zámek vystavět roku 1561; císař Ferdinand I. udělil trhu erb 2. května 1564. Hero fotografie: Weyer (OÖ) - Kirche.JPG, pohled na jihovýchodní stranu farního kostela sv. Jana Evangelisty; autor C.Stadler/Bwag, CC BY-SA 4.0, Wikimedia Commons, thumbnail 1280×900. Zdroje: Marktgemeinde Weyer – https://www.weyer.eu/Geschichte_Wappen ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-stadt-ort/detail/430001218/weyer.html ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-location/detail/430023137/egerer-castle-weyer.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Weyer_(O%C3%96)_-_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 547; seven-language city landing page"
     },
     {
       "id": "at-wiener-neustadt",
@@ -22968,6 +23896,55 @@
       ],
       "editorial_notes": "Historické město na rozhraní Hrubého a Nízkého Jeseníku. Pod ochranou opevněného správního centra na Hrádku vzniklo nejpozději ve 13. století; Hrádek byl dobyt a vypálen roku 1405. Na konci 13. století se zde tavilo zlato. Historické jádro s radnicí a kostelem sv. Michaela je městskou památkovou zónou od roku 2003; významnou barokní památkou je kaple V Lipkách. Reprezentativní bod: 49.931944, 17.271944. Hero fotografie: náměstí Míru s radnicí; autorka Danuše Kotrlová, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.rymarov.cz/pomoc-ukrajine/29-o-meste/historie ; https://www.rymarov.cz/25-o-meste ; https://www.muzeumrymarov.cz/o-hradku ; https://commons.wikimedia.org/wiki/File:R%C3%BDma%C5%99ov,_n%C3%A1m%C4%9Bst%C3%AD_m%C3%ADru_a_radnice.jpg",
       "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-schwarzenbersky-plavebni-kanal",
+      "name": "Schwarzenberský plavební kanál",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+      "source_file": "functions/[lang]/places/czechia/schwarzenbersky-plavebni-kanal.js",
+      "coordinates": {
+        "lat": 48.8190775,
+        "lon": 13.8729061
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwarzenberský plavební kanál",
+        "de": "Schwarzenbergscher Schwemmkanal",
+        "en": "Schwarzenberg Canal",
+        "es": "Canal de Schwarzenberg",
+        "fr": "Canal de flottage Schwarzenberg",
+        "it": "Canale di Schwarzenberg",
+        "nl": "Schwarzenbergkanaal"
+      },
+      "aliases": [
+        "Schwarzenberský plavební kanál",
+        "Schwarzenberský kanál",
+        "Schwarzenberg Canal",
+        "Schwarzenbergischer Schwemmkanal",
+        "Schwarzenbergscher Schwemmkanal",
+        "Schwarzenbergkanaal",
+        "Schwarzenberg Alluvial Canal",
+        "Schwarzenberg-Schwemmkanal"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace přesahující více obcí a státní hranici; nevytvářet pod ní městskou mateřskou stránku. Reprezentativní bod a mapový výřez: horní portál tunelu u Jeleních Vrchů, 48.8190775, 13.8729061, zoom 16 (souřadnice portálu uvedené v turistickém itineráři). Kanál navrhl lesní inženýr Josef Rosenauer; stavba začala roku 1789, starší úsek byl dokončen 1793 a druhá etapa s tunelem proběhla 1821–1823. Památkový katalog uvádí délku vlastní trasy 44,3 km; tunel byl původně dlouhý přibližně 419 m. Vodní cesta překonávala hlavní evropské rozvodí a umožňovala plavení dřeva z povodí Vltavy směrem k řece Große Mühl a Dunaji. Zdroje: https://www.pamatkovykatalog.cz/schwarzenbersky-plavebni-kanal-673017 ; https://www.npsumava.cz/dvouleta-rekonstrukce-casti-schwarzenberskeho-kanalu-je-hotova/ ; https://stvltava.lesycr.cz/realizovane-stavby/schwarzenbersky-plavebni-kanal/ ; https://www.schwarzenbergischer-schwemmkanal.at/cz/historii ; https://jiznimorava.tourism.cz/public/kapitola.phtml?kapitola=138965&lng=3 ; https://commons.wikimedia.org/wiki/File:GuentherZ_2005-04-24_0194_Jeleni_Vrchy_Schwarzenbergkanal_Tunneleingang.jpg",
+      "created_from": "seo_sequence_542"
     },
     {
       "id": "cz-sedlcany",
@@ -36151,936 +37128,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-aurolzmunster",
-      "name": "Aurolzmünster",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/aurolzmunster",
-      "source_file": "functions/[lang]/places/austria/aurolzmunster.js",
-      "coordinates": {
-        "lat": 48.249557,
-        "lon": 13.455938
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Aurolzmünster",
-        "de": "Aurolzmünster",
-        "en": "Aurolzmünster",
-        "es": "Aurolzmünster",
-        "fr": "Aurolzmünster",
-        "it": "Aurolzmünster",
-        "nl": "Aurolzmünster"
-      },
-      "aliases": [
-        "Aurolzmünster",
-        "Aurolzmunster",
-        "Aurolzmuenster",
-        "Marktgemeinde Aurolzmünster",
-        "Schloss Aurolzmünster",
-        "Innviertler Versailles"
-      ],
-      "editorial_notes": "Samostatná městská destinace Horního Rakouska v okrese Ried im Innkreis; Schloss Aurolzmünster je součástí této stránky, nikoli duplicitní samostatnou destinací. Reprezentativní bod a mapový střed: vodní zámek v centru, 48.249557, 13.455938, zoom 16. Obecní historie spojuje počátky osídlení s mnichy z Niederaltaich kolem roku 800; název je doložen roku 1150 a tržní právo bylo uděleno roku 1406. Zámek je doložen jako panské sídlo roku 1472; po požáru byl na přelomu 17. a 18. století přestavěn v bavorském baroku. Zahrada s vodními prvky a oranžerií mu dala přezdívku Innviertler Versailles; vodní příkopy zůstaly. Hero fotografie: Aurolzmünster - Schloß - Panorama.jpg, autor HaSt, Wikimedia Commons, CC BY-SA 4.0, 1280×348. Zdroje: Marktgemeinde Aurolzmünster – Geschichte https://www.aurolzmuenster.at/Unser_Ort/Wissenswertes/Geschichte ; Oberösterreich Tourismus – Aurolzmünster https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001092/aurolzmunster.html ; Innviertler Versailles – Geschichte https://www.innviertler-versailles.at/schloss/geschichte/ ; Wikimedia Commons – Aurolzmünster - Schloß - Panorama.jpg https://commons.wikimedia.org/wiki/File:Aurolzm%C3%BCnster_-_Schlo%C3%9F_-_Panorama.jpg",
-      "created_from": "SEO_SEQUENCE.md item 537; seven-language town landing page including Schloss Aurolzmünster"
-    },
-    {
-      "id": "at-stift-reichersberg",
-      "name": "Stift Reichersberg",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/stift-reichersberg",
-      "source_file": "functions/[lang]/places/austria/stift-reichersberg.js",
-      "coordinates": {
-        "lat": 48.337278,
-        "lon": 13.360667
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Klášter Reichersberg",
-        "de": "Stift Reichersberg",
-        "en": "Reichersberg Abbey",
-        "es": "Abadía de Reichersberg",
-        "fr": "Abbaye de Reichersberg",
-        "it": "Abbazia di Reichersberg",
-        "nl": "Abdij Reichersberg"
-      },
-      "aliases": [
-        "Augustiner-Chorherrenstift Reichersberg",
-        "Stift Reichersberg",
-        "Reichersberg Abbey",
-        "Reichersberg Monastery",
-        "Augustinian Canons Abbey Reichersberg",
-        "Abbaye de Reichersberg",
-        "Abbazia di Reichersberg",
-        "Abdij Reichersberg"
-      ],
-      "editorial_notes": "Samostatná památková destinace – augustiniánské kanovnické opatství v obci Reichersberg, nikoli městská landing page. V registru zatím neexistuje mateřská městská destinace, proto parent_id=null a discovery_scope=global; nevytváří se neplatná lokální vazba. Podle klášterní tradice založeno roku 1084 Wernherem a Dietburgou z Reichersbergu na místě hradu, zasvěceno archandělu Michaelovi. Významný probošt Gerhoch (1132–1169); původní areál zničen požárem 1624, v 17. století barokní novostavba se dvěma dvory, arkádami a mramorovou kašnou sv. Michaela; fresky Christiana Winka. Innviertel přešel k Rakousku 1779 a klášter unikl sekularizaci; řeholní život obnoven 1816 a kanovníci zde působí dodnes. Souřadnice areálu 48.337278,13.360667 podle objektové polohy snímku Carstena Stegera a památkového záznamu BDA. Mapa zoom 17. Hero fotografie: Carsten Steger, Aerial image of Reichersberg Abbey (view from the southeast).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-reichersberg.at/geschichte-des-stifts.html ; https://www.ooemuseen.at/museum/158-augustiner-chorherrenstift-reichersberg ; https://www.bda.gv.at/dam/jcr%3A5b0fef1f-704f-40c1-8f37-9f5c57f03a86/Reichersberg_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Reichersberg_Abbey_(view_from_the_southeast).jpg SEO route is a standalone global landmark, following the existing model for independent abbey destinations without a registered parent town.",
-      "created_from": "SEO_SEQUENCE.md item 538",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-haslach-an-der-muehl",
-      "name": "Haslach an der Mühl",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/haslach-an-der-muehl",
-      "source_file": "functions/[lang]/places/austria/haslach-an-der-muehl.js",
-      "coordinates": {
-        "lat": 48.575367,
-        "lon": 14.041382
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Haslach an der Mühl",
-        "de": "Haslach an der Mühl",
-        "en": "Haslach an der Mühl",
-        "es": "Haslach an der Mühl",
-        "fr": "Haslach an der Mühl",
-        "it": "Haslach an der Mühl",
-        "nl": "Haslach an der Mühl"
-      },
-      "aliases": [
-        "Haslach",
-        "Haslach an der Mühl",
-        "Haslach an der Muehl",
-        "Marktgemeinde Haslach an der Mühl",
-        "Haslach im Mühlkreis",
-        "Weberort Haslach",
-        "Haslach textile town",
-        "Haslach, Upper Austria",
-        "Haslach, Oberösterreich",
-        "Haslach an der Mühl, Mühlviertel"
-      ],
-      "editorial_notes": "Samostatná městská destinace – historická Marktgemeinde v horním Mühlviertelu na soutoku Große Mühl a Steinerne Mühl, bez mateřské stránky menší obce (parent_id=null). Reprezentativní bod i mapový střed: Marktplatz/Rathaus, 48.575367,14.041382, zoom 16. První písemná zmínka 1256. Textilní tradice a obchod s plátnem utvářely místo po staletí; tkalcovnu Vonwiller založil roku 1833 švýcarský podnikatel, jemné žakárové látky se vyvážely již před rokem 1900. Po uzavření továrny roku 1999 areál koupila obec a přeměnila jej v kulturní centrum. Webereimuseum bylo založeno 1971, roku 2012 přesunuto do Textilen Zentrum Haslach a v roce 2014 získalo Österreichischer Museumspreis; expozice mapuje zpracování lnu až po Jacquardmaschine. Mechanische Klangfabrik představuje přibližně 150 hudebních automatů a orchestrionů; sbírku sestavil bývalý majitel textilní továrny Erwin Rechberger a roku 2005 ji koupila spolková země. Heimathaus sídlí od roku 1927 v Alter Turm, části opevnění budovaného 1483–1487. Další místní muzea zahrnují Kaufmannsmuseum s rekonstruovaným obchodem kolem roku 1920. Reprezentativní fotografie: Haslach Fabrik.JPG, Hjanko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Webereimuseum ; https://www.haslach.ooe.gv.at/Mechanische_Klangfabrik ; https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Heimathaus_im_Alten_Turm ; https://www.haslach.ooe.gv.at/Sehenswuerdigkeiten_1 ; https://textile-kultur-haslach.at/de/textiles_zentrum_haslach ; https://www.ooemuseen.at/museum/234-webereimuseum-im-textilen-zentrum-haslach ; https://commons.wikimedia.org/wiki/File:Haslach_Fabrik.JPG",
-      "created_from": "SEO_SEQUENCE.md item 539; seven-language city landing page"
-    },
-    {
-      "id": "at-aigen-schlaegl",
-      "name": "Aigen-Schlägl",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/aigen-schlaegl",
-      "source_file": "functions/[lang]/places/austria/aigen-schlaegl.js",
-      "coordinates": {
-        "lat": 48.645978,
-        "lon": 13.971228
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Aigen-Schlägl",
-        "de": "Aigen-Schlägl",
-        "en": "Aigen-Schlägl",
-        "es": "Aigen-Schlägl",
-        "fr": "Aigen-Schlägl",
-        "it": "Aigen-Schlägl",
-        "nl": "Aigen-Schlägl"
-      },
-      "aliases": [
-        "Aigen im Mühlkreis",
-        "Schlägl",
-        "Aigen-Schlaegl",
-        "Marktgemeinde Aigen-Schlägl"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace menšího městečka; bez mateřské stránky. Stift Schlägl je hlavním historickým a kulturním tématem městské landing page, nikoli samostatnou child stránkou. Reprezentativní bod: Marktplatz Aigen-Schlägl, 48.645978,13.971228. Mapový výřez je vystředěn mezi historickým centrem a opatstvím Stift Schlägl. Obec vznikla 1. května 2015 sloučením Aigen im Mühlkreis a Schlägl. První klášterní pokus Kalhocha von Falkenstein kolem 1204 náležel cisterciákům a zanikl; 9. července 1218 byla fundace předána premonstrátům, dnešní areál se budoval od poloviny 13. století. Po selském povstání a požáru 1626 následovala obnova pod opatem Martinem Greysingem; roku 1657 bylo Stift Schlägl povýšeno na opatství. Klášterní kostel má gotickou stavební strukturu a barokní interiér; pivovarnická tradice opatství sahá nejméně do 16. století a pivovar ji uvádí od roku 1580. Hlavní fotografie: Stift Schlägl Gesamtansicht.jpg, Thomas Ledl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.aigen-schlaegl.at/Leben_in_Aigen-Schlaegl/Zahlen_und_Fakten ; https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10108 ; https://www.stift-schlaegl.at/das-stift/historisches/ ; https://www.stift-schlaegl.at/das-stift/ ; https://www.stiftsbrauerei-schlaegl.at/uber-schlagl/ ; https://www.bda.gv.at/dam/jcr%3A587fb4be-3a4b-413f-a4c3-8b6df69d83a0/Schlaegl_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Stift_Schlägl_Gesamtansicht.jpg",
-      "created_from": "SEO_SEQUENCE.md item 540; seven-language city landing page"
-    },
-    {
-      "id": "at-ulrichsberg",
-      "name": "Ulrichsberg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ulrichsberg",
-      "source_file": "functions/[lang]/places/austria/ulrichsberg.js",
-      "coordinates": {
-        "lat": 48.67481,
-        "lon": 13.9112
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ulrichsberg",
-        "de": "Ulrichsberg",
-        "en": "Ulrichsberg",
-        "es": "Ulrichsberg",
-        "fr": "Ulrichsberg",
-        "it": "Ulrichsberg",
-        "nl": "Ulrichsberg"
-      },
-      "aliases": [
-        "Ulrichsberg",
-        "Marktgemeinde Ulrichsberg",
-        "Ulrichsberg im Mühlkreis",
-        "Ulrichsberg, Oberösterreich",
-        "Ulrichsberg, Upper Austria",
-        "Ulrichsberg, Böhmerwald",
-        "Ulrichsberg, Bohemian Forest"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace Marktgemeinde Ulrichsberg v okrese Rohrbach, bez nadřazené městské stránky (parent_id=null). Reprezentativní bod i mapový střed: Marktplatz / pohled na Pfarrkirche hl. Ulrich, 48.674810, 13.911200, zoom 16. Podle Oberösterreich Tourismus založil osadu roku 1325 probošt Ulrich ze Stift Schlägl „im Urwald auf dem Ulrichsberge“; roku 1929 získala tržní práva. Farní kostel sv. Ulricha má gotické základy z let přibližně 1450–1510 a roku 1825 byl rozšířen. Heimat- und Kulturhaus sídlí v bývalé radnici z roku 1660; muzeum skla uchovává více než 600 exponátů a dokumentuje zaniklou sklářskou výrobu regionu včetně Sonnenwaldu. Kulturní současnost reprezentují Jazzatelier a mezinárodní festival Kaleidophon. Okolní krajina uchovává drobné zemědělské vesnice a úzké pásy polí na okraji Böhmerwaldu. Hlavní fotografie: WTB 20220724 Ulrichsberg Markt 0289.jpg, pohled od radnice ke kostelu, Z thomas, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001167/ulrichsberg.html ; https://www.ulrichsberg.at/Unser_Ulrichsberg/Tourismus/Sehenswuerdigkeiten ; https://www.ulrichsberg.at/Pfarrkirche_Ulrichsberg ; https://www.ooemuseen.at/museum/102-heimat-und-kulturhaus-ulrichsberg ; https://commons.wikimedia.org/wiki/File:WTB_20220724_Ulrichsberg_Markt_0289.jpg"
-    },
-    {
-      "id": "cz-schwarzenbersky-plavebni-kanal",
-      "name": "Schwarzenberský plavební kanál",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-      "source_file": "functions/[lang]/places/czechia/schwarzenbersky-plavebni-kanal.js",
-      "coordinates": {
-        "lat": 48.8190775,
-        "lon": 13.8729061
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schwarzenberský plavební kanál",
-        "de": "Schwarzenbergscher Schwemmkanal",
-        "en": "Schwarzenberg Canal",
-        "es": "Canal de Schwarzenberg",
-        "fr": "Canal de flottage Schwarzenberg",
-        "it": "Canale di Schwarzenberg",
-        "nl": "Schwarzenbergkanaal"
-      },
-      "aliases": [
-        "Schwarzenberský plavební kanál",
-        "Schwarzenberský kanál",
-        "Schwarzenberg Canal",
-        "Schwarzenbergischer Schwemmkanal",
-        "Schwarzenbergscher Schwemmkanal",
-        "Schwarzenbergkanaal",
-        "Schwarzenberg Alluvial Canal",
-        "Schwarzenberg-Schwemmkanal"
-      ],
-      "editorial_notes": "Samostatná globální památková destinace přesahující více obcí a státní hranici; nevytvářet pod ní městskou mateřskou stránku. Reprezentativní bod a mapový výřez: horní portál tunelu u Jeleních Vrchů, 48.8190775, 13.8729061, zoom 16 (souřadnice portálu uvedené v turistickém itineráři). Kanál navrhl lesní inženýr Josef Rosenauer; stavba začala roku 1789, starší úsek byl dokončen 1793 a druhá etapa s tunelem proběhla 1821–1823. Památkový katalog uvádí délku vlastní trasy 44,3 km; tunel byl původně dlouhý přibližně 419 m. Vodní cesta překonávala hlavní evropské rozvodí a umožňovala plavení dřeva z povodí Vltavy směrem k řece Große Mühl a Dunaji. Zdroje: https://www.pamatkovykatalog.cz/schwarzenbersky-plavebni-kanal-673017 ; https://www.npsumava.cz/dvouleta-rekonstrukce-casti-schwarzenberskeho-kanalu-je-hotova/ ; https://stvltava.lesycr.cz/realizovane-stavby/schwarzenbersky-plavebni-kanal/ ; https://www.schwarzenbergischer-schwemmkanal.at/cz/historii ; https://jiznimorava.tourism.cz/public/kapitola.phtml?kapitola=138965&lng=3 ; https://commons.wikimedia.org/wiki/File:GuentherZ_2005-04-24_0194_Jeleni_Vrchy_Schwarzenbergkanal_Tunneleingang.jpg",
-      "created_from": "seo_sequence_542"
-    },
-    {
-      "id": "at-engelhartszell",
-      "name": "Engelhartszell",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/engelhartszell",
-      "source_file": "functions/[lang]/places/austria/engelhartszell.js",
-      "coordinates": {
-        "lat": 48.505735,
-        "lon": 13.733079
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Engelhartszell",
-        "de": "Engelhartszell",
-        "en": "Engelhartszell",
-        "es": "Engelhartszell",
-        "fr": "Engelhartszell",
-        "it": "Engelhartszell",
-        "nl": "Engelhartszell"
-      },
-      "aliases": [
-        "Engelhartszell",
-        "Marktgemeinde Engelhartszell",
-        "Engelhartszell an der Donau",
-        "Engelhartszell, Oberösterreich",
-        "Engelhartszell, Upper Austria",
-        "Stift Engelszell",
-        "Engelszell",
-        "Mini-Donau",
-        "Engelhartszeller Donau-Welt"
-      ],
-      "editorial_notes": "Samostatná městská destinace Marktgemeinde Engelhartszell na pravém břehu horního Dunaje v okrese Schärding; parent_id=null, discovery_scope=global. Reprezentativní bod města: Marktplatz 61 / Marktgemeindeamt, 48.505735, 13.733079. Mapový výřez 48.502600, 13.733700, zoom 15 záměrně zahrnuje historické centrum, Stift Engelszell a sousední Engelhartszeller Donau-Welt s Mini-Donau. První písemná zmínka 27. 10. 1194 souvisí s mýtní stanicí; roku 1293 je místo doloženo jako trh a založeno cisterciácké opatství biskupem Wernhardem z Prambachu. Klášter byl zrušen 1786, trapisté se vrátili 1925 a Engelszell bylo povýšeno na opatství 1931. Rokokový klášterní kostel Nanebevzetí Panny Marie byl postaven 1754–1764, věž měří 76 m. Trappistická komunita skončila 2023; diecéze Linec převzala správu a areál v roce 2025, zatímco provoz gastronomie, pivovaru a výroby likérů pokračuje pod samostatným podnikem. Mini-Donau představuje šest úseků Dunaje od pramene k ústí, vodní hrací stanice a velké akvárium s dunajskými rybami včetně jeseterů. Hero foto: Engelhartszell - Stift Engelszell.jpg, Wolfgang Sauber, Wikimedia Commons, CC BY-SA 4.0, 1280×960. Zdroje: Marktgemeinde Engelhartszell – 725 Jahre Stift Engelszell & Markt Engelhartszell, https://www.engelhartszell.at/725_Jahre_Stift_Engelszell_Markt_Engelhartszell ; Marktgemeinde Engelhartszell – Engelhartszeller Donau-Welt täglich geöffnet, https://www.engelhartszell.at/Engelhartszeller_Donau-Welt_geoeffnet_ ; Marktgemeinde Engelhartszell – Wassererlebnis Mini-Donau, https://www.engelhartszell.at/1_Station_Donau-Welt_-_Wassererlebnis_Mini-Donau_1 ; Diözese Linz – Übernahme des Stiftes Engelszell, 28. 10. 2025, https://www.dioezese-linz.at/dl/nnMkJKJLonmmnJqx4kJK/2025_10_28_Zukunft_des_Stiftes_Engelszell_PA_pdf ; Oberösterreich Tourismus – Engelhartszell, https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001174/engelhartszell.html ; Wikimedia Commons – Engelhartszell - Stift Engelszell.jpg, https://commons.wikimedia.org/wiki/File:Engelhartszell_-_Stift_Engelszell.jpg",
-      "created_from": "SEO_SEQUENCE.md item 543; seven-language city landing page"
-    },
-    {
-      "id": "at-andorf",
-      "name": "Andorf",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/andorf",
-      "source_file": "functions/[lang]/places/austria/andorf.js",
-      "coordinates": {
-        "lat": 48.371525,
-        "lon": 13.577788
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Andorf",
-        "de": "Andorf",
-        "en": "Andorf",
-        "es": "Andorf",
-        "fr": "Andorf",
-        "it": "Andorf",
-        "nl": "Andorf"
-      },
-      "aliases": [
-        "Andorf",
-        "Marktgemeinde Andorf",
-        "Andorf, Oberösterreich",
-        "Andorf, Upper Austria",
-        "Innviertler Freilichtmuseum Brunnbauerhof",
-        "Brunnbauerhof",
-        "Großpichl",
-        "Ammandorf",
-        "Andorf im Innviertel"
-      ],
-      "editorial_notes": "Samostatná městská destinace Marktgemeinde Andorf v údolí řeky Pram v okrese Schärding, Horní Rakousko; parent_id=null, discovery_scope=global. Reprezentativní bod města: farní kostel sv. Štěpána, 48.371525, 13.577788; mapový výřez 48.371525, 13.577788, zoom 16. První doložená písemná zmínka o Andorfu a podobě názvu Ammandorf pochází z roku 1126. Obec byla povýšena na tržní městečko roku 1951. Farní kostel sv. Štěpána má gotický chór a spodní část věže; barokní loď postavil Georg Türk ze Schärdingu v letech 1760–1762. Innviertler Freilichtmuseum Brunnbauerhof se nachází v části Großpichl, na adrese Großpichl 4. Jde o typický čtyřstranný statek Innviertelu, jehož nejstarší část je starší než 200 let a zachovala se téměř v nezměněném stavebním stavu. V roce 1994 se stal prvním skanzenem Innviertelu a je součástí Pramtaler Museumsstraße. Hero fotografie: Andorf - Pfarrkirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×905. Zdroje: Marktgemeinde Andorf – Geschichte, https://www.andorf.ooe.gv.at/Andorfer_Vielfalt/Wissenswert/Geschichte ; Marktgemeinde Andorf – Zeittafel, https://www.andorf.ooe.gv.at/Zeittafel ; Marktgemeinde Andorf – Innviertler Freilichtmuseum Brunnbauerhof, https://www.andorf.ooe.gv.at/Kultur_Tourismus/Sehenswert_bestaunen/Brunnbauerhof ; Tourismusverein Andorf, https://tourismus-andorf.at/ ; Land Oberösterreich – Andorf, https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=20602 ; Bundesdenkmalamt – Denkmalliste Oberösterreich 2025, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/_Ober%C3%B6sterreich_DML_2025.pdf ; Wikimedia Commons – Andorf - Pfarrkirche.JPG, https://commons.wikimedia.org/wiki/File:Andorf_-_Pfarrkirche.JPG",
-      "created_from": "SEO_SEQUENCE.md item 544; seven-language city landing page"
-    },
-    {
-      "id": "at-roemerburgus-oberranna",
-      "name": "Römerburgus Oberranna",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/roemerburgus-oberranna",
-      "source_file": "functions/[lang]/places/austria/roemerburgus-oberranna.js",
-      "coordinates": {
-        "lat": 48.471383,
-        "lon": 13.77375
-      },
-      "parent_id": "at-engelhartszell",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Römerburgus Oberranna",
-        "de": "Römerburgus Oberranna",
-        "en": "Oberranna Roman Fort",
-        "es": "Fuerte romano de Oberranna",
-        "fr": "Fort romain d’Oberranna",
-        "it": "Forte romano di Oberranna",
-        "nl": "Romeins fort Oberranna"
-      },
-      "aliases": [
-        "Römerburgus Oberranna",
-        "Burgus Oberranna",
-        "Oberranna",
-        "Kleinkastell Oberranna",
-        "Oberranna – Kleinkastell",
-        "Stanacum",
-        "STANACUM",
-        "Roman Fort Oberranna",
-        "Roman burgus Oberranna",
-        "UNESCO Donaulimes Oberranna",
-        "Danube Limes Oberranna",
-        "Oberranna UNESCO World Heritage Site",
-        "Kleinkastell Oberranna UNESCO",
-        "Danube Limes Roman fort Oberranna"
-      ],
-      "editorial_notes": "Samostatná památková destinace v lokálním landmark clusteru města Engelhartszell; není městskou stránkou a nesmí vstupovat do globální evropské nearest-eight sítě. parent_id=at-engelhartszell, discovery_scope=local_cluster, local_discovery_mode=nearest_eight, local_discovery_group=landmarks. Adresa Oberranna 5, 4090 Engelhartszell, Rakousko. Reprezentativní souřadnice 48.471383, 13.773750; mapový výřez zoom 17. Pozdně antický burgus, možná známý jako STANACUM, byl vybudován přibližně před 1 700 lety jako pevný bod dunajského limesu. Téměř čtvercové jádro měřilo asi 18 × 18 m a v rozích mělo čtyři kruhové věže o průměru 8–10 m; z místa bylo možné sledovat Dunaj i vstup do údolí Ranna. Stavba vyhořela ještě v římské době; středověké budovy nad sutinami pomohly uchovat zdivo. Dnešní moderní ochranná stavba zpřístupňuje archeologické pozůstatky pomocí vyvýšené lávky. Oberranna je komponentou nadnárodní památky UNESCO Frontiers of the Roman Empire – The Danube Limes (Western Segment), zapsané roku 2021; UNESCO komponenta Oberranna – Kleinkastell, 1608ter-025. Hero foto: Burgus Oberranna Präsentation Schutzbau 2018.jpg, autor Veleius, Wikimedia Commons, CC0 1.0, originál 3264×2448; ověřený náhled 1280×960. Zdroje: Marktgemeinde Engelhartszell – Römerburgus Oberranna, https://www.engelhartszell.at/Roemerburgus_Oberranna_-_UNESCO-Weltkulturerbestaette ; OÖ Landes-Kultur GmbH – Römerburgus Oberranna, https://www.ooekultur.at/location-detail/r%C3%B6merburgus-oberranna ; Verbund Oberösterreichischer Museen – Römerburgus Oberranna, https://www.ooemuseen.at/museum/367-roemerburgus-oberranna-ooe-landes-kultur-gmbh ; UNESCO – Frontiers of the Roman Empire – The Danube Limes (Western Segment), https://whc.unesco.org/en/list/1608/maps/ ; UNESCO component documentation, https://whc.unesco.org/document/206855 ; Wikimedia Commons – Burgus Oberranna Präsentation Schutzbau 2018.jpg, https://commons.wikimedia.org/wiki/File:Burgus_Oberranna_Pr%C3%A4sentation_Schutzbau_2018.jpg",
-      "created_from": "SEO_SEQUENCE.md item 545; seven-language local landmark landing page"
-    },
-    {
-      "id": "at-bad-hall",
-      "name": "Bad Hall",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bad-hall",
-      "source_file": "functions/[lang]/places/austria/bad-hall.js",
-      "coordinates": {
-        "lat": 48.033403,
-        "lon": 14.208658
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Hall",
-        "de": "Bad Hall",
-        "en": "Bad Hall",
-        "es": "Bad Hall",
-        "fr": "Bad Hall",
-        "it": "Bad Hall",
-        "nl": "Bad Hall"
-      },
-      "aliases": [
-        "Bad Hall",
-        "Hall",
-        "Marktgemeinde Bad Hall",
-        "Bad Hall, Oberösterreich",
-        "Bad Hall, Upper Austria"
-      ],
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace a tradiční lázeňské město v okrese Steyr-Land, Horní Rakousko; není mateřskou stránkou pro okolní obce ani pro samostatné památky. Reprezentativní souřadnice 48.033403,14.208658 odpovídají neoklasicistní Trinkhalle v lázeňské čtvrti a mapový deep link používá zoom 16. Hall je písemně doloženo ve 12. století a tržní práva získalo roku 1287. Jódové vlastnosti místní slané vody vedly k otevření první soukromé léčebné lázně roku 1829; roku 1855 se Bad Hall stalo hornorakouskými zemskými lázněmi. Neoklasicistní Trinkhalle byla vystavěna roku 1873 a rozšířena v letech 1928–1930 podle návrhu Clemense Holzmeistera. Kurpark má přibližně 34 ha; Bad Hall získalo městská práva roku 2001. Hero fotografie: Bad Hall Kurpromenade Trinkhalle-1438.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 1280×720 thumbnail. Zdroje: Stadtgemeinde Bad Hall – https://www.bad-hall.ooe.gv.at/system/web/fakten.aspx ; Oberösterreich Tourismus – https://www.oberoesterreich.at/regionen/oesterreich-stadt-ort/detail/430001200/bad-hall.html ; Oberösterreich Tourismus – https://guide.oberoesterreich.at/oesterreich-poi/detail/430039807/gaestezentrum.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Bad_Hall_Kurpromenade_Trinkhalle-1438.jpg",
-      "created_from": "SEO_SEQUENCE.md item 546; seven-language city landing page"
-    },
-    {
-      "id": "at-weyer",
-      "name": "Weyer",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/weyer",
-      "source_file": "functions/[lang]/places/austria/weyer.js",
-      "coordinates": {
-        "lat": 47.857478,
-        "lon": 14.664486
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weyer",
-        "de": "Weyer",
-        "en": "Weyer",
-        "es": "Weyer",
-        "fr": "Weyer",
-        "it": "Weyer",
-        "nl": "Weyer"
-      },
-      "aliases": [
-        "Weyer",
-        "Weyer an der Enns",
-        "Weyer Markt",
-        "Marktgemeinde Weyer",
-        "Weyer, Oberösterreich"
-      ],
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace historického tržního jádra Weyer v okrese Steyr-Land, Horní Rakousko; nejde o mateřskou stránku všech míst v rozlehlé správní obci. Souřadnice 47.857478,14.664486 odpovídají historickému Marktplatz a bývalému Marktgericht (Rathaus, Marktplatz 8); mapa zoom 16. První písemná zmínka o Weyer je z roku 1259 při vysvěcení filiálního kostela sv. Jana; vévoda Albrecht III. potvrdil týdenní trh roku 1390. V 15. a 16. století bylo Weyer nazýváno „goldenes Märktl“ díky železářskému obchodu a hamrům. Dne 9. září 1532 byl trh vypleněn a vypálen. Wolf Egerer nechal Egererův zámek vystavět roku 1561; císař Ferdinand I. udělil trhu erb 2. května 1564. Hero fotografie: Weyer (OÖ) - Kirche.JPG, pohled na jihovýchodní stranu farního kostela sv. Jana Evangelisty; autor C.Stadler/Bwag, CC BY-SA 4.0, Wikimedia Commons, thumbnail 1280×900. Zdroje: Marktgemeinde Weyer – https://www.weyer.eu/Geschichte_Wappen ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-stadt-ort/detail/430001218/weyer.html ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-location/detail/430023137/egerer-castle-weyer.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Weyer_(O%C3%96)_-_Kirche.JPG",
-      "created_from": "SEO_SEQUENCE.md item 547; seven-language city landing page"
-    },
-    {
-      "id": "at-losenstein",
-      "name": "Losenstein",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/losenstein",
-      "source_file": "functions/[lang]/places/austria/losenstein.js",
-      "coordinates": {
-        "lat": 47.92597,
-        "lon": 14.43223
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Losenstein",
-        "de": "Losenstein",
-        "en": "Losenstein",
-        "es": "Losenstein",
-        "fr": "Losenstein",
-        "it": "Losenstein",
-        "nl": "Losenstein"
-      },
-      "aliases": [
-        "Losenstein",
-        "Losenstein im Ennstal",
-        "Marktgemeinde Losenstein",
-        "Losenstein, Oberösterreich",
-        "Burg Losenstein",
-        "Burgruine Losenstein",
-        "Losenstein Castle",
-        "Herrschaft Losenstein",
-        "Nagelschmiede Losenstein"
-      ],
-      "editorial_notes": "Samostatná městská destinace Losenstein v údolí Enže, okres Steyr-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o samostatnou stránku památky. Reprezentativní bod sídla 47.925970,14.432230; mapový výřez je vycentrován mezi historické jádro a hradní ostroh na 47.924900,14.434000, zoom 15. Hrad založili štýrští Otakarové kolem roku 1150, poprvé písemně doložen roku 1170. Roku 1252 získal Dietmar ze Steyru hrad a panství výměnou za město Steyr; jeho potomci přijali jméno Losenstein. Hrad byl opuštěn roku 1418, od poloviny 16. století chátral, roku 1692 přešel na Auerspergy a roku 1905 jej koupila Horní země k záchraně zdiva. Místní hřebíkářský cech měl řád už roku 1498. Hero fotografie: Losenstein - Burgruine.JPG, západní pohled na zříceninu hradu nad obcí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 1280×816. Zdroje: Burg Losenstein – Die Geschichte der Burg, https://www.burglosenstein.at/die-burg/die-geschichte-der-burg/ ; Gemeinde Losenstein – Zahlen und Fakten, https://www.losenstein.at/GEMEINDEAMT/Zahlen_und_Fakten ; Gemeinde Losenstein – Heimatbuch, https://losenstein.at/UNSER_LOSENSTEIN/Heimatbuch ; Bundesdenkmalamt – Denkmalliste Oberösterreich, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/O%C3%96_2024_5953POS_formatiert.pdf ; Wikimedia Commons – Losenstein - Burgruine.JPG, https://commons.wikimedia.org/wiki/File:Losenstein_-_Burgruine.JPG",
-      "created_from": "SEO_SEQUENCE.md item 548; seven-language city landing page"
-    },
-    {
-      "id": "at-garsten",
-      "name": "Garsten",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/garsten",
-      "source_file": "functions/[lang]/places/austria/garsten.js",
-      "coordinates": {
-        "lat": 48.02222,
-        "lon": 14.4078
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Garsten",
-        "de": "Garsten",
-        "en": "Garsten",
-        "es": "Garsten",
-        "fr": "Garsten",
-        "it": "Garsten",
-        "nl": "Garsten"
-      },
-      "aliases": [
-        "Garsten",
-        "Marktgemeinde Garsten",
-        "Garsten, Oberösterreich",
-        "Garsten Abbey",
-        "Stift Garsten",
-        "Benediktinerstift Garsten",
-        "Stiftskirche Garsten",
-        "Pfarrkirche Mariae Himmelfahrt Garsten"
-      ],
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace Marktgemeinde Garsten v okrese Steyr-Land, Horní Rakousko; nejde o samostatnou památkovou stránku klášterního kostela. Reprezentativní bod sídla 48.022220,14.407800; mapový výřez míří na bývalý klášterní kostel a historické jádro na 48.021600,14.407900, zoom 16. Garstina je doložena kolem roku 985; Otakar II. založil kolem roku 1080 kolegiátní klášter, který byl roku 1107 přeměněn na benediktinské opatství. Barokní přestavba kostela a kláštera začala roku 1677; kostel navrhl Pietro Francesco Carlone, po jeho smrti pokračovali synové Carlo Antonio a Giovanni Battista, na klášterních budovách pracoval také Jakob Prandtauer. Kostel byl vysvěcen roku 1693; interiér zdobí štuky, fresky a nizozemské gobelíny. Losensteinská kaple uchovává náhrobky šlechtického rodu. Klášter byl zrušen roku 1787 a od poloviny 19. století slouží jeho budovy jako věznice; kostel zůstal farním chrámem. Hero fotografie: Garsten Ehem.Klosterkirche Am Platzl (01).JPG, západní pohled na barokní průčelí bývalého klášterního kostela; autor Bodory Thomas, úprava jasu a kontrastu Bede735, Wikimedia Commons, CC BY-SA 3.0, ověřený náhled 960×1280. Zdroje: Marktgemeinde Garsten – Geschichte, https://www.garsten.at/Garsten_einst_und_jetzt ; Marktgemeinde Garsten – Benediktinerstift, https://www.garsten.eu/Benediktinerstift ; Oberösterreich Tourismus – Stiftskirche Garsten, https://www.oberoesterreich.at/oesterreich-poi/detail/401980/stiftskirche-garsten.html ; Stadtarchiv Steyr – Kloster Garsten, https://sais.steyr.gv.at/index.php/kloster-garsten ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Garsten_Ehem.Klosterkirche_Am_Platzl_(01).JPG",
-      "created_from": "SEO_SEQUENCE.md item 549; seven-language city landing page"
-    },
-    {
-      "id": "at-bad-leonfelden",
-      "name": "Bad Leonfelden",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bad-leonfelden",
-      "source_file": "functions/[lang]/places/austria/bad-leonfelden.js",
-      "coordinates": {
-        "lat": 48.52265,
-        "lon": 14.29294
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Leonfelden",
-        "de": "Bad Leonfelden",
-        "en": "Bad Leonfelden",
-        "es": "Bad Leonfelden",
-        "fr": "Bad Leonfelden",
-        "it": "Bad Leonfelden",
-        "nl": "Bad Leonfelden"
-      },
-      "aliases": [
-        "Bad Leonfelden",
-        "Leonfelden",
-        "Stadtgemeinde Bad Leonfelden",
-        "Kurort Bad Leonfelden",
-        "Bad Leonfelden, Oberösterreich",
-        "Bad Leonfelden, Upper Austria",
-        "Bad Leonfelden im Mühlviertel",
-        "Moorbad Leonfelden",
-        "Leonfelden Kurort",
-        "Moorheilbad Bad Leonfelden"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Bad Leonfelden v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické centrum u Rathaus/Hauptplatz: 48.52265,14.29294; mapový výřez zoom 16. Jméno Leonfelden je doloženo roku 1154; roku 1356 je místo doloženo jako trh s mýtem a soudní pravomocí. Solná cesta spojovala Podunají s Čechami. Po husitských vpádech získal trh kolem roku 1470 opevnění, jehož průběh připomíná Ringstraße. Franzensbad získal koncesi 28. dubna 1881; po první světové válce zanikl. Pět místních obyvatel roku 1960 iniciovalo obnovu rašelinných lázní; Leonfelden byl roku 1961 uznán lázeňským místem a roku 1962 získal jméno Bad Leonfelden. Městem je od roku 2001. Hero fotografie: Bad Leonfelden Hauptplatz Brunnen Linzer Straße.jpg, kašna na hlavním náměstí s pohledem do Linzer Straße; autor Geolina163, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×720. Zdroje: Stadtgemeinde Bad Leonfelden – Kurzgeschichte https://www.bad-leonfelden.ooe.gv.at/erLEBENswert/Wissenswertes/Geschichtliches ; Land Oberösterreich – Bad Leonfelden https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10502 ; Oberösterreich Tourismus – Moor to see https://www.oberoesterreich.at/aktivitaeten/ganzjaehrig/natur/moor-und-au/oesterreich-poi/detail/430016528/moor-to-see.html ; Oberösterreich Tourismus – Bad Leonfeldner Moor https://www.oberoesterreich.at/oesterreich-poi/detail/430024544/bad-leonfeldner-moor.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Leonfelden_Hauptplatz_Brunnen_Linzer_Stra%C3%9Fe.jpg",
-      "created_from": "SEO_SEQUENCE.md item 550; seven-language city landing page"
-    },
-    {
-      "id": "at-gallneukirchen",
-      "name": "Gallneukirchen",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/gallneukirchen",
-      "source_file": "functions/[lang]/places/austria/gallneukirchen.js",
-      "coordinates": {
-        "lat": 48.352539,
-        "lon": 14.41669
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gallneukirchen",
-        "de": "Gallneukirchen",
-        "en": "Gallneukirchen",
-        "es": "Gallneukirchen",
-        "fr": "Gallneukirchen",
-        "it": "Gallneukirchen",
-        "nl": "Gallneukirchen"
-      },
-      "aliases": [
-        "Gallneukirchen",
-        "Stadtgemeinde Gallneukirchen",
-        "Gallneukirchen, Oberösterreich",
-        "Gallneukirchen, Upper Austria",
-        "Gusenmarkt",
-        "Marktplatz Gallneukirchen",
-        "Stadtpfarrkirche St. Gallus",
-        "Evangelische Christuskirche"
-      ],
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace Gallneukirchen v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické náměstí s kostelem sv. Galluse: 48.352539,14.416690; mapový výřez zoom 16. Gallneukirchen je písemně doloženo roku 1125; farnost patrně existovala již v 9. století. Nedaleký hrad Riedegg byl založen roku 1145 a po staletí představoval světské mocenské centrum okolí. Kostel sv. Galluse získal dnešní gotickou podobu v 15. století, dokončení se uvádí roku 1467. Roku 1562 byla zavedena luterská víra; město zůstalo protestantské do roku 1625. Katolický kněz Martin Boos zde působil v letech 1806–1816 a jeho náboženské hnutí posílilo evangelickou komunitu, z níž vyrostla škola, sociální zařízení a Evangelisches Diakoniewerk. Evangelický Kristův kostel byl postaven roku 1905. V letech 1832–1872 obcí procházela koněspřežná železnice mezi Čechami a Lincem. Městský status získalo Gallneukirchen roku 2001. Hero fotografie: Gallneukirchen Marktplatz-6139.jpg, pohled na dlážděné náměstí, věž kostela sv. Galluse a historické domy; autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×639. Zdroje: Stadtgemeinde Gallneukirchen – Chronik/Geschichte, https://www.gallneukirchen.at/stadt_er_leben/Chronik/Geschichte ; Stadtgemeinde Gallneukirchen – Chronik English, https://www.gallneukirchen.ooe.gv.at/Chronik-english ; Stadtgemeinde Gallneukirchen – Sehenswürdigkeiten, https://www.gallneukirchen.ooe.gv.at/stadt_er_leben/Tourismus_Freizeit/Sehenswuerdigkeiten ; Stadtgemeinde Gallneukirchen – Katholische Kirche St. Gallus, https://www.gallneukirchen.at/Katholische_Kirche_St_Gallus_2 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Gallneukirchen_Marktplatz-6139.jpg Reprezentativní souřadnice jsou ověřeny podle geotagu fotografie náměstí; mapový výřez proto zachycuje skutečné historické jádro, nikoli administrativní střed širšího území.",
-      "created_from": "SEO_SEQUENCE.md item 551; seven-language city landing page"
-    },
-    {
-      "id": "at-steyregg",
-      "name": "Steyregg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/steyregg",
-      "source_file": "functions/[lang]/places/austria/steyregg.js",
-      "coordinates": {
-        "lat": 48.285847,
-        "lon": 14.373181
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Steyregg",
-        "de": "Steyregg",
-        "en": "Steyregg",
-        "es": "Steyregg",
-        "fr": "Steyregg",
-        "it": "Steyregg",
-        "nl": "Steyregg"
-      },
-      "aliases": [
-        "Steyregg",
-        "Stadt Steyregg",
-        "Steyregg, Oberösterreich",
-        "Steyregg, Upper Austria",
-        "Schloss Steyregg",
-        "Burg Steyregg",
-        "Stadtplatz Steyregg",
-        "Stadtmauer Steyregg"
-      ],
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace Steyregg v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod města je historický Stadtplatz: 48.285847,14.373181, souřadnice doložené záznamem Forum OÖ Geschichte pro městský model na Stadtplatz 12. Mapový výřez je samostatně vystředěn na Schloss Steyregg, objektová poloha 48.286660,14.371910, zoom 16 (Wikimedia Commons geodata). Hrad je v městské kronice doložen kolem roku 1150; město získalo tržní právo roku 1282 a městská práva roku 1482. Hrad nad městem historicky střežil dunajské a traunské vodní cesty. Dva požáry v letech 1770 a 1778 zničily velkou část původního areálu; v letech 2002–2004 byl zámek rozšířen a přeměněn na kulturní a společenské centrum s rytířským sálem a historickou zámeckou kaplí. V historickém jádru se dochovaly části městských hradeb, brána a městské náměstí; historický zážitkový okruh má 20 zastavení. Hero fotografie: Steyregg - Schloss.JPG, jihozápadní pohled na Schloss Steyregg; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Stadtgemeinde Steyregg – Stadtgeschichte, https://steyregg.at/Leben_in_Steyregg/Stadtportrait/Geschichte ; Stadtgemeinde Steyregg – Schloss Steyregg, https://www.steyregg.at/Schloss_Steyregg ; Schloss Steyregg – Geschichte, https://www.schloss-steyregg.at/geschichte-2/ ; Historischer Erlebnisweg, https://steyregg.at/Historischer_Erlebnisweg_der_Stadt_Steyregg ; Forum OÖ Geschichte – Stadtmodell Steyregg, https://www.ooegeschichte.at/forschung/kleindenkmal/110560 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Steyregg_-_Schloss.JPG"
-    },
-    {
-      "id": "at-ottensheim",
-      "name": "Ottensheim",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ottensheim",
-      "source_file": "functions/[lang]/places/austria/ottensheim.js",
-      "coordinates": {
-        "lat": 48.33217,
-        "lon": 14.17559
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ottensheim",
-        "de": "Ottensheim",
-        "en": "Ottensheim",
-        "es": "Ottensheim",
-        "fr": "Ottensheim",
-        "it": "Ottensheim",
-        "nl": "Ottensheim"
-      },
-      "aliases": [
-        "Ottensheim",
-        "Marktgemeinde Ottensheim",
-        "Ottensheim an der Donau",
-        "Ottensheim, Oberösterreich",
-        "Ottensheim, Upper Austria",
-        "Schloss Ottensheim",
-        "Marktplatz Ottensheim",
-        "Pfarrkirche St. Ägidius Ottensheim",
-        "Ottensheim ferry",
-        "Donaubad Ottensheim"
-      ],
-      "editorial_notes": "Samostatná městská destinace Marktgemeinde Ottensheim v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické jádro u farního kostela sv. Jiljí a Marktplatz: 48.332170,14.175590; poloha odpovídá geodatům kostela a bodu Marktplatz. Místo je písemně doloženo roku 1148; roku 1228 vévoda Leopold VI. potvrdil již existující tržní práva a udělil mýtní a celní svobody. Ottensheim je považován za nejstarší trh v Mühlviertelu. Zámek stojí na skalním ostrohu nad Dunajem; hrad byl od roku 1227 v držení Babenberků a roku 1527 jej Ferdinand I. daroval kancléři Niklasu Rabenhauptovi, který jej přestavěl na sídlo. Dnes je soukromý a veřejnosti nepřístupný. Pozdně gotický farní kostel sv. Jiljí se začal stavět roku 1467. Požár roku 1899 zničil přibližně 80 % budov městečka. Historický přívoz má dnešní podobu od roku 1964 a stále spojuje oba břehy; páteční trh na Marktplatz a promenáda u Dunaje patří k současnému životu města. Hero fotografie: Ottensheim - Ortsansicht (a).JPG, jihovýchodní pohled na město, Dunaj a Schloss Ottensheim v pozadí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Marktgemeinde Ottensheim – Ortsgeschichte, https://www.ottensheim.ooe.gv.at/system/web/fakten.aspx?detailonr=13403&menuonr=218489933&noseo=1 ; Marktgemeinde Ottensheim – Freizeitangebote/Schloss/Fähre, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Freizeitangebote ; Marktgemeinde Ottensheim – Pfarrkirche St. Ägidius, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Kirche ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Ottensheim_-_Ortsansicht_(a).JPG Map deep-link framing: historical centre and St. Ägidius church at zoom 16.",
-      "created_from": "SEO_SEQUENCE.md item 553; seven-language city landing page"
-    },
-    {
-      "id": "at-pesenbachtal-kerzenstein",
-      "name": "Pesenbachtal a Kerzenstein",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/pesenbachtal-kerzenstein",
-      "source_file": "functions/[lang]/places/austria/pesenbachtal-kerzenstein.js",
-      "coordinates": {
-        "lat": 48.387778,
-        "lon": 14.055
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pesenbachtal a Kerzenstein",
-        "de": "Pesenbachtal und Kerzenstein",
-        "en": "Pesenbach Valley and Kerzenstein",
-        "es": "Valle del Pesenbach y Kerzenstein",
-        "fr": "Vallée du Pesenbach et Kerzenstein",
-        "it": "Valle del Pesenbach e Kerzenstein",
-        "nl": "Pesenbachtal en Kerzenstein"
-      },
-      "aliases": [
-        "Pesenbachtal",
-        "Naturschutzgebiet Pesenbachtal",
-        "Pesenbach Valley",
-        "Kerzenstein",
-        "Kerzenstein Pesenbachtal",
-        "Pesenbachtal-Kerzenstein",
-        "Pesenbachklamm"
-      ],
-      "editorial_notes": "Samostatná společná přírodní destinace spojující chráněné údolí Pesenbachu a jeho nejvýraznější skalní útvar Kerzenstein; nejde o město ani podstránku Feldkirchen an der Donau a nemá mateřskou stránku. Pesenbachtal leží na jižním okraji Českého masivu v Horním Rakousku; přírodní rezervací bylo vyhlášeno roku 1963 a má přibližně 250 ha. Potok vytvořil úzké erozní údolí v tvrdých horninách (Weinsberger Granit a hrubozrnná rula); v korytě jsou tůně, kaskády, malé vodopády, Blaue Gasse a Teufelsbottiche. Kerzenstein je přibližně 12,5 m vysoká skalní formace, symbol rezervace. Reprezentativní bod 48.387778,14.055000 odpovídá lokalitě Kerzenstein uvedené ve vodohospodářském průzkumu Pesenbachu; mapový výřez zoom 14. Klasická okružní trasa Pesenbachtal–Kerzenstein vychází od Waldbad Bad Mühllacken; oficiální turistické informace uvádějí horský charakter značené stezky, nutnost jistého kroku, kondice a pevné obuvi a absenci zimní údržby. Po silných deštích a povodních mohou být části stezky hůře průchodné. Hero fotografie: Feldkirchen ad Donau Bad Mühllacken Pesenbachtal Kerzenstein-9609.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 960×1443. Zdroje: Land Oberösterreich – Naturschutzdatenbank Pesenbachtal https://e-gov.ooe.gv.at/ndbinternet/NDBInternetGenisysDetail.jsp?genisysInventarNr=N022&mod=Gen ; Marktgemeinde Feldkirchen an der Donau – Pesenbachtal https://www.feldkirchen-donau.at/Pesenbachtal_Naturschutzgebiet ; Donau Oberösterreich – Rastplatz Kerzenstein https://www.oberoesterreich.at/regionen/donauregion/oesterreich-poi/detail/430002423/rastplatz-kerzenstein.html ; Oberösterreich Tourismus – Pesenbachtal-Kerzenstein https://www.oberoesterreich.at/oesterreich-tour/detail/430008105/pesenbachtal-kerzenstein.html ; Kerzenstein coordinates reference: Fischotter im Mühlviertel, Pesenbach/Kerzenstein location https://www.ybbs-aesche.at/wp-content/uploads/2015/02/Fischotter_Kranz_2003.pdf ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Feldkirchen_ad_Donau_Bad_M%C3%BChllacken_Pesenbachtal_Kerzenstein-9609.jpg",
-      "created_from": "SEO_SEQUENCE.md item 554; seven-language standalone natural-place landing page"
-    },
-    {
-      "id": "at-schwanenstadt",
-      "name": "Schwanenstadt",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/schwanenstadt",
-      "source_file": "functions/[lang]/places/austria/schwanenstadt.js",
-      "coordinates": {
-        "lat": 48.05425,
-        "lon": 13.772583
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schwanenstadt",
-        "de": "Schwanenstadt",
-        "en": "Schwanenstadt",
-        "es": "Schwanenstadt",
-        "fr": "Schwanenstadt",
-        "it": "Schwanenstadt",
-        "nl": "Schwanenstadt"
-      },
-      "aliases": [
-        "Schwanenstadt",
-        "Schwanenstadt Oberösterreich",
-        "Schwanenstadt Upper Austria",
-        "Stadt Schwanenstadt",
-        "Schwanenstadt Austria",
-        "Tergolape"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Vöcklabruck v Horním Rakousku; nemá mateřskou stránku a účastní se globální evropské sítě. Historické jádro a reprezentativní mapový bod jsou u průjezdní městské věže Stadtturm, 48.05425,13.772583; zoom 17. Schwanenstadt získal městská práva 11. srpna 1627 od Adama hraběte z Herberstorffu; město připravuje připomenutí 400 let v roce 2027. Osídlení sahá do římské doby; stanice Tergolape je spojována s oblastí, přesná poloha zůstává nejistá. Historický Stadtplatz, Rathaus a Stadtturm jsou památkově chráněné; věž dnes hostí výstavy. Stadtpfarrkirche St. Michael byla vysvěcena roku 1902 v novogotickém slohu podle návrhu Matthäuse Schlagera; její věž měří 78 m a uvnitř je pozdně gotická Madona kolem roku 1470. Pausinger-Villa hostí Heimatmuseum s archeologickými nálezy. Dvanáct malovaných dřevěných postav Franzosenzaun v Traunfallgasse připomíná ostřelování města roku 1809. Hero fotografie: Schwanenstadt Stadttor.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0, 960×1388. Zdroje: Stadtgemeinde Schwanenstadt – Stadtpfarrkirche St. Michael https://www.schwanenstadt.at/Stadtpfarrkirche_St_Michael ; Stadtgemeinde Schwanenstadt – 400 Jahre Schwanenstadt https://www.schwanenstadt.at/400_Jahre_Schwanenstadt_1 ; Stadtgemeinde Schwanenstadt – Franzosenzaun https://www.schwanenstadt.at/Franzosenzaun ; Regionalinfo/Statistik Austria https://regionalinfo.at/gemeinden/schwanenstadt/ ; Oberösterreich Tourismus https://guide.oberoesterreich.at/en/oesterreich-stadt-ort/detail/430001283/schwanenstadt.html ; Bundesdenkmalamt https://www.bda.gv.at/dam/jcr%3A620622dd-6804-4974-bd0e-d9769d180e33/O%C3%96_2024_5953POS_formatiert.pdf#page=167 ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Schwanenstadt_Stadttor.JPG",
-      "created_from": "SEO_SEQUENCE.md item 555; seven-language city landing page"
     }
   ],
   "version": 890
