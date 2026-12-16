@@ -2,6 +2,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/grieskirchen'
+// Included in the shared seven-locale destination page contract.
 const DESTINATION_ID = 'at-grieskirchen'
 const CENTER = { lat: '48.23426', lon: '13.83127', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

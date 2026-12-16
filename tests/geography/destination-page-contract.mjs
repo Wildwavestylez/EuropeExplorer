@@ -12,6 +12,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/gmunden.js', slug: '/places/austria/gmunden', name: 'Gmunden', lat: '47.918284', lon: '13.799291', mapLat: '47.918284', mapLon: '13.799291', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/freistadt.js', slug: '/places/austria/freistadt', name: 'Freistadt', lat: '48.5113', lon: '14.5048', mapLat: '48.5113', mapLon: '14.5048', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/eferding.js', slug: '/places/austria/eferding', name: 'Eferding', lat: '48.30858', lon: '14.02339', mapLat: '48.30858', mapLon: '14.02339', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/grieskirchen.js', slug: '/places/austria/grieskirchen', name: 'Grieskirchen', lat: '48.23426', lon: '13.83127', mapLat: '48.23426', mapLon: '13.83127', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'austria/weissensee.js', slug: '/places/austria/weissensee', name: 'Weißensee', lat: '46.71795', lon: '13.29024', mapLat: '46.71795', mapLon: '13.29024', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bad-kleinkirchheim.js', slug: '/places/austria/bad-kleinkirchheim', name: 'Bad Kleinkirchheim', lat: '46.813762', lon: '13.792475', mapLat: '46.813762', mapLon: '13.792475', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
