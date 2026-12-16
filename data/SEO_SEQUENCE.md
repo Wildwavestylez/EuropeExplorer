@@ -542,7 +542,7 @@ První společně potvrzené destinace v pořadí výroby:
 525. Enns — HOTOVO
 526. Ansfelden – včetně odkazu na Antona Brucknera — HOTOVO
 527. Leonding — HOTOVO
-528. Traun
+528. Traun — HOTOVO
 529. St. Florian – včetně Stift St. Florian, Schloss Hohenbrunn a Sumerauerhof
 530. Wilhering – včetně Stift Wilhering
 531. Grein – historické město, Greinburg a Stadttheater
