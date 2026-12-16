@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-aschach-an-der-donau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "de": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "en": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "es": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "it": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-grieskirchen",
+        "name": "Grieskirchen",
+        "route": "/places/austria/grieskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-freistadt",
+        "name": "Freistadt",
+        "route": "/places/austria/freistadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ]
+  }
+}

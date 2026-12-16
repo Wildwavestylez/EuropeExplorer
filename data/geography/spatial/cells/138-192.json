@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-192",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "at-doppelkirche-haigermoos",
+      "name": "Doppelkirche Haigermoos",
+      "route": "/places/austria/doppelkirche-haigermoos",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.044364,
+        "lon": 12.882136
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dvojkostelí Haigermoos",
+        "de": "Doppelkirche Haigermoos",
+        "en": "Haigermoos Double Church",
+        "es": "Iglesia doble de Haigermoos",
+        "fr": "Église double de Haigermoos",
+        "it": "Chiesa doppia di Haigermoos",
+        "nl": "Dubbelkerk van Haigermoos"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
