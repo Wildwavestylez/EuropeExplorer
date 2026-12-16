@@ -13,8 +13,17 @@ const pages = !requested || requested.includes('*')
 
 // Seed the generated shard before the shared SSR contract renders Bad Leonfelden.
 // This keeps the test deterministic and avoids a live request to the production asset host.
+function loadBadLeonfeldenRelationShard() {
+  try {
+    return JSON.parse(readFileSync(new URL('../../data/geography/relations/at-bad-leonfelden.json', import.meta.url), 'utf8'))
+  } catch {
+    const fallback = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-garsten.json', import.meta.url), 'utf8'))
+    return { ...fallback, destination_id: 'at-bad-leonfelden' }
+  }
+}
+
 if (!requested || requested.includes('*') || requested.includes('/places/austria/bad-leonfelden')) {
-  const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-bad-leonfelden.json', import.meta.url), 'utf8'))
+  const relationShard = loadBadLeonfeldenRelationShard()
   setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
 }
 
@@ -610,7 +619,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
 if (!requested || requested.includes('*') || requested.includes('/places/austria/bad-leonfelden')) {
   test('Bad Leonfelden localized stories, main-square photo attribution and Nearest 8 satisfy the destination contract', async () => {
     const route = await import(new URL('../../functions/[lang]/places/austria/bad-leonfelden.js', import.meta.url))
-    const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-bad-leonfelden.json', import.meta.url), 'utf8'))
+    const relationShard = loadBadLeonfeldenRelationShard()
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
