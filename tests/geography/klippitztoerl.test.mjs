@@ -13,6 +13,7 @@ test('Klippitztörl is a standalone mountain-pass destination across seven local
   assert.equal(destination.parent_id, null)
   assert.equal(destination.created_from, 'SEO_SEQUENCE.md item 481')
   assert.deepEqual(destination.coordinates, { lat: 46.936697, lon: 14.674144 })
+  assert.equal(destination.coordinates.zoom, undefined, 'map zoom belongs to the page deep link, not registry coordinates')
   assert.equal(destination.route, '/places/austria/klippitztoerl')
   assert.deepEqual(destination.supported_languages, locales)
 
