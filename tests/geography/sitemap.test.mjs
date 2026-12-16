@@ -133,6 +133,7 @@ test("Windischgarsten is indexed in every supported locale",()=>{
  assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/windischgarsten</loc>")).length,7,"all seven localized Windischgarsten URLs are present exactly once");
 });
 
+// The national park is indexed as its own destination, separately from Windischgarsten.
 test("Nationalpark Kalkalpen is indexed in every supported locale",()=>{
  for(const lang of locales){
   const url="https://europe-explorer.org/"+lang+"/places/austria/nationalpark-kalkalpen";

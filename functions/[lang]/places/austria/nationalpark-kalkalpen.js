@@ -2,6 +2,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE='https://europe-explorer.org'
 const SLUG='/places/austria/nationalpark-kalkalpen'
+// Standalone protected-area destination; it is not a parent page for a nearby town.
 const DESTINATION_ID='at-nationalpark-kalkalpen'
 const CENTER={lat:'47.79',lon:'14.3736',zoom:'11'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
