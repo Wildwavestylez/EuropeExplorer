@@ -8,7 +8,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/upper-austria'
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg/960px-Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg/960px-Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt,_Austria.jpg",
   "author": "Gopavasanth",
   "license": "CC BY 4.0",
