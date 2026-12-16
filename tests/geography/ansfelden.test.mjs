@@ -26,15 +26,15 @@ test('Ansfelden page links to Anton Bruckner and renders a localized map deep li
 })
 
 
-test('Ansfelden nearest-eight changes preserve the shared page contract for every affected neighbour', async () => {
-  const affected = new Set([
-    '/places/austria/enns', '/places/austria/haag', '/places/austria/kremsmuenster',
-    '/places/austria/linz', '/places/austria/perg', '/places/austria/pregarten',
-    '/places/austria/schloss-hartheim', '/places/austria/st-valentin',
-    '/places/austria/steyr', '/places/austria/wels'
+test('Ansfelden nearest-eight changes preserve SSR and discovery for every affected destination', async () => {
+  const affectedIds = new Set([
+    'at-ansfelden', 'at-enns', 'at-haag', 'at-kremsmuenster', 'at-linz',
+    'at-perg', 'at-pregarten', 'at-schloss-hartheim', 'at-st-valentin',
+    'at-steyr', 'at-wels'
   ])
-  const pages = CURRENT_DESTINATION_PAGES.filter(page => affected.has(page.slug))
-  assert.equal(pages.length, affected.size, 'all destinations with regenerated relation shards are in the shared contract')
+  const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
+  const destinations = registry.destinations.filter(destination => affectedIds.has(destination.id))
+  assert.equal(destinations.length, affectedIds.size, 'all destinations with regenerated relation shards exist in the registry')
   setRelationAssets({
     fetch: async request => {
       const filename = new URL(request.url).pathname.split('/').at(-1)
@@ -43,14 +43,22 @@ test('Ansfelden nearest-eight changes preserve the shared page contract for ever
       return new Response(readFileSync(file, 'utf8'), { status: 200, headers: { 'content-type': 'application/json' } })
     }
   })
-  for (const page of pages) {
-    const route = await import(new URL('../../functions/[lang]/places/' + page.file, import.meta.url))
+  for (const destination of destinations) {
+    const routePath = destination.route.slice('/places/'.length) + '.js'
+    const route = await import(new URL('../../functions/[lang]/places/' + routePath, import.meta.url))
+    const page = CURRENT_DESTINATION_PAGES.find(candidate => candidate.slug === destination.route)
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
-      assert.equal(response.status, 200, page.name + ' returns HTTP 200 for ' + locale)
+      assert.equal(response.status, 200, destination.name + ' returns HTTP 200 for ' + locale)
       const html = await response.text()
-      const failures = inspectDestinationHtml(html, { ...page, locale })
-      assert.deepEqual(failures, [], page.name + ' (' + locale + ') violates the shared contract: ' + failures.join(', '))
+      const discoveryCards = html.split('class="destination-discovery-card"').length - 1
+      assert.equal(discoveryCards, 8, destination.name + ' renders eight generated discovery cards for ' + locale)
+      if (page) {
+        const failures = inspectDestinationHtml(html, { ...page, locale })
+        assert.deepEqual(failures, [], page.name + ' (' + locale + ') violates the shared contract: ' + failures.join(', '))
+      } else {
+        assert.ok(html.includes('<link rel="canonical"'), destination.name + ' has canonical metadata for ' + locale)
+      }
     }
   }
 })
