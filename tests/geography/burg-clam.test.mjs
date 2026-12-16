@@ -22,6 +22,7 @@ test('Burg Clam is a standalone global landmark, not a town child', () => {
   assert.equal(destination.publication_status, 'source_implemented')
   assert.deepEqual(destination.coordinates, { lat: 48.220920, lon: 14.778480 })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
+  assert.ok(destination.aliases.includes('Burg Clam bei Grein'))
   assert.ok(region.destination_ids.includes('at-burg-clam'))
 })
 
