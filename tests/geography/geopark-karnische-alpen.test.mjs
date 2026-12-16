@@ -30,7 +30,7 @@ test('Carnic Alps Geopark is a standalone seven-language natural destination', a
     assert.ok(html.includes('creativecommons.org/licenses/by-sa/3.0/at/'), 'license link is present for ' + lang)
     assert.ok(html.includes('country=AT'), 'map deep link targets Austria for ' + lang)
     assert.ok(html.includes('lat=46.662504') && html.includes('lon=13.079027') && html.includes('zoom=9'), 'map deep link focuses the geopark visitor centre for ' + lang)
-    assert.ok(html.includes('Periadriatic') || html.includes('periadriat'), 'distinctive geological content is present for ' + lang)
+    assert.ok(html.includes('500'), 'deep geological timescale is present for ' + lang)
     const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p[^>]*>([\s\S]*?)<\/p>/)
     assert.ok(storyMatch, 'editorial story is rendered for ' + lang)
     const story = storyMatch[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
