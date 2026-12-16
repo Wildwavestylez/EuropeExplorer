@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-aigen-schlaegl",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögener Schlinge",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "de": [
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögener Schlinge",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "en": [
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögen Oxbow",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "es": [
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Meandro de Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Méandre de Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "it": [
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Meandro di Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögenbocht",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-aschach-an-der-donau",
+        "name": "Aschach an der Donau",
+        "route": "/places/austria/aschach-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ]
+  }
+}

@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-aigen-schlaegl",
+      "name": "Aigen-Schlägl",
+      "route": "/places/austria/aigen-schlaegl",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.645978,
+        "lon": 13.971228
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aigen-Schlägl",
+        "de": "Aigen-Schlägl",
+        "en": "Aigen-Schlägl",
+        "es": "Aigen-Schlägl",
+        "fr": "Aigen-Schlägl",
+        "it": "Aigen-Schlägl",
+        "nl": "Aigen-Schlägl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-altheim",
       "name": "Altheim",
       "route": "/places/austria/altheim",
