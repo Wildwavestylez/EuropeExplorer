@@ -500,7 +500,7 @@ První společně potvrzené destinace v pořadí výroby:
 483. Horní Rakousko – regionální rozcestník — HOTOVO
 484. Linz — HOTOVO
 485. Steyr — HOTOVO
-486. Wels
+486. Wels — HOTOVO
 487. Braunau am Inn
 488. Eferding
 489. Freistadt
