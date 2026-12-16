@@ -60,3 +60,27 @@ test('Ferlach has seven complete SSR pages, story length and verified photo attr
     assert.ok(length >= 700 && length <= 800, locale + ': story length ' + length)
   }
 })
+
+const affectedNeighborIds = [
+  'at-bodental-meerauge',
+  'at-klagenfurt-am-woerthersee',
+  'at-maria-saal',
+  'at-maria-woerth',
+  'at-sankt-veit-an-der-glan',
+  'at-tscheppaschlucht',
+  'at-volkermarkt'
+]
+
+test('Ferlach is reflected in every changed neighboring nearest-eight shard', () => {
+  for (const neighborId of affectedNeighborIds) {
+    const shard = JSON.parse(readFileSync(new URL('../../data/geography/relations/' + neighborId + '.json', import.meta.url), 'utf8'))
+    assert.equal(shard.destination_id, neighborId)
+    for (const locale of locales) {
+      const links = shard.locales?.[locale]
+      assert.equal(links?.length, 8, neighborId + ' ' + locale + ': exactly eight nearest destinations')
+      assert.ok(links.some(link => link.id === id && link.route === slug), neighborId + ' ' + locale + ': Ferlach is linked')
+      const distances = links.map(link => link.distance_km)
+      assert.deepEqual(distances, [...distances].sort((a, b) => a - b), neighborId + ' ' + locale + ': nearest-first order')
+    }
+  }
+})
