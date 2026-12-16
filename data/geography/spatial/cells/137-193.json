@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+      "name": "Malta Hochalmstraße a Kölnbreinsperre – společná destinace",
+      "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.079,
+        "lon": 13.338
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malta Hochalmstraße a Kölnbreinsperre",
+        "de": "Malta Hochalmstraße und Kölnbreinsperre",
+        "en": "Malta High Alpine Road and Kölnbrein Dam",
+        "es": "Carretera alpina de Malta y presa de Kölnbrein",
+        "fr": "Route alpine de Malta et barrage de Kölnbrein",
+        "it": "Strada alpina di Malta e diga di Kölnbrein",
+        "nl": "Malta Hochalmstraße en Kölnbreindam"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-salzburg",
       "name": "Salzburg",
       "route": "/places/austria/salzburg",
