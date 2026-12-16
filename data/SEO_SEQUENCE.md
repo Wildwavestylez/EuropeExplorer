@@ -531,7 +531,7 @@ První společně potvrzené destinace v pořadí výroby:
 514. Gosauseen a Gosaukamm – společná destinace — HOTOVO
 515. Almtal – Almsee a Cumberland Wildpark — HOTOVO
 516. Peuerbach — HOTOVO
-517. Bad Schallerbach
+517. Bad Schallerbach — HOTOVO
 518. Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg
 519. Schloss Aistersheim
 520. Kremsmünster – včetně Stift Kremsmünster
