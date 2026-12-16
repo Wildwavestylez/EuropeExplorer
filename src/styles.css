@@ -497,3 +497,33 @@
   .welcome-actions .welcome-options{grid-template-columns:1fr;gap:9px;margin:0}
   .welcome-actions .welcome-foot{margin-top:24px}
 }
+
+
+/* Welcome actions: compact separation and one consistent card treatment. */
+@media(max-width:700px){
+  .welcome-actions{padding-top:12px}
+}
+.welcome-actions .welcome-option,
+.welcome-actions .welcome-search,
+.welcome-actions .welcome-real{
+  border:1px solid #34495a;
+  background:#17283a;
+  color:#e9edf0;
+  box-shadow:none;
+}
+.welcome-actions .welcome-option:hover,
+.welcome-actions .welcome-search:hover,
+.welcome-actions .welcome-real:hover{
+  border-color:#c18d57;
+  background:#1d3144;
+}
+.welcome-actions .welcome-real .welcome-icon,
+.welcome-actions .welcome-option .welcome-icon{
+  border-color:#496071;
+  background:#1b2c3d;
+  color:#f2a65a;
+}
+.welcome-actions .welcome-real strong,
+.welcome-actions .welcome-option strong{color:#f4f1e9}
+.welcome-actions .welcome-real small,
+.welcome-actions .welcome-option small{color:#91a2ae}
