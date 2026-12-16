@@ -540,7 +540,7 @@ První společně potvrzené destinace v pořadí výroby:
 523. Nationalpark Kalkalpen — HOTOVO
 524. Spital am Pyhrn — HOTOVO
 525. Enns — HOTOVO
-526. Ansfelden – včetně odkazu na Antona Brucknera
+526. Ansfelden – včetně odkazu na Antona Brucknera — HOTOVO
 527. Leonding
 528. Traun
 529. St. Florian – včetně Stift St. Florian, Schloss Hohenbrunn a Sumerauerhof
