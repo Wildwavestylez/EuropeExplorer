@@ -466,7 +466,7 @@ První společně potvrzené destinace v pořadí výroby:
 449. Maria Saal – poutní areál a katedrála — HOTOVO
 450. Ferlach — HOTOVO
 451. Wörthersee – korutanské jezero a jeho letoviska — HOTOVO
-452. Friesach
+452. Friesach — HOTOVO
 453. Althofen
 454. Burg Hochosterwitz
 455. Dom zu Gurk
