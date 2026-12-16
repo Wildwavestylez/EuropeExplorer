@@ -528,7 +528,7 @@ První společně potvrzené destinace v pořadí výroby:
 511. St. Wolfgang im Salzkammergut — HOTOVO
 512. Traunkirchen — HOTOVO
 513. Dachstein Krippenstein — HOTOVO
-514. Gosauseen a Gosaukamm – společná destinace
+514. Gosauseen a Gosaukamm – společná destinace — HOTOVO
 515. Almtal – Almsee a Cumberland Wildpark
 516. Peuerbach
 517. Bad Schallerbach
