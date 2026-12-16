@@ -42,7 +42,7 @@ const LANGS = {
     "back": "Zpět na Horní Rakousko",
     "storyTitle": "Mýto, obchod a kámen na břehu Dunaje",
     "landmarksHeading": "Památky a místa Mauthausenu",
-    "landmarksIntro": "Samostatné průvodce významnými místy města budeme přidávat postupně.",
+    "landmarksIntro": "Samostatný průvodce památníkem připomíná historii někdejšího koncentračního tábora a jeho dnešní vzdělávací poslání.",
     "storyLink": "Oficiální historie obce",
     "tourismLink": "Historické centrum a jeho památky",
     "story": "Mauthausen vyrostl na křižovatce dunajské obchodní trasy a cesty se solí a železem, která odtud pokračovala na sever do Čech a na Moravu. Babenberkové tu na konci 10. století zřídili mýtní stanici. Osada Muthusen je doložena roku 1208, jako svobodný trh roku 1335. Z mýta vznikl bohatý dunajský trh. Jeho srdcem je Marktplatz se středověkým pranýřem a starými platany. Nad centrem stojí pozdně gotický kostel sv. Mikuláše z poloviny 15. století; románský karner sv. Barbory uchovává fresky kolem roku 1260. Na skalním výběžku u řeky nechal Lasla von Prag kolem roku 1492 postavit vodní hrad Pragstein. Později proslul Mauthausen těžbou granitu. Zdejší kámen se používal na ulice, mosty i základy staveb v Linci, Vídni a Budapešti. Centrum dodnes vypráví o říčním obchodu a kameni."
@@ -63,7 +63,7 @@ const LANGS = {
     "back": "Zurück nach Oberösterreich",
     "storyTitle": "Maut, Handel und Stein an der Donau",
     "landmarksHeading": "Sehenswürdigkeiten und Orte in Mauthausen",
-    "landmarksIntro": "Eigene Führer zu den wichtigsten Orten des Marktes werden schrittweise ergänzt.",
+    "landmarksIntro": "Ein eigener Führer zur Gedenkstätte erläutert die Geschichte des ehemaligen Konzentrationslagers und den heutigen Bildungsauftrag.",
     "storyLink": "Offizielle Ortsgeschichte",
     "tourismLink": "Historisches Mauthausen und seine Bauwerke",
     "story": "Mauthausen entstand am Schnittpunkt der Donauroute und der Salz- und Eisenstraße, die nach Norden Richtung Böhmen und Mähren führte. Die Babenberger errichteten hier gegen Ende des 10. Jahrhunderts eine Mautstelle. Die Siedlung „Muthusen“ ist 1208 erwähnt, als freier Markt 1335. Aus dem Zollplatz wurde ein wohlhabender Donaumarkt. Im Zentrum liegt der Marktplatz mit spätgotischem Pranger und Platanen. Oberhalb steht die Pfarrkirche St. Nikolaus aus der Mitte des 15. Jahrhunderts; das romanische Karner-Heiligtum der hl. Barbara bewahrt Fresken um 1260. Um 1492 ließ Lasla von Prag auf einem Felsen an der Donau das Wasserschloss Pragstein errichten. Später prägten Granitsteinbrüche den Ort. Mauthausener Granit wurde in Linz, Wien und Budapest verbaut. Der Ort erzählt von Handel."
@@ -84,7 +84,7 @@ const LANGS = {
     "back": "Back to Upper Austria",
     "storyTitle": "Tolls, trade and stone on the Danube",
     "landmarksHeading": "Landmarks and places in Mauthausen",
-    "landmarksIntro": "Dedicated guides to the town’s most significant places will be added gradually.",
+    "landmarksIntro": "A dedicated guide to the memorial explores the former concentration camp and its role as a place of remembrance and education.",
     "storyLink": "Official town history",
     "tourismLink": "Historic Mauthausen and its buildings",
     "story": "Mauthausen grew where the Danube trading route met a southern salt-and-iron road leading north towards Bohemia and Moravia. The Babenbergs established a toll station here in the late tenth century. The settlement, recorded as “Muthusen” in 1208, appears as a free market in 1335. It became a prosperous Danube market town. Its heart is the square, with a late-Gothic pillory and old plane trees. The parish church of St Nicholas dates from the mid-fifteenth century; St Barbara’s Romanesque charnel chapel has frescoes from around 1260. Around 1492, Lasla von Prag built Pragstein Castle on a rocky outcrop by the river. Later, granite quarrying shaped local life. Mauthausen stone was used in buildings across Austria and beyond. The old town still reflects river trade and stoneworking."
@@ -105,7 +105,7 @@ const LANGS = {
     "back": "Volver a Alta Austria",
     "storyTitle": "Peajes, comercio y piedra junto al Danubio",
     "landmarksHeading": "Monumentos y lugares de Mauthausen",
-    "landmarksIntro": "Las guías independientes de los lugares más destacados se incorporarán gradualmente.",
+    "landmarksIntro": "Una guía propia del memorial presenta la historia del antiguo campo y su actual labor educativa.",
     "storyLink": "Historia oficial del municipio",
     "tourismLink": "Mauthausen histórico y sus edificios",
     "story": "Mauthausen creció donde la ruta comercial del Danubio se cruzaba con el camino de la sal y el hierro que conducía hacia Bohemia y Moravia. Los Babenberg establecieron aquí una aduana a finales del siglo X. El asentamiento, citado como «Muthusen» en 1208, aparece como mercado libre en 1335. Se convirtió en un próspero mercado danubiano. Su corazón es la plaza, con una picota tardogótica y plátanos. La iglesia de San Nicolás data de mediados del siglo XV; el osario de Santa Bárbara conserva frescos de hacia 1260. Alrededor de 1492, Lasla von Prag mandó construir el castillo de Pragstein sobre un promontorio junto al río. Después, las canteras de granito marcaron la economía local y su piedra llegó a Linz, Viena y Budapest. El casco antiguo conserva la memoria del comercio fluvial."
@@ -126,7 +126,7 @@ const LANGS = {
     "back": "Retour en Haute-Autriche",
     "storyTitle": "Péage, commerce et pierre au bord du Danube",
     "landmarksHeading": "Monuments et lieux de Mauthausen",
-    "landmarksIntro": "Des guides dédiés aux lieux les plus importants de la ville seront ajoutés progressivement.",
+    "landmarksIntro": "Un guide dédié au mémorial présente l’histoire de l’ancien camp et sa mission pédagogique actuelle.",
     "storyLink": "Histoire officielle de la commune",
     "tourismLink": "Mauthausen historique et ses bâtiments",
     "story": "Mauthausen s’est développé au croisement de la route commerciale du Danube et de la route du sel et du fer vers la Bohême et la Moravie. Les Babenberg y établirent un péage à la fin du Xe siècle. Le lieu, nommé « Muthusen », est mentionné en 1208 et attesté comme marché libre en 1335. Il devint un marché danubien prospère. Son cœur est la place, avec son pilori gothique tardif et ses platanes. L’église Saint-Nicolas date du milieu du XVe siècle ; l’ossuaire Sainte-Barbe conserve des fresques vers 1260. Vers 1492, Lasla von Prag fit bâtir le château de Pragstein sur un rocher au bord du fleuve. Plus tard, le granit des carrières locales servit aux rues et aux ponts de Linz, Vienne et Budapest. Le centre ancien rappelle le commerce fluvial et la taille de la pierre."
@@ -147,7 +147,7 @@ const LANGS = {
     "back": "Torna in Alta Austria",
     "storyTitle": "Pedaggi, commerci e pietra sul Danubio",
     "landmarksHeading": "Monumenti e luoghi di Mauthausen",
-    "landmarksIntro": "Le guide dedicate ai luoghi più importanti della città saranno aggiunte gradualmente.",
+    "landmarksIntro": "Una guida dedicata al memoriale racconta la storia dell’ex campo e la sua attuale missione educativa.",
     "storyLink": "Storia ufficiale del comune",
     "tourismLink": "Mauthausen storico e i suoi edifici",
     "story": "Mauthausen nacque all’incrocio tra la rotta commerciale del Danubio e la strada del sale e del ferro diretta verso Boemia e Moravia. I Babenberg vi istituirono un pedaggio alla fine del X secolo. L’insediamento, citato come «Muthusen» nel 1208, compare come libero mercato nel 1335. Divenne un prospero mercato danubiano. Il cuore è la piazza, con la gogna tardogotica e i platani. La chiesa di San Nicola risale alla metà del XV secolo; l’ossario di Santa Barbara conserva affreschi del 1260 circa. Verso il 1492 Lasla von Prag fece costruire il castello d’acqua di Pragstein su uno sperone presso il fiume. In seguito il granito locale fu impiegato a Linz, Vienna e Budapest. Il centro storico racconta il commercio fluviale e la lavorazione della pietra."
@@ -168,7 +168,7 @@ const LANGS = {
     "back": "Terug naar Opper-Oostenrijk",
     "storyTitle": "Tol, handel en steen aan de Donau",
     "landmarksHeading": "Bezienswaardigheden en plekken in Mauthausen",
-    "landmarksIntro": "Speciale gidsen voor de belangrijkste plekken van de plaats worden geleidelijk toegevoegd.",
+    "landmarksIntro": "Een aparte gids voor het monument belicht de geschiedenis van het voormalige kamp en de huidige educatieve opdracht.",
     "storyLink": "Officiële dorpsgeschiedenis",
     "tourismLink": "Historisch Mauthausen en zijn gebouwen",
     "story": "Mauthausen groeide waar de handelsroute over de Donau kruiste met een zout- en ijzerroute naar Bohemen en Moravië. De Babenbergers vestigden hier aan het einde van de tiende eeuw een tolpost. De plaats wordt in 1208 vermeld als ‘Muthusen’ en in 1335 als vrije markt. Zo ontstond een welvarende handelsplaats aan de Donau. Het hart is het marktplein met een laatgotische schandpaal en platanen. De kerk van Sint-Nicolaas dateert uit het midden van de vijftiende eeuw; het knekelhuis van Sint-Barbara bewaart fresco’s van omstreeks 1260. Rond 1492 liet Lasla von Prag op een rotspunt aan de rivier het waterkasteel Pragstein bouwen. Later werd graniet belangrijk; de steen uit Mauthausen kwam terecht in Linz, Wenen en Boedapest. Het oude centrum vertelt over handel en steenbewerking."
