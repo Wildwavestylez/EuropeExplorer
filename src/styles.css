@@ -440,3 +440,60 @@
 
 /* Keep the welcome landscape visible higher on the mobile welcome screen. */
 @media(max-width:700px){.welcome-screen{background-position:center 72%}}
+
+
+/* Welcome layout v2: hero image is a dedicated upper panel; actions sit below it. */
+.welcome-screen{
+  min-height:calc(100vh - 76px);
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  background:#0c1926;
+  overflow:hidden;
+}
+.welcome-hero{
+  position:relative;
+  isolation:isolate;
+  min-height:390px;
+  padding:clamp(54px,8vh,92px) 9% 52px;
+  display:flex;
+  align-items:center;
+  background:
+    linear-gradient(90deg,rgba(8,20,30,.82) 0%,rgba(8,20,30,.54) 52%,rgba(8,20,30,.18) 100%),
+    linear-gradient(0deg,rgba(8,20,30,.18),rgba(8,20,30,.12)),
+    url('/images/map-layers/europe-explorer-hero.webp') center 43% / cover no-repeat;
+}
+.welcome-hero .welcome-copy{max-width:760px}
+.welcome-actions{
+  position:relative;
+  z-index:1;
+  padding:28px 9% 24px;
+  background:linear-gradient(180deg,#101f2d 0%,#0c1926 100%);
+}
+.welcome-actions .welcome-options{
+  max-width:940px;
+  margin:0 auto;
+}
+.welcome-actions .welcome-foot{
+  max-width:940px;
+  margin:28px auto 0;
+}
+.welcome-actions .welcome-message{max-width:940px;margin:12px auto 0}
+.welcome-screen>.welcome-hero .welcome-orbit{pointer-events:none}
+@media(max-width:700px){
+  .welcome-screen{min-height:calc(100dvh - 58px - env(safe-area-inset-top));padding:0}
+  .welcome-hero{
+    min-height:350px;
+    padding:48px 20px 34px;
+    align-items:flex-start;
+    background:
+      linear-gradient(90deg,rgba(8,20,30,.78),rgba(8,20,30,.36)),
+      linear-gradient(0deg,rgba(8,20,30,.20),rgba(8,20,30,.08)),
+      url('/images/map-layers/europe-explorer-hero.webp') center 43% / cover no-repeat;
+  }
+  .welcome-hero .welcome-copy{max-width:100%}
+  .welcome-actions{padding:20px 20px 24px}
+  .welcome-actions .welcome-options{grid-template-columns:1fr;gap:9px;margin:0}
+  .welcome-actions .welcome-foot{margin-top:24px}
+}
