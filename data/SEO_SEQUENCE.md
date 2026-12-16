@@ -484,7 +484,7 @@ První společně potvrzené destinace v pořadí výroby:
 467. Dreiländereck – trojmezí Rakousko–Slovinsko–Itálie — HOTOVO
 468. Terra Mystica a Terra Montana – společná destinace — HOTOVO
 469. Bunkermuseum Wurzenpass — HOTOVO
-470. Rosegg – zámek, Tierpark a labyrint
+470. Rosegg – zámek, Tierpark a labyrint — HOTOVO
 471. Bleiburg
 472. Eberndorf
 473. Bad Eisenkappel (Eisenkappel-Vellach)
