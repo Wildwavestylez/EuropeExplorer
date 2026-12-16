@@ -501,7 +501,7 @@ První společně potvrzené destinace v pořadí výroby:
 484. Linz — HOTOVO
 485. Steyr — HOTOVO
 486. Wels — HOTOVO
-487. Braunau am Inn
+487. Braunau am Inn — HOTOVO
 488. Eferding
 489. Freistadt
 490. Gmunden
