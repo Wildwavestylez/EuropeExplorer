@@ -38,7 +38,7 @@ const LANGS = {
     "storyTitle": "Pod hradem se skrývá mnohem starší příběh",
     "factLabel": "Věděli jste?",
     "fact": "V květnu 2024 byla na Schlossbergu otevřena vyhlídková plošina Jauntalblick ze skla a oceli přímo nad strmou skalní stěnou.",
-    "imageAlt": "Letecký pohled na Griffen a vápencový Schlossberg se zříceninou hradu.",
+    "imageAlt": "Letecký pohled na městečko Griffen, vápencový Schlossberg a hradní zříceninu na jeho vrcholu.",
     "back": "Zpět na Korutany",
     "story": "Griffen je malé korutanské městečko, jehož podobu určuje nápadný vápencový Schlossberg. Už roku 822 se zdejší sídlo objevuje v listinách jako Crivina, tehdy majetek kláštera v Innichenu. Středověký Griffen vyrůstal ve stínu hradu, který bamberští biskupové vybudovali jako opěrný bod na cestě do údolí Lavanttal; poprvé je písemně doložen roku 1160. Ještě starší příběh ukrývá nitro kopce. V jeskyni se našly kosti jeskynních medvědů, obřích jelenů a srstnatých nosorožců i stopy dávného lidského osídlení. Jeskyně byla zpřístupněna roku 1956 a její barevné krápníky patří k nejvýraznějším přírodním zvláštnostem Korutan. Nad městem zůstávají hradní ruiny, zatímco v opatství Stift Griffen připomíná místní původ spisovatele Petera Handkeho."
   },
