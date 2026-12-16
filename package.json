@@ -22,7 +22,8 @@
     "geography:photos:check": "node scripts/geography/generate-destination-photos.mjs --check",
     "predev": "node scripts/geography/copy-relations-to-public.mjs && node scripts/geography/build-seo-map-export.mjs",
     "geography:seo-map:build": "node scripts/geography/build-seo-map-export.mjs",
-    "geography:seo-map:check": "node scripts/geography/build-seo-map-export.mjs --check"
+    "geography:seo-map:check": "node scripts/geography/build-seo-map-export.mjs --check",
+    "indexnow:submit": "node scripts/indexnow-submit.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
