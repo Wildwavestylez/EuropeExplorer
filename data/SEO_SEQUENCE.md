@@ -472,7 +472,7 @@ První společně potvrzené destinace v pořadí výroby:
 455. Dom zu Gurk — HOTOVO
 456. Millstätter See a Stift Millstatt – společná destinace — HOTOVO
 457. Weißensee — HOTOVO
-458. Bad Kleinkirchheim
+458. Bad Kleinkirchheim — HOTOVO
 459. Gmünd in Kärnten
 460. Malta Hochalmstraße a Kölnbreinsperre – společná destinace
 461. Raggaschlucht
