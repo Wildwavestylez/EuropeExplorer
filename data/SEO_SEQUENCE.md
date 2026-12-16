@@ -512,7 +512,7 @@ První společně potvrzené destinace v pořadí výroby:
 495. Rohrbach-Berg — HOTOVO
 496. Schärding — HOTOVO
 497. Vöcklabruck — HOTOVO
-498. Altheim
+498. Altheim — HOTOVO
 499. Mattighofen
 500. Doppelkirche Haigermoos
 501. Aschach an der Donau
