@@ -597,6 +597,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bad-eisenkappel.js', slug: '/places/austria/bad-eisenkappel', name: 'Bad Eisenkappel', lat: '46.486803', lon: '14.593232', mapLat: '46.486803', mapLon: '14.593232', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },  { file: 'austria/feistritz-ob-bleiburg.js', slug: '/places/austria/feistritz-ob-bleiburg', name: 'Feistritz ob Bleiburg', lat: '46.57882', lon: '14.74368', mapLat: '46.57882', mapLon: '14.74368', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/griffen.js', slug: '/places/austria/griffen', name: 'Griffen', lat: '46.70444', lon: '14.73278', mapLat: '46.70396', mapLon: '14.73067', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bad-st-leonhard-im-lavanttal.js', slug: '/places/austria/bad-st-leonhard-im-lavanttal', name: 'Bad St. Leonhard im Lavanttal', lat: '46.963203', lon: '14.789860', mapLat: '46.9630', mapLon: '14.7950', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/st-andrae-im-lavanttal.js', slug: '/places/austria/st-andrae-im-lavanttal', name: 'St. Andrä im Lavanttal', lat: '46.76829', lon: '14.81991', mapLat: '46.76506', mapLon: '14.82304', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
 
