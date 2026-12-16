@@ -285,6 +285,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-traunkirchen",
+      "name": "Traunkirchen",
+      "route": "/places/austria/traunkirchen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.845858,
+        "lon": 13.791616
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traunkirchen",
+        "de": "Traunkirchen",
+        "en": "Traunkirchen",
+        "es": "Traunkirchen",
+        "fr": "Traunkirchen",
+        "it": "Traunkirchen",
+        "nl": "Traunkirchen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
