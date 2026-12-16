@@ -571,7 +571,7 @@ První společně potvrzené destinace v pořadí výroby:
 554. Pesenbachtal a Kerzenstein – společná přírodní destinace — HOTOVO
 555. Schwanenstadt — HOTOVO
 556. Attnang-Puchheim — HOTOVO
-557. Mondsee – historické městečko včetně baziliky sv. Michaela, bývalého kláštera a muzeí
+557. Mondsee – historické městečko včetně baziliky sv. Michaela, bývalého kláštera a muzeí — HOTOVO
 558. St. Georgen im Attergau
 559. Frankenmarkt
 560. Vöcklamarkt
