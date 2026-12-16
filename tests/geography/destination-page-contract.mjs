@@ -593,6 +593,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/bunkermuseum-wurzenpass.js', slug: '/places/austria/bunkermuseum-wurzenpass', name: 'Bunkermuseum Wurzenpass', lat: '46.53523', lon: '13.74665', mapLat: '46.53523', mapLon: '13.74665', entityType: 'Museum', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/rosegg.js', slug: '/places/austria/rosegg', name: 'Rosegg', lat: '46.591494', lon: '14.024287', mapLat: '46.591494', mapLon: '14.024287', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bleiburg.js', slug: '/places/austria/bleiburg', name: 'Bleiburg', lat: '46.589648', lon: '14.798373', mapLat: '46.589648', mapLon: '14.798373', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/eberndorf.js', slug: '/places/austria/eberndorf', name: 'Eberndorf', lat: '46.592570', lon: '14.640700', mapLat: '46.592570', mapLon: '14.640700', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -1,5 +1,5 @@
 {
-  "registry_version": 955,
+  "registry_version": 956,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -33205,6 +33205,53 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 471",
       "editorial_notes": "Samostatná městská destinace v jižních Korutanech u slovinské hranice; nikoli mateřská stránka pro samostatné památky. Německé a slovinské jazykové a kulturní tradice se zde prolínají. První písemná zmínka 1228, městská práva kolem 1325, obnovení práv 1370. Wiesenmarkt má privilegium z roku 1393. Morová epidemie 1715, barokní Pestsäule vztyčena 1724; požár 1739 zničil velkou část města. Werner Berg Museum otevřeno 1968 a věnováno malíři Werneru Bergovi (1904–1981), jehož tvorba zachycuje krajinu a lidi jižních Korutan. Freyungsbrunnen od Kiki Kogelnik na hlavním náměstí. Mapový střed: Hauptplatz, 46.589648,14.798373, zoom 17. Hero fotografie: Bleiburg Hauptplatz 01.jpg, Johann Jaritz, Wikimedia Commons, CC BY-SA 3.0, 3872×2592. Zdroje: https://www.bleiburg.gv.at/geschichte/ ; https://www.bleiburg.gv.at/kunst-und-kultur/ ; https://www.bleiburg.gv.at/museen/ ; https://www.kaernten.at/reiseziele/orte/bleiburg/ ; https://www.wernerberg.museum/ ; https://commons.wikimedia.org/wiki/File:Bleiburg_Hauptplatz_01.jpg"
+    },
+    {
+      "id": "at-eberndorf",
+      "name": "Eberndorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eberndorf",
+      "source_file": "functions/[lang]/places/austria/eberndorf.js",
+      "coordinates": {
+        "lat": 46.59257,
+        "lon": 14.6407
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eberndorf",
+        "de": "Eberndorf",
+        "en": "Eberndorf",
+        "es": "Eberndorf",
+        "fr": "Eberndorf",
+        "it": "Eberndorf",
+        "nl": "Eberndorf"
+      },
+      "aliases": [
+        "Eberndorf",
+        "Dobrla vas",
+        "Eberndorf/Dobrla vas",
+        "Marktgemeinde Eberndorf",
+        "Eberndorf, Carinthia",
+        "Eberndorf, Austria"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 472",
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v jižních Korutanech, nikoli mateřská stránka pro samostatné památky. Slovinský název: Dobrla vas. Někdejší klášter je poprvé doložen roku 1106; původně augustiniánský klášter, roku 1604 přešel k jezuitům, po zrušení řádu majetek nakonec získali benediktini ze St. Paul im Lavanttal. Areál s kostelem Nanebevzetí Panny Marie a arkádovým nádvořím je kulturním centrem. Konají se zde Südkärntner Sommerspiele a Jauntaler Salamifest. Přírodní rezervace Sablatnigmoor má přibližně 100 ha; oficiální regionální turistický portál uvádí 170 druhů ptáků, obojživelníků, hmyzu a vzácných rostlin. Blízko leží Gösselsdorfer See. Mapový střed: Stift Eberndorf / Kirchplatz, 46.592570,14.640700, zoom 17. Hero fotografie: Eberndorf, monastery 04.jpg, Ajznponar, Wikimedia Commons, CC0 1.0, 3200×1800. Zdroje: https://www.eberndorf.at/unsere-marktgemeinde/wissenswertes/geschichte ; https://www.eberndorf.info/das-stift/ ; https://www.kaernten.at/reiseziele/orte/eberndorf/ ; https://commons.wikimedia.org/wiki/File:Eberndorf,_monastery_04.jpg"
     }
   ],
   "version": 865
