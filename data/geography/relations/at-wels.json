@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-wels",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Bazilika Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 58
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 65
+      }
+    ],
+    "de": [
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basilika Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 58
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 65
+      }
+    ],
+    "en": [
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Sonntagberg Basilica",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 58
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 65
+      }
+    ],
+    "es": [
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basílica de Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 58
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 65
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basilique de Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 58
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 65
+      }
+    ],
+    "it": [
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basilica di Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 58
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 65
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basiliek Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 58
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 65
+      }
+    ]
+  }
+}

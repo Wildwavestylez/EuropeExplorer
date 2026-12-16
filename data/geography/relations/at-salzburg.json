@@ -11,69 +11,11 @@
         "distance_km": 83
       },
       {
-        "id": "at-heiligenblut-am-grossglockner",
-        "name": "Heiligenblut am Großglockner",
-        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 86
-      },
-      {
-        "id": "at-liezen",
-        "name": "Liezen",
-        "route": "/places/austria/liezen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 92
-      },
-      {
-        "id": "at-groppensteinschlucht",
-        "name": "Groppensteinschlucht",
-        "route": "/places/austria/groppensteinschlucht",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 96
-      },
-      {
-        "id": "at-raggaschlucht",
-        "name": "Raggaschlucht",
-        "route": "/places/austria/raggaschlucht",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 97
-      },
-      {
-        "id": "at-steyr",
-        "name": "Steyr",
-        "route": "/places/austria/steyr",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 106
-      },
-      {
-        "id": "at-gmuend-in-kaernten",
-        "name": "Gmünd in Kärnten",
-        "route": "/places/austria/gmuend-in-kaernten",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 106
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 108
-      }
-    ],
-    "de": [
-      {
-        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
-        "name": "Malta Hochalmstraße und Kölnbreinsperre",
-        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
-        "country_code": "AT",
-        "type": "destination_cluster",
         "distance_km": 83
       },
       {
@@ -123,14 +65,72 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 106
+      }
+    ],
+    "de": [
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße und Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 83
       },
       {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 108
+        "distance_km": 83
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppensteinschlucht",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 96
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Raggaschlucht",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
       }
     ],
     "en": [
@@ -140,6 +140,14 @@
         "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
         "country_code": "AT",
         "type": "destination_cluster",
+        "distance_km": 83
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 83
       },
       {
@@ -189,14 +197,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 106
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 108
       }
     ],
     "es": [
@@ -206,6 +206,14 @@
         "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
         "country_code": "AT",
         "type": "destination_cluster",
+        "distance_km": 83
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 83
       },
       {
@@ -255,14 +263,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 106
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 108
       }
     ],
     "fr": [
@@ -272,6 +272,14 @@
         "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
         "country_code": "AT",
         "type": "destination_cluster",
+        "distance_km": 83
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 83
       },
       {
@@ -321,14 +329,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 106
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 108
       }
     ],
     "it": [
@@ -338,6 +338,14 @@
         "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
         "country_code": "AT",
         "type": "destination_cluster",
+        "distance_km": 83
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 83
       },
       {
@@ -387,14 +395,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 106
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 108
       }
     ],
     "nl": [
@@ -404,6 +404,14 @@
         "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
         "country_code": "AT",
         "type": "destination_cluster",
+        "distance_km": 83
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 83
       },
       {
@@ -453,14 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 106
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 108
       }
     ]
   }

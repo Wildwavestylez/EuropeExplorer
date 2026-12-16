@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-wels",
+      "name": "Wels",
+      "route": "/places/austria/wels",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.15698,
+        "lon": 14.02549
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wels",
+        "de": "Wels",
+        "en": "Wels",
+        "es": "Wels",
+        "fr": "Wels",
+        "it": "Wels",
+        "nl": "Wels"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-ceske-budejovice",
       "name": "České Budějovice",
       "route": "/places/czechia/ceske-budejovice",
