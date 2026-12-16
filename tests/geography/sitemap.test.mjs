@@ -132,3 +132,12 @@ test("Windischgarsten is indexed in every supported locale",()=>{
  }
  assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/windischgarsten</loc>")).length,7,"all seven localized Windischgarsten URLs are present exactly once");
 });
+
+test("Nationalpark Kalkalpen is indexed in every supported locale",()=>{
+ for(const lang of locales){
+  const url="https://europe-explorer.org/"+lang+"/places/austria/nationalpark-kalkalpen";
+  assert.ok(sitemap.includes("<loc>"+url+"</loc>"),"missing sitemap URL "+url);
+  assert.equal(sitemap.split("<loc>"+url+"</loc>").length-1,1,"duplicate sitemap URL "+url);
+ }
+ assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/nationalpark-kalkalpen</loc>")).length,7,"all seven localized Nationalpark Kalkalpen URLs are present exactly once");
+});
