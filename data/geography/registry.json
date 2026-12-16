@@ -1,7 +1,7 @@
 {
-  "registry_version": 983,
+  "registry_version": 984,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T10:00:00.000Z",
+  "updated_at": "2026-12-16T10:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34390,7 +34390,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Braunau, Innviertel, Horní Rakousko; nejde o mateřskou stránku okresu ani podstránku jiné obce. Reprezentativní bod města: 48.25154, 13.23406; mapový výřez Stadtzentrum, zoom 17. Město má doložené římské venkovské usedlosti v okolí včetně lokality Weirading. Jméno Altheim je poprvé písemně doloženo roku 903. Dne 6. 7. 1581 udělil bavorský vévoda Vilém V. obci tržní práva a znak. Místní farní kostel sv. Vavřince má barokní štukovou výzdobu z roku 1737 a varhany z roku 1845. Od roku 1989 se využívá sirná termální voda z hloubky přibližně 2 300 m pro geotermální vytápění. V roce 2003 získal Altheim právo označovat se jako město po místním referendu, v němž pro návrh hlasovalo 69 % voličů. Hero fotografie: Pfarrkirche, Altheim 2.jpg, autor Thomas Ledl, Wikimedia Commons, CC BY-SA 4.0, 6775×6153. Zdroje: Stadtgemeinde Altheim – Wissenswertes https://www.altheim.ooe.gv.at/UNSER_ALTHEIM/Wissenswertes ; Oberösterreich Tourismus – Altheim https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430000880/altheim.html ; Land Oberösterreich – Geschichte und Geografie Altheim https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=20401 ; Wikimedia Commons – Pfarrkirche, Altheim 2.jpg https://commons.wikimedia.org/wiki/File:Pfarrkirche,_Altheim_2.jpg",
       "created_from": "SEO_SEQUENCE.md item 498; seven-language city landing page"
+    },
+    {
+      "id": "at-mattighofen",
+      "name": "Mattighofen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mattighofen",
+      "source_file": "functions/[lang]/places/austria/mattighofen.js",
+      "coordinates": {
+        "lat": 48.106667,
+        "lon": 13.149444
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mattighofen",
+        "de": "Mattighofen",
+        "en": "Mattighofen",
+        "es": "Mattighofen",
+        "fr": "Mattighofen",
+        "it": "Mattighofen",
+        "nl": "Mattighofen"
+      },
+      "aliases": [
+        "Mattighofen, Oberösterreich",
+        "Mattighofen, Upper Austria",
+        "Mattighofen, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Braunau, Innviertel, Horní Rakousko; nejde o mateřskou stránku okresu ani podstránku jiné obce. Reprezentativní mapový bod v historickém centru u Stadtplatz / Propsteipfarrkirche: 48.106667, 13.149444; zoom 16. Osídlení oblasti dokládají nálezy z doby halštatské a římské. Roku 757 zde vznikla královská falc; roku 1007 byl Mattiggau darován bamberskému biskupství. Zámek Mattighofen je písemně doložen roku 788 jako vévodský hospodářský dvůr; dnešní italsky ovlivněnou podobu získal roku 1799. Stadtplatz je dlouhý přes 300 metrů a má barevné vysoké štítové fasády typické pro styl Inn-Salzach, které historicky pomáhaly omezovat šíření požárů. Roku 1436 založil rytíř Hans Kuchler kolegiátní kapitulu; roku 1986 bylo Mattighofen povýšeno na město. Hlavní fotografie: Pfarrkirche Mattighofen 2025.jpg, autor Gartxoak, Wikimedia Commons, CC BY-SA 4.0, 1280×964. Zdroje: Stadtgemeinde Mattighofen – Geschichtliches https://www.mattighofen.at/Tourismus_Kultur_Sport/Mattighofen/Geschichtliches ; Stadtgemeinde Mattighofen – Sehenswürdigkeiten https://www.mattighofen.at/Tourismus_Kultur_Sport/Mattighofen/Sehenswuerdigkeiten ; Oberösterreich Tourismus – Mattighofen https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430000900/mattighofen.html ; Wikimedia Commons – Pfarrkirche Mattighofen 2025.jpg https://commons.wikimedia.org/wiki/File:Pfarrkirche_Mattighofen_2025.jpg",
+      "created_from": "SEO_SEQUENCE.md item 499; seven-language city landing page"
     }
   ],
-  "version": 877
+  "version": 878
 }

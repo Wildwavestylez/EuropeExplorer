@@ -620,6 +620,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'austria/altheim.js', slug: '/places/austria/altheim', name: 'Altheim', lat: '48.25154', lon: '13.23406', mapLat: '48.25154', mapLon: '13.23406', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
+  { file: 'austria/mattighofen.js', slug: '/places/austria/mattighofen', name: 'Mattighofen', lat: '48.106667', lon: '13.149444', mapLat: '48.106667', mapLon: '13.149444', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
