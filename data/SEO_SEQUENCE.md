@@ -577,7 +577,7 @@ První společně potvrzené destinace v pořadí výroby:
 560. Vöcklamarkt — HOTOVO
 561. Attersee – jezero a kulturní krajina Attergau — HOTOVO
 562. Mondsee – jezero a jeho přírodní krajina — HOTOVO
-563. Marchtrenk
+563. Marchtrenk — HOTOVO
 564. Stadl-Paura – včetně Dreifaltigkeitskirche a tradice solné plavby
 565. Lambach – včetně Stift Lambach a románských fresek
 566. Wildon – historické městečko a hradní zřícenina

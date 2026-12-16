@@ -659,6 +659,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-marchtrenk",
+      "name": "Marchtrenk",
+      "route": "/places/austria/marchtrenk",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.199016,
+        "lon": 14.129956
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marchtrenk",
+        "de": "Marchtrenk",
+        "en": "Marchtrenk",
+        "es": "Marchtrenk",
+        "fr": "Marchtrenk",
+        "it": "Marchtrenk",
+        "nl": "Marchtrenk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-mauthausen",
       "name": "Mauthausen",
       "route": "/places/austria/mauthausen",
