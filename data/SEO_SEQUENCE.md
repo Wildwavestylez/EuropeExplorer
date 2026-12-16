@@ -520,7 +520,7 @@ První společně potvrzené destinace v pořadí výroby:
 503. Schloss Hartheim — HOTOVO
 504. Pregarten — HOTOVO
 505. Bad Zell — HOTOVO
-506. Bad Ischl
+506. Bad Ischl — HOTOVO
 507. Laakirchen
 508. Hallstatt
 509. Bad Goisern am Hallstättersee
