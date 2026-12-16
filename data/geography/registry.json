@@ -1,7 +1,7 @@
 {
   "registry_version": 1050,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -37647,6 +37647,54 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 567; seven-language destination landing page",
       "editorial_notes": "Historická Marktgemeinde Ehrenhausen an der Weinstraße v okrese Leibnitz v jižním Štýrsku, u Mury poblíž slovinských hranic a na vstupu do Südsteirische Weinstraße. Historické centrum s Marktplatzem, Schloss Ehrenhausen (první písemná zmínka 1240, přestavba kolem 1552 a vazby na Eggenbergy) a farním kostelem pozdně barokního charakteru (1752–1755). Na umělé terase Schlossbergu stojí manýristické mauzoleum Ruprechta von Eggenberg, císařského polního velitele a vítěze bitvy u Sisaku 1593. Stavba započala kolem 1609 podle konceptu připisovaného Giovannimu Pietru de Pomis, budována Johannem Walterem; pokračovala po přerušení a byla dokončena s výzdobou 1680–1691, vysvěcena 1693. Centrální půdorys, kupole, portál jako vítězný oblouk a monumentální sochy strážců hrobky. Reprezentativní mapový bod 46.7255,15.5865, zoom 16 na historické centrum a mausoleum. Hero foto: Thomas Dietrich, Wikimedia Commons, Mausoleum Ehrenhausen.jpg, public domain; exact original image URL verified from Commons file page. Sources: https://www.ehrenhausen-gv.at/ ; https://www.ehrenhausen-gv.at/ortsarchiv/ ; https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Ausflugsziele/Mausoleum-der-Eggenberger_isd_60569 ; https://www.steiermark.com/de/Suedsteiermark/Staedte-Orte/Ehrenhausen-an-der-Weinstrasse-Oesterreich_c_841522 ; https://denkmalfreunde.com/eggenberger-mausoleum/ ; https://www.aeiou.at/aeiou.encyclop.e/e251585.htm ; https://commons.wikimedia.org/wiki/File:Mausoleum_Ehrenhausen.jpg"
+    },
+    {
+      "id": "at-gamlitz",
+      "name": "Gamlitz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gamlitz",
+      "source_file": "functions/[lang]/places/austria/gamlitz.js",
+      "coordinates": {
+        "lat": 46.72,
+        "lon": 15.553
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gamlitz",
+        "de": "Gamlitz",
+        "en": "Gamlitz",
+        "es": "Gamlitz",
+        "fr": "Gamlitz",
+        "it": "Gamlitz",
+        "nl": "Gamlitz"
+      },
+      "aliases": [
+        "Gamlitz, Steiermark",
+        "Gamlitz, Styria",
+        "Gamlitz, Austria",
+        "Marktgemeinde Gamlitz",
+        "Schloss Gamlitz",
+        "Südsteirische Weinstraße",
+        "Gomilica"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 568; seven-language historical wine-town landing page",
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde Gamlitz) v okrese Leibnitz v jižním Štýrsku, v údolí Gamlitzbach nedaleko slovinských hranic. Pravěké osídlení dokládají kamenné nástroje a keltské mohyly; římské náhrobní kameny jsou zazděné do vnější stěny farního kostela. Název má slovanský původ, souvisí s gomila (pahorek/mohyla). První písemná zmínka kolem 1100, statky v oblasti darovány benediktinskému klášteru sv. Pavla v Lavanttal. Schloss Gamlitz je památkově chráněný zámek/obytná stavba; současná struktura zejména 17.–18. století, historicky měnil vlastníky a v 19. století sloužil jako jezdecká kasárna. Obec získala status Marktgemeinde roku 1959, znak s hroznem na listu révy odkazuje na vinařství. Gamlitz je jednou z největších vinařských obcí Štýrska a leží na Südsteirische Weinstraße; okolí nabízí vinice, vinné hostince, turistické a cyklistické trasy, Weinmuseum a Motorikpark. Mapový bod 46.7200,15.5530, zoom 16 na historické centrum a Schloss Gamlitz. Hero photo: Wolfgang Glock, Wikimedia Commons, Gamlitz Schloss 02.JPG, 3008×2000, CC BY-SA 3.0; original URL and license verified on Commons file page. Sources: https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Ausflugsziele/Marktgemeindeamt-Gamlitz_isd_12472666 ; https://www.steiermark.com/de/Suedsteiermark/Staedte-Orte/Gamlitz-Oesterreich_c_841543 ; https://www.suedsteirisches-weinland.graz-seckau.at/pfarre/6088/ueberuns/pfarrkirchegeschichte ; https://www.austria-forum.org/af/Wissenssammlungen/Burgen_und_Schloesser/Steiermark/Gamlitz ; https://www.schlossgamlitz.com/ ; https://commons.wikimedia.org/wiki/File:Gamlitz_Schloss_02.JPG"
     }
   ],
   "version": 1050
