@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-goisern-am-hallstaettersee",
+      "name": "Bad Goisern am Hallstättersee",
+      "route": "/places/austria/bad-goisern-am-hallstaettersee",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.64186,
+        "lon": 13.61698
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Goisern am Hallstättersee",
+        "de": "Bad Goisern am Hallstättersee",
+        "en": "Bad Goisern am Hallstättersee",
+        "es": "Bad Goisern am Hallstättersee",
+        "fr": "Bad Goisern am Hallstättersee",
+        "it": "Bad Goisern am Hallstättersee",
+        "nl": "Bad Goisern am Hallstättersee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bad-ischl",
       "name": "Bad Ischl",
       "route": "/places/austria/bad-ischl",
