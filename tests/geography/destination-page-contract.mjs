@@ -618,6 +618,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'austria/voecklabruck.js', slug: '/places/austria/voecklabruck', name: 'Vöcklabruck', lat: '48.00861', lon: '13.65583', mapLat: '48.00861', mapLon: '13.65583', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
+  { file: 'austria/altheim.js', slug: '/places/austria/altheim', name: 'Altheim', lat: '48.25154', lon: '13.23406', mapLat: '48.25154', mapLon: '13.23406', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

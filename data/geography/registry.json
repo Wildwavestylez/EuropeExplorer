@@ -1,7 +1,7 @@
 {
-  "registry_version": 982,
+  "registry_version": 983,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T09:10:00.000Z",
+  "updated_at": "2026-12-16T10:00:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34346,7 +34346,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Bezirkshauptstadt) v Horním Rakousku, nikoli mateřská stránka okresu ani podstránka jiné obce; parent_id null a discovery_scope global. Jméno města souvisí s mostem přes řeku Vöcklu. V okolním Schöndorfu je kostel písemně doložen roku 823; Vöcklabruck se objevuje v listině salcburského arcibiskupství roku 1134, kdy Pilgrim z Wengu získal most a svěřil jej pod ochranu Salcburku. Listina z roku 1143 zmiňuje město, špitál a kostel sv. Jiljí. Historické náměstí rámují Horní a Dolní městská věž; jejich heraldická výzdoba souvisí s císařem Maxmiliánem I. Při opravách 1957–1958 byly znovu objeveny fresky dvorního stavitele Jörga Kolderera z roku 1502. Město je označováno za bránu do Solné komory. Reprezentativní mapový bod: Stadtplatz / Oberer Stadtturm, 48.008610,13.655830, zoom 17. Hero fotografie: Vöcklabruck Stadtplatz mit Oberen-Stadtturm.jpg, El bes, Wikimedia Commons, CC BY 3.0, 1200×900. Zdroje: Stadtgemeinde Vöcklabruck – Stadtgeschichte https://www.voecklabruck.at/Stadtgeschichte ; Oberösterreich Tourismus – Upper City Tower https://guide.oberoesterreich.at/en/oesterreich-poi/detail/401016/upper-city-tower.html ; Wikimedia Commons – Vöcklabruck Stadtplatz mit Oberen-Stadtturm.jpg https://commons.wikimedia.org/wiki/File:V%C3%B6cklabruck_Stadtplatz_mit_Oberen-Stadtturm.jpg",
       "created_from": "SEO_SEQUENCE.md item 497; seven-language city landing page"
+    },
+    {
+      "id": "at-altheim",
+      "name": "Altheim",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/altheim",
+      "source_file": "functions/[lang]/places/austria/altheim.js",
+      "coordinates": {
+        "lat": 48.25154,
+        "lon": 13.23406
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altheim",
+        "de": "Altheim",
+        "en": "Altheim",
+        "es": "Altheim",
+        "fr": "Altheim",
+        "it": "Altheim",
+        "nl": "Altheim"
+      },
+      "aliases": [
+        "Altheim, Oberösterreich",
+        "Altheim, Upper Austria",
+        "Altheim, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Braunau, Innviertel, Horní Rakousko; nejde o mateřskou stránku okresu ani podstránku jiné obce. Reprezentativní bod města: 48.25154, 13.23406; mapový výřez Stadtzentrum, zoom 17. Město má doložené římské venkovské usedlosti v okolí včetně lokality Weirading. Jméno Altheim je poprvé písemně doloženo roku 903. Dne 6. 7. 1581 udělil bavorský vévoda Vilém V. obci tržní práva a znak. Místní farní kostel sv. Vavřince má barokní štukovou výzdobu z roku 1737 a varhany z roku 1845. Od roku 1989 se využívá sirná termální voda z hloubky přibližně 2 300 m pro geotermální vytápění. V roce 2003 získal Altheim právo označovat se jako město po místním referendu, v němž pro návrh hlasovalo 69 % voličů. Hero fotografie: Pfarrkirche, Altheim 2.jpg, autor Thomas Ledl, Wikimedia Commons, CC BY-SA 4.0, 6775×6153. Zdroje: Stadtgemeinde Altheim – Wissenswertes https://www.altheim.ooe.gv.at/UNSER_ALTHEIM/Wissenswertes ; Oberösterreich Tourismus – Altheim https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430000880/altheim.html ; Land Oberösterreich – Geschichte und Geografie Altheim https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=20401 ; Wikimedia Commons – Pfarrkirche, Altheim 2.jpg https://commons.wikimedia.org/wiki/File:Pfarrkirche,_Altheim_2.jpg",
+      "created_from": "SEO_SEQUENCE.md item 498; seven-language city landing page"
     }
   ],
-  "version": 876
+  "version": 877
 }
