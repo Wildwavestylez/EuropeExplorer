@@ -79,7 +79,6 @@ test('Nearby global destinations whose generated shard includes Losenstein retai
   .map(item => ({ item, distance: distanceKm(destination.coordinates,item.coordinates) }))
   .filter(entry => entry.distance <= 120)
   .sort((a,b) => a.distance-b.distance)
-  .slice(0,24)
  const affected = []
  for (const {item} of candidates) {
   const path = new URL('../../data/geography/relations/' + item.id + '.json', import.meta.url)
