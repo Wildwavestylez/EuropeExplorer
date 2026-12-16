@@ -566,6 +566,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-traun",
+      "name": "Traun",
+      "route": "/places/austria/traun",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.218779,
+        "lon": 14.237105
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traun",
+        "de": "Traun",
+        "en": "Traun",
+        "es": "Traun",
+        "fr": "Traun",
+        "it": "Traun",
+        "nl": "Traun"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-weitra",
       "name": "Weitra",
       "route": "/places/austria/weitra",
