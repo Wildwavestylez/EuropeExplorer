@@ -554,7 +554,7 @@ První společně potvrzené destinace v pořadí výroby:
 537. Aurolzmünster – včetně Schloss Aurolzmünster — HOTOVO
 538. Stift Reichersberg — HOTOVO
 539. Haslach an der Mühl – včetně textilní tradice a muzeí — HOTOVO
-540. Aigen-Schlägl – včetně Stift Schlägl
+540. Aigen-Schlägl – včetně Stift Schlägl — HOTOVO
 541. Ulrichsberg
 542. Schwarzenberský plavební kanál
 543. Engelhartszell – včetně Stift Engelszell a Mini-Donau
