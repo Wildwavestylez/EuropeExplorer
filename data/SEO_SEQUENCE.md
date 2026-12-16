@@ -532,7 +532,7 @@ První společně potvrzené destinace v pořadí výroby:
 515. Almtal – Almsee a Cumberland Wildpark — HOTOVO
 516. Peuerbach — HOTOVO
 517. Bad Schallerbach — HOTOVO
-518. Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg
+518. Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg — HOTOVO
 519. Schloss Aistersheim
 520. Kremsmünster – včetně Stift Kremsmünster
 521. Windischgarsten
