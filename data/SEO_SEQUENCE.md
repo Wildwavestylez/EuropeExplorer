@@ -1559,5 +1559,15 @@ První společně potvrzené destinace v pořadí výroby:
 1546. Kloster Banz – bývalé benediktinské opatství nad údolím Mohanu, mimořádný barokní klášterní komplex
 1547. Staffelberg – výrazná stolová hora nad Bad Staffelsteinem, významné keltské archeologické naleziště a přírodní vyhlídková dominanta
 1548. Kleinziegenfelder Tal – malebné vápencové údolí s výraznými skalními útvary, loukami a přírodními scenériemi franského Jury
+1549. Wunsiedel – historické okresní město s klasicistním centrem, stopami středověkého opevnění a kulturním odkazem Jeana Paula
+1550. Marktredwitz – historické město Egerlandu s výrazným náměstím, starou radnicí a tradicí obchodního pohraničního sídla
+1551. Selb – město porcelánu s osobitou průmyslovou architekturou, porcelánovým uměním ve veřejném prostoru a designovým dědictvím
+1552. Arzberg – historické město s pozoruhodnou opevněnou Kirchenburg a kulturní krajinou údolí Röslau
+1553. Hohenberg an der Eger – historické pohraniční městečko s výrazným středověkým hradem nad údolím Ohře
+1554. Thierstein – historické městečko s dominantní hradní zříceninou a dochovaným charakterem starého sídla
+1555. Kirchenlamitz – historické město na úpatí Epprechtsteinu s tradicí zpracování žuly a osobitou krajinou severního Fichtelgebirge
+1556. Weißenstadt – historické město s tradiční zástavbou, starými hospodářskými sklepy a kulturní krajinou horního údolí Ohře
+1557. Luisenburg-Felsenlabyrinth – mimořádné žulové skalní město a Národní přírodní památka s jedinečným geologickým i kulturním příběhem
+1558. Katharinenberg bei Wunsiedel – pozůstatky středověkého poutního kostela sv. Kateřiny a historická parková krajina na výrazném vrchu
 <!-- SEQUENCE_END -->
 
