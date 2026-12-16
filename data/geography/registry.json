@@ -1,7 +1,7 @@
 {
-  "registry_version": 968,
+  "registry_version": 969,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-16T00:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -10457,6 +10457,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve východním Štýrsku, okresní město okresu Weiz; není mateřskou stránkou pro okolní obce. Hrad Weiz vznikl kolem roku 1130; roku 1147 je doložen jako Castrum Wides. Taborkirche, původně kostel sv. Tomáše, pochází z konce 12. století. Roku 1556 byl kostel obehnán obranným areálem Tabor s branou, kruhovými věžemi, hradbou a příkopem; císař Ferdinand I. udělil trhu 4. února 1560 znak s motivem opevněného kostela. Barokní bazilika na Weizbergu byla dokončena a vysvěcena roku 1776. Franz Pichler založil roku 1892 podnik, z něhož vyrostla ELIN; elektrotechnika následně utvářela moderní identitu Weizu. Weiz získal městská práva 9. prosince 1932. Reprezentativní mapový bod: Taborkirche, 47.217124,15.621594; mapový výřez zoom 16. Hero fotografie: Taborkirche Weiz.jpg, Marion Schneider & Christoph Aistleitner, Wikimedia Commons, public domain (PD-self), 2112×2816. Zdroje: https://www.weiz.at/Gemeinde/Stadtinformation_Geschichte/Stadtgeschichte_Wappen_Leitbild ; https://www.weiz.at/Tabor_1 ; https://www.tourismus-weiz.at/erleben-entdecken/wissenswertes-ueber-die-region/weiz/geschichte-personen/ ; https://commons.wikimedia.org/wiki/File:Taborkirche_Weiz.jpg Taborkirche je evidována jako chráněný památkový objekt v rakouském seznamu pod číslem 57810.",
       "created_from": "SEO_SEQUENCE.md item 390; seven-language city landing page"
+    },
+    {
+      "id": "at-wels",
+      "name": "Wels",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wels",
+      "source_file": "functions/[lang]/places/austria/wels.js",
+      "coordinates": {
+        "lat": 48.15698,
+        "lon": 14.02549
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wels",
+        "de": "Wels",
+        "en": "Wels",
+        "es": "Wels",
+        "fr": "Wels",
+        "it": "Wels",
+        "nl": "Wels"
+      },
+      "aliases": [
+        "Wels",
+        "Wels, Oberösterreich",
+        "Wels an der Traun",
+        "Ovilava"
+      ],
+      "editorial_notes": "Samostatná městská destinace Horního Rakouska (tier_2), statutární město. Reprezentativní bod a mapový střed: Stadtplatz, 48.15698, 14.02549, zoom 16. Wels má keltské a římské kořeny; římské Ovilava bylo správním a obchodním centrem provincie Noricum. Město je písemně doloženo jako civitas roku 1222. Z někdejších čtyř městských věží zůstal Ledererturm, poprvé zmíněný 1326, po poškození roku 1610 přestavěný v letech 1616–1619. Hrad Wels má jádro pravděpodobně z 12. století; císař Maxmilián I. zde zemřel 12. ledna 1519. Hero fotografie: Wels - Ledererturm.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×1441. Zdroje: Stadt Wels – Stadtbefestigungen, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/stadtarchiv-und-geschichte/die-stadtbefestigungen/ ; Stadt Wels – Stadtgeschichte, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/welser-stadtmuseen/burg-wels/stadtgeschichte/ ; Stadt Wels – Burg Wels, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/welser-stadtmuseen/burg-wels/gebaeude/ ; Wels Tourismus – Sehenswürdigkeiten, https://www.wels.at/welsmarketing/tourismusregion/sightseeing/sehenswuerdigkeiten.html ; Wikimedia Commons – Wels - Ledererturm.JPG, https://commons.wikimedia.org/wiki/File:Wels_-_Ledererturm.JPG",
+      "created_from": "SEO_SEQUENCE.md item 486; seven-language city landing page"
     },
     {
       "id": "at-wiener-neustadt",
