@@ -1,7 +1,7 @@
 {
-  "registry_version": 1012,
+  "registry_version": 1013,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T15:00:36.937Z",
+  "updated_at": "2026-12-16T15:08:36.164Z",
   "supported_languages": [
     "cs",
     "de",
@@ -381,6 +381,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace Annaberg v okrese Lilienfeld v Dolním Rakousku (nikoli Annaberg-Lungötz v Salcbursku ani Annaberg-Buchholz v Sasku). Obec leží v Mostviertelských Alpách a její historická identita je spjata s poutní cestou do Mariazellu. Kolem roku 1202 daroval Leopold V. Tannberg cisterciáckému klášteru v Lilienfeldu; kolem roku 1217 vznikla osada s kaplí sv. Anny, kaple byla rozšířena roku 1327 a Annaberg se stal farností roku 1380. Poutní kostel sv. Anny má gotický chór a skupinu Anny Samotřetí, tradičně připisovanou Jakobu Kaschauerovi a datovanou kolem roku 1440. V osadě Schmelz se v letech 1751–1807 těžilo stříbro. Mariazellerbahn byla otevřena roku 1907; turistiku podpořila také chata na Tirolerkogelu. Přírodní zázemí tvoří Ötscher-Tormäuer a Lassingfall. Reprezentativní mapový bod 47.871659,15.376866 odpovídá poutnímu kostelu sv. Anny v centru Annarotte; mapový výřez zoom 16. Hero fotografie: Haeferl, Annaberg - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.annaberg.gv.at/Annabergs_Geschichte ; https://www.annaberg.gv.at/Tourismus/Kirche_Religion/Kirchen/Wallfahrtskirche_Annaberg ; https://www.annaberg.gv.at/Sehenswertes ; https://noe.gv.at/noe/Annaberg.html ; https://commons.wikimedia.org/wiki/File:Annaberg_-_Ortsansicht.jpg",
       "created_from": "SEO_SEQUENCE.md item 317"
+    },
+    {
+      "id": "at-ansfelden",
+      "name": "Ansfelden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ansfelden",
+      "source_file": "functions/[lang]/places/austria/ansfelden.js",
+      "coordinates": {
+        "lat": 48.209443,
+        "lon": 14.291004
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ansfelden",
+        "de": "Ansfelden",
+        "en": "Ansfelden",
+        "es": "Ansfelden",
+        "fr": "Ansfelden",
+        "it": "Ansfelden",
+        "nl": "Ansfelden"
+      },
+      "aliases": [
+        "Ansfelden",
+        "Ansfelden, Oberösterreich",
+        "Ansfelden, Upper Austria",
+        "Stadtgemeinde Ansfelden",
+        "4052 Ansfelden"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Anton-Bruckner-Geburtshaus / Anton-Bruckner-Museum, Augustinerstraße 3, 48.209443, 14.291004, zoom 17. Anton Bruckner se zde narodil 4. 9. 1824 v tehdejším školním domě; rodina zde žila do roku 1837. Bývalá škola dnes hostí Anton-Bruckner-Museum s osobními předměty, rukopisy a nástroji. Dalšími místními prvky jsou farní kostel sv. Valentina, barokní farní dvůr a přibližně devítikilometrová Symfonická stezka do St. Florianu. Hero fotografie: Anton-Bruckner-Geburtshaus Ansfelden.jpg, autor Laser632, Wikimedia Commons, CC BY-SA 3.0 AT, 960×807. Zdroje: Stadtgemeinde Ansfelden – Anton Bruckner, https://www.ansfelden.at/freizeit-sport-und-kultur/anton-bruckner ; Stadtgemeinde Ansfelden – Sehenswürdigkeiten, https://www.ansfelden.at/freizeit-sport-und-kultur/sehenswuerdigkeiten ; Stadtgemeinde Ansfelden – Symphoniewanderweg, https://www.ansfelden.at/freizeit-kultur-sport/wanderwege/symphoniewanderweg ; Wikimedia Commons – Anton-Bruckner-Geburtshaus Ansfelden.jpg, https://commons.wikimedia.org/wiki/File:Anton-Bruckner-Geburtshaus_Ansfelden.jpg",
+      "created_from": "SEO_SEQUENCE.md item 526; seven-language city landing page"
     },
     {
       "id": "at-aschach-an-der-donau",
@@ -2926,6 +2972,51 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-enns",
+      "name": "Enns",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/enns",
+      "source_file": "functions/[lang]/places/austria/enns.js",
+      "coordinates": {
+        "lat": 48.214234,
+        "lon": 14.47953
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Enns",
+        "de": "Enns",
+        "en": "Enns",
+        "es": "Enns",
+        "fr": "Enns",
+        "it": "Enns",
+        "nl": "Enns"
+      },
+      "aliases": [
+        "Enns",
+        "Enns, Oberösterreich",
+        "Enns, Upper Austria",
+        "Stadt Enns"
+      ],
+      "editorial_notes": "Samostatná městská destinace Enns v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické náměstí Hauptplatz u Stadtturm: 48.214234, 14.479530, map zoom 17 (souřadnice objektu doložené metadaty fotografie Wikimedia Commons). Římský legionářský tábor Lauriacum měl stavbu dokončenou roku 205; město Enns získalo 22. dubna 1212 městské právo a dochovaná listina je nejstarším zachovaným městským právním dokumentem Rakouska. Opevnění začalo vznikat 1193/94. Stadtturm vysoký téměř 60 m byl postaven jako zvonice a strážní věž v letech 1564–1568, architektonicky spojuje pozdní gotiku a renesanci; na galerii vede 157 schodů. Bývalá radnice na Hauptplatz 19 hostí Museum Lauriacum. Hero fotografie: Enns - Hauptplatz mit Stadtturm.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×677. Mapové pokrytí této oblasti nebylo v dostupných projektových datech doloženo, proto support text používá stav not_mapped. Zdroje: Stadtgemeinde Enns – Stadtgeschichte, https://www.enns.at/Unser_Enns/Stadtgeschichte ; Ennser Museen – Museum Lauriacum, https://enns-museen.at/ ; Wikimedia Commons – Enns - Hauptplatz mit Stadtturm.JPG, https://commons.wikimedia.org/wiki/File:Enns_-_Hauptplatz_mit_Stadtturm.JPG",
+      "created_from": "SEO_SEQUENCE.md item 525; seven-language city landing page"
+    },
+    {
       "id": "at-erlaufsee",
       "name": "Erlaufsee",
       "country_code": "AT",
@@ -4277,6 +4368,52 @@
         "Graz, Steiermark"
       ],
       "editorial_notes": "Štýrské hlavní město poprvé písemně doložené roku 1128/29; název vychází ze slovanského Gradec („malý hrad“) a odkazuje na rané opevnění na Schlossbergu. Městská práva získalo roku 1230. V 15. století bylo rezidenčním městem císaře Fridricha III.; univerzita byla založena roku 1585 a Johannes Kepler zde působil v letech 1594–1599. Při demolici pevnosti roku 1809 obyvatelé vykoupili zachování Uhrturmu a zvonové věže. Historické centrum je na seznamu UNESCO od roku 1999; areál byl roku 2010 rozšířen o Schloss Eggenberg. Reprezentativní bod a mapový výřez míří na Hauptplatz a historické centrum; hlavní hero fotografie zachycuje Uhrturm na Schlossbergu."
+    },
+    {
+      "id": "at-grein",
+      "name": "Grein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/grein",
+      "source_file": "functions/[lang]/places/austria/grein.js",
+      "coordinates": {
+        "lat": 48.227385,
+        "lon": 14.854815
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grein",
+        "de": "Grein",
+        "en": "Grein",
+        "es": "Grein",
+        "fr": "Grein",
+        "it": "Grein",
+        "nl": "Grein"
+      },
+      "aliases": [
+        "Grein",
+        "Grein an der Donau",
+        "Grein, Oberösterreich",
+        "Grein, Upper Austria",
+        "4360 Grein"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Perg, Horní Rakousko. Reprezentativní souřadnice historického centra u Stadtplatz / Stadttheater: 48.227385, 14.854815; mapový výřez 48.2270, 14.8539, zoom 16, aby zahrnoval historické náměstí i hrad Greinburg. Město doloženo 1147, městská práva 1491 udělil Fridrich III. Greinburg postaven 1488–1493; 1621 vznikly třípatrové arkády a Sala terrena. Staré Rathaus 1563; sýpka přestavěna na Stadttheater 1791, dnes nejstarší dochované a pravidelně hrané městské divadlo v Rakousku. Zdroje: https://www.grein.at/Zur_Geschichte_der_Stadt_Grein ; https://www.donauregion.at/grein.html ; https://www.schloss-greinburg.at/en/history/ ; https://www.stadttheater-grein.at/eng/town-theatre/ ; https://www.bda.gv.at/themen/ich-bin-denkmal/juni-2022.html ; Hero foto: Grein - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 531; seven-language city landing page"
     },
     {
       "id": "at-grieskirchen",
@@ -6260,6 +6397,52 @@
       "created_from": "SEO_SEQUENCE.md item 261"
     },
     {
+      "id": "at-kremsmuenster",
+      "name": "Kremsmünster",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kremsmuenster",
+      "source_file": "functions/[lang]/places/austria/kremsmuenster.js",
+      "coordinates": {
+        "lat": 48.054806,
+        "lon": 14.129917
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kremsmünster",
+        "de": "Kremsmünster",
+        "en": "Kremsmünster",
+        "es": "Kremsmünster",
+        "fr": "Kremsmünster",
+        "it": "Kremsmünster",
+        "nl": "Kremsmünster"
+      },
+      "aliases": [
+        "Kremsmünster",
+        "Stift Kremsmünster",
+        "Kremsmünster Abbey",
+        "Benediktinerstift Kremsmünster",
+        "Sternwarte Kremsmünster"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro historickou Marktgemeinde v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Dominantou a hlavním návštěvnickým bodem je benediktinské Stift Kremsmünster, založené roku 777 bavorským vévodou Tassilem III. Obec získala tržní práva roku 1489 od císaře Fridricha III. Klášterní areál patří k významným barokním komplexům Rakouska; mezi reprezentativní části patří klášterní kostel, knihovna, Kaisersaal, Schatzkammer s Tassilovým kalichem a Fischkalter. Hvězdárna byla vystavěna v letech 1749–1758 jako vědecké univerzální muzeum. Reprezentativní mapový bod 48.054806,14.129917 odpovídá areálu opatství; mapový deep link používá zoom 16. Hero fotografie: Aerial image of Kremsmünster Abbey (view from the southeast).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, preview 960×620, bez úprav. Zdroje: Marktgemeinde Kremsmünster – Tourismus https://www.kremsmuenster.ooe.gv.at/Tourismus ; Chronologie https://www.kremsmuenster.gv.at/Gemeinde_Service/Wissenswertes/Chronologie ; Stift Kremsmünster – Geschichte https://www.stift-kremsmuenster.at/klostergemeinschaft/geschichte/ ; Stift Kremsmünster – Kultur und Tourismus https://www.stift-kremsmuenster.at/kultur-tourismus ; Bundesdenkmalamt – Denkmalanlage Stift Kremsmünster https://www.bda.gv.at/dam/jcr%3A217aace0-d9c7-4373-9713-484ad292d55c/Kremsmuenster_Stift_Denkmalanlage.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aerial_image_of_Kremsm%C3%BCnster_Abbey_%28view_from_the_southeast%29.jpg",
+      "created_from": "SEO_SEQUENCE.md item 520; seven-language city landing page"
+    },
+    {
       "id": "at-kunsthistorisches-museum",
       "name": "Kunsthistorisches Museum",
       "country_code": "AT",
@@ -6588,6 +6771,52 @@
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Korneuburg v Dolním Rakousku, severně od Vídně. Historie sídla sahá do 12. století; škola je doložena roku 1544. Středověký hrad Kreuzenstein byl roku 1645 zničen švédskými vojsky. Panství přešlo roku 1702 na rod Wilczek; hrabě Johann Nepomuk Wilczek nechal v letech 1874–1906 vybudovat dnešní romantický hrad a muzeum s historickými stavebními prvky z různých evropských sídel. Obec tvoří Leobendorf, Tresdorf, Oberrohrbach a Unterrohrbach; spojení proběhlo roku 1981 a tržní status byl udělen roku 1983. Farní kostel sv. Marka uchovává gotické fresky ze 14. století a pozdně gotickou madonu. Reprezentativní bod historického centra: 48.377420,16.319840; mapový výřez se zaměřuje na hrad Kreuzenstein: 48.379165,16.309054, zoom 15. Hero fotografie: C.Stadler/Bwag, Leobendorf - Burg Kreuzenstein (4).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.leobendorf.gv.at/Geschichte_der_Marktgemeinde_Leobendorf_1 ; https://www.leobendorf.gv.at/Unsere_Gemeinde/Tourismus/Sehenswuerdigkeiten ; https://burgkreuzenstein.com/ ; https://www.niederoesterreich.at/gemeinde/leobendorf ; https://mapcarta.com/17890970 ; https://commons.wikimedia.org/wiki/File:Leobendorf_-_Burg_Kreuzenstein_%284%29.JPG.",
       "created_from": "SEO_SEQUENCE.md item 307",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-leonding",
+      "name": "Leonding",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/leonding",
+      "source_file": "functions/[lang]/places/austria/leonding.js",
+      "coordinates": {
+        "lat": 48.2796,
+        "lon": 14.2487
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leonding",
+        "de": "Leonding",
+        "en": "Leonding",
+        "es": "Leonding",
+        "fr": "Leonding",
+        "it": "Leonding",
+        "nl": "Leonding"
+      },
+      "aliases": [
+        "Leonding",
+        "Stadtgemeinde Leonding",
+        "Leonding, Oberösterreich",
+        "Leonding, Upper Austria",
+        "4060 Leonding"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Stadtplatz / kostel sv. Michaela a 44er Haus, 48.2796, 14.2487, zoom 17. Název Leonding je písemně doložen na počátku 11. století; archeologické nálezy dokládají osídlení od doby kamenné a bronzové po římskou éru. Kostel sv. Michaela, radnice a 44er Haus tvoří historické centrum. 44er Haus bylo dokončeno roku 1832 jako škola; 8. 7. 1850 zde vznikla první obecní správa, dnes budova hostí galerii současného umění. Turm 9 je jednou z maximiliánských pevnostních věží systému kolem Lince, budovaného ve 30. letech 19. století. Na dnešním území Leondingu stálo původně devět věží, čtyři se dochovaly; Turm 9 hostí městské muzeum od roku 1999. Město má kulturní stezky: Stadtwanderweg (4 km), Turmwanderweg (6,2 km) a Kürnbergwanderweg. Hero fotografie: Linzer Turmlinie Turm 9.jpg, autor Dralon, Wikimedia Commons, CC BY-SA 2.0, 3272×1673. Zdroje: Stadt Leonding – Über Leonding, https://www.leonding.at/service/ueber-leonding ; Stadt Leonding – Kulturwanderwege, https://www.leonding.at/kultur-events/kulturwanderwege ; Oberösterreich Tourismus – Leonding, https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001053/leonding.html ; Wikimedia Commons – Linzer Turmlinie Turm 9.jpg, https://commons.wikimedia.org/wiki/File:Linzer_Turmlinie_Turm_9.jpg Fotografie Turm 9 zachycuje objekt na souřadnicích 48.286244, 14.261750; mapový CTA zůstává zaměřen na Stadtplatz.",
+      "created_from": "SEO_SEQUENCE.md item 527; seven-language city landing page"
     },
     {
       "id": "at-lesachtal",
@@ -7560,6 +7789,53 @@
       "created_from": "SEO_SEQUENCE.md item 310"
     },
     {
+      "id": "at-mauthausen",
+      "name": "Mauthausen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mauthausen",
+      "source_file": "functions/[lang]/places/austria/mauthausen.js",
+      "coordinates": {
+        "lat": 48.2409,
+        "lon": 14.51677
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mauthausen",
+        "de": "Mauthausen",
+        "en": "Mauthausen",
+        "es": "Mauthausen",
+        "fr": "Mauthausen",
+        "it": "Mauthausen",
+        "nl": "Mauthausen"
+      },
+      "aliases": [
+        "Mauthausen",
+        "Mauthausen, Oberösterreich",
+        "Mauthausen, Upper Austria",
+        "Marktgemeinde Mauthausen",
+        "Donaumarkt Mauthausen",
+        "Mauthausen Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace na soutoku Enže a Dunaje v okrese Perg; oddělená od samostatné pamětní a vzdělávací destinace Mauthausen Memorial. Reprezentativní bod a mapový střed: historický Marktplatz, 48.24090, 14.51677, zoom 16. Babenberská mýtní stanice vznikla na konci 10. století; osada Muthusen je doložena roku 1208, svobodný trh roku 1335. Historické centrum: Marktplatz s pozdně gotickým pranýřem a platanami, farní kostel sv. Mikuláše z poloviny 15. století, románský karner sv. Barbory s freskami kolem 1260, vodní hrad Pragstein vystavěný Laslou von Prag kolem 1492. V 19. století významná těžba granitu. Hero fotografie: Mauthausen - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4959×3097; jižní pohled na historické centrum. Zdroje: https://mauthausen.at/UNSER_MAUTHAUSEN/Chronik/Geschichte ; https://www.mauthausentourismus.com/der-donaumarkt-mauthausen/historisches-mauthausen/index.html ; https://www.mauthausen.at/Pfarrkirche ; https://www.mauthausen.at/Schloss_Pragstein_6 ; https://commons.wikimedia.org/wiki/File:Mauthausen_-_Ortsansicht.JPG",
+      "created_from": "SEO_SEQUENCE.md item 532; seven-language city landing page"
+    },
+    {
       "id": "at-mauthner-klamm",
       "name": "Mauthner Klamm",
       "country_code": "AT",
@@ -8276,6 +8552,57 @@
       ],
       "editorial_notes": "Samostatná přírodní a rekreační destinace v Karnských Alpách na hranici Korutan a italského Furlanska-Julského Benátska; nejde o město ani o celou širší oblast Nassfeld-Pressegger See. Reprezentativní bod 46.5844,13.2708 odpovídá oblasti Nassfeld/Sonnenalpe, mapový výřez zoom 13. Průsmyk leží přibližně v 1 530 m; turistický rozvoj se institucionalizoval roku 1959 založením Verwaltungsgemeinschaft Nassfeld a výstavbou prvního vleku; hraniční přechod je celoročně otevřen od 1976. Botanickou zvláštností je wulfenia carinthiaca na úpatí Gartnerkofelu. Hero fotografie: Panorama Skigebiet Nassfeld Hermagor.jpg, Danuschka (Wikivoyage Shared), Wikimedia Commons, CC BY-SA 3.0, 1405×703. Zdroje: https://www.nassfeld.at/en ; https://www.nassfeld.at/en/Service/Nassfeld-A-Z/Skigebiet-Nassfeld_az_30249 ; https://www.nassfeld.at/en/Tour/Historical-Mile-Nassfeld-TW_N8_t_35023 ; https://www.nassfeld.at/en/Summer-World/Hike-World/Sommerbergbahnen ; https://www.nassfeld.at/PDFs/NPS/Nachhaltigkeit/passo%20a%20passo%20Fauna%20und%20Flora%20II%20von%20Dr.%20H.%20Verderber_EN.pdf ; https://commons.wikimedia.org/wiki/File:Panorama_Skigebiet_Nassfeld_Hermagor.jpg",
       "created_from": "SEO_SEQUENCE.md item 439; seven-language destination landing page"
+    },
+    {
+      "id": "at-nationalpark-kalkalpen",
+      "name": "Nationalpark Kalkalpen",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/nationalpark-kalkalpen",
+      "source_file": "functions/[lang]/places/austria/nationalpark-kalkalpen.js",
+      "coordinates": {
+        "lat": 47.79,
+        "lon": 14.3736
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Národní park Kalkalpen",
+        "de": "Nationalpark Kalkalpen",
+        "en": "Kalkalpen National Park",
+        "es": "Parque nacional Kalkalpen",
+        "fr": "Parc national des Kalkalpen",
+        "it": "Parco nazionale Kalkalpen",
+        "nl": "Nationaal Park Kalkalpen"
+      },
+      "aliases": [
+        "Nationalpark Kalkalpen",
+        "Kalkalpen National Park",
+        "National Park Kalkalpen",
+        "Národní park Kalkalpen",
+        "Parque nacional Kalkalpen",
+        "Parc national des Kalkalpen",
+        "Parco nazionale Kalkalpen",
+        "Nationaal Park Kalkalpen",
+        "Kalkalpen",
+        "Kalkalpen National Park, Upper Austria"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace národního parku, nikoli mateřská stránka obce Windischgarsten, Molln ani Reichraming; parent_id=null a discovery_scope=global. Národní park v jihovýchodním Horním Rakousku chrání území Sengsengebirge a Reichraminger Hintergebirge. Oficiálně otevřen 25. 7. 1997, po rozšířeních má 20 850 ha; přibližně 81 % území pokrývá les. Park chrání největší souvislou lesní divočinu Rakouska a přirozené horské vodní systémy s více než 800 prameny. Část starých bukových lesů je od roku 2017 součástí světového dědictví UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe. Reprezentativní orientační bod 47.790000,14.373600 je středový bod pro mapový přehled oblasti, nikoli vstup, hranice ani geometrický centroid; mapový výřez zoom 11. Hero fotografie: Nationalpark Kalkalpen at trail from Krumme Steyrling to Schaumbergalm 2022-08-04 14.jpg, Leonhard Lenz, Wikimedia Commons, CC0 1.0; ověřený náhled 960×643. Zdroje: https://www.kalkalpen.at/daten-und-fakten ; https://www.kalkalpen.at/geschichte-n-und-chronik ; https://www.kalkalpen.at/kontakt ; https://www.nationalparksaustria.at/en/national-park-kalkalpen.html ; https://commons.wikimedia.org/wiki/File:Nationalpark_Kalkalpen_at_trail_from_Krumme_Steyrling_to_Schaumbergalm_2022-08-04_14.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 523; seven-language standalone natural-place landing page"
     },
     {
       "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
@@ -10202,6 +10529,53 @@
       "created_from": "SEO_SEQUENCE.md item 502; seven-language natural-place landing page"
     },
     {
+      "id": "at-schloss-aistersheim",
+      "name": "Schloss Aistersheim",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schloss-aistersheim",
+      "source_file": "functions/[lang]/places/austria/schloss-aistersheim.js",
+      "coordinates": {
+        "lat": 48.18641,
+        "lon": 13.73989
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Aistersheim",
+        "de": "Schloss Aistersheim",
+        "en": "Aistersheim Castle",
+        "es": "Castillo de Aistersheim",
+        "fr": "Château d’Aistersheim",
+        "it": "Castello di Aistersheim",
+        "nl": "Kasteel Aistersheim"
+      },
+      "aliases": [
+        "Schloss Aistersheim",
+        "Wasserschloss Aistersheim",
+        "Aistersheim Castle",
+        "Aistersheim Water Castle",
+        "Château d’Aistersheim",
+        "Castello di Aistersheim"
+      ],
+      "editorial_notes": "Samostatná historická památka bez mateřského městského landing-page uzlu; obec Aistersheim nemá v aktuální SEO sekvenci vlastní mateřskou stránku. Zámek je soukromé renesanční vodní sídlo, nikoli běžné muzeum nebo ticketed atrakce. Počátky kolem roku 1150 jsou spojovány s minnesängrem Dietmarem von Aist; areál měl pohraniční obrannou roli, byl napaden roku 1471 a dobyt po osmidenním obléhání roku 1620. Renesanční podoba se ustálila kolem roku 1603: dvoupatrové arkády, schodiště, gotické portály, třípatrová hmota a okrouhlé nárožní věže. Objekt stojí na dřevěných pilotech a je obklopen vodou; přístup zajišťují dva mosty. Reprezentativní bod 48.18641,13.73989 odpovídá poloze zámku podle geolokace Wikimedia Commons. Hero fotografie: Aistersheim - Schloss.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 800×533, beze změn. Zdroje: Wasserschloss Aistersheim – Historie https://www.wasserschloss-aistersheim.at/historie ; Wasserschloss Aistersheim – Schloss https://www.wasserschloss-aistersheim.at/schloss ; Oberösterreich Tourismus https://www.oberoesterreich.at/oesterreich-poi/detail/400208/wasserschloss-aistersheim.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aistersheim_-_Schloss.JPG",
+      "created_from": "SEO_SEQUENCE.md item 519; seven-language independent landmark page"
+    },
+    {
       "id": "at-schloss-grafenegg",
       "name": "Schloss Grafenegg",
       "country_code": "AT",
@@ -10829,6 +11203,52 @@
       "created_from": "SEO_SEQUENCE.md item 409; seven-language city landing page"
     },
     {
+      "id": "at-spital-am-pyhrn",
+      "name": "Spital am Pyhrn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/spital-am-pyhrn",
+      "source_file": "functions/[lang]/places/austria/spital-am-pyhrn.js",
+      "coordinates": {
+        "lat": 47.66638,
+        "lon": 14.34141
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spital am Pyhrn",
+        "de": "Spital am Pyhrn",
+        "en": "Spital am Pyhrn",
+        "es": "Spital am Pyhrn",
+        "fr": "Spital am Pyhrn",
+        "it": "Spital am Pyhrn",
+        "nl": "Spital am Pyhrn"
+      },
+      "aliases": [
+        "Spital am Pyhrn",
+        "Marktgemeinde Spital am Pyhrn",
+        "Spital am Pyhrn, Oberösterreich",
+        "Spital am Pyhrn, Upper Austria",
+        "Spital im Pyhrn"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Spital am Pyhrn v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické centrum u bývalého kláštera a barokního kolegiátního kostela: 47.666380,14.341410; mapový výřez zoom 16. Obecní historie uvádí založení špitálu bamberským biskupem Ottou II. roku 1190 u soutoku Teichl a Trattenbach, přeměnu na kolegiátní klášter roku 1418, vysvěcení barokního kostela roku 1736 po 22 letech stavby a zrušení kláštera roku 1807. Obecní kulturní stránka vyzdvihuje fresky Bartolomea Altomonteho a kované chórové zábradlí Ferdinanda Lindermayra. Soutěska Dr. Vogelgesang byla turisticky zpřístupněna roku 1906, zničena povodní 1913 a obnovena 1926. Hero fotografie: Stiftskirche Spital am Pyhrn.jpg, Josef Gradinger, Wikimedia Commons, CC0 1.0, ověřený náhled 960×641; snímek zachycuje dominantní dvojvěžový barokní kostel. Zdroje: https://www.spital-pyhrn.at/Verwaltung/Ortsgeschichte ; https://www.spital-pyhrn.at/Kultur_in_Spital ; https://www.spital-pyhrn.at/Stiftskirche_Gruft_und_Schatzkammer ; https://www.spital-pyhrn.at/Dr_Vogelgesang-Klamm ; https://commons.wikimedia.org/wiki/File:Stiftskirche_Spital_am_Pyhrn.jpg",
+      "created_from": "SEO_SEQUENCE.md item 524; seven-language city landing page"
+    },
+    {
       "id": "at-spittal-an-der-drau",
       "name": "Spittal an der Drau",
       "country_code": "AT",
@@ -10967,6 +11387,53 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 477; seven-language city landing page",
       "editorial_notes": "Samostatná městská destinace v údolí Lavant, okres Wolfsberg, Korutany; nejde o mateřskou stránku menších sídel ani o památkovou podstránku. Kostel sv. Ondřeje je doložen roku 890; roku 1228 zde vzniklo biskupství Lavant a kostel se stal katedrálou. St. Andrä je jako město doloženo roku 1289; roku 1339 získalo právo na opevnění, jehož zbytky a východní brána se dochovaly. Poutní kostel Maria Loreto pochází ze 17. století a roku 2014 byl povýšen na basilica minor; v loretské kapli je uctívána Černá Madona. Reprezentativní souřadnice města 46.76829,14.81991; mapový výřez 46.76506,14.82304, zoom 16. Hero fotografie: Sankt Andrae Lavanttal Maria Loreto.jpg, Hubert Isopp, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://st-andrae.info/en/geschichte/ ; https://st-andrae.info/en/historische-bauwerke/ ; https://www.kaernten.at/reiseziele/orte/st-andrae-im-lavanttal/ ; https://commons.wikimedia.org/wiki/File:Sankt_Andrae_Lavanttal_Maria_Loreto.jpg"
+    },
+    {
+      "id": "at-st-florian",
+      "name": "St. Florian",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/st-florian",
+      "source_file": "functions/[lang]/places/austria/st-florian.js",
+      "coordinates": {
+        "lat": 48.2062,
+        "lon": 14.3789
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Florian",
+        "de": "St. Florian",
+        "en": "St. Florian",
+        "es": "St. Florian",
+        "fr": "St. Florian",
+        "it": "St. Florian",
+        "nl": "St. Florian"
+      },
+      "aliases": [
+        "St. Florian",
+        "Sankt Florian",
+        "St Florian",
+        "Sankt Florian bei Linz",
+        "St. Florian bei Linz",
+        "St. Florian (Linz-Land)"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde St. Florian jižně od Lince. Reprezentativní bod 48.2062,14.3789; zoom 16 zahrnuje historické jádro a klášter. Hlavní kulturní dominantou je Augustiniánský klášter Stift St. Florian; v okolí leží také Schloss Hohenbrunn a muzeum v přírodě Sumerauerhof. Klášter byl reformován roku 1071, barokní přestavba probíhala od konce 17. století. Anton Bruckner působil ve St. Florian jako varhaník a je pohřben v kryptě pod varhanami. Zdroje: https://www.stift-st-florian.at/ ; https://guide.oberoesterreich.at/en/oesterreich-stadt-ort/detail/430001054/st-florian.html ; https://www.ooeljv.at/die-ooe-jaegerschaft/jagdmuseum-schloss-hohenbrunn/ ; https://www.ooekultur.at/location-detail/sumerauerhof. Hero foto: St. Florian - Stift (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 529",
+      "discovery_scope": "global"
     },
     {
       "id": "at-st-paul-im-lavanttal",
@@ -11535,6 +12002,52 @@
       "created_from": "SEO_SEQUENCE.md item 319"
     },
     {
+      "id": "at-stift-schlierbach",
+      "name": "Stift Schlierbach",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-schlierbach",
+      "source_file": "functions/[lang]/places/austria/stift-schlierbach.js",
+      "coordinates": {
+        "lat": 47.936111,
+        "lon": 14.126944
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cisterciácký klášter Schlierbach",
+        "de": "Stift Schlierbach",
+        "en": "Schlierbach Abbey",
+        "es": "Abadía de Schlierbach",
+        "fr": "Abbaye de Schlierbach",
+        "it": "Abbazia di Schlierbach",
+        "nl": "Abdij van Schlierbach"
+      },
+      "aliases": [
+        "Stift Schlierbach",
+        "Zisterzienserstift Schlierbach",
+        "Schlierbach Abbey",
+        "Abbaye de Schlierbach",
+        "Abbazia di Schlierbach",
+        "Abdij van Schlierbach"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez vlastní mateřské městské landing page; parent_id=null a discovery_scope=global. Původně hradní sídlo; jméno Schlierbach doloženo 927, ženský cisterciácký klášter založil Eberhard V. von Wallsee roku 1355. Po 64 letech přerušení řeholního života obnoveno cisterciáky z Rein roku 1620. Barokní přestavba na konci 17. století spojená s rodinou Carlone. Významné části: klášterní kostel, Bernardisaal, knihovna; současné instituce zahrnují sklářskou dílnu, vzdělávací centrum a bio-sýrárnu. Souřadnice areálu 47.936111,14.126944. Hero fotografie: Blick auf Stift Schlierbach 1.jpg, Christoph Waghubinger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-schlierbach.at/geschichte-des-klosters/ ; https://www.bda.gv.at/dam/jcr%3Afcee7039-6657-430d-b056-19b1cbc127a6/Schlierbach_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Blick_auf_Stift_Schlierbach_1.jpg Návštěvní informace: komentované prohlídky kostela, historických reprezentačních prostor a knihovny podle aktuální nabídky opatství."
+    },
+    {
       "id": "at-stockerau",
       "name": "Stockerau",
       "country_code": "AT",
@@ -11911,6 +12424,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese St. Pölten-Land v Dolním Rakousku, jejíž historické jádro stojí na místě římského jezdeckého kastelu Augustianis. Městský a turistický web uvádí vznik tábora v 1. století a zachované římské opevnění: Römertor (původní východní bránu) a Hungerturm/Reckturm z pozdní antiky. Römertor je výrazným symbolem města; jeho střešní nástavba a průjezdní hala jsou gotické. Místo je písemně doloženo roku 799 jako Tremsa; zámek byl po staletí správním sídlem salcburských arcibiskupů. Traismauer je součástí UNESCO světového dědictví Dunajský limes (zapsáno 2021). Reprezentativní bod Römertor 48.349977,15.745952; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Traismauer - Römertor (1).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.traismauer.at/Das_roemische_Traismauer ; https://tourismus.traismauer.at/Geschichte ; https://www.lower-austria.info/municipality/traismauer ; https://commons.wikimedia.org/wiki/File:Traismauer_-_R%C3%B6mertor_%281%29.JPG",
       "created_from": "SEO_SEQUENCE.md item 341"
+    },
+    {
+      "id": "at-traun",
+      "name": "Traun",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/traun",
+      "source_file": "functions/[lang]/places/austria/traun.js",
+      "coordinates": {
+        "lat": 48.218779,
+        "lon": 14.237105
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traun",
+        "de": "Traun",
+        "en": "Traun",
+        "es": "Traun",
+        "fr": "Traun",
+        "it": "Traun",
+        "nl": "Traun"
+      },
+      "aliases": [
+        "Traun",
+        "Stadtgemeinde Traun",
+        "Traun, Oberösterreich",
+        "Traun, Upper Austria",
+        "4050 Traun"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní mapový bod je Schloss Traun a historické jádro: 48.218779, 14.237105, zoom 17. Název Traun je doložen kolem roku 790 jako „dru“, patrně keltské označení řeky; osada je doložena v listině z let 813–824. Vodní hrad Schloss Traun je písemně doložen roku 1113, v 16. století byl přestavěn v renesančním stylu a roku 1725 získal barokní podobu. Obec historicky spojovala rybolov a mlýny; od poloviny 19. století se rozvíjel textilní a papírenský průmysl. Městský farní kostel byl postaven roku 1882. Traun získal městská práva 21. května 1973. Dnes tvoří Schloss Traun, park a sousední Spinnerei kulturní areál. Hlavní fotografie: Wasserschloss Traun.jpg, autor Traungeher, Wikimedia Commons, CC BY-SA 4.0, 4032×2268. Zdroje: Stadt Traun – Geschichte der Stadt Traun, https://www.traun.ooe.gv.at/Geschichte_der_Stadt_Traun ; Stadt Traun – Daten & Fakten, https://www.traun.gv.at/BUeRGERSERVICE/Wissenswertes/Daten_Fakten ; Kulturpark Traun – Geschichte des Schlosses, https://schloss.kulturpark.at/service/geschichte/ ; Stadt Traun – KulturHaus spinnerei, https://www.traun.at/KulturHaus_spinnerei_2 ; Wikimedia Commons – Wasserschloss Traun.jpg, https://commons.wikimedia.org/wiki/File:Wasserschloss_Traun.jpg",
+      "created_from": "SEO_SEQUENCE.md item 528; seven-language city landing page"
     },
     {
       "id": "at-traunkirchen",
@@ -12896,6 +13455,98 @@
       "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
       "created_from": "SEO_SEQUENCE.md item 271",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-wilhering",
+      "name": "Wilhering",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/wilhering",
+      "source_file": "functions/[lang]/places/austria/wilhering.js",
+      "coordinates": {
+        "lat": 48.32333,
+        "lon": 14.18798
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wilhering",
+        "de": "Wilhering",
+        "en": "Wilhering",
+        "es": "Wilhering",
+        "fr": "Wilhering",
+        "it": "Wilhering",
+        "nl": "Wilhering"
+      },
+      "aliases": [
+        "Wilhering",
+        "Marktgemeinde Wilhering",
+        "Wilhering, Oberösterreich",
+        "Wilhering, Upper Austria",
+        "4073 Wilhering"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Linz-Land, Horní Rakousko; nejde o mateřský hub velkého města. Reprezentativní souřadnice obce 48.32333, 14.18798; mapový výřez zoom 16. První písemná zmínka 985 podle oficiálního webu obce. Dominantou je cisterciácký klášter Stift Wilhering, založený 30. 9. 1146 Ulrichem a Cholem; kostel byl po požáru 6. 3. 1733 obnoven v rokokové podobě. Důležité jsou také klášterní park, Dunaj a zalesněný Kürnberg. Zdroje: https://www.wilhering.ooe.gv.at/Wilhering/Der_Ort/Geschichte ; https://www.wilhering.at/Wilhering/Der_Ort/Wissenswertes ; https://stiftwilhering.at/termine/stift-wilhering-gruendungstag-des-klosters-1146/ ; https://stiftwilhering.at/kloster/stiftskirche/ ; Hero foto: Wilhering Stiftskirche Fassade-3774.jpg, Isiwal, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 530; seven-language city landing page"
+    },
+    {
+      "id": "at-windischgarsten",
+      "name": "Windischgarsten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/windischgarsten",
+      "source_file": "functions/[lang]/places/austria/windischgarsten.js",
+      "coordinates": {
+        "lat": 47.721809,
+        "lon": 14.328436
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Windischgarsten",
+        "de": "Windischgarsten",
+        "en": "Windischgarsten",
+        "es": "Windischgarsten",
+        "fr": "Windischgarsten",
+        "it": "Windischgarsten",
+        "nl": "Windischgarsten"
+      },
+      "aliases": [
+        "Windischgarsten",
+        "Marktgemeinde Windischgarsten",
+        "Windischgarsten im Pyhrn-Priel",
+        "Windischgarsten, Oberösterreich",
+        "Windischgarsten, Upper Austria"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Windischgarsten v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Reprezentativní bod je historické tržiště/Marktplatz: 47.721809,14.328436. Obecní historie uvádí římskou stanici Gabromagus na Via Norica (2. až počátek 5. století), vznik správního dvorce kolem roku 800, pobyt císaře Fridricha Barbarossy na Květnou neděli 1170, tržní status doložený 1383, týdenní trh od 1444 a kostel sv. Jakuba z roku 1462. Windischgarsten je od roku 1964 Luftkurort. Leží v nadmořské výšce přibližně 602 m mezi Haller Mauern, Sengsengebirge a Totes Gebirge na okraji národního parku Kalkalpen, v regionu Pyhrn-Priel. Hero fotografie: Windischgarsten - Panorama in Richtung WSW.JPG, pohled z panoramatické věže na Wurbauerkogel na městečko a Totes Gebirge; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, preview 960×640, bez úprav. Zdroje: Marktgemeinde Windischgarsten – Daten und Fakten / Geschichte https://www.windischgarsten.at/Unsere_Gemeinde/Daten_und_Fakten ; Oberösterreich Tourismus – Windischgarsten https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001041/windischgarsten-tradition-trifft-moderne.html ; Marktplatz coordinates https://www.outdooractive.com/de/poi/pyhrn-priel-region/marktplatz-windischgarsten-mit-marktbrunnen/804462017/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Windischgarsten_-_Panorama_in_Richtung_WSW.JPG",
+      "created_from": "SEO_SEQUENCE.md item 521; seven-language city landing page"
     },
     {
       "id": "at-woerthersee",
@@ -35306,610 +35957,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-schloss-aistersheim",
-      "name": "Schloss Aistersheim",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/schloss-aistersheim",
-      "source_file": "functions/[lang]/places/austria/schloss-aistersheim.js",
-      "coordinates": {
-        "lat": 48.18641,
-        "lon": 13.73989
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schloss Aistersheim",
-        "de": "Schloss Aistersheim",
-        "en": "Aistersheim Castle",
-        "es": "Castillo de Aistersheim",
-        "fr": "Château d’Aistersheim",
-        "it": "Castello di Aistersheim",
-        "nl": "Kasteel Aistersheim"
-      },
-      "aliases": [
-        "Schloss Aistersheim",
-        "Wasserschloss Aistersheim",
-        "Aistersheim Castle",
-        "Aistersheim Water Castle",
-        "Château d’Aistersheim",
-        "Castello di Aistersheim"
-      ],
-      "editorial_notes": "Samostatná historická památka bez mateřského městského landing-page uzlu; obec Aistersheim nemá v aktuální SEO sekvenci vlastní mateřskou stránku. Zámek je soukromé renesanční vodní sídlo, nikoli běžné muzeum nebo ticketed atrakce. Počátky kolem roku 1150 jsou spojovány s minnesängrem Dietmarem von Aist; areál měl pohraniční obrannou roli, byl napaden roku 1471 a dobyt po osmidenním obléhání roku 1620. Renesanční podoba se ustálila kolem roku 1603: dvoupatrové arkády, schodiště, gotické portály, třípatrová hmota a okrouhlé nárožní věže. Objekt stojí na dřevěných pilotech a je obklopen vodou; přístup zajišťují dva mosty. Reprezentativní bod 48.18641,13.73989 odpovídá poloze zámku podle geolokace Wikimedia Commons. Hero fotografie: Aistersheim - Schloss.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 800×533, beze změn. Zdroje: Wasserschloss Aistersheim – Historie https://www.wasserschloss-aistersheim.at/historie ; Wasserschloss Aistersheim – Schloss https://www.wasserschloss-aistersheim.at/schloss ; Oberösterreich Tourismus https://www.oberoesterreich.at/oesterreich-poi/detail/400208/wasserschloss-aistersheim.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aistersheim_-_Schloss.JPG",
-      "created_from": "SEO_SEQUENCE.md item 519; seven-language independent landmark page"
-    },
-    {
-      "id": "at-kremsmuenster",
-      "name": "Kremsmünster",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/kremsmuenster",
-      "source_file": "functions/[lang]/places/austria/kremsmuenster.js",
-      "coordinates": {
-        "lat": 48.054806,
-        "lon": 14.129917
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kremsmünster",
-        "de": "Kremsmünster",
-        "en": "Kremsmünster",
-        "es": "Kremsmünster",
-        "fr": "Kremsmünster",
-        "it": "Kremsmünster",
-        "nl": "Kremsmünster"
-      },
-      "aliases": [
-        "Kremsmünster",
-        "Stift Kremsmünster",
-        "Kremsmünster Abbey",
-        "Benediktinerstift Kremsmünster",
-        "Sternwarte Kremsmünster"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro historickou Marktgemeinde v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Dominantou a hlavním návštěvnickým bodem je benediktinské Stift Kremsmünster, založené roku 777 bavorským vévodou Tassilem III. Obec získala tržní práva roku 1489 od císaře Fridricha III. Klášterní areál patří k významným barokním komplexům Rakouska; mezi reprezentativní části patří klášterní kostel, knihovna, Kaisersaal, Schatzkammer s Tassilovým kalichem a Fischkalter. Hvězdárna byla vystavěna v letech 1749–1758 jako vědecké univerzální muzeum. Reprezentativní mapový bod 48.054806,14.129917 odpovídá areálu opatství; mapový deep link používá zoom 16. Hero fotografie: Aerial image of Kremsmünster Abbey (view from the southeast).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, preview 960×620, bez úprav. Zdroje: Marktgemeinde Kremsmünster – Tourismus https://www.kremsmuenster.ooe.gv.at/Tourismus ; Chronologie https://www.kremsmuenster.gv.at/Gemeinde_Service/Wissenswertes/Chronologie ; Stift Kremsmünster – Geschichte https://www.stift-kremsmuenster.at/klostergemeinschaft/geschichte/ ; Stift Kremsmünster – Kultur und Tourismus https://www.stift-kremsmuenster.at/kultur-tourismus ; Bundesdenkmalamt – Denkmalanlage Stift Kremsmünster https://www.bda.gv.at/dam/jcr%3A217aace0-d9c7-4373-9713-484ad292d55c/Kremsmuenster_Stift_Denkmalanlage.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aerial_image_of_Kremsm%C3%BCnster_Abbey_%28view_from_the_southeast%29.jpg",
-      "created_from": "SEO_SEQUENCE.md item 520; seven-language city landing page"
-    },
-    {
-      "id": "at-windischgarsten",
-      "name": "Windischgarsten",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/windischgarsten",
-      "source_file": "functions/[lang]/places/austria/windischgarsten.js",
-      "coordinates": {
-        "lat": 47.721809,
-        "lon": 14.328436
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Windischgarsten",
-        "de": "Windischgarsten",
-        "en": "Windischgarsten",
-        "es": "Windischgarsten",
-        "fr": "Windischgarsten",
-        "it": "Windischgarsten",
-        "nl": "Windischgarsten"
-      },
-      "aliases": [
-        "Windischgarsten",
-        "Marktgemeinde Windischgarsten",
-        "Windischgarsten im Pyhrn-Priel",
-        "Windischgarsten, Oberösterreich",
-        "Windischgarsten, Upper Austria"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Windischgarsten v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Reprezentativní bod je historické tržiště/Marktplatz: 47.721809,14.328436. Obecní historie uvádí římskou stanici Gabromagus na Via Norica (2. až počátek 5. století), vznik správního dvorce kolem roku 800, pobyt císaře Fridricha Barbarossy na Květnou neděli 1170, tržní status doložený 1383, týdenní trh od 1444 a kostel sv. Jakuba z roku 1462. Windischgarsten je od roku 1964 Luftkurort. Leží v nadmořské výšce přibližně 602 m mezi Haller Mauern, Sengsengebirge a Totes Gebirge na okraji národního parku Kalkalpen, v regionu Pyhrn-Priel. Hero fotografie: Windischgarsten - Panorama in Richtung WSW.JPG, pohled z panoramatické věže na Wurbauerkogel na městečko a Totes Gebirge; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, preview 960×640, bez úprav. Zdroje: Marktgemeinde Windischgarsten – Daten und Fakten / Geschichte https://www.windischgarsten.at/Unsere_Gemeinde/Daten_und_Fakten ; Oberösterreich Tourismus – Windischgarsten https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001041/windischgarsten-tradition-trifft-moderne.html ; Marktplatz coordinates https://www.outdooractive.com/de/poi/pyhrn-priel-region/marktplatz-windischgarsten-mit-marktbrunnen/804462017/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Windischgarsten_-_Panorama_in_Richtung_WSW.JPG",
-      "created_from": "SEO_SEQUENCE.md item 521; seven-language city landing page"
-    },
-    {
-      "id": "at-stift-schlierbach",
-      "name": "Stift Schlierbach",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/stift-schlierbach",
-      "source_file": "functions/[lang]/places/austria/stift-schlierbach.js",
-      "coordinates": {
-        "lat": 47.936111,
-        "lon": 14.126944
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Cisterciácký klášter Schlierbach",
-        "de": "Stift Schlierbach",
-        "en": "Schlierbach Abbey",
-        "es": "Abadía de Schlierbach",
-        "fr": "Abbaye de Schlierbach",
-        "it": "Abbazia di Schlierbach",
-        "nl": "Abdij van Schlierbach"
-      },
-      "aliases": [
-        "Stift Schlierbach",
-        "Zisterzienserstift Schlierbach",
-        "Schlierbach Abbey",
-        "Abbaye de Schlierbach",
-        "Abbazia di Schlierbach",
-        "Abdij van Schlierbach"
-      ],
-      "editorial_notes": "Samostatná památková destinace bez vlastní mateřské městské landing page; parent_id=null a discovery_scope=global. Původně hradní sídlo; jméno Schlierbach doloženo 927, ženský cisterciácký klášter založil Eberhard V. von Wallsee roku 1355. Po 64 letech přerušení řeholního života obnoveno cisterciáky z Rein roku 1620. Barokní přestavba na konci 17. století spojená s rodinou Carlone. Významné části: klášterní kostel, Bernardisaal, knihovna; současné instituce zahrnují sklářskou dílnu, vzdělávací centrum a bio-sýrárnu. Souřadnice areálu 47.936111,14.126944. Hero fotografie: Blick auf Stift Schlierbach 1.jpg, Christoph Waghubinger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-schlierbach.at/geschichte-des-klosters/ ; https://www.bda.gv.at/dam/jcr%3Afcee7039-6657-430d-b056-19b1cbc127a6/Schlierbach_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Blick_auf_Stift_Schlierbach_1.jpg Návštěvní informace: komentované prohlídky kostela, historických reprezentačních prostor a knihovny podle aktuální nabídky opatství."
-    },
-    {
-      "id": "at-nationalpark-kalkalpen",
-      "name": "Nationalpark Kalkalpen",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/nationalpark-kalkalpen",
-      "source_file": "functions/[lang]/places/austria/nationalpark-kalkalpen.js",
-      "coordinates": {
-        "lat": 47.79,
-        "lon": 14.3736
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Národní park Kalkalpen",
-        "de": "Nationalpark Kalkalpen",
-        "en": "Kalkalpen National Park",
-        "es": "Parque nacional Kalkalpen",
-        "fr": "Parc national des Kalkalpen",
-        "it": "Parco nazionale Kalkalpen",
-        "nl": "Nationaal Park Kalkalpen"
-      },
-      "aliases": [
-        "Nationalpark Kalkalpen",
-        "Kalkalpen National Park",
-        "National Park Kalkalpen",
-        "Národní park Kalkalpen",
-        "Parque nacional Kalkalpen",
-        "Parc national des Kalkalpen",
-        "Parco nazionale Kalkalpen",
-        "Nationaal Park Kalkalpen",
-        "Kalkalpen",
-        "Kalkalpen National Park, Upper Austria"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace národního parku, nikoli mateřská stránka obce Windischgarsten, Molln ani Reichraming; parent_id=null a discovery_scope=global. Národní park v jihovýchodním Horním Rakousku chrání území Sengsengebirge a Reichraminger Hintergebirge. Oficiálně otevřen 25. 7. 1997, po rozšířeních má 20 850 ha; přibližně 81 % území pokrývá les. Park chrání největší souvislou lesní divočinu Rakouska a přirozené horské vodní systémy s více než 800 prameny. Část starých bukových lesů je od roku 2017 součástí světového dědictví UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe. Reprezentativní orientační bod 47.790000,14.373600 je středový bod pro mapový přehled oblasti, nikoli vstup, hranice ani geometrický centroid; mapový výřez zoom 11. Hero fotografie: Nationalpark Kalkalpen at trail from Krumme Steyrling to Schaumbergalm 2022-08-04 14.jpg, Leonhard Lenz, Wikimedia Commons, CC0 1.0; ověřený náhled 960×643. Zdroje: https://www.kalkalpen.at/daten-und-fakten ; https://www.kalkalpen.at/geschichte-n-und-chronik ; https://www.kalkalpen.at/kontakt ; https://www.nationalparksaustria.at/en/national-park-kalkalpen.html ; https://commons.wikimedia.org/wiki/File:Nationalpark_Kalkalpen_at_trail_from_Krumme_Steyrling_to_Schaumbergalm_2022-08-04_14.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 523; seven-language standalone natural-place landing page"
-    },
-    {
-      "id": "at-spital-am-pyhrn",
-      "name": "Spital am Pyhrn",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/spital-am-pyhrn",
-      "source_file": "functions/[lang]/places/austria/spital-am-pyhrn.js",
-      "coordinates": {
-        "lat": 47.66638,
-        "lon": 14.34141
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Spital am Pyhrn",
-        "de": "Spital am Pyhrn",
-        "en": "Spital am Pyhrn",
-        "es": "Spital am Pyhrn",
-        "fr": "Spital am Pyhrn",
-        "it": "Spital am Pyhrn",
-        "nl": "Spital am Pyhrn"
-      },
-      "aliases": [
-        "Spital am Pyhrn",
-        "Marktgemeinde Spital am Pyhrn",
-        "Spital am Pyhrn, Oberösterreich",
-        "Spital am Pyhrn, Upper Austria",
-        "Spital im Pyhrn"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Spital am Pyhrn v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické centrum u bývalého kláštera a barokního kolegiátního kostela: 47.666380,14.341410; mapový výřez zoom 16. Obecní historie uvádí založení špitálu bamberským biskupem Ottou II. roku 1190 u soutoku Teichl a Trattenbach, přeměnu na kolegiátní klášter roku 1418, vysvěcení barokního kostela roku 1736 po 22 letech stavby a zrušení kláštera roku 1807. Obecní kulturní stránka vyzdvihuje fresky Bartolomea Altomonteho a kované chórové zábradlí Ferdinanda Lindermayra. Soutěska Dr. Vogelgesang byla turisticky zpřístupněna roku 1906, zničena povodní 1913 a obnovena 1926. Hero fotografie: Stiftskirche Spital am Pyhrn.jpg, Josef Gradinger, Wikimedia Commons, CC0 1.0, ověřený náhled 960×641; snímek zachycuje dominantní dvojvěžový barokní kostel. Zdroje: https://www.spital-pyhrn.at/Verwaltung/Ortsgeschichte ; https://www.spital-pyhrn.at/Kultur_in_Spital ; https://www.spital-pyhrn.at/Stiftskirche_Gruft_und_Schatzkammer ; https://www.spital-pyhrn.at/Dr_Vogelgesang-Klamm ; https://commons.wikimedia.org/wiki/File:Stiftskirche_Spital_am_Pyhrn.jpg",
-      "created_from": "SEO_SEQUENCE.md item 524; seven-language city landing page"
-    },
-    {
-      "id": "at-enns",
-      "name": "Enns",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/enns",
-      "source_file": "functions/[lang]/places/austria/enns.js",
-      "coordinates": {
-        "lat": 48.214234,
-        "lon": 14.47953
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Enns",
-        "de": "Enns",
-        "en": "Enns",
-        "es": "Enns",
-        "fr": "Enns",
-        "it": "Enns",
-        "nl": "Enns"
-      },
-      "aliases": [
-        "Enns",
-        "Enns, Oberösterreich",
-        "Enns, Upper Austria",
-        "Stadt Enns"
-      ],
-      "editorial_notes": "Samostatná městská destinace Enns v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické náměstí Hauptplatz u Stadtturm: 48.214234, 14.479530, map zoom 17 (souřadnice objektu doložené metadaty fotografie Wikimedia Commons). Římský legionářský tábor Lauriacum měl stavbu dokončenou roku 205; město Enns získalo 22. dubna 1212 městské právo a dochovaná listina je nejstarším zachovaným městským právním dokumentem Rakouska. Opevnění začalo vznikat 1193/94. Stadtturm vysoký téměř 60 m byl postaven jako zvonice a strážní věž v letech 1564–1568, architektonicky spojuje pozdní gotiku a renesanci; na galerii vede 157 schodů. Bývalá radnice na Hauptplatz 19 hostí Museum Lauriacum. Hero fotografie: Enns - Hauptplatz mit Stadtturm.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×677. Mapové pokrytí této oblasti nebylo v dostupných projektových datech doloženo, proto support text používá stav not_mapped. Zdroje: Stadtgemeinde Enns – Stadtgeschichte, https://www.enns.at/Unser_Enns/Stadtgeschichte ; Ennser Museen – Museum Lauriacum, https://enns-museen.at/ ; Wikimedia Commons – Enns - Hauptplatz mit Stadtturm.JPG, https://commons.wikimedia.org/wiki/File:Enns_-_Hauptplatz_mit_Stadtturm.JPG",
-      "created_from": "SEO_SEQUENCE.md item 525; seven-language city landing page"
-    },
-    {
-      "id": "at-ansfelden",
-      "name": "Ansfelden",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ansfelden",
-      "source_file": "functions/[lang]/places/austria/ansfelden.js",
-      "coordinates": {
-        "lat": 48.209443,
-        "lon": 14.291004
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ansfelden",
-        "de": "Ansfelden",
-        "en": "Ansfelden",
-        "es": "Ansfelden",
-        "fr": "Ansfelden",
-        "it": "Ansfelden",
-        "nl": "Ansfelden"
-      },
-      "aliases": [
-        "Ansfelden",
-        "Ansfelden, Oberösterreich",
-        "Ansfelden, Upper Austria",
-        "Stadtgemeinde Ansfelden",
-        "4052 Ansfelden"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Anton-Bruckner-Geburtshaus / Anton-Bruckner-Museum, Augustinerstraße 3, 48.209443, 14.291004, zoom 17. Anton Bruckner se zde narodil 4. 9. 1824 v tehdejším školním domě; rodina zde žila do roku 1837. Bývalá škola dnes hostí Anton-Bruckner-Museum s osobními předměty, rukopisy a nástroji. Dalšími místními prvky jsou farní kostel sv. Valentina, barokní farní dvůr a přibližně devítikilometrová Symfonická stezka do St. Florianu. Hero fotografie: Anton-Bruckner-Geburtshaus Ansfelden.jpg, autor Laser632, Wikimedia Commons, CC BY-SA 3.0 AT, 960×807. Zdroje: Stadtgemeinde Ansfelden – Anton Bruckner, https://www.ansfelden.at/freizeit-sport-und-kultur/anton-bruckner ; Stadtgemeinde Ansfelden – Sehenswürdigkeiten, https://www.ansfelden.at/freizeit-sport-und-kultur/sehenswuerdigkeiten ; Stadtgemeinde Ansfelden – Symphoniewanderweg, https://www.ansfelden.at/freizeit-kultur-sport/wanderwege/symphoniewanderweg ; Wikimedia Commons – Anton-Bruckner-Geburtshaus Ansfelden.jpg, https://commons.wikimedia.org/wiki/File:Anton-Bruckner-Geburtshaus_Ansfelden.jpg",
-      "created_from": "SEO_SEQUENCE.md item 526; seven-language city landing page"
-    },
-    {
-      "id": "at-leonding",
-      "name": "Leonding",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/leonding",
-      "source_file": "functions/[lang]/places/austria/leonding.js",
-      "coordinates": {
-        "lat": 48.2796,
-        "lon": 14.2487
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Leonding",
-        "de": "Leonding",
-        "en": "Leonding",
-        "es": "Leonding",
-        "fr": "Leonding",
-        "it": "Leonding",
-        "nl": "Leonding"
-      },
-      "aliases": [
-        "Leonding",
-        "Stadtgemeinde Leonding",
-        "Leonding, Oberösterreich",
-        "Leonding, Upper Austria",
-        "4060 Leonding"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní bod a mapový střed: Stadtplatz / kostel sv. Michaela a 44er Haus, 48.2796, 14.2487, zoom 17. Název Leonding je písemně doložen na počátku 11. století; archeologické nálezy dokládají osídlení od doby kamenné a bronzové po římskou éru. Kostel sv. Michaela, radnice a 44er Haus tvoří historické centrum. 44er Haus bylo dokončeno roku 1832 jako škola; 8. 7. 1850 zde vznikla první obecní správa, dnes budova hostí galerii současného umění. Turm 9 je jednou z maximiliánských pevnostních věží systému kolem Lince, budovaného ve 30. letech 19. století. Na dnešním území Leondingu stálo původně devět věží, čtyři se dochovaly; Turm 9 hostí městské muzeum od roku 1999. Město má kulturní stezky: Stadtwanderweg (4 km), Turmwanderweg (6,2 km) a Kürnbergwanderweg. Hero fotografie: Linzer Turmlinie Turm 9.jpg, autor Dralon, Wikimedia Commons, CC BY-SA 2.0, 3272×1673. Zdroje: Stadt Leonding – Über Leonding, https://www.leonding.at/service/ueber-leonding ; Stadt Leonding – Kulturwanderwege, https://www.leonding.at/kultur-events/kulturwanderwege ; Oberösterreich Tourismus – Leonding, https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001053/leonding.html ; Wikimedia Commons – Linzer Turmlinie Turm 9.jpg, https://commons.wikimedia.org/wiki/File:Linzer_Turmlinie_Turm_9.jpg Fotografie Turm 9 zachycuje objekt na souřadnicích 48.286244, 14.261750; mapový CTA zůstává zaměřen na Stadtplatz.",
-      "created_from": "SEO_SEQUENCE.md item 527; seven-language city landing page"
-    },
-    {
-      "id": "at-traun",
-      "name": "Traun",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/traun",
-      "source_file": "functions/[lang]/places/austria/traun.js",
-      "coordinates": {
-        "lat": 48.218779,
-        "lon": 14.237105
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Traun",
-        "de": "Traun",
-        "en": "Traun",
-        "es": "Traun",
-        "fr": "Traun",
-        "it": "Traun",
-        "nl": "Traun"
-      },
-      "aliases": [
-        "Traun",
-        "Stadtgemeinde Traun",
-        "Traun, Oberösterreich",
-        "Traun, Upper Austria",
-        "4050 Traun"
-      ],
-      "editorial_notes": "Samostatná městská destinace v okrese Linz-Land, Horní Rakousko; nejde o mateřskou stránku ani lokální landmark cluster. Reprezentativní mapový bod je Schloss Traun a historické jádro: 48.218779, 14.237105, zoom 17. Název Traun je doložen kolem roku 790 jako „dru“, patrně keltské označení řeky; osada je doložena v listině z let 813–824. Vodní hrad Schloss Traun je písemně doložen roku 1113, v 16. století byl přestavěn v renesančním stylu a roku 1725 získal barokní podobu. Obec historicky spojovala rybolov a mlýny; od poloviny 19. století se rozvíjel textilní a papírenský průmysl. Městský farní kostel byl postaven roku 1882. Traun získal městská práva 21. května 1973. Dnes tvoří Schloss Traun, park a sousední Spinnerei kulturní areál. Hlavní fotografie: Wasserschloss Traun.jpg, autor Traungeher, Wikimedia Commons, CC BY-SA 4.0, 4032×2268. Zdroje: Stadt Traun – Geschichte der Stadt Traun, https://www.traun.ooe.gv.at/Geschichte_der_Stadt_Traun ; Stadt Traun – Daten & Fakten, https://www.traun.gv.at/BUeRGERSERVICE/Wissenswertes/Daten_Fakten ; Kulturpark Traun – Geschichte des Schlosses, https://schloss.kulturpark.at/service/geschichte/ ; Stadt Traun – KulturHaus spinnerei, https://www.traun.at/KulturHaus_spinnerei_2 ; Wikimedia Commons – Wasserschloss Traun.jpg, https://commons.wikimedia.org/wiki/File:Wasserschloss_Traun.jpg",
-      "created_from": "SEO_SEQUENCE.md item 528; seven-language city landing page"
-    },
-    {
-      "id": "at-st-florian",
-      "name": "St. Florian",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/st-florian",
-      "source_file": "functions/[lang]/places/austria/st-florian.js",
-      "coordinates": {
-        "lat": 48.2062,
-        "lon": 14.3789
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "St. Florian",
-        "de": "St. Florian",
-        "en": "St. Florian",
-        "es": "St. Florian",
-        "fr": "St. Florian",
-        "it": "St. Florian",
-        "nl": "St. Florian"
-      },
-      "aliases": [
-        "St. Florian",
-        "Sankt Florian",
-        "St Florian",
-        "Sankt Florian bei Linz",
-        "St. Florian bei Linz",
-        "St. Florian (Linz-Land)"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde St. Florian jižně od Lince. Reprezentativní bod 48.2062,14.3789; zoom 16 zahrnuje historické jádro a klášter. Hlavní kulturní dominantou je Augustiniánský klášter Stift St. Florian; v okolí leží také Schloss Hohenbrunn a muzeum v přírodě Sumerauerhof. Klášter byl reformován roku 1071, barokní přestavba probíhala od konce 17. století. Anton Bruckner působil ve St. Florian jako varhaník a je pohřben v kryptě pod varhanami. Zdroje: https://www.stift-st-florian.at/ ; https://guide.oberoesterreich.at/en/oesterreich-stadt-ort/detail/430001054/st-florian.html ; https://www.ooeljv.at/die-ooe-jaegerschaft/jagdmuseum-schloss-hohenbrunn/ ; https://www.ooekultur.at/location-detail/sumerauerhof. Hero foto: St. Florian - Stift (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "SEO_SEQUENCE.md item 529",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-wilhering",
-      "name": "Wilhering",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/wilhering",
-      "source_file": "functions/[lang]/places/austria/wilhering.js",
-      "coordinates": {
-        "lat": 48.32333,
-        "lon": 14.18798
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wilhering",
-        "de": "Wilhering",
-        "en": "Wilhering",
-        "es": "Wilhering",
-        "fr": "Wilhering",
-        "it": "Wilhering",
-        "nl": "Wilhering"
-      },
-      "aliases": [
-        "Wilhering",
-        "Marktgemeinde Wilhering",
-        "Wilhering, Oberösterreich",
-        "Wilhering, Upper Austria",
-        "4073 Wilhering"
-      ],
-      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Linz-Land, Horní Rakousko; nejde o mateřský hub velkého města. Reprezentativní souřadnice obce 48.32333, 14.18798; mapový výřez zoom 16. První písemná zmínka 985 podle oficiálního webu obce. Dominantou je cisterciácký klášter Stift Wilhering, založený 30. 9. 1146 Ulrichem a Cholem; kostel byl po požáru 6. 3. 1733 obnoven v rokokové podobě. Důležité jsou také klášterní park, Dunaj a zalesněný Kürnberg. Zdroje: https://www.wilhering.ooe.gv.at/Wilhering/Der_Ort/Geschichte ; https://www.wilhering.at/Wilhering/Der_Ort/Wissenswertes ; https://stiftwilhering.at/termine/stift-wilhering-gruendungstag-des-klosters-1146/ ; https://stiftwilhering.at/kloster/stiftskirche/ ; Hero foto: Wilhering Stiftskirche Fassade-3774.jpg, Isiwal, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "SEO_SEQUENCE.md item 530; seven-language city landing page"
-    },
-    {
-      "id": "at-grein",
-      "name": "Grein",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/grein",
-      "source_file": "functions/[lang]/places/austria/grein.js",
-      "coordinates": {
-        "lat": 48.227385,
-        "lon": 14.854815
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Grein",
-        "de": "Grein",
-        "en": "Grein",
-        "es": "Grein",
-        "fr": "Grein",
-        "it": "Grein",
-        "nl": "Grein"
-      },
-      "aliases": [
-        "Grein",
-        "Grein an der Donau",
-        "Grein, Oberösterreich",
-        "Grein, Upper Austria",
-        "4360 Grein"
-      ],
-      "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Perg, Horní Rakousko. Reprezentativní souřadnice historického centra u Stadtplatz / Stadttheater: 48.227385, 14.854815; mapový výřez 48.2270, 14.8539, zoom 16, aby zahrnoval historické náměstí i hrad Greinburg. Město doloženo 1147, městská práva 1491 udělil Fridrich III. Greinburg postaven 1488–1493; 1621 vznikly třípatrové arkády a Sala terrena. Staré Rathaus 1563; sýpka přestavěna na Stadttheater 1791, dnes nejstarší dochované a pravidelně hrané městské divadlo v Rakousku. Zdroje: https://www.grein.at/Zur_Geschichte_der_Stadt_Grein ; https://www.donauregion.at/grein.html ; https://www.schloss-greinburg.at/en/history/ ; https://www.stadttheater-grein.at/eng/town-theatre/ ; https://www.bda.gv.at/themen/ich-bin-denkmal/juni-2022.html ; Hero foto: Grein - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "SEO_SEQUENCE.md item 531; seven-language city landing page"
     }
   ],
   "version": 887
