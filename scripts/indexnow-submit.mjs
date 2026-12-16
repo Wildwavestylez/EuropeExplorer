@@ -26,7 +26,15 @@ if (!/^[a-f0-9]{40}$/i.test(BASE)) {
   process.exit(0)
 }
 
-const previousXml = execFileSync('git', ['show', BASE + ':public/sitemap.xml'], {encoding: 'utf8'})
+let previousXml
+try {
+  previousXml = execFileSync('git', ['show', BASE + ':public/sitemap.xml'], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']})
+} catch {
+  // The first commit after sitemap generation may have no sitemap in its parent.
+  // Do not turn a missing baseline into a full-site submission or a failed deploy.
+  console.log('IndexNow: previous commit has no tracked sitemap.xml; safely skipping this first comparison.')
+  process.exit(0)
+}
 const currentXml = readFileSync('public/sitemap.xml', 'utf8')
 const previous = new Set(sitemapUrls(previousXml).map(productionUrl).filter(Boolean))
 const candidates = [...new Set(sitemapUrls(currentXml).map(productionUrl).filter(Boolean))]
