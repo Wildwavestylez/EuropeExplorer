@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-kleinkirchheim",
+      "name": "Bad Kleinkirchheim",
+      "route": "/places/austria/bad-kleinkirchheim",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.813762,
+        "lon": 13.792475
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kleinkirchheim",
+        "de": "Bad Kleinkirchheim",
+        "en": "Bad Kleinkirchheim",
+        "es": "Bad Kleinkirchheim",
+        "fr": "Bad Kleinkirchheim",
+        "it": "Bad Kleinkirchheim",
+        "nl": "Bad Kleinkirchheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-geopark-karnische-alpen",
       "name": "Geopark Karnische Alpen",
       "route": "/places/austria/geopark-karnische-alpen",
