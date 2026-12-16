@@ -16,9 +16,11 @@ const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/rela
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
 
 function extractStory(html) {
-  const match = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
-  assert.ok(match, 'editorial story must be rendered')
-  return match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  const marker = '<p class="story-text">'
+  const start = html.indexOf(marker)
+  const end = html.indexOf('</p>', start + marker.length)
+  assert.ok(start >= 0 && end > start, 'editorial story must be rendered')
+  return html.slice(start + marker.length, end).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 }
 
 test('Wörthersee is a standalone global natural destination in Carinthia', () => {
