@@ -237,7 +237,7 @@ export default function App() {
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   useEffect(() => {
     let cancelled = false
-    fetch('/api/highlight')
+    fetch('/api/highlight', { cache: 'no-store' })
       .then(response => response.ok ? response.json() : null)
       .then(payload => { if (!cancelled) setDailyHighlight(payload?.highlight || null) })
       .catch(() => { if (!cancelled) setDailyHighlight(null) })
