@@ -9,6 +9,7 @@ import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destina
 
 const id = 'at-faaker-see'
 const slug = '/places/austria/faaker-see'
+const localizedNames = { cs: 'Faaker See', de: 'Faaker See', en: 'Lake Faak', es: 'Lago Faak', fr: 'Lac de Faak', it: 'Lago di Faak', nl: 'Faaker See' }
 const destination = registry.destinations.find(item => item.id === id)
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
@@ -53,7 +54,7 @@ test('Faaker See renders the shared SSR contract, story and licensed hero photo 
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ': SSR response')
     const html = await response.text()
-    assert.ok(html.includes('<h1>' + "Faaker See" + '</h1>') || html.includes('<h1>' + "Faaker See" + '</h1>') || html.includes('<h1>' + "Lake Faak" + '</h1>') || html.includes('<h1>' + "Lago Faak" + '</h1>') || html.includes('<h1>' + "Lac de Faak" + '</h1>') || html.includes('<h1>' + "Lago di Faak" + '</h1>'), locale + ': localized H1 is present')
+    assert.ok(html.includes('<h1>' + localizedNames[locale] + '</h1>'), locale + ': localized H1 is present')
     assert.deepEqual(inspectDestinationHtml(html, {
       locale, slug, name: 'Lake Faak',
       lat: '46.57778', lon: '13.925',
