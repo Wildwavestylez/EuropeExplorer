@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/haslach-an-der-muehl.js', slug: '/places/austria/haslach-an-der-muehl', name: 'Haslach an der Mühl', lat: '48.575367', lon: '14.041382', mapLat: '48.575367', mapLon: '14.041382', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/dachstein-krippenstein.js', slug: '/places/austria/dachstein-krippenstein', name: 'Dachstein Krippenstein', lat: '47.522861', lon: '13.690292', mapLat: '47.522861', mapLon: '13.690292', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/ansfelden.js', slug: '/places/austria/ansfelden', name: 'Ansfelden', lat: '48.209443', lon: '14.291004', mapLat: '48.209443', mapLon: '14.291004', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/leonding.js', slug: '/places/austria/leonding', name: 'Leonding', lat: '48.2796', lon: '14.2487', mapLat: '48.2796', mapLon: '14.2487', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },

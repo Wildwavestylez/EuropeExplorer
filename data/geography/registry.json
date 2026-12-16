@@ -1,7 +1,7 @@
 {
-  "registry_version": 1020,
+  "registry_version": 1021,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T16:45:06.892Z",
+  "updated_at": "2026-12-16T17:07:20.691Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36247,6 +36247,56 @@
       "editorial_notes": "Samostatná památková destinace – augustiniánské kanovnické opatství v obci Reichersberg, nikoli městská landing page. V registru zatím neexistuje mateřská městská destinace, proto parent_id=null a discovery_scope=global; nevytváří se neplatná lokální vazba. Podle klášterní tradice založeno roku 1084 Wernherem a Dietburgou z Reichersbergu na místě hradu, zasvěceno archandělu Michaelovi. Významný probošt Gerhoch (1132–1169); původní areál zničen požárem 1624, v 17. století barokní novostavba se dvěma dvory, arkádami a mramorovou kašnou sv. Michaela; fresky Christiana Winka. Innviertel přešel k Rakousku 1779 a klášter unikl sekularizaci; řeholní život obnoven 1816 a kanovníci zde působí dodnes. Souřadnice areálu 48.337278,13.360667 podle objektové polohy snímku Carstena Stegera a památkového záznamu BDA. Mapa zoom 17. Hero fotografie: Carsten Steger, Aerial image of Reichersberg Abbey (view from the southeast).jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-reichersberg.at/geschichte-des-stifts.html ; https://www.ooemuseen.at/museum/158-augustiner-chorherrenstift-reichersberg ; https://www.bda.gv.at/dam/jcr%3A5b0fef1f-704f-40c1-8f37-9f5c57f03a86/Reichersberg_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Reichersberg_Abbey_(view_from_the_southeast).jpg SEO route is a standalone global landmark, following the existing model for independent abbey destinations without a registered parent town.",
       "created_from": "SEO_SEQUENCE.md item 538",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-haslach-an-der-muehl",
+      "name": "Haslach an der Mühl",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/haslach-an-der-muehl",
+      "source_file": "functions/[lang]/places/austria/haslach-an-der-muehl.js",
+      "coordinates": {
+        "lat": 48.575367,
+        "lon": 14.041382
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haslach an der Mühl",
+        "de": "Haslach an der Mühl",
+        "en": "Haslach an der Mühl",
+        "es": "Haslach an der Mühl",
+        "fr": "Haslach an der Mühl",
+        "it": "Haslach an der Mühl",
+        "nl": "Haslach an der Mühl"
+      },
+      "aliases": [
+        "Haslach",
+        "Haslach an der Mühl",
+        "Haslach an der Muehl",
+        "Marktgemeinde Haslach an der Mühl",
+        "Haslach im Mühlkreis",
+        "Weberort Haslach",
+        "Haslach textile town",
+        "Haslach, Upper Austria",
+        "Haslach, Oberösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace – historická Marktgemeinde v horním Mühlviertelu na soutoku Große Mühl a Steinerne Mühl, bez mateřské stránky menší obce (parent_id=null). Reprezentativní bod i mapový střed: Marktplatz/Rathaus, 48.575367,14.041382, zoom 16. První písemná zmínka 1256. Textilní tradice a obchod s plátnem utvářely místo po staletí; tkalcovnu Vonwiller založil roku 1833 švýcarský podnikatel, jemné žakárové látky se vyvážely již před rokem 1900. Po uzavření továrny roku 1999 areál koupila obec a přeměnila jej v kulturní centrum. Webereimuseum bylo založeno 1971, roku 2012 přesunuto do Textilen Zentrum Haslach a v roce 2014 získalo Österreichischer Museumspreis; expozice mapuje zpracování lnu až po Jacquardmaschine. Mechanische Klangfabrik představuje přibližně 150 hudebních automatů a orchestrionů; sbírku sestavil bývalý majitel textilní továrny Erwin Rechberger a roku 2005 ji koupila spolková země. Heimathaus sídlí od roku 1927 v Alter Turm, části opevnění budovaného 1483–1487. Další místní muzea zahrnují Kaufmannsmuseum s rekonstruovaným obchodem kolem roku 1920. Reprezentativní fotografie: Haslach Fabrik.JPG, Hjanko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Webereimuseum ; https://www.haslach.ooe.gv.at/Mechanische_Klangfabrik ; https://www.haslach.ooe.gv.at/Unser_Haslach/Kultur/Museen/Heimathaus_im_Alten_Turm ; https://www.haslach.ooe.gv.at/Sehenswuerdigkeiten_1 ; https://textile-kultur-haslach.at/de/textiles_zentrum_haslach ; https://www.ooemuseen.at/museum/234-webereimuseum-im-textilen-zentrum-haslach ; https://commons.wikimedia.org/wiki/File:Haslach_Fabrik.JPG",
+      "created_from": "SEO_SEQUENCE.md item 539; seven-language city landing page"
     }
   ],
   "version": 888
