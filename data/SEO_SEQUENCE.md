@@ -1591,5 +1591,6 @@ První společně potvrzené destinace v pořadí výroby:
 1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou
 1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu
 1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem
+1581. Mondsee – jezero a jeho přírodní krajina, samostatná přírodní destinace vedle historického města Mondsee
 <!-- SEQUENCE_END -->
 
