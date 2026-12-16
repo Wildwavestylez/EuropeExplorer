@@ -65,10 +65,10 @@ test('Peuerbach renders seven localized SSR pages with map CTA and eight generat
 })
 
 test('Peuerbach hero photograph metadata is complete and verified', () => {
-  assert.ok(source.includes("filePage: 'https://commons.wikimedia.org/wiki/File:Peuerbach_-_Schloss.JPG'"))
-  assert.ok(source.includes("author: 'C.Stadler/Bwag'"))
-  assert.ok(source.includes("license: 'CC BY-SA 3.0 AT'"))
-  assert.ok(source.includes("licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/at/'"))
+  assert.ok(source.includes('https://commons.wikimedia.org/wiki/File:Peuerbach_-_Schloss.JPG'))
+  assert.ok(source.includes('"author": "C.Stadler/Bwag"'))
+  assert.ok(source.includes('"license": "CC BY-SA 3.0 AT"'))
+  assert.ok(source.includes('https://creativecommons.org/licenses/by-sa/3.0/at/'))
   assert.ok(source.includes('loading="eager"'))
   assert.ok(source.includes('object-fit:contain'))
 })
