@@ -1,7 +1,7 @@
 {
   "registry_version": 999,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T11:30:03.891Z",
+  "updated_at": "2026-12-16T00:00:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -4749,6 +4749,52 @@
       ],
       "editorial_notes": "Významné město Mostviertelu v okrese Amstetten, jehož historické centrum charakterizuje pozdně gotický opevněný kostel sv. Michaela na Hauptplatz. Městská práva získalo roku 1932. Zámek Salaberg je poprvé doložen roku 1282; středověký hrad byl přestavěn na renesanční sídlo a v 17. a na počátku 18. století rozšířen. Krajinář Eduard Petzold navrhl zámecký park ve druhé polovině 19. století; dnešní Tierpark Stadt Haag zabírá 33 hektarů a byl otevřen roku 1973. Reprezentativní bod 48.112200, 14.565020; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Haag (Niederösterreich) - Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/haag/ ; https://www.haag.gv.at/Sehenswuerdigkeiten_2 ; https://www.haag.gv.at/Schloss_Salaberg ; https://www.haag.gv.at/Tierpark ; https://commons.wikimedia.org/wiki/File:Haag_(Nieder%C3%B6sterreich)_-_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 274"
+    },
+    {
+      "id": "at-haag-am-hausruck",
+      "name": "Haag am Hausruck",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/haag-am-hausruck",
+      "source_file": "functions/[lang]/places/austria/haag-am-hausruck.js",
+      "coordinates": {
+        "lat": 48.18445,
+        "lon": 13.63956
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haag am Hausruck",
+        "de": "Haag am Hausruck",
+        "en": "Haag am Hausruck",
+        "es": "Haag am Hausruck",
+        "fr": "Haag am Hausruck",
+        "it": "Haag am Hausruck",
+        "nl": "Haag am Hausruck"
+      },
+      "aliases": [
+        "Haag am Hausruck",
+        "Haag/Hausruck",
+        "Luisenhöhe",
+        "Louisenhöhe",
+        "Schloss Starhemberg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, historické tržní městečko na okraji Hausruckwaldu v Horním Rakousku. Reprezentativní souřadnice 48.18445,13.63956 odpovídají Marktplatz a historickému centru; mapový deep link používá tento střed, zoom 16. Místní zdroj uvádí původ názvu z výrazu „hage“ (les/živý plot), historickou hranici s bavorským Innviertelem do roku 1779 a přidání rozlišovacího názvu „am Hausruck“ roku 1910. Opakované požáry na Marktplatz v letech 1616, 1873 a 1880 ovlivnily podobu centra. Schloss Starhemberg: kamenná stavba poprvé zmíněna 1230; Napoleon zde roku 1805 zřídil hlavní stan. Luisenhöhe získala jméno po Louise Seyrl, někdejší majitelce zámku; na vrchu je 32m rozhledna z roku 2005 a cesta smyslů. Hero fotografie: Luftaufnahme Haag am Hausruck.jpg (letecký pohled na Marktplatz), autor Klaus Zeugner, Wikimedia Commons, CC BY-SA 4.0, thumbnail 960×640, beze změn. Zdroje: Marktgemeinde Haag am Hausruck – Geschichte https://www.haag-hausruck.at/Unser_Haag/Der_Ort/Geschichte ; Marktgemeinde – Luisenhöhe https://www.haag-hausruck.at/Zukunft_der_Luisenhoehe_in_Haag_am_Hausruck_5 ; Marktgemeinde – Sehenswürdigkeiten https://haag-hausruck.at/Freizeit_Tourismus/Kultur_Sehenswuerdigkeiten/Sehenswuerdigkeiten ; OÖ Tourismus https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430000993/haag-am-hausruck.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Luftaufnahme_Haag_am_Hausruck.jpg",
+      "created_from": "SEO_SEQUENCE.md item 518; seven-language city landing page"
     },
     {
       "id": "at-hainburg-an-der-donau",

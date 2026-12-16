@@ -635,6 +635,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/mattighofen.js', slug: '/places/austria/mattighofen', name: 'Mattighofen', lat: '48.106667', lon: '13.149444', mapLat: '48.106667', mapLon: '13.149444', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'austria/bad-schallerbach.js', slug: '/places/austria/bad-schallerbach', name: 'Bad Schallerbach', lat: '48.23165', lon: '13.91967', mapLat: '48.23165', mapLon: '13.91967', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/haag-am-hausruck.js', slug: '/places/austria/haag-am-hausruck', name: 'Haag am Hausruck', lat: '48.18445', lon: '13.63956', mapLat: '48.18445', mapLon: '13.63956', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
