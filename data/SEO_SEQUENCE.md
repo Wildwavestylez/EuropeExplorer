@@ -537,7 +537,7 @@ První společně potvrzené destinace v pořadí výroby:
 520. Kremsmünster – včetně Stift Kremsmünster — HOTOVO
 521. Windischgarsten — HOTOVO
 522. Stift Schlierbach — HOTOVO
-523. Nationalpark Kalkalpen
+523. Nationalpark Kalkalpen — HOTOVO
 524. Spital am Pyhrn
 525. Enns
 526. Ansfelden – včetně odkazu na Antona Brucknera
