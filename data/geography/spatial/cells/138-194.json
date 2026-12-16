@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-freistadt",
+      "name": "Freistadt",
+      "route": "/places/austria/freistadt",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5113,
+        "lon": 14.5048
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freistadt",
+        "de": "Freistadt",
+        "en": "Freistadt",
+        "es": "Freistadt",
+        "fr": "Freistadt",
+        "it": "Freistadt",
+        "nl": "Freistadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-gmuend",
       "name": "Gmünd",
       "route": "/places/austria/gmuend",
