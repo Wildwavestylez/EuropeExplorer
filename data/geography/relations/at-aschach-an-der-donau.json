@@ -19,69 +19,11 @@
         "distance_km": 12
       },
       {
-        "id": "at-wilhering",
-        "name": "Wilhering",
-        "route": "/places/austria/wilhering",
+        "id": "at-ottensheim",
+        "name": "Ottensheim",
+        "route": "/places/austria/ottensheim",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-schloegener-schlinge",
-        "name": "Schlögener Schlinge",
-        "route": "/places/austria/schloegener-schlinge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
-        "id": "at-bad-schallerbach",
-        "name": "Bad Schallerbach",
-        "route": "/places/austria/bad-schallerbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-peuerbach",
-        "name": "Peuerbach",
-        "route": "/places/austria/peuerbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-leonding",
-        "name": "Leonding",
-        "route": "/places/austria/leonding",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      }
-    ],
-    "de": [
-      {
-        "id": "at-eferding",
-        "name": "Eferding",
-        "route": "/places/austria/eferding",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 7
-      },
-      {
-        "id": "at-schloss-hartheim",
-        "name": "Schloss Hartheim",
-        "route": "/places/austria/schloss-hartheim",
-        "country_code": "AT",
-        "type": "landmark",
         "distance_km": 12
       },
       {
@@ -123,14 +65,72 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 19
-      },
+      }
+    ],
+    "de": [
       {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-hartheim",
+        "name": "Schloss Hartheim",
+        "route": "/places/austria/schloss-hartheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ottensheim",
+        "name": "Ottensheim",
+        "route": "/places/austria/ottensheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-wilhering",
+        "name": "Wilhering",
+        "route": "/places/austria/wilhering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögener Schlinge",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-leonding",
+        "name": "Leonding",
+        "route": "/places/austria/leonding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
       }
     ],
     "en": [
@@ -148,6 +148,14 @@
         "route": "/places/austria/schloss-hartheim",
         "country_code": "AT",
         "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ottensheim",
+        "name": "Ottensheim",
+        "route": "/places/austria/ottensheim",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -189,14 +197,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
       }
     ],
     "es": [
@@ -214,6 +214,14 @@
         "route": "/places/austria/schloss-hartheim",
         "country_code": "AT",
         "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ottensheim",
+        "name": "Ottensheim",
+        "route": "/places/austria/ottensheim",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -255,14 +263,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
       }
     ],
     "fr": [
@@ -280,6 +280,14 @@
         "route": "/places/austria/schloss-hartheim",
         "country_code": "AT",
         "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ottensheim",
+        "name": "Ottensheim",
+        "route": "/places/austria/ottensheim",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -321,14 +329,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
       }
     ],
     "it": [
@@ -346,6 +346,14 @@
         "route": "/places/austria/schloss-hartheim",
         "country_code": "AT",
         "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ottensheim",
+        "name": "Ottensheim",
+        "route": "/places/austria/ottensheim",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -387,14 +395,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
       }
     ],
     "nl": [
@@ -412,6 +412,14 @@
         "route": "/places/austria/schloss-hartheim",
         "country_code": "AT",
         "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ottensheim",
+        "name": "Ottensheim",
+        "route": "/places/austria/ottensheim",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -453,14 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "at-linz",
-        "name": "Linz",
-        "route": "/places/austria/linz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
       }
     ]
   }
