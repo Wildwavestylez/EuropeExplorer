@@ -151,3 +151,13 @@ test("Garsten is indexed in every supported locale",()=>{
  }
  assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/garsten</loc>")).length,7,"all seven localized Garsten URLs are present exactly once");
 });
+
+
+test("Bad Leonfelden is indexed in every supported locale",()=>{
+ for(const lang of locales){
+  const url="https://europe-explorer.org/"+lang+"/places/austria/bad-leonfelden";
+  assert.ok(sitemap.includes("<loc>"+url+"</loc>"),"missing sitemap URL "+url);
+  assert.equal(sitemap.split("<loc>"+url+"</loc>").length-1,1,"duplicate sitemap URL "+url);
+ }
+ assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/bad-leonfelden</loc>")).length,7,"all seven localized Bad Leonfelden URLs are present exactly once");
+});

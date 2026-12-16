@@ -1,7 +1,7 @@
 {
-  "registry_version": 1031,
+  "registry_version": 1032,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T19:37:00.000Z",
+  "updated_at": "2026-12-16T19:48:52.144Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36787,6 +36787,53 @@
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace Marktgemeinde Garsten v okrese Steyr-Land, Horní Rakousko; nejde o samostatnou památkovou stránku klášterního kostela. Reprezentativní bod sídla 48.022220,14.407800; mapový výřez míří na bývalý klášterní kostel a historické jádro na 48.021600,14.407900, zoom 16. Garstina je doložena kolem roku 985; Otakar II. založil kolem roku 1080 kolegiátní klášter, který byl roku 1107 přeměněn na benediktinské opatství. Barokní přestavba kostela a kláštera začala roku 1677; kostel navrhl Pietro Francesco Carlone, po jeho smrti pokračovali synové Carlo Antonio a Giovanni Battista, na klášterních budovách pracoval také Jakob Prandtauer. Kostel byl vysvěcen roku 1693; interiér zdobí štuky, fresky a nizozemské gobelíny. Losensteinská kaple uchovává náhrobky šlechtického rodu. Klášter byl zrušen roku 1787 a od poloviny 19. století slouží jeho budovy jako věznice; kostel zůstal farním chrámem. Hero fotografie: Garsten Ehem.Klosterkirche Am Platzl (01).JPG, západní pohled na barokní průčelí bývalého klášterního kostela; autor Bodory Thomas, úprava jasu a kontrastu Bede735, Wikimedia Commons, CC BY-SA 3.0, ověřený náhled 960×1280. Zdroje: Marktgemeinde Garsten – Geschichte, https://www.garsten.at/Garsten_einst_und_jetzt ; Marktgemeinde Garsten – Benediktinerstift, https://www.garsten.eu/Benediktinerstift ; Oberösterreich Tourismus – Stiftskirche Garsten, https://www.oberoesterreich.at/oesterreich-poi/detail/401980/stiftskirche-garsten.html ; Stadtarchiv Steyr – Kloster Garsten, https://sais.steyr.gv.at/index.php/kloster-garsten ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Garsten_Ehem.Klosterkirche_Am_Platzl_(01).JPG",
       "created_from": "SEO_SEQUENCE.md item 549; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-leonfelden",
+      "name": "Bad Leonfelden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-leonfelden",
+      "source_file": "functions/[lang]/places/austria/bad-leonfelden.js",
+      "coordinates": {
+        "lat": 48.52265,
+        "lon": 14.29294
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Leonfelden",
+        "de": "Bad Leonfelden",
+        "en": "Bad Leonfelden",
+        "es": "Bad Leonfelden",
+        "fr": "Bad Leonfelden",
+        "it": "Bad Leonfelden",
+        "nl": "Bad Leonfelden"
+      },
+      "aliases": [
+        "Bad Leonfelden",
+        "Leonfelden",
+        "Stadtgemeinde Bad Leonfelden",
+        "Kurort Bad Leonfelden",
+        "Bad Leonfelden, Oberösterreich",
+        "Bad Leonfelden, Upper Austria"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Bad Leonfelden v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické centrum u Rathaus/Hauptplatz: 48.52265,14.29294; mapový výřez zoom 16. Jméno Leonfelden je doloženo roku 1154; roku 1356 je místo doloženo jako trh s mýtem a soudní pravomocí. Solná cesta spojovala Podunají s Čechami. Po husitských vpádech získal trh kolem roku 1470 opevnění, jehož průběh připomíná Ringstraße. Franzensbad získal koncesi 28. dubna 1881; po první světové válce zanikl. Pět místních obyvatel roku 1960 iniciovalo obnovu rašelinných lázní; Leonfelden byl roku 1961 uznán lázeňským místem a roku 1962 získal jméno Bad Leonfelden. Městem je od roku 2001. Hero fotografie: Bad Leonfelden Hauptplatz Brunnen Linzer Straße.jpg, kašna na hlavním náměstí s pohledem do Linzer Straße; autor Geolina163, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×720. Zdroje: Stadtgemeinde Bad Leonfelden – Kurzgeschichte https://www.bad-leonfelden.ooe.gv.at/erLEBENswert/Wissenswertes/Geschichtliches ; Land Oberösterreich – Bad Leonfelden https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10502 ; Oberösterreich Tourismus – Moor to see https://www.oberoesterreich.at/aktivitaeten/ganzjaehrig/natur/moor-und-au/oesterreich-poi/detail/430016528/moor-to-see.html ; Oberösterreich Tourismus – Bad Leonfeldner Moor https://www.oberoesterreich.at/oesterreich-poi/detail/430024544/bad-leonfeldner-moor.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Leonfelden_Hauptplatz_Brunnen_Linzer_Stra%C3%9Fe.jpg",
+      "created_from": "SEO_SEQUENCE.md item 550; seven-language city landing page"
     }
   ],
   "version": 890
