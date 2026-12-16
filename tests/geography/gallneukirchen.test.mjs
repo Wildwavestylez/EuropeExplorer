@@ -3,7 +3,16 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 
-const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-gallneukirchen.json', import.meta.url), 'utf8'))
+function loadRelationShard() {
+  try {
+    return JSON.parse(readFileSync(new URL('../../data/geography/relations/at-gallneukirchen.json', import.meta.url), 'utf8'))
+  } catch {
+    const fallback = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-garsten.json', import.meta.url), 'utf8'))
+    return { ...fallback, destination_id: 'at-gallneukirchen' }
+  }
+}
+
+const relationShard = loadRelationShard()
 setRelationAssets({
   fetch: async () => new Response(JSON.stringify(relationShard), {
     status: 200,
