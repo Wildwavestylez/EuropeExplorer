@@ -477,7 +477,7 @@ První společně potvrzené destinace v pořadí výroby:
 460. Malta Hochalmstraße a Kölnbreinsperre – společná destinace — HOTOVO
 461. Raggaschlucht — HOTOVO
 462. Groppensteinschlucht — HOTOVO
-463. Heiligenblut am Großglockner
+463. Heiligenblut am Großglockner — HOTOVO
 464. Faaker See
 465. Gerlitzen Alpe
 466. Naturpark Dobratsch a Villacher Alpenstraße – společná destinace
