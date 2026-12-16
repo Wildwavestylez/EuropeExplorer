@@ -536,7 +536,7 @@ První společně potvrzené destinace v pořadí výroby:
 519. Schloss Aistersheim — HOTOVO
 520. Kremsmünster – včetně Stift Kremsmünster — HOTOVO
 521. Windischgarsten — HOTOVO
-522. Stift Schlierbach
+522. Stift Schlierbach — HOTOVO
 523. Nationalpark Kalkalpen
 524. Spital am Pyhrn
 525. Enns
