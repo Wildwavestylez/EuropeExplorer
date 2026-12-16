@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-geopark-karnische-alpen",
+      "name": "Geopark Karnische Alpen",
+      "route": "/places/austria/geopark-karnische-alpen",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.662504,
+        "lon": 13.079027
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geopark Karnské Alpy",
+        "de": "Geopark Karnische Alpen",
+        "en": "Carnic Alps Geopark",
+        "es": "Geoparque de los Alpes Cárnicos",
+        "fr": "Géoparc des Alpes carniques",
+        "it": "Geoparco delle Alpi Carniche",
+        "nl": "Geopark Karnische Alpen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hermagor-pressegger-see",
       "name": "Hermagor-Pressegger See",
       "route": "/places/austria/hermagor-pressegger-see",
