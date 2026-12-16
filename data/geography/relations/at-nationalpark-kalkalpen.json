@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-nationalpark-kalkalpen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Cisterciácký klášter Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almtal – Almsee a Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kremsmuenster",
+        "name": "Kremsmünster",
+        "route": "/places/austria/kremsmuenster",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "de": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Stift Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almtal – Almsee und Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kremsmuenster",
+        "name": "Kremsmünster",
+        "route": "/places/austria/kremsmuenster",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "en": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Schlierbach Abbey",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Alm Valley – Almsee and Cumberland Wildlife Park",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kremsmuenster",
+        "name": "Kremsmünster",
+        "route": "/places/austria/kremsmuenster",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "es": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abadía de Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Valle del Alm – Almsee y Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kremsmuenster",
+        "name": "Kremsmünster",
+        "route": "/places/austria/kremsmuenster",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abbaye de Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Vallée de l’Alm – Almsee et Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kremsmuenster",
+        "name": "Kremsmünster",
+        "route": "/places/austria/kremsmuenster",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "it": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abbazia di Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Valle dell’Alm – Almsee e Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kremsmuenster",
+        "name": "Kremsmünster",
+        "route": "/places/austria/kremsmuenster",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-windischgarsten",
+        "name": "Windischgarsten",
+        "route": "/places/austria/windischgarsten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abdij van Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almdal – Almsee en Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kremsmuenster",
+        "name": "Kremsmünster",
+        "route": "/places/austria/kremsmuenster",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ]
+  }
+}
