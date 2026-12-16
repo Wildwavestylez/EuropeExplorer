@@ -1584,5 +1584,12 @@ První společně potvrzené destinace v pořadí výroby:
 1571. Markgräfliche Hofkanzlei Ansbach – reprezentativní historická budova někdejší markraběcí správy a součást rezidenčního urbanismu města
 1572. Synagoge Ansbach – výjimečně dochovaná barokní synagoga z 18. století, významná památka dějin židovské komunity ve městě
 1573. Herrieder Tor und Stadtbefestigung Ansbach – historická městská brána a dochované části někdejšího opevnění Ansbachu
+1574. Höchstadt an der Aisch – historické město s dochovaným centrem, městskou věží a někdejším biskupským zámkem
+1575. Herzogenaurach – středověké město s hrázděným centrem, historickými věžemi, starou radnicí a městským zámkem
+1576. Schloss Höchstadt – někdejší hrad a pozdější biskupská rezidence s historií sahající do počátku 13. století
+1577. Wehrkirche Hannberg – mimořádný opevněný církevní areál s mohutným obranným systémem, jeden z nejvýznamnějších svého druhu v Německu
+1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou
+1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu
+1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem
 <!-- SEQUENCE_END -->
 
