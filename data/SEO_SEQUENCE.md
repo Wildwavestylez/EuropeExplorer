@@ -513,7 +513,7 @@ První společně potvrzené destinace v pořadí výroby:
 496. Schärding — HOTOVO
 497. Vöcklabruck — HOTOVO
 498. Altheim — HOTOVO
-499. Mattighofen
+499. Mattighofen — HOTOVO
 500. Doppelkirche Haigermoos
 501. Aschach an der Donau
 502. Schlögener Schlinge
