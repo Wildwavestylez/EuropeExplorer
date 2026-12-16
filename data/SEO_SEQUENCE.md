@@ -459,7 +459,7 @@ První společně potvrzené destinace v pořadí výroby:
 442. Mauthner Klamm — HOTOVO
 443. Kötschach-Mauthen — HOTOVO
 444. Geopark Karnische Alpen — HOTOVO
-445. Pyramidenkogel
+445. Pyramidenkogel — HOTOVO
 446. Tscheppaschlucht
 447. Maria Wörth
 448. Bodental a Meerauge – společná destinace
