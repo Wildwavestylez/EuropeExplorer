@@ -458,7 +458,7 @@ První společně potvrzené destinace v pořadí výroby:
 441. Garnitzenklamm — HOTOVO
 442. Mauthner Klamm — HOTOVO
 443. Kötschach-Mauthen — HOTOVO
-444. Geopark Karnische Alpen
+444. Geopark Karnische Alpen — HOTOVO
 445. Pyramidenkogel
 446. Tscheppaschlucht
 447. Maria Wörth
