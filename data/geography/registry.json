@@ -1,5 +1,5 @@
 {
-  "registry_version": 992,
+  "registry_version": 993,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T09:53:54.105Z",
   "supported_languages": [
@@ -34800,7 +34800,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani podstránku jiné obce. Reprezentativní mapový bod u farního kostela sv. Valentina: 47.982289, 13.823345; zoom 16. Archeologické nálezy dokládají osídlení v mladší době kamenné; první písemná zmínka pochází z roku 1165 jako „de Lochchirchen“. Dnešní farní kostel sv. Valentina vznikal přibližně v letech 1450–1500; ve věži hřbitova je zvon z roku 1383. Papírny ve Steyrermühlu a Laakirchenu byly založeny v letech 1867 a 1869 a zásadně proměnily hospodářství obce. V bývalém továrním areálu dnes sídlí Österreichisches Papiermacher- und Druckereimuseum. Laakirchen získal městská práva 22. 1. 2007. Hlavní fotografie: Pfarrkirche Laakirchen.jpg, autor FranzOvilava, Wikimedia Commons, CC BY-SA 3.0 AT, 960×1445. Zdroje: Stadtgemeinde Laakirchen – Geschichtliches https://www.laakirchen.ooe.gv.at/Politik_Verwaltung/Wissenswertes/Geschichtliches ; Stadtgemeinde Laakirchen – Zahlen & Fakten https://www.laakirchen.ooe.gv.at/Politik_Verwaltung/Wissenswertes/Zahlen_Fakten ; Stadtgemeinde Laakirchen – Kirchen https://www.laakirchen.ooe.gv.at/Kirchen ; Stadtgemeinde Laakirchen – Papiermachermuseum https://www.laakirchen.ooe.gv.at/Papiermachermuseum_1 ; Wikimedia Commons – Pfarrkirche Laakirchen.jpg https://commons.wikimedia.org/wiki/File:Pfarrkirche_Laakirchen.jpg",
       "created_from": "SEO_SEQUENCE.md item 507; seven-language city landing page"
+    },
+    {
+      "id": "at-hallstatt",
+      "name": "Hallstatt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hallstatt",
+      "source_file": "functions/[lang]/places/austria/hallstatt.js",
+      "coordinates": {
+        "lat": 47.5622,
+        "lon": 13.649
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hallstatt",
+        "de": "Hallstatt",
+        "en": "Hallstatt",
+        "es": "Hallstatt",
+        "fr": "Hallstatt",
+        "it": "Hallstatt",
+        "nl": "Hallstatt"
+      },
+      "aliases": [
+        "Hallstatt",
+        "Hallstatt am Hallstätter See",
+        "Hallstatt, Oberösterreich",
+        "Hallstatt, Upper Austria",
+        "Hallstatt, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani podstránku jiné obce. Reprezentativní mapový bod je historické Marktplatz: 47.5622, 13.6490, zoom 16 (souřadnice ověřené v turistickém regionálním portálu Dachstein Salzkammergut). Hallstatt je součástí kulturní krajiny Hallstatt-Dachstein / Salzkammergut zapsané na seznam UNESCO v roce 1997. Pravěká těžba soli je doložena už kolem roku 1500 př. n. l.; zdejší pohřebiště a nálezy z období přibližně 800–400 př. n. l. daly jméno hallstattské kultuře. V dole byla nalezena dřevěná schodišťová konstrukce z doby bronzové datovaná přibližně do roku 1344 př. n. l. Obec byla po požáru roku 1750 obnovena v pozdně barokní podobě. Hlavní fotografie: Hallstatt village and mountain reflections on Lake Hallstatt, Austria.jpg, autor Gopavasanth, Wikimedia Commons, CC BY 4.0, 960×720. Zdroje: UNESCO World Heritage Centre – Hallstatt-Dachstein / Salzkammergut https://whc.unesco.org/en/list/806/ ; Naturhistorisches Museum Wien – Hallstatt archaeological site https://www.nhm.at/hallstatt/en/site ; Dachstein Salzkammergut – Hallstatt https://dachstein.salzkammergut.at/en/visitor-information/our-world-heritage/oesterreich-stadt-ort/detail/430000973/hallstatt.html ; Dachstein Salzkammergut – The history of Hallstatt https://dachstein.salzkammergut.at/en/visitor-information/our-world-heritage/artikel/detail/8606/history-of-hallstatt.html ; Salzwelten – Hallstatt https://www.salzwelten.at/en/hallstatt/discover-experience ; Wikimedia Commons – Hallstatt village and mountain reflections on Lake Hallstatt, Austria.jpg https://commons.wikimedia.org/wiki/File:Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt,_Austria.jpg",
+      "created_from": "SEO_SEQUENCE.md item 508; seven-language city landing page"
     }
   ],
-  "version": 880
+  "version": 881
 }
