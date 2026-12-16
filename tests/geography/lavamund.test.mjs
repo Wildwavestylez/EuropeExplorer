@@ -14,6 +14,7 @@ const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url
 const languages = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
 
+// Regression coverage for the canonical registry route and generated destination assets.
 test('Lavamünd is a standalone city destination in Carinthia', () => {
   const destination = registry.destinations.find(item => item.id === 'at-lavamund')
   assert.ok(destination)
