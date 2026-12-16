@@ -1,7 +1,7 @@
 {
-  "registry_version": 1042,
+  "registry_version": 1043,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T20:57:00.000Z",
+  "updated_at": "2026-12-16T20:58:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -37129,7 +37129,55 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-mondsee",
+      "name": "Mondsee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mondsee",
+      "source_file": "functions/[lang]/places/austria/mondsee.js",
+      "coordinates": {
+        "lat": 47.855833,
+        "lon": 13.35
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mondsee",
+        "de": "Mondsee",
+        "en": "Mondsee",
+        "es": "Mondsee",
+        "fr": "Mondsee",
+        "it": "Mondsee",
+        "nl": "Mondsee"
+      },
+      "aliases": [
+        "Mondsee",
+        "Marktgemeinde Mondsee",
+        "Mondsee am Mondsee",
+        "Mondsee, Oberösterreich",
+        "Mondsee, Upper Austria",
+        "Mondsee, Austria",
+        "Mondsee Salzkammergut"
+      ],
+      "editorial_notes": "Samostatná městská destinace – historické tržní městečko v okrese Vöcklabruck v Horním Rakousku, nikoli mateřská stránka pro samostatné památky či jezero. Benediktinský klášter založil bavorský vévoda Odilo roku 748 na místě staršího osídlení; klášter byl zrušen roku 1791. Bývalý klášterní kostel sv. Michaela byl vystavěn v pozdně gotické podobě a vysvěcen roku 1487, v 18. století získal barokní úpravy a roku 2005 byl povýšen na basilicu minor. Klášterní muzeum sídlí v prostorách bývalého kláštera a představuje dějiny opatství, archeologii, sakrální umění, knižní malbu a lidovou kulturu; Pfahlbaumuseum představuje neolitickou kulturu Mondsee pojmenovanou podle nálezů v oblasti jezera. Dalšími tematickými muzei jsou Mondseer Rauchhaus a muzeum Salzkammergut-Lokalbahn. Reprezentativní bod historického centra: Marktplatz, 47.855833,13.350000; mapový výřez u baziliky 47.856042,13.350028, zoom 17. Hero fotografie: Mondsee - Basilika (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 2876×2034. Zdroje: https://www.gemeinde-mondsee.at/UNSER_MONDSEE/Wissenswertes/Sehenswuerdigkeiten ; https://www.museum-mondsee.at/museen/pfahlbau-und-klostermuseum/ ; https://www.museum-mondsee.at/museen/ ; https://mondsee.salzkammergut.at/en/oesterreich-tour/detail/430001630/discover-the-treasures-of-mondsee.html ; https://commons.wikimedia.org/wiki/File:Mondsee_-_Basilika_(1).JPG",
+      "created_from": "SEO_SEQUENCE.md item 557; seven-language city landing page"
     }
   ],
-  "version": 890
+  "version": 891
 }
