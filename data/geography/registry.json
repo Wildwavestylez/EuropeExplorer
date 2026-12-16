@@ -1,7 +1,7 @@
 {
-  "registry_version": 1032,
+  "registry_version": 1033,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T19:48:52.144Z",
+  "updated_at": "2026-12-16T20:10:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36838,6 +36838,55 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Bad Leonfelden v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické centrum u Rathaus/Hauptplatz: 48.52265,14.29294; mapový výřez zoom 16. Jméno Leonfelden je doloženo roku 1154; roku 1356 je místo doloženo jako trh s mýtem a soudní pravomocí. Solná cesta spojovala Podunají s Čechami. Po husitských vpádech získal trh kolem roku 1470 opevnění, jehož průběh připomíná Ringstraße. Franzensbad získal koncesi 28. dubna 1881; po první světové válce zanikl. Pět místních obyvatel roku 1960 iniciovalo obnovu rašelinných lázní; Leonfelden byl roku 1961 uznán lázeňským místem a roku 1962 získal jméno Bad Leonfelden. Městem je od roku 2001. Hero fotografie: Bad Leonfelden Hauptplatz Brunnen Linzer Straße.jpg, kašna na hlavním náměstí s pohledem do Linzer Straße; autor Geolina163, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×720. Zdroje: Stadtgemeinde Bad Leonfelden – Kurzgeschichte https://www.bad-leonfelden.ooe.gv.at/erLEBENswert/Wissenswertes/Geschichtliches ; Land Oberösterreich – Bad Leonfelden https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=10502 ; Oberösterreich Tourismus – Moor to see https://www.oberoesterreich.at/aktivitaeten/ganzjaehrig/natur/moor-und-au/oesterreich-poi/detail/430016528/moor-to-see.html ; Oberösterreich Tourismus – Bad Leonfeldner Moor https://www.oberoesterreich.at/oesterreich-poi/detail/430024544/bad-leonfeldner-moor.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bad_Leonfelden_Hauptplatz_Brunnen_Linzer_Stra%C3%9Fe.jpg",
       "created_from": "SEO_SEQUENCE.md item 550; seven-language city landing page"
+    },
+    {
+      "id": "at-gallneukirchen",
+      "name": "Gallneukirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gallneukirchen",
+      "source_file": "functions/[lang]/places/austria/gallneukirchen.js",
+      "coordinates": {
+        "lat": 48.352539,
+        "lon": 14.41669
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gallneukirchen",
+        "de": "Gallneukirchen",
+        "en": "Gallneukirchen",
+        "es": "Gallneukirchen",
+        "fr": "Gallneukirchen",
+        "it": "Gallneukirchen",
+        "nl": "Gallneukirchen"
+      },
+      "aliases": [
+        "Gallneukirchen",
+        "Stadtgemeinde Gallneukirchen",
+        "Gallneukirchen, Oberösterreich",
+        "Gallneukirchen, Upper Austria",
+        "Gusenmarkt",
+        "Marktplatz Gallneukirchen",
+        "Stadtpfarrkirche St. Gallus",
+        "Evangelische Christuskirche"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Gallneukirchen v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické náměstí s kostelem sv. Galluse: 48.352539,14.416690; mapový výřez zoom 16. Gallneukirchen je písemně doloženo roku 1125; farnost patrně existovala již v 9. století. Nedaleký hrad Riedegg byl založen roku 1145 a po staletí představoval světské mocenské centrum okolí. Kostel sv. Galluse získal dnešní gotickou podobu v 15. století, dokončení se uvádí roku 1467. Roku 1562 byla zavedena luterská víra; město zůstalo protestantské do roku 1625. Katolický kněz Martin Boos zde působil v letech 1806–1816 a jeho náboženské hnutí posílilo evangelickou komunitu, z níž vyrostla škola, sociální zařízení a Evangelisches Diakoniewerk. Evangelický Kristův kostel byl postaven roku 1905. V letech 1832–1872 obcí procházela koněspřežná železnice mezi Čechami a Lincem. Městský status získalo Gallneukirchen roku 2001. Hero fotografie: Gallneukirchen Marktplatz-6139.jpg, pohled na dlážděné náměstí, věž kostela sv. Galluse a historické domy; autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×639. Zdroje: Stadtgemeinde Gallneukirchen – Chronik/Geschichte, https://www.gallneukirchen.at/stadt_er_leben/Chronik/Geschichte ; Stadtgemeinde Gallneukirchen – Chronik English, https://www.gallneukirchen.ooe.gv.at/Chronik-english ; Stadtgemeinde Gallneukirchen – Sehenswürdigkeiten, https://www.gallneukirchen.ooe.gv.at/stadt_er_leben/Tourismus_Freizeit/Sehenswuerdigkeiten ; Stadtgemeinde Gallneukirchen – Katholische Kirche St. Gallus, https://www.gallneukirchen.at/Katholische_Kirche_St_Gallus_2 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Gallneukirchen_Marktplatz-6139.jpg",
+      "created_from": "SEO_SEQUENCE.md item 551; seven-language city landing page"
     }
   ],
   "version": 890
