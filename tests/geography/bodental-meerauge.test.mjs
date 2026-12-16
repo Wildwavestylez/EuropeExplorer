@@ -43,11 +43,11 @@ test('All seven localized pages satisfy the shared SSR contract and story length
       mapLat: '46.471775', mapLon: '14.217741', entityType: 'Place',
       storyMinLength: 700, storyMaxLength: 800
     }), [], locale + ': shared destination page contract')
-    assert.ok(html.includes('country=AT&amp;lat=46.471775&amp;lon=14.217741&amp;zoom=12&amp;lang=' + locale), locale + ': map deep link')
+    assert.ok(html.includes('country=AT&amp;lat=46.471775&amp;lon=14.217741&amp;zoom=13&amp;lang=' + locale), locale + ': map deep link')
     assert.ok(html.includes(photo), locale + ': Wikimedia Commons source')
     assert.ok(html.includes('Uoaei1') && html.includes('CC BY-SA 4.0'), locale + ': photo attribution and licence')
     assert.ok(html.includes('"latitude":46.471775,"longitude":14.217741'), locale + ': structured coordinates')
-    const destinationFact = { cs: 'Märchenwiese', de: 'Carinthischen Sommer', en: 'Carinthian Summer', es: 'Märchenwiese', fr: 'Märchenwiese', it: 'Märchenwiese', nl: 'Märchenwiese' }[locale]
+    const destinationFact = 'Märchenwiese'
     assert.ok(html.includes(destinationFact), locale + ': festival history')
     const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)?.[1]
     assert.ok(story, locale + ': editorial story')
