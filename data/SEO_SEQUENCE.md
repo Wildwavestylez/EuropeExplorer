@@ -479,7 +479,7 @@ První společně potvrzené destinace v pořadí výroby:
 462. Groppensteinschlucht — HOTOVO
 463. Heiligenblut am Großglockner — HOTOVO
 464. Faaker See — HOTOVO
-465. Gerlitzen Alpe
+465. Gerlitzen Alpe — HOTOVO
 466. Naturpark Dobratsch a Villacher Alpenstraße – společná destinace
 467. Dreiländereck – trojmezí Rakousko–Slovinsko–Itálie
 468. Terra Mystica a Terra Montana – společná destinace
