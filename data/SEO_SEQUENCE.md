@@ -1576,5 +1576,13 @@ První společně potvrzené destinace v pořadí výroby:
 1563. Herrieden – historické město s klášterními kořeny, kolegiátním kostelem a dochovaným historickým jádrem v údolí Altmühl
 1564. Festung Lichtenau – mohutná renesanční pevnost spojená s dějinami svobodného říšského města Norimberku
 1565. Römerpark Ruffenhofen – archeologická lokalita římského vojenského tábora na hranici římského Limes, součást světového dědictví UNESCO
+1566. Ansbach – historické rezidenční město markrabat z rodu Hohenzollernů s barokním centrem a významným kulturním dědictvím
+1567. Residenz Ansbach – barokní markraběcí rezidence s reprezentativními sály, slavnostními interiéry a výzdobou Carla Carloneho
+1568. St. Gumbertus Ansbach – významný kolegiátní kostel s kořeny v raně středověkém klášteře, knížecí hrobkou a bohatou stavební historií
+1569. Hofgarten Ansbach und Orangerie – historická barokní zahrada s reprezentativní oranžerií a pozdějšími krajinářskými úpravami
+1570. St. Johannis Ansbach – historický městský kostel s pozdně středověkým původem a významnou rolí v duchovních dějinách Ansbachu
+1571. Markgräfliche Hofkanzlei Ansbach – reprezentativní historická budova někdejší markraběcí správy a součást rezidenčního urbanismu města
+1572. Synagoge Ansbach – výjimečně dochovaná barokní synagoga z 18. století, významná památka dějin židovské komunity ve městě
+1573. Herrieder Tor und Stadtbefestigung Ansbach – historická městská brána a dochované části někdejšího opevnění Ansbachu
 <!-- SEQUENCE_END -->
 
