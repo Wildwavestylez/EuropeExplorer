@@ -1,7 +1,7 @@
 {
-  "registry_version": 932,
+  "registry_version": 933,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T02:00:00Z",
+  "updated_at": "2026-12-16T02:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32159,6 +32159,52 @@
       ],
       "editorial_notes": "Samostatná landmark destinace bez mateřské městské stránky; parent_id null a discovery_scope global. Poutní místo založené podle tradice biskupem Modestem kolem roku 767; hrob Modesta zůstává v kostele. Propstei doložena roku 1116. Současný pozdně gotický kostel a opevněný areál vznikaly v letech 1430–1459; po požáru roku 1669 následovala obnova. Zvon Maria Saalerin byl odlit roku 1687 a vysvěcen roku 1688. Areál uchovává římské kamenné reliéfy, gotické malby a řezby, barokní hlavní oltář a současnou křížovou cestu z roku 2018. Reprezentativní bod 46.681147,14.346264; mapový zoom 17. Hero fotografie: Holger Uwe Schmitt, \"Ein bekanntes Pilgerziel und ein historisches Wahrzeichen der Region\". 01.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://maria-saal.gv.at/buergerservice/kunst-kultur ; https://www.kaernten.at/reiseziele/orte/maria-saal/ ; https://www.kath-kirche-kaernten.at/pfarren/pfarre/C3060 ; https://www.bda.gv.at/dam/jcr:86e95d36-2065-40f8-8fbb-04e718f88334/Maria_Saal_Wallfahrtskirche_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:%22Ein_bekanntes_Pilgerziel_und_ein_historisches_Wahrzeichen_der_Region%22._01.jpg",
       "created_from": "SEO_SEQUENCE.md item 449; seven-language standalone landmark page"
+    },
+    {
+      "id": "at-ferlach",
+      "name": "Ferlach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ferlach",
+      "source_file": "functions/[lang]/places/austria/ferlach.js",
+      "coordinates": {
+        "lat": 46.525544,
+        "lon": 14.299842
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ferlach",
+        "de": "Ferlach",
+        "en": "Ferlach",
+        "es": "Ferlach",
+        "fr": "Ferlach",
+        "it": "Ferlach",
+        "nl": "Ferlach"
+      },
+      "aliases": [
+        "Borovlje",
+        "Vörelach",
+        "Ferlach gunsmith town",
+        "Büchsenmacherstadt Ferlach",
+        "Ferlach im Rosental"
+      ],
+      "editorial_notes": "Samostatná městská destinace Ferlach, nikoli mateřská stránka pro samostatné přírodní landmarky v okolí; parent_id null a discovery_scope global. Ferlach bylo poprvé písemně zmíněno roku 1246 jako Vörelach. V 15. století se rozvíjely drátovny a hřebíkárny, v 16. století puškařské řemeslo; první cechovní pečeť pochází z roku 1620. Původní výroba vojenských zbraní se ve druhé polovině 19. století přeorientovala na lovecké pušky. Zámek Ferlach pochází ze 16. století; Puškařské a lovecké muzeum zde bylo po korutanské zemské výstavě znovu otevřeno roku 1998. Puškařské řemeslo bylo v roce 2010 uznáno jako nehmotné kulturní dědictví. Ferlach získal městská práva roku 1930 a leží v údolí Rosental pod Karavankami. Reprezentativní bod zámku a historického centra 46.525544,14.299842; mapový zoom 16. Hero fotografie: Johann Jaritz, Ferlach Sponheimer Platz 1 Schloss 17052011 333.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225035592&menuonr=225032216&sprache=1 ; https://www.kaernten.at/reiseziele/orte/ferlach/ ; https://www.jagdmuseum-ferlach.at/ ; https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038137&menuonr=225073172 ; https://commons.wikimedia.org/wiki/File:Ferlach_Sponheimer_Platz_1_Schloss_17052011_333.jpg",
+      "created_from": "SEO_SEQUENCE.md item 450; seven-language standalone city landing page"
     }
   ],
   "version": 857
