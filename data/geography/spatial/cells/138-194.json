@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-bad-kreuzen",
+      "name": "Bad Kreuzen",
+      "route": "/places/austria/bad-kreuzen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.26658,
+        "lon": 14.80741
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kreuzen",
+        "de": "Bad Kreuzen",
+        "en": "Bad Kreuzen",
+        "es": "Bad Kreuzen",
+        "fr": "Bad Kreuzen",
+        "it": "Bad Kreuzen",
+        "nl": "Bad Kreuzen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bad-zell",
       "name": "Bad Zell",
       "route": "/places/austria/bad-zell",
