@@ -1,7 +1,7 @@
 {
-  "registry_version": 1004,
+  "registry_version": 1005,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T13:08:00Z",
+  "updated_at": "2026-12-16T13:14:53.944Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35542,6 +35542,52 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace národního parku, nikoli mateřská stránka obce Windischgarsten, Molln ani Reichraming; parent_id=null a discovery_scope=global. Národní park v jihovýchodním Horním Rakousku chrání území Sengsengebirge a Reichraminger Hintergebirge. Oficiálně otevřen 25. 7. 1997, po rozšířeních má 20 850 ha; přibližně 81 % území pokrývá les. Park chrání největší souvislou lesní divočinu Rakouska a přirozené horské vodní systémy s více než 800 prameny. Část starých bukových lesů je od roku 2017 součástí světového dědictví UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe. Reprezentativní orientační bod 47.790000,14.373600 je středový bod pro mapový přehled oblasti, nikoli vstup, hranice ani geometrický centroid; mapový výřez zoom 11. Hero fotografie: Nationalpark Kalkalpen at trail from Krumme Steyrling to Schaumbergalm 2022-08-04 14.jpg, Leonhard Lenz, Wikimedia Commons, CC0 1.0; ověřený náhled 960×643. Zdroje: https://www.kalkalpen.at/daten-und-fakten ; https://www.kalkalpen.at/geschichte-n-und-chronik ; https://www.kalkalpen.at/kontakt ; https://www.nationalparksaustria.at/en/national-park-kalkalpen.html ; https://commons.wikimedia.org/wiki/File:Nationalpark_Kalkalpen_at_trail_from_Krumme_Steyrling_to_Schaumbergalm_2022-08-04_14.jpg.",
       "created_from": "SEO_SEQUENCE.md item 523; seven-language standalone natural-place landing page"
+    },
+    {
+      "id": "at-spital-am-pyhrn",
+      "name": "Spital am Pyhrn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/spital-am-pyhrn",
+      "source_file": "functions/[lang]/places/austria/spital-am-pyhrn.js",
+      "coordinates": {
+        "lat": 47.66638,
+        "lon": 14.34141
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spital am Pyhrn",
+        "de": "Spital am Pyhrn",
+        "en": "Spital am Pyhrn",
+        "es": "Spital am Pyhrn",
+        "fr": "Spital am Pyhrn",
+        "it": "Spital am Pyhrn",
+        "nl": "Spital am Pyhrn"
+      },
+      "aliases": [
+        "Spital am Pyhrn",
+        "Marktgemeinde Spital am Pyhrn",
+        "Spital am Pyhrn, Oberösterreich",
+        "Spital am Pyhrn, Upper Austria",
+        "Spital im Pyhrn"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Spital am Pyhrn v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o lokální landmark cluster. Reprezentativní bod je historické centrum u bývalého kláštera a barokního kolegiátního kostela: 47.666380,14.341410; mapový výřez zoom 16. Obecní historie uvádí založení špitálu bamberským biskupem Ottou II. roku 1190 u soutoku Teichl a Trattenbach, přeměnu na kolegiátní klášter roku 1418, vysvěcení barokního kostela roku 1736 po 22 letech stavby a zrušení kláštera roku 1807. Obecní kulturní stránka vyzdvihuje fresky Bartolomea Altomonteho a kované chórové zábradlí Ferdinanda Lindermayra. Soutěska Dr. Vogelgesang byla turisticky zpřístupněna roku 1906, zničena povodní 1913 a obnovena 1926. Hero fotografie: Stiftskirche Spital am Pyhrn.jpg, Josef Gradinger, Wikimedia Commons, CC0 1.0, ověřený náhled 960×641; snímek zachycuje dominantní dvojvěžový barokní kostel. Zdroje: https://www.spital-pyhrn.at/Verwaltung/Ortsgeschichte ; https://www.spital-pyhrn.at/Kultur_in_Spital ; https://www.spital-pyhrn.at/Stiftskirche_Gruft_und_Schatzkammer ; https://www.spital-pyhrn.at/Dr_Vogelgesang-Klamm ; https://commons.wikimedia.org/wiki/File:Stiftskirche_Spital_am_Pyhrn.jpg",
+      "created_from": "SEO_SEQUENCE.md item 524; seven-language city landing page"
     }
   ],
   "version": 885
