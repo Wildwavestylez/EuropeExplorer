@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-schloegener-schlinge",
+      "name": "Schlögener Schlinge",
+      "route": "/places/austria/schloegener-schlinge",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.43667,
+        "lon": 13.86
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schlögener Schlinge",
+        "de": "Schlögener Schlinge",
+        "en": "Schlögen Oxbow",
+        "es": "Meandro de Schlögen",
+        "fr": "Méandre de Schlögen",
+        "it": "Meandro di Schlögen",
+        "nl": "Schlögenbocht"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-voecklabruck",
       "name": "Vöcklabruck",
       "route": "/places/austria/voecklabruck",
