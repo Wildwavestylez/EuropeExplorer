@@ -1,7 +1,7 @@
 {
-  "registry_version": 1000,
+  "registry_version": 1001,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T12:40:00+01:00",
+  "updated_at": "2026-12-16T13:30:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -35353,7 +35353,53 @@
       ],
       "editorial_notes": "Samostatná historická památka bez mateřského městského landing-page uzlu; obec Aistersheim nemá v aktuální SEO sekvenci vlastní mateřskou stránku. Zámek je soukromé renesanční vodní sídlo, nikoli běžné muzeum nebo ticketed atrakce. Počátky kolem roku 1150 jsou spojovány s minnesängrem Dietmarem von Aist; areál měl pohraniční obrannou roli, byl napaden roku 1471 a dobyt po osmidenním obléhání roku 1620. Renesanční podoba se ustálila kolem roku 1603: dvoupatrové arkády, schodiště, gotické portály, třípatrová hmota a okrouhlé nárožní věže. Objekt stojí na dřevěných pilotech a je obklopen vodou; přístup zajišťují dva mosty. Reprezentativní bod 48.18641,13.73989 odpovídá poloze zámku podle geolokace Wikimedia Commons. Hero fotografie: Aistersheim - Schloss.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 800×533, beze změn. Zdroje: Wasserschloss Aistersheim – Historie https://www.wasserschloss-aistersheim.at/historie ; Wasserschloss Aistersheim – Schloss https://www.wasserschloss-aistersheim.at/schloss ; Oberösterreich Tourismus https://www.oberoesterreich.at/oesterreich-poi/detail/400208/wasserschloss-aistersheim.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aistersheim_-_Schloss.JPG",
       "created_from": "SEO_SEQUENCE.md item 519; seven-language independent landmark page"
+    },
+    {
+      "id": "at-kremsmuenster",
+      "name": "Kremsmünster",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kremsmuenster",
+      "source_file": "functions/[lang]/places/austria/kremsmuenster.js",
+      "coordinates": {
+        "lat": 48.054806,
+        "lon": 14.129917
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kremsmünster",
+        "de": "Kremsmünster",
+        "en": "Kremsmünster",
+        "es": "Kremsmünster",
+        "fr": "Kremsmünster",
+        "it": "Kremsmünster",
+        "nl": "Kremsmünster"
+      },
+      "aliases": [
+        "Kremsmünster",
+        "Stift Kremsmünster",
+        "Kremsmünster Abbey",
+        "Benediktinerstift Kremsmünster",
+        "Sternwarte Kremsmünster"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro historickou Marktgemeinde v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Dominantou a hlavním návštěvnickým bodem je benediktinské Stift Kremsmünster, založené roku 777 bavorským vévodou Tassilem III. Obec získala tržní práva roku 1489 od císaře Fridricha III. Klášterní areál patří k významným barokním komplexům Rakouska; mezi reprezentativní části patří klášterní kostel, knihovna, Kaisersaal, Schatzkammer s Tassilovým kalichem a Fischkalter. Hvězdárna byla vystavěna v letech 1749–1758 jako vědecké univerzální muzeum. Reprezentativní mapový bod 48.054806,14.129917 odpovídá areálu opatství; mapový deep link používá zoom 16. Hero fotografie: Aerial image of Kremsmünster Abbey (view from the southeast).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, preview 960×620, bez úprav. Zdroje: Marktgemeinde Kremsmünster – Tourismus https://www.kremsmuenster.ooe.gv.at/Tourismus ; Chronologie https://www.kremsmuenster.gv.at/Gemeinde_Service/Wissenswertes/Chronologie ; Stift Kremsmünster – Geschichte https://www.stift-kremsmuenster.at/klostergemeinschaft/geschichte/ ; Stift Kremsmünster – Kultur und Tourismus https://www.stift-kremsmuenster.at/kultur-tourismus ; Bundesdenkmalamt – Denkmalanlage Stift Kremsmünster https://www.bda.gv.at/dam/jcr%3A217aace0-d9c7-4373-9713-484ad292d55c/Kremsmuenster_Stift_Denkmalanlage.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aerial_image_of_Kremsm%C3%BCnster_Abbey_%28view_from_the_southeast%29.jpg",
+      "created_from": "SEO_SEQUENCE.md item 520; seven-language city landing page"
     }
   ],
-  "version": 883
+  "version": 884
 }
