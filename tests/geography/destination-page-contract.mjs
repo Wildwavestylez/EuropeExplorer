@@ -15,6 +15,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/grieskirchen.js', slug: '/places/austria/grieskirchen', name: 'Grieskirchen', lat: '48.23426', lon: '13.83127', mapLat: '48.23426', mapLon: '13.83127', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/kirchdorf-an-der-krems.js', slug: '/places/austria/kirchdorf-an-der-krems', name: 'Kirchdorf an der Krems', lat: '47.905901', lon: '14.123402', mapLat: '47.905901', mapLon: '14.123402', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/perg.js', slug: '/places/austria/perg', name: 'Perg', lat: '48.250019', lon: '14.633360', mapLat: '48.250019', mapLon: '14.633360', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/ried-im-innkreis.js', slug: '/places/austria/ried-im-innkreis', name: 'Ried im Innkreis', lat: '48.210052', lon: '13.488682', mapLat: '48.210052', mapLon: '13.488682', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'austria/weissensee.js', slug: '/places/austria/weissensee', name: 'Weißensee', lat: '46.71795', lon: '13.29024', mapLat: '46.71795', mapLon: '13.29024', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bad-kleinkirchheim.js', slug: '/places/austria/bad-kleinkirchheim', name: 'Bad Kleinkirchheim', lat: '46.813762', lon: '13.792475', mapLat: '46.813762', mapLon: '13.792475', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },

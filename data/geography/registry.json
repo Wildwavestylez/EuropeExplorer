@@ -1,7 +1,7 @@
 {
-  "registry_version": 978,
+  "registry_version": 979,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T08:12:53.224Z",
+  "updated_at": "2026-12-16T08:18:14.466Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34162,6 +34162,52 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Perg v Horním Rakousku; není mateřskou stránkou okresu Perg. Historie města je spojena s mlýnskými kameny: král Přemysl Otakar II. udělil roku 1269 obchodní privilegia; první písemná zmínka o Perger Steinbrecher pochází z roku 1391 a pergerské mlýnské kameny se rozšířily po střední Evropě. Farní kostel sv. Jakuba je doložen roku 1363 a přestavěn v pozdně gotickém stylu; Kalvarienbergkirche – stavbu rozhodla městská rada roku 1734, dokončena 1754 a vysvěcena 23. 6. 1765. Erdstall Ratgöbluckn je 106m systém středověkých chodeb a komor využívaný jako úkryt. Městská práva Perg získal 21. 4. 1969. Reprezentativní bod/mapový střed: Stadtpfarrkirche / Hauptplatz, 48.250019,14.633360, zoom 16. Hero fotografie: Kalvarienbergkirche Perg.jpg, Pfeifferfranz, Wikimedia Commons, CC BY-SA 3.0, 960×1280. Zdroje: Stadtgemeinde Perg – Geschichte https://www.perg.at/stadt-perg/zahlen-fakten/geschichte-der-stadt-perg/ ; Stadtgemeinde Perg – Stadtpfarrkirche und Kalvarienbergkirche https://www.perg.at/stadt-perg/sehenswuerdigkeiten/stadtpfarrkirche-und-kalvarienbergkirche/ ; Stadtgemeinde Perg – Erdstall https://www.perg.at/stadt-perg/sehenswuerdigkeiten/erdstall/ ; Stadtmarketing Perg – Museen und Sehenswertes https://www.stadtmarketing-perg.at/tourismus/museen-und-sehenswertes/ ; Wikimedia Commons – Kalvarienbergkirche Perg.jpg https://commons.wikimedia.org/wiki/File:Kalvarienbergkirche_Perg.jpg",
       "created_from": "SEO_SEQUENCE.md item 493; seven-language city landing page"
+    },
+    {
+      "id": "at-ried-im-innkreis",
+      "name": "Ried im Innkreis",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ried-im-innkreis",
+      "source_file": "functions/[lang]/places/austria/ried-im-innkreis.js",
+      "coordinates": {
+        "lat": 48.210052,
+        "lon": 13.488682
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ried im Innkreis",
+        "de": "Ried im Innkreis",
+        "en": "Ried im Innkreis",
+        "es": "Ried im Innkreis",
+        "fr": "Ried im Innkreis",
+        "it": "Ried im Innkreis",
+        "nl": "Ried im Innkreis"
+      },
+      "aliases": [
+        "Ried",
+        "Ried i. I.",
+        "Ried im Innkreis, Oberösterreich",
+        "Ried im Innkreis, Upper Austria",
+        "Ried im Innkreis, Austria"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Ried im Innkreis v Horním Rakousku, bez mateřské vazby (parent_id null) a se scope global. První písemná zmínka o Riedu jako sídle rodu Reinger pochází z roku 1140; kolem roku 1200 přešel trh k bavorským vévodům. Roku 1364 byl trh a hrad zničen v bojích a sídlo bylo obnoveno blíže hradu; roku 1379 smlouva uzavřená na hradě Ried ukončila pohraniční spory mezi Rakouskem a Bavorskem. Hospodářství historicky podporovalo plátenictví, v době rozkvětu s přibližně 100 dílnami; roku 1435 udělil vévoda Heinrich VI. městu erb. Innviertel připadl Rakousku na základě míru z Těšína 1779, dočasně se vrátil k Bavorsku 1810–1816 a smlouva z Riedu z 8. 10. 1813 ukončila bavorské spojenectví s Napoleonem. Městská práva získal Ried roku 1857. Historické centrum tvoří čtyři navazující náměstí Hauptplatz, Kirchenplatz, Roßmarkt a Stelzhamerplatz; Hauptplatz má starobavorský sálový charakter a Dietmarbrunnen s postavou bájného zakladatele vytvořil roku 1665 Veit Adam Vogl. Rodina sochařů Schwanthalerů působila v Riedu 1633–1838; známe 21 sochařů tohoto jména. Jejich díla jsou ve farním kostele sv. Petra a Pavla i v muzeu Innviertler Volkskundehaus. Reprezentativní bod a mapový střed Hauptplatz: 48.210052,13.488682; zoom 16. Hero fotografie: Stadtpfarrkirche Ried im Innkreis.jpg, autor Herrklaus, Wikimedia Commons, public domain (autorovo celosvětové uvolnění do veřejné domény), originál 957×1815. Zdroje: Stadt Ried – Die Stadt https://www.ried.com/ried/die-stadt/ ; Stadtgemeinde Ried – Kleine Geschichte der Stadt Ried im Innkreis https://www.ried.gv.at/system/web/GetDocument.ashx?cts=1740731030&fileId=1612404&useFlipbook=true ; Stadt Ried – Sehenswertes und Ausflüge https://www.ried.com/freizeit/sehenswertes-und-ausfluege/ ; Stadtgemeinde Ried – Schwanthaler https://www.ried.gv.at/DEIN_RIED/Geschichte/Schwanthaler ; Oberösterreich Tourismus – Altstadtrundgang https://guide.oberoesterreich.at/oesterreich-poi/detail/401290/altstadtrundgang.html ; Wikimedia Commons – Stadtpfarrkirche Ried im Innkreis.jpg https://commons.wikimedia.org/wiki/File:Stadtpfarrkirche_Ried_im_Innkreis.jpg",
+      "created_from": "SEO_SEQUENCE.md item 494; seven-language city landing page"
     }
   ],
   "version": 874
