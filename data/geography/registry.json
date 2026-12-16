@@ -1,7 +1,7 @@
 {
-  "registry_version": 1018,
+  "registry_version": 1019,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T16:08:14.546Z",
+  "updated_at": "2026-12-16T16:13:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36151,7 +36151,54 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-aurolzmunster",
+      "name": "Aurolzmünster",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/aurolzmunster",
+      "source_file": "functions/[lang]/places/austria/aurolzmunster.js",
+      "coordinates": {
+        "lat": 48.249557,
+        "lon": 13.455938
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aurolzmünster",
+        "de": "Aurolzmünster",
+        "en": "Aurolzmünster",
+        "es": "Aurolzmünster",
+        "fr": "Aurolzmünster",
+        "it": "Aurolzmünster",
+        "nl": "Aurolzmünster"
+      },
+      "aliases": [
+        "Aurolzmünster",
+        "Aurolzmunster",
+        "Aurolzmuenster",
+        "Marktgemeinde Aurolzmünster",
+        "Schloss Aurolzmünster",
+        "Innviertler Versailles"
+      ],
+      "editorial_notes": "Samostatná městská destinace Horního Rakouska v okrese Ried im Innkreis; Schloss Aurolzmünster je součástí této stránky, nikoli duplicitní samostatnou destinací. Reprezentativní bod a mapový střed: vodní zámek v centru, 48.249557, 13.455938, zoom 16. Obecní historie spojuje počátky osídlení s mnichy z Niederaltaich kolem roku 800; název je doložen roku 1150 a tržní právo bylo uděleno roku 1406. Zámek je doložen jako panské sídlo roku 1472; po požáru byl na přelomu 17. a 18. století přestavěn v bavorském baroku. Zahrada s vodními prvky a oranžerií mu dala přezdívku Innviertler Versailles; vodní příkopy zůstaly. Hero fotografie: Aurolzmünster - Schloß - Panorama.jpg, autor HaSt, Wikimedia Commons, CC BY-SA 4.0, 1280×348. Zdroje: Marktgemeinde Aurolzmünster – Geschichte https://www.aurolzmuenster.at/Unser_Ort/Wissenswertes/Geschichte ; Oberösterreich Tourismus – Aurolzmünster https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001092/aurolzmunster.html ; Innviertler Versailles – Geschichte https://www.innviertler-versailles.at/schloss/geschichte/ ; Wikimedia Commons – Aurolzmünster - Schloß - Panorama.jpg https://commons.wikimedia.org/wiki/File:Aurolzm%C3%BCnster_-_Schlo%C3%9F_-_Panorama.jpg",
+      "created_from": "SEO_SEQUENCE.md item 537; seven-language town landing page including Schloss Aurolzmünster"
     }
   ],
-  "version": 887
+  "version": 888
 }
