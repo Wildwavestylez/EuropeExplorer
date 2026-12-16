@@ -1,5 +1,5 @@
 {
-  "registry_version": 996,
+  "registry_version": 997,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T09:53:54.105Z",
   "supported_languages": [
@@ -34940,6 +34940,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani podstránku jiné obce. Mapový bod je centrum u radnice: 47.8122, 13.77392, zoom 16 (OpenStreetMap/Mapcarta). První písemná zmínka pochází z roku 1447. Solankové potrubí z Hallstattu se stavělo 1597–1604; solnice byla založena 1604 a výroba soli začala 1607. Lanovka na Feuerkogel byla otevřena 1927. Veřejný příběh připomíná také místo bývalého nacistického tábora a jeho pamětní areál. Hlavní fotografie: Ebensee am Traunsee.jpg, autor Tourismusbüro Ebensee, Wikimedia Commons, CC BY-SA 3.0, 960×640. Zdroje: Marktgemeinde Ebensee – Zahlen & Fakten https://www.ebensee.at/Gemeinde/Wissenswertes/Zahlen_Fakten ; Marktgemeinde Ebensee – Museum.Ebensee https://www.ebensee.at/Museum_Ebensee_-_Begegnung_Kultur_Geschichte ; Marktgemeinde Ebensee – Sehenswürdigkeiten https://www.ebensee.at/Tourismus/Sehenswuerdigkeiten ; Museum Ebensee https://www.museumebensee.at/ ; Wikimedia Commons – Ebensee am Traunsee.jpg https://commons.wikimedia.org/wiki/File:Ebensee_am_Traunsee.jpg",
       "created_from": "SEO_SEQUENCE.md item 510; seven-language city landing page"
+    },
+    {
+      "id": "at-st-wolfgang-im-salzkammergut",
+      "name": "St. Wolfgang im Salzkammergut",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/st-wolfgang-im-salzkammergut",
+      "source_file": "functions/[lang]/places/austria/st-wolfgang-im-salzkammergut.js",
+      "coordinates": {
+        "lat": 47.73798,
+        "lon": 13.44751
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Wolfgang im Salzkammergut",
+        "de": "St. Wolfgang im Salzkammergut",
+        "en": "St. Wolfgang im Salzkammergut",
+        "es": "St. Wolfgang im Salzkammergut",
+        "fr": "St. Wolfgang im Salzkammergut",
+        "it": "St. Wolfgang im Salzkammergut",
+        "nl": "St. Wolfgang im Salzkammergut"
+      },
+      "aliases": [
+        "St. Wolfgang im Salzkammergut",
+        "Sankt Wolfgang im Salzkammergut",
+        "St. Wolfgang",
+        "Sankt Wolfgang",
+        "St. Wolfgang am Wolfgangsee"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani landmark. Reprezentativní mapový bod je poutní kostel v historickém centru: 47.737980, 13.447510, zoom 16.5. Kostel je doložen nejméně od 12. století a jeho podoba kombinuje románské, gotické a barokní prvky. Gotický křídlový oltář Michaela Pachera byl dokončen do roku 1481; do St. Wolfgang byl dopraven lodí a povozy, otevřený je asi 12,5 m vysoký a přes 6 m široký. Schafbergbahn jezdí ze St. Wolfgang od roku 1893, trasa měří 5,85 km a překonává 1 190 m převýšení. Hlavní fotografie: St. Wolfgang im Salzkammergut - Kirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 960×720. Zdroje: Salzkammergut Tourismus – Wallfahrtskirche St. Wolfgang https://presseservice.salzkammergut.at/oesterreich-poi/detail/430010229/wallfahrtskirche-st-wolfgang.html ; Salzkammergut Tourismus – Michael Pacher Altar https://presseservice.salzkammergut.at/oesterreich-poi/detail/430010077/michael-pacher-altar.html ; Wolfgangsee Tourismus – SchafbergBahn https://wolfgangsee.salzkammergut.at/en/things-to-do-1/attractions/oesterreich-poi/detail/400929/schafbergbahn.html ; Wikimedia Commons – St. Wolfgang im Salzkammergut - Kirche.JPG https://commons.wikimedia.org/wiki/File:St._Wolfgang_im_Salzkammergut_-_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 511; seven-language city landing page"
     }
   ],
   "version": 883
