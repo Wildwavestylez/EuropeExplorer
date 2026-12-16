@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-gmunden",
+      "name": "Gmunden",
+      "route": "/places/austria/gmunden",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.918284,
+        "lon": 13.799291
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gmunden",
+        "de": "Gmunden",
+        "en": "Gmunden",
+        "es": "Gmunden",
+        "fr": "Gmunden",
+        "it": "Gmunden",
+        "nl": "Gmunden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-malta-hochalmstrasse-koelnbreinsperre",
       "name": "Malta Hochalmstraße a Kölnbreinsperre – společná destinace",
       "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
