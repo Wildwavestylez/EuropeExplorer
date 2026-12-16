@@ -1,7 +1,7 @@
 {
-  "registry_version": 1034,
+  "registry_version": 1035,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T20:12:00.000Z",
+  "updated_at": "2026-12-16T20:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36887,6 +36887,54 @@
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace Gallneukirchen v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické náměstí s kostelem sv. Galluse: 48.352539,14.416690; mapový výřez zoom 16. Gallneukirchen je písemně doloženo roku 1125; farnost patrně existovala již v 9. století. Nedaleký hrad Riedegg byl založen roku 1145 a po staletí představoval světské mocenské centrum okolí. Kostel sv. Galluse získal dnešní gotickou podobu v 15. století, dokončení se uvádí roku 1467. Roku 1562 byla zavedena luterská víra; město zůstalo protestantské do roku 1625. Katolický kněz Martin Boos zde působil v letech 1806–1816 a jeho náboženské hnutí posílilo evangelickou komunitu, z níž vyrostla škola, sociální zařízení a Evangelisches Diakoniewerk. Evangelický Kristův kostel byl postaven roku 1905. V letech 1832–1872 obcí procházela koněspřežná železnice mezi Čechami a Lincem. Městský status získalo Gallneukirchen roku 2001. Hero fotografie: Gallneukirchen Marktplatz-6139.jpg, pohled na dlážděné náměstí, věž kostela sv. Galluse a historické domy; autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×639. Zdroje: Stadtgemeinde Gallneukirchen – Chronik/Geschichte, https://www.gallneukirchen.at/stadt_er_leben/Chronik/Geschichte ; Stadtgemeinde Gallneukirchen – Chronik English, https://www.gallneukirchen.ooe.gv.at/Chronik-english ; Stadtgemeinde Gallneukirchen – Sehenswürdigkeiten, https://www.gallneukirchen.ooe.gv.at/stadt_er_leben/Tourismus_Freizeit/Sehenswuerdigkeiten ; Stadtgemeinde Gallneukirchen – Katholische Kirche St. Gallus, https://www.gallneukirchen.at/Katholische_Kirche_St_Gallus_2 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Gallneukirchen_Marktplatz-6139.jpg Reprezentativní souřadnice jsou ověřeny podle geotagu fotografie náměstí; mapový výřez proto zachycuje skutečné historické jádro, nikoli administrativní střed širšího území.",
       "created_from": "SEO_SEQUENCE.md item 551; seven-language city landing page"
+    },
+    {
+      "id": "at-steyregg",
+      "name": "Steyregg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/steyregg",
+      "source_file": "functions/[lang]/places/austria/steyregg.js",
+      "coordinates": {
+        "lat": 48.285847,
+        "lon": 14.373181
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Steyregg",
+        "de": "Steyregg",
+        "en": "Steyregg",
+        "es": "Steyregg",
+        "fr": "Steyregg",
+        "it": "Steyregg",
+        "nl": "Steyregg"
+      },
+      "aliases": [
+        "Steyregg",
+        "Stadt Steyregg",
+        "Steyregg, Oberösterreich",
+        "Steyregg, Upper Austria",
+        "Schloss Steyregg",
+        "Burg Steyregg",
+        "Stadtplatz Steyregg",
+        "Stadtmauer Steyregg"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Steyregg v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod města je historický Stadtplatz: 48.285847,14.373181, souřadnice doložené záznamem Forum OÖ Geschichte pro městský model na Stadtplatz 12. Mapový výřez je samostatně vystředěn na Schloss Steyregg, objektová poloha 48.286660,14.371910, zoom 16 (Wikimedia Commons geodata). Hrad je v městské kronice doložen kolem roku 1150; město získalo tržní právo roku 1282 a městská práva roku 1482. Hrad nad městem historicky střežil dunajské a traunské vodní cesty. Dva požáry v letech 1770 a 1778 zničily velkou část původního areálu; v letech 2002–2004 byl zámek rozšířen a přeměněn na kulturní a společenské centrum s rytířským sálem a historickou zámeckou kaplí. V historickém jádru se dochovaly části městských hradeb, brána a městské náměstí; historický zážitkový okruh má 20 zastavení. Hero fotografie: Steyregg - Schloss.JPG, jihozápadní pohled na Schloss Steyregg; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Stadtgemeinde Steyregg – Stadtgeschichte, https://steyregg.at/Leben_in_Steyregg/Stadtportrait/Geschichte ; Stadtgemeinde Steyregg – Schloss Steyregg, https://www.steyregg.at/Schloss_Steyregg ; Schloss Steyregg – Geschichte, https://www.schloss-steyregg.at/geschichte-2/ ; Historischer Erlebnisweg, https://steyregg.at/Historischer_Erlebnisweg_der_Stadt_Steyregg ; Forum OÖ Geschichte – Stadtmodell Steyregg, https://www.ooegeschichte.at/forschung/kleindenkmal/110560 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Steyregg_-_Schloss.JPG"
     }
   ],
   "version": 890
