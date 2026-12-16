@@ -1,7 +1,7 @@
 {
-  "registry_version": 936,
+  "registry_version": 937,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T02:14:07.256Z",
+  "updated_at": "2026-12-16T22:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -148,6 +148,51 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-althofen",
+      "name": "Althofen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/althofen",
+      "source_file": "functions/[lang]/places/austria/althofen.js",
+      "coordinates": {
+        "lat": 46.871648,
+        "lon": 14.470154
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Althofen",
+        "de": "Althofen",
+        "en": "Althofen",
+        "es": "Althofen",
+        "fr": "Althofen",
+        "it": "Althofen",
+        "nl": "Althofen"
+      },
+      "aliases": [
+        "Althofen",
+        "Altenhofen",
+        "Althofen in Kärnten",
+        "Althofen, Carinthia"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Korutanech, nikoli mateřská stránka pro okolní obce ani podstránka některé místní památky; parent_id null a discovery_scope global. Althofen leží na návrší nad Krappfeldem. Archeologické nálezy dokládají osídlení od neolitu a stopy doby bronzové a železné. Název Altenhofen je písemně doložen mezi lety 1041 a 1060; jako trh je Althofen doložen roku 1268 a roku 1307 byl trh přemístěn z Untermarktu na opevněný Thomasberg. Středověký význam města souvisel s obchodem se železem z revíru Hüttenberg; privilegium z roku 1381 upravovalo dovoz a prodej železa na Horním trhu. Mezi charakteristické památky patří gotický farní kostel sv. Tomáše z Canterbury na Thomasbergu, románský kostel sv. Cecílie v Untermarktu (počátky kolem roku 1200) a Annenturm z doby kolem roku 1300. Moderní průmyslovou historii připomíná Carl Auer von Welsbach a muzeum s originálními přístroji a rekonstruovanou laboratoří. Reprezentativní bod historického centra 46.871648,14.470154; mapový zoom 16. Hero fotografie: Altstadt von Althofen.jpg, Sinnerman, Wikimedia Commons, CC BY-SA 3.0, 1280×640. Zdroje: https://althofen.gv.at/unser-althofen/chronik ; https://althofen.gv.at/unser-althofen/ueber-die-gemeinde ; https://althofen.gv.at/buergerservice/museum ; https://www.kaernten.at/reiseziele/orte/althofen/ ; https://commons.wikimedia.org/wiki/File:Altstadt_von_Althofen.jpg",
+      "created_from": "SEO_SEQUENCE.md item 453; seven-language standalone city landing page"
     },
     {
       "id": "at-amstetten",
@@ -1007,6 +1052,52 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-bodental-meerauge",
+      "name": "Bodental a Meerauge – společná destinace",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bodental-meerauge",
+      "source_file": "functions/[lang]/places/austria/bodental-meerauge.js",
+      "coordinates": {
+        "lat": 46.471775,
+        "lon": 14.217741
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bodental a Meerauge",
+        "de": "Bodental und Meerauge",
+        "en": "Bodental and the Meerauge",
+        "es": "Bodental y Meerauge",
+        "fr": "Bodental et Meerauge",
+        "it": "Bodental e Meerauge",
+        "nl": "Bodental en het Meerauge"
+      },
+      "aliases": [
+        "Bodental",
+        "Meerauge",
+        "Meerauge im Bodental",
+        "Bodental Valley",
+        "Märchenwiese",
+        "Meerauge Bodental"
+      ],
+      "editorial_notes": "Společná přírodní destinace spojující vysokohorské údolí Bodental, ledovcové jezírko Meerauge a horskou louku Märchenwiese v Karavankách. Meerauge leží přibližně 1 052 m n. m.; prohlubeň vznikla po roztátí ledovcového mrtvého ledu a jezírko je napájeno prameny vystupujícími na dně. Tyrkysové až modrozelené zbarvení souvisí se světlem a vlastnostmi vody. Místní pověst vypráví o povozu s voly, jehož jho se mělo objevit v Bledském jezeře. Hlavní fotografie: Ferlach Bodental Meerauge 20180624 03.jpg, Uoaei1, Wikimedia Commons, CC BY-SA 4.0, 1280×748. Zdroje: Stadtgemeinde Ferlach https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038134&menuonr=225038132&sprache=1 ; Kärnten Werbung https://www.kaernten.at/motorrad/sehenswertes/naturerlebnisse/meerauge-bodental/ ; Visit Klagenfurt https://www.visitklagenfurt.at/de/sehenswertes-und-ausfluege/ausflugsziele-in-der-umgebung/bodental/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Meerauge_20180624_03.jpg"
+    },
+    {
       "id": "at-breitenbrunn-am-neusiedler-see",
       "name": "Breitenbrunn am Neusiedler See",
       "country_code": "AT",
@@ -1193,6 +1284,58 @@
       "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce a bez přiřazení pod Mattersburg; discovery_scope global, parent_id null. Hrad byl založen hrabaty z Mattersburgu na počátku 14. století na východním svahu Rosaliengebirge ke kontrole důležité silnice Wiener Neustadt–Sopron. V roce 1626 přešlo panství do vlastnictví Esterházyů; roku 1635 přidali obranný pás. Kníže Paul I. Esterházy založil v roce 1692 kunstkameru/klenotnici; část sbírky zůstala v původních historických skříních. Hrad uchovává významnou soukromou zbrojní sbírku. Souřadnice 47.709739,16.331689 odpovídají lokalizaci památky na Wikimedia Commons a GIS záznamu Bundesdenkmalamt. Hero fotografie: Haeferl, Forchtenstein - Burg Forchtenstein.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.bda.gv.at/dam/jcr:06717738-0236-4caf-a505-3ed42f71e228/Forchtenstein_Burg_Denkmalanlage.pdf ; https://esterhazy.at/en/forchtenstein-castle/visitor-information-forchtenstein-castle ; https://esterhazy.at/en/exhibitions/esterh%C3%A1zy-treasure-chamber ; https://commons.wikimedia.org/wiki/File:Forchtenstein_-_Burg_Forchtenstein.jpg",
       "created_from": "SEO_SEQUENCE.md item 370",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-burg-hochosterwitz",
+      "name": "Burg Hochosterwitz",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-hochosterwitz",
+      "source_file": "functions/[lang]/places/austria/burg-hochosterwitz.js",
+      "coordinates": {
+        "lat": 46.756249,
+        "lon": 14.452337
+      },
+      "parent_id": "at-sankt-veit-an-der-glan",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Hochosterwitz",
+        "de": "Burg Hochosterwitz",
+        "en": "Hochosterwitz Castle",
+        "es": "Castillo de Hochosterwitz",
+        "fr": "Château de Hochosterwitz",
+        "it": "Castello di Hochosterwitz",
+        "nl": "Kasteel Hochosterwitz"
+      },
+      "aliases": [
+        "Burg Hochosterwitz",
+        "Hochosterwitz Castle",
+        "Hochosterwitz",
+        "Berg Hochosterwitz",
+        "Castillo de Hochosterwitz",
+        "Château de Hochosterwitz",
+        "Castello di Hochosterwitz",
+        "Kasteel Hochosterwitz",
+        "Grad Ostrovica"
+      ],
+      "editorial_notes": "Samostatná památková landing page, nikoli nová městská či mateřská stránka. Hrad leží v obci Sankt Georgen am Längsee v okrese Sankt Veit an der Glan; pro navigační lokální cluster je přiřazen k nejbližšímu městskému průvodci Sankt Veit an der Glan. Reprezentativní souřadnice 46.756249,14.452337 vycházejí z GIS údajů Bundesdenkmalamt (UTM 33N 458174,68 / 5178223,09, transformováno do WGS84). Místo je doloženo roku 860; hradní komplex získal dnešní podobu zejména po koupi Georgem Khevenhüllerem roku 1571 a přestavbě dokončené kolem roku 1586. Přístupová cesta vede přes 14 opevněných bran; areál zahrnuje hradní kostel, kapli, zbrojnici a muzeum. Hero fotografie: Uoaei1, Burg Hochosterwitz Nordseite 01.jpg, Wikimedia Commons, CC BY-SA 4.0, 960×640. Zdroje: https://www.burg-hochosterwitz.com/en/ ; https://www.burg-hochosterwitz.com/en/history/ ; https://www.bda.gv.at/dam/jcr:cd27b166-4f7b-45d9-8389-9aa61eaee1d1/Osterwitz_Burg_Hochosterwitz_Denkmalanlage.pdf ; https://baugeschichte.tuwien.ac.at/website/burg-hochosterwitz/ ; https://commons.wikimedia.org/wiki/File:Burg_Hochosterwitz_Nordseite_01.jpg",
+      "created_from": "SEO_SEQUENCE.md item 454; seven-language standalone landmark page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "at-burg-liechtenstein",
@@ -2090,6 +2233,52 @@
       "created_from": "SEO_SEQUENCE.md item 428; seven-language city landing page"
     },
     {
+      "id": "at-ferlach",
+      "name": "Ferlach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ferlach",
+      "source_file": "functions/[lang]/places/austria/ferlach.js",
+      "coordinates": {
+        "lat": 46.525544,
+        "lon": 14.299842
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ferlach",
+        "de": "Ferlach",
+        "en": "Ferlach",
+        "es": "Ferlach",
+        "fr": "Ferlach",
+        "it": "Ferlach",
+        "nl": "Ferlach"
+      },
+      "aliases": [
+        "Borovlje",
+        "Vörelach",
+        "Ferlach gunsmith town",
+        "Büchsenmacherstadt Ferlach",
+        "Ferlach im Rosental"
+      ],
+      "editorial_notes": "Samostatná městská destinace Ferlach, nikoli mateřská stránka pro samostatné přírodní landmarky v okolí; parent_id null a discovery_scope global. Ferlach bylo poprvé písemně zmíněno roku 1246 jako Vörelach. V 15. století se rozvíjely drátovny a hřebíkárny, v 16. století puškařské řemeslo; první cechovní pečeť pochází z roku 1620. Původní výroba vojenských zbraní se ve druhé polovině 19. století přeorientovala na lovecké pušky. Zámek Ferlach pochází ze 16. století; Puškařské a lovecké muzeum zde bylo po korutanské zemské výstavě znovu otevřeno roku 1998. Puškařské řemeslo bylo v roce 2010 uznáno jako nehmotné kulturní dědictví. Ferlach získal městská práva roku 1930 a leží v údolí Rosental pod Karavankami. Reprezentativní bod zámku a historického centra 46.525544,14.299842; mapový zoom 16. Hero fotografie: Johann Jaritz, Ferlach Sponheimer Platz 1 Schloss 17052011 333.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225035592&menuonr=225032216&sprache=1 ; https://www.kaernten.at/reiseziele/orte/ferlach/ ; https://www.jagdmuseum-ferlach.at/ ; https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038137&menuonr=225073172 ; https://commons.wikimedia.org/wiki/File:Ferlach_Sponheimer_Platz_1_Schloss_17052011_333.jpg",
+      "created_from": "SEO_SEQUENCE.md item 450; seven-language standalone city landing page"
+    },
+    {
       "id": "at-fischamend",
       "name": "Fischamend",
       "country_code": "AT",
@@ -2226,6 +2415,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve východním Štýrsku v okrese Hartberg-Fürstenfeld, na jižní straně pohoří Wechsel; nejde o mateřskou stránku ani o německý Friedberg v Bavorsku. Reprezentativní bod a mapový výřez: historický Hauptplatz, 47.441560,16.057850, zoom 17. Babenberský vévoda Leopold V. zde roku 1194 založil pohraniční pevnost k ochraně osídlení a kontrole průsmyku Wechsel; podle městské kroniky bylo na stavbu použito část výkupného za Richarda Lví srdce. Město bylo po staletí zeměpanské; opakovaně trpělo nájezdy a požáry. Téměř 200 let zde působilo soukenictví, kronika uvádí přibližně 30 mistrů. Historické jádro tvoří uzavřené hlavní náměstí, farní kostel sv. Jakuba a části městského opevnění. Hero fotografie: Friedberg Stadtplatz.jpg, Josef Moser, Wikimedia Commons, CC BY-SA 3.0, 1024×768. Zdroje: https://friedberg.gv.at/stadtgemeinde/wissenswertes/chronik ; https://www.steiermark.com/de/Oststeiermark/Regionen/Staedte-Orte/Friedberg_c_841537 ; https://www.steiermark.com/de/Oststeiermark/Themen/Kultur/Stadtleben ; https://commons.wikimedia.org/wiki/File:Friedberg_Stadtplatz.jpg",
       "created_from": "SEO_SEQUENCE.md item 399; seven-language city landing page"
+    },
+    {
+      "id": "at-friesach",
+      "name": "Friesach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/friesach",
+      "source_file": "functions/[lang]/places/austria/friesach.js",
+      "coordinates": {
+        "lat": 46.952139,
+        "lon": 14.405444
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friesach",
+        "de": "Friesach",
+        "en": "Friesach",
+        "es": "Friesach",
+        "fr": "Friesach",
+        "it": "Friesach",
+        "nl": "Friesach"
+      },
+      "aliases": [
+        "Friesach",
+        "Friesach in Kärnten",
+        "Friesach im Metnitztal",
+        "Friesach Carinthia",
+        "Breže"
+      ],
+      "editorial_notes": "Samostatná městská destinace, nikoli podstránka některé z korutanských památek; parent_id null a discovery_scope global. Friesach se vyvinul z dvojitého tržiště kolem roku 1180 na území salcburského a gurkského panství. Význam získal díky obchodním cestám a těžbě stříbra; je spojen s mincí Friesacher Pfennig. První městské opevnění vznikalo v první polovině 13. století; historické jádro dodnes vymezují hradby, věže, brány a vodní příkop. Nad městem leží hradní areály Petersberg a Geiersberg, Virgilienberg připomíná církevní moc salcburských arcibiskupů. Současný projekt Burgbau Friesach demonstruje středověké stavební techniky bez moderních strojů. Reprezentativní bod historického centra 46.952139,14.405444; mapový zoom 16. Hero fotografie: Granary and city moat, Friesach.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×857. Zdroje: https://friesach.gv.at/ueber-die-gemeinde ; https://friesach.gv.at/buergerservice/tourismus ; https://www.kaernten.at/reiseziele/orte/friesach/ ; https://www.bda.gv.at/dam/jcr:85eec72f-652e-422f-aca0-987113876d05/Friesach_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Granary_and_city_moat,_Friesach.jpg",
+      "created_from": "SEO_SEQUENCE.md item 452; seven-language standalone city landing page"
     },
     {
       "id": "at-frohnleiten",
@@ -2419,6 +2654,53 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-garnitzenklamm",
+      "name": "Garnitzenklamm",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/garnitzenklamm",
+      "source_file": "functions/[lang]/places/austria/garnitzenklamm.js",
+      "coordinates": {
+        "lat": 46.596986,
+        "lon": 13.351422
+      },
+      "parent_id": "at-hermagor-pressegger-see",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garnitzenklamm",
+        "de": "Garnitzenklamm",
+        "en": "Garnitzenklamm",
+        "es": "Garnitzenklamm",
+        "fr": "Garnitzenklamm",
+        "it": "Garnitzenklamm",
+        "nl": "Garnitzenklamm"
+      },
+      "aliases": [
+        "Garnitzenklamm",
+        "Garnitzen Gorge",
+        "Garnitzen Gorge Trail",
+        "Naturdenkmal Garnitzenklamm"
+      ],
+      "editorial_notes": "Samostatná přírodní a turistická landmark stránka soutěsky u Möderndorfu v obci Hermagor-Pressegger See. Reprezentativní bod 46.596986, 13.351422 odpovídá ověřenému fotografickému bodu uvnitř soutěsky; mapový výřez zoom 15. Garnitzenbach vytvořil přibližně 4,5 km dlouhou soutěsku v Karnských Alpách. Geologická trasa má 12 zastavení; některé horniny u vstupu jsou staré stovky milionů let. Dolní úsek zpřístupnila Alpenvereinssektion Hermagor roku 1891 a kolem roku 1900 byla soutěska průchozí v celé délce. Území bylo v roce 1976 vyhlášeno přírodní památkou. Stezka má exponované úseky, mosty a lávky; vyžaduje jistý krok a kontrolu aktuálního stavu. Hero foto: Bernd Thaller - Garnitzenklamm (50275461938).jpg, Bernd Thaller, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.garnitzenklamm.at/info ; https://www.garnitzenklamm.at/touren ; https://www.nassfeld.at/en/Tour/Garnitzenklamm_t_35130 ; https://kaernten.orf.at/radio/stories/3321287/ ; https://commons.wikimedia.org/wiki/File:Bernd_Thaller_-_Garnitzenklamm_(50275461938).jpg",
+      "created_from": "SEO_SEQUENCE.md item 441; seven-language landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "at-gars-am-kamp",
       "name": "Gars am Kamp",
       "country_code": "AT",
@@ -2463,6 +2745,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v údolí řeky Kamp. Dominantou je hrad Gars v Thunau am Kamp, jedna z nejstarších hradních lokalit Rakouska, založená v 11. století. Babenberkové zde měli jedno ze svých sídel; obec uvádí pobyt Leopolda II. v letech 1075–1095. Hrad byl později přestavěn, po staletích chátrání se stal kulturním areálem a obnovená severní věž byla znovu zpřístupněna v roce 2017. Městečko je známé také jako historické letovisko: otevření Kamptalské dráhy roku 1889 usnadnilo příjezd hostů z Vídně, kolem roku 1900 patřil Gars k nejznámějším letním destinacím Dolního Rakouska a Kurpark byl otevřen roku 1908. S místem je spojen skladatel Franz von Suppè, který zde pracoval na operetě Boccaccio. Reprezentativní mapový bod centra: 48.59462,15.65692; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Gars am Kamp - Panorama.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gars.gv.at/GemeindeLeben/Gemeinde/Geschichte ; https://gars.gv.at/Burg_Gars ; https://www.gars.at/Service/Tourismus ; https://www.gars.at/GemeindeLeben/Freizeit/Kunst/Kultur/Museum ; https://commons.wikimedia.org/wiki/File:Gars_am_Kamp_-_Panorama.JPG.",
       "created_from": "SEO_SEQUENCE.md item 304",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-geopark-karnische-alpen",
+      "name": "Geopark Karnische Alpen",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/geopark-karnische-alpen",
+      "source_file": "functions/[lang]/places/austria/geopark-karnische-alpen.js",
+      "coordinates": {
+        "lat": 46.662504,
+        "lon": 13.079027
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geopark Karnské Alpy",
+        "de": "Geopark Karnische Alpen",
+        "en": "Carnic Alps Geopark",
+        "es": "Geoparque de los Alpes Cárnicos",
+        "fr": "Géoparc des Alpes carniques",
+        "it": "Geoparco delle Alpi Carniche",
+        "nl": "Geopark Karnische Alpen"
+      },
+      "aliases": [
+        "Geopark Karnische Alpen",
+        "Carnic Alps Geopark",
+        "Geoparco delle Alpi Carniche",
+        "Geopark des Alpes carniques",
+        "GeoPark Karnische Alpen"
+      ],
+      "editorial_notes": "Samostatná přírodní/geologická destinace, nikoli město ani mateřská stránka obcí. Přibližně 827 km² v jihozápadních Korutanech u hranice s Itálií, osm obcí, Karnské a Gailtalské Alpy a jižní část Lienzských Dolomit. Oficiální geopark uvádí přibližně 80–81 geotopů a osm geotrailů; návštěvnické centrum je v Dellachu im Gailtal. Geologické hodnoty: prvohorní fosilie a vrstvy staré téměř 500 milionů let, Periadriatická linie a Gailtalské poruchové pásmo; významné lokality zahrnují Zollnersee, zkamenělý les u Laasu a soutěsky. Reprezentativní mapový bod i deep-link focus: Geopark Besucherzentrum, Dellach/Gail 65, 46.662504,13.079027; zoom 9 pro rozsáhlé území. Hero foto: Zollnersee.jpg, GeKo15 (Gerald Köstl), Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.geopark-karnische-alpen.at/UEberblick.907.0.html ; https://www.geopark-karnische-alpen.at/Geotope.2702.0.html ; https://www.geopark-karnische-alpen.at/Geoparkzentrum.998.0.html ; https://www.geopark-karnische-alpen.at/Anreise.943.0.html ; https://www.geoparcoalpicarniche.org/en/the-geopark/the-geotrac-project/geopark-karnische-alpen/ ; https://commons.wikimedia.org/wiki/File:Zollnersee.jpg",
+      "created_from": "SEO_SEQUENCE.md item 444; seven-language natural destination landing page",
       "discovery_scope": "global"
     },
     {
@@ -3364,6 +3692,55 @@
       "created_from": "SEO_SEQUENCE.md item 340"
     },
     {
+      "id": "at-hochrindl",
+      "name": "Hochrindl",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hochrindl",
+      "source_file": "functions/[lang]/places/austria/hochrindl.js",
+      "coordinates": {
+        "lat": 46.86,
+        "lon": 13.9942
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hochrindl",
+        "de": "Hochrindl",
+        "en": "Hochrindl",
+        "es": "Hochrindl",
+        "fr": "Hochrindl",
+        "it": "Hochrindl",
+        "nl": "Hochrindl"
+      },
+      "aliases": [
+        "Hochrindl",
+        "Hochrindl Pass",
+        "Hochrindl Alm",
+        "Hochrindl-Alpl",
+        "Hochrindl-Kegel",
+        "Hochrindl-Tatermann",
+        "Bergkapelle Hochrindl",
+        "Hochrindl, Kärnten"
+      ],
+      "editorial_notes": "Samostatná přírodní horská destinace – horské sedlo a oblast alpských pastvin v Gurktalských Alpách v korutanských Nockberge; není městskou ani regionální mateřskou stránkou. Reprezentativní mapový bod: horské sedlo Hochrindl, 46.860000, 13.994200, mapový výřez zoom 14. Turistický portál Hochrindl popisuje pokračující tradici letního vyhánění dobytka na horské pastviny, cesty k Bílému kříži, Lattersteigu a Speikkofelu a krajinu borovice limby a modřínů. V zimě oblast nabízí rodinné lyžařské středisko, běžecké tratě a zimní pěší cesty. Bergkapelle Hochrindl byla postavena roku 1987 společným úsilím místních obyvatel jako místo klidu, modlitby a setkávání. Hero fotografie: Hochrindl, Hoishütte, Gurktaler Alpen, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×823. Zdroje: https://www.hochrindl.at/hochrindl-sommer/hochrindl/ ; https://www.hochrindl.at/hochrindl-sommer/wandern/ ; https://www.hochrindl.at/erlebnisse/ ; https://www.bergkapelle-hochrindl.at/index.php ; https://www.hochrindl.at/ ; https://commons.wikimedia.org/wiki/File:Hochrindl,_Hoishütte,_Gurktaler_Alpen,_Kärnten.jpg. Destination is a standalone global natural place, not a city page or parent region.",
+      "created_from": "SEO_SEQUENCE.md item 438; seven-language natural destination landing page"
+    },
+    {
       "id": "at-hofburg",
       "name": "Hofburg",
       "country_code": "AT",
@@ -4027,6 +4404,51 @@
       "created_from": "SEO_SEQUENCE.md item 408; seven-language city landing page"
     },
     {
+      "id": "at-koetschach-mauthen",
+      "name": "Kötschach-Mauthen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/koetschach-mauthen",
+      "source_file": "functions/[lang]/places/austria/koetschach-mauthen.js",
+      "coordinates": {
+        "lat": 46.67837,
+        "lon": 13.00461
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kötschach-Mauthen",
+        "de": "Kötschach-Mauthen",
+        "en": "Kötschach-Mauthen",
+        "es": "Kötschach-Mauthen",
+        "fr": "Kötschach-Mauthen",
+        "it": "Kötschach-Mauthen",
+        "nl": "Kötschach-Mauthen"
+      },
+      "aliases": [
+        "Koetschach-Mauthen",
+        "Kötschach",
+        "Mauthen",
+        "Marktgemeinde Kötschach-Mauthen"
+      ],
+      "editorial_notes": "Městská landing page pro dvojí historické jádro v horním Gailtalu. Reprezentativní souřadnice 46.67837, 13.00461 odpovídají Gailtaler Dom / Pfarrkirche Kötschach; mapový výřez 46.67837, 13.00461 zoom 16. Kötschach se rozvíjel jako tržní a řemeslné centrum, Mauthen jako celní stanice na staré obchodní cestě. Mauthen je poprvé písemně doložen roku 1276, Kötschach roku 1299; sloučení obcí vstoupilo v platnost 1. 1. 1958. Gailtaler Dom: současná pozdně gotická stavba 1518–1527. Geokulturní stezka vede od kostela do Mauthenu a propojuje fosilie a kamenné památky; obecní muzeum 1915–1918 v radnici bylo otevřeno roku 1992 a dokumentuje alpskou frontu. Region je centrem Slow Food Travel. Hero fotografie: CC0 1.0, Hangman'sDeath, pohled na sídlo Kötschach-Mauthen. Zdroje: https://www.koetschach-mauthen.gv.at/unsere-gemeinde/chronik ; https://www.koetschach-mauthen.gv.at/unsere-gemeinde/ueber-die-gemeinde ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Kirchen-Pilgerweg ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Fossilienwelt/KultURSTEINE ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Museum1915-1918 ; https://www.kaernten.at/reiseziele/orte/koetschach-mauthen/ ; https://commons.wikimedia.org/wiki/File:9640_K%C3%B6tschach-Mauthen,_K%C3%B6tschach-Mauthen_01_2022-10-31.jpg",
+      "created_from": "SEO_SEQUENCE.md item 443; seven-language city landing page"
+    },
+    {
       "id": "at-koflach",
       "name": "Köflach",
       "country_code": "AT",
@@ -4408,6 +4830,53 @@
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Korneuburg v Dolním Rakousku, severně od Vídně. Historie sídla sahá do 12. století; škola je doložena roku 1544. Středověký hrad Kreuzenstein byl roku 1645 zničen švédskými vojsky. Panství přešlo roku 1702 na rod Wilczek; hrabě Johann Nepomuk Wilczek nechal v letech 1874–1906 vybudovat dnešní romantický hrad a muzeum s historickými stavebními prvky z různých evropských sídel. Obec tvoří Leobendorf, Tresdorf, Oberrohrbach a Unterrohrbach; spojení proběhlo roku 1981 a tržní status byl udělen roku 1983. Farní kostel sv. Marka uchovává gotické fresky ze 14. století a pozdně gotickou madonu. Reprezentativní bod historického centra: 48.377420,16.319840; mapový výřez se zaměřuje na hrad Kreuzenstein: 48.379165,16.309054, zoom 15. Hero fotografie: C.Stadler/Bwag, Leobendorf - Burg Kreuzenstein (4).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.leobendorf.gv.at/Geschichte_der_Marktgemeinde_Leobendorf_1 ; https://www.leobendorf.gv.at/Unsere_Gemeinde/Tourismus/Sehenswuerdigkeiten ; https://burgkreuzenstein.com/ ; https://www.niederoesterreich.at/gemeinde/leobendorf ; https://mapcarta.com/17890970 ; https://commons.wikimedia.org/wiki/File:Leobendorf_-_Burg_Kreuzenstein_%284%29.JPG.",
       "created_from": "SEO_SEQUENCE.md item 307",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-lesachtal",
+      "name": "Lesachtal",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lesachtal",
+      "source_file": "functions/[lang]/places/austria/lesachtal.js",
+      "coordinates": {
+        "lat": 46.6925,
+        "lon": 12.8161
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lesachtal",
+        "de": "Lesachtal",
+        "en": "Lesachtal",
+        "es": "Lesachtal",
+        "fr": "Lesachtal",
+        "it": "Lesachtal",
+        "nl": "Lesachtal"
+      },
+      "aliases": [
+        "Lesachtal",
+        "Gemeinde Lesachtal",
+        "Lesachtal Valley",
+        "Lesach Valley",
+        "Lesachtal municipality",
+        "Liesing im Lesachtal"
+      ],
+      "editorial_notes": "Samostatná městská/destinace stránka pro obec Lesachtal a stejnojmenné horní údolí Gailu v okrese Hermagor; nejde o město ani o celý širší východotyrolský Lesachtal. Obec zahrnuje 190,7479 km² a k 1. 1. 2026 měla 1 266 obyvatel. Správním sídlem je Liesing (cca 46.6925, 12.8161; mapový výřez zoom 11). Současná obec vznikla 1. 1. 1973 sloučením Maria Luggau, St. Lorenzen im Lesachtal, Liesing a Birnbaum; dřívější obec St. Jakob im Lesachtal byla přičleněna ke Kötschach-Mauthen. Krajinu horního Gailtalu svírají Karnské Alpy a Lienzské Dolomity. Tradiční výroba chleba (obilí, mlýny, domácí pece) byla roku 2010 zapsána do rakouského inventáře nehmotného kulturního dědictví UNESCO. Maria Luggau je významným poutním místem s bazilikou; Liesing je správním centrem. Hero fotografie: Gesamtansicht Lesachtal mit StLorenzen-Klebas-Liesing.jpg, Trichterlilie, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://lesachtal.gv.at/unser-lesachtal/ueber-die-gemeinde ; https://lesachtal.gv.at/fileadmin/lesachtal/Allerlei/Chronik_und_Infos_zum_Gemeindewappen.pdf ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/bread-making-in-the-lesach-valley ; https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000021 ; https://commons.wikimedia.org/wiki/File:Gesamtansicht_Lesachtal_mit_StLorenzen-Klebas-Liesing.jpg",
+      "created_from": "SEO_SEQUENCE.md item 440; seven-language city landing page"
     },
     {
       "id": "at-liezen",
@@ -4918,6 +5387,53 @@
       "discovery_scope": "global"
     },
     {
+      "id": "at-maria-saal",
+      "name": "Maria Saal – poutní areál a katedrála",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-saal",
+      "source_file": "functions/[lang]/places/austria/maria-saal.js",
+      "coordinates": {
+        "lat": 46.681147,
+        "lon": 14.346264
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Saal",
+        "de": "Maria Saal",
+        "en": "Maria Saal",
+        "es": "Maria Saal",
+        "fr": "Maria Saal",
+        "it": "Maria Saal",
+        "nl": "Maria Saal"
+      },
+      "aliases": [
+        "Dom zu Maria Saal",
+        "Maria Saaler Dom",
+        "Propstei- und Wallfahrtskirche Mariae Himmelfahrt",
+        "Church of the Assumption of Mary, Maria Saal",
+        "Maria Saal pilgrimage church",
+        "Gospa Sveta"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřské městské stránky; parent_id null a discovery_scope global. Poutní místo založené podle tradice biskupem Modestem kolem roku 767; hrob Modesta zůstává v kostele. Propstei doložena roku 1116. Současný pozdně gotický kostel a opevněný areál vznikaly v letech 1430–1459; po požáru roku 1669 následovala obnova. Zvon Maria Saalerin byl odlit roku 1687 a vysvěcen roku 1688. Areál uchovává římské kamenné reliéfy, gotické malby a řezby, barokní hlavní oltář a současnou křížovou cestu z roku 2018. Reprezentativní bod 46.681147,14.346264; mapový zoom 17. Hero fotografie: Holger Uwe Schmitt, \"Ein bekanntes Pilgerziel und ein historisches Wahrzeichen der Region\". 01.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://maria-saal.gv.at/buergerservice/kunst-kultur ; https://www.kaernten.at/reiseziele/orte/maria-saal/ ; https://www.kath-kirche-kaernten.at/pfarren/pfarre/C3060 ; https://www.bda.gv.at/dam/jcr:86e95d36-2065-40f8-8fbb-04e718f88334/Maria_Saal_Wallfahrtskirche_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:%22Ein_bekanntes_Pilgerziel_und_ein_historisches_Wahrzeichen_der_Region%22._01.jpg",
+      "created_from": "SEO_SEQUENCE.md item 449; seven-language standalone landmark page"
+    },
+    {
       "id": "at-maria-taferl",
       "name": "Maria Taferl",
       "country_code": "AT",
@@ -4964,6 +5480,50 @@
       "editorial_notes": "Tržní obec a významné mariánské poutní místo na vyvýšené terase nad Dunajem v krajině Nibelungengau. Poutní tradice se váže k dubu a vyprávění o uzdravení pastýře Thomase Pachmanna roku 1633; základní kámen poutního kostela byl položen 1660 a bazilika vysvěcena 1724. Na stavbě se podíleli Georg Gerstenbrand, Carlo Lurago a Jakob Prandtauer; kopuli navrhl Prandtauer. Interiér zdobí fresky Antonia Beduzziho a oltářní obrazy Martina Johanna Schmidta (Kremser Schmidt). Reprezentativní mapový bod: poutní bazilika a historické jádro, 48.22547,15.15839, zoom 17. Hero fotografie: Maria Taferl - Ortsansicht.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.maria-taferl.gv.at/Maria_Taferl_1 ; https://www.mariataferl.at/Tourismus/Sehenswuerdigkeiten/Basilika ; https://www.basilika.at/info/baugeschichte/index.html ; https://commons.wikimedia.org/wiki/File:Maria_Taferl_-_Ortsansicht.JPG",
       "created_from": "SEO_SEQUENCE.md item 326",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-maria-woerth",
+      "name": "Maria Wörth",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-woerth",
+      "source_file": "functions/[lang]/places/austria/maria-woerth.js",
+      "coordinates": {
+        "lat": 46.617742,
+        "lon": 14.163542
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Wörth",
+        "de": "Maria Wörth",
+        "en": "Maria Wörth",
+        "es": "Maria Wörth",
+        "fr": "Maria Wörth",
+        "it": "Maria Wörth",
+        "nl": "Maria Wörth"
+      },
+      "aliases": [
+        "Maria Wörth",
+        "Gemeinde Maria Wörth",
+        "Maria Wörth am Wörthersee"
+      ],
+      "editorial_notes": "Samostatná městská destinace na poloostrově v jižní části Wörthersee. Reprezentativní souřadnice: historický kostelní areál Maria Wörth, 46.617742, 14.163542. Kostel Panny Marie je doložen kolem roku 875; biskup Otto I. z Freisingu založil v letech 1146–1150 kolegiátní klášter a menší zimní kostel byl vysvěcen roku 1155. Obě stavby byly obnoveny po požáru roku 1399; hlavní kostel získal gotickou podobu a později barokní interiér. Ostrov se s pevninou spojil zanesením úžiny kolem roku 1770. Hero fotografie: Maria Wörth – Kirchen.jpg, Neithan90, Wikimedia Commons, Public domain (PD-self), 1280×898. Zdroje: https://www.maria-woerth.gv.at/en/the-history/ ; https://www.maria-woerth.gv.at/geschichte-von-maria-woerth/ ; https://commons.wikimedia.org/wiki/File:Maria_W%C3%B6rth_-_Kirchen.jpg",
+      "created_from": "SEO_SEQUENCE.md item 447; seven-language city landing page"
     },
     {
       "id": "at-mariazell",
@@ -5103,6 +5663,52 @@
       ],
       "editorial_notes": "Město na pravém břehu Dunaje naproti Steinu a Kremži. V 1. století n. l. zde vznikl římský vojenský tábor Favianis; v pozdní antice byly jeho obranné zdi doplněny podkovovitou a vějířovou věží, části západního opevnění se dochovaly v dnešní městské zástavbě. Favianis je od roku 2021 součástí UNESCO světového dědictví Dunajský limes. Město je spojeno se sv. Severinem z Norika, který zde založil klášter a zemřel roku 482. Farní kostel sv. Štěpána má gotický původ, barokně upraven byl Carlem Antoniem Carlone v letech 1695–1696; čtrnáct obrazů křížové cesty vytvořil Martin Johann Schmidt (Kremser Schmidt). Most Stein–Mautern je ocelová příhradová konstrukce dokončená roku 1895. Reprezentativní bod: západní zeď římského kastela / Hufeisenturm, 48.394356,15.574785; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Mautern an der Donau - Kastell Favianis, Westmauer.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://mautern-donau.gv.at/Kultur/Geschichtlicher_Ueberblick ; https://mautern-donau.gv.at/Roemische_Befestigungsanlagen_des_Kastells_Favianis_Mautern ; https://www.mautern-donau.gv.at/Pfarrkirche_St_Stephan ; https://mautern-donau.gv.at/Tourismus/Weltkulturerbe ; https://commons.wikimedia.org/wiki/File:Mautern_an_der_Donau_-_Kastell_Favianis,_Westmauer.JPG",
       "created_from": "SEO_SEQUENCE.md item 310"
+    },
+    {
+      "id": "at-mauthner-klamm",
+      "name": "Mauthner Klamm",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mauthner-klamm",
+      "source_file": "functions/[lang]/places/austria/mauthner-klamm.js",
+      "coordinates": {
+        "lat": 46.6356,
+        "lon": 12.9557
+      },
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mauthner Klamm",
+        "de": "Mauthner Klamm",
+        "en": "Mauthner Klamm",
+        "es": "Mauthner Klamm",
+        "fr": "Mauthner Klamm",
+        "it": "Mauthner Klamm",
+        "nl": "Mauthner Klamm"
+      },
+      "aliases": [
+        "Mauthnerklamm",
+        "Mauthner Gorge",
+        "Geotop 10 Mauthner Klamm"
+      ],
+      "editorial_notes": "Samostatná přírodní landmark stránka soutěsky u Mauthenu v Karnských Alpách. Reprezentativní bod 46.6356, 12.9557 odpovídá ověřenému vstupu do soutěsky (canyon start); mapový výřez zoom 15. Valentinbach prořezává páskované vápence; vstupní skalní okno tvoří přibližně čtyři metry mocná vrstva. Přední upravený úsek má asi 1,5 km. Klabautersteig je náročný terén/oddělená alpská trasa, nikoli běžné pokračování značené stezky. Obec Kötschach-Mauthen oficiálně oznámila uzavření od 1. 9. 2026 kvůli stavebním pracím nad soutěskou. Bez ověřeného licenčního fotografického assetu; hero fotografie záměrně vynechána. Zdroje: https://www.koetschach-mauthen.gv.at/posts/6a9158324817ba25714dd041 ; https://www.koemau.com/de/Summer-World/Wandern/Wandertipps ; https://www.geopark.at/fileadmin/geopark/2._Aktivitaeten/2.5._Geotope/Geopunkte_1_-_81/Geopunkt_10_Mauthner_Klamm.pdf ; https://opencanyon.org/en/canyon/66c99aef-9d8a-4647-b0fa-921dae4ad1ec",
+      "created_from": "SEO_SEQUENCE.md item 442; seven-language standalone landmark page",
+      "parent_id": "at-koetschach-mauthen",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "at-melk",
@@ -5679,6 +6285,55 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace – kaskádové vodopády a přírodní památka v obci Muggendorf, okres Wiener Neustadt-Land, Dolní Rakousko; nejde o městskou stránku. Potok Myra pramení v krasovém masivu Unterberg přibližně 7 km od vodopádů. Soustava má 14 stupňů, z toho 8 hlavních vodopádů, celkový výškový rozdíl přibližně 125 m; kaskádové pásmo je dlouhé asi 520 m. První cestopisné zmínky pocházejí z roku 1802, turisticky zpřístupněno roku 1885 Österreichischer Touristenklubem. Současná trasa má 26 dřevěných mostů/lávek a 8 schodišť; 11 tematických zastavení. Voda historicky poháněla mlýny, pily a následně turbíny malé vodní elektrárny. Reprezentativní bod 47.914444,15.935278 je ověřen geolokací fotografie Myrafälle na Wikimedia Commons; mapový zoom 16. Hero fotografie: Aktulisert, Wasserfall 3.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.myrafaelle.at/2-die-myrafaelle-das-naturdenkmal-2/ ; https://www.myrafaelle.at/geschichte/ ; https://muggendorf.gv.at/orte/myrafaelle/ ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/wander--wasserwelt-myraf%C3%A4lle-muggendorf.html ; https://commons.wikimedia.org/wiki/File:Wasserfall_3.jpg.",
       "created_from": "SEO_SEQUENCE.md item 350"
+    },
+    {
+      "id": "at-nassfeld",
+      "name": "Nassfeld",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/nassfeld",
+      "source_file": "functions/[lang]/places/austria/nassfeld.js",
+      "coordinates": {
+        "lat": 46.5844,
+        "lon": 13.2708
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nassfeld",
+        "de": "Nassfeld",
+        "en": "Nassfeld",
+        "es": "Nassfeld",
+        "fr": "Nassfeld",
+        "it": "Nassfeld",
+        "nl": "Nassfeld"
+      },
+      "aliases": [
+        "Nassfeld",
+        "Naßfeld",
+        "Nassfeldpass",
+        "Nassfeld Pass",
+        "Passo di Pramollo",
+        "Pramollo",
+        "Sonnenalpe Nassfeld",
+        "Nassfeld ski area"
+      ],
+      "editorial_notes": "Samostatná přírodní a rekreační destinace v Karnských Alpách na hranici Korutan a italského Furlanska-Julského Benátska; nejde o město ani o celou širší oblast Nassfeld-Pressegger See. Reprezentativní bod 46.5844,13.2708 odpovídá oblasti Nassfeld/Sonnenalpe, mapový výřez zoom 13. Průsmyk leží přibližně v 1 530 m; turistický rozvoj se institucionalizoval roku 1959 založením Verwaltungsgemeinschaft Nassfeld a výstavbou prvního vleku; hraniční přechod je celoročně otevřen od 1976. Botanickou zvláštností je wulfenia carinthiaca na úpatí Gartnerkofelu. Hero fotografie: Panorama Skigebiet Nassfeld Hermagor.jpg, Danuschka (Wikivoyage Shared), Wikimedia Commons, CC BY-SA 3.0, 1405×703. Zdroje: https://www.nassfeld.at/en ; https://www.nassfeld.at/en/Service/Nassfeld-A-Z/Skigebiet-Nassfeld_az_30249 ; https://www.nassfeld.at/en/Tour/Historical-Mile-Nassfeld-TW_N8_t_35023 ; https://www.nassfeld.at/en/Summer-World/Hike-World/Sommerbergbahnen ; https://www.nassfeld.at/PDFs/NPS/Nachhaltigkeit/passo%20a%20passo%20Fauna%20und%20Flora%20II%20von%20Dr.%20H.%20Verderber_EN.pdf ; https://commons.wikimedia.org/wiki/File:Panorama_Skigebiet_Nassfeld_Hermagor.jpg",
+      "created_from": "SEO_SEQUENCE.md item 439; seven-language destination landing page"
     },
     {
       "id": "at-naturpark-hohe-wand",
@@ -6529,6 +7184,50 @@
       ],
       "editorial_notes": "Město na západním břehu Neziderského jezera. První písemná zmínka 1270; kamenné opevnění se třemi branami vzniklo 1630–1634. Reprezentativní bod: historické centrum, 47.914722,16.693333. Kellergasse tvoří přibližně padesát historických vinných sklepů budovaných od roku 1873. Hero foto: Kellergasse im Purbach am Neusiedler See 01.jpg, Kstipek, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 367; seven-language city landing page"
+    },
+    {
+      "id": "at-pyramidenkogel",
+      "name": "Pyramidenkogel",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pyramidenkogel",
+      "source_file": "functions/[lang]/places/austria/pyramidenkogel.js",
+      "coordinates": {
+        "lat": 46.60901,
+        "lon": 14.14494
+      },
+      "parent_id": null,
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pyramidenkogel",
+        "de": "Pyramidenkogel",
+        "en": "Pyramidenkogel",
+        "es": "Pyramidenkogel",
+        "fr": "Pyramidenkogel",
+        "it": "Pyramidenkogel",
+        "nl": "Pyramidenkogel"
+      },
+      "aliases": [
+        "Aussichtsturm Pyramidenkogel",
+        "Pyramidenkogel Tower",
+        "Pyramidenkogel Observation Tower"
+      ],
+      "editorial_notes": "Samostatná landmark stránka pro rozhlednu na vrcholu Pyramidenkogelu v obci Keutschach am See, jižně od Wörthersee. Nejde o město. Vzhledem k tomu, že Keutschach am See nemá v registru vlastní mateřskou landing page a pravidlo dovoluje mateřské stránky jen pro velká města, zůstává stránka dočasně jako neparentovaný local_cluster záznam bez lokálního nearest_eight; nesmí vstupovat do globální sítě ani dostávat smyšlený parent. Věž otevřena 2013, celková výška 100 m včetně antény, nejvyšší plošina 70,56 m; summit cca 851 m n. m. Konstrukce: 16 elipticky uspořádaných lepených modřínových nosníků, ocelové prstence a diagonální vzpěry; architekti Markus Klaura a Dietmar Kaden. Reprezentativní bod věže 46.609010,14.144940; mapový zoom 15. Hero foto: Keutschach am See - Aussichtsturm Pyramidenkogel (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.pyramidenkogel.info/en/ ; https://www.pyramidenkogel.info/en/viewing-tower/ ; https://koer-kaernten.at/projekt/aussichtsturm-pyramidenkogel ; https://commons.wikimedia.org/wiki/File:Keutschach_am_See_-_Aussichtsturm_Pyramidenkogel_(b).JPG",
+      "created_from": "SEO_SEQUENCE.md item 445; seven-language standalone landmark destination page"
     },
     {
       "id": "at-raabs-an-der-thaya",
@@ -8487,6 +9186,53 @@
       "created_from": "SEO_SEQUENCE.md item 341"
     },
     {
+      "id": "at-tscheppaschlucht",
+      "name": "Tscheppaschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/tscheppaschlucht",
+      "source_file": "functions/[lang]/places/austria/tscheppaschlucht.js",
+      "coordinates": {
+        "lat": 46.4864,
+        "lon": 14.2722
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tscheppaschlucht",
+        "de": "Tscheppaschlucht",
+        "en": "Tscheppaschlucht",
+        "es": "Tscheppaschlucht",
+        "fr": "Tscheppaschlucht",
+        "it": "Tscheppaschlucht",
+        "nl": "Tscheppaschlucht"
+      },
+      "aliases": [
+        "Čepa",
+        "Tscheppaschlucht gorge",
+        "Tscheppaschlucht Klamm",
+        "Tscheppaschlucht Ferlach",
+        "Loiblbach gorge",
+        "Gola della Tscheppa"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – soutěska v údolí Loibltal u Ferlachu, nikoli město ani podstránka Ferlachu. Nezakládat mateřskou vazbu: Ferlach je v SEO sekvenci až jako samostatná položka 450 a pravidlo mateřských stránek se vztahuje pouze na velká města. Potok Loiblbach vyhloubil vápencové a dolomitické horniny Karavanek; návštěvnická trasa měří přibližně 4,4 km, vede po zabezpečených stezkách, schodech, žebřících a mostech, hlavní vodopád Tschaukofall má výšku 26 m, trasa obsahuje více než 300 schodů a její čistá pěší doba je přibližně 1,5–3 hodiny. Reprezentativní bod soutěsky 46.486400,14.272200; mapový zoom 14. Hero foto: Tscheppaschlucht Loiblbach gorge 12072008 51.jpg, Johann Jaritz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.tscheppaschlucht-ferlach.at/ ; https://www.tscheppaschlucht-ferlach.at/ueber-uns/highlights/ ; https://www.tscheppaschlucht-ferlach.at/anfahrt/ ; https://www.tscheppaschlucht-ferlach.at/preise/ ; https://commons.wikimedia.org/wiki/File:Tscheppaschlucht_Loiblbach_gorge_12072008_51.jpg",
+      "created_from": "SEO_SEQUENCE.md item 446; seven-language standalone natural-place landing page"
+    },
+    {
       "id": "at-tulln-an-der-donau",
       "name": "Tulln an der Donau",
       "country_code": "AT",
@@ -9241,6 +9987,55 @@
       "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
       "created_from": "SEO_SEQUENCE.md item 271",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-woerthersee",
+      "name": "Wörthersee – korutanské jezero a jeho letoviska",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/woerthersee",
+      "source_file": "functions/[lang]/places/austria/woerthersee.js",
+      "coordinates": {
+        "lat": 46.625,
+        "lon": 14.15278
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wörthersee",
+        "de": "Wörthersee",
+        "en": "Lake Wörthersee",
+        "es": "Lago Wörthersee",
+        "fr": "Lac Wörthersee",
+        "it": "Lago Wörthersee",
+        "nl": "Wörthersee"
+      },
+      "aliases": [
+        "Wörthersee",
+        "Wörther See",
+        "Lake Wörthersee",
+        "Wörthersee lake",
+        "Lago Wörthersee",
+        "Lac Wörthersee",
+        "Wörthersee Kärnten",
+        "Wörthersee resorts"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – jezero Wörthersee a jeho letoviska mezi Klagenfurtem a Veldenem; nejde o město ani podstránku Klagenfurtu či některé z obcí na břehu. Jezero má plochu přibližně 19,39 km², délku 16,5 km, maximální hloubku 85,2 m a obvod pobřeží kolem 42 km; hladina leží přibližně 439 m n. m. Tyrkysové zbarvení souvisí s obsahem uhličitanu vápenatého, hloubkou a rozptylem světla. Významná letoviska: Velden, Pörtschach, Krumpendorf, Maria Wörth a Klagenfurt; severní břeh je známý promenádami a vilami Belle Époque. Rozvoj letní turistiky urychlilo železniční spojení Klagenfurt–Villach otevřené roku 1864; oblast přitahovala také Johannese Brahmse, Gustava Mahlera a Albana Berga. Reprezentativní bod jezera 46.625,14.15278; mapový výřez zoom 12. Hero fotografie: Blick zum Gebirge der Karawanken und Wörthersee, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1500×878. Zdroje: Austria Tourism https://www.austria.info/en-us/locations/lake-woerthersee/ ; Wörthersee Tourismus https://www.woerthersee.com/en/service/tourismusinformationen ; Wörthersee Info https://www.woerthersee.info/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Blick_zum_Gebirge_der_Karawanken_und_W%C3%B6rthersee%2C_K%C3%A4rnten.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 451"
     },
     {
       "id": "at-wolfsberg",
@@ -31602,749 +32397,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-hochrindl",
-      "name": "Hochrindl",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/hochrindl",
-      "source_file": "functions/[lang]/places/austria/hochrindl.js",
-      "coordinates": {
-        "lat": 46.86,
-        "lon": 13.9942
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hochrindl",
-        "de": "Hochrindl",
-        "en": "Hochrindl",
-        "es": "Hochrindl",
-        "fr": "Hochrindl",
-        "it": "Hochrindl",
-        "nl": "Hochrindl"
-      },
-      "aliases": [
-        "Hochrindl",
-        "Hochrindl Pass",
-        "Hochrindl Alm",
-        "Hochrindl-Alpl",
-        "Hochrindl-Kegel",
-        "Hochrindl-Tatermann",
-        "Bergkapelle Hochrindl",
-        "Hochrindl, Kärnten"
-      ],
-      "editorial_notes": "Samostatná přírodní horská destinace – horské sedlo a oblast alpských pastvin v Gurktalských Alpách v korutanských Nockberge; není městskou ani regionální mateřskou stránkou. Reprezentativní mapový bod: horské sedlo Hochrindl, 46.860000, 13.994200, mapový výřez zoom 14. Turistický portál Hochrindl popisuje pokračující tradici letního vyhánění dobytka na horské pastviny, cesty k Bílému kříži, Lattersteigu a Speikkofelu a krajinu borovice limby a modřínů. V zimě oblast nabízí rodinné lyžařské středisko, běžecké tratě a zimní pěší cesty. Bergkapelle Hochrindl byla postavena roku 1987 společným úsilím místních obyvatel jako místo klidu, modlitby a setkávání. Hero fotografie: Hochrindl, Hoishütte, Gurktaler Alpen, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×823. Zdroje: https://www.hochrindl.at/hochrindl-sommer/hochrindl/ ; https://www.hochrindl.at/hochrindl-sommer/wandern/ ; https://www.hochrindl.at/erlebnisse/ ; https://www.bergkapelle-hochrindl.at/index.php ; https://www.hochrindl.at/ ; https://commons.wikimedia.org/wiki/File:Hochrindl,_Hoishütte,_Gurktaler_Alpen,_Kärnten.jpg. Destination is a standalone global natural place, not a city page or parent region.",
-      "created_from": "SEO_SEQUENCE.md item 438; seven-language natural destination landing page"
-    },
-    {
-      "id": "at-nassfeld",
-      "name": "Nassfeld",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/nassfeld",
-      "source_file": "functions/[lang]/places/austria/nassfeld.js",
-      "coordinates": {
-        "lat": 46.5844,
-        "lon": 13.2708
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nassfeld",
-        "de": "Nassfeld",
-        "en": "Nassfeld",
-        "es": "Nassfeld",
-        "fr": "Nassfeld",
-        "it": "Nassfeld",
-        "nl": "Nassfeld"
-      },
-      "aliases": [
-        "Nassfeld",
-        "Naßfeld",
-        "Nassfeldpass",
-        "Nassfeld Pass",
-        "Passo di Pramollo",
-        "Pramollo",
-        "Sonnenalpe Nassfeld",
-        "Nassfeld ski area"
-      ],
-      "editorial_notes": "Samostatná přírodní a rekreační destinace v Karnských Alpách na hranici Korutan a italského Furlanska-Julského Benátska; nejde o město ani o celou širší oblast Nassfeld-Pressegger See. Reprezentativní bod 46.5844,13.2708 odpovídá oblasti Nassfeld/Sonnenalpe, mapový výřez zoom 13. Průsmyk leží přibližně v 1 530 m; turistický rozvoj se institucionalizoval roku 1959 založením Verwaltungsgemeinschaft Nassfeld a výstavbou prvního vleku; hraniční přechod je celoročně otevřen od 1976. Botanickou zvláštností je wulfenia carinthiaca na úpatí Gartnerkofelu. Hero fotografie: Panorama Skigebiet Nassfeld Hermagor.jpg, Danuschka (Wikivoyage Shared), Wikimedia Commons, CC BY-SA 3.0, 1405×703. Zdroje: https://www.nassfeld.at/en ; https://www.nassfeld.at/en/Service/Nassfeld-A-Z/Skigebiet-Nassfeld_az_30249 ; https://www.nassfeld.at/en/Tour/Historical-Mile-Nassfeld-TW_N8_t_35023 ; https://www.nassfeld.at/en/Summer-World/Hike-World/Sommerbergbahnen ; https://www.nassfeld.at/PDFs/NPS/Nachhaltigkeit/passo%20a%20passo%20Fauna%20und%20Flora%20II%20von%20Dr.%20H.%20Verderber_EN.pdf ; https://commons.wikimedia.org/wiki/File:Panorama_Skigebiet_Nassfeld_Hermagor.jpg",
-      "created_from": "SEO_SEQUENCE.md item 439; seven-language destination landing page"
-    },
-    {
-      "id": "at-lesachtal",
-      "name": "Lesachtal",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/lesachtal",
-      "source_file": "functions/[lang]/places/austria/lesachtal.js",
-      "coordinates": {
-        "lat": 46.6925,
-        "lon": 12.8161
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lesachtal",
-        "de": "Lesachtal",
-        "en": "Lesachtal",
-        "es": "Lesachtal",
-        "fr": "Lesachtal",
-        "it": "Lesachtal",
-        "nl": "Lesachtal"
-      },
-      "aliases": [
-        "Lesachtal",
-        "Gemeinde Lesachtal",
-        "Lesachtal Valley",
-        "Lesach Valley",
-        "Lesachtal municipality",
-        "Liesing im Lesachtal"
-      ],
-      "editorial_notes": "Samostatná městská/destinace stránka pro obec Lesachtal a stejnojmenné horní údolí Gailu v okrese Hermagor; nejde o město ani o celý širší východotyrolský Lesachtal. Obec zahrnuje 190,7479 km² a k 1. 1. 2026 měla 1 266 obyvatel. Správním sídlem je Liesing (cca 46.6925, 12.8161; mapový výřez zoom 11). Současná obec vznikla 1. 1. 1973 sloučením Maria Luggau, St. Lorenzen im Lesachtal, Liesing a Birnbaum; dřívější obec St. Jakob im Lesachtal byla přičleněna ke Kötschach-Mauthen. Krajinu horního Gailtalu svírají Karnské Alpy a Lienzské Dolomity. Tradiční výroba chleba (obilí, mlýny, domácí pece) byla roku 2010 zapsána do rakouského inventáře nehmotného kulturního dědictví UNESCO. Maria Luggau je významným poutním místem s bazilikou; Liesing je správním centrem. Hero fotografie: Gesamtansicht Lesachtal mit StLorenzen-Klebas-Liesing.jpg, Trichterlilie, Wikimedia Commons, CC BY-SA 4.0, 5184×3888. Zdroje: https://lesachtal.gv.at/unser-lesachtal/ueber-die-gemeinde ; https://lesachtal.gv.at/fileadmin/lesachtal/Allerlei/Chronik_und_Infos_zum_Gemeindewappen.pdf ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/bread-making-in-the-lesach-valley ; https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000021 ; https://commons.wikimedia.org/wiki/File:Gesamtansicht_Lesachtal_mit_StLorenzen-Klebas-Liesing.jpg",
-      "created_from": "SEO_SEQUENCE.md item 440; seven-language city landing page"
-    },
-    {
-      "id": "at-garnitzenklamm",
-      "name": "Garnitzenklamm",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/garnitzenklamm",
-      "source_file": "functions/[lang]/places/austria/garnitzenklamm.js",
-      "coordinates": {
-        "lat": 46.596986,
-        "lon": 13.351422
-      },
-      "parent_id": "at-hermagor-pressegger-see",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Garnitzenklamm",
-        "de": "Garnitzenklamm",
-        "en": "Garnitzenklamm",
-        "es": "Garnitzenklamm",
-        "fr": "Garnitzenklamm",
-        "it": "Garnitzenklamm",
-        "nl": "Garnitzenklamm"
-      },
-      "aliases": [
-        "Garnitzenklamm",
-        "Garnitzen Gorge",
-        "Garnitzen Gorge Trail",
-        "Naturdenkmal Garnitzenklamm"
-      ],
-      "editorial_notes": "Samostatná přírodní a turistická landmark stránka soutěsky u Möderndorfu v obci Hermagor-Pressegger See. Reprezentativní bod 46.596986, 13.351422 odpovídá ověřenému fotografickému bodu uvnitř soutěsky; mapový výřez zoom 15. Garnitzenbach vytvořil přibližně 4,5 km dlouhou soutěsku v Karnských Alpách. Geologická trasa má 12 zastavení; některé horniny u vstupu jsou staré stovky milionů let. Dolní úsek zpřístupnila Alpenvereinssektion Hermagor roku 1891 a kolem roku 1900 byla soutěska průchozí v celé délce. Území bylo v roce 1976 vyhlášeno přírodní památkou. Stezka má exponované úseky, mosty a lávky; vyžaduje jistý krok a kontrolu aktuálního stavu. Hero foto: Bernd Thaller - Garnitzenklamm (50275461938).jpg, Bernd Thaller, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.garnitzenklamm.at/info ; https://www.garnitzenklamm.at/touren ; https://www.nassfeld.at/en/Tour/Garnitzenklamm_t_35130 ; https://kaernten.orf.at/radio/stories/3321287/ ; https://commons.wikimedia.org/wiki/File:Bernd_Thaller_-_Garnitzenklamm_(50275461938).jpg",
-      "created_from": "SEO_SEQUENCE.md item 441; seven-language landmark landing page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-mauthner-klamm",
-      "name": "Mauthner Klamm",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/mauthner-klamm",
-      "source_file": "functions/[lang]/places/austria/mauthner-klamm.js",
-      "coordinates": {
-        "lat": 46.6356,
-        "lon": 12.9557
-      },
-      "discovery_scope": "local_cluster",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mauthner Klamm",
-        "de": "Mauthner Klamm",
-        "en": "Mauthner Klamm",
-        "es": "Mauthner Klamm",
-        "fr": "Mauthner Klamm",
-        "it": "Mauthner Klamm",
-        "nl": "Mauthner Klamm"
-      },
-      "aliases": [
-        "Mauthnerklamm",
-        "Mauthner Gorge",
-        "Geotop 10 Mauthner Klamm"
-      ],
-      "editorial_notes": "Samostatná přírodní landmark stránka soutěsky u Mauthenu v Karnských Alpách. Reprezentativní bod 46.6356, 12.9557 odpovídá ověřenému vstupu do soutěsky (canyon start); mapový výřez zoom 15. Valentinbach prořezává páskované vápence; vstupní skalní okno tvoří přibližně čtyři metry mocná vrstva. Přední upravený úsek má asi 1,5 km. Klabautersteig je náročný terén/oddělená alpská trasa, nikoli běžné pokračování značené stezky. Obec Kötschach-Mauthen oficiálně oznámila uzavření od 1. 9. 2026 kvůli stavebním pracím nad soutěskou. Bez ověřeného licenčního fotografického assetu; hero fotografie záměrně vynechána. Zdroje: https://www.koetschach-mauthen.gv.at/posts/6a9158324817ba25714dd041 ; https://www.koemau.com/de/Summer-World/Wandern/Wandertipps ; https://www.geopark.at/fileadmin/geopark/2._Aktivitaeten/2.5._Geotope/Geopunkte_1_-_81/Geopunkt_10_Mauthner_Klamm.pdf ; https://opencanyon.org/en/canyon/66c99aef-9d8a-4647-b0fa-921dae4ad1ec",
-      "created_from": "SEO_SEQUENCE.md item 442; seven-language standalone landmark page",
-      "parent_id": "at-koetschach-mauthen",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-koetschach-mauthen",
-      "name": "Kötschach-Mauthen",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/koetschach-mauthen",
-      "source_file": "functions/[lang]/places/austria/koetschach-mauthen.js",
-      "coordinates": {
-        "lat": 46.67837,
-        "lon": 13.00461
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kötschach-Mauthen",
-        "de": "Kötschach-Mauthen",
-        "en": "Kötschach-Mauthen",
-        "es": "Kötschach-Mauthen",
-        "fr": "Kötschach-Mauthen",
-        "it": "Kötschach-Mauthen",
-        "nl": "Kötschach-Mauthen"
-      },
-      "aliases": [
-        "Koetschach-Mauthen",
-        "Kötschach",
-        "Mauthen",
-        "Marktgemeinde Kötschach-Mauthen"
-      ],
-      "editorial_notes": "Městská landing page pro dvojí historické jádro v horním Gailtalu. Reprezentativní souřadnice 46.67837, 13.00461 odpovídají Gailtaler Dom / Pfarrkirche Kötschach; mapový výřez 46.67837, 13.00461 zoom 16. Kötschach se rozvíjel jako tržní a řemeslné centrum, Mauthen jako celní stanice na staré obchodní cestě. Mauthen je poprvé písemně doložen roku 1276, Kötschach roku 1299; sloučení obcí vstoupilo v platnost 1. 1. 1958. Gailtaler Dom: současná pozdně gotická stavba 1518–1527. Geokulturní stezka vede od kostela do Mauthenu a propojuje fosilie a kamenné památky; obecní muzeum 1915–1918 v radnici bylo otevřeno roku 1992 a dokumentuje alpskou frontu. Region je centrem Slow Food Travel. Hero fotografie: CC0 1.0, Hangman'sDeath, pohled na sídlo Kötschach-Mauthen. Zdroje: https://www.koetschach-mauthen.gv.at/unsere-gemeinde/chronik ; https://www.koetschach-mauthen.gv.at/unsere-gemeinde/ueber-die-gemeinde ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Kirchen-Pilgerweg ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Fossilienwelt/KultURSTEINE ; https://www.koemau.com/de/Summer-World/Kulturerlebnis/Museum1915-1918 ; https://www.kaernten.at/reiseziele/orte/koetschach-mauthen/ ; https://commons.wikimedia.org/wiki/File:9640_K%C3%B6tschach-Mauthen,_K%C3%B6tschach-Mauthen_01_2022-10-31.jpg",
-      "created_from": "SEO_SEQUENCE.md item 443; seven-language city landing page"
-    },
-    {
-      "id": "at-geopark-karnische-alpen",
-      "name": "Geopark Karnische Alpen",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/geopark-karnische-alpen",
-      "source_file": "functions/[lang]/places/austria/geopark-karnische-alpen.js",
-      "coordinates": {
-        "lat": 46.662504,
-        "lon": 13.079027
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Geopark Karnské Alpy",
-        "de": "Geopark Karnische Alpen",
-        "en": "Carnic Alps Geopark",
-        "es": "Geoparque de los Alpes Cárnicos",
-        "fr": "Géoparc des Alpes carniques",
-        "it": "Geoparco delle Alpi Carniche",
-        "nl": "Geopark Karnische Alpen"
-      },
-      "aliases": [
-        "Geopark Karnische Alpen",
-        "Carnic Alps Geopark",
-        "Geoparco delle Alpi Carniche",
-        "Geopark des Alpes carniques",
-        "GeoPark Karnische Alpen"
-      ],
-      "editorial_notes": "Samostatná přírodní/geologická destinace, nikoli město ani mateřská stránka obcí. Přibližně 827 km² v jihozápadních Korutanech u hranice s Itálií, osm obcí, Karnské a Gailtalské Alpy a jižní část Lienzských Dolomit. Oficiální geopark uvádí přibližně 80–81 geotopů a osm geotrailů; návštěvnické centrum je v Dellachu im Gailtal. Geologické hodnoty: prvohorní fosilie a vrstvy staré téměř 500 milionů let, Periadriatická linie a Gailtalské poruchové pásmo; významné lokality zahrnují Zollnersee, zkamenělý les u Laasu a soutěsky. Reprezentativní mapový bod i deep-link focus: Geopark Besucherzentrum, Dellach/Gail 65, 46.662504,13.079027; zoom 9 pro rozsáhlé území. Hero foto: Zollnersee.jpg, GeKo15 (Gerald Köstl), Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.geopark-karnische-alpen.at/UEberblick.907.0.html ; https://www.geopark-karnische-alpen.at/Geotope.2702.0.html ; https://www.geopark-karnische-alpen.at/Geoparkzentrum.998.0.html ; https://www.geopark-karnische-alpen.at/Anreise.943.0.html ; https://www.geoparcoalpicarniche.org/en/the-geopark/the-geotrac-project/geopark-karnische-alpen/ ; https://commons.wikimedia.org/wiki/File:Zollnersee.jpg",
-      "created_from": "SEO_SEQUENCE.md item 444; seven-language natural destination landing page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-pyramidenkogel",
-      "name": "Pyramidenkogel",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/pyramidenkogel",
-      "source_file": "functions/[lang]/places/austria/pyramidenkogel.js",
-      "coordinates": {
-        "lat": 46.60901,
-        "lon": 14.14494
-      },
-      "parent_id": null,
-      "discovery_scope": "local_cluster",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pyramidenkogel",
-        "de": "Pyramidenkogel",
-        "en": "Pyramidenkogel",
-        "es": "Pyramidenkogel",
-        "fr": "Pyramidenkogel",
-        "it": "Pyramidenkogel",
-        "nl": "Pyramidenkogel"
-      },
-      "aliases": [
-        "Aussichtsturm Pyramidenkogel",
-        "Pyramidenkogel Tower",
-        "Pyramidenkogel Observation Tower"
-      ],
-      "editorial_notes": "Samostatná landmark stránka pro rozhlednu na vrcholu Pyramidenkogelu v obci Keutschach am See, jižně od Wörthersee. Nejde o město. Vzhledem k tomu, že Keutschach am See nemá v registru vlastní mateřskou landing page a pravidlo dovoluje mateřské stránky jen pro velká města, zůstává stránka dočasně jako neparentovaný local_cluster záznam bez lokálního nearest_eight; nesmí vstupovat do globální sítě ani dostávat smyšlený parent. Věž otevřena 2013, celková výška 100 m včetně antény, nejvyšší plošina 70,56 m; summit cca 851 m n. m. Konstrukce: 16 elipticky uspořádaných lepených modřínových nosníků, ocelové prstence a diagonální vzpěry; architekti Markus Klaura a Dietmar Kaden. Reprezentativní bod věže 46.609010,14.144940; mapový zoom 15. Hero foto: Keutschach am See - Aussichtsturm Pyramidenkogel (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.pyramidenkogel.info/en/ ; https://www.pyramidenkogel.info/en/viewing-tower/ ; https://koer-kaernten.at/projekt/aussichtsturm-pyramidenkogel ; https://commons.wikimedia.org/wiki/File:Keutschach_am_See_-_Aussichtsturm_Pyramidenkogel_(b).JPG",
-      "created_from": "SEO_SEQUENCE.md item 445; seven-language standalone landmark destination page"
-    },
-    {
-      "id": "at-tscheppaschlucht",
-      "name": "Tscheppaschlucht",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/tscheppaschlucht",
-      "source_file": "functions/[lang]/places/austria/tscheppaschlucht.js",
-      "coordinates": {
-        "lat": 46.4864,
-        "lon": 14.2722
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tscheppaschlucht",
-        "de": "Tscheppaschlucht",
-        "en": "Tscheppaschlucht",
-        "es": "Tscheppaschlucht",
-        "fr": "Tscheppaschlucht",
-        "it": "Tscheppaschlucht",
-        "nl": "Tscheppaschlucht"
-      },
-      "aliases": [
-        "Čepa",
-        "Tscheppaschlucht gorge",
-        "Tscheppaschlucht Klamm",
-        "Tscheppaschlucht Ferlach",
-        "Loiblbach gorge",
-        "Gola della Tscheppa"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace – soutěska v údolí Loibltal u Ferlachu, nikoli město ani podstránka Ferlachu. Nezakládat mateřskou vazbu: Ferlach je v SEO sekvenci až jako samostatná položka 450 a pravidlo mateřských stránek se vztahuje pouze na velká města. Potok Loiblbach vyhloubil vápencové a dolomitické horniny Karavanek; návštěvnická trasa měří přibližně 4,4 km, vede po zabezpečených stezkách, schodech, žebřících a mostech, hlavní vodopád Tschaukofall má výšku 26 m, trasa obsahuje více než 300 schodů a její čistá pěší doba je přibližně 1,5–3 hodiny. Reprezentativní bod soutěsky 46.486400,14.272200; mapový zoom 14. Hero foto: Tscheppaschlucht Loiblbach gorge 12072008 51.jpg, Johann Jaritz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.tscheppaschlucht-ferlach.at/ ; https://www.tscheppaschlucht-ferlach.at/ueber-uns/highlights/ ; https://www.tscheppaschlucht-ferlach.at/anfahrt/ ; https://www.tscheppaschlucht-ferlach.at/preise/ ; https://commons.wikimedia.org/wiki/File:Tscheppaschlucht_Loiblbach_gorge_12072008_51.jpg",
-      "created_from": "SEO_SEQUENCE.md item 446; seven-language standalone natural-place landing page"
-    },
-    {
-      "id": "at-maria-woerth",
-      "name": "Maria Wörth",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/maria-woerth",
-      "source_file": "functions/[lang]/places/austria/maria-woerth.js",
-      "coordinates": {
-        "lat": 46.617742,
-        "lon": 14.163542
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Maria Wörth",
-        "de": "Maria Wörth",
-        "en": "Maria Wörth",
-        "es": "Maria Wörth",
-        "fr": "Maria Wörth",
-        "it": "Maria Wörth",
-        "nl": "Maria Wörth"
-      },
-      "aliases": [
-        "Maria Wörth",
-        "Gemeinde Maria Wörth",
-        "Maria Wörth am Wörthersee"
-      ],
-      "editorial_notes": "Samostatná městská destinace na poloostrově v jižní části Wörthersee. Reprezentativní souřadnice: historický kostelní areál Maria Wörth, 46.617742, 14.163542. Kostel Panny Marie je doložen kolem roku 875; biskup Otto I. z Freisingu založil v letech 1146–1150 kolegiátní klášter a menší zimní kostel byl vysvěcen roku 1155. Obě stavby byly obnoveny po požáru roku 1399; hlavní kostel získal gotickou podobu a později barokní interiér. Ostrov se s pevninou spojil zanesením úžiny kolem roku 1770. Hero fotografie: Maria Wörth – Kirchen.jpg, Neithan90, Wikimedia Commons, Public domain (PD-self), 1280×898. Zdroje: https://www.maria-woerth.gv.at/en/the-history/ ; https://www.maria-woerth.gv.at/geschichte-von-maria-woerth/ ; https://commons.wikimedia.org/wiki/File:Maria_W%C3%B6rth_-_Kirchen.jpg",
-      "created_from": "SEO_SEQUENCE.md item 447; seven-language city landing page"
-    },
-    {
-      "id": "at-bodental-meerauge",
-      "name": "Bodental a Meerauge – společná destinace",
-      "country_code": "AT",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/bodental-meerauge",
-      "source_file": "functions/[lang]/places/austria/bodental-meerauge.js",
-      "coordinates": {
-        "lat": 46.471775,
-        "lon": 14.217741
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bodental a Meerauge",
-        "de": "Bodental und Meerauge",
-        "en": "Bodental and the Meerauge",
-        "es": "Bodental y Meerauge",
-        "fr": "Bodental et Meerauge",
-        "it": "Bodental e Meerauge",
-        "nl": "Bodental en het Meerauge"
-      },
-      "aliases": [
-        "Bodental",
-        "Meerauge",
-        "Meerauge im Bodental",
-        "Bodental Valley",
-        "Märchenwiese",
-        "Meerauge Bodental"
-      ],
-      "editorial_notes": "Společná přírodní destinace spojující vysokohorské údolí Bodental, ledovcové jezírko Meerauge a horskou louku Märchenwiese v Karavankách. Meerauge leží přibližně 1 052 m n. m.; prohlubeň vznikla po roztátí ledovcového mrtvého ledu a jezírko je napájeno prameny vystupujícími na dně. Tyrkysové až modrozelené zbarvení souvisí se světlem a vlastnostmi vody. Místní pověst vypráví o povozu s voly, jehož jho se mělo objevit v Bledském jezeře. Hlavní fotografie: Ferlach Bodental Meerauge 20180624 03.jpg, Uoaei1, Wikimedia Commons, CC BY-SA 4.0, 1280×748. Zdroje: Stadtgemeinde Ferlach https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038134&menuonr=225038132&sprache=1 ; Kärnten Werbung https://www.kaernten.at/motorrad/sehenswertes/naturerlebnisse/meerauge-bodental/ ; Visit Klagenfurt https://www.visitklagenfurt.at/de/sehenswertes-und-ausfluege/ausflugsziele-in-der-umgebung/bodental/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Meerauge_20180624_03.jpg"
-    },
-    {
-      "id": "at-maria-saal",
-      "name": "Maria Saal – poutní areál a katedrála",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/maria-saal",
-      "source_file": "functions/[lang]/places/austria/maria-saal.js",
-      "coordinates": {
-        "lat": 46.681147,
-        "lon": 14.346264
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Maria Saal",
-        "de": "Maria Saal",
-        "en": "Maria Saal",
-        "es": "Maria Saal",
-        "fr": "Maria Saal",
-        "it": "Maria Saal",
-        "nl": "Maria Saal"
-      },
-      "aliases": [
-        "Dom zu Maria Saal",
-        "Maria Saaler Dom",
-        "Propstei- und Wallfahrtskirche Mariae Himmelfahrt",
-        "Church of the Assumption of Mary, Maria Saal",
-        "Maria Saal pilgrimage church",
-        "Gospa Sveta"
-      ],
-      "editorial_notes": "Samostatná landmark destinace bez mateřské městské stránky; parent_id null a discovery_scope global. Poutní místo založené podle tradice biskupem Modestem kolem roku 767; hrob Modesta zůstává v kostele. Propstei doložena roku 1116. Současný pozdně gotický kostel a opevněný areál vznikaly v letech 1430–1459; po požáru roku 1669 následovala obnova. Zvon Maria Saalerin byl odlit roku 1687 a vysvěcen roku 1688. Areál uchovává římské kamenné reliéfy, gotické malby a řezby, barokní hlavní oltář a současnou křížovou cestu z roku 2018. Reprezentativní bod 46.681147,14.346264; mapový zoom 17. Hero fotografie: Holger Uwe Schmitt, \"Ein bekanntes Pilgerziel und ein historisches Wahrzeichen der Region\". 01.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://maria-saal.gv.at/buergerservice/kunst-kultur ; https://www.kaernten.at/reiseziele/orte/maria-saal/ ; https://www.kath-kirche-kaernten.at/pfarren/pfarre/C3060 ; https://www.bda.gv.at/dam/jcr:86e95d36-2065-40f8-8fbb-04e718f88334/Maria_Saal_Wallfahrtskirche_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:%22Ein_bekanntes_Pilgerziel_und_ein_historisches_Wahrzeichen_der_Region%22._01.jpg",
-      "created_from": "SEO_SEQUENCE.md item 449; seven-language standalone landmark page"
-    },
-    {
-      "id": "at-ferlach",
-      "name": "Ferlach",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/ferlach",
-      "source_file": "functions/[lang]/places/austria/ferlach.js",
-      "coordinates": {
-        "lat": 46.525544,
-        "lon": 14.299842
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ferlach",
-        "de": "Ferlach",
-        "en": "Ferlach",
-        "es": "Ferlach",
-        "fr": "Ferlach",
-        "it": "Ferlach",
-        "nl": "Ferlach"
-      },
-      "aliases": [
-        "Borovlje",
-        "Vörelach",
-        "Ferlach gunsmith town",
-        "Büchsenmacherstadt Ferlach",
-        "Ferlach im Rosental"
-      ],
-      "editorial_notes": "Samostatná městská destinace Ferlach, nikoli mateřská stránka pro samostatné přírodní landmarky v okolí; parent_id null a discovery_scope global. Ferlach bylo poprvé písemně zmíněno roku 1246 jako Vörelach. V 15. století se rozvíjely drátovny a hřebíkárny, v 16. století puškařské řemeslo; první cechovní pečeť pochází z roku 1620. Původní výroba vojenských zbraní se ve druhé polovině 19. století přeorientovala na lovecké pušky. Zámek Ferlach pochází ze 16. století; Puškařské a lovecké muzeum zde bylo po korutanské zemské výstavě znovu otevřeno roku 1998. Puškařské řemeslo bylo v roce 2010 uznáno jako nehmotné kulturní dědictví. Ferlach získal městská práva roku 1930 a leží v údolí Rosental pod Karavankami. Reprezentativní bod zámku a historického centra 46.525544,14.299842; mapový zoom 16. Hero fotografie: Johann Jaritz, Ferlach Sponheimer Platz 1 Schloss 17052011 333.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225035592&menuonr=225032216&sprache=1 ; https://www.kaernten.at/reiseziele/orte/ferlach/ ; https://www.jagdmuseum-ferlach.at/ ; https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038137&menuonr=225073172 ; https://commons.wikimedia.org/wiki/File:Ferlach_Sponheimer_Platz_1_Schloss_17052011_333.jpg",
-      "created_from": "SEO_SEQUENCE.md item 450; seven-language standalone city landing page"
-    },
-    {
-      "id": "at-woerthersee",
-      "name": "Wörthersee – korutanské jezero a jeho letoviska",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/woerthersee",
-      "source_file": "functions/[lang]/places/austria/woerthersee.js",
-      "coordinates": {
-        "lat": 46.625,
-        "lon": 14.15278
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wörthersee",
-        "de": "Wörthersee",
-        "en": "Lake Wörthersee",
-        "es": "Lago Wörthersee",
-        "fr": "Lac Wörthersee",
-        "it": "Lago Wörthersee",
-        "nl": "Wörthersee"
-      },
-      "aliases": [
-        "Wörthersee",
-        "Wörther See",
-        "Lake Wörthersee",
-        "Wörthersee lake",
-        "Lago Wörthersee",
-        "Lac Wörthersee",
-        "Wörthersee Kärnten",
-        "Wörthersee resorts"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace – jezero Wörthersee a jeho letoviska mezi Klagenfurtem a Veldenem; nejde o město ani podstránku Klagenfurtu či některé z obcí na břehu. Jezero má plochu přibližně 19,39 km², délku 16,5 km, maximální hloubku 85,2 m a obvod pobřeží kolem 42 km; hladina leží přibližně 439 m n. m. Tyrkysové zbarvení souvisí s obsahem uhličitanu vápenatého, hloubkou a rozptylem světla. Významná letoviska: Velden, Pörtschach, Krumpendorf, Maria Wörth a Klagenfurt; severní břeh je známý promenádami a vilami Belle Époque. Rozvoj letní turistiky urychlilo železniční spojení Klagenfurt–Villach otevřené roku 1864; oblast přitahovala také Johannese Brahmse, Gustava Mahlera a Albana Berga. Reprezentativní bod jezera 46.625,14.15278; mapový výřez zoom 12. Hero fotografie: Blick zum Gebirge der Karawanken und Wörthersee, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1500×878. Zdroje: Austria Tourism https://www.austria.info/en-us/locations/lake-woerthersee/ ; Wörthersee Tourismus https://www.woerthersee.com/en/service/tourismusinformationen ; Wörthersee Info https://www.woerthersee.info/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Blick_zum_Gebirge_der_Karawanken_und_W%C3%B6rthersee%2C_K%C3%A4rnten.jpg.",
-      "created_from": "SEO_SEQUENCE.md item 451"
-    },
-    {
-      "id": "at-friesach",
-      "name": "Friesach",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/friesach",
-      "source_file": "functions/[lang]/places/austria/friesach.js",
-      "coordinates": {
-        "lat": 46.952139,
-        "lon": 14.405444
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Friesach",
-        "de": "Friesach",
-        "en": "Friesach",
-        "es": "Friesach",
-        "fr": "Friesach",
-        "it": "Friesach",
-        "nl": "Friesach"
-      },
-      "aliases": [
-        "Friesach",
-        "Friesach in Kärnten",
-        "Friesach im Metnitztal",
-        "Friesach Carinthia",
-        "Breže"
-      ],
-      "editorial_notes": "Samostatná městská destinace, nikoli podstránka některé z korutanských památek; parent_id null a discovery_scope global. Friesach se vyvinul z dvojitého tržiště kolem roku 1180 na území salcburského a gurkského panství. Význam získal díky obchodním cestám a těžbě stříbra; je spojen s mincí Friesacher Pfennig. První městské opevnění vznikalo v první polovině 13. století; historické jádro dodnes vymezují hradby, věže, brány a vodní příkop. Nad městem leží hradní areály Petersberg a Geiersberg, Virgilienberg připomíná církevní moc salcburských arcibiskupů. Současný projekt Burgbau Friesach demonstruje středověké stavební techniky bez moderních strojů. Reprezentativní bod historického centra 46.952139,14.405444; mapový zoom 16. Hero fotografie: Granary and city moat, Friesach.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×857. Zdroje: https://friesach.gv.at/ueber-die-gemeinde ; https://friesach.gv.at/buergerservice/tourismus ; https://www.kaernten.at/reiseziele/orte/friesach/ ; https://www.bda.gv.at/dam/jcr:85eec72f-652e-422f-aca0-987113876d05/Friesach_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Granary_and_city_moat,_Friesach.jpg",
-      "created_from": "SEO_SEQUENCE.md item 452; seven-language standalone city landing page"
-    },
-    {
-      "id": "at-althofen",
-      "name": "Althofen",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/althofen",
-      "source_file": "functions/[lang]/places/austria/althofen.js",
-      "coordinates": {
-        "lat": 46.871648,
-        "lon": 14.470154
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Althofen",
-        "de": "Althofen",
-        "en": "Althofen",
-        "es": "Althofen",
-        "fr": "Althofen",
-        "it": "Althofen",
-        "nl": "Althofen"
-      },
-      "aliases": [
-        "Althofen",
-        "Altenhofen",
-        "Althofen in Kärnten",
-        "Althofen, Carinthia"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Korutanech, nikoli mateřská stránka pro okolní obce ani podstránka některé místní památky; parent_id null a discovery_scope global. Althofen leží na návrší nad Krappfeldem. Archeologické nálezy dokládají osídlení od neolitu a stopy doby bronzové a železné. Název Altenhofen je písemně doložen mezi lety 1041 a 1060; jako trh je Althofen doložen roku 1268 a roku 1307 byl trh přemístěn z Untermarktu na opevněný Thomasberg. Středověký význam města souvisel s obchodem se železem z revíru Hüttenberg; privilegium z roku 1381 upravovalo dovoz a prodej železa na Horním trhu. Mezi charakteristické památky patří gotický farní kostel sv. Tomáše z Canterbury na Thomasbergu, románský kostel sv. Cecílie v Untermarktu (počátky kolem roku 1200) a Annenturm z doby kolem roku 1300. Moderní průmyslovou historii připomíná Carl Auer von Welsbach a muzeum s originálními přístroji a rekonstruovanou laboratoří. Reprezentativní bod historického centra 46.871648,14.470154; mapový zoom 16. Hero fotografie: Altstadt von Althofen.jpg, Sinnerman, Wikimedia Commons, CC BY-SA 3.0, 1280×640. Zdroje: https://althofen.gv.at/unser-althofen/chronik ; https://althofen.gv.at/unser-althofen/ueber-die-gemeinde ; https://althofen.gv.at/buergerservice/museum ; https://www.kaernten.at/reiseziele/orte/althofen/ ; https://commons.wikimedia.org/wiki/File:Altstadt_von_Althofen.jpg",
-      "created_from": "SEO_SEQUENCE.md item 453; seven-language standalone city landing page"
     }
   ],
   "version": 857
