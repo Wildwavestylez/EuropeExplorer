@@ -18,7 +18,7 @@ const photoIndex = JSON.parse(readFileSync(new URL('../../data/geography/destina
 const destination = registry.destinations.find(item => item.id === id)
 const region = regions.regions.find(item => item.id === 'at-kaernten')
 const contract = CURRENT_DESTINATION_PAGES.find(item => item.slug === slug)
-const photo = 'https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Großglockner_(2).JPG'
+const photo = 'https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Gro%C3%9Fglockner_(2).JPG'
 
 test('Heiligenblut am Großglockner is a standalone Carinthian city in the global network', () => {
   assert.ok(destination)
