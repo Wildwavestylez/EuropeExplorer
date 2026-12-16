@@ -1,7 +1,7 @@
 {
-  "registry_version": 936,
+  "registry_version": 937,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T02:14:07.256Z",
+  "updated_at": "2026-12-16T22:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -1665,6 +1665,58 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Baden v Dolním Rakousku, ve Vídeňské pánvi; reprezentativní bod Rathausplatz 47.962430,16.399633, mapový zoom 16. Osídlení je doloženo roku 1120 jako Iberrichesdorf (Gedächtnis des Landes). Vodní zámek má doložené počátky v polovině 13. století; po středověkých konfliktech byl obnoven jako renesanční zámecký areál (oficiální historie Schloss Ebreichsdorf). Textilní manufaktury vznikaly v 18. století, roku 1837 zde byla zřízena bavlnářská přádelna. Radnice je adaptovanou tovární budovou z roku 1902, původně továrnou na prýmky a stuhy; zachovala si turbínovou technologii. Ebreichsdorf byl tržní obcí od roku 1912 a městem od roku 2001. Weigelsdorf je známý sklářským uměním a muzeem Gläserne Burg; Heimatmuseum v Unterwaltersdorfu připomíná textilní minulost. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/ebreichsdorf/ ; https://www.schloss-ebreichsdorf.at/geschichte/ ; https://www.ebreichsdorf.gv.at/Stadtleben/Freizeit/Sehenswuerdigkeiten ; https://4ebreichsdorf.at/rathaus/ ; fotografie Herzi Pinki, Wikimedia Commons, Ebreichsdorf Castle 01.jpg, CC BY-SA 3.0 AT: https://commons.wikimedia.org/wiki/File:Ebreichsdorf_Castle_01.jpg. SEO route is a standalone city landing page; no parent hub is assigned.",
       "created_from": "SEO_SEQUENCE.md item 279"
+    },
+    {
+      "id": "at-burg-hochosterwitz",
+      "name": "Burg Hochosterwitz",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burg-hochosterwitz",
+      "source_file": "functions/[lang]/places/austria/burg-hochosterwitz.js",
+      "coordinates": {
+        "lat": 46.756249,
+        "lon": 14.452337
+      },
+      "parent_id": "at-sankt-veit-an-der-glan",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Hochosterwitz",
+        "de": "Burg Hochosterwitz",
+        "en": "Hochosterwitz Castle",
+        "es": "Castillo de Hochosterwitz",
+        "fr": "Château de Hochosterwitz",
+        "it": "Castello di Hochosterwitz",
+        "nl": "Kasteel Hochosterwitz"
+      },
+      "aliases": [
+        "Burg Hochosterwitz",
+        "Hochosterwitz Castle",
+        "Hochosterwitz",
+        "Berg Hochosterwitz",
+        "Castillo de Hochosterwitz",
+        "Château de Hochosterwitz",
+        "Castello di Hochosterwitz",
+        "Kasteel Hochosterwitz",
+        "Grad Ostrovica"
+      ],
+      "editorial_notes": "Samostatná památková landing page, nikoli nová městská či mateřská stránka. Hrad leží v obci Sankt Georgen am Längsee v okrese Sankt Veit an der Glan; pro navigační lokální cluster je přiřazen k nejbližšímu městskému průvodci Sankt Veit an der Glan. Reprezentativní souřadnice 46.756249,14.452337 vycházejí z GIS údajů Bundesdenkmalamt (UTM 33N 458174,68 / 5178223,09, transformováno do WGS84). Místo je doloženo roku 860; hradní komplex získal dnešní podobu zejména po koupi Georgem Khevenhüllerem roku 1571 a přestavbě dokončené kolem roku 1586. Přístupová cesta vede přes 14 opevněných bran; areál zahrnuje hradní kostel, kapli, zbrojnici a muzeum. Hero fotografie: Uoaei1, Burg Hochosterwitz Nordseite 01.jpg, Wikimedia Commons, CC BY-SA 4.0, 960×640. Zdroje: https://www.burg-hochosterwitz.com/en/ ; https://www.burg-hochosterwitz.com/en/history/ ; https://www.bda.gv.at/dam/jcr:cd27b166-4f7b-45d9-8389-9aa61eaee1d1/Osterwitz_Burg_Hochosterwitz_Denkmalanlage.pdf ; https://baugeschichte.tuwien.ac.at/website/burg-hochosterwitz/ ; https://commons.wikimedia.org/wiki/File:Burg_Hochosterwitz_Nordseite_01.jpg",
+      "created_from": "SEO_SEQUENCE.md item 454; seven-language standalone landmark page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "at-eckartsau",
