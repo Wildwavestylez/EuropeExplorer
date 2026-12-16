@@ -533,7 +533,7 @@ První společně potvrzené destinace v pořadí výroby:
 516. Peuerbach — HOTOVO
 517. Bad Schallerbach — HOTOVO
 518. Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg — HOTOVO
-519. Schloss Aistersheim
+519. Schloss Aistersheim — HOTOVO
 520. Kremsmünster – včetně Stift Kremsmünster
 521. Windischgarsten
 522. Stift Schlierbach
