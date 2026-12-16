@@ -1,7 +1,7 @@
 {
-  "registry_version": 937,
+  "registry_version": 938,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T22:30:00.000Z",
+  "updated_at": "2026-12-16T02:50:18.525Z",
   "supported_languages": [
     "cs",
     "de",
@@ -1473,6 +1473,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace a okresní správní centrum v západním Štýrsku. Město vzniklo jako podhradní sídlo Burg Landsberg, která na skalním ostrohu nad údolím Laßnitz spravovala rozsáhlé statky salcburského arcibiskupství. Archeologické nálezy dokládají osídlení hradního návrší v neolitu. Purkrabí Friedrich von Lonsperch je doložen roku 1153, hrad roku 1188. Tržní sídlo přijalo v 18. století přívlastek Deutsch k odlišení od jiného Landsbergu. Císař Karel I. povýšil trh na město 19. října 1918. Hrad přešel roku 1932 do vlastnictví obce a dnes hostí kulturní centrum a muzeum Archeo Norico s více než 5 000 exponáty v osmi tematických expozicích. Deutschlandsberg je známý jako Schilcherstadt; okolní vinařská krajina produkuje svěží růžové víno Schilcher z modré odrůdy Blauer Wildbacher. Reprezentativní bod a mapový výřez: 46.815610,15.213510, zoom 15. Hero fotografie: Deutschlandsberg - Burg (b).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 5120×2880. Zdroje: https://deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225344464&menuonr=225399040 ; https://www.deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225311213-1749&menuonr=225311260&sprache=1 ; https://www.deutschlandsberg.at/system/web/zusatzseite.aspx?detailonr=225311212&menuonr=225311260 ; https://www.steiermark.com/de/Suedsteiermark/Staedte-Orte/Deutschlandsberg_c_841516 ; https://commons.wikimedia.org/wiki/File:Deutschlandsberg_-_Burg_%28b%29.JPG",
       "created_from": "SEO_SEQUENCE.md item 381; seven-language city landing page"
+    },
+    {
+      "id": "at-dom-zu-gurk",
+      "name": "Dom zu Gurk",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/dom-zu-gurk",
+      "source_file": "functions/[lang]/places/austria/dom-zu-gurk.js",
+      "coordinates": {
+        "lat": 46.874681,
+        "lon": 14.293153
+      },
+      "parent_id": null,
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Katedrála v Gurku",
+        "de": "Dom zu Gurk",
+        "en": "Gurk Cathedral",
+        "es": "Catedral de Gurk",
+        "fr": "Cathédrale de Gurk",
+        "it": "Duomo di Gurk",
+        "nl": "Dom van Gurk"
+      },
+      "aliases": [
+        "Dom zu Gurk",
+        "Gurker Dom",
+        "Gurk Cathedral",
+        "Cathedral of Gurk",
+        "Dom Mariä Himmelfahrt Gurk",
+        "Katedrála v Gurku",
+        "Duomo di Gurk"
+      ],
+      "editorial_notes": "Samostatná památková destinace pro bývalou biskupskou katedrálu Nanebevzetí Panny Marie v Gurku, nikoli městská ani mateřská stránka. Stavba vznikala přibližně v letech 1140–1200 z podnětu biskupa Romana I.; roku 1174 byly ostatky sv. Hemmy přeneseny do krypty se stovkou sloupů. Biskupská kaple na západní empoře uchovává pozdně románské fresky ze 13. století; významné vybavení zahrnuje barokní hlavní oltář, Pietu Georga Raphaela Donnera a postní plátno z roku 1458. Reprezentativní bod katedrály: 46.874681,14.293153; mapový zoom 17. Hero fotografie: Dom zu Gurk (Kärnten).jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0, 1280×870. Zdroje: https://www.kath-kirche-kaernten.at/pfarren/kirche/C3028/dom-zu-gurk1 ; https://www.kath-kirche-kaernten.at/images/downloads/der-dom-zu-gurk--schatzhaus-christlicher-kunst-und-wiege-der-dioezese.pdf ; https://gurk.at/dom-zu-gurk/ ; https://www.kaernten.at/motorrad/sehenswertes/ausflugsziele-mit-qualitaetszertifikat/dom-zu-gurk/ ; https://commons.wikimedia.org/wiki/File:Dom_zu_Gurk_(Kärnten).jpg. Záměrně bez parent_id: Gurk nemá vlastní mateřskou landing page; destinace je izolována od globální sítě přes discovery_scope local_cluster a nepřipojuje se k lokálnímu nearest-eight bez skutečného městského rodiče.",
+      "created_from": "SEO_SEQUENCE.md item 455; seven-language standalone landmark page"
     },
     {
       "id": "at-drosendorf-zissersdorf",
@@ -32399,5 +32447,5 @@
       "created_from": "SEO_SEQUENCE.md item 453; seven-language standalone city landing page"
     }
   ],
-  "version": 857
+  "version": 858
 }
