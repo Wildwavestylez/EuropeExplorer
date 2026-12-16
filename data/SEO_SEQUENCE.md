@@ -485,7 +485,7 @@ První společně potvrzené destinace v pořadí výroby:
 468. Terra Mystica a Terra Montana – společná destinace — HOTOVO
 469. Bunkermuseum Wurzenpass — HOTOVO
 470. Rosegg – zámek, Tierpark a labyrint — HOTOVO
-471. Bleiburg
+471. Bleiburg — HOTOVO
 472. Eberndorf
 473. Bad Eisenkappel (Eisenkappel-Vellach)
 474. Feistritz ob Bleiburg
