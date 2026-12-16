@@ -517,7 +517,7 @@ První společně potvrzené destinace v pořadí výroby:
 500. Doppelkirche Haigermoos — HOTOVO
 501. Aschach an der Donau — HOTOVO
 502. Schlögener Schlinge — HOTOVO
-503. Schloss Hartheim
+503. Schloss Hartheim — HOTOVO
 504. Pregarten
 505. Bad Zell
 506. Bad Ischl
