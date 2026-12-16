@@ -1551,5 +1551,13 @@ První společně potvrzené destinace v pořadí výroby:
 1538. Ehemaliges Zisterzienserkloster Himmelkron – bývalý cisterciácký klášter s pozdně gotickým chórem a mimořádnou sochařskou výzdobou
 1539. Schloss und Terrassengärten Neudrossenfeld – historický zámecký areál s barokními terasovými zahradami a markraběcí historií
 1540. Steinachklamm – výrazná přírodní soutěska řeky Steinach a geologicky cenná přírodní památka u Stadtsteinachu
+1541. Lichtenfels – historické okresní město Horních Frank, známé košíkářskou tradicí, zachovalým centrem a barokní radnicí
+1542. Bad Staffelstein – historické lázeňské město v údolí Mohanu, obklopené významnými poutními, klášterními a přírodními památkami
+1543. Weismain – historické městečko na okraji franského Jury s tradičním centrem a vazbou na krajinu Kleinziegenfelder Tal
+1544. Burgkunstadt – historické město na Mohanu s tradičním centrem, radnicí a dlouhou obchodní a řemeslnou minulostí
+1545. Wallfahrtsbasilika Vierzehnheiligen – významná barokní poutní bazilika navržená Balthasarem Neumannem, jedna z nejvýznamnějších církevních staveb Frank
+1546. Kloster Banz – bývalé benediktinské opatství nad údolím Mohanu, mimořádný barokní klášterní komplex
+1547. Staffelberg – výrazná stolová hora nad Bad Staffelsteinem, významné keltské archeologické naleziště a přírodní vyhlídková dominanta
+1548. Kleinziegenfelder Tal – malebné vápencové údolí s výraznými skalními útvary, loukami a přírodními scenériemi franského Jury
 <!-- SEQUENCE_END -->
 
