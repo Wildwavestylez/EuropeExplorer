@@ -565,7 +565,7 @@ První společně potvrzené destinace v pořadí výroby:
 548. Losenstein – městečko a hrad — HOTOVO
 549. Garsten – bývalý klášter a barokní kostel — HOTOVO
 550. Bad Leonfelden – historické lázeňské město — HOTOVO
-551. Gallneukirchen
+551. Gallneukirchen — HOTOVO
 552. Steyregg – historické město včetně Schloss Steyregg
 553. Ottensheim – historické dunajské městečko
 554. Pesenbachtal a Kerzenstein – společná přírodní destinace
