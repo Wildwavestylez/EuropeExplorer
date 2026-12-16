@@ -1,7 +1,7 @@
 {
   "registry_version": 990,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T09:46:18.210Z",
+  "updated_at": "2026-12-16T09:53:54.105Z",
   "supported_languages": [
     "cs",
     "de",
@@ -34665,7 +34665,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace Horního Rakouska v okrese Freistadt. Reprezentativní bod a mapový střed: historické centrum u Stadtplatz, 48.35498, 14.53080, zoom 16. První písemná zmínka pochází z roku 1230; roku 1356 je Pregarten doložen jako prosperující trh. Ležel na obchodní cestě z Mauthausenu do Freistadtu. Plátenictví a tkalcovství patřily k tradičním řemeslům. První hornorakouská kameninová továrna fungovala v dnešní Bruckmühle v letech 1905–1925. Novogotický kostel sv. Anny navrhl Otto Schirmer a byl postaven v letech 1893–1897. Městská práva získal Pregarten 31. 5. 2003. Hero fotografie: Stadtzentrum Pregarten.jpg, autor Lukas Weingartner, Wikimedia Commons, CC BY-SA 4.0, 1280×853. Zdroje: Land Oberösterreich – Pregarten https://www2.land-oberoesterreich.gv.at/internetgeschichte/Start.jsp?oerok=40614 ; Oberösterreich Tourismus – Pregarten https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430000951/pregarten.html ; Museum Pregarten https://www.museumpregarten.at/ ; Verbund Oberösterreichischer Museen – Museum Pregarten https://www.ooemuseen.at/museum/1-museum-pregarten ; Diocese Linz – Kirchenführer Pregarten https://www.dioezese-linz.at/dl/LsrtJLJnNlKJqx4KJK/Kirchenfuehrer_pdf ; Wikimedia Commons – Stadtzentrum Pregarten.jpg https://commons.wikimedia.org/wiki/File:Stadtzentrum_Pregarten.jpg",
       "created_from": "SEO_SEQUENCE.md item 504; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-zell",
+      "name": "Bad Zell",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-zell",
+      "source_file": "functions/[lang]/places/austria/bad-zell.js",
+      "coordinates": {
+        "lat": 48.34998,
+        "lon": 14.66932
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Zell",
+        "de": "Bad Zell",
+        "en": "Bad Zell",
+        "es": "Bad Zell",
+        "fr": "Bad Zell",
+        "it": "Bad Zell",
+        "nl": "Bad Zell"
+      },
+      "aliases": [
+        "Bad Zell",
+        "Markt Zell",
+        "Zell bei Zellhof",
+        "Bad Zell, Oberösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) ve východním Mühlviertelu, okres Freistadt, Horní Rakousko. Reprezentativní bod historického Marktplatz u Prangeru: 48.34998, 14.66932, zoom 16; souřadnice odpovídají jádru tržiště a blízkému farnímu kostelu. Jméno Zell je doloženo roku 1208; místní historie spojuje počátky osídlení s mnichy z Řezna po roce 1000. Kostel sv. Jana Křtitele je doložen kolem roku 1260, Zell se stal samostatnou farností roku 1366 a pozdně gotická stavba byla později rozšířena a částečně barokizována. Trh vznikl na křižovatce pěti dálkových cest. Hedwigsbründl je dlouhodobým poutním místem; prameny byly zkoumány od roku 1953 a dvě další byly roku 1971 uznány jako léčivé zdroje. Lázeňské zařízení vzniklo v letech 1974–1976 a v říjnu 1976 přijal Markt Zell jméno Bad Zell. Přírodní park Mühlviertel je součástí současného krajinného a turistického kontextu. Hero fotografie: Bad Zell 1.jpg (farní kostel sv. Jana Křtitele), autor Fr.Maximilian, Wikimedia Commons, CC BY-SA 2.0 DE, 1280×960. Zdroje: Marktgemeinde Bad Zell – Ortsentwicklung https://www.badzell.at/Ortsentwicklung ; Marktgemeinde Bad Zell – Pfarrkirche https://www.badzell.at/Pfarrkirche_Bad_Zell ; Oberösterreich Tourismus – Parish Church https://www.upperaustria.com/en/oesterreich-poi/detail/400041/parish-church.html ; Oberösterreich Tourismus – Cella Hedwigsbründl Spring https://guide.oberoesterreich.at/en/oesterreich-poi/detail/400014/cella-hedwigsbruendl-spring.html ; Kulturforum Bad Zell https://www.kulturforum-badzell.at/ ; Wikimedia Commons – Bad Zell 1.jpg https://commons.wikimedia.org/wiki/File:Bad_Zell_1.jpg",
+      "created_from": "SEO_SEQUENCE.md item 505; seven-language city landing page"
     }
   ],
-  "version": 878
+  "version": 879
 }
