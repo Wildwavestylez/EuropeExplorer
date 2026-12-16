@@ -1,7 +1,7 @@
 {
   "registry_version": 930,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:50:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32022,6 +32022,50 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace – soutěska v údolí Loibltal u Ferlachu, nikoli město ani podstránka Ferlachu. Nezakládat mateřskou vazbu: Ferlach je v SEO sekvenci až jako samostatná položka 450 a pravidlo mateřských stránek se vztahuje pouze na velká města. Potok Loiblbach vyhloubil vápencové a dolomitické horniny Karavanek; návštěvnická trasa měří přibližně 4,4 km, vede po zabezpečených stezkách, schodech, žebřících a mostech, hlavní vodopád Tschaukofall má výšku 26 m, trasa obsahuje více než 300 schodů a její čistá pěší doba je přibližně 1,5–3 hodiny. Reprezentativní bod soutěsky 46.486400,14.272200; mapový zoom 14. Hero foto: Tscheppaschlucht Loiblbach gorge 12072008 51.jpg, Johann Jaritz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.tscheppaschlucht-ferlach.at/ ; https://www.tscheppaschlucht-ferlach.at/ueber-uns/highlights/ ; https://www.tscheppaschlucht-ferlach.at/anfahrt/ ; https://www.tscheppaschlucht-ferlach.at/preise/ ; https://commons.wikimedia.org/wiki/File:Tscheppaschlucht_Loiblbach_gorge_12072008_51.jpg",
       "created_from": "SEO_SEQUENCE.md item 446; seven-language standalone natural-place landing page"
+    },
+    {
+      "id": "at-maria-woerth",
+      "name": "Maria Wörth",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-woerth",
+      "source_file": "functions/[lang]/places/austria/maria-woerth.js",
+      "coordinates": {
+        "lat": 46.617742,
+        "lon": 14.163542
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Wörth",
+        "de": "Maria Wörth",
+        "en": "Maria Wörth",
+        "es": "Maria Wörth",
+        "fr": "Maria Wörth",
+        "it": "Maria Wörth",
+        "nl": "Maria Wörth"
+      },
+      "aliases": [
+        "Maria Wörth",
+        "Gemeinde Maria Wörth",
+        "Maria Wörth am Wörthersee"
+      ],
+      "editorial_notes": "Samostatná městská destinace na poloostrově v jižní části Wörthersee. Reprezentativní souřadnice: historický kostelní areál Maria Wörth, 46.617742, 14.163542. Kostel Panny Marie je doložen kolem roku 875; biskup Otto I. z Freisingu založil v letech 1146–1150 kolegiátní klášter a menší zimní kostel byl vysvěcen roku 1155. Obě stavby byly obnoveny po požáru roku 1399; hlavní kostel získal gotickou podobu a později barokní interiér. Ostrov se s pevninou spojil zanesením úžiny kolem roku 1770. Hero fotografie: Maria Wörth – Kirchen.jpg, Neithan90, Wikimedia Commons, Public domain (PD-self), 1280×898. Zdroje: https://www.maria-woerth.gv.at/en/the-history/ ; https://www.maria-woerth.gv.at/geschichte-von-maria-woerth/ ; https://commons.wikimedia.org/wiki/File:Maria_W%C3%B6rth_-_Kirchen.jpg",
+      "created_from": "SEO_SEQUENCE.md item 447; seven-language city landing page"
     }
   ],
   "version": 857

@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/maria-woerth.js', slug: '/places/austria/maria-woerth', name: 'Maria Wörth', lat: '46.617742', lon: '14.163542', mapLat: '46.617742', mapLon: '14.163542', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/koetschach-mauthen.js', slug: '/places/austria/koetschach-mauthen', name: 'Kötschach-Mauthen', lat: '46.67837', lon: '13.00461', mapLat: '46.67837', mapLon: '13.00461', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/lesachtal.js', slug: '/places/austria/lesachtal', name: 'Lesachtal', lat: '46.6925', lon: '12.8161', mapLat: '46.6925', mapLon: '12.8161', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/nassfeld.js', slug: '/places/austria/nassfeld', name: 'Nassfeld', lat: '46.5844', lon: '13.2708', mapLat: '46.5844', mapLon: '13.2708', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
