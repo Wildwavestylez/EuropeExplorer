@@ -6,6 +6,16 @@ const CONTROL_SCRIPT = '<script defer src="/umami-control.js"></script>'
 const SEO_HTML_CACHE_TTL = 900
 const SEO_HTML_PATH = /^\/(?:cs|de|en|es|fr|it|nl)\/places\/.+/
 
+function withPreviewNoIndex(response) {
+  const headers = new Headers(response.headers)
+  headers.set('x-robots-tag', 'noindex, nofollow')
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers
+  })
+}
+
 function withHtmlBody(body, response, cacheStatus) {
   const headers = new Headers(response.headers)
   // Keep the existing browser revalidation policy for every HTML response.
