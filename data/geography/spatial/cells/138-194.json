@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-pregarten",
+      "name": "Pregarten",
+      "route": "/places/austria/pregarten",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.35498,
+        "lon": 14.5308
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pregarten",
+        "de": "Pregarten",
+        "en": "Pregarten",
+        "es": "Pregarten",
+        "fr": "Pregarten",
+        "it": "Pregarten",
+        "nl": "Pregarten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-schloss-hartheim",
       "name": "Schloss Hartheim",
       "route": "/places/austria/schloss-hartheim",
