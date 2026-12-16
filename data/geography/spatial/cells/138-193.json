@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-grieskirchen",
+      "name": "Grieskirchen",
+      "route": "/places/austria/grieskirchen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.23426,
+        "lon": 13.83127
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grieskirchen",
+        "de": "Grieskirchen",
+        "en": "Grieskirchen",
+        "es": "Grieskirchen",
+        "fr": "Grieskirchen",
+        "it": "Grieskirchen",
+        "nl": "Grieskirchen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
