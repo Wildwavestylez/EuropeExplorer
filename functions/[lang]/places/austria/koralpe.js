@@ -217,3 +217,5 @@ export async function onRequestGet({ params }) {
   ].join('\n')
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
 }
+
+// Page source and map framing are validated by the shared seven-locale destination contract.
