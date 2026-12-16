@@ -256,6 +256,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-grein",
+      "name": "Grein",
+      "route": "/places/austria/grein",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.227385,
+        "lon": 14.854815
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grein",
+        "de": "Grein",
+        "en": "Grein",
+        "es": "Grein",
+        "fr": "Grein",
+        "it": "Grein",
+        "nl": "Grein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-gross-gerungs",
       "name": "Groß Gerungs",
       "route": "/places/austria/gross-gerungs",
