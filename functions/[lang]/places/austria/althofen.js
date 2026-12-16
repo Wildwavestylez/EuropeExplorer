@@ -131,7 +131,7 @@ const LANGS = {
     "imageAlt": "Panoramisch uitzicht op de historische binnenstad van Althofen op de heuvel, met de kerk en de Annenturm."
   }
 }
-(lang) {
+function mapUrl(lang) {
   return '/?view=map&country=AT&lat=' + CENTER.lat + '&lon=' + CENTER.lon + '&zoom=' + CENTER.zoom + '&lang=' + lang
 }
 function breadcrumbHtml(lang) {
