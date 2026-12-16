@@ -1,7 +1,7 @@
 {
-  "registry_version": 1013,
+  "registry_version": 1014,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T15:11:31.878Z",
+  "updated_at": "2026-12-16T15:25:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35957,6 +35957,54 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-mauthausen-memorial",
+      "name": "Mauthausen Memorial",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mauthausen-memorial",
+      "source_file": "functions/[lang]/places/austria/mauthausen-memorial.js",
+      "coordinates": {
+        "lat": 48.25754,
+        "lon": 14.50064
+      },
+      "parent_id": "at-mauthausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Památník Mauthausen",
+        "de": "KZ-Gedenkstätte Mauthausen",
+        "en": "Mauthausen Memorial",
+        "es": "Memorial de Mauthausen",
+        "fr": "Mémorial de Mauthausen",
+        "it": "Memoriale di Mauthausen",
+        "nl": "Mauthausen Memorial"
+      },
+      "aliases": [
+        "KZ-Gedenkstätte Mauthausen",
+        "Mauthausen Memorial",
+        "Mauthausen Concentration Camp Memorial",
+        "KZ Mauthausen",
+        "Gedenkstätte Mauthausen"
+      ],
+      "editorial_notes": "Samostatná pamětní a vzdělávací destinace v lokálním památkovém clusteru města Mauthausen; nejde o městskou stránku ani součást globální evropské nearest-eight sítě. Reprezentativní bod označuje hlavní vstupní budovu areálu, 48.25754, 14.50064; mapový deep link používá zoom 17. Nacistický koncentrační tábor fungoval v letech 1938–1945 a Mauthausen byl centrem systému více než 40 pobočných táborů. Oficiální instituce uvádí přibližně 190 000 vězněných a nejméně 90 000 zavražděných. Sovětské okupační úřady předaly areál Rakouské republice 20. 6. 1947; veřejný památník byl otevřen roku 1949. Síň jmen byla otevřena roku 2013. Hero fotografie: Eingangsgebäude mit Haupttor KZ Mauthausen 2014.jpg, Dnalor 01, Wikimedia Commons, CC BY-SA 3.0 AT, 3194×2566. Zdroje: https://www.mauthausen-memorial.org/en/Visit/The-Mauthausen-Memorial ; https://www.mauthausen-memorial.org/en/History/History-of-the-Memorial/History-of-the-Mauthausen-Memorial ; https://www.mauthausen-memorial.org/en/Visit/Visitor-Information ; https://www.mauthausen-memorial.org/en/Visit/Visitor-Information/How-to-get-here ; https://commons.wikimedia.org/wiki/File:Eingangsgeb%C3%A4ude_mit_Haupttor_KZ_Mauthausen_2014.jpg",
+      "created_from": "SEO_SEQUENCE.md item 533",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 887
