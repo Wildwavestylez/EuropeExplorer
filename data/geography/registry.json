@@ -1,7 +1,7 @@
 {
-  "registry_version": 1037,
+  "registry_version": 1038,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T21:18:00.000Z",
+  "updated_at": "2026-12-16T20:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36986,6 +36986,54 @@
       ],
       "editorial_notes": "Samostatná městská destinace Marktgemeinde Ottensheim v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické jádro u farního kostela sv. Jiljí a Marktplatz: 48.332170,14.175590; poloha odpovídá geodatům kostela a bodu Marktplatz. Místo je písemně doloženo roku 1148; roku 1228 vévoda Leopold VI. potvrdil již existující tržní práva a udělil mýtní a celní svobody. Ottensheim je považován za nejstarší trh v Mühlviertelu. Zámek stojí na skalním ostrohu nad Dunajem; hrad byl od roku 1227 v držení Babenberků a roku 1527 jej Ferdinand I. daroval kancléři Niklasu Rabenhauptovi, který jej přestavěl na sídlo. Dnes je soukromý a veřejnosti nepřístupný. Pozdně gotický farní kostel sv. Jiljí se začal stavět roku 1467. Požár roku 1899 zničil přibližně 80 % budov městečka. Historický přívoz má dnešní podobu od roku 1964 a stále spojuje oba břehy; páteční trh na Marktplatz a promenáda u Dunaje patří k současnému životu města. Hero fotografie: Ottensheim - Ortsansicht (a).JPG, jihovýchodní pohled na město, Dunaj a Schloss Ottensheim v pozadí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Marktgemeinde Ottensheim – Ortsgeschichte, https://www.ottensheim.ooe.gv.at/system/web/fakten.aspx?detailonr=13403&menuonr=218489933&noseo=1 ; Marktgemeinde Ottensheim – Freizeitangebote/Schloss/Fähre, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Freizeitangebote ; Marktgemeinde Ottensheim – Pfarrkirche St. Ägidius, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Kirche ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Ottensheim_-_Ortsansicht_(a).JPG Map deep-link framing: historical centre and St. Ägidius church at zoom 16.",
       "created_from": "SEO_SEQUENCE.md item 553; seven-language city landing page"
+    },
+    {
+      "id": "at-pesenbachtal-kerzenstein",
+      "name": "Pesenbachtal a Kerzenstein",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pesenbachtal-kerzenstein",
+      "source_file": "functions/[lang]/places/austria/pesenbachtal-kerzenstein.js",
+      "coordinates": {
+        "lat": 48.387778,
+        "lon": 14.055
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pesenbachtal a Kerzenstein",
+        "de": "Pesenbachtal und Kerzenstein",
+        "en": "Pesenbach Valley and Kerzenstein",
+        "es": "Valle del Pesenbach y Kerzenstein",
+        "fr": "Vallée du Pesenbach et Kerzenstein",
+        "it": "Valle del Pesenbach e Kerzenstein",
+        "nl": "Pesenbachtal en Kerzenstein"
+      },
+      "aliases": [
+        "Pesenbachtal",
+        "Naturschutzgebiet Pesenbachtal",
+        "Pesenbach Valley",
+        "Kerzenstein",
+        "Kerzenstein Pesenbachtal",
+        "Pesenbachtal-Kerzenstein",
+        "Pesenbachklamm"
+      ],
+      "editorial_notes": "Samostatná společná přírodní destinace spojující chráněné údolí Pesenbachu a jeho nejvýraznější skalní útvar Kerzenstein; nejde o město ani podstránku Feldkirchen an der Donau a nemá mateřskou stránku. Pesenbachtal leží na jižním okraji Českého masivu v Horním Rakousku; přírodní rezervací bylo vyhlášeno roku 1963 a má přibližně 250 ha. Potok vytvořil úzké erozní údolí v tvrdých horninách (Weinsberger Granit a hrubozrnná rula); v korytě jsou tůně, kaskády, malé vodopády, Blaue Gasse a Teufelsbottiche. Kerzenstein je přibližně 12,5 m vysoká skalní formace, symbol rezervace. Reprezentativní bod 48.387778,14.055000 odpovídá lokalitě Kerzenstein uvedené ve vodohospodářském průzkumu Pesenbachu; mapový výřez zoom 14. Klasická okružní trasa Pesenbachtal–Kerzenstein vychází od Waldbad Bad Mühllacken; oficiální turistické informace uvádějí horský charakter značené stezky, nutnost jistého kroku, kondice a pevné obuvi a absenci zimní údržby. Po silných deštích a povodních mohou být části stezky hůře průchodné. Hero fotografie: Feldkirchen ad Donau Bad Mühllacken Pesenbachtal Kerzenstein-9609.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, 960×1443. Zdroje: Land Oberösterreich – Naturschutzdatenbank Pesenbachtal https://e-gov.ooe.gv.at/ndbinternet/NDBInternetGenisysDetail.jsp?genisysInventarNr=N022&mod=Gen ; Marktgemeinde Feldkirchen an der Donau – Pesenbachtal https://www.feldkirchen-donau.at/Pesenbachtal_Naturschutzgebiet ; Donau Oberösterreich – Rastplatz Kerzenstein https://www.oberoesterreich.at/regionen/donauregion/oesterreich-poi/detail/430002423/rastplatz-kerzenstein.html ; Oberösterreich Tourismus – Pesenbachtal-Kerzenstein https://www.oberoesterreich.at/oesterreich-tour/detail/430008105/pesenbachtal-kerzenstein.html ; Kerzenstein coordinates reference: Fischotter im Mühlviertel, Pesenbach/Kerzenstein location https://www.ybbs-aesche.at/wp-content/uploads/2015/02/Fischotter_Kranz_2003.pdf ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Feldkirchen_ad_Donau_Bad_M%C3%BChllacken_Pesenbachtal_Kerzenstein-9609.jpg",
+      "created_from": "SEO_SEQUENCE.md item 554; seven-language standalone natural-place landing page"
     }
   ],
   "version": 890
