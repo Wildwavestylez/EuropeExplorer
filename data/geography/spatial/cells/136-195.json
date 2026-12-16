@@ -378,6 +378,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-wildon",
+      "name": "Wildon",
+      "route": "/places/austria/wildon",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8838,
+        "lon": 15.5145
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wildon",
+        "de": "Wildon",
+        "en": "Wildon",
+        "es": "Wildon",
+        "fr": "Wildon",
+        "it": "Wildon",
+        "nl": "Wildon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
