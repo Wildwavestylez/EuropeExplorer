@@ -10,6 +10,7 @@ const loaders = {
   "at-hundertwasserhaus": () => import("../../data/geography/local-relations/at-hundertwasserhaus.json", { assert: { type: "json" } }),
   "at-karlskirche": () => import("../../data/geography/local-relations/at-karlskirche.json", { assert: { type: "json" } }),
   "at-kunsthistorisches-museum": () => import("../../data/geography/local-relations/at-kunsthistorisches-museum.json", { assert: { type: "json" } }),
+  "at-mauthausen-memorial": () => import("../../data/geography/local-relations/at-mauthausen-memorial.json", { assert: { type: "json" } }),
   "at-mauthner-klamm": () => import("../../data/geography/local-relations/at-mauthner-klamm.json", { assert: { type: "json" } }),
   "at-museumsquartier": () => import("../../data/geography/local-relations/at-museumsquartier.json", { assert: { type: "json" } }),
   "at-musikverein": () => import("../../data/geography/local-relations/at-musikverein.json", { assert: { type: "json" } }),
