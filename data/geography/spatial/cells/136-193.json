@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-dreilaendereck",
+      "name": "Dreiländereck",
+      "route": "/places/austria/dreilaendereck",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.523031,
+        "lon": 13.714192
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dreiländereck",
+        "de": "Dreiländereck",
+        "en": "Three-Country Point",
+        "es": "Punto de las Tres Fronteras",
+        "fr": "Point des Trois Frontières",
+        "it": "Punto dei Tre Confini",
+        "nl": "Drielandenpunt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-faaker-see",
       "name": "Faaker See – korutanské jezero",
       "route": "/places/austria/faaker-see",

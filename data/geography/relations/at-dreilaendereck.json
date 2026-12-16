@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-dreilaendereck",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch a Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiašské jezero a klášter Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See a Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch und Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See und Stift Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See und Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Dobratsch Nature Park and Villach Alpine Road",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lake Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lake Ossiach and Ossiach Abbey",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lake Millstatt and Millstatt Abbey",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parque natural del Dobratsch y carretera alpina de Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lago Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago Ossiach y abadía de Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See y abadía de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parc naturel du Dobratsch et route alpine de Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lac de Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Mont Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lac d’Ossiach et abbaye d’Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lac Millstätter See et abbaye de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parco naturale del Dobratsch e strada alpina di Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lago di Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago di Ossiach e abbazia di Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See e abbazia di Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch en Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See en abdij van Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See en abdij van Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}
