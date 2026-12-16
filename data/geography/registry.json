@@ -1,5 +1,5 @@
 {
-  "registry_version": 991,
+  "registry_version": 992,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T09:53:54.105Z",
   "supported_languages": [
@@ -34754,7 +34754,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace Horního Rakouska v údolí Traun, v regionu Salzkammergut. Reprezentativní mapový bod a střed: Trinkhalle, Auböckplatz 5, 47.711186, 13.623425, zoom 16 (souřadnice objektu ověřeny v metadatech fotografie Wikimedia Commons a oficiální adrese turistického svazu). Místo je písemně doloženo roku 1262 jako Ischelen provincia. První solankové koupele zde lékaři Josef Götz a Franz Wirer zavedli roku 1823; Trinkhalle byla postavena 1829–1831 jako solanková lázeňská budova. V letech 1849–1914 zde trávil léto císař František Josef I.; roku 1853 se zde zasnoubil s Alžbětou Bavorskou. V Kaiservilla podepsal 28. 7. 1914 manifest An meine Völker. Bad Ischl získalo označení Bad roku 1906 a statut města roku 1940. Hero fotografie: Bad Ischl - Trinkhalle.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 1280×835. Zdroje: Tourismusverband Salzkammergut – Geschichte, https://badischl.salzkammergut.at/en/welcome-to-bad-ischl/geschichte.html ; Tourismusverband Salzkammergut – Trinkhalle, https://badischl.salzkammergut.at/en/oesterreich-location/detail/430001286/trinkhalle.html ; Austria Tourism – Bad Ischl, https://www.austria.info/en-gb/locations/bad-ischl/ ; Wikimedia Commons – Bad Ischl - Trinkhalle.JPG, https://commons.wikimedia.org/wiki/File:Bad_Ischl_-_Trinkhalle.JPG",
       "created_from": "SEO_SEQUENCE.md item 506; seven-language city landing page"
+    },
+    {
+      "id": "at-laakirchen",
+      "name": "Laakirchen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/laakirchen",
+      "source_file": "functions/[lang]/places/austria/laakirchen.js",
+      "coordinates": {
+        "lat": 47.982289,
+        "lon": 13.823345
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Laakirchen",
+        "de": "Laakirchen",
+        "en": "Laakirchen",
+        "es": "Laakirchen",
+        "fr": "Laakirchen",
+        "it": "Laakirchen",
+        "nl": "Laakirchen"
+      },
+      "aliases": [
+        "Laakirchen",
+        "Laakirchen, Oberösterreich",
+        "Laakirchen, Upper Austria",
+        "Laakirchen, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Stadtgemeinde) v okrese Gmunden, Horní Rakousko; nejde o mateřskou stránku ani podstránku jiné obce. Reprezentativní mapový bod u farního kostela sv. Valentina: 47.982289, 13.823345; zoom 16. Archeologické nálezy dokládají osídlení v mladší době kamenné; první písemná zmínka pochází z roku 1165 jako „de Lochchirchen“. Dnešní farní kostel sv. Valentina vznikal přibližně v letech 1450–1500; ve věži hřbitova je zvon z roku 1383. Papírny ve Steyrermühlu a Laakirchenu byly založeny v letech 1867 a 1869 a zásadně proměnily hospodářství obce. V bývalém továrním areálu dnes sídlí Österreichisches Papiermacher- und Druckereimuseum. Laakirchen získal městská práva 22. 1. 2007. Hlavní fotografie: Pfarrkirche Laakirchen.jpg, autor FranzOvilava, Wikimedia Commons, CC BY-SA 3.0 AT, 960×1445. Zdroje: Stadtgemeinde Laakirchen – Geschichtliches https://www.laakirchen.ooe.gv.at/Politik_Verwaltung/Wissenswertes/Geschichtliches ; Stadtgemeinde Laakirchen – Zahlen & Fakten https://www.laakirchen.ooe.gv.at/Politik_Verwaltung/Wissenswertes/Zahlen_Fakten ; Stadtgemeinde Laakirchen – Kirchen https://www.laakirchen.ooe.gv.at/Kirchen ; Stadtgemeinde Laakirchen – Papiermachermuseum https://www.laakirchen.ooe.gv.at/Papiermachermuseum_1 ; Wikimedia Commons – Pfarrkirche Laakirchen.jpg https://commons.wikimedia.org/wiki/File:Pfarrkirche_Laakirchen.jpg",
+      "created_from": "SEO_SEQUENCE.md item 507; seven-language city landing page"
     }
   ],
-  "version": 879
+  "version": 880
 }
