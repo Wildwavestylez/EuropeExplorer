@@ -24,6 +24,7 @@ test('Tscheppaschlucht is a standalone seven-language natural destination', asyn
     assert.equal(response.status, 200, lang)
     const html = await response.text()
     assert.ok(html.includes('/' + lang + destination.route), 'localized canonical route is present for ' + lang)
+    assert.ok(html.includes('application/ld+json') && html.includes('BreadcrumbList'), 'structured data is rendered for ' + lang)
     assert.ok(html.includes('hreflang="' + lang + '"'), 'localized hreflang is present for ' + lang)
     assert.ok(html.includes(photo), 'verified gorge hero photo is present for ' + lang)
     assert.ok(html.includes('Johann Jaritz'), 'photographer is credited for ' + lang)
