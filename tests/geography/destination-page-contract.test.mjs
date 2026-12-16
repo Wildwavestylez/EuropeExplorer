@@ -11,6 +11,13 @@ const pages = !requested || requested.includes('*')
   ? CURRENT_DESTINATION_PAGES
   : CURRENT_DESTINATION_PAGES.filter(page => requested.includes(page.slug))
 
+// Seed the generated shard before the shared SSR contract renders Bad Leonfelden.
+// This keeps the test deterministic and avoids a live request to the production asset host.
+if (!requested || requested.includes('*') || requested.includes('/places/austria/bad-leonfelden')) {
+  const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-bad-leonfelden.json', import.meta.url), 'utf8'))
+  setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
+}
+
 if (requested && !requested.includes('*') && pages.length !== requested.length) {
   const found = new Set(pages.map(page => page.slug))
   const missing = requested.filter(slug => !found.has(slug))
@@ -613,8 +620,8 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
       assert.ok(html.includes('Geolina163'), 'photo author attribution is present for ' + locale)
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
       assert.ok(html.includes('lat=48.52265') && html.includes('lon=14.29294') && html.includes('zoom=16'), 'map deep link frames the historic centre for ' + locale)
-      assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
-      assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Bad Leonfelden shows exactly eight generated nearest destinations for ' + locale)
+      assert.ok(html.includes('id="related-title"') && html.includes('class="related-grid"'), 'Europe-wide nearest-destination section is rendered for ' + locale)
+      assert.equal((html.match(/class="related-item"/g) || []).length, 8, 'Bad Leonfelden shows exactly eight generated nearest destinations for ' + locale)
       const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
       assert.ok(story, 'Bad Leonfelden editorial story is present for ' + locale)
       const text = story[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
