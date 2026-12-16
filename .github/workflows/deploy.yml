@@ -61,7 +61,7 @@ jobs:
           fi
 
       - name: Install dependencies
-        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_build == 'true'
         run: |
           if [ -f package-lock.json ]; then
             npm ci
