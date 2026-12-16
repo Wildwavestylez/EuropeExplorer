@@ -646,7 +646,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || []).length
+  const count = (pattern) => (html.match(pattern) || [  { file: 'austria/nationalpark-kalkalpen.js', slug: '/places/austria/nationalpark-kalkalpen', name: 'Kalkalpen National Park', lat: '47.79', lon: '14.3736', mapLat: '47.79', mapLon: '14.3736', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
+]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')

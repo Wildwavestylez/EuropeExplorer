@@ -1,5 +1,5 @@
 {
-  "registry_version": 1003,
+  "registry_version": 1004,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T12:56:07.214Z",
   "supported_languages": [
@@ -35491,6 +35491,56 @@
         "Abdij van Schlierbach"
       ],
       "editorial_notes": "Samostatná památková destinace bez vlastní mateřské městské landing page; parent_id=null a discovery_scope=global. Původně hradní sídlo; jméno Schlierbach doloženo 927, ženský cisterciácký klášter založil Eberhard V. von Wallsee roku 1355. Po 64 letech přerušení řeholního života obnoveno cisterciáky z Rein roku 1620. Barokní přestavba na konci 17. století spojená s rodinou Carlone. Významné části: klášterní kostel, Bernardisaal, knihovna; současné instituce zahrnují sklářskou dílnu, vzdělávací centrum a bio-sýrárnu. Souřadnice areálu 47.936111,14.126944. Hero fotografie: Blick auf Stift Schlierbach 1.jpg, Christoph Waghubinger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-schlierbach.at/geschichte-des-klosters/ ; https://www.bda.gv.at/dam/jcr%3Afcee7039-6657-430d-b056-19b1cbc127a6/Schlierbach_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Blick_auf_Stift_Schlierbach_1.jpg Návštěvní informace: komentované prohlídky kostela, historických reprezentačních prostor a knihovny podle aktuální nabídky opatství."
+    },
+    {
+      "id": "at-nationalpark-kalkalpen",
+      "name": "Nationalpark Kalkalpen",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/nationalpark-kalkalpen",
+      "source_file": "functions/[lang]/places/austria/nationalpark-kalkalpen.js",
+      "coordinates": {
+        "lat": 47.79,
+        "lon": 14.3736
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Národní park Kalkalpen",
+        "de": "Nationalpark Kalkalpen",
+        "en": "Kalkalpen National Park",
+        "es": "Parque nacional Kalkalpen",
+        "fr": "Parc national des Kalkalpen",
+        "it": "Parco nazionale Kalkalpen",
+        "nl": "Nationaal Park Kalkalpen"
+      },
+      "aliases": [
+        "Nationalpark Kalkalpen",
+        "Kalkalpen National Park",
+        "National Park Kalkalpen",
+        "Národní park Kalkalpen",
+        "Parque nacional Kalkalpen",
+        "Parc national des Kalkalpen",
+        "Parco nazionale Kalkalpen",
+        "Nationaal Park Kalkalpen",
+        "Kalkalpen"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace národního parku, nikoli mateřská stránka obce Windischgarsten, Molln ani Reichraming; parent_id=null a discovery_scope=global. Národní park v jihovýchodním Horním Rakousku chrání území Sengsengebirge a Reichraminger Hintergebirge. Oficiálně otevřen 25. 7. 1997, po rozšířeních má 20 850 ha; přibližně 81 % území pokrývá les. Park chrání největší souvislou lesní divočinu Rakouska a přirozené horské vodní systémy s více než 800 prameny. Část starých bukových lesů je od roku 2017 součástí světového dědictví UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe. Reprezentativní orientační bod 47.790000,14.373600 je středový bod pro mapový přehled oblasti, nikoli vstup, hranice ani geometrický centroid; mapový výřez zoom 11. Hero fotografie: Nationalpark Kalkalpen at trail from Krumme Steyrling to Schaumbergalm 2022-08-04 14.jpg, Leonhard Lenz, Wikimedia Commons, CC0 1.0; ověřený náhled 960×643. Zdroje: https://www.kalkalpen.at/daten-und-fakten ; https://www.kalkalpen.at/geschichte-n-und-chronik ; https://www.kalkalpen.at/kontakt ; https://www.nationalparksaustria.at/en/national-park-kalkalpen.html ; https://commons.wikimedia.org/wiki/File:Nationalpark_Kalkalpen_at_trail_from_Krumme_Steyrling_to_Schaumbergalm_2022-08-04_14.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 523; seven-language standalone natural-place landing page"
     }
   ],
   "version": 885
