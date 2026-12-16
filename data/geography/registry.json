@@ -1,7 +1,7 @@
 {
-  "registry_version": 951,
+  "registry_version": 952,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T04:50:03Z",
+  "updated_at": "2026-12-16",
   "supported_languages": [
     "cs",
     "de",
@@ -33015,6 +33015,53 @@
       ],
       "editorial_notes": "Samostatná globální přírodní destinace na trojmezí Rakouska, Itálie a Slovinska v Karavankách; nejde o město ani podstránku Arnoldsteinu. Hraniční bod a památník leží ve výšce přibližně 1 508 m. Reprezentativní souřadnice 46.523031,13.714192; mapový výřez zoom 15. Z rakouské strany je přístupný od horní stanice sedačkové lanovky, ze slovinského Rateče vede značená turistická cesta; existují také delší okruhy přes všechny tři země. Výhledy zahrnují Julské Alpy, Gailtalské Alpy, Taury a Karavanky. Hero fotografie: Monument Dreiländereck 20250831.jpg, Marie-Lan Taÿ Pamart, Wikimedia Commons, CC BY 4.0, 960×1280. Zdroje: Region Villach https://www.visitvillach.at/en/dreilaendereck.html ; 3 Ländereck https://www.3laendereck.at/de/sommer/wandern ; Kranjska Gora https://kranjska-gora.si/en/attractions/pec-tromeja-triple-border ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Monument_Dreiländereck_20250831.jpg",
       "created_from": "SEO_SEQUENCE.md item 467"
+    },
+    {
+      "id": "at-terra-mystica-terra-montana",
+      "name": "Terra Mystica a Terra Montana",
+      "country_code": "AT",
+      "type": "museum",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/terra-mystica-terra-montana",
+      "source_file": "functions/[lang]/places/austria/terra-mystica-terra-montana.js",
+      "coordinates": {
+        "lat": 46.6289,
+        "lon": 13.64863
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Terra Mystica a Terra Montana",
+        "de": "Terra Mystica und Terra Montana",
+        "en": "Terra Mystica and Terra Montana",
+        "es": "Terra Mystica y Terra Montana",
+        "fr": "Terra Mystica et Terra Montana",
+        "it": "Terra Mystica e Terra Montana",
+        "nl": "Terra Mystica en Terra Montana"
+      },
+      "aliases": [
+        "Terra Mystica",
+        "Terra Montana",
+        "Schaubergwerke Terra Mystica & Terra Montana",
+        "Terra Mystica show mine",
+        "Terra Montana show mine",
+        "Schaubergwerk Bad Bleiberg"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 468",
+      "editorial_notes": "Jedna společná muzejní destinace tvořená návštěvnickými doly Terra Mystica a Terra Montana v Bad Bleibergu; nejde o městskou stránku ani lokální památkový cluster. V původním revíru se po staletí těžilo olovo a zinek; aktivní těžba skončila roku 1993. Terra Mystica představuje podzemní svět multimediálními scénami v sedmi tematických částech a vstupní hornickou skluzavkou dlouhou 68 m (alternativně schody nebo výtah). Terra Montana ukazuje pracovní postupy a stroje v 14 stanovištích, propojených podzemní důlní železnicí na trase dlouhé přibližně 2 km. Obě expozice využívají část rozsáhlého historického systému štol; v revíru bylo vyraženo přibližně 1 300 km chodeb. Bleiberger Knappenkultur byla roku 2010 zařazena do rakouského národního seznamu nehmotného kulturního dědictví (nejde o zápis na seznam světového dědictví UNESCO). Reprezentativní souřadnice návštěvnického areálu 46.6289,13.64863; mapový výřez zoom 17. Hero fotografie: Terra Mystica Museum, ehemals Antonischacht (Bad Bleiberg), Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.terra-mystica.at/ ; https://www.terra-mystica.at/chronik/ ; https://www.terra-mystica.at/terra-mystica/ ; https://www.terra-mystica.at/terra-montana/ ; https://www.visitvillach.at/en/terra-mystica-and-terra-montana.html ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/mining-culture-in-bleiberg ; https://commons.wikimedia.org/wiki/File:Terra_Mystica_Museum,_ehemals_Antonischacht_(Bad_Bleiberg),_Kärnten.jpg"
     }
   ],
   "version": 862

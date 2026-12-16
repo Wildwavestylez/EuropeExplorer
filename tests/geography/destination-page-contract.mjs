@@ -588,6 +588,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/garnitzenklamm.js', slug: '/places/austria/garnitzenklamm', name: 'Garnitzenklamm', lat: '46.596986', lon: '13.351422', mapLat: '46.596986', mapLon: '13.351422', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/mauthner-klamm.js', slug: '/places/austria/mauthner-klamm', name: 'Mauthner Klamm', lat: '46.6356', lon: '12.9557', mapLat: '46.6356', mapLon: '12.9557', entityType: 'TouristAttraction', photoPolicy: 'omitted_unlicensed', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bodental-meerauge.js', slug: '/places/austria/bodental-meerauge', name: 'Bodental & Meerauge', lat: '46.471775', lon: '14.217741', mapLat: '46.471775', mapLon: '14.217741', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
+
+  { file: 'austria/terra-mystica-terra-montana.js', slug: '/places/austria/terra-mystica-terra-montana', name: 'Terra Mystica and Terra Montana', lat: '46.6289', lon: '13.64863', mapLat: '46.6289', mapLon: '13.64863', entityType: 'Museum', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
