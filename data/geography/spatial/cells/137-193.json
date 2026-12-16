@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-mondsee",
+      "name": "Mondsee",
+      "route": "/places/austria/mondsee",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.855833,
+        "lon": 13.35
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mondsee",
+        "de": "Mondsee",
+        "en": "Mondsee",
+        "es": "Mondsee",
+        "fr": "Mondsee",
+        "it": "Mondsee",
+        "nl": "Mondsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-salzburg",
       "name": "Salzburg",
       "route": "/places/austria/salzburg",
