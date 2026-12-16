@@ -1,5 +1,5 @@
 {
-  "registry_version": 933,
+  "registry_version": 934,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T02:30:00Z",
   "supported_languages": [
@@ -32205,6 +32205,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace Ferlach, nikoli mateřská stránka pro samostatné přírodní landmarky v okolí; parent_id null a discovery_scope global. Ferlach bylo poprvé písemně zmíněno roku 1246 jako Vörelach. V 15. století se rozvíjely drátovny a hřebíkárny, v 16. století puškařské řemeslo; první cechovní pečeť pochází z roku 1620. Původní výroba vojenských zbraní se ve druhé polovině 19. století přeorientovala na lovecké pušky. Zámek Ferlach pochází ze 16. století; Puškařské a lovecké muzeum zde bylo po korutanské zemské výstavě znovu otevřeno roku 1998. Puškařské řemeslo bylo v roce 2010 uznáno jako nehmotné kulturní dědictví. Ferlach získal městská práva roku 1930 a leží v údolí Rosental pod Karavankami. Reprezentativní bod zámku a historického centra 46.525544,14.299842; mapový zoom 16. Hero fotografie: Johann Jaritz, Ferlach Sponheimer Platz 1 Schloss 17052011 333.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225035592&menuonr=225032216&sprache=1 ; https://www.kaernten.at/reiseziele/orte/ferlach/ ; https://www.jagdmuseum-ferlach.at/ ; https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038137&menuonr=225073172 ; https://commons.wikimedia.org/wiki/File:Ferlach_Sponheimer_Platz_1_Schloss_17052011_333.jpg",
       "created_from": "SEO_SEQUENCE.md item 450; seven-language standalone city landing page"
+    },
+    {
+      "id": "at-woerthersee",
+      "name": "Wörthersee – korutanské jezero a jeho letoviska",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/woerthersee",
+      "source_file": "functions/[lang]/places/austria/woerthersee.js",
+      "coordinates": {
+        "lat": 46.625,
+        "lon": 14.15278
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wörthersee",
+        "de": "Wörthersee",
+        "en": "Lake Wörthersee",
+        "es": "Lago Wörthersee",
+        "fr": "Lac Wörthersee",
+        "it": "Lago Wörthersee",
+        "nl": "Wörthersee"
+      },
+      "aliases": [
+        "Wörthersee",
+        "Wörther See",
+        "Lake Wörthersee",
+        "Wörthersee lake",
+        "Lago Wörthersee",
+        "Lac Wörthersee",
+        "Wörthersee Kärnten",
+        "Wörthersee resorts"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – jezero Wörthersee a jeho letoviska mezi Klagenfurtem a Veldenem; nejde o město ani podstránku Klagenfurtu či některé z obcí na břehu. Jezero má plochu přibližně 19,39 km², délku 16,5 km, maximální hloubku 85,2 m a obvod pobřeží kolem 42 km; hladina leží přibližně 439 m n. m. Tyrkysové zbarvení souvisí s obsahem uhličitanu vápenatého, hloubkou a rozptylem světla. Významná letoviska: Velden, Pörtschach, Krumpendorf, Maria Wörth a Klagenfurt; severní břeh je známý promenádami a vilami Belle Époque. Rozvoj letní turistiky urychlilo železniční spojení Klagenfurt–Villach otevřené roku 1864; oblast přitahovala také Johannese Brahmse, Gustava Mahlera a Albana Berga. Reprezentativní bod jezera 46.625,14.15278; mapový výřez zoom 12. Hero fotografie: Blick zum Gebirge der Karawanken und Wörthersee, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1500×878. Zdroje: Austria Tourism https://www.austria.info/en-us/locations/lake-woerthersee/ ; Wörthersee Tourismus https://www.woerthersee.com/en/service/tourismusinformationen ; Wörthersee Info https://www.woerthersee.info/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Blick_zum_Gebirge_der_Karawanken_und_W%C3%B6rthersee%2C_K%C3%A4rnten.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 451"
     }
   ],
   "version": 857

@@ -27,6 +27,14 @@
         "distance_km": 16
       },
       {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
         "id": "at-ferlach",
         "name": "Ferlach",
         "route": "/places/austria/ferlach",
@@ -57,14 +65,6 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 22
-      },
-      {
-        "id": "at-bodental-meerauge",
-        "name": "Bodental a Meerauge",
-        "route": "/places/austria/bodental-meerauge",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 25
       }
     ],
     "de": [
@@ -93,6 +93,14 @@
         "distance_km": 16
       },
       {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
         "id": "at-ferlach",
         "name": "Ferlach",
         "route": "/places/austria/ferlach",
@@ -123,14 +131,6 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 22
-      },
-      {
-        "id": "at-bodental-meerauge",
-        "name": "Bodental und Meerauge",
-        "route": "/places/austria/bodental-meerauge",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 25
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 16
       },
       {
+        "id": "at-woerthersee",
+        "name": "Lake Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
         "id": "at-ferlach",
         "name": "Ferlach",
         "route": "/places/austria/ferlach",
@@ -189,14 +197,6 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 22
-      },
-      {
-        "id": "at-bodental-meerauge",
-        "name": "Bodental and the Meerauge",
-        "route": "/places/austria/bodental-meerauge",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 25
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 16
       },
       {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
         "id": "at-ferlach",
         "name": "Ferlach",
         "route": "/places/austria/ferlach",
@@ -255,14 +263,6 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 22
-      },
-      {
-        "id": "at-bodental-meerauge",
-        "name": "Bodental y Meerauge",
-        "route": "/places/austria/bodental-meerauge",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 25
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 16
       },
       {
+        "id": "at-woerthersee",
+        "name": "Lac Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
         "id": "at-ferlach",
         "name": "Ferlach",
         "route": "/places/austria/ferlach",
@@ -321,14 +329,6 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 22
-      },
-      {
-        "id": "at-bodental-meerauge",
-        "name": "Bodental et Meerauge",
-        "route": "/places/austria/bodental-meerauge",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 25
       }
     ],
     "it": [
@@ -357,69 +357,11 @@
         "distance_km": 16
       },
       {
-        "id": "at-ferlach",
-        "name": "Ferlach",
-        "route": "/places/austria/ferlach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-feldkirchen-in-kaernten",
-        "name": "Feldkirchen in Kärnten",
-        "route": "/places/austria/feldkirchen-in-kaernten",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-volkermarkt",
-        "name": "Völkermarkt",
-        "route": "/places/austria/volkermarkt",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-tscheppaschlucht",
-        "name": "Tscheppaschlucht",
-        "route": "/places/austria/tscheppaschlucht",
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 22
-      },
-      {
-        "id": "at-bodental-meerauge",
-        "name": "Bodental e Meerauge",
-        "route": "/places/austria/bodental-meerauge",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 25
-      }
-    ],
-    "nl": [
-      {
-        "id": "at-klagenfurt-am-woerthersee",
-        "name": "Klagenfurt am Wörthersee",
-        "route": "/places/austria/klagenfurt-am-woerthersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 7
-      },
-      {
-        "id": "at-sankt-veit-an-der-glan",
-        "name": "Sankt Veit an der Glan",
-        "route": "/places/austria/sankt-veit-an-der-glan",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-maria-woerth",
-        "name": "Maria Wörth",
-        "route": "/places/austria/maria-woerth",
-        "country_code": "AT",
-        "type": "city",
         "distance_km": 16
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
       },
       {
-        "id": "at-bodental-meerauge",
-        "name": "Bodental en het Meerauge",
-        "route": "/places/austria/bodental-meerauge",
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
       }
     ]
   }
