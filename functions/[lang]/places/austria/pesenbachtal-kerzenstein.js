@@ -4,7 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/pesenbachtal-kerzenstein'
 const DESTINATION_ID = 'at-pesenbachtal-kerzenstein'
 // Independent natural destination combining the protected valley and its Kerzenstein landmark; no city parent.
-const CENTER = { lat: '48.387778', lon: '14.055000', zoom: '14' }
+const CENTER = { lat: '48.387778', lon: '14.055', zoom: '14' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const CITY = {
   "cs": "Pesenbachtal a Kerzenstein",
