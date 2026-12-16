@@ -1,7 +1,7 @@
 {
-  "registry_version": 1044,
+  "registry_version": 1045,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T21:25:48.450Z",
+  "updated_at": "2026-12-16T22:35:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -37316,6 +37316,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v okrese Vöcklabruck, Horní Rakousko; globální nearest-eight. První písemná zmínka 1075 jako Vechelsdorf, tržní právo 1489 a odtud pojmenování Vöcklamarkt. Římský milník nalezen u Mösendorfu 6. 12. 1865; pravděpodobně dokládá římskou trasu mezi Juvavem a Lauriacum, původní kámen je před mariánským kostelem. Farní kostel Nanebevzetí Panny Marie je pozdně gotický dvouloďní hallenkirche postavený 1439–1512/13, postupně barokizovaný 17.–18. století, věž zvýšena cca 1720 na 75/82 m (zdroje uvádějí rozdíl) a završena cibulovou helmou; fresky odhaleny rekonstrukcí 1977–81. Kalvárie severně od trhu s kostelem a pěti kaplemi byla iniciována měšťany 4. 4. 1723. Schloss Walchen renesanční, postaven 1590 H.C. Geymann, starší římská/medievalní historie lokality a fresky v evangelické kapli; stav postupně renovován. Muzeum Moserhaus: místní historie, hodinářské řemeslo, hodiny farní věže z 1770 a historický obchod. Haushamerfeld/Pfaffing je místo násilné represe selské vzpoury 15. 5. 1625 (Frankenburger Würfelspiel): místní městský zdroj popisuje 36 vybraných mužů, 16 popravených a dva omilostněné; v příběhu citlivě vynechat konkrétní počty. Mapový bod: farní kostel, 48.002700,13.484820 zoom 16. Hero fotografie: Vöcklamarkt - Kirche.JPG, C. Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×1440. Zdroje: https://www.voecklamarkt.ooe.gv.at/Sehenswuerdigkeiten ; https://www.voecklamarkt.ooe.gv.at/Der_roemische_Meilenstein ; https://www.voecklamarkt.ooe.gv.at/Kalvarienbergkirche ; https://www.voecklamarkt.ooe.gv.at/Heimathaus_u_Uhrmacherhandwerksmuseum_1 ; https://www.dioezese-linz.at/pfarre/4442/pfarrgemeinde/pfarrkirche/article/91684.html ; https://commons.wikimedia.org/wiki/File:V%C3%B6cklamarkt_-_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 560; seven-language city landing page"
+    },
+    {
+      "id": "at-attersee",
+      "name": "Attersee – jezero a kulturní krajina Attergau",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/attersee",
+      "source_file": "functions/[lang]/places/austria/attersee.js",
+      "coordinates": {
+        "lat": 47.9167,
+        "lon": 13.5333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Attersee – jezero a kulturní krajina Attergau",
+        "de": "Attersee – See und Kulturlandschaft des Attergaus",
+        "en": "Attersee – lake and cultural landscape of Attergau",
+        "es": "Attersee – lago y paisaje cultural de Attergau",
+        "fr": "Attersee – lac et paysage culturel de l’Attergau",
+        "it": "Attersee – lago e paesaggio culturale dell’Attergau",
+        "nl": "Attersee – meer en cultuurlandschap van Attergau"
+      },
+      "aliases": [
+        "Attersee",
+        "Lake Attersee",
+        "Attersee-Attergau"
+      ],
+      "sources": [
+        "https://attersee-attergau.salzkammergut.at/en/region-/-places/region-lake-attersee-and-attergau.html",
+        "https://attersee-attergau.salzkammergut.at/en/things-to-do/culture-and-tradition/culture.html",
+        "https://www.austria.info/en-gb/locations/lake-attersee/"
+      ],
+      "editorial_notes": "Jezero Attersee a kulturní krajina Attergau v severním Salzkammergutu; neolitické kůlové osady jsou součástí UNESCO, region souvisí s Gustavem Klimtem a nabízí vodní sporty, turistiku i kulturní tradice. Mapový střed je orientační bod u jezera, zoom 12. Foto v nové stránce potřebuje následně ověřit přesný Wikimedia soubor a licenci.",
+      "created_from": "SEO_SEQUENCE.md item 561; seven-language destination landing page"
     }
   ],
   "version": 892
