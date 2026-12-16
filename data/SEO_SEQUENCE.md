@@ -1540,5 +1540,16 @@ První společně potvrzené destinace v pořadí výroby:
 1527. Burg Lauenstein – středověký hrad nad údolím Loquitz u Ludwigsstadtu, s výraznou pohraniční a šlechtickou historií
 1528. Wasserschloss Mitwitz – významný vodní zámek spojený s rodem von Würtzburg a dějinami šlechty v Horních Frankách
 1529. Heunischenburg – archeologické opevnění z pozdní doby bronzové u Gehülz, mimořádná památka evropského pravěku
+1530. Kulmbach – historické okresní město na soutoku Červeného a Bílého Mohanu s dochovaným centrem a markraběcí historií
+1531. Thurnau – historický tržní městys s dochovaným centrem, zámeckým areálem a významným sakrálním dědictvím
+1532. Stadtsteinach – historické město v údolí Steinach s městským dědictvím a vazbou na okolní přírodní krajinu
+1533. Neudrossenfeld – historická obec s markraběcím zámeckým areálem a barokní zahradní architekturou
+1534. Plassenburg Kulmbach – mohutná renesanční pevnost Hohenzollernů nad městem Kulmbach, významná památka německých dějin
+1535. Schloss Thurnau – rozsáhlý historický zámecký komplex s nádvořími a unikátním krytým mostem ke kostelu
+1536. Burg Zwernitz – středověký hrad na dolomitové skále u Wonsees, písemně doložený již v roce 1156
+1537. Wallfahrtsbasilika Marienweiher – významný mariánský poutní kostel a historické poutní místo v Marktleugastu
+1538. Ehemaliges Zisterzienserkloster Himmelkron – bývalý cisterciácký klášter s pozdně gotickým chórem a mimořádnou sochařskou výzdobou
+1539. Schloss und Terrassengärten Neudrossenfeld – historický zámecký areál s barokními terasovými zahradami a markraběcí historií
+1540. Steinachklamm – výrazná přírodní soutěska řeky Steinach a geologicky cenná přírodní památka u Stadtsteinachu
 <!-- SEQUENCE_END -->
 
