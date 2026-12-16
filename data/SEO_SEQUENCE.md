@@ -539,7 +539,7 @@ První společně potvrzené destinace v pořadí výroby:
 522. Stift Schlierbach — HOTOVO
 523. Nationalpark Kalkalpen — HOTOVO
 524. Spital am Pyhrn — HOTOVO
-525. Enns
+525. Enns — HOTOVO
 526. Ansfelden – včetně odkazu na Antona Brucknera
 527. Leonding
 528. Traun
