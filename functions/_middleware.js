@@ -6,12 +6,13 @@ const CONTROL_SCRIPT = '<script defer src="/umami-control.js"></script>'
 const SEO_HTML_CACHE_TTL = 900
 const SEO_HTML_PATH = /^\/(?:cs|de|en|es|fr|it|nl)\/places\/.+/
 
-function withHtmlBody(body, response) {
+function withHtmlBody(body, response, cacheStatus) {
   const headers = new Headers(response.headers)
   // Keep the existing browser revalidation policy for every HTML response.
   headers.set('cache-control', 'no-store, no-cache, must-revalidate, max-age=0')
   headers.set('pragma', 'no-cache')
   headers.set('expires', '0')
+  if (cacheStatus) headers.set('x-ee-html-cache', cacheStatus)
   headers.delete('content-length')
   headers.delete('content-encoding')
   headers.delete('etag')
@@ -47,12 +48,18 @@ export async function onRequest(context) {
   // in the key so no query-dependent response can collide with another URL.
   let cache
   let cacheKey
+  let cacheStatus = isPublicSeoGet ? 'BYPASS' : null
   if (isPublicSeoGet && typeof caches !== 'undefined') {
     try {
       cache = caches.default
-      cacheKey = new Request(url.href, { method: 'GET' })
-      const cached = await cache.match(cacheKey)
-      if (cached) return withHtmlBody(cached.body, cached)
+      if (cache && typeof cache.match === 'function') {
+        cacheKey = new Request(url.href, { method: 'GET' })
+        const cached = await cache.match(cacheKey)
+        if (cached) return withHtmlBody(cached.body, cached, 'HIT')
+        cacheStatus = 'MISS'
+      } else {
+        cache = null
+      }
     } catch {
       // A cache failure must never make the page unavailable.
       cache = null
@@ -71,7 +78,7 @@ export async function onRequest(context) {
 
   let html = await response.text()
   const headEnd = html.search(/<\/head\s*>/i)
-  if (headEnd < 0) return withHtmlBody(html, response)
+  if (headEnd < 0) return withHtmlBody(html, response, cacheStatus)
 
   const hasUmami = html.includes(`data-website-id="${UMAMI_ID}"`)
   const hasControl = html.includes('src="/umami-control.js"')
@@ -82,9 +89,9 @@ export async function onRequest(context) {
   if (!hasUmami) additions += UMAMI_SCRIPT
 
   if (additions) html = html.slice(0, headEnd) + additions + html.slice(headEnd)
-  const output = withHtmlBody(html, response)
+  const output = withHtmlBody(html, response, cacheStatus)
 
-  if (cache && cacheKey && !response.headers.has('set-cookie')) {
+  if (cache && cacheKey && typeof cache.put === 'function' && !response.headers.has('set-cookie')) {
     try {
       const stored = cacheableCopy(output.clone())
       const write = cache.put(cacheKey, stored).catch(() => {})
