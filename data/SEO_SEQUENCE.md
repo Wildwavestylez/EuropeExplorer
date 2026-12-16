@@ -467,7 +467,7 @@ První společně potvrzené destinace v pořadí výroby:
 450. Ferlach — HOTOVO
 451. Wörthersee – korutanské jezero a jeho letoviska — HOTOVO
 452. Friesach — HOTOVO
-453. Althofen
+453. Althofen — HOTOVO
 454. Burg Hochosterwitz
 455. Dom zu Gurk
 456. Millstätter See a Stift Millstatt – společná destinace
