@@ -11,6 +11,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/andorf.js', slug: '/places/austria/andorf', name: 'Andorf', lat: '48.371525', lon: '13.577788', mapLat: '48.371525', mapLon: '13.577788', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/weyer.js', slug: '/places/austria/weyer', name: 'Weyer', lat: '47.857478', lon: '14.664486', mapLat: '47.857478', mapLon: '14.664486', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/losenstein.js', slug: '/places/austria/losenstein', name: 'Losenstein', lat: '47.92597', lon: '14.43223', mapLat: '47.9249', mapLon: '14.4340', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/haslach-an-der-muehl.js', slug: '/places/austria/haslach-an-der-muehl', name: 'Haslach an der Mühl', lat: '48.575367', lon: '14.041382', mapLat: '48.575367', mapLon: '14.041382', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/aigen-schlaegl.js', slug: '/places/austria/aigen-schlaegl', name: 'Aigen-Schlägl', lat: '48.645978', lon: '13.971228', mapLat: '48.6410', mapLon: '13.9696', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/ulrichsberg.js', slug: '/places/austria/ulrichsberg', name: 'Ulrichsberg', lat: '48.67481', lon: '13.9112', mapLat: '48.674810', mapLon: '13.911200', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },

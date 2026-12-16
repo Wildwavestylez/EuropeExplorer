@@ -1,5 +1,5 @@
 {
-  "registry_version": 1029,
+  "registry_version": 1030,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16T19:30:00.000Z",
   "supported_languages": [
@@ -36688,6 +36688,56 @@
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace historického tržního jádra Weyer v okrese Steyr-Land, Horní Rakousko; nejde o mateřskou stránku všech míst v rozlehlé správní obci. Souřadnice 47.857478,14.664486 odpovídají historickému Marktplatz a bývalému Marktgericht (Rathaus, Marktplatz 8); mapa zoom 16. První písemná zmínka o Weyer je z roku 1259 při vysvěcení filiálního kostela sv. Jana; vévoda Albrecht III. potvrdil týdenní trh roku 1390. V 15. a 16. století bylo Weyer nazýváno „goldenes Märktl“ díky železářskému obchodu a hamrům. Dne 9. září 1532 byl trh vypleněn a vypálen. Wolf Egerer nechal Egererův zámek vystavět roku 1561; císař Ferdinand I. udělil trhu erb 2. května 1564. Hero fotografie: Weyer (OÖ) - Kirche.JPG, pohled na jihovýchodní stranu farního kostela sv. Jana Evangelisty; autor C.Stadler/Bwag, CC BY-SA 4.0, Wikimedia Commons, thumbnail 1280×900. Zdroje: Marktgemeinde Weyer – https://www.weyer.eu/Geschichte_Wappen ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-stadt-ort/detail/430001218/weyer.html ; Oberösterreich Tourismus – https://www.upperaustria.com/en/oesterreich-location/detail/430023137/egerer-castle-weyer.html ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Weyer_(O%C3%96)_-_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 547; seven-language city landing page"
+    },
+    {
+      "id": "at-losenstein",
+      "name": "Losenstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/losenstein",
+      "source_file": "functions/[lang]/places/austria/losenstein.js",
+      "coordinates": {
+        "lat": 47.92597,
+        "lon": 14.43223
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Losenstein",
+        "de": "Losenstein",
+        "en": "Losenstein",
+        "es": "Losenstein",
+        "fr": "Losenstein",
+        "it": "Losenstein",
+        "nl": "Losenstein"
+      },
+      "aliases": [
+        "Losenstein",
+        "Losenstein im Ennstal",
+        "Marktgemeinde Losenstein",
+        "Losenstein, Oberösterreich",
+        "Burg Losenstein",
+        "Burgruine Losenstein",
+        "Losenstein Castle",
+        "Herrschaft Losenstein",
+        "Nagelschmiede Losenstein"
+      ],
+      "editorial_notes": "Samostatná městská destinace Losenstein v údolí Enže, okres Steyr-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o samostatnou stránku památky. Reprezentativní bod sídla 47.925970,14.432230; mapový výřez je vycentrován mezi historické jádro a hradní ostroh na 47.924900,14.434000, zoom 15. Hrad založili štýrští Otakarové kolem roku 1150, poprvé písemně doložen roku 1170. Roku 1252 získal Dietmar ze Steyru hrad a panství výměnou za město Steyr; jeho potomci přijali jméno Losenstein. Hrad byl opuštěn roku 1418, od poloviny 16. století chátral, roku 1692 přešel na Auerspergy a roku 1905 jej koupila Horní země k záchraně zdiva. Místní hřebíkářský cech měl řád už roku 1498. Hero fotografie: Losenstein - Burgruine.JPG, západní pohled na zříceninu hradu nad obcí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 1280×816. Zdroje: Burg Losenstein – Die Geschichte der Burg, https://www.burglosenstein.at/die-burg/die-geschichte-der-burg/ ; Gemeinde Losenstein – Zahlen und Fakten, https://www.losenstein.at/GEMEINDEAMT/Zahlen_und_Fakten ; Gemeinde Losenstein – Heimatbuch, https://losenstein.at/UNSER_LOSENSTEIN/Heimatbuch ; Bundesdenkmalamt – Denkmalliste Oberösterreich, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/O%C3%96_2024_5953POS_formatiert.pdf ; Wikimedia Commons – Losenstein - Burgruine.JPG, https://commons.wikimedia.org/wiki/File:Losenstein_-_Burgruine.JPG",
+      "created_from": "SEO_SEQUENCE.md item 548; seven-language city landing page"
     }
   ],
   "version": 889
