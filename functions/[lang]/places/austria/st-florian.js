@@ -39,7 +39,8 @@ const LANGS = {
     "fact": "Anton Bruckner působil v klášteře jako varhaník a jeho hrob se nachází v kryptě pod slavnými varhanami.",
     "imageAlt": "Letecký pohled na barokní klášter Stift St. Florian v Horním Rakousku",
     "back": "Zpět na Horní Rakousko",
-    "story": "St. Florian vyrostl ve stínu jednoho z nejvýznamnějších klášterních areálů Horního Rakouska. Klášterní tradice je spojena s uctíváním svatého Floriána a písemné doklady o zdejší řeholní komunitě sahají do raného středověku. Roku 1071 byl klášter reformován a v dalších staletích se stal duchovním i hospodářským centrem širokého okolí. Jeho dnešní podobu určila velkorysá barokní přestavba, na níž se podíleli Carlo Antonio Carlone a Jakob Prandtauer. Monumentální bazilika, knihovna a reprezentační sály dodnes určují charakter městečka. St. Nedaleko leží také lovecké muzeum Schloss Hohenbrunn a Sumerauerhof, skanzen tradičního venkovského života a architektury Horního Rakouska. Společně vyprávějí příběh regionu."
+    "story": "St. Florian vyrostl ve stínu jednoho z nejvýznamnějších klášterních areálů Horního Rakouska. Klášterní tradice je spojena s uctíváním svatého Floriána a písemné doklady o zdejší řeholní komunitě sahají do raného středověku. Roku 1071 byl klášter reformován a v dalších staletích se stal duchovním i hospodářským centrem širokého okolí. Jeho dnešní podobu určila velkorysá barokní přestavba, na níž se podíleli Carlo Antonio Carlone a Jakob Prandtauer. Monumentální bazilika, knihovna a reprezentační sály dodnes určují charakter městečka. St. Nedaleko leží také lovecké muzeum Schloss Hohenbrunn a Sumerauerhof, skanzen tradičního venkovského života a architektury Horního Rakouska. Společně vyprávějí příběh regionu.",
+    "storyLink": "Oficiální stránky kláštera St. Florian"
   },
   "de": {
     "locale": "de_AT",
@@ -56,7 +57,8 @@ const LANGS = {
     "fact": "Anton Bruckner wirkte als Organist im Stift. Sein Sarkophag befindet sich in der Krypta unter der berühmten Orgel.",
     "imageAlt": "Luftaufnahme des barocken Stifts St. Florian in Oberösterreich",
     "back": "Zurück nach Oberösterreich",
-    "story": "St. Florian entwickelte sich im Schatten einer der bedeutendsten Klosteranlagen Oberösterreichs. Die Klostertradition ist mit der Verehrung des heiligen Florian verbunden; schriftliche Zeugnisse einer geistlichen Gemeinschaft reichen bis ins frühe Mittelalter zurück. Im Jahr 1071 wurde das Stift reformiert und entwickelte sich in den folgenden Jahrhunderten zu einem geistlichen und wirtschaftlichen Mittelpunkt der Umgebung. Sein heutiges Erscheinungsbild prägt der großzügige barocke Neubau, an dem Carlo Antonio Carlone und Jakob Prandtauer beteiligt waren. Zum Ensemble gehören auch das Jagdmuseum Schloss Hohenbrunn und der Sumerauerhof, ein Freilichtmuseum zur bäuerlichen Architektur und Alltagskultur Oberösterreichs."
+    "story": "St. Florian entwickelte sich im Schatten einer der bedeutendsten Klosteranlagen Oberösterreichs. Die Klostertradition ist mit der Verehrung des heiligen Florian verbunden; schriftliche Zeugnisse einer geistlichen Gemeinschaft reichen bis ins frühe Mittelalter zurück. Im Jahr 1071 wurde das Stift reformiert und entwickelte sich in den folgenden Jahrhunderten zu einem geistlichen und wirtschaftlichen Mittelpunkt der Umgebung. Sein heutiges Erscheinungsbild prägt der großzügige barocke Neubau, an dem Carlo Antonio Carlone und Jakob Prandtauer beteiligt waren. Zum Ensemble gehören auch das Jagdmuseum Schloss Hohenbrunn und der Sumerauerhof, ein Freilichtmuseum zur bäuerlichen Architektur und Alltagskultur Oberösterreichs.",
+    "storyLink": "Offizielle Website des Stifts St. Florian"
   },
   "en": {
     "locale": "en_AT",
@@ -73,7 +75,8 @@ const LANGS = {
     "fact": "Anton Bruckner served as an organist at the abbey and his sarcophagus lies in the crypt beneath its famous organ.",
     "imageAlt": "Aerial view of the Baroque St. Florian Abbey in Upper Austria",
     "back": "Back to Upper Austria",
-    "story": "St. Florian grew in the shadow of one of Upper Austria’s most important monastic complexes. Its religious tradition is linked to the veneration of Saint Florian, while written evidence of a monastic community here reaches back to the early Middle Ages. The abbey was reformed in 1071 and became a spiritual and economic centre for the surrounding countryside. Its present appearance was shaped by an ambitious Baroque rebuilding project involving Carlo Antonio Carlone and Jakob Prandtauer. The monumental basilica, library and ceremonial rooms still define the character of the town. The wider heritage ensemble also includes the hunting museum at Schloss Hohenbrunn and Sumerauerhof, an open-air museum of Upper Austrian rural architecture and life."
+    "story": "St. Florian grew in the shadow of one of Upper Austria’s most important monastic complexes. Its religious tradition is linked to the veneration of Saint Florian, while written evidence of a monastic community here reaches back to the early Middle Ages. The abbey was reformed in 1071 and became a spiritual and economic centre for the surrounding countryside. Its present appearance was shaped by an ambitious Baroque rebuilding project involving Carlo Antonio Carlone and Jakob Prandtauer. The monumental basilica, library and ceremonial rooms still define the character of the town. The wider heritage ensemble also includes the hunting museum at Schloss Hohenbrunn and Sumerauerhof, an open-air museum of Upper Austrian rural architecture and life.",
+    "storyLink": "Official website of St. Florian Abbey"
   },
   "es": {
     "locale": "es_AT",
@@ -90,7 +93,8 @@ const LANGS = {
     "fact": "Anton Bruckner fue organista de la abadía y su sarcófago se encuentra en la cripta bajo el famoso órgano.",
     "imageAlt": "Vista aérea de la abadía barroca de St. Florian en Alta Austria",
     "back": "Volver a Alta Austria",
-    "story": "St. Florian creció a la sombra de uno de los conjuntos monásticos más importantes de Alta Austria. Su tradición religiosa está vinculada al culto de san Florián y los testimonios escritos de una comunidad monástica local se remontan a la Alta Edad Media. La abadía fue reformada en 1071 y durante los siglos siguientes se convirtió en un centro espiritual y económico para el territorio rural que la rodea. Su aspecto actual se debe a una ambiciosa reconstrucción barroca en la que participaron Carlo Antonio Carlone y Jakob Prandtauer. El conjunto patrimonial incluye también el museo de caza de Schloss Hohenbrunn y Sumerauerhof, un museo al aire libre dedicado a la arquitectura y la vida rural de Alta Austria."
+    "story": "St. Florian creció a la sombra de uno de los conjuntos monásticos más importantes de Alta Austria. Su tradición religiosa está vinculada al culto de san Florián y los testimonios escritos de una comunidad monástica local se remontan a la Alta Edad Media. La abadía fue reformada en 1071 y durante los siglos siguientes se convirtió en un centro espiritual y económico para el territorio rural que la rodea. Su aspecto actual se debe a una ambiciosa reconstrucción barroca en la que participaron Carlo Antonio Carlone y Jakob Prandtauer. El conjunto patrimonial incluye también el museo de caza de Schloss Hohenbrunn y Sumerauerhof, un museo al aire libre dedicado a la arquitectura y la vida rural de Alta Austria.",
+    "storyLink": "Sitio web oficial de la abadía de St. Florian"
   },
   "fr": {
     "locale": "fr_AT",
@@ -107,7 +111,8 @@ const LANGS = {
     "fact": "Anton Bruckner fut organiste de l’abbaye et son sarcophage repose dans la crypte sous le célèbre orgue.",
     "imageAlt": "Vue aérienne de l’abbaye baroque de St. Florian en Haute-Autriche",
     "back": "Retour en Haute-Autriche",
-    "story": "St. Florian s’est développé à l’ombre de l’un des ensembles monastiques les plus importants de Haute-Autriche. Sa tradition religieuse est liée au culte de saint Florian et les témoignages écrits d’une communauté monastique remontent au haut Moyen Âge. Réformée en 1071, l’abbaye est devenue au fil des siècles un centre spirituel et économique pour la campagne environnante. Son apparence actuelle est marquée par une vaste reconstruction baroque à laquelle ont participé Carlo Antonio Carlone et Jakob Prandtauer. L’ensemble comprend aussi le musée de la chasse de Schloss Hohenbrunn et le Sumerauerhof, un musée de plein air consacré à l’architecture et à la vie rurale de Haute-Autriche. Ensemble, ils racontent l’histoire de la région."
+    "story": "St. Florian s’est développé à l’ombre de l’un des ensembles monastiques les plus importants de Haute-Autriche. Sa tradition religieuse est liée au culte de saint Florian et les témoignages écrits d’une communauté monastique remontent au haut Moyen Âge. Réformée en 1071, l’abbaye est devenue au fil des siècles un centre spirituel et économique pour la campagne environnante. Son apparence actuelle est marquée par une vaste reconstruction baroque à laquelle ont participé Carlo Antonio Carlone et Jakob Prandtauer. L’ensemble comprend aussi le musée de la chasse de Schloss Hohenbrunn et le Sumerauerhof, un musée de plein air consacré à l’architecture et à la vie rurale de Haute-Autriche. Ensemble, ils racontent l’histoire de la région.",
+    "storyLink": "Site officiel de l’abbaye de St. Florian"
   },
   "it": {
     "locale": "it_AT",
@@ -124,7 +129,8 @@ const LANGS = {
     "fact": "Anton Bruckner fu organista dell’abbazia e il suo sarcofago si trova nella cripta sotto il celebre organo.",
     "imageAlt": "Veduta aerea dell’abbazia barocca di St. Florian in Alta Austria",
     "back": "Torna in Alta Austria",
-    "story": "St. Florian si è sviluppata all’ombra di uno dei complessi monastici più importanti dell’Alta Austria. La sua tradizione religiosa è legata al culto di san Floriano e le testimonianze scritte di una comunità monastica risalgono all’alto Medioevo. Riformata nel 1071, l’abbazia divenne nei secoli un centro spirituale ed economico per la campagna circostante. L’aspetto attuale è frutto di una vasta ricostruzione barocca alla quale contribuirono Carlo Antonio Carlone e Jakob Prandtauer. La basilica monumentale, la biblioteca e le sale di rappresentanza definiscono ancora oggi il carattere del borgo. Il patrimonio comprende anche il museo della caccia di Schloss Hohenbrunn e il Sumerauerhof, museo all’aperto dedicato all’architettura e alla vita rurale dell’Alta Austria."
+    "story": "St. Florian si è sviluppata all’ombra di uno dei complessi monastici più importanti dell’Alta Austria. La sua tradizione religiosa è legata al culto di san Floriano e le testimonianze scritte di una comunità monastica risalgono all’alto Medioevo. Riformata nel 1071, l’abbazia divenne nei secoli un centro spirituale ed economico per la campagna circostante. L’aspetto attuale è frutto di una vasta ricostruzione barocca alla quale contribuirono Carlo Antonio Carlone e Jakob Prandtauer. La basilica monumentale, la biblioteca e le sale di rappresentanza definiscono ancora oggi il carattere del borgo. Il patrimonio comprende anche il museo della caccia di Schloss Hohenbrunn e il Sumerauerhof, museo all’aperto dedicato all’architettura e alla vita rurale dell’Alta Austria.",
+    "storyLink": "Sito ufficiale dell’abbazia di St. Florian"
   },
   "nl": {
     "locale": "nl_AT",
@@ -141,7 +147,8 @@ const LANGS = {
     "fact": "Anton Bruckner werkte als organist in de abdij. Zijn sarcofaag ligt in de crypte onder het beroemde orgel.",
     "imageAlt": "Luchtfoto van de barokke abdij Stift St. Florian in Opper-Oostenrijk",
     "back": "Terug naar Opper-Oostenrijk",
-    "story": "St. Florian groeide in de schaduw van een van de belangrijkste kloostercomplexen van Opper-Oostenrijk. De religieuze traditie is verbonden met de verering van Sint-Florianus en schriftelijke bewijzen van een kloostergemeenschap gaan terug tot de vroege middeleeuwen. In 1071 werd de abdij hervormd en in de eeuwen daarna groeide zij uit tot een geestelijk en economisch centrum voor het omliggende platteland. Het huidige aanzien wordt bepaald door een grootschalige barokke verbouwing waaraan Carlo Antonio Carlone en Jakob Prandtauer meewerkten. Bij dit erfgoed horen ook het jachtmuseum van Schloss Hohenbrunn en Sumerauerhof, een openluchtmuseum over de landelijke bouwkunst en het dagelijks leven in Opper-Oostenrijk."
+    "story": "St. Florian groeide in de schaduw van een van de belangrijkste kloostercomplexen van Opper-Oostenrijk. De religieuze traditie is verbonden met de verering van Sint-Florianus en schriftelijke bewijzen van een kloostergemeenschap gaan terug tot de vroege middeleeuwen. In 1071 werd de abdij hervormd en in de eeuwen daarna groeide zij uit tot een geestelijk en economisch centrum voor het omliggende platteland. Het huidige aanzien wordt bepaald door een grootschalige barokke verbouwing waaraan Carlo Antonio Carlone en Jakob Prandtauer meewerkten. Bij dit erfgoed horen ook het jachtmuseum van Schloss Hohenbrunn en Sumerauerhof, een openluchtmuseum over de landelijke bouwkunst en het dagelijks leven in Opper-Oostenrijk.",
+    "storyLink": "Officiële website van de abdij van St. Florian"
   }
 }
 
@@ -215,7 +222,7 @@ export async function onRequestGet({ params }) {
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero">${breadcrumb}<div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>St. Florian</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${escapeHtml(mapUrl(lang))}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="960" height="540" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
-<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p class="story-text">${escapeHtml(t.story)}</p><p class="story-link"><a href="https://www.st-florian.at/kultur-events/kulturwanderwege" target="_blank" rel="noopener noreferrer">${escapeHtml(t.storyLink)} ↗</a></p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
+<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p class="story-text">${escapeHtml(t.story)}</p><p class="story-link"><a href="https://www.stift-st-florian.at/" target="_blank" rel="noopener noreferrer">${escapeHtml(t.storyLink)} ↗</a></p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${discovery}
 </main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}${REGION_PATH}">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
