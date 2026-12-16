@@ -1,5 +1,7 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
+// Map focus: Stadtturm and the historic Stadtplatz.
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/schwanenstadt'
 const DESTINATION_ID = 'at-schwanenstadt'
