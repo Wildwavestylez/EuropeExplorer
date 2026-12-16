@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-schaerding",
+      "name": "Schärding",
+      "route": "/places/austria/schaerding",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.45698,
+        "lon": 13.43198
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schärding",
+        "de": "Schärding",
+        "en": "Schärding",
+        "es": "Schärding",
+        "fr": "Schärding",
+        "it": "Schärding",
+        "nl": "Schärding"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
