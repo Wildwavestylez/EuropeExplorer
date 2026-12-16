@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/austria/stadl-paura',DESTINATION_ID='at-stadl-paura'
 const CENTER={lat:'48.0837',lon:'13.8587',zoom:'15'},SUPPORTED=['cs','de','en','es','fr','it','nl'],COUNTRY_PATH='/places/austria',REGION_PATH='/places/austria/upper-austria'
-const PHOTO={src:'https://www.stadl-paura.at/Bilder/Dreifaltigkeitskirche-Sonnenuntergang',filePage:'https://www.stadl-paura.at/Dreifaltigkeitskirche_3',author:'Stadtgemeinde Stadl-Paura',license:'Municipal website; reuse permission to be verified',licenseUrl:'https://www.stadl-paura.at/Dreifaltigkeitskirche_3',width:1200,height:800}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Dreifaltigkeitskirche%20Stadl-Paura%201.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Dreifaltigkeitskirche_Stadl-Paura_1.jpg',author:'Thomas Ledl',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:5060,height:4000}
 function escapeHtml(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[char])}
 const LANGS={
   "cs": {
