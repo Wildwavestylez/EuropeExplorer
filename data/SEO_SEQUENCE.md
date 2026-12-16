@@ -464,7 +464,7 @@ První společně potvrzené destinace v pořadí výroby:
 447. Maria Wörth — HOTOVO
 448. Bodental a Meerauge – společná destinace — HOTOVO
 449. Maria Saal – poutní areál a katedrála — HOTOVO
-450. Ferlach
+450. Ferlach — HOTOVO
 451. Wörthersee – korutanské jezero a jeho letoviska
 452. Friesach
 453. Althofen
