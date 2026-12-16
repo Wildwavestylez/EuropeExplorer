@@ -39,6 +39,37 @@
       "publication_status": "published"
     },
     {
+      "id": "at-eferding",
+      "name": "Eferding",
+      "route": "/places/austria/eferding",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.30858,
+        "lon": 14.02339
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eferding",
+        "de": "Eferding",
+        "en": "Eferding",
+        "es": "Eferding",
+        "fr": "Eferding",
+        "it": "Eferding",
+        "nl": "Eferding"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-gmuend",
       "name": "Gmünd",
       "route": "/places/austria/gmuend",
