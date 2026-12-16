@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-steyr",
+      "name": "Steyr",
+      "route": "/places/austria/steyr",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0391,
+        "lon": 14.4191
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Steyr",
+        "de": "Steyr",
+        "en": "Steyr",
+        "es": "Steyr",
+        "fr": "Steyr",
+        "it": "Steyr",
+        "nl": "Steyr"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-weitra",
       "name": "Weitra",
       "route": "/places/austria/weitra",
