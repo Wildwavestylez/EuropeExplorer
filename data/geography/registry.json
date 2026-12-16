@@ -1,7 +1,7 @@
 {
   "registry_version": 999,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T11:26:00Z",
+  "updated_at": "2026-12-16T11:30:03.891Z",
   "supported_languages": [
     "cs",
     "de",
@@ -853,6 +853,50 @@
       ],
       "editorial_notes": "Samostatná městská destinace na jihovýchodním okraji Štýrska u řeky Mur a hranice se Slovinskem; není podstránkou jiné obce. Jméno Radkersburg je doloženo roku 1182, městský status roku 1299. Město vyrostlo na obchodní křižovatce mezi uherskými cestami a vodní dopravou po Muru. Od roku 1546 se středověké opevnění přestavovalo na bastionovou pevnost podle italských vzorů; roku 1582 získalo status říšské pevnosti. Po první světové válce rozdělila nová hranice historický městský celek a jižní část připadla Slovinsku. Při vrtu na ropu byl roku 1927 objeven minerální pramen; později se rozvinulo lázeňství a město získalo přívlastek Bad. Historické centrum obdrželo roku 1978 Evropskou zlatou medaili za památkovou péči. Reprezentativní bod a mapový výřez: Rathaus/Hauptplatz, 46.68773,15.98644, zoom 17. Hero fotografie: C.Stadler/Bwag, Bad Radkersburg - Altstadt.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://bad-radkersburg.gv.at/stadt-und-politik/wissenswertes/stadtgeschichte ; https://bad-radkersburg.gv.at/stadt-und-politik/wissenswertes/information-zur-stadt ; https://www.steiermark.com/en/Thermen-Vulkanland/Cities-towns/Bad-Radkersburg_c_841506 ; https://commons.wikimedia.org/wiki/File:Bad_Radkersburg_-_Altstadt.JPG",
       "created_from": "SEO_SEQUENCE.md item 413; seven-language city landing page"
+    },
+    {
+      "id": "at-bad-schallerbach",
+      "name": "Bad Schallerbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-schallerbach",
+      "source_file": "functions/[lang]/places/austria/bad-schallerbach.js",
+      "coordinates": {
+        "lat": 48.23165,
+        "lon": 13.91967
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Schallerbach",
+        "de": "Bad Schallerbach",
+        "en": "Bad Schallerbach",
+        "es": "Bad Schallerbach",
+        "fr": "Bad Schallerbach",
+        "it": "Bad Schallerbach",
+        "nl": "Bad Schallerbach"
+      },
+      "aliases": [
+        "Bad Schallerbach",
+        "Schönau",
+        "Schallerbach"
+      ],
+      "editorial_notes": "Samostatná městská destinace a tradiční lázeňské město v Horním Rakousku, Hausruckviertel. Reprezentativní souřadnice 48.23165,13.91967 odpovídají radnici na Rathausplatz a historickému centru; mapový deep link používá stejný střed a zoom 16. Schönau byla poprvé písemně zmíněna 8. 12. 1142, jméno Schallerbach se objevuje roku 1190. Při průzkumném vrtu na ropu 16. 11. 1918 vytryskla v hloubce 461,3 m termální voda. Společnost Schwefelbad Schallerbach byla založena 22. 8. 1921; první lázeňské zařízení otevřelo 20. 7. 1922. Schönau bylo 16. 4. 1924 prohlášeno celoročně fungujícím lázeňským místem, obec se přejmenovala na Bad Schallerbach 3. 6. 1938 a tržní práva získala v říjnu 1946. Radnice na Rathausplatz byla postavena architektem Maurizem Balzarkem v letech 1923–1924 a je památkově chráněná (ObjektID 100668). Hero fotografie: Bad Schallerbach - Rathaus.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 960×640, beze změn. Zdroje: Marktgemeinde Bad Schallerbach – Geschichte https://www.gemeinde.bad-schallerbach.at/unsere-marktgemeinde/wissenswertes/geschichte ; Marktgemeinde Bad Schallerbach – Unsere Kirchen https://www.gemeinde.bad-schallerbach.at/kultur-und-freizeit/kirche/unsere-kirchen ; Land Oberösterreich – Bad Schallerbach https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=40501 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Bad_Schallerbach_-_Rathaus.JPG",
+      "created_from": "SEO_SEQUENCE.md item 517; seven-language city landing page"
     },
     {
       "id": "at-bad-schoenau",
