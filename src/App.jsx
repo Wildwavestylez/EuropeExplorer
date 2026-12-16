@@ -624,13 +624,16 @@ export default function App() {
         <h1>{({cs:'Kam se dnes podíváme?',de:'Wohin geht deine Entdeckungsreise heute?',en:'Where will you explore today?',es:'¿Adónde vamos hoy?',fr:'Où partir à la découverte aujourd’hui ?',it:'Dove andiamo oggi?',nl:'Waar ga je vandaag op ontdekking?'})[lang] || 'Where will you explore today?'}</h1>
         <p>{({cs:'Objevuj zajímavá místa, příběhy a skrytá zákoutí Evropy.',de:'Entdecke besondere Orte, lokale Geschichten und verborgene Winkel Europas.',en:'Discover remarkable places, local stories and hidden corners of Europe.',es:'Descubre lugares interesantes, historias y rincones escondidos de Europa.',fr:'Explorez des lieux remarquables, des histoires et des recoins cachés d’Europe.',it:'Scopri luoghi interessanti, storie e angoli nascosti d’Europa.',nl:'Ontdek bijzondere plekken, lokale verhalen en verborgen hoekjes van Europa.'})[lang] || 'Discover remarkable places, local stories and hidden corners of Europe.'}</p>
       </div>
-      <a className="welcome-highlight" href={`/${lang}${dailyHighlight.route}`} data-umami-event="daily_highlight_opened">
-        <span className="welcome-highlight-kicker">{({cs:'Tip dne',de:'Highlight des Tages',en:'Highlight of the Day',es:'Destino del día',fr:'À la une du jour',it:'In evidenza del giorno',nl:'Uitgelicht van de dag'})[lang] || 'Highlight of the Day'}</span>
-        <strong>{dailyHighlight.names[lang] || dailyHighlight.names.en}</strong>
-        <ArrowUpRight size={20}/>
-      </a>
       </div>
       <div className="welcome-actions">
+      <a className="welcome-highlight" href={`/${lang}${dailyHighlight.route}`} data-umami-event="daily_highlight_opened">
+        <span className="welcome-highlight-copy">
+          <span className="welcome-highlight-kicker">{({cs:'Tip dne',de:'Highlight des Tages',en:'Highlight of the Day',es:'Destino del día',fr:'À la une du jour',it:'In evidenza del giorno',nl:'Uitgelicht van de dag'})[lang] || 'Highlight of the Day'}</span>
+          <strong>{dailyHighlight.names[lang] || dailyHighlight.names.en}</strong>
+        </span>
+        <img src={dailyHighlight.image} alt="" loading="eager" />
+        <ArrowUpRight size={19}/>
+      </a>
       <div className="welcome-options">
         <button className="welcome-option" data-umami-event="country_picker_opened" onClick={openAreaPicker}><span className="welcome-icon"><Globe2 size={21}/></span><span><strong>{lang === 'cs' ? 'Vybrat oblast' : lang === 'de' ? 'Gebiet auswählen' : lang === 'nl' ? 'Kies een gebied' : 'Choose an area'}</strong><small>{({cs:'Země a regionální průvodci',de:'Länder und regionale Reiseführer',en:'Countries and regional guides',es:'Países y guías regionales',fr:'Pays et guides régionaux',it:'Paesi e guide regionali',nl:'Landen en regionale gidsen'})[lang] || 'Countries and regional guides'}</small></span><ArrowUpRight size={18}/></button>
         <form className="welcome-option welcome-search" onSubmit={searchIntroPlace}><span className="welcome-icon"><Search size={21}/></span><span className="welcome-search-fields"><strong>{lang === 'cs' ? 'Vyhledat místo' : lang === 'de' ? 'Ort suchen' : lang === 'nl' ? 'Zoek een plaats' : 'Search for a place'}</strong><input value={introSearch} onChange={e => setIntroSearch(e.target.value)} placeholder={lang === 'cs' ? 'Město, obec nebo PSČ…' : lang === 'de' ? 'Stadt, Ort oder Postleitzahl…' : lang === 'nl' ? 'Stad, dorp of postcode…' : 'City, town or postal code…'} /></span><button type="submit" aria-label={lang === 'de' ? 'Suchen' : lang === 'nl' ? 'Zoeken' : 'Search'}><ArrowUpRight size={18}/></button></form>
