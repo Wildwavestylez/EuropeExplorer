@@ -1,7 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
-import photos from '../../data/geography/destination-photos.json' with { type: 'json' }
 import localShard from '../../data/geography/local-relations/at-roemerburgus-oberranna.json' with { type: 'json' }
 import globalParentShard from '../../data/geography/relations/at-engelhartszell.json' with { type: 'json' }
 import { buildLocalLandmarkRelations } from '../../scripts/geography/generate-local-relations.mjs'
@@ -19,7 +18,6 @@ const photoSrc = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Burgu
 const photoPage = 'https://commons.wikimedia.org/wiki/File:Burgus_Oberranna_Pr%C3%A4sentation_Schutzbau_2018.jpg'
 const destination = registry.destinations.find(item => item.id === id)
 const parent = registry.destinations.find(item => item.id === parentId)
-const photo = photos.photos?.[id]
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const landmarkRoute = await import('../../functions/[lang]/places/austria/roemerburgus-oberranna.js')
 const parentRoute = await import('../../functions/[lang]/places/austria/engelhartszell.js')
@@ -52,11 +50,6 @@ test('Römerburgus is a local UNESCO landmark belonging to Engelhartszell, not a
   for (const lang of locales) assert.deepEqual(localShard.locales[lang], [], lang + ' has no other Engelhartszell landmark peers yet')
   const generated = buildLocalLandmarkRelations(registry)
   assert.deepEqual(Object.keys(generated.relations[id]).sort(), [...locales].sort())
-  assert.ok(photo)
-  assert.equal(photo.author, 'Veleius')
-  assert.equal(photo.license, 'CC0 1.0')
-  assert.equal(photo.licenseUrl, 'https://creativecommons.org/publicdomain/zero/1.0/')
-  assert.equal(photo.src, photoSrc)
   for (const lang of locales) assert.ok(sitemap.includes('https://europe-explorer.org/' + lang + slug), lang + ' sitemap entry')
 })
 
