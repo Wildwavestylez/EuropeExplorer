@@ -1,7 +1,7 @@
 {
-  "registry_version": 948,
+  "registry_version": 949,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T04:24:37.070Z",
+  "updated_at": "2026-12-16T00:00:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32870,6 +32870,53 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace – jezero Faaker See v jižních Korutanech u Villachu; nejde o město ani podstránku některé z obcí na břehu. Jezero má plochu přibližně 2,2 km², délku kolem 2,3 km, šířku přibližně 1,7 km a maximální hloubku okolo 30 m; hladina leží přibližně 554–555 m n. m. Charakteristická tyrkysová barva, zalesněný ostrov a výhled na Mittagskogel v Karavankách určují jeho krajinnou identitu. Pobřeží náleží obcím Finkenstein am Faaker See a Villach; významná sídla u jezera zahrnují Faak am See, Egg a Drobollach. Region je známý koupáním, šetrnými vodními sporty bez motorových člunů, pěší turistikou a cyklistikou. Reprezentativní bod jezera 46.57778,13.925; mapový výřez zoom 13. Hero fotografie: 001 Faaker See lake and Karawanks mountains in Carinthia, Austria.jpg, Marek Ślusarczyk (Tupungato), Wikimedia Commons, CC BY 3.0, 1280×959. Zdroje: Kärnten Tourismus https://www.kaernten.at/seen/faaker-see/ ; Region Villach https://www.visitvillach.at/de/faaker-see.html ; Österreichischer Seenatlas https://www.bmluk.gv.at/dam/jcr:00069352-0320-4544-b6a4-320325dcfd86/Seenatlas_2005.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:001_Faaker_See_lake_and_Karawanks_mountains_in_Carinthia,_Austria.jpg",
       "created_from": "SEO_SEQUENCE.md item 464"
+    },
+    {
+      "id": "at-gerlitzen-alpe",
+      "name": "Gerlitzen Alpe",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/gerlitzen-alpe",
+      "source_file": "functions/[lang]/places/austria/gerlitzen-alpe.js",
+      "coordinates": {
+        "lat": 46.69476,
+        "lon": 13.91433
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gerlitzen Alpe",
+        "de": "Gerlitzen Alpe",
+        "en": "Gerlitzen Alpe",
+        "es": "Monte Gerlitzen",
+        "fr": "Mont Gerlitzen",
+        "it": "Monte Gerlitzen",
+        "nl": "Gerlitzen Alpe"
+      },
+      "aliases": [
+        "Gerlitzen Alpe",
+        "Gerlitzen",
+        "Gerlitzen Gipfel",
+        "Mount Gerlitzen",
+        "Monte Gerlitzen",
+        "Mont Gerlitzen"
+      ],
+      "editorial_notes": "Samostatná horská přírodní destinace Gerlitzen Alpe nad severním břehem jezera Ossiacher See v Korutanech; nejde o město ani podstránku obce Treffen či Arriach. Vrchol dosahuje 1 911 m (některé topografické zdroje uvádějí 1 909 m). Horský hřeben nabízí panoramatický výhled na korutanskou jezerní krajinu, Nockberge, Vysoké Taury, Karnské Alpy a Karavanky. Lanovky z Annenheimu zpřístupňují vrcholovou oblast, na svazích jsou značené turistické trasy, horské chaty a lyžařské sjezdovky; hora je také známým místem paraglidingu. Reprezentativní bod vrcholu 46.69476,13.91433; mapový výřez zoom 13. Hero fotografie: Blick von der Gerlitzen über den Ossiacher See im Nebel, Kärnten.jpg, Naturpuur, Wikimedia Commons, CC BY 4.0, 1280×723. Zdroje: Gerlitzen official https://www.gerlitzen.com/en/hiking ; Region Villach https://www.visitvillach.at/en/gerlitzen-alpe-mountain-experience.html ; Österreichischer Alpenverein https://www.alpenverein.at/gerlitzenhuette/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Blick_von_der_Gerlitzen_über_den_Ossiacher_See_im_Nebel,_Kärnten.jpg",
+      "created_from": "SEO_SEQUENCE.md item 465"
     }
   ],
   "version": 860
