@@ -476,7 +476,7 @@ První společně potvrzené destinace v pořadí výroby:
 459. Gmünd in Kärnten — HOTOVO
 460. Malta Hochalmstraße a Kölnbreinsperre – společná destinace — HOTOVO
 461. Raggaschlucht — HOTOVO
-462. Groppensteinschlucht
+462. Groppensteinschlucht — HOTOVO
 463. Heiligenblut am Großglockner
 464. Faaker See
 465. Gerlitzen Alpe
