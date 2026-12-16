@@ -1,7 +1,7 @@
 {
-  "registry_version": 945,
+  "registry_version": 946,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T03:57:42.185Z",
+  "updated_at": "2026-12-16T04:10:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32729,6 +32729,53 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace a přírodní památka v obci Flattach, v údolí Mölltal v Korutanech; není městskou stránkou ani podřízenou památkovou stránkou Flattach. Potok Raggabach vyhloubil soutěsku do skalního masivu; návštěvnická trasa vede po dřevěných lávkách, je dlouhá přibližně 800 m a překonává asi 200 výškových metrů. Soutěska byla zpřístupněna roku 1882 a přírodní památkou je od roku 1978. Geologická naučná stezka má 12 zastavení; průchod soutěskou je jednosměrný odspodu vzhůru, návrat lesní cestou, celý okruh trvá asi 1,5 hodiny. Reprezentativní bod 46.92883,13.14099 odpovídá OSM bodu ticket_office/tourism=attraction u vstupu; mapa zoom 15. Hero fotografie: Raggaschlucht.jpg, H. Raab (Vesta), Wikimedia Commons, CC BY-SA 4.0, ověřený thumbnail 960×1440. Zdroje: oficiální web Raggaschlucht https://raggaschlucht.info/en/the-gorge/ ; visitor information https://raggaschlucht.info/en/visitor-information/ ; Kärnten Card https://www.kaerntencard.at/sommer/en/betriebe/raggaschlucht-gorge/ ; souřadnice OSM/Mapcarta https://mapcarta.com/de/N7810330985 ; fotografie https://commons.wikimedia.org/wiki/File:Raggaschlucht.jpg",
       "created_from": "SEO_SEQUENCE.md item 461"
+    },
+    {
+      "id": "at-groppensteinschlucht",
+      "name": "Groppensteinschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/groppensteinschlucht",
+      "source_file": "functions/[lang]/places/austria/groppensteinschlucht.js",
+      "coordinates": {
+        "lat": 46.94014,
+        "lon": 13.185761
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groppensteinschlucht",
+        "de": "Groppensteinschlucht",
+        "en": "Groppenstein Gorge",
+        "es": "Garganta de Groppenstein",
+        "fr": "Gorge de Groppenstein",
+        "it": "Gola di Groppenstein",
+        "nl": "Groppensteinschlucht"
+      },
+      "aliases": [
+        "Groppenstein Gorge",
+        "Groppenstein Gorge Obervellach",
+        "Groppensteinschlucht Obervellach",
+        "Groppensteinfall",
+        "Zechnerfall",
+        "Raufenfall"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace u Obervellachu v Korutanech, nikoli mateřská stránka obce Obervellach ani samostatná stránka hradu Groppenstein. Soutěska Mallnitzbachu je přístupná od historického mýtního domu (Mautturm) v Raufenu. Oficiální návštěvnická trasa měří přibližně 2,5 km, překonává asi 230 m výškového rozdílu a trvá zhruba 1,5 hodiny; je středně náročná a vyžaduje pevnou obuv a jistý krok. Vede po mostech a lávkách kolem Raufenfallu a Groppensteinfallu k horní skalní stezce u Zechnerfallu; návrat mimo soutěsku vede kolem hradu Groppenstein. Historický Mautturm připomíná středověkou obchodní cestu přes Korntauern do oblasti Gastein; mýtní věž fungovala od druhé poloviny 13. do první poloviny 16. století. Soutěska leží v geologickém Tauernském okně. Reprezentativní bod 46.940140,13.185761 u vstupu Raufen 3, Obervellach, zoom 15. Hero fotografie Zechnerfall.jpg, H. Raab (Vesta), Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×1440. Zdroje: oficiální web https://www.groppensteinschlucht.at/en/ ; informace https://www.groppensteinschlucht.at/en/information/ ; mapa trasy https://www.groppensteinschlucht.at/en/map/ ; souřadnice https://www.outdooractive.com/en/poi/nationalpark-hohe-tauern/groppensteinschlucht-raufen-raeuflach-obervellach/1693413/ ; fotografie https://commons.wikimedia.org/wiki/File:Zechnerfall.jpg",
+      "created_from": "SEO_SEQUENCE.md item 462"
     }
   ],
   "version": 860
