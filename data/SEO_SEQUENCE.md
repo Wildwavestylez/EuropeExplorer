@@ -519,7 +519,7 @@ První společně potvrzené destinace v pořadí výroby:
 502. Schlögener Schlinge — HOTOVO
 503. Schloss Hartheim — HOTOVO
 504. Pregarten — HOTOVO
-505. Bad Zell
+505. Bad Zell — HOTOVO
 506. Bad Ischl
 507. Laakirchen
 508. Hallstatt
