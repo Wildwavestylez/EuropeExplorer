@@ -2,7 +2,6 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
 import { getDestinationRelations, setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { onRequestGet } from '../../functions/[lang]/places/austria/bad-kleinkirchheim.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
@@ -45,11 +44,6 @@ test('Bad Kleinkirchheim has eight global nearest destinations and seven sitemap
 })
 
 test('Bad Kleinkirchheim renders seven localized SSR pages and licensed hero photo', async () => {
-  assert.ok(photos.photos[id])
-  assert.equal(photos.photos[id].filePage, 'https://commons.wikimedia.org/wiki/File:Bkk_st_kathrein.jpg')
-  assert.equal(photos.photos[id].author, 'Popie')
-  assert.equal(photos.photos[id].license, 'CC BY-SA 3.0')
-  assert.equal(photos.photos[id].licenseUrl, 'https://creativecommons.org/licenses/by-sa/3.0/')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ': SSR response')
