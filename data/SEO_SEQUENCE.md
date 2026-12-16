@@ -576,7 +576,7 @@ První společně potvrzené destinace v pořadí výroby:
 559. Frankenmarkt — HOTOVO
 560. Vöcklamarkt — HOTOVO
 561. Attersee – jezero a kulturní krajina Attergau — HOTOVO
-562. Mondsee – jezero a jeho přírodní krajina
+562. Mondsee – jezero a jeho přírodní krajina — HOTOVO
 563. Marchtrenk
 564. Stadl-Paura – včetně Dreifaltigkeitskirche a tradice solné plavby
 565. Lambach – včetně Stift Lambach a románských fresek
@@ -1591,6 +1591,5 @@ První společně potvrzené destinace v pořadí výroby:
 1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou
 1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu
 1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem
-1581. Mondsee – jezero a jeho přírodní krajina, samostatná přírodní destinace vedle historického města Mondsee
 <!-- SEQUENCE_END -->
 
