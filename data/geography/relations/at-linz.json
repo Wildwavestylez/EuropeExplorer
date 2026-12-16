@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-linz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Bazilika Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "de": [
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basilika Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "en": [
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Sonntagberg Basilica",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "es": [
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basílica de Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basilique de Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "it": [
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basilica di Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-haag",
+        "name": "Haag",
+        "route": "/places/austria/haag",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-basilika-sonntagberg",
+        "name": "Basiliek Sonntagberg",
+        "route": "/places/austria/basilika-sonntagberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-waidhofen-an-der-ybbs",
+        "name": "Waidhofen an der Ybbs",
+        "route": "/places/austria/waidhofen-an-der-ybbs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ]
+  }
+}
