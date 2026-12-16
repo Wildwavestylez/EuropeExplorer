@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-altheim",
+      "name": "Altheim",
+      "route": "/places/austria/altheim",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.25154,
+        "lon": 13.23406
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altheim",
+        "de": "Altheim",
+        "en": "Altheim",
+        "es": "Altheim",
+        "fr": "Altheim",
+        "it": "Altheim",
+        "nl": "Altheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-braunau-am-inn",
       "name": "Braunau am Inn",
       "route": "/places/austria/braunau-am-inn",
