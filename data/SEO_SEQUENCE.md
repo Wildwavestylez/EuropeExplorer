@@ -492,7 +492,7 @@ První společně potvrzené destinace v pořadí výroby:
 475. Griffen – městečko, hrad a krápníková jeskyně — HOTOVO
 476. Bad St. Leonhard im Lavanttal — HOTOVO
 477. St. Andrä im Lavanttal — HOTOVO
-478. St. Paul im Lavanttal – včetně kláštera Stift St. Paul
+478. St. Paul im Lavanttal – včetně kláštera Stift St. Paul — HOTOVO
 479. Lavamünd
 480. Koralpe
 481. Klippitztörl
