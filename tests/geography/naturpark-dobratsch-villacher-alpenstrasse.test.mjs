@@ -13,6 +13,8 @@ const names = {"cs":"Naturpark Dobratsch a Villacher Alpenstraße","de":"Naturpa
 const destination = registry.destinations.find(item => item.id === id)
 const region = regions.regions.find(item => item.id === 'at-kaernten')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-naturpark-dobratsch-villacher-alpenstrasse.json', import.meta.url), 'utf8'))
+const photoIndex = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 
 test('Dobratsch Nature Park and Villach Alpine Road are one standalone global destination across seven locales', async () => {
   assert.ok(destination)
@@ -24,6 +26,9 @@ test('Dobratsch Nature Park and Villach Alpine Road are one standalone global de
   assert.deepEqual(destination.coordinates, { lat: 46.59327, lon: 13.710724 })
   assert.equal(destination.route, slug)
   assert.deepEqual(destination.supported_languages, locales)
+  assert.deepEqual(Object.keys(relations.locales).sort(), locales)
+  for (const locale of locales) assert.equal(relations.locales[locale].length, 8, locale + ': eight nearest destinations')
+  assert.equal(photoIndex.photos[id].author, 'Naturpuur')
   assert.ok(region.destination_ids.includes(id))
   assert.deepEqual(locales, SUPPORTED_DESTINATION_LOCALES)
   for (const lang of locales) {
