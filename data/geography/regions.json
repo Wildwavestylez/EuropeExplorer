@@ -1,5 +1,5 @@
 {
-  "registry_version": 936,
+  "registry_version": 937,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -1879,6 +1879,61 @@
       },
       "editorial_notes": "Administrativní spolková země na jihu Rakouska. Hlavním městem je Klagenfurt am Wörthersee; rozloha přibližně 9 537 km², deset politických okresů včetně dvou statutárních měst a 132 obcí. Statistik Austria uvádí předběžně 569 990 obyvatel k 1. 1. 2026. Krajinu utvářejí údolí Drávy, Wörthersee, Millstätter See, Ossiacher See, Faaker See a Weissensee, národní park Vysoké Taury, Nockberge, Karavanky a Karnské Alpy. Regionální průvodce představuje geografické a kulturní celky; samostatné městské a přírodní destination stránky se doplňují podle SEO sekvence. Zdroje: Statistik Austria https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Austria Tourism https://www.austria.info/en-us/provinces/carinthia/ ; Kärnten Card https://www.kaerntencard.at/sommer/en/regionen/.",
       "created_from": "austria_regional_hub"
+    },
+    {
+      "id": "at-upper-austria",
+      "name": "Oberösterreich",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Rakousko",
+        "de": "Oberösterreich",
+        "en": "Upper Austria",
+        "es": "Alta Austria",
+        "fr": "Haute-Autriche",
+        "it": "Alta Austria",
+        "nl": "Opper-Oostenrijk"
+      },
+      "aliases": [
+        "Oberösterreich",
+        "Upper Austria",
+        "Horní Rakousko",
+        "Alta Austria",
+        "Haute-Autriche",
+        "Opper-Oostenrijk"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          12.75,
+          47.4,
+          14.95,
+          48.8
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země na severu Rakouska. Hlavním městem je Linz; rozloha 11 982,97 km², 18 politických okresů (včetně statutárních měst Linz, Steyr a Wels) a 438 obcí. Předběžný počet obyvatel k 1. 1. 2026: 1 537 159 (Statistik Austria). Tradiční krajinné celky jsou Innviertel, Hausruckviertel, Mühlviertel a Traunviertel; nejde o dnešní správní jednotky. Významné geografické prvky: Dunaj, Schlögener Schlinge, žulová vrchovina Mühlviertelu, jezera Traunsee a Attersee, Solná komora, Hallstatt-Dachstein / Salzkammergut UNESCO a národní park Kalkalpen. Reprezentativní mapový střed: 48.15, 13.95, zoom 8. Hero fotografie: Traunsee, Traunstein, Schloss Ort.jpg, autor Malephi, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Statistik Austria, https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Land Oberösterreich, https://www.land-oberoesterreich.gv.at/files/publikationen/ooe_in_zahlen_en.pdf ; UNESCO Hallstatt-Dachstein / Salzkammergut, https://whc.unesco.org/en/list/806/ ; Oberösterreich Tourismus, https://www.upperaustria.com/en/regions-/-towns.html ; Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Traunsee,_Traunstein,_Schloss_Ort.jpg",
+      "created_from": "SEO_SEQUENCE.md item 483",
+      "route": "/places/austria/upper-austria",
+      "source_file": "functions/[lang]/places/austria/upper-austria.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     }
   ]
 }

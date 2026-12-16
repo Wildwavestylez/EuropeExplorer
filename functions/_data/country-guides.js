@@ -275,7 +275,8 @@ export const COUNTRY_GUIDES = {
                       "fr": "Linz, le Danube, le Mühlviertel et les lacs du Salzkammergut autour de Hallstatt.",
                       "it": "Linz, il Danubio, il Mühlviertel e i laghi del Salzkammergut intorno a Hallstatt.",
                       "nl": "Linz, de Donau, het Mühlviertel en de meren van het Salzkammergut rond Hallstatt."
-                }
+                },
+                "route": "/places/austria/upper-austria"
           },
 
           {
