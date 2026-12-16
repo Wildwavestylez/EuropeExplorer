@@ -1,7 +1,7 @@
 {
   "registry_version": 999,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T09:53:54.105Z",
+  "updated_at": "2026-12-16T11:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -8706,6 +8706,50 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Perg v Horním Rakousku; není mateřskou stránkou okresu Perg. Historie města je spojena s mlýnskými kameny: král Přemysl Otakar II. udělil roku 1269 obchodní privilegia; první písemná zmínka o Perger Steinbrecher pochází z roku 1391 a pergerské mlýnské kameny se rozšířily po střední Evropě. Farní kostel sv. Jakuba je doložen roku 1363 a přestavěn v pozdně gotickém stylu; Kalvarienbergkirche – stavbu rozhodla městská rada roku 1734, dokončena 1754 a vysvěcena 23. 6. 1765. Erdstall Ratgöbluckn je 106m systém středověkých chodeb a komor využívaný jako úkryt. Městská práva Perg získal 21. 4. 1969. Reprezentativní bod/mapový střed: Stadtpfarrkirche / Hauptplatz, 48.250019,14.633360, zoom 16. Hero fotografie: Kalvarienbergkirche Perg.jpg, Pfeifferfranz, Wikimedia Commons, CC BY-SA 3.0, 960×1280. Zdroje: Stadtgemeinde Perg – Geschichte https://www.perg.at/stadt-perg/zahlen-fakten/geschichte-der-stadt-perg/ ; Stadtgemeinde Perg – Stadtpfarrkirche und Kalvarienbergkirche https://www.perg.at/stadt-perg/sehenswuerdigkeiten/stadtpfarrkirche-und-kalvarienbergkirche/ ; Stadtgemeinde Perg – Erdstall https://www.perg.at/stadt-perg/sehenswuerdigkeiten/erdstall/ ; Stadtmarketing Perg – Museen und Sehenswertes https://www.stadtmarketing-perg.at/tourismus/museen-und-sehenswertes/ ; Wikimedia Commons – Kalvarienbergkirche Perg.jpg https://commons.wikimedia.org/wiki/File:Kalvarienbergkirche_Perg.jpg",
       "created_from": "SEO_SEQUENCE.md item 493; seven-language city landing page"
+    },
+    {
+      "id": "at-peuerbach",
+      "name": "Peuerbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/peuerbach",
+      "source_file": "functions/[lang]/places/austria/peuerbach.js",
+      "coordinates": {
+        "lat": 48.34418,
+        "lon": 13.77099
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Peuerbach",
+        "de": "Peuerbach",
+        "en": "Peuerbach",
+        "es": "Peuerbach",
+        "fr": "Peuerbach",
+        "it": "Peuerbach",
+        "nl": "Peuerbach"
+      },
+      "aliases": [
+        "Peuerbach",
+        "Stadt der Sterne",
+        "Town of Stars"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Hausruckviertelu, Horní Rakousko. Reprezentativní bod 48.34418,13.77099 odpovídá poloze historického zámku a jádra města; mapový deep link používá stejné souřadnice a zoom 16, aby zachytil Schloss Peuerbach a Kirchenplatz. Tržní právo získal Peuerbach roku 1280. Zámek založili hrabata ze Schaunbergu kolem roku 1370; po požáru 1571 jej Gundaker von Starhemberg během tří let obnovil jako renesanční sídlo. Renesanční portál je dochován z roku 1574. Tržní požár během selského povstání roku 1626 utvářel historické jádro. Astronom Georg von Peuerbach (Georg Aunpekh) se zde narodil 30. května 1423; jeho práce na astronomických tabulkách, přístrojích a planetární teorii ovlivnila vědu 15. století. Kometor je současná veřejná skulptura v zámeckém parku. Hero fotografie: Peuerbach - Schloss.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, thumbnail 960×640, beze změn. Zdroje: Stadtgemeinde Peuerbach – Allgemeine Information https://www.peuerbach.at/Unser_Peuerbach/Freizeit_Tourismus/Allgemeine_Information ; Stadtgemeinde Peuerbach – Schlossmuseum / Schlossgeschichte https://www.peuerbach.ooe.gv.at/Unser_Peuerbach/Freizeit_Tourismus/Schlossmuseum ; Stadtgemeinde Peuerbach – Stadtgeschichte https://www.peuerbach.at/Unser_Peuerbach/Stadtgeschichte/Stadtgeschichte ; Stadtgemeinde Peuerbach – Pfarre Peuerbach https://www.peuerbach.at/Pfarre_Peuerbach ; Upper Austria Tourism – Peuerbach https://www.upperaustria.com/en/oesterreich-stadt-ort/detail/430001003/peuerbach.html ; University of Vienna – Georg Aunpekh von Peuerbach https://geschichte.univie.ac.at/de/personen/georg-aunpekh-von-peuerbach ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Peuerbach_-_Schloss.JPG",
+      "created_from": "SEO_SEQUENCE.md item 516; seven-language city landing page"
     },
     {
       "id": "at-pinkafeld",
