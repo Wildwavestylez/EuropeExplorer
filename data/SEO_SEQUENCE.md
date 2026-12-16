@@ -523,7 +523,7 @@ První společně potvrzené destinace v pořadí výroby:
 506. Bad Ischl — HOTOVO
 507. Laakirchen — HOTOVO
 508. Hallstatt — HOTOVO
-509. Bad Goisern am Hallstättersee
+509. Bad Goisern am Hallstättersee — HOTOVO
 510. Ebensee am Traunsee
 511. St. Wolfgang im Salzkammergut
 512. Traunkirchen
