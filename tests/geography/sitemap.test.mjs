@@ -122,3 +122,13 @@ test("Schloss Hartheim is indexed in every supported locale",()=>{
  }
  assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/schloss-hartheim</loc>")).length,7,"all seven localized Schloss Hartheim URLs are present exactly once");
 });
+
+
+test("Windischgarsten is indexed in every supported locale",()=>{
+ for(const lang of locales){
+  const url="https://europe-explorer.org/"+lang+"/places/austria/windischgarsten";
+  assert.ok(sitemap.includes("<loc>"+url+"</loc>"),"missing sitemap URL "+url);
+  assert.equal(sitemap.split("<loc>"+url+"</loc>").length-1,1,"duplicate sitemap URL "+url);
+ }
+ assert.equal(locales.filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/austria/windischgarsten</loc>")).length,7,"all seven localized Windischgarsten URLs are present exactly once");
+});

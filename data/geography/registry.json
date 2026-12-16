@@ -1,7 +1,7 @@
 {
-  "registry_version": 1001,
+  "registry_version": 1002,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T13:30:00+01:00",
+  "updated_at": "2026-12-16T12:33:58.870Z",
   "supported_languages": [
     "cs",
     "de",
@@ -35399,7 +35399,53 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro historickou Marktgemeinde v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Dominantou a hlavním návštěvnickým bodem je benediktinské Stift Kremsmünster, založené roku 777 bavorským vévodou Tassilem III. Obec získala tržní práva roku 1489 od císaře Fridricha III. Klášterní areál patří k významným barokním komplexům Rakouska; mezi reprezentativní části patří klášterní kostel, knihovna, Kaisersaal, Schatzkammer s Tassilovým kalichem a Fischkalter. Hvězdárna byla vystavěna v letech 1749–1758 jako vědecké univerzální muzeum. Reprezentativní mapový bod 48.054806,14.129917 odpovídá areálu opatství; mapový deep link používá zoom 16. Hero fotografie: Aerial image of Kremsmünster Abbey (view from the southeast).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, preview 960×620, bez úprav. Zdroje: Marktgemeinde Kremsmünster – Tourismus https://www.kremsmuenster.ooe.gv.at/Tourismus ; Chronologie https://www.kremsmuenster.gv.at/Gemeinde_Service/Wissenswertes/Chronologie ; Stift Kremsmünster – Geschichte https://www.stift-kremsmuenster.at/klostergemeinschaft/geschichte/ ; Stift Kremsmünster – Kultur und Tourismus https://www.stift-kremsmuenster.at/kultur-tourismus ; Bundesdenkmalamt – Denkmalanlage Stift Kremsmünster https://www.bda.gv.at/dam/jcr%3A217aace0-d9c7-4373-9713-484ad292d55c/Kremsmuenster_Stift_Denkmalanlage.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Aerial_image_of_Kremsm%C3%BCnster_Abbey_%28view_from_the_southeast%29.jpg",
       "created_from": "SEO_SEQUENCE.md item 520; seven-language city landing page"
+    },
+    {
+      "id": "at-windischgarsten",
+      "name": "Windischgarsten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/windischgarsten",
+      "source_file": "functions/[lang]/places/austria/windischgarsten.js",
+      "coordinates": {
+        "lat": 47.721809,
+        "lon": 14.328436
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Windischgarsten",
+        "de": "Windischgarsten",
+        "en": "Windischgarsten",
+        "es": "Windischgarsten",
+        "fr": "Windischgarsten",
+        "it": "Windischgarsten",
+        "nl": "Windischgarsten"
+      },
+      "aliases": [
+        "Windischgarsten",
+        "Marktgemeinde Windischgarsten",
+        "Windischgarsten im Pyhrn-Priel",
+        "Windischgarsten, Oberösterreich",
+        "Windischgarsten, Upper Austria"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Marktgemeinde Windischgarsten v okrese Kirchdorf an der Krems, Horní Rakousko; nejde o mateřskou stránku pro okolní obce. Reprezentativní bod je historické tržiště/Marktplatz: 47.721809,14.328436. Obecní historie uvádí římskou stanici Gabromagus na Via Norica (2. až počátek 5. století), vznik správního dvorce kolem roku 800, pobyt císaře Fridricha Barbarossy na Květnou neděli 1170, tržní status doložený 1383, týdenní trh od 1444 a kostel sv. Jakuba z roku 1462. Windischgarsten je od roku 1964 Luftkurort. Leží v nadmořské výšce přibližně 602 m mezi Haller Mauern, Sengsengebirge a Totes Gebirge na okraji národního parku Kalkalpen, v regionu Pyhrn-Priel. Hero fotografie: Windischgarsten - Panorama in Richtung WSW.JPG, pohled z panoramatické věže na Wurbauerkogel na městečko a Totes Gebirge; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, preview 960×640, bez úprav. Zdroje: Marktgemeinde Windischgarsten – Daten und Fakten / Geschichte https://www.windischgarsten.at/Unsere_Gemeinde/Daten_und_Fakten ; Oberösterreich Tourismus – Windischgarsten https://www.oberoesterreich.at/oesterreich-stadt-ort/detail/430001041/windischgarsten-tradition-trifft-moderne.html ; Marktplatz coordinates https://www.outdooractive.com/de/poi/pyhrn-priel-region/marktplatz-windischgarsten-mit-marktbrunnen/804462017/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Windischgarsten_-_Panorama_in_Richtung_WSW.JPG",
+      "created_from": "SEO_SEQUENCE.md item 521; seven-language city landing page"
     }
   ],
-  "version": 884
+  "version": 885
 }
