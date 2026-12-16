@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-bad-ischl",
+      "name": "Bad Ischl",
+      "route": "/places/austria/bad-ischl",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.711186,
+        "lon": 13.623425
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Ischl",
+        "de": "Bad Ischl",
+        "en": "Bad Ischl",
+        "es": "Bad Ischl",
+        "fr": "Bad Ischl",
+        "it": "Bad Ischl",
+        "nl": "Bad Ischl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-gmunden",
       "name": "Gmunden",
       "route": "/places/austria/gmunden",
