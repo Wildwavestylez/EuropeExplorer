@@ -1,7 +1,7 @@
 {
-  "registry_version": 1045,
+  "registry_version": 1046,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T22:35:00.000Z",
+  "updated_at": "2026-12-16",
   "supported_languages": [
     "cs",
     "de",
@@ -37365,7 +37365,53 @@
       ],
       "editorial_notes": "Jezero Attersee a kulturní krajina Attergau v severním Salzkammergutu; neolitické kůlové osady jsou součástí UNESCO, region souvisí s Gustavem Klimtem a nabízí vodní sporty, turistiku i kulturní tradice. Mapový střed je orientační bod u jezera, zoom 12. Foto v nové stránce potřebuje následně ověřit přesný Wikimedia soubor a licenci.",
       "created_from": "SEO_SEQUENCE.md item 561; seven-language destination landing page"
+    },
+    {
+      "id": "at-mondsee-lake",
+      "name": "Mondsee – jezero a přírodní krajina",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mondsee-lake",
+      "source_file": "functions/[lang]/places/austria/mondsee-lake.js",
+      "coordinates": {
+        "lat": 47.8564,
+        "lon": 13.3493
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mondsee – jezero a přírodní krajina",
+        "de": "Mondsee – See und Naturlandschaft",
+        "en": "Lake Mondsee and its natural landscape",
+        "es": "Lago Mondsee y su paisaje natural",
+        "fr": "Lac de Mondsee et paysage naturel",
+        "it": "Lago Mondsee e paesaggio naturale",
+        "nl": "Mondsee en het natuurlijke landschap"
+      },
+      "aliases": [
+        "Mondsee lake",
+        "Lake Mondsee",
+        "Mondsee See",
+        "Mondsee Salzkammergut lake",
+        "Mondsee Naturraum"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace odlišná od městské stránky at-mondsee; jezero v severním Salzkammergutu, přibližně 11 km dlouhé, asi 14–17 km² podle zdroje a metodiky. Jižní břeh rámuje Drachenwand; koupání, plachtění, SUP, cyklistika a turistika. Evropská chráněná oblast Mondsee–Attersee, přírodní rezervace u ústí Fuschler Ache s mokřadními loukami, olšinami, vzácnými rostlinami a stanovišti ptáků a obojživelníků. Pravěké kůlové osídlení objeveno 1872; Mondsee kultura neolitu, archeologická lokalita součást UNESCO World Heritage od 2011. Mapový bod jezera: 47.8564, 13.3493. Hero photo: Drachenwand from Mondsee.jpg, Bernhard Frena, Wikimedia Commons, CC BY-SA 3.0, 2398×1104. Sources: https://www.austria.info/en-us/locations/mondsee/ ; https://mondsee.salzkammergut.at/en/sustainability/nature-experience-nature-reserves.html ; https://www.salzkammergut.at/en/oesterreich-poi/detail/430020878/nature-conservation-area-estuary-fuschler-ache.html ; https://whc.unesco.org/en/list/1363/ ; https://commons.wikimedia.org/wiki/File:Drachenwand_from_Mondsee.jpg",
+      "created_from": "SEO_SEQUENCE.md item 1581; separate seven-language natural-destination landing page"
     }
   ],
-  "version": 892
+  "version": 1046
 }
