@@ -23,6 +23,7 @@ const photo = 'https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Gro%C3%9F
 test('Heiligenblut am Großglockner is a standalone Carinthian city in the global network', () => {
   assert.ok(destination)
   assert.equal(destination.type, 'city')
+  assert.equal(destination.significance_tier, 'tier_3')
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, slug)
