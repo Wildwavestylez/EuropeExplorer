@@ -505,7 +505,7 @@ První společně potvrzené destinace v pořadí výroby:
 488. Eferding — HOTOVO
 489. Freistadt — HOTOVO
 490. Gmunden — HOTOVO
-491. Grieskirchen
+491. Grieskirchen — HOTOVO
 492. Kirchdorf an der Krems
 493. Perg
 494. Ried im Innkreis
