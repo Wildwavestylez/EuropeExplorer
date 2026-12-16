@@ -552,7 +552,7 @@ První společně potvrzené destinace v pořadí výroby:
 535. Bad Kreuzen – městečko, Burg Kreuzen a Wolfsschlucht — HOTOVO
 536. Obernberg am Inn — HOTOVO
 537. Aurolzmünster – včetně Schloss Aurolzmünster — HOTOVO
-538. Stift Reichersberg
+538. Stift Reichersberg — HOTOVO
 539. Haslach an der Mühl – včetně textilní tradice a muzeí
 540. Aigen-Schlägl – včetně Stift Schlägl
 541. Ulrichsberg
