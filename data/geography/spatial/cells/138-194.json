@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-garsten",
+      "name": "Garsten",
+      "route": "/places/austria/garsten",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.02222,
+        "lon": 14.4078
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garsten",
+        "de": "Garsten",
+        "en": "Garsten",
+        "es": "Garsten",
+        "fr": "Garsten",
+        "it": "Garsten",
+        "nl": "Garsten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-gmuend",
       "name": "Gmünd",
       "route": "/places/austria/gmuend",
