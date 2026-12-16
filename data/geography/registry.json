@@ -1,7 +1,7 @@
 {
-  "registry_version": 931,
+  "registry_version": 932,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T01:15:00Z",
+  "updated_at": "2026-12-16T02:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32112,6 +32112,53 @@
         "Meerauge Bodental"
       ],
       "editorial_notes": "Společná přírodní destinace spojující vysokohorské údolí Bodental, ledovcové jezírko Meerauge a horskou louku Märchenwiese v Karavankách. Meerauge leží přibližně 1 052 m n. m.; prohlubeň vznikla po roztátí ledovcového mrtvého ledu a jezírko je napájeno prameny vystupujícími na dně. Tyrkysové až modrozelené zbarvení souvisí se světlem a vlastnostmi vody. Místní pověst vypráví o povozu s voly, jehož jho se mělo objevit v Bledském jezeře. Hlavní fotografie: Ferlach Bodental Meerauge 20180624 03.jpg, Uoaei1, Wikimedia Commons, CC BY-SA 4.0, 1280×748. Zdroje: Stadtgemeinde Ferlach https://www.ferlach.at/system/web/zusatzseite.aspx?detailonr=225038134&menuonr=225038132&sprache=1 ; Kärnten Werbung https://www.kaernten.at/motorrad/sehenswertes/naturerlebnisse/meerauge-bodental/ ; Visit Klagenfurt https://www.visitklagenfurt.at/de/sehenswertes-und-ausfluege/ausflugsziele-in-der-umgebung/bodental/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Meerauge_20180624_03.jpg"
+    },
+    {
+      "id": "at-maria-saal",
+      "name": "Maria Saal – poutní areál a katedrála",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-saal",
+      "source_file": "functions/[lang]/places/austria/maria-saal.js",
+      "coordinates": {
+        "lat": 46.681147,
+        "lon": 14.346264
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Saal",
+        "de": "Maria Saal",
+        "en": "Maria Saal",
+        "es": "Maria Saal",
+        "fr": "Maria Saal",
+        "it": "Maria Saal",
+        "nl": "Maria Saal"
+      },
+      "aliases": [
+        "Dom zu Maria Saal",
+        "Maria Saaler Dom",
+        "Propstei- und Wallfahrtskirche Mariae Himmelfahrt",
+        "Church of the Assumption of Mary, Maria Saal",
+        "Maria Saal pilgrimage church",
+        "Gospa Sveta"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřské městské stránky; parent_id null a discovery_scope global. Poutní místo založené podle tradice biskupem Modestem kolem roku 767; hrob Modesta zůstává v kostele. Propstei doložena roku 1116. Současný pozdně gotický kostel a opevněný areál vznikaly v letech 1430–1459; po požáru roku 1669 následovala obnova. Zvon Maria Saalerin byl odlit roku 1687 a vysvěcen roku 1688. Areál uchovává římské kamenné reliéfy, gotické malby a řezby, barokní hlavní oltář a současnou křížovou cestu z roku 2018. Reprezentativní bod 46.681147,14.346264; mapový zoom 17. Hero fotografie: Holger Uwe Schmitt, \"Ein bekanntes Pilgerziel und ein historisches Wahrzeichen der Region\". 01.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://maria-saal.gv.at/buergerservice/kunst-kultur ; https://www.kaernten.at/reiseziele/orte/maria-saal/ ; https://www.kath-kirche-kaernten.at/pfarren/pfarre/C3060 ; https://www.bda.gv.at/dam/jcr:86e95d36-2065-40f8-8fbb-04e718f88334/Maria_Saal_Wallfahrtskirche_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:%22Ein_bekanntes_Pilgerziel_und_ein_historisches_Wahrzeichen_der_Region%22._01.jpg",
+      "created_from": "SEO_SEQUENCE.md item 449; seven-language standalone landmark page"
     }
   ],
   "version": 857
