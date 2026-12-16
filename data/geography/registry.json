@@ -1,7 +1,7 @@
 {
-  "registry_version": 971,
+  "registry_version": 972,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T08:40:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -33896,7 +33896,51 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 482",
       "editorial_notes": "Samostatná přírodní horská destinace v Lavanttalských Alpách v Korutanech; Saualpe je horský hřbet mezi údolími Lavanttal a Görtschitztal, nikoli město ani podstránka Wolfsbergu. Hřeben je přibližně 30 km dlouhý a až 25 km široký. Nejvyšším vrcholem je Ladinger Spitz (2 079 m); výrazný Gertrusk dosahuje 2 044 m. Krajinu charakterizují otevřené alpské louky, žulové skalní skupiny zvané Öfen a dvě malá horská jezírka Meeraugen. Turistické trasy vedou od Gießlhütte přes Offnerhütte a Wolfsberger Hütte k vrcholům; oblastí prochází také Eisenwurzenweg / Saualpen-Höhenweg. Reprezentativní souřadnice: Ladinger Spitz, 46.863360, 14.642870; mapový výřez zoom 13. Hero fotografie: LadingerSpitz Gertrusk Kienberg.jpg, autor Niki.L, Wikimedia Commons, CC BY-SA 4.0, ověřená varianta 1280×850. Zdroje: Saualpe Tourismus, https://saualpe.com/route/ ; Österreichs Wanderdörfer, https://www.wanderdoerfer.at/wanderweg/saualpe-giesslhuette-ladingerspitz/ ; Alpenverein Villach, https://www.alpenverein.at/villach/alben/2018gal/2018_08_18_Saualpe/index.php ; Wikimedia Commons file, https://commons.wikimedia.org/wiki/File:LadingerSpitz_Gertrusk_Kienberg.jpg ; Wikimedia Commons category, https://commons.wikimedia.org/wiki/Category:Saualpe"
+    },
+    {
+      "id": "at-eferding",
+      "name": "Eferding",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eferding",
+      "source_file": "functions/[lang]/places/austria/eferding.js",
+      "coordinates": {
+        "lat": 48.30858,
+        "lon": 14.02339
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eferding",
+        "de": "Eferding",
+        "en": "Eferding",
+        "es": "Eferding",
+        "fr": "Eferding",
+        "it": "Eferding",
+        "nl": "Eferding"
+      },
+      "aliases": [
+        "Eferding",
+        "Eferding, Oberösterreich",
+        "Eferding im Hausruckviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Horním Rakousku, nikoli mateřská stránka menších obcí ani samostatná stránka památky. Město leží severně od Dunaje v úrodné oblasti Eferdinger Becken. Osídlení je doloženo již v římské době; Eferding byl poprvé písemně zmíněn roku 1067 a městská práva získal roku 1222. Roku 1367 přešlo panství na hrabata ze Schaunbergu, od roku 1559 je spojeno s rodem Starhembergů. Stadtplatz si uchovává středověký půdorys; trojlodní městský kostel sv. Hippolyta byl přestavěn v pozdně gotickém stylu od roku 1451 a dokončen v základní podobě roku 1505. Zámek Starhemberg je další výraznou dominantou a sídlí v něm městské muzeum. Reprezentativní bod i mapový střed: Stadtplatz, 48.30858,14.02339, zoom 16. Hero fotografie: Eferding Stadtplatz-5142.jpg, autor Isiwal, Wikimedia Commons, CC BY-SA 4.0, ověřená varianta 1280×852. Zdroje: Stadtgemeinde Eferding – Geschichte von Eferding, https://eferding.at/Geschichte_von_Eferding ; Stadtgemeinde Eferding – Eferdings Kirchen, https://eferding.at/Unsere_Stadt/Wissenswertes/Geschichte_Leitbild/Eferdings_Kirchen ; Land Oberösterreich – Geschichte und Geografie, https://www.land-oberoesterreich.gv.at/141064.htm ; Donau Oberösterreich Tourismus – Eferding, https://www.donauregion.at/eferding.html ; Wikimedia Commons – Eferding Stadtplatz-5142.jpg, https://commons.wikimedia.org/wiki/File:Eferding_Stadtplatz-5142.jpg",
+      "created_from": "SEO_SEQUENCE.md item 488; seven-language city landing page"
     }
   ],
-  "version": 870
+  "version": 871
 }

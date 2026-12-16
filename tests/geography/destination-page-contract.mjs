@@ -9,6 +9,8 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/eferding.js', slug: '/places/austria/eferding', name: 'Eferding', lat: '48.30858', lon: '14.02339', mapLat: '48.30858', mapLon: '14.02339', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
   { file: 'austria/weissensee.js', slug: '/places/austria/weissensee', name: 'Weißensee', lat: '46.71795', lon: '13.29024', mapLat: '46.71795', mapLon: '13.29024', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bad-kleinkirchheim.js', slug: '/places/austria/bad-kleinkirchheim', name: 'Bad Kleinkirchheim', lat: '46.813762', lon: '13.792475', mapLat: '46.813762', mapLon: '13.792475', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/gmuend-in-kaernten.js', slug: '/places/austria/gmuend-in-kaernten', name: 'Gmünd in Kärnten', lat: '46.906370', lon: '13.534130', mapLat: '46.906370', mapLon: '13.534130', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
