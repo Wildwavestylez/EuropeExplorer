@@ -1,7 +1,7 @@
 {
-  "registry_version": 935,
+  "registry_version": 936,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T01:58:05Z",
+  "updated_at": "2026-12-16T02:14:07.256Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32300,6 +32300,51 @@
       ],
       "editorial_notes": "Samostatná městská destinace, nikoli podstránka některé z korutanských památek; parent_id null a discovery_scope global. Friesach se vyvinul z dvojitého tržiště kolem roku 1180 na území salcburského a gurkského panství. Význam získal díky obchodním cestám a těžbě stříbra; je spojen s mincí Friesacher Pfennig. První městské opevnění vznikalo v první polovině 13. století; historické jádro dodnes vymezují hradby, věže, brány a vodní příkop. Nad městem leží hradní areály Petersberg a Geiersberg, Virgilienberg připomíná církevní moc salcburských arcibiskupů. Současný projekt Burgbau Friesach demonstruje středověké stavební techniky bez moderních strojů. Reprezentativní bod historického centra 46.952139,14.405444; mapový zoom 16. Hero fotografie: Granary and city moat, Friesach.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×857. Zdroje: https://friesach.gv.at/ueber-die-gemeinde ; https://friesach.gv.at/buergerservice/tourismus ; https://www.kaernten.at/reiseziele/orte/friesach/ ; https://www.bda.gv.at/dam/jcr:85eec72f-652e-422f-aca0-987113876d05/Friesach_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:Granary_and_city_moat,_Friesach.jpg",
       "created_from": "SEO_SEQUENCE.md item 452; seven-language standalone city landing page"
+    },
+    {
+      "id": "at-althofen",
+      "name": "Althofen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/althofen",
+      "source_file": "functions/[lang]/places/austria/althofen.js",
+      "coordinates": {
+        "lat": 46.871648,
+        "lon": 14.470154
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Althofen",
+        "de": "Althofen",
+        "en": "Althofen",
+        "es": "Althofen",
+        "fr": "Althofen",
+        "it": "Althofen",
+        "nl": "Althofen"
+      },
+      "aliases": [
+        "Althofen",
+        "Altenhofen",
+        "Althofen in Kärnten",
+        "Althofen, Carinthia"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Korutanech, nikoli mateřská stránka pro okolní obce ani podstránka některé místní památky; parent_id null a discovery_scope global. Althofen leží na návrší nad Krappfeldem. Archeologické nálezy dokládají osídlení od neolitu a stopy doby bronzové a železné. Název Altenhofen je písemně doložen mezi lety 1041 a 1060; jako trh je Althofen doložen roku 1268 a roku 1307 byl trh přemístěn z Untermarktu na opevněný Thomasberg. Středověký význam města souvisel s obchodem se železem z revíru Hüttenberg; privilegium z roku 1381 upravovalo dovoz a prodej železa na Horním trhu. Mezi charakteristické památky patří gotický farní kostel sv. Tomáše z Canterbury na Thomasbergu, románský kostel sv. Cecílie v Untermarktu (počátky kolem roku 1200) a Annenturm z doby kolem roku 1300. Moderní průmyslovou historii připomíná Carl Auer von Welsbach a muzeum s originálními přístroji a rekonstruovanou laboratoří. Reprezentativní bod historického centra 46.871648,14.470154; mapový zoom 16. Hero fotografie: Altstadt von Althofen.jpg, Sinnerman, Wikimedia Commons, CC BY-SA 3.0, 1280×640. Zdroje: https://althofen.gv.at/unser-althofen/chronik ; https://althofen.gv.at/unser-althofen/ueber-die-gemeinde ; https://althofen.gv.at/buergerservice/museum ; https://www.kaernten.at/reiseziele/orte/althofen/ ; https://commons.wikimedia.org/wiki/File:Altstadt_von_Althofen.jpg",
+      "created_from": "SEO_SEQUENCE.md item 453; seven-language standalone city landing page"
     }
   ],
   "version": 857
