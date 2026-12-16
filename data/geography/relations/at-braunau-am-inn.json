@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-braunau-am-inn",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 96
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 99
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 106
+      }
+    ],
+    "de": [
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 96
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Markt Eisenstein",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 99
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Winterberg",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Bergreichenstein",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 106
+      }
+    ],
+    "en": [
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 96
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 99
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 106
+      }
+    ],
+    "es": [
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 96
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 99
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 106
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 96
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 99
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 106
+      }
+    ],
+    "it": [
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 96
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 99
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 106
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-linz",
+        "name": "Linz",
+        "route": "/places/austria/linz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 96
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 99
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "at-steyr",
+        "name": "Steyr",
+        "route": "/places/austria/steyr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 106
+      }
+    ]
+  }
+}
