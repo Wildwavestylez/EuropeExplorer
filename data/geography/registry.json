@@ -1,7 +1,7 @@
 {
-  "registry_version": 1030,
+  "registry_version": 1031,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T19:30:00.000Z",
+  "updated_at": "2026-12-16T19:50:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36738,7 +36738,56 @@
       ],
       "editorial_notes": "Samostatná městská destinace Losenstein v údolí Enže, okres Steyr-Land, Horní Rakousko; nejde o mateřskou stránku pro okolní obce ani o samostatnou stránku památky. Reprezentativní bod sídla 47.925970,14.432230; mapový výřez je vycentrován mezi historické jádro a hradní ostroh na 47.924900,14.434000, zoom 15. Hrad založili štýrští Otakarové kolem roku 1150, poprvé písemně doložen roku 1170. Roku 1252 získal Dietmar ze Steyru hrad a panství výměnou za město Steyr; jeho potomci přijali jméno Losenstein. Hrad byl opuštěn roku 1418, od poloviny 16. století chátral, roku 1692 přešel na Auerspergy a roku 1905 jej koupila Horní země k záchraně zdiva. Místní hřebíkářský cech měl řád už roku 1498. Hero fotografie: Losenstein - Burgruine.JPG, západní pohled na zříceninu hradu nad obcí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, thumbnail 1280×816. Zdroje: Burg Losenstein – Die Geschichte der Burg, https://www.burglosenstein.at/die-burg/die-geschichte-der-burg/ ; Gemeinde Losenstein – Zahlen und Fakten, https://www.losenstein.at/GEMEINDEAMT/Zahlen_und_Fakten ; Gemeinde Losenstein – Heimatbuch, https://losenstein.at/UNSER_LOSENSTEIN/Heimatbuch ; Bundesdenkmalamt – Denkmalliste Oberösterreich, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/O%C3%96_2024_5953POS_formatiert.pdf ; Wikimedia Commons – Losenstein - Burgruine.JPG, https://commons.wikimedia.org/wiki/File:Losenstein_-_Burgruine.JPG",
       "created_from": "SEO_SEQUENCE.md item 548; seven-language city landing page"
+    },
+    {
+      "id": "at-garsten",
+      "name": "Garsten",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/garsten",
+      "source_file": "functions/[lang]/places/austria/garsten.js",
+      "coordinates": {
+        "lat": 48.02222,
+        "lon": 14.4078
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garsten",
+        "de": "Garsten",
+        "en": "Garsten",
+        "es": "Garsten",
+        "fr": "Garsten",
+        "it": "Garsten",
+        "nl": "Garsten"
+      },
+      "aliases": [
+        "Garsten",
+        "Marktgemeinde Garsten",
+        "Garsten, Oberösterreich",
+        "Garsten Abbey",
+        "Stift Garsten",
+        "Benediktinerstift Garsten",
+        "Stiftskirche Garsten",
+        "Pfarrkirche Mariae Himmelfahrt Garsten"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Marktgemeinde Garsten v okrese Steyr-Land, Horní Rakousko; nejde o samostatnou památkovou stránku klášterního kostela. Reprezentativní bod sídla 48.022220,14.407800; mapový výřez míří na bývalý klášterní kostel a historické jádro na 48.021600,14.407900, zoom 16. Garstina je doložena kolem roku 985; Otakar II. založil kolem roku 1080 kolegiátní klášter, který byl roku 1107 přeměněn na benediktinské opatství. Barokní přestavba kostela a kláštera začala roku 1677; kostel navrhl Pietro Francesco Carlone, po jeho smrti pokračovali synové Carlo Antonio a Giovanni Battista, na klášterních budovách pracoval také Jakob Prandtauer. Kostel byl vysvěcen roku 1693; interiér zdobí štuky, fresky a nizozemské gobelíny. Losensteinská kaple uchovává náhrobky šlechtického rodu. Klášter byl zrušen roku 1787 a od poloviny 19. století slouží jeho budovy jako věznice; kostel zůstal farním chrámem. Hero fotografie: Garsten Ehem.Klosterkirche Am Platzl (01).JPG, západní pohled na barokní průčelí bývalého klášterního kostela; autor Bodory Thomas, úprava jasu a kontrastu Bede735, Wikimedia Commons, CC BY-SA 3.0, ověřený náhled 960×1280. Zdroje: Marktgemeinde Garsten – Geschichte, https://www.garsten.at/Garsten_einst_und_jetzt ; Marktgemeinde Garsten – Benediktinerstift, https://www.garsten.eu/Benediktinerstift ; Oberösterreich Tourismus – Stiftskirche Garsten, https://www.oberoesterreich.at/oesterreich-poi/detail/401980/stiftskirche-garsten.html ; Stadtarchiv Steyr – Kloster Garsten, https://sais.steyr.gv.at/index.php/kloster-garsten ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Garsten_Ehem.Klosterkirche_Am_Platzl_(01).JPG",
+      "created_from": "SEO_SEQUENCE.md item 549; seven-language city landing page"
     }
   ],
-  "version": 889
+  "version": 890
 }
