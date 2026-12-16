@@ -1,7 +1,7 @@
 {
-  "registry_version": 1036,
+  "registry_version": 1037,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T20:45:00.000Z",
+  "updated_at": "2026-12-16T21:05:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -36935,6 +36935,57 @@
       ],
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace Steyregg v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod města je historický Stadtplatz: 48.285847,14.373181, souřadnice doložené záznamem Forum OÖ Geschichte pro městský model na Stadtplatz 12. Mapový výřez je samostatně vystředěn na Schloss Steyregg, objektová poloha 48.286660,14.371910, zoom 16 (Wikimedia Commons geodata). Hrad je v městské kronice doložen kolem roku 1150; město získalo tržní právo roku 1282 a městská práva roku 1482. Hrad nad městem historicky střežil dunajské a traunské vodní cesty. Dva požáry v letech 1770 a 1778 zničily velkou část původního areálu; v letech 2002–2004 byl zámek rozšířen a přeměněn na kulturní a společenské centrum s rytířským sálem a historickou zámeckou kaplí. V historickém jádru se dochovaly části městských hradeb, brána a městské náměstí; historický zážitkový okruh má 20 zastavení. Hero fotografie: Steyregg - Schloss.JPG, jihozápadní pohled na Schloss Steyregg; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Stadtgemeinde Steyregg – Stadtgeschichte, https://steyregg.at/Leben_in_Steyregg/Stadtportrait/Geschichte ; Stadtgemeinde Steyregg – Schloss Steyregg, https://www.steyregg.at/Schloss_Steyregg ; Schloss Steyregg – Geschichte, https://www.schloss-steyregg.at/geschichte-2/ ; Historischer Erlebnisweg, https://steyregg.at/Historischer_Erlebnisweg_der_Stadt_Steyregg ; Forum OÖ Geschichte – Stadtmodell Steyregg, https://www.ooegeschichte.at/forschung/kleindenkmal/110560 ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Steyregg_-_Schloss.JPG"
+    },
+    {
+      "id": "at-ottensheim",
+      "name": "Ottensheim",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ottensheim",
+      "source_file": "functions/[lang]/places/austria/ottensheim.js",
+      "coordinates": {
+        "lat": 48.33217,
+        "lon": 14.17559
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ottensheim",
+        "de": "Ottensheim",
+        "en": "Ottensheim",
+        "es": "Ottensheim",
+        "fr": "Ottensheim",
+        "it": "Ottensheim",
+        "nl": "Ottensheim"
+      },
+      "aliases": [
+        "Ottensheim",
+        "Marktgemeinde Ottensheim",
+        "Ottensheim an der Donau",
+        "Ottensheim, Oberösterreich",
+        "Ottensheim, Upper Austria",
+        "Schloss Ottensheim",
+        "Marktplatz Ottensheim",
+        "Pfarrkirche St. Ägidius Ottensheim",
+        "Ottensheim ferry",
+        "Donaubad Ottensheim"
+      ],
+      "editorial_notes": "Samostatná městská destinace Marktgemeinde Ottensheim v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické jádro u farního kostela sv. Jiljí a Marktplatz: 48.332170,14.175590; poloha odpovídá geodatům kostela a bodu Marktplatz. Místo je písemně doloženo roku 1148; roku 1228 vévoda Leopold VI. potvrdil již existující tržní práva a udělil mýtní a celní svobody. Ottensheim je považován za nejstarší trh v Mühlviertelu. Zámek stojí na skalním ostrohu nad Dunajem; hrad byl od roku 1227 v držení Babenberků a roku 1527 jej Ferdinand I. daroval kancléři Niklasu Rabenhauptovi, který jej přestavěl na sídlo. Dnes je soukromý a veřejnosti nepřístupný. Pozdně gotický farní kostel sv. Jiljí se začal stavět roku 1467. Požár roku 1899 zničil přibližně 80 % budov městečka. Historický přívoz má dnešní podobu od roku 1964 a stále spojuje oba břehy; páteční trh na Marktplatz a promenáda u Dunaje patří k současnému životu města. Hero fotografie: Ottensheim - Ortsansicht (a).JPG, jihovýchodní pohled na město, Dunaj a Schloss Ottensheim v pozadí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Marktgemeinde Ottensheim – Ortsgeschichte, https://www.ottensheim.ooe.gv.at/system/web/fakten.aspx?detailonr=13403&menuonr=218489933&noseo=1 ; Marktgemeinde Ottensheim – Freizeitangebote/Schloss/Fähre, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Freizeitangebote ; Marktgemeinde Ottensheim – Pfarrkirche St. Ägidius, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Kirche ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Ottensheim_-_Ortsansicht_(a).JPG",
+      "created_from": "SEO_SEQUENCE.md item 553; seven-language city landing page"
     }
   ],
   "version": 890
