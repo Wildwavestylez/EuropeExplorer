@@ -1,7 +1,7 @@
 {
-  "registry_version": 940,
+  "registry_version": 941,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-16T23:59:45.000Z",
+  "updated_at": "2026-12-16T23:59:46.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -32541,6 +32541,54 @@
       "discovery_scope": "global",
       "created_from": "seo_sequence",
       "editorial_notes": "Samostatná stránka obce Weißensee, jejímž hlavním sídlem je Techendorf; současně vysvětluje vztah obce k jezeru Weißensee a Naturparku. Nejde o samostatnou stránku jezera ani o mateřskou stránku jiné obce. Reprezentativní souřadnice míří do Techendorfu (46.71795, 13.29024), hlavního sídla obce; mapový výřez zoom 14. Faktické údaje: jezero 11,7 km dlouhé, až 99 m hluboké, 23 km břehů zhruba ze dvou třetin nezastavěných; přírodní park vyhlášen 9. 5. 2006 a má přibližně 7 640 ha. Hero fotografie: Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kaernten.at/seen/weissensee/ ; https://www.weissensee.com/de/Summer-World/Outdoor-Relax-World/Naturpark ; https://www.naturparke.at/naturpark/kaernten/weissensee/ ; https://commons.wikimedia.org/wiki/File:Aerial_image_of_Wei%C3%9Fensee%2C_Carinthia_%28view_from_the_southeast%29.jpg"
+    },
+    {
+      "id": "at-bad-kleinkirchheim",
+      "name": "Bad Kleinkirchheim",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-kleinkirchheim",
+      "source_file": "functions/[lang]/places/austria/bad-kleinkirchheim.js",
+      "coordinates": {
+        "lat": 46.813762,
+        "lon": 13.792475
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kleinkirchheim",
+        "de": "Bad Kleinkirchheim",
+        "en": "Bad Kleinkirchheim",
+        "es": "Bad Kleinkirchheim",
+        "fr": "Bad Kleinkirchheim",
+        "it": "Bad Kleinkirchheim",
+        "nl": "Bad Kleinkirchheim"
+      },
+      "aliases": [
+        "Bad Kleinkirchheim, Kärnten",
+        "Bad Kleinkirchheim, Carinthia",
+        "Kleinkirchheim",
+        "Sankt Oswald",
+        "Thermalquelle St. Kathrein",
+        "Kathreinkapelle",
+        "Nockberge"
+      ],
+      "discovery_scope": "global",
+      "created_from": "SEO_SEQUENCE.md item 458; seven-language standalone city landing page",
+      "editorial_notes": "Samostatná městská stránka obce Bad Kleinkirchheim; nejde o mateřskou stránku jiného místa ani o samostatnou stránku termálních lázní. Reprezentativní bod je v centrální části obce (46.813762, 13.792475), mapový zoom 15. Obecní údaje: 74,05 km², 1 657 obyvatel (1/2025), 1 087 m n. m., devět sídel. První písemná zmínka o Chirchem je z roku 1166; kaple sv. Kateřiny nad termálním pramenem v části Bach byla postavena roku 1492. Bad Kleinkirchheim je známé také lyžařskými závody Světového poháru a Franzem Klammerem. Hero fotografie: Bkk st kathrein.jpg, Popie, Wikimedia Commons, CC BY-SA 3.0, 1677×1602. Zdroje: https://bad-kleinkirchheim.gv.at/unser-bad-kleinkirchheim/ueber-die-gemeinde ; https://www.visitcarinthia.at/destinations/places/bad-kleinkirchheim/ ; https://www.seeundberg.at/user_upload_BKK/user_upload/Dokumente/Pressetexte/Sommer_2020/2020_Sommer_Daten_Fakten_Bad_Kleinkirchheim.pdf ; https://commons.wikimedia.org/wiki/File:Bkk_st_kathrein.jpg"
     }
   ],
   "version": 858
