@@ -768,3 +768,5 @@ export default function App() {
     <footer><span>EUROPE EXPLORER</span><span>{u.footer}</span><span>© 2026</span></footer>
   </main>
 }
+
+// Harmless source marker to trigger a fresh Cloudflare Pages build.
