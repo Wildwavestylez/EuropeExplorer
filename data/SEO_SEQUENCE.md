@@ -569,7 +569,7 @@ První společně potvrzené destinace v pořadí výroby:
 552. Steyregg – historické město včetně Schloss Steyregg — HOTOVO
 553. Ottensheim – historické dunajské městečko — HOTOVO
 554. Pesenbachtal a Kerzenstein – společná přírodní destinace — HOTOVO
-555. Schwanenstadt
+555. Schwanenstadt — HOTOVO
 556. Attnang-Puchheim
 557. Mondsee – historické městečko včetně baziliky sv. Michaela, bývalého kláštera a muzeí
 558. St. Georgen im Attergau
