@@ -1530,5 +1530,15 @@ První společně potvrzené destinace v pořadí výroby:
 1517. St. Lorenzkirche Hof – nejstarší kostel města, písemně doložený již ve 13. století
 1518. Theater Hof – významná divadelní a kulturní instituce města s vlastním historickým příběhem
 1519. Bürgerpark Theresienstein Hof – rozsáhlý historický městský park s krajinářskou a zahradní hodnotou
+1520. Kronach – historické okresní město s mimořádně zachovalým centrem, rodiště malíře Lucase Cranacha staršího
+1521. Ludwigsstadt – historické pohraniční město na severu Frankenwaldu s tradičním centrem a železniční historií
+1522. Mitwitz – historický tržní městys s výraznou šlechtickou historií a vodním zámkem
+1523. Küps – historický tržní městys s pozoruhodným souborem šlechtických sídel a zámků
+1524. Wallenfels – historické město ve Frankenwaldu s tradicí voroplavby a dřevařského hospodářství
+1525. Teuschnitz – historické městečko ve Frankenwaldu s vlastní správní a církevní minulostí
+1526. Festung Rosenberg – rozsáhlá raně novověká pevnost nad Kronachem, významná obranná stavba někdejšího bamberského knížecího biskupství
+1527. Burg Lauenstein – středověký hrad nad údolím Loquitz u Ludwigsstadtu, s výraznou pohraniční a šlechtickou historií
+1528. Wasserschloss Mitwitz – významný vodní zámek spojený s rodem von Würtzburg a dějinami šlechty v Horních Frankách
+1529. Heunischenburg – archeologické opevnění z pozdní doby bronzové u Gehülz, mimořádná památka evropského pravěku
 <!-- SEQUENCE_END -->
 
