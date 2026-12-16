@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-hallstatt",
+      "name": "Hallstatt",
+      "route": "/places/austria/hallstatt",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5622,
+        "lon": 13.649
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hallstatt",
+        "de": "Hallstatt",
+        "en": "Hallstatt",
+        "es": "Hallstatt",
+        "fr": "Hallstatt",
+        "it": "Hallstatt",
+        "nl": "Hallstatt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-laakirchen",
       "name": "Laakirchen",
       "route": "/places/austria/laakirchen",

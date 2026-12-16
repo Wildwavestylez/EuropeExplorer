@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-hallstatt",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße a Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 59
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße und Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 59
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta High Alpine Road and Kölnbrein Dam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 59
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Carretera alpina de Malta y presa de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 59
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Route alpine de Malta et barrage de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 59
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Strada alpina di Malta e diga di Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 59
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße en Kölnbreindam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 59
+      }
+    ]
+  }
+}
