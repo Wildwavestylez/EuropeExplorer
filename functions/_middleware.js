@@ -39,6 +39,9 @@ function cacheableCopy(response) {
 export async function onRequest(context) {
   const request = context.request
   const url = new URL(request.url)
+  // Cloudflare Pages preview hosts must remain usable for QA, but must never
+  // compete with the canonical production domain in search indexes.
+  const isPagesPreview = url.hostname === 'pages.dev' || url.hostname.endsWith('.pages.dev')
   const isPublicSeoGet = request.method === 'GET'
     && SEO_HTML_PATH.test(url.pathname)
     && !request.headers.has('authorization')
@@ -55,7 +58,10 @@ export async function onRequest(context) {
       if (cache && typeof cache.match === 'function') {
         cacheKey = new Request(url.href, { method: 'GET' })
         const cached = await cache.match(cacheKey)
-        if (cached) return withHtmlBody(cached.body, cached, 'HIT')
+        if (cached) {
+          const cachedHtml = withHtmlBody(cached.body, cached, 'HIT')
+          return isPagesPreview ? withPreviewNoIndex(cachedHtml) : cachedHtml
+        }
         cacheStatus = 'MISS'
       } else {
         cache = null
@@ -73,12 +79,15 @@ export async function onRequest(context) {
   const contentType = response.headers.get('content-type') || ''
 
   if (!response.ok || !contentType.toLowerCase().includes('text/html')) {
-    return response
+    return isPagesPreview ? withPreviewNoIndex(response) : response
   }
 
   let html = await response.text()
   const headEnd = html.search(/<\/head\s*>/i)
-  if (headEnd < 0) return withHtmlBody(html, response, cacheStatus)
+  if (headEnd < 0) {
+    const output = withHtmlBody(html, response, cacheStatus)
+    return isPagesPreview ? withPreviewNoIndex(output) : output
+  }
 
   const hasUmami = html.includes(`data-website-id="${UMAMI_ID}"`)
   const hasControl = html.includes('src="/umami-control.js"')
@@ -102,5 +111,5 @@ export async function onRequest(context) {
     }
   }
 
-  return output
+  return isPagesPreview ? withPreviewNoIndex(output) : output
 }
