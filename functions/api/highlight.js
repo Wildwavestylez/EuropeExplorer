@@ -37,7 +37,7 @@ export async function onRequestGet(context) {
     }), {
       headers: {
         'content-type': 'application/json; charset=utf-8',
-        'cache-control': 'public, max-age=30, s-maxage=60, stale-while-revalidate=300',
+        'cache-control': 'no-store, no-cache, must-revalidate, max-age=0',
       },
     })
   } catch (error) {
