@@ -32,7 +32,7 @@ test('Bad Leonfelden localized stories, main-square photo attribution and Neares
     assert.ok(html.includes('lat=48.52265') && html.includes('lon=14.29294') && html.includes('zoom=16'), 'map deep link frames the historic centre for ' + locale)
     assert.ok(html.includes('id="related-title"') && html.includes('class="related-grid"'), 'nearest-destination section is rendered for ' + locale)
     assert.equal((html.match(/class="related-item"/g) || []).length, 8, 'exactly eight nearest destinations are rendered for ' + locale)
-    const story = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
+    const story = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
     assert.ok(story, 'Bad Leonfelden editorial story is present for ' + locale)
     const text = story[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     assert.ok(text.length >= 700 && text.length <= 800, locale + ' story length is ' + text.length)
