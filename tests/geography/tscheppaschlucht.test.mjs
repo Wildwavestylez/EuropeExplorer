@@ -31,7 +31,7 @@ test('Tscheppaschlucht is a standalone seven-language natural destination', asyn
     assert.ok(html.includes('creativecommons.org/licenses/by-sa/3.0/'), 'license link is present for ' + lang)
     assert.ok(html.includes('country=AT'), 'map deep link targets Austria for ' + lang)
     assert.ok(html.includes('lat=46.486400') && html.includes('lon=14.272200') && html.includes('zoom=14'), 'map deep link focuses the gorge for ' + lang)
-    assert.ok(html.includes('26') && html.includes('4.4'), 'distinctive gorge facts are present for ' + lang)
+    assert.ok(html.includes('26') && html.includes(lang === 'en' ? '4.4' : '4,4'), 'distinctive gorge facts are present for ' + lang)
     const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p[^>]*>([\s\S]*?)<\/p>/)
     assert.ok(storyMatch, 'editorial story is rendered for ' + lang)
     const story = storyMatch[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
