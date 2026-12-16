@@ -1,5 +1,5 @@
 {
-  "registry_version": 956,
+  "registry_version": 957,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-16",
   "supported_languages": [
@@ -33252,6 +33252,55 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 472",
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) v jižních Korutanech, nikoli mateřská stránka pro samostatné památky. Slovinský název: Dobrla vas. Někdejší klášter je poprvé doložen roku 1106; původně augustiniánský klášter, roku 1604 přešel k jezuitům, po zrušení řádu majetek nakonec získali benediktini ze St. Paul im Lavanttal. Areál s kostelem Nanebevzetí Panny Marie a arkádovým nádvořím je kulturním centrem. Konají se zde Südkärntner Sommerspiele a Jauntaler Salamifest. Přírodní rezervace Sablatnigmoor má přibližně 100 ha; oficiální regionální turistický portál uvádí 170 druhů ptáků, obojživelníků, hmyzu a vzácných rostlin. Blízko leží Gösselsdorfer See. Mapový střed: Stift Eberndorf / Kirchplatz, 46.592570,14.640700, zoom 17. Hero fotografie: Eberndorf, monastery 04.jpg, Ajznponar, Wikimedia Commons, CC0 1.0, 3200×1800. Zdroje: https://www.eberndorf.at/unsere-marktgemeinde/wissenswertes/geschichte ; https://www.eberndorf.info/das-stift/ ; https://www.kaernten.at/reiseziele/orte/eberndorf/ ; https://commons.wikimedia.org/wiki/File:Eberndorf,_monastery_04.jpg"
+    },
+    {
+      "id": "at-bad-eisenkappel",
+      "name": "Bad Eisenkappel",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-eisenkappel",
+      "source_file": "functions/[lang]/places/austria/bad-eisenkappel.js",
+      "coordinates": {
+        "lat": 46.486803,
+        "lon": 14.593232
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Eisenkappel",
+        "de": "Bad Eisenkappel",
+        "en": "Bad Eisenkappel",
+        "es": "Bad Eisenkappel",
+        "fr": "Bad Eisenkappel",
+        "it": "Bad Eisenkappel",
+        "nl": "Bad Eisenkappel"
+      },
+      "aliases": [
+        "Bad Eisenkappel",
+        "Eisenkappel",
+        "Železna Kapla",
+        "Železna Kapla-Bela",
+        "Eisenkappel-Vellach",
+        "Bad Eisenkappel/Železna Kapla",
+        "Bad Eisenkappel, Carinthia",
+        "Bad Eisenkappel, Austria"
+      ],
+      "created_from": "SEO_SEQUENCE.md item 473",
+      "editorial_notes": "Samostatná městská destinace: Bad Eisenkappel (slovinsky Železna Kapla), hlavní sídlo širší Marktgemeinde Eisenkappel-Vellach. Nejde o mateřskou stránku pro samostatné památky ani o stránku pro celé rozsáhlé obecní území. Název odvozen od kaple doložené kolem roku 1050; tržní osada se rozvinula při Seebergstraße a jako trh je doložena v letech 1267/68. Historický obchod se železem a solí, vodní železářské hamry od 15. století, později těžba rudy. Obec Vellach vznikla 1850, Eisenkappel přejmenováno 1890 a obce sloučeny 1939. Hlavní dominanty městského jádra: hlavní náměstí a pozdně gotický farní kostel sv. Michaela. Poutní kostel Maria Dorn je spojen s lidovou tradicí Kirchleintragen / Ante Pante, která se koná před Hromnicemi; místní tradice ji spojuje s povodní 1180. Obec je známá jako nejjižnější lázeňské a klimatické lázeňské místo Rakouska. Obirské jeskyně zpřístupněny veřejnosti roku 1987, zmiňovány jako přírodní zajímavost oblasti, bez samostatné SEO stránky. Mapový střed: Hauptplatz Bad Eisenkappel 46.486803,14.593232, zoom 17. Hero fotografie: Bad Eisenkappel Ortskern NW-Ansicht 07042022 2411.jpg, Johann Jaritz, Wikimedia Commons, CC BY-SA 4.0, 7360×4912. Zdroje: https://regionalinfo.at/gemeinden/eisenkappel-vellach/ ; https://www.kaernten.at/reiseziele/orte/bad-eisenkappel/ ; https://kulturdreieck-suedkaernten.at/Kulturstandorte/Bad_eisenkappel.html ; https://commons.wikimedia.org/wiki/File:Bad_Eisenkappel_Ortskern_NW-Ansicht_07042022_2411.jpg"
     }
   ],
   "version": 865
