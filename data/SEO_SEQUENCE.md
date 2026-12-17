@@ -1636,4 +1636,7 @@ První společně potvrzené destinace v pořadí výroby:
 1621. Schweinfurt – samostatné statutární město a správní sídlo Landkreis Schweinfurt, průmyslové a kulturní centrum regionu Main-Rhön
 1622. Gerolzhofen – největší město uvnitř Landkreis Schweinfurt, historické centrum jižní části okresu
 1623. Werneck – významné tržní městečko a rozsáhlé lokální centrum západní části okresu
+1624. Würzburg – samostatné statutární město a správní sídlo Landkreis Würzburg, významné historické a kulturní centrum Frank
+1625. Ochsenfurt – největší město uvnitř Landkreis Würzburg, historické město na Mohanu s dochovaným středověkým jádrem
+1626. Veitshöchheim – významné městečko na Mohanu, známé würzburskou rezidencí letních zahrad a kulturním areálem
 <!-- SEQUENCE_END -->
