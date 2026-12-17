@@ -18,10 +18,15 @@ function withPreviewNoIndex(response) {
 
 function withHtmlBody(body, response, cacheStatus, isPublicSeoResponse = false) {
   const headers = new Headers(response.headers)
-  // Keep the existing browser revalidation policy for every HTML response.
-  headers.set('cache-control', 'no-store, no-cache, must-revalidate, max-age=0')
-  headers.set('pragma', 'no-cache')
-  headers.set('expires', '0')
+  if (isPublicSeoResponse) {
+    headers.set('cache-control', SEO_HTML_CACHE_CONTROL)
+    headers.delete('pragma')
+    headers.delete('expires')
+  } else {
+    headers.set('cache-control', 'no-store, no-cache, must-revalidate, max-age=0')
+    headers.set('pragma', 'no-cache')
+    headers.set('expires', '0')
+  }
   if (cacheStatus) headers.set('x-ee-html-cache', cacheStatus)
   headers.delete('content-length')
   headers.delete('content-encoding')
@@ -52,7 +57,8 @@ export async function onRequest(context) {
   // Cloudflare Pages preview hosts must remain usable for QA, but must never
   // compete with the canonical production domain in search indexes.
   const isPagesPreview = url.hostname === 'pages.dev' || url.hostname.endsWith('.pages.dev')
-  const isPublicSeoGet = request.method === 'GET'
+  const isPublicSeoGet = !isPagesPreview
+    && request.method === 'GET'
     && SEO_HTML_PATH.test(url.pathname)
     && !request.headers.has('authorization')
     && !request.headers.has('cookie')
