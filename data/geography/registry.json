@@ -1,5 +1,5 @@
 {
-  "registry_version": 1072,
+  "registry_version": 1073,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -38857,6 +38857,50 @@
       ],
       "editorial_notes": "Okresní správní centrum Pinzgau v Salcbursku na břehu Zeller See, obecní údaje uvádějí cca 750 m n. m. a přibližně 10 tisíc obyvatel. V listinách 788/790 doloženo jako „Cella in Bisoncio“, klášterní osada, z níž se vyvinulo jméno Zell. Historické centrum leží na poloostrově/ výběžku formovaném potokem Schmittenbach; Stadtplatz, Vogtturm a farní kostel sv. Hippolyta tvoří výrazné jádro. Kostel má románské stavební části z 12.–13. století a pozdější gotické úpravy. Železniční spojení z roku 1875 významně podpořilo cestovní ruch, městská práva získal Zell am See roku 1928. Reprezentativní mapový bod historického centra 47.3230,12.7982; mapový výřez zoom 17. Hero fotografie Zell am See und Zeller See.jpg, autor touch.and.go, Wikimedia Commons, CC BY-SA 3.0, 1907×657, zachycuje centrum z jezera. Zdroje: https://www.zellamsee.eu/system/web/fakten.aspx?menuonr=218644972 ; https://www.zellamsee-kaprun.com/en/experience/zell-am-see/local-guide/historical-view ; https://www.zellamsee-kaprun.com/en/the-town-of-Zell-am-See ; https://www.zellamsee.salzburg.at/system/web/GetDocument.ashx?cts=1759236083&fileId=1535842 ; https://commons.wikimedia.org/wiki/File:Zell_am_See_und_Zeller_See.jpg",
       "created_from": "SEO_SEQUENCE.md item 595; seven-language district-town landing page"
+    },
+    {
+      "id": "at-golling-an-der-salzach",
+      "name": "Golling an der Salzach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/golling-an-der-salzach",
+      "source_file": "functions/[lang]/places/austria/golling-an-der-salzach.js",
+      "coordinates": {
+        "lat": 47.59724,
+        "lon": 13.16688
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Golling an der Salzach",
+        "de": "Golling an der Salzach",
+        "en": "Golling an der Salzach",
+        "es": "Golling an der Salzach",
+        "fr": "Golling an der Salzach",
+        "it": "Golling an der Salzach",
+        "nl": "Golling an der Salzach"
+      },
+      "aliases": [
+        "Golling an der Salzach",
+        "Golling",
+        "Golling, Salzburg, Austria"
+      ],
+      "editorial_notes": "Historické tržní městečko v údolí Salzachu, cca 40 km jižně od Salcburku, u strategické trasy průsmykem Lueg. Jméno Golling poprvé písemně doloženo 1241; archeologické nálezy z okolních výšin ukazují pravěké osídlení. Burg Golling byla ve 13. století zřízena salcburským arcibiskupem Eberhardem II. na skalním výběžku nad tržištěm jako strážní a správní sídlo; během selských povstání 16. století byla poškozena. Muzeum Burg Golling, založené 1969 a otevřené 1971, představuje přírodní a kulturní dějiny Salzachregionu; sbírky zahrnují fosilie, minerály, archeologické nálezy, lokální umění a historické hodiny. Reprezentativní mapový bod Burg Golling 47.59724,13.16688, zoom 17. Hero fotografie Golling - Burg.JPG, autor C. Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4125×2750, jižní pohled na hrad. Zdroje: https://www.burg-golling.at/13-burg/7-geschichte ; https://www.museumgolling.at/ ; https://www.golling.salzburg.at/Einrichtungen/Museum_Burg_Golling ; https://www.euregio-salzburg.info/objekt/golling/ ; https://commons.wikimedia.org/wiki/File:Golling_-_Burg.JPG",
+      "created_from": "SEO_SEQUENCE.md item 596; seven-language historical town landing page"
     }
   ],
   "version": 1055
