@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-trieben",
+      "name": "Trieben",
+      "route": "/places/austria/trieben",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.48716,
+        "lon": 14.47186
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trieben",
+        "de": "Trieben",
+        "en": "Trieben",
+        "es": "Trieben",
+        "fr": "Trieben",
+        "it": "Trieben",
+        "nl": "Trieben"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vordernberg",
       "name": "Vordernberg",
       "route": "/places/austria/vordernberg",
