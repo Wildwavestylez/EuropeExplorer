@@ -38251,7 +38251,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace v okrese Liezen ve Štýrsku. Admont leží v údolí Enns u vstupu do Gesäuse; benediktinské opatství založil roku 1074 salcburský arcibiskup Gebhard, knihovní sál navrhl Josef Hueber a knihovna přežila požár roku 1865. Vlastní sedmijazyčná landing page, globální scope.",
       "created_from": "SEO_SEQUENCE.md item 578; seven-language historical city landing page"
+    },
+    {
+      "id": "at-groebming",
+      "name": "Gröbming",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/groebming",
+      "source_file": "functions/[lang]/places/austria/groebming.js",
+      "coordinates": {
+        "lat": 47.439,
+        "lon": 13.901
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gröbming",
+        "de": "Gröbming",
+        "en": "Gröbming",
+        "es": "Gröbming",
+        "fr": "Gröbming",
+        "it": "Gröbming",
+        "nl": "Gröbming"
+      },
+      "aliases": [
+        "Gröbming",
+        "Marktgemeinde Gröbming",
+        "Gröbming, Steiermark",
+        "Gröbming, Styria",
+        "Gröbming, Austria"
+      ],
+      "editorial_notes": "Historické tržní městečko v údolí Enns ve Štýrsku. První statky doloženy od 11. století, salcburský urbář 1177, tržní a soudní práva historicky spojena se salcburským arcibiskupstvím. Farní kostel Nanebevzetí Panny Marie pozdně gotický 1459–1500; apoštolský křídlový oltář Lienharta Astla 1513–1523 je největší dochovaný ve Štýrsku. Železnice od 1875, mlékárenské družstvo 1902, počátky alpského turismu; Stoderzinken a Friedenskircherl jako výrazná krajinná a kulturní dominanta. Map point historické centrum/evangelický kostel 47.4390,13.9010, zoom 16. Hero photo Ev. Pfarrkirche Gröbming.jpg, Peter Lauppert, Wikimedia Commons, CC BY-SA 4.0. Sources: https://www.groebming.at/de/gemeinde/geschichte.php ; https://www.groebming.at/de/museum/markt-groebming/marktgeschichte.php ; https://www.groebming.at/de/museum/markt-groebming/katholische-kirche.php ; https://commons.wikimedia.org/wiki/File:Ev._Pfarrkirche_Gr%C3%B6bming.jpg",
+      "created_from": "SEO_SEQUENCE.md item 581; seven-language historical market town landing page"
     }
   ],
-  "version": 1051
+  "version": 1052
 }
