@@ -1770,8 +1770,4 @@ První společně potvrzené destinace v pořadí výroby:
 1756. Rastatt – Kreisstadt Landkreis Rastatt a největší město okresu, barokní rezidenční centrum s markraběcím zámkem, historickým jádrem a významnou kulturní i správní funkcí
 1757. Gaggenau – druhé největší město Landkreis Rastatt, průmyslové město v údolí Murg s automobilovou tradicí, muzeem Unimog a blízkostí přírodních tras Černého lesa
 1758. Bühl – třetí největší město Landkreis Rastatt, historické centrum na okraji Horního Rýna známé vinařstvím, ovocnářstvím a zachovalým městským jádrem
-1759. Heidelberg – správní sídlo Rhein-Neckar-Kreis, ačkoli je samostatným městem, světově proslulé historické univerzitní město s romantickým hradem, starým mostem a malebným centrem v údolí Neckaru
-1760. Weinheim – největší město Rhein-Neckar-Kreis, historické centrum se dvěma hrady, zámeckým parkem a polohou mezi Odenwaldem a Horním Rýnem
-1761. Sinsheim – významné město na východě okresu, známé technickým muzeem s rozsáhlou sbírkou historických vozidel a stadionem PreZero Arena
-1762. Schwetzingen – historické město známé barokním zámkem a rozsáhlými zámeckými zahradami, významným kulturním dědictvím a festivalovou tradicí
 <!-- SEQUENCE_END -->
