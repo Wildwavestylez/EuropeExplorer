@@ -135,7 +135,7 @@ for (const destination of TARGETS) {
     })
 
     const html = await response.text()
-    validateHtml(html, destination, lang, pathname)
+    validateHtml(html, destination, lang, destination.route)
     const output = path.join(PUBLIC, lang, destination.route.slice(1), 'index.html')
     fs.mkdirSync(path.dirname(output), { recursive: true })
     fs.writeFileSync(output, html, 'utf8')
