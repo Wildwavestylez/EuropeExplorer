@@ -1,5 +1,5 @@
 {
-  "registry_version": 1071,
+  "registry_version": 1072,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -38812,6 +38812,51 @@
       ],
       "editorial_notes": "Okresní město Lungau a historická Marktgemeinde v Salcbursku, přibližně 1 024 m n. m. Název Tamsweg/Taemswich písemně doložen v polovině 12. století; tržní význam potvrzen 1246, týdenní tržní privilegium 1416. Tržiště je hospodářským a správním centrem Lungau, tradiční obchod se solí a železem. Poutní kostel St. Leonhard na svahu Schwarzenbergu nad městem vybudován 1428–1433, gotický a historicky opevněný, s výraznými barevnými okny. Tamsweg je okresním správním centrem a součástí UNESCO Biosphärenpark Salzburger Lungau. Reprezentativní bod historického tržiště 47.1667,13.8100; mapový výřez zoom 16. Hero fotografie Tamsweg marktplatz.jpg, Arne Müseler / arne-mueseler.com, Wikimedia Commons CC BY-SA 3.0 Germany. Zdroje: https://www.lungau.at/en/region/places/tamsweg ; https://salzburg-erfahren.at/en/tour/tamsweg-through-time/ ; https://vs-tamsweg.salzburg.at/html/heimatkunde/heimatort/TamswegerKulturfuehrer.pdf ; https://commons.wikimedia.org/wiki/File:Tamsweg_marktplatz.jpg",
       "created_from": "SEO_SEQUENCE.md item 594; seven-language district-town landing page"
+    },
+    {
+      "id": "at-zell-am-see",
+      "name": "Zell am See",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/zell-am-see",
+      "source_file": "functions/[lang]/places/austria/zell-am-see.js",
+      "coordinates": {
+        "lat": 47.323,
+        "lon": 12.7982
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zell am See",
+        "de": "Zell am See",
+        "en": "Zell am See",
+        "es": "Zell am See",
+        "fr": "Zell am See",
+        "it": "Zell am See",
+        "nl": "Zell am See"
+      },
+      "aliases": [
+        "Zell am See",
+        "Zell/See",
+        "Zell im Pinzgau",
+        "Zell am See, Salzburg, Austria"
+      ],
+      "editorial_notes": "Okresní správní centrum Pinzgau v Salcbursku na břehu Zeller See, obecní údaje uvádějí cca 750 m n. m. a přibližně 10 tisíc obyvatel. V listinách 788/790 doloženo jako „Cella in Bisoncio“, klášterní osada, z níž se vyvinulo jméno Zell. Historické centrum leží na poloostrově/ výběžku formovaném potokem Schmittenbach; Stadtplatz, Vogtturm a farní kostel sv. Hippolyta tvoří výrazné jádro. Kostel má románské stavební části z 12.–13. století a pozdější gotické úpravy. Železniční spojení z roku 1875 významně podpořilo cestovní ruch, městská práva získal Zell am See roku 1928. Reprezentativní mapový bod historického centra 47.3230,12.7982; mapový výřez zoom 17. Hero fotografie Zell am See und Zeller See.jpg, autor touch.and.go, Wikimedia Commons, CC BY-SA 3.0, 1907×657, zachycuje centrum z jezera. Zdroje: https://www.zellamsee.eu/system/web/fakten.aspx?menuonr=218644972 ; https://www.zellamsee-kaprun.com/en/experience/zell-am-see/local-guide/historical-view ; https://www.zellamsee-kaprun.com/en/the-town-of-Zell-am-See ; https://www.zellamsee.salzburg.at/system/web/GetDocument.ashx?cts=1759236083&fileId=1535842 ; https://commons.wikimedia.org/wiki/File:Zell_am_See_und_Zeller_See.jpg",
+      "created_from": "SEO_SEQUENCE.md item 595; seven-language district-town landing page"
     }
   ],
   "version": 1055
