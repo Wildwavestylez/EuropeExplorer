@@ -22,7 +22,7 @@ function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
 
-const LANGS = const LANGS = {
+const LANGS = {
   "cs": {
     "locale": "cs_AT",
     "region": "Štýrsko",
