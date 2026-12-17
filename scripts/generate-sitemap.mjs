@@ -9,7 +9,7 @@ function generate(){
  const registry=JSON.parse(fs.readFileSync(REGISTRY,'utf8')), regions=JSON.parse(fs.readFileSync(REGIONS,'utf8'))
  const routes=new Set(registry.destinations.filter(d=>d.record_status==='active'&&['source_implemented','published'].includes(d.publication_status)&&d.route).map(d=>d.route))
  for(const region of regions.regions||[])if(region.route)routes.add(region.route)
- for(const route of ['/places/czechia','/places/austria','/places/italy','/places/slovakia','/places/vatican'])routes.add(route)
+ for(const route of ['/places/czechia','/places/austria','/places/italy','/places/slovakia','/places/vatican','/places/switzerland'])routes.add(route)
  const urls=[...new Set([ORIGIN+'/',...[...routes].flatMap(route=>LOCALES.map(locale=>ORIGIN+'/'+locale+route))].map(canonicalUrl).filter(Boolean))].sort(sortUrls)
  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>u===ORIGIN+'/'?'  <url><loc>'+escapeXml(u)+'</loc></url>':'  <url><loc>'+escapeXml(u)+'</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>').join('\n')+'\n</urlset>\n'
 }
