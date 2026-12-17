@@ -1,5 +1,5 @@
 {
-  "registry_version": 1133,
+  "registry_version": 1134,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -42360,6 +42360,56 @@
         "https://www.montafon.at/en/"
       ],
       "editorial_notes": "Silvretta je vysokohorský masiv a oblast na pomezí Vorarlberska, Tyrolska a Graubündenu. Silvretta-Stausee je nádrž na Ill ve výšce 2030 m u Bielerhöhe, součást energetického systému Vorarlberger Illwerke a výrazný turistický cíl na Silvretta-Hochalpenstraße. Reprezentativní bod 46.9169, 10.0926, zoom 13. Hero foto Silvretta-Stausee11.jpg, autor Nikater, public domain. Zdroje Wikimedia Commons a regionální turistické portály."
+    },
+    {
+      "id": "li-vaduz",
+      "name": "Vaduz",
+      "country_code": "LI",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/liechtenstein/vaduz",
+      "source_file": "seo-pages/places/liechtenstein/vaduz.js",
+      "coordinates": {
+        "lat": 47.141,
+        "lon": 9.5209
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vaduz",
+        "de": "Vaduz",
+        "en": "Vaduz",
+        "es": "Vaduz",
+        "fr": "Vaduz",
+        "it": "Vaduz",
+        "nl": "Vaduz"
+      },
+      "aliases": [
+        "Vaduz, Liechtenstein",
+        "Capital of Liechtenstein",
+        "Liechtenstein capital"
+      ],
+      "sources": [
+        "https://www.liechtenstein.li/en/country-and-people/country/municipalities/vaduz/",
+        "https://tourismus.li/en/",
+        "https://www.kunstmuseum.li/en/",
+        "https://www.landesmuseum.li/en/",
+        "https://commons.wikimedia.org/wiki/File:Vaduz_Castle.jpg"
+      ],
+      "editorial_notes": "Capital and political/cultural centre of Liechtenstein on the Rhine Valley. Vaduz Castle is the princely residence; the compact centre contains national museums, Städtle and vineyards, with Alpine walking routes nearby."
     }
   ],
   "version": 1108
