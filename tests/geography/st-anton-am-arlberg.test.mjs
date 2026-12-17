@@ -12,7 +12,7 @@ const photoIndex = readJson('../../data/geography/destination-photos.json')
 const destination = registry.destinations.find(item => item.id === 'at-st-anton-am-arlberg')
 const contract = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austria/st-anton-am-arlberg')
 function extractStory(html) {
-  const match = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
+  const match = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
   assert.ok(match, 'St. Anton editorial story must be rendered')
   return match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 }
