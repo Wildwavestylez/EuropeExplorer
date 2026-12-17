@@ -46,7 +46,9 @@ test('St. Gilgen has a unique registry entry, seven localized SSR pages, license
     assert.ok(html.includes('1712') && html.includes('1720') && html.includes('1767') && html.includes('1784'), locale + ' Mozart and parish history')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' global discovery section')
     for (const neighbour of relationShard.locales[locale]) assert.ok(html.includes('href="/' + locale + neighbour.route + '"'), locale + ' links to ' + neighbour.id)
-    const story = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)?.[1] || ''
+    const storyStart = html.indexOf('<p class="story-text">') + '<p class="story-text">'.length
+    const storyEnd = html.indexOf('</p>', storyStart)
+    const story = storyStart >= 0 && storyEnd >= storyStart ? html.slice(storyStart, storyEnd) : ''
     const plainStory = story.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     assert.ok(plainStory.length >= 700 && plainStory.length <= 800, locale + ' story length is ' + plainStory.length)
   }
