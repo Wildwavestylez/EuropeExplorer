@@ -40243,7 +40243,24 @@
         "it",
         "nl"
       ]
+    },
+    {
+      "id": "at-lienz",
+      "name": "Lienz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lienz",
+      "source_file": "functions/[lang]/places/austria/lienz.js",
+      "coordinates": {"lat": 46.8299, "lon": 12.7694},
+      "languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "editorial_notes": "Lienz, okresní město Východního Tyrolska na soutoku Drávy a Iselu. První zmínka jako Luenzina v 11. století, městská práva doložena 1242; středověká rezidence hrabat z Gorice. Schloss Bruck nad městem je hrad z 13. století a dnes muzeum s více než 20 000 předměty a archiváliemi. Liebburg s věžemi na Hauptplatz je charakteristickým prvkem centra; farní kostel St. Andrä s historickými náhrobky a freskami. Reprezentativní bod centrum/Hauptplatz: 46.8299, 12.7694; zoom 16. Hero fotografie: L03 823 Lienz, Hauptplatz.jpg, Falk2, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://lienz.gv.at/en/kultur/history ; https://lienz.gv.at/en/stadtverwaltung/responsibilities/schloss-bruck-fachbereich ; https://de.tiroltourismus.com/orte/lienz/ ; https://commons.wikimedia.org/wiki/File:L03_823_Lienz,_Hauptplatz.jpg"
     }
   ],
-  "version": 1095
+  "version": 1096
 }
