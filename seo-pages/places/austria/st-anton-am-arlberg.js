@@ -171,16 +171,16 @@ export async function onRequestGet({ params }) {
   const breadcrumb = '<nav aria-label="Breadcrumb" class="eyebrow">' +
     '<a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(t.country) + '</a>' +
     '<span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + escapeHtml(t.region) + '</a>' +
-    '<span aria-hidden="true">›</span><span aria-current="page">Nauders</span></nav>'
+    '<span aria-hidden="true">›</span><span aria-current="page">St. Anton am Arlberg</span></nav>'
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'TouristDestination',
-      name: 'Nauders',
+      name: 'St. Anton am Arlberg',
       containedInPlace: { '@type': 'AdministrativeArea', name: t.region },
       description: t.description,
       url: canonical,
-      geo: { '@type': 'GeoCoordinates', latitude: 46.891223, longitude: 10.501921 }
+      geo: { '@type': 'GeoCoordinates', latitude: 47.1275, longitude: 10.2687 }
     },
     {
       '@context': 'https://schema.org',
