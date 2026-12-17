@@ -239,6 +239,22 @@
             "minLength": 1,
             "pattern": "^[a-z0-9][a-z0-9-]*$",
             "description": "Stable local candidate group under the same parent hub (for example landmarks). Required when local_discovery_mode is nearest_eight; candidates must share both parent_id and this group."
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fr",
+                "it",
+                "nl"
+              ]
+            },
+            "uniqueItems": true,
+            "description": "Optional legacy language list retained in some destination records; supported_languages remains the canonical required field."
           }
         },
         "allOf": [
