@@ -16,7 +16,7 @@ jobs:
           fetch-depth: 0
       - name: Download and apply patch
         run: |
-          curl -fsSL -o prune.patch https://muse.ai/files/1000639366466689/2155700935049212/7rbsmyfu1zewz6u7kbxnsd72/sequence-prune.patch
+          curl -fsSL -o prune.patch https://muse.ai/files/1000639366466689/2361967370874703/h49axw2x2f8vzh515rjtsyns/sequence-prune2.patch
           git apply prune.patch
       - name: Commit
         run: |
