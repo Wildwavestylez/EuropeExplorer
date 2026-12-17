@@ -1,7 +1,7 @@
 {
   "registry_version": 1069,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T05:15:00.000Z",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -38680,7 +38680,51 @@
       ],
       "editorial_notes": "Historické město u Wallersee s tradicí kostela sv. Petra spojovanou se sv. Rupertem a rokem 696; tržní práva 1424, železnice 1860, spojení Seekirchen-Markt a Seekirchen-Land 1974, městský titul 24. 9. 2000. Dnes sídlo Bezirkshauptmannschaft Salzburg-Umgebung. Reprezentativní mapový bod: historické centrum/kolegiátní kostel 47.8956,13.1308. Hero fotografie: Seekirchen_am_wallersee.jpg, Arne Müseler, CC BY-SA 3.0. Oficiální adresa Bezirkshauptmannschaft: Dr. Hans Katschthaler Platz 1, 5201 Seekirchen am Wallersee.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "at-hallein",
+      "name": "Hallein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hallein",
+      "source_file": "functions/[lang]/places/austria/hallein.js",
+      "coordinates": {
+        "lat": 47.6833,
+        "lon": 13.1
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hallein",
+        "de": "Hallein",
+        "en": "Hallein",
+        "es": "Hallein",
+        "fr": "Hallein",
+        "it": "Hallein",
+        "nl": "Hallein"
+      },
+      "aliases": [
+        "Hallein",
+        "Hallein, Tennengau",
+        "Hallein, Salzburg, Austria"
+      ],
+      "editorial_notes": "Historické solné město a okresní správní centrum Tennengau v údolí Salzachu. Sídlo doloženo 1198, městská práva před 1232; středověké centrum se starými měšťanskými domy a salinickými stavbami. Solné doly Dürrnberg využívány Kelty v době železné; těžba později přinesla salcburským knížecím arcibiskupům bohatství, průmyslová výroba v Halleinu ukončena 1989. Reprezentativní bod 47.6833,13.1000; mapový výřez historické centrum, zoom 16. Hero fotografie Pfarrgasse Hallein.jpg, Edelmauswaldgeist, Wikimedia Commons, CC0 1.0. Zdroje: https://www.hallein.com/en/erleben/geschichte-hallein-duerrnberg/ ; https://www.hallein.com/en/ ; https://www.bda.gv.at/dam/jcr%3A6134df9c-0af4-46b7-bba2-735bb1ebcafe/Hallein_Altstadt_Ensemble.pdf ; https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=7003258 ; https://commons.wikimedia.org/wiki/File:Pfarrgasse_Hallein.jpg",
+      "created_from": "SEO_SEQUENCE.md item 592; seven-language district-town landing page"
     }
   ],
-  "version": 1053
+  "version": 1054
 }
