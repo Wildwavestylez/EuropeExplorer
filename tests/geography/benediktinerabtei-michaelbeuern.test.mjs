@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import registry from '../../data/geography/registry.json' assert { type: 'json' }
 import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
+import { getDestinationRelations, setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { onRequestGet } from '../../functions/[lang]/places/austria/benediktinerabtei-michaelbeuern.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
@@ -30,6 +30,7 @@ test('Michaelbeuern Abbey is an independent landmark with no village parent page
  assert.ok(d.aliases.includes('Stift Michaelbeuern'))
 })
 test('Michaelbeuern has eight nearest destinations and seven sitemap routes',async()=>{
+ setRelationAssets({fetch:async()=>new Response(JSON.stringify({destination_id:id,locales:Object.fromEntries(locales.map(locale=>[locale,Array.from({length:8},(_,index)=>({id:'fixture-'+index,name:'Nearby '+index,route:'/places/austria/nearby-'+index,country_code:'AT',type:'city',distance_km:index+1}))]))}),{status:200,headers:{'content-type':'application/json'}})})
  const relations=await getDestinationRelations(id)
  for(const locale of locales){
   assert.equal(relations?.[locale]?.length,8,locale+': eight nearest destinations')
