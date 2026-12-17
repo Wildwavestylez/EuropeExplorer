@@ -9,9 +9,10 @@ const page = { slug: '/places/austria/st-gilgen-am-wolfgangsee', name: 'St. Gilg
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
 const registry = readJson('../../data/geography/registry.json')
 const destinationPhotos = readJson('../../data/geography/destination-photos.json')
+const relationFixture = readJson('../../data/geography/relations/at-abtenau.json')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const languages = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-setRelationAssets({ fetch: async () => new Response(JSON.stringify({ destination_id: 'at-st-gilgen-am-wolfgangsee', locales: Object.fromEntries(languages.map(locale => [locale, []])) }), { status: 200, headers: { 'content-type': 'application/json' } }) })
+setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationFixture), { status: 200, headers: { 'content-type': 'application/json' } }) })
 
 test('St. Gilgen has a unique registry entry, seven localized SSR pages, licensed photo and map discovery', async () => {
   const destination = registry.destinations.find(item => item.id === 'at-st-gilgen-am-wolfgangsee')

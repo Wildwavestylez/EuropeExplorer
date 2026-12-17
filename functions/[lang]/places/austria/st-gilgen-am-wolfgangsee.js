@@ -33,7 +33,7 @@ const LANGS = {
     "support": "Prozkoumejte centrum St. Gilgen, kostel i okolní jezerní krajinu přímo v mapě Europe Exploreru.",
     "cta": "Prozkoumat na mapě",
     "storyTitle": "Mozartova rodina, kostel sv. Ägydia a poutní cesta přes jezero",
-    "imageAlt": "Barokní farní kostel sv. Ägydia a hřbitov v historickém St. Gilgen u Wolfgangsee",
+    "imageAlt": "Barokní farní kostel sv. Ägydia s gotickou věží a historickým hřbitovem ve St. Gilgen u Wolfgangsee",
     "factLabel": "Věděli jste?",
     "fact": "Anna Maria Pertl, Mozartova matka, se narodila ve St. Gilgen 25. prosince 1720.",
     "back": "Zpět na průvodce Rakouskem",
