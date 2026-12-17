@@ -1789,7 +1789,6 @@ První společně potvrzené destinace v pořadí výroby:
 1775. Darmstadt – samostatné statutární město obklopené Landkreis Darmstadt-Dieburg, významné vědecké a kulturní centrum s Mathildenhöhe UNESCO, rezidenčním palácem a historickým jádrem
 1776. Dieburg – Kreisstadt Landkreis Darmstadt-Dieburg, historické správní centrum s dochovaným starým městem, středověkými památkami a regionální funkcí
 1777. Groß-Umstadt – významné město východní části Landkreis Darmstadt-Dieburg, historické centrum s hrázděnými domy, renesanční radnicí a vinařskou tradicí Odenwaldské „Weininsel“
-1778. Fulda – Kreisstadt Landkreis Fulda, barokní a církevní centrum východního Hesenska s dómem, klášterním areálem, městským zámkem a významnou železniční funkcí
-1779. Hünfeld – druhé významné město Landkreis Fulda, regionální středisko Rhönu s historickým centrem, kulturními památkami a důležitou správní i pracovní funkcí
-1780. Künzell – významná obec Landkreis Fulda v bezprostředním zázemí Fuldy, regionální centrum s rekreačními možnostmi a přístupem do krajiny Rhön
+1778. Frankfurt am Main – samostatné statutární město v Regierungsbezirk Darmstadt, významná finanční a evropská dopravní metropole s ikonickým skyline, Main Tower, mrakodrapovou čtvrtí a panoramatem řeky Mohan
+1779. Frankfurt Altstadt – samostatná SEO stránka historického centra Frankfurtu, zaměřená na Römerberg, Römer, Kaiserdom, Paulskirche a nově obnovenou Neue Altstadt
 <!-- SEQUENCE_END -->
