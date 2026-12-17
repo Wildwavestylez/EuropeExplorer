@@ -1,7 +1,7 @@
 {
-  "registry_version": 1088,
+  "registry_version": 1089,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T11:00:00Z",
+  "updated_at": "2026-12-17T12:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39599,6 +39599,59 @@
       ],
       "editorial_notes": "Samostatná historická a poutní městská destinace v Lungau, nikoli mateřská stránka pro okolní obce ani landmark child. Mariapfarr je tradiční mariánské poutní místo a někdejší Mutterpfarre Lungau; obecní zdroj uvádí první zmínku 923 (ecclesia ad lungouve, pravděpodobně kostel sv. Vavřince v Althofenu), kostel a farní dvůr na návrší se vyvíjely v dalších etapách. Poutní bazilika Nanebevzetí Panny Marie vychází z románské stavby, v 15. století goticky přestavěné; fresky 13.–14. století byly odkryty roku 1946. Joseph Mohr působil jako pomocný kněz 1815–1817 a v Mariapfarr napsal roku 1816 text básně Stille Nacht; Franz Xaver Gruber složil melodii v Oberndorfu 1818. Poutní a Stille-Nacht muzeum má Mohr věnované části a církevní sbírky. Reprezentativní mapový bod: historické centrum a bazilika 47.1505,13.7445, zoom 17. Hero photo: Mariapfarr wallfahrtsbasilika kirche.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0; source and license verified. Sources: Mariapfarr municipal basilica/museum pages; Stille Nacht Society history and museum pages; Austrian UNESCO Commission; Wikimedia Commons image page. No parent page for small towns; global discovery scope.",
       "created_from": "SEO_SEQUENCE.md item 611; seven-language historical and pilgrimage destination landing page"
+    },
+    {
+      "id": "at-ramingstein",
+      "name": "Ramingstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ramingstein",
+      "source_file": "functions/[lang]/places/austria/ramingstein.js",
+      "coordinates": {
+        "lat": 47.07369,
+        "lon": 13.84302
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ramingstein",
+        "de": "Ramingstein",
+        "en": "Ramingstein",
+        "es": "Ramingstein",
+        "fr": "Ramingstein",
+        "it": "Ramingstein",
+        "nl": "Ramingstein"
+      },
+      "aliases": [
+        "Ramingstein",
+        "Burg Finstergrün",
+        "Silberbergwerk Ramingstein",
+        "Ramingstein, Lungau",
+        "Ramingstein, Salzburg, Austria"
+      ],
+      "sources": [
+        "https://www.ramingstein.at/Leben_in_Ramingstein/Vereine_Brauchtum/Sehenswuerdigkeiten/Silberbergwerk",
+        "https://www.burg-finstergruen.at/wissenswertes/geschichte/",
+        "https://www.salzburgerland.com/en/ramingstein/",
+        "https://www.salzburger.gv.at/fileadmin/SP-Dateien/umweltnaturwasser_/Documents/Umwelt/pdf-bergbaubericht.pdf",
+        "https://commons.wikimedia.org/wiki/File:Ramingstein_burg_finstergr%C3%BCn.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Lungau, globální discovery scope; ne landmark child. Ramingstein leží na východním okraji Salcburska u zúžení údolí Mur. Burg Finstergrün byla vybudována Rudolfem von Fohnsdorf v letech 1296/97 a poprvé písemně doložena jako hraniční pevnost 1300; v 15.–16. století pravděpodobně souvisela se správou dolování. Stříbronosný galenit se zde těžil doloženě od 1443; obecní zdroj uvádí přibližně 350 let významné těžby pro salcburské arcibiskupství. Po úpadku a požáru 1841 zůstala stará hradní část ruinou; Sándor Szápáry ji koupil 1899 a novodobý hrad vznikal od 1901 v historizujícím stylu. Reprezentativní mapový bod Burg Finstergrün / Ramingstein 47.07369,13.84302 zoom 16. Hero photo: Ramingstein burg finstergrün.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0; source and license verified. Sources: Gemeinde Ramingstein Silberbergwerk; Burg Finstergrün official history; SalzburgerLand destination portal; Salzburg state mining report; Wikimedia Commons image page. No parent page for small towns.",
+      "created_from": "SEO_SEQUENCE.md item 612; seven-language mining and castle destination landing page"
     }
   ],
   "version": 1083
