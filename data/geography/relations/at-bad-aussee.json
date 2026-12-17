@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-bad-aussee",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almtal – Almsee a Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almtal – Almsee und Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Alm Valley – Almsee and Cumberland Wildlife Park",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Valle del Alm – Almsee y Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Vallée de l’Alm – Almsee et Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Valle dell’Alm – Almsee e Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-almtal-almsee-cumberland-wildpark",
+        "name": "Almdal – Almsee en Cumberland Wildpark",
+        "route": "/places/austria/almtal-almsee-cumberland-wildpark",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}

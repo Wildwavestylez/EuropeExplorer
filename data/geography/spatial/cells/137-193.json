@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-bad-aussee",
+      "name": "Bad Aussee",
+      "route": "/places/austria/bad-aussee",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.61124,
+        "lon": 13.78598
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Aussee",
+        "de": "Bad Aussee",
+        "en": "Bad Aussee",
+        "es": "Bad Aussee",
+        "fr": "Bad Aussee",
+        "it": "Bad Aussee",
+        "nl": "Bad Aussee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-bad-goisern-am-hallstaettersee",
       "name": "Bad Goisern am Hallstättersee",
       "route": "/places/austria/bad-goisern-am-hallstaettersee",
