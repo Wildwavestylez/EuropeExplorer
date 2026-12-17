@@ -1615,4 +1615,7 @@ První společně potvrzené destinace v pořadí výroby:
 1600. Aschaffenburg – Kreisstadt Landkreis Aschaffenburg, historické město na Mohanu a významné centrum Bayerischer Untermain
 1601. Alzenau – největší další město Landkreis Aschaffenburg, historické centrum pod pohořím Spessart a významné sídlo v oblasti Kahlgrund
 1602. Großostheim – významné třetí město okresu, historické tržní městečko na západním okraji Spessartu
+1603. Bad Kissingen – Kreisstadt Landkreis Bad Kissingen, významné historické lázeňské město s kolonádami, lázeňskými parky a tradicí evropských panovnických návštěv
+1604. Hammelburg – největší další město okresu, historické vinařské město na Frankách Saale s dlouhou vojenskou a klášterní historií
+1605. Bad Brückenau – významné lázeňské město v jižní části okresu, s historickým lázeňským areálem a zámeckou architekturou
 <!-- SEQUENCE_END -->
