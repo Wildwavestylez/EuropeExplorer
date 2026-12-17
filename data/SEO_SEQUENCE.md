@@ -654,7 +654,7 @@ První společně potvrzené destinace v pořadí výroby:
 637. Stubaital – společná horská kulturní krajina včetně Neustiftu a Stubaiského ledovce — HOTOVO
 638. Wallfahrtskloster Maria Waldrast – historický poutní klášter pod Serles — HOTOVO
 639. Schloss Friedberg – historický hrad u Volders — HOTOVO
-640. St. Johann in Tirol – historické tržní město s děkanským kostelem Maria Himmelfahrt
+640. St. Johann in Tirol – historické tržní město s děkanským kostelem Maria Himmelfahrt — HOTOVO
 641. Hopfgarten im Brixental – historické tržní městečko s barokním kostelem sv. Jakuba a sv. Leonarda
 642. Brixen im Thale – historické tržní městečko v údolí Brixental
 643. Rattenberg – historické nejmenší město Rakouska, hradní zřícenina, augustiniánský klášter a sklářská tradice
