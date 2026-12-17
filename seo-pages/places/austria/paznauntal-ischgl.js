@@ -8,13 +8,13 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/tirol-region'
 const PHOTO = {
-  src: 'https://pid.volare.vorarlberg.at/o:40222',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ischgl_01.jpg?width=1280',
   filePage: 'https://pid.volare.vorarlberg.at/o:40222',
-  author: 'Sammlung Rhomberg, Vorarlberger Landesbibliothek',
-  license: 'CC BY 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
-  width: 3000,
-  height: 2000
+  author: 'Basotxerri',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  width: 1280,
+  height: 961
 }
 
 function escapeHtml(value = '') {
