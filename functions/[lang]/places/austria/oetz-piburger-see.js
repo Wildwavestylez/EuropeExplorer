@@ -8,7 +8,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/tirol'
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Piburger_See%2C_%C3%96tz%2C_Austria_%28Unsplash_unmA0TJr3r0%29.jpg/960px-Piburger_See%2C_%C3%96tz%2C_Austria_%28Unsplash_unmA0TJr3r0%29.jpg",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piburger_See%2C_%C3%96tz%2C_Austria_%28Unsplash_unmA0TJr3r0%29.jpg?width=960",
   "filePage": "https://commons.wikimedia.org/wiki/File:Piburger_See,_%C3%96tz,_Austria_(Unsplash_unmA0TJr3r0).jpg",
   "author": "Unsplash contributor (CC0 1.0; Commons file metadata)",
   "license": "CC0 1.0",
