@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regionRegistry from '../../data/geography/regions.json' assert { type: 'json' }
+const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
+const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
 import { resolveStaticSeoTargets, LOCALES } from './static-seo-targets.mjs'
 
 const ROOT = process.cwd()

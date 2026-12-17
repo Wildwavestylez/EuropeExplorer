@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
+const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 import { resolveStaticSeoTargets, missingStaticSeoTargetIds, LOCALES } from './static-seo-targets.mjs'
 
 // The static SEO subset is rendered through the existing page and discovery middleware at build time.
