@@ -7,9 +7,9 @@ const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = { cs:"Rakousko", de:"Österreich", en:"Austria", es:"Austria", fr:"Autriche", it:"Austria", nl:"Oostenrijk" };
 const CITY = { cs:"Innsbruck", de:"Innsbruck", en:"Innsbruck", es:"Innsbruck", fr:"Innsbruck", it:"Innsbruck", nl:"Innsbruck" };
 const PHOTO = {
-  src:"https://commons.wikimedia.org/wiki/Special:FilePath/Innsbruck%20and%20Nordkette.jpg?width=1600",
-  filePage:"https://commons.wikimedia.org/wiki/Category:Views_of_Innsbruck",
-  author:"Wikimedia Commons contributors",
+  src:"https://commons.wikimedia.org/wiki/Special:FilePath/Maria-Theresien-Stra%C3%9Fe_and_the_Nordkette_in_winter%2C_Innsbruck.jpg?width=1600",
+  filePage:"https://commons.wikimedia.org/wiki/File:Maria-Theresien-Stra%C3%9Fe_and_the_Nordkette_in_winter,_Innsbruck.jpg",
+  author:"Wilfredor",
   license:"Wikimedia Commons",
   licenseUrl:"https://commons.wikimedia.org/wiki/Category:Views_of_Innsbruck"
 };
