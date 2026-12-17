@@ -1,5 +1,5 @@
 {
-  "registry_version": 1057,
+  "registry_version": 1058,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -38114,6 +38114,51 @@
       ],
       "editorial_notes": "Historisches Zentrum des Ausseerlandes im steirischen Salzkammergut, eingebettet zwischen Totes Gebirge und Dachstein. Die Ortsgeschichte ist von Salzgewinnung und Handel geprägt; Oberer und Unterer Markt bilden die geschützte historische Ortsmitte (Ortsbildschutzgebiet seit 1986). Kurort seit 1868, Stadtrechte seit 1994; lebendige Trachten-, Musik-, Tanz- und Faschingstradition. Als geografischer Mittelpunkt Österreichs gilt der Ort seit einer Universitäts-Wien-Expertise von 1949. Repräsentativer Map-Punkt und Hero-Foto: südöstlicher Blick auf den Ortskern (47.61124, 13.78598).",
       "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "at-rottenmann",
+      "name": "Rottenmann",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/rottenmann",
+      "source_file": "functions/[lang]/places/austria/rottenmann.js",
+      "coordinates": {
+        "lat": 47.52334,
+        "lon": 14.35851
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rottenmann",
+        "de": "Rottenmann",
+        "en": "Rottenmann",
+        "es": "Rottenmann",
+        "fr": "Rottenmann",
+        "it": "Rottenmann",
+        "nl": "Rottenmann"
+      },
+      "aliases": [
+        "Rottenmann",
+        "Rottenmann, Steiermark",
+        "Rottenmann, Styria",
+        "Rottenmann, Austria"
+      ],
+      "editorial_notes": "Historische Stadt im Paltental, Österreichisches Bundesland Steiermark. Erster schriftlicher Nachweis 927 laut Stadtgemeinde. Heute sichtbarer Stadtkern als planmäßig angelegte mittelalterliche Stadt mit breiter Marktstraße und schmalen rechtwinklig abzweigenden Gassen; Stadtmauer mit vier Toren zu Beginn des 13. Jahrhunderts, südliches Burgtor als einzig erhaltenes Stadttor. Pfarrkirche St. Nikolaus ab 1266 erwähnt; 1320 bestätigt König Friedrich der Schöne Rottenmann Stadtrechte und Freiheiten wie Graz, Judenburg und Bruck. Historische Salzhandelsroute, Bergbau, Eisenverarbeitung und Augustiner-Chorherrenstift prägen die Ortsgeschichte. Repräsentativer Map-Punkt am Burgtor: 47.52334,14.35851; Zoom 16. Hero-Foto Rottenmann - Burgtor.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0; Foto und Lizenz auf Commons überprüft. Quellen: https://rottenmann.at/ueber-rottenmann/ ; https://rottenmann.at/historischer-rundgang/ ; https://www.umwelt.steiermark.at/cms/beitrag/10025531/686638/ ; https://commons.wikimedia.org/wiki/File:Rottenmann_-_Burgtor.JPG",
+      "created_from": "SEO_SEQUENCE.md item 578; seven-language historical city landing page"
     }
   ],
   "version": 1051
