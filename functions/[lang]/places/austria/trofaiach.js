@@ -3,8 +3,8 @@ import destinationPhotoIndex from '../../../../data/geography/destination-photos
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/austria/eisenerz'
-const DESTINATION_ID = 'at-eisenerz'
+const SLUG = '/places/austria/trofaiach'
+const DESTINATION_ID = 'at-trofaiach'
 const CENTER = { lat: '47.424843', lon: '15.009808', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Trofaiach historic town on the Styrian Iron Road: seven localized SSR variants and map deep link.
@@ -278,7 +278,7 @@ export async function onRequestGet({ params }) {
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const breadcrumb = '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + escapeHtml(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">Trofaiach</span></nav>'
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: 'Trofaiach', containedInPlace: { '@type': 'AdministrativeArea', name: t.region }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 47.424843, longitude: 15.009808 } },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Trofaiach', containedInPlace: { '@type': 'AdministrativeArea', name: t.region }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 47.424843, longitude: 15.009808 } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + COUNTRY_PATH },
       { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + REGION_PATH },
