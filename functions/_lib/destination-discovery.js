@@ -1,4 +1,15 @@
 import {getDestinationRelations} from "./relations-loader.js";
+import frascatiRelations from "../../data/geography/relations/it-frascati.json" assert { type: "json" };
+import anzioRelations from "../../data/geography/relations/it-anzio.json" assert { type: "json" };
+import litvinovRelations from "../../data/geography/relations/cz-litvinov.json" assert { type: "json" };
+import terezínRelations from "../../data/geography/relations/cz-terezin.json" assert { type: "json" };
+
+const LOCAL_RELATIONS = {
+ "it-frascati": frascatiRelations.locales,
+ "it-anzio": anzioRelations.locales,
+ "cz-litvinov": litvinovRelations.locales,
+ "cz-terezin": terezínRelations.locales
+};
 import regionRegistry from "../../data/geography/regions.json" assert { type: "json" };
 import destinationPhotos from "../../data/geography/destination-photos.json" assert { type: "json" };
 
