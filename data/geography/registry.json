@@ -1,7 +1,7 @@
 {
-  "registry_version": 1092,
+  "registry_version": 1093,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T10:00:00Z",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -39958,7 +39958,61 @@
         "Maria Alm, Austria"
       ],
       "editorial_notes": "Samostatná horská obec v Pinzgau pod masivem Steinernes Meer a Hochkönig; globální městská destinace, nikoli landmark child. Farní a poutní kostel Panny Marie je poprvé písemně doložen roku 1374; pozdně gotická stavba získala podobu kolem přelomu 15. a 16. století, v 18. století byla barokně upravena. Fresky z roku 1757, pozdně barokní hlavní oltář a milostná Madona s dítětem z roku 1636 souvisejí s živou mariánskou poutní tradicí. Věž má podle obecního zdroje 84 m. Reprezentativní mapový bod kostela 47.40487,12.90009, zoom 16. Hero fotografie: Pfarrkirche Maria Alm am Steinernen Meer Austria.JPG, Geert Van Pamel (Geertivp), Wikimedia Commons, CC BY-SA 4.0. Zdroje: obec Maria Alm – https://www.maria-alm.at/Unsere_Gemeinde/Der_Ort/Kirche ; obecní kronika – https://www.maria-alm.at/Unsere_Gemeinde/Wissenswertes/Chronik ; farnost – https://www.pfarre-mariaalm.at/geschichte ; https://www.pfarre-mariaalm.at/wallfahrt-maria-alm-am-steinernen-meer ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Pfarrkirche_Maria_Alm_am_Steinernen_Meer_Austria.JPG"
+    },
+    {
+      "id": "at-kaprun",
+      "name": "Kaprun",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kaprun",
+      "source_file": "functions/[lang]/places/austria/kaprun.js",
+      "coordinates": {
+        "lat": 47.2725,
+        "lon": 12.7598
+      },
+      "parent_id": "at-salzburg",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaprun",
+        "de": "Kaprun",
+        "en": "Kaprun",
+        "es": "Kaprun",
+        "fr": "Kaprun",
+        "it": "Kaprun",
+        "nl": "Kaprun"
+      },
+      "aliases": [
+        "Kaprun, Pinzgau",
+        "Kaprun, Salzburg, Austria",
+        "Burg Kaprun",
+        "Kitzsteinhorn",
+        "Maiskogel"
+      ],
+      "sources": [
+        "https://zellamsee-kaprun.at/en/the-town-of-Kaprun",
+        "https://www.kitzsteinhorn.at/en/service/backstage/press/kitzsteinhorn-pr15562",
+        "https://www.kitzsteinhorn.at/en/service/backstage/company/history",
+        "https://www.ski-kaprun.com/en/alpine-pioneering-spirit-at-the-kitzsteinhorn",
+        "https://www.kaprun.at/en",
+        "https://commons.wikimedia.org/wiki/File:Burg_Kaprun.jpg"
+      ],
+      "editorial_notes": "Samostatná horská obec v Pinzgau, globální městská destinace (nikoli landmark). Kaprun se z historické zemědělské obce proměnil v mezinárodní horské středisko. Burg Kaprun pravděpodobně pochází z 12. století; hrad chránil údolí a po zničení během selských povstání roku 1526 byl obnoven. Kitzsteinhorn v obci Kaprun dosahuje 3 203 m; v letech 1961–1965 zde vznikalo první rakouské ledovcové lyžařské středisko, otevřené v prosinci 1965. Moderní lanovkové propojení Maiskogelu s ledovcovou oblastí bylo dokončeno v letech 2017–2019. Reprezentativní mapový bod 47.2725,12.7598, zoom 15, centrum Kaprunu a hrad s přehledem údolí. Hero fotografie Burg Kaprun.jpg, autor Friedrich Fröbel, Wikimedia Commons, CC BY-SA 3.0, 960×720. Zdroje: Zell am See-Kaprun – https://zellamsee-kaprun.at/en/the-town-of-Kaprun ; Kitzsteinhorn – https://www.kitzsteinhorn.at/en/service/backstage/press/kitzsteinhorn-pr15562 ; https://www.kitzsteinhorn.at/en/service/backstage/company/history ; Ski Kaprun – https://www.ski-kaprun.com/en/alpine-pioneering-spirit-at-the-kitzsteinhorn ; Kaprun tourism – https://www.kaprun.at/en ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Burg_Kaprun.jpg",
+      "created_from": "SEO_SEQUENCE.md item 619; seven-language city landing page"
     }
   ],
-  "version": 1085
+  "version": 1093
 }
