@@ -1,7 +1,7 @@
 {
   "registry_version": 1108,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T12:00:00Z",
+  "updated_at": "2026-12-17T12:15:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40985,6 +40985,49 @@
         "St. Johann in Tirol, Austria"
       ],
       "editorial_notes": "Samostatná historická tržní obec v Leukentalu v okrese Kitzbühel, Tyrolsko; nejde o mateřskou stránku pro okolní obce ani landmark child. Osídlení údolí sahá do keltské doby, kdy se v oblasti Rerobichlu těžila měděná ruda. St. Johann je písemně doložen mezi 1150–1160 jako „sancti Johannis in Liuckentale“; do 1808 zde býval letní a pastorační sídlo biskupů z Chiemsee. V 16.–17. století prosperovala těžba mědi a stříbra, šachta Heilig-Geist na Rerobichlu dosahovala téměř 900 m. Tržní status od 1956. Děkanský farní kostel Maria Himmelfahrt vznikl 1723–1728 podle bavorského stavitele Abrahama Millauera, fresky Simon Benedikt Faistenberger, monumentální dvojvěžové průčelí známé jako „Dom des Leukentals“. Reprezentativní mapový bod kostel/historické centrum: 47.5224,12.4287, zoom 16. Hero fotografie: Dekanatspfarrkirche Mariae Himmelfahrt St. Johann in Tirol-6.jpg, Rufus46, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://en.tiroltourismus.com/orte/st-johann/ ; https://www.kitzbueheler-alpen.com/en/stjo/infra/a-z/deanery-parish-church.html ; https://www.edsbg.at/pfarre/st-johann-tirol/kirchen-kapellen/dekanatspfarrkirche ; https://commons.wikimedia.org/wiki/File:Dekanatspfarrkirche_Mariae_Himmelfahrt_St._Johann_in_Tirol-6.jpg"
+    },
+    {
+      "id": "at-hopfgarten-im-brixental",
+      "name": "Hopfgarten im Brixental",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hopfgarten-im-brixental",
+      "source_file": "functions/[lang]/places/austria/hopfgarten-im-brixental.js",
+      "coordinates": {
+        "lat": 47.4492,
+        "lon": 12.1567
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hopfgarten im Brixental",
+        "de": "Hopfgarten im Brixental",
+        "en": "Hopfgarten im Brixental",
+        "es": "Hopfgarten im Brixental",
+        "fr": "Hopfgarten im Brixental",
+        "it": "Hopfgarten im Brixental",
+        "nl": "Hopfgarten im Brixental"
+      },
+      "aliases": [
+        "Hopfgarten",
+        "Hopfgarten im Brixental, Tyrol",
+        "Hopfgarten im Brixental, Austria"
+      ],
+      "editorial_notes": "Samostatná historická tržní obec v údolí Brixental v Tyrolsku, nikoli mateřská stránka pro okolní obce ani stránka landmarku. Charakteristickou dominantou historického centra je barokní farní kostel sv. Jakuba a sv. Leonarda. Reprezentativní mapový bod: 47.4492, 12.1567, zoom 16. Samostatná landing page v sedmi jazycích."
     }
   ],
   "version": 1102
