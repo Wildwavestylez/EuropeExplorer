@@ -1630,4 +1630,7 @@ První společně potvrzené destinace v pořadí výroby:
 1615. Miltenberg – Kreisstadt Landkreis Miltenberg, mimořádně zachovalé historické město na Mohanu s hrázděnými domy
 1616. Erlenbach am Main – největší město okresu, významné regionální centrum na Mohanu
 1617. Obernburg am Main – historické město s římskými kořeny a důležitým centrem dolního údolí Mohanu
+1618. Bad Neustadt an der Saale – Kreisstadt Landkreis Rhön-Grabfeld, největší město okresu a regionální centrum na Fränkische Saale
+1619. Bad Königshofen im Grabfeld – druhé největší město okresu, historické lázeňské město v Grabfeldu
+1620. Mellrichstadt – třetí největší město okresu, historické centrum na řece Streu a významné severní regionální sídlo
 <!-- SEQUENCE_END -->
