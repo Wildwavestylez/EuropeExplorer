@@ -1871,4 +1871,7 @@ První společně potvrzené destinace v pořadí výroby:
 1857. Bad Neuenahr-Ahrweiler – Kreisstadt Landkreis Ahrweiler, dvojměstí s lázeňskou tradicí, historickým centrem a vinicemi v údolí Ahr
 1858. Remagen – druhé největší město Landkreis Ahrweiler, historické město na Rýně známé mostem Ludendorffbrücke a římským dědictvím
 1859. Sinzig – třetí největší město Landkreis Ahrweiler, historické centrum u Rýna s románskou bazilikou sv. Petra a přírodními oblastmi kolem ústí Ahr
+1860. Altenkirchen (Westerwald) – Kreisstadt Landkreis Altenkirchen, historické správní centrum Westerwaldu s tržištěm a kostelem sv. Jakuba
+1861. Betzdorf – největší město Landkreis Altenkirchen, železniční a regionální centrum v údolí Sieg
+1862. Wissen – druhé největší město Landkreis Altenkirchen, historické město na řece Sieg a centrum severní části Westerwaldu
 <!-- SEQUENCE_END -->
