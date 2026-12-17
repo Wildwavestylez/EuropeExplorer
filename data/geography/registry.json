@@ -1,7 +1,7 @@
 {
   "registry_version": 1097,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T10:15:00Z",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -40256,11 +40256,66 @@
       "indexing_status": "unknown",
       "route": "/places/austria/lienz",
       "source_file": "functions/[lang]/places/austria/lienz.js",
-      "coordinates": {"lat": 46.8299, "lon": 12.7694},
-      "languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "coordinates": {
+        "lat": 46.8299,
+        "lon": 12.7694
+      },
+      "languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "editorial_notes": "Lienz, okresní město Východního Tyrolska na soutoku Drávy a Iselu. První zmínka jako Luenzina v 11. století, městská práva doložena 1242; středověká rezidence hrabat z Gorice. Schloss Bruck nad městem je hrad z 13. století a dnes muzeum s více než 20 000 předměty a archiváliemi. Liebburg s věžemi na Hauptplatz je charakteristickým prvkem centra; farní kostel St. Andrä s historickými náhrobky a freskami. Reprezentativní bod centrum/Hauptplatz: 46.8299, 12.7694; zoom 16. Hero fotografie: L03 823 Lienz, Hauptplatz.jpg, Falk2, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://lienz.gv.at/en/kultur/history ; https://lienz.gv.at/en/stadtverwaltung/responsibilities/schloss-bruck-fachbereich ; https://de.tiroltourismus.com/orte/lienz/ ; https://commons.wikimedia.org/wiki/File:L03_823_Lienz,_Hauptplatz.jpg"
+    },
+    {
+      "id": "at-reutte",
+      "name": "Reutte",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/reutte",
+      "source_file": "functions/[lang]/places/austria/reutte.js",
+      "coordinates": {
+        "lat": 47.4902,
+        "lon": 10.7184
+      },
+      "languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "editorial_notes": "Reutte, okresní centrum Außerfern v Tyrolsku u řeky Lech. První bezpečná písemná zmínka 1278, původně osada související s Breitenwangem; význam rostl díky cestě přes Fernpass a historické solné trase. Most přes Lech z roku 1464, tržní práva udělena arcivévodou Zikmundem 5. 6. 1489. Historické Obermarkt a Untermarkt s měšťanskými domy, arkýři a Lüftlmalerei spojenými s rodinou Zeillerů; Grünes Haus je regionální muzeum. Reutte se stalo oficiální Stadtgemeinde v květnu 2024. V okolí je pevnostní soubor Ehrenberg a highline179, ale stránka zůstává o městě, nikoli o samostatné atrakci. Mapový bod centrum: 47.4902, 10.7184; zoom 16. Hero fotografie Reutte (Tirol).JPG, Kauk0r, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.reutte.at/Geschichte_des_Marktes_1 ; https://reutte.at/Leben_in_Reutte/Zahlen_und_Fakten/Daten_Zahlen_Fakten ; https://www.reutte.com/en/the-region/villages/reutte ; https://www.reutte.com/en/experience/culture-and-sights ; https://commons.wikimedia.org/wiki/File:Reutte_(Tirol).JPG"
     }
   ],
-  "version": 1096
+  "version": 1097
 }
