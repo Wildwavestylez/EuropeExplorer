@@ -158,7 +158,7 @@ export async function onRequestGet({ params }) {
   const breadcrumb = '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + escapeHtml(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">Seefeld in Tirol</span></nav>'
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'City', name: 'Seefeld in Tirol', containedInPlace: { '@type': 'AdministrativeArea', name: 'Tyrol, Austria' }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 47.3300, longitude: 11.1870 } },
-    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + COUNTRY_PATH }, { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + REGION_PATH }, { '@type': 'ListItem', position: 3, name: 'Seefeld in Tirol', item: canonical } ]
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + COUNTRY_PATH }, { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + REGION_PATH }, { '@type': 'ListItem', position: 3, name: 'Seefeld in Tirol', item: canonical } ] }
   ]
   const discovery = await destinationDiscoveryHtml(lang, DESTINATION_ID)
   const html = `<!doctype html><html lang="${lang}"><head>
