@@ -1,7 +1,7 @@
 {
-  "registry_version": 1096,
+  "registry_version": 1097,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T10:00:00Z",
+  "updated_at": "2026-12-17T10:15:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40208,6 +40208,32 @@
         "https://commons.wikimedia.org/wiki/File:Kufstein_seen_from_fortress.jpeg"
       ],
       "editorial_notes": "Samostatná městská destinace a okresní město v severovýchodním Tyrolsku u řeky Inn poblíž bavorské hranice. Pevnost doložena roku 1205; dobyta Maxmiliánem I. roku 1504 a rozšířena. Historické centrum a Römerhofgasse, Kaiserturm (historické vězení), Bürgerturm s Heldenorgel 4 948 píšťal, denní zvuk v poledne. Městský příběh zdůrazňuje strategickou polohu na vstupu do údolí Innu a vztahy Bavorsko–Tyrolsko. Mapa centrum 47.58333,12.16667 zoom 16. Fotografie Kufstein seen from fortress.jpeg, Wikimedia Commons, file source for attribution/licence. Official Kufsteinerland sources."
+    },
+    {
+      "id": "at-landeck",
+      "name": "Landeck",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/landeck",
+      "source_file": "functions/[lang]/places/austria/landeck.js",
+      "coordinates": {
+        "lat": 47.1392,
+        "lon": 10.5658
+      },
+      "languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
     }
   ],
   "version": 1095
