@@ -9,9 +9,9 @@ const COUNTRY = { cs:"Rakousko", de:"Österreich", en:"Austria", es:"Austria", f
 const REGION = { cs:"Salcbursko", de:"Salzburger Land", en:"Salzburg region", es:"región de Salzburgo", fr:"région de Salzbourg", it:"regione di Salisburgo", nl:"Salzburg" };
 const CITY = { cs:"Hallein", de:"Hallein", en:"Hallein", es:"Hallein", fr:"Hallein", it:"Hallein", nl:"Hallein" };
 const PHOTO = {
-  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Hallein_Altstadt.jpg?width=1600",
-  filePage: "https://commons.wikimedia.org/wiki/File:Hallein_Altstadt.jpg",
-  author: "Unknown", license: "Unknown", licenseUrl: "https://commons.wikimedia.org/"
+  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Pfarrgasse_Hallein.jpg?width=1600",
+  filePage: "https://commons.wikimedia.org/wiki/File:Pfarrgasse_Hallein.jpg",
+  author: "Edelmauswaldgeist", license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 };
 
 const LANGS = {
