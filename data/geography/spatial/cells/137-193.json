@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-abtenau",
+      "name": "Abtenau",
+      "route": "/places/austria/abtenau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5639,
+        "lon": 13.3465
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Abtenau",
+        "de": "Abtenau",
+        "en": "Abtenau",
+        "es": "Abtenau",
+        "fr": "Abtenau",
+        "it": "Abtenau",
+        "nl": "Abtenau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-almtal-almsee-cumberland-wildpark",
       "name": "Almtal – Almsee a Cumberland Wildpark",
       "route": "/places/austria/almtal-almsee-cumberland-wildpark",
