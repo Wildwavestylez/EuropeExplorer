@@ -1895,4 +1895,7 @@ První společně potvrzené destinace v pořadí výroby:
 1881. Bitburg – Kreisstadt Eifelkreis Bitburg-Prüm, historické centrum s radnicí a tržištěm, pivovarnickou tradicí a významnou regionální funkcí v jižní Eifeli
 1882. Prüm – druhé největší město Eifelkreis Bitburg-Prüm, historické centrum s benediktinským opatstvím a bazilikou sv. Salvátora, obklopené krajinou Eifelu
 1883. Speicher – třetí největší město Eifelkreis Bitburg-Prüm, historické regionální centrum v údolí Kyll s tradiční keramikou a polohou v jižní Eifeli
+1884. Germersheim – Kreisstadt Landkreis Germersheim, historické pevnostní město na Rýně s barokním půdorysem, muzeem a významnou regionální funkcí
+1885. Wörth am Rhein – druhé největší město Landkreis Germersheim, průmyslové a přístavní centrum na Rýně s rozsáhlou říční krajinou
+1886. Kandel – třetí nejlidnatější město Landkreis Germersheim, historické regionální centrum v jižní Falci s tržištěm a okolní zemědělskou krajinou
 <!-- SEQUENCE_END -->
