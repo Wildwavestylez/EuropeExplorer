@@ -639,7 +639,7 @@ První společně potvrzené destinace v pořadí výroby:
 622. Imst – okresní město — HOTOVO
 623. Kitzbühel – okresní město — HOTOVO
 624. Kufstein – okresní město — HOTOVO
-625. Landeck – okresní město
+625. Landeck – okresní město — HOTOVO
 626. Lienz – okresní město Východního Tyrolska
 627. Reutte – okresní město
 628. Schwaz – okresní město
