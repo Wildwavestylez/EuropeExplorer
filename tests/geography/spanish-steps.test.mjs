@@ -1,10 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/italy/rome/spanish-steps.js");
+const route=await import("../../seo-pages/places/italy/rome/spanish-steps.js");
 function storyText(html,lang){
  const start=html.indexOf('<section class="story"');
  const h=html.indexOf("</h2>",start),p=html.indexOf("<p>",h),end=html.indexOf("</p>",p);
@@ -49,6 +49,6 @@ test("Spanish Steps image appears in nearby landmark cards",async()=>{
  const rendered=await response.text();
  assert.match(rendered,/id="destination-local-landmarks"/);
  assert.doesNotMatch(rendered,/id="destination-discovery"/);
- const cards=await import("../../functions/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-st-peters-square"));
+ const cards=await import("../../seo-pages/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-st-peters-square"));
  assert.match(cards,/Spanish_steps_Rome_Italy/);
 });

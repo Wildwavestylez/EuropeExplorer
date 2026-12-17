@@ -3,13 +3,13 @@ import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import castleRelations from "../../data/geography/local-relations/sk-lupciansky-hrad.json" with { type: "json" };
 import hronsekRelations from "../../data/geography/local-relations/sk-hronsek.json" with { type: "json" };
-import { getLocalLandmarkRelations } from "../../functions/_lib/local-relations-loader.js";
-import { localLandmarkDiscoveryHtml } from "../../functions/_lib/local-cluster-discovery.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { getLocalLandmarkRelations } from "../../seo-pages/_lib/local-relations-loader.js";
+import { localLandmarkDiscoveryHtml } from "../../seo-pages/_lib/local-cluster-discovery.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { readFileSync } from "node:fs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/slovakia/lupciansky-hrad.js");
+const route=await import("../../seo-pages/places/slovakia/lupciansky-hrad.js");
 const destination=registry.destinations.find(d=>d.id==="sk-lupciansky-hrad");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
 test("Ľupčiansky hrad has seven localized SSR landmark pages",async()=>{
@@ -49,7 +49,7 @@ test("Ľupčiansky hrad and Hronsek form the local Banská Bystrica landmark pai
  assert.ok(hubCards.includes("1280px-Hrad_%C4%BDup%C4%8Da_-_centr%C3%A1lna_%C4%8Das%C5%A5_hradn%C3%A9ho_are%C3%A1lu_-_2021.jpg"));
 });
 test("Banská Bystrica retains its separate global nearest-eight section",async()=>{
- const cityRoute=await import("../../functions/[lang]/places/slovakia/banska-bystrica.js");
+ const cityRoute=await import("../../seo-pages/places/slovakia/banska-bystrica.js");
  const cityHtml=await (await cityRoute.onRequestGet({params:{lang:"cs"}})).text();
  const rendered=await onRequest({request:new Request("https://europe-explorer.org/cs/places/slovakia/banska-bystrica"),next:async()=>new Response(cityHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
  const html=await rendered.text();

@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/nova-bana.js";
-import pageContent from "../../functions/_data/nova-bana-page.json" assert { type: "json" };
+import { onRequestGet } from "../../seo-pages/places/slovakia/nova-bana.js";
+import pageContent from "../../seo-pages/_data/nova-bana-page.json" with { type: "json" };
 import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { getDestinationRelations } from "../../functions/_lib/relations-loader.js";
 

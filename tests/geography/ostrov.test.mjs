@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import destinationPhotos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/ostrov.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import destinationPhotos from '../../data/geography/destination-photos.json' with { type: 'json' }
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/ostrov.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 const locales=['cs','de','en','es','fr','it','nl'],slug='/places/czechia/ostrov'
 const lat='50.305926',lon='12.939067',mapLat='50.3046564',mapLon='12.9398539'

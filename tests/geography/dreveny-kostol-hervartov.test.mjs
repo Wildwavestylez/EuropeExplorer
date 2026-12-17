@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/dreveny-kostol-hervartov.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/dreveny-kostol-hervartov.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 const ID='sk-dreveny-kostol-hervartov',SLUG='/places/slovakia/dreveny-kostol-hervartov',LAT='49.246944',LON='21.205'
 const PHOTO_PAGE='https://commons.wikimedia.org/wiki/File:Hervartov,_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_z_Asy%C5%BCu_(HB5).jpg'
@@ -12,7 +12,7 @@ const matches=registry.destinations.filter(item=>item.id===ID||item.route===SLUG
 test('Hervartov wooden church is an independent global landmark, not a village hub',()=>{
  assert.equal(matches.length,1);assert.ok(destination);assert.equal(destination.name,'Dřevěný kostel v Hervartově')
  assert.equal(destination.type,'landmark');assert.equal(destination.parent_id,null);assert.equal(destination.discovery_scope,'global')
- assert.equal(destination.route,SLUG);assert.equal(destination.source_file,'functions/[lang]/places/slovakia/dreveny-kostol-hervartov.js')
+ assert.equal(destination.route,SLUG);assert.equal(destination.source_file,'seo-pages/places/slovakia/dreveny-kostol-hervartov.js')
  assert.deepEqual(destination.coordinates,{lat:Number(LAT),lon:Number(LON)});assert.deepEqual(destination.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  assert.equal(destination.publication_status,'source_implemented');assert.equal(destination.deployment_verified,false)
 })

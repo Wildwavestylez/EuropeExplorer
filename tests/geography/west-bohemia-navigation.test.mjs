@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../functions/_lib/west-bohemia-navigation.js'
+import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../seo-pages/_lib/west-bohemia-navigation.js'
 import relationsData from './relation-shard-fixture.mjs';const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen', 'cz-prestice', 'cz-plasy', 'cz-rokycany', 'cz-tachov']
 
@@ -32,7 +32,7 @@ test('destination navigation renders generated geographic relationships, not a f
 test('current West Bohemia destination routes use shared regional navigation helpers', async () => {
   const pages = ['cheb.js', 'karlovy-vary.js', 'marianske-lazne.js', 'plzen.js', 'prestice.js', 'plasy.js', 'rokycany.js', 'tachov.js']
   for (const file of pages) {
-    const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
+    const source = fs.readFileSync(new URL('../../seo-pages/places/czechia/' + file, import.meta.url), 'utf8')
     assert.match(source, /westBohemiaBreadcrumb/)
     assert.match(source, /westBohemiaRelated/)
   }

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as gmuendRequest } from "../../functions/[lang]/places/austria/gmuend.js";
+import { onRequestGet as gmuendRequest } from "../../seo-pages/places/austria/gmuend.js";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const registry = readJson("../../data/geography/registry.json");
@@ -11,7 +11,7 @@ const registrySchema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
 const regionsSchema = readJson("../../data/geography/regions.schema.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/gmuend.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/gmuend.js", import.meta.url), "utf8");
 
 function visibleText(value) {
   return value.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
@@ -36,7 +36,7 @@ test("Gmünd is registered as a global Lower Austrian city destination", () => {
   assert.ok(["source_implemented", "published"].includes(destination.publication_status));
   assert.equal(destination.deployment_verified, true);
   assert.equal(destination.route, "/places/austria/gmuend");
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/gmuend.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/gmuend.js");
   assert.deepEqual(destination.coordinates, { lat: 48.772891, lon: 14.985475 });
   assert.equal(destination.parent_id, null);
   assert.deepEqual(destination.supported_languages, languages);

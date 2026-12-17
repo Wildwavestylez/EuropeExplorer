@@ -1,10 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
-import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
+import {localClusterDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/italy/rome/trastevere.js");
+const route=await import("../../seo-pages/places/italy/rome/trastevere.js");
 
 test("Trastevere renders seven complete localized neighbourhood pages",async()=>{
  for(const lang of locales){

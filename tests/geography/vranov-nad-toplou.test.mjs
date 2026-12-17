@@ -14,7 +14,7 @@ function extractStory(html) {
 }
 
 test('Vranov nad Topľou localized pages, map link, photo attribution and editorial stories satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/slovakia/vranov-nad-toplou.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/slovakia/vranov-nad-toplou.js', import.meta.url))
   for (const locale of locales) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Vranov nad Topľou returns HTTP 200 for ' + locale)

@@ -21,7 +21,7 @@ const SHARDS = new Map(TARGETS.map(([id]) => [
 ]))
 const ROUTES = new Map(await Promise.all(TARGETS.map(async ([id, slug]) => [
   id,
-  await import('../../functions/[lang]/places/austria/' + slug + '.js')
+  await import('../../seo-pages/places/austria/' + slug + '.js')
 ])))
 setRelationAssets({
   fetch: async request => {

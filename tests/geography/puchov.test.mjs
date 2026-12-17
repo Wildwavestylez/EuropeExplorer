@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/puchov.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/puchov.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slovakia/puchov')

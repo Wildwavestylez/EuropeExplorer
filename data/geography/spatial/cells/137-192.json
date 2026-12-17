@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-brixen-im-thale",
+      "name": "Brixen im Thale",
+      "route": "/places/austria/brixen-im-thale",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4504,
+        "lon": 12.251
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brixen im Thale",
+        "de": "Brixen im Thale",
+        "en": "Brixen im Thale",
+        "es": "Brixen im Thale",
+        "fr": "Brixen im Thale",
+        "it": "Brixen im Thale",
+        "nl": "Brixen im Thale"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-heiligenblut-am-grossglockner",
       "name": "Heiligenblut am Großglockner",
       "route": "/places/austria/heiligenblut-am-grossglockner",
@@ -65,6 +96,68 @@
         "fr": "Retenues alpines de Kaprun",
         "it": "Bacini alpini di Kaprun",
         "nl": "Hoogalpiene stuwmeren van Kaprun"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-hopfgarten-im-brixental",
+      "name": "Hopfgarten im Brixental",
+      "route": "/places/austria/hopfgarten-im-brixental",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4492,
+        "lon": 12.1567
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hopfgarten im Brixental",
+        "de": "Hopfgarten im Brixental",
+        "en": "Hopfgarten im Brixental",
+        "es": "Hopfgarten im Brixental",
+        "fr": "Hopfgarten im Brixental",
+        "it": "Hopfgarten im Brixental",
+        "nl": "Hopfgarten im Brixental"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-kaisertal-kaisergebirge",
+      "name": "Kaisertal und Kaisergebirge",
+      "route": "/places/austria/kaisertal-kaisergebirge",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.595,
+        "lon": 12.25
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaisertal a Kaisergebirge",
+        "de": "Kaisertal und Kaisergebirge",
+        "en": "Kaisertal and Kaisergebirge",
+        "es": "Kaisertal y Kaisergebirge",
+        "fr": "Kaisertal et Kaisergebirge",
+        "it": "Kaisertal e Kaisergebirge",
+        "nl": "Kaisertal en Kaisergebirge"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
@@ -220,6 +313,37 @@
         "fr": "Maria Alm am Steinernen Meer",
         "it": "Maria Alm am Steinernen Meer",
         "nl": "Maria Alm am Steinernen Meer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-mariastein",
+      "name": "Mariastein",
+      "route": "/places/austria/mariastein",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.52673,
+        "lon": 12.0533
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mariastein",
+        "de": "Mariastein",
+        "en": "Mariastein",
+        "es": "Mariastein",
+        "fr": "Mariastein",
+        "it": "Mariastein",
+        "nl": "Mariastein"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

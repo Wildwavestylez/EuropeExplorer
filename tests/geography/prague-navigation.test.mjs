@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import { pragueBreadcrumb, pragueBreadcrumbSchema, pragueRelated } from '../../functions/_lib/prague-navigation.js'
+import { pragueBreadcrumb, pragueBreadcrumbSchema, pragueRelated } from '../../seo-pages/_lib/prague-navigation.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const currentId = 'cz-prague-castle'
@@ -35,7 +35,7 @@ test('Prague Castle renders exactly the generated eight nearest destinations in 
 })
 
 test('Prague Castle page uses the shared Prague navigation helpers', async () => {
-  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/castle.js', import.meta.url), 'utf8')
+  const source = fs.readFileSync(new URL('../../seo-pages/places/czechia/prague/castle.js', import.meta.url), 'utf8')
   assert.match(source, /pragueBreadcrumb\(lang\)/)
   assert.match(source, /pragueBreadcrumbSchema\(lang\)/)
   assert.match(source, /pragueRelated\(lang, 'cz-prague-castle'\)/)
@@ -43,7 +43,7 @@ test('Prague Castle page uses the shared Prague navigation helpers', async () =>
 
 
 test('Wenceslas Square page uses shared Prague navigation and generated nearest destinations', async () => {
-  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/wenceslas-square.js', import.meta.url), 'utf8')
+  const source = fs.readFileSync(new URL('../../seo-pages/places/czechia/prague/wenceslas-square.js', import.meta.url), 'utf8')
   assert.match(source, /pragueBreadcrumb\(lang, 'cz-prague-wenceslas-square'\)/)
   assert.match(source, /pragueBreadcrumbSchema\(lang, 'cz-prague-wenceslas-square'\)/)
   assert.match(source, /pragueRelated\(lang, 'cz-prague-wenceslas-square'\)/)
@@ -60,7 +60,7 @@ test('Wenceslas Square page uses shared Prague navigation and generated nearest 
 
 
 test('Charles Bridge page uses shared Prague navigation and generated nearest destinations', async () => {
-  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/charles-bridge.js', import.meta.url), 'utf8')
+  const source = fs.readFileSync(new URL('../../seo-pages/places/czechia/prague/charles-bridge.js', import.meta.url), 'utf8')
   assert.match(source, /pragueBreadcrumb\(lang,ID\)/)
   assert.match(source, /pragueBreadcrumbSchema\(lang,ID\)/)
   assert.match(source, /pragueRelated\(lang,ID\)/)

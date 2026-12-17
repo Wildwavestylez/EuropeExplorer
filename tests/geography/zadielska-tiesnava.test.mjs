@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/zadielska-tiesnava.js'
-import page from '../../functions/_data/zadielska-tiesnava-page.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/zadielska-tiesnava.js'
+import page from '../../seo-pages/_data/zadielska-tiesnava-page.json' with { type: 'json' }
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const slug='/places/slovakia/zadielska-tiesnava'
@@ -31,7 +31,7 @@ test('Zádielska tiesňava is a standalone global natural destination',()=>{
  assert.equal(d.type,'natural_place')
  assert.equal(d.country_code,'SK')
  assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/zadielska-tiesnava.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/zadielska-tiesnava.js')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.publication_status,'published')

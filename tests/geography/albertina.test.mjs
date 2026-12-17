@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-albertina.json" with {type:"json"};
-import {onRequestGet} from "../../functions/[lang]/places/austria/albertina.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {onRequestGet} from "../../seo-pages/places/austria/albertina.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/albertina",destination=registry.destinations.find(d=>d.id==="at-albertina");
 test("Albertina has seven complete localized SSR pages",async()=>{

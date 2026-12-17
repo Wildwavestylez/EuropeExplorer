@@ -1,9 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {onRequestGet as memorialGet} from "../../functions/[lang]/places/austria/mauthausen-memorial.js";
-import {onRequestGet as mauthausenGet} from "../../functions/[lang]/places/austria/mauthausen.js";
+import {onRequestGet as memorialGet} from "../../seo-pages/places/austria/mauthausen-memorial.js";
+import {onRequestGet as mauthausenGet} from "../../seo-pages/places/austria/mauthausen.js";
 import {buildLocalLandmarkRelations} from "../../scripts/geography/generate-local-relations.mjs";
-import registry from "../../data/geography/registry.json" assert {type:"json"};
+import registry from "../../data/geography/registry.json" with {type:"json"};
 
 const locales=["cs","de","en","es","fr","it","nl"];
 const id="at-mauthausen-memorial";

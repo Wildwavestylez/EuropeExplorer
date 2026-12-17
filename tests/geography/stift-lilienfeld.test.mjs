@@ -4,12 +4,12 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-stift-lilienfeld.json" with {type:"json"};
-import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
 import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
-import {onRequestGet} from "../../functions/[lang]/places/austria/stift-lilienfeld.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {onRequestGet} from "../../seo-pages/places/austria/stift-lilienfeld.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
-import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {localLandmarkDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/stift-lilienfeld",destination=registry.destinations.find(d=>d.id==="at-stift-lilienfeld");
 const names={"cs":"Cisterciácký klášter Lilienfeld","de":"Zisterzienserstift Lilienfeld","en":"Lilienfeld Abbey","es":"Abadía cisterciense de Lilienfeld","fr":"Abbaye cistercienne de Lilienfeld","it":"Abbazia cistercense di Lilienfeld","nl":"Cisterciënzerabdij Lilienfeld"};
 test("Lilienfeld Abbey has seven localized SSR pages and local landmark membership",async()=>{

@@ -4,11 +4,11 @@ import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import regions from '../../data/geography/regions.json' with { type: 'json' }
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 import { readFileSync } from 'node:fs'
 
-const route = await import('../../functions/[lang]/places/austria/steyregg.js')
+const route = await import('../../seo-pages/places/austria/steyregg.js')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const destination = registry.destinations.find(item => item.id === 'at-steyregg')
 const region = regions.regions.find(item => item.id === 'at-upper-austria')
@@ -42,7 +42,7 @@ test('Steyregg is an independent global city destination in Upper Austria', () =
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
   assert.equal(destination.route, slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/steyregg.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/steyregg.js')
   assert.deepEqual(destination.coordinates, { lat:48.285847, lon:14.373181 })
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')

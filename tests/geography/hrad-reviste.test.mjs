@@ -2,13 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import relations from "../../data/geography/local-relations/sk-hrad-reviste.json" with {type:"json"};
-import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
-import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {localLandmarkDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 import {readFileSync} from "node:fs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/slovakia/hrad-reviste.js");
+const route=await import("../../seo-pages/places/slovakia/hrad-reviste.js");
 const destination=registry.destinations.find(d=>d.id==="sk-hrad-reviste");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
 test("Revište Castle has seven localized SSR landmark pages in Žarnovica's local cluster",async()=>{

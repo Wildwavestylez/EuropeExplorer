@@ -22,7 +22,7 @@ test('Sankt Margarethen renders seven localized pages, verified quarry photo and
   assert.ok(destination, 'Sankt Margarethen exists in the canonical destination registry')
   assert.equal(destination.country_code, 'AT')
   assert.equal(destination.route, '/places/austria/sankt-margarethen-im-burgenland')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/sankt-margarethen-im-burgenland.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/sankt-margarethen-im-burgenland.js')
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.coordinates, { lat: 47.802953, lon: 16.606156 })
@@ -32,7 +32,7 @@ test('Sankt Margarethen renders seven localized pages, verified quarry photo and
   for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
   assert.deepEqual(photoIndex.photos['at-sankt-margarethen-im-burgenland'], { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/St._Margarethen_Quarry%2C_20220425_0853_4933.jpg/1280px-St._Margarethen_Quarry_20220425_0853_4933.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:St._Margarethen_Quarry,_20220425_0853_4933.jpg', author: 'Jakub Hałun', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }, 'verified hero photo metadata is in the destination photo index')
 
-  const route = await import(new URL('../../functions/[lang]/places/austria/sankt-margarethen-im-burgenland.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/austria/sankt-margarethen-im-burgenland.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')

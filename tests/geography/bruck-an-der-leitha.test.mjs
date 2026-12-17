@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as bruckRequest } from "../../functions/[lang]/places/austria/bruck-an-der-leitha.js";
+import { onRequestGet as bruckRequest } from "../../seo-pages/places/austria/bruck-an-der-leitha.js";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const registry = readJson("../../data/geography/registry.json");
@@ -11,7 +11,7 @@ const registrySchema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
 const regionsSchema = readJson("../../data/geography/regions.schema.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/bruck-an-der-leitha.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/bruck-an-der-leitha.js", import.meta.url), "utf8");
 const photoUrl = "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bruck_an_der_Leitha_-_Schloss_Prugg_%283%29.JPG";
 
 function visibleText(value) {
@@ -35,7 +35,7 @@ test("Bruck an der Leitha is registered as a global Lower Austrian city", () => 
   assert.equal(destination.publication_status, "published");
   assert.equal(destination.deployment_verified, true);
   assert.equal(destination.route, "/places/austria/bruck-an-der-leitha");
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/bruck-an-der-leitha.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/bruck-an-der-leitha.js");
   assert.deepEqual(destination.coordinates, { lat: 48.02605, lon: 16.77935 });
   assert.equal(destination.parent_id, null);
   assert.deepEqual(destination.supported_languages, languages);

@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/slovensky-raj.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/slovensky-raj.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const id='sk-slovensky-raj',slug='/places/slovakia/slovensky-raj'
@@ -41,7 +41,7 @@ test('Slovenský raj is a standalone global natural destination in Košice Regio
  assert.equal(d.type,'natural_place')
  assert.equal(d.country_code,'SK')
  assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/slovensky-raj.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/slovensky-raj.js')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.publication_status,'published')

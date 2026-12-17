@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
 import relations from './relation-shard-fixture.mjs'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/usti-nad-orlici.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/usti-nad-orlici.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

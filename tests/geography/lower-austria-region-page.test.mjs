@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as lowerAustriaRequest } from "../../functions/[lang]/places/austria/lower-austria.js";
-import { onRequestGet as austriaCountryRequest } from "../../functions/[lang]/places/austria.js";
+import { onRequestGet as lowerAustriaRequest } from "../../seo-pages/places/austria/lower-austria.js";
+import { onRequestGet as austriaCountryRequest } from "../../seo-pages/places/austria.js";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
@@ -23,7 +23,7 @@ test("Lower Austria is a registered administrative regional guide", () => {
   assert.equal(region.route, "/places/austria/lower-austria");
   assert.equal(region.publication_status, "published");
   assert.equal(region.deployment_verified, true);
-  assert.equal(region.source_file, "functions/[lang]/places/austria/lower-austria.js");
+  assert.equal(region.source_file, "seo-pages/places/austria/lower-austria.js");
   assert.deepEqual(region.country_codes, ["AT"]);
   assert.deepEqual(region.supported_languages, languages);
   assert.deepEqual(region.destination_ids, ["at-amstetten", "at-baden", "at-bruck-an-der-leitha", "at-ganserndorf", "at-gmuend", "at-hollabrunn", "at-horn", "at-korneuburg", "at-krems-an-der-donau", "at-lilienfeld", "at-melk", "at-neunkirchen"]);

@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/aflenz.js'
+import { onRequestGet } from '../../seo-pages/places/austria/aflenz.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 const page = { slug: '/places/austria/aflenz', name: 'Aflenz', lat: '47.544815', lon: '15.240219', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))

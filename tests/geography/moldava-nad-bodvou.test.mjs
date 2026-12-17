@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import regions from '../../data/geography/regions.json' with { type: 'json' }
 import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const slug = '/places/slovakia/moldava-nad-bodvou'
@@ -12,7 +12,7 @@ const lat = '48.613889'
 const lon = '21.001389'
 const mapLat = '48.614561'
 const mapLon = '21.001342'
-const route = await import('../../functions/[lang]/places/slovakia/moldava-nad-bodvou.js')
+const route = await import('../../seo-pages/places/slovakia/moldava-nad-bodvou.js')
 const destination = registry.destinations.find(item => item.id === 'sk-moldava-nad-bodvou')
 const region = regions.regions.find(item => item.id === 'sk-kosice-region')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
@@ -40,7 +40,7 @@ test('Moldava nad Bodvou is an independent global city destination in the Košic
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
   assert.equal(destination.route, slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/slovakia/moldava-nad-bodvou.js')
+  assert.equal(destination.source_file, 'seo-pages/places/slovakia/moldava-nad-bodvou.js')
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')

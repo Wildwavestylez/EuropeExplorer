@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/ligist.js'
+import { onRequestGet } from '../../seo-pages/places/austria/ligist.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/ligist', name: 'Ligist', lat: '46.99309', lon: '15.20795', entityType: 'City' }

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/komarno.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/komarno.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 const registry=JSON.parse(readFileSync(new URL("../../data/geography/registry.json",import.meta.url),"utf8"));
 const regions=JSON.parse(readFileSync(new URL("../../data/geography/regions.json",import.meta.url),"utf8"));
@@ -13,7 +13,7 @@ test("Komárno is registered as a standalone global city in the Nitra Region",()
  const matches=registry.destinations.filter(item=>item.id==="sk-komarno"||item.route===slug);assert.equal(matches.length,1);
  const city=matches[0];assert.equal(city.name,"Komárno");assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
  assert.deepEqual(city.coordinates,{lat:47.75709,lon:18.12950});assert.deepEqual(city.supported_languages,SUPPORTED_DESTINATION_LOCALES);
- assert.equal(city.source_file,"functions/[lang]/places/slovakia/komarno.js");
+ assert.equal(city.source_file,"seo-pages/places/slovakia/komarno.js");
  const region=regions.regions.find(item=>item.id==="sk-nitra-region");assert.ok(region.destination_ids.includes("sk-komarno"));assert.equal(region.route,"/places/slovakia/nitra-region");
 });
 test("Komárno renders seven complete localized SSR pages with correct SEO, photo and map focus",async()=>{

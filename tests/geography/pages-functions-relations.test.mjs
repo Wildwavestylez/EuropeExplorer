@@ -2,14 +2,14 @@ import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
 installRelationAssetFetch()
 import test from "node:test";
 import assert from "node:assert/strict";
-import registry from "../../data/geography/registry.json" assert {type: "json"};
+import registry from "../../data/geography/registry.json" with {type: "json"};
 import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
-import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
-import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {destinationDiscoveryHtml} from "../../seo-pages/_lib/destination-discovery.js";
+import {localClusterDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 
 
-const belvedereRoute = await import("../../functions/[lang]/places/austria/belvedere.js");
+const belvedereRoute = await import("../../seo-pages/places/austria/belvedere.js");
 
 test("Belvedere SSR landing page renders its researched story and photo credit in all seven locales", async () => {
   for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {

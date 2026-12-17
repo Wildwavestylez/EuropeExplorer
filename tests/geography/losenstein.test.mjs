@@ -5,9 +5,9 @@ import registry from '../../data/geography/registry.json' with { type: 'json' }
 import regions from '../../data/geography/regions.json' with { type: 'json' }
 import { existsSync, readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-const route = await import('../../functions/[lang]/places/austria/losenstein.js')
+const route = await import('../../seo-pages/places/austria/losenstein.js')
 const destination = registry.destinations.find(item => item.id === 'at-losenstein')
 const region = regions.regions.find(item => item.id === 'at-upper-austria')
 const shard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-losenstein.json', import.meta.url), 'utf8'))
@@ -38,7 +38,7 @@ test('Losenstein is an independent global city destination in Upper Austria', ()
  assert.equal(destination.record_status, 'active')
  assert.equal(destination.publication_status, 'source_implemented')
  assert.equal(destination.route, slug)
- assert.equal(destination.source_file, 'functions/[lang]/places/austria/losenstein.js')
+ assert.equal(destination.source_file, 'seo-pages/places/austria/losenstein.js')
  assert.deepEqual(destination.coordinates, { lat: 47.92597, lon: 14.43223 })
  assert.equal(destination.parent_id, null)
  assert.equal(destination.discovery_scope, 'global')

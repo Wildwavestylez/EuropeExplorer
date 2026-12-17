@@ -4,8 +4,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/heiligenblut-am-grossglockner.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/austria/heiligenblut-am-grossglockner.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const id = 'at-heiligenblut-am-grossglockner'
@@ -27,7 +27,7 @@ test('Heiligenblut am Großglockner is a standalone Carinthian city in the globa
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/heiligenblut-am-grossglockner.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/heiligenblut-am-grossglockner.js')
   assert.deepEqual(destination.coordinates, { lat: 47.03937, lon: 12.84141 })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(destination.publication_status, 'source_implemented')

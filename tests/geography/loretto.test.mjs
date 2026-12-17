@@ -14,7 +14,7 @@ test('Loretto page uses its verified basilica photograph, map focus and pilgrima
   assert.equal(registryRecord.route, '/places/austria/loretto')
   assert.deepEqual(registryRecord.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.ok(contractRecord, 'Loretto is included in the shared seven-locale page contract')
-  const route = await import(new URL('../../functions/[lang]/places/austria/loretto.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/austria/loretto.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')

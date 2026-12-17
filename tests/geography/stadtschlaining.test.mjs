@@ -3,11 +3,11 @@ import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import relationShard from "../../data/geography/relations/at-stadtschlaining.json" with { type: "json" };
 import { setRelationAssets } from "../../functions/_lib/relations-loader.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { readFileSync } from "node:fs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/austria/stadtschlaining.js");
+const route=await import("../../seo-pages/places/austria/stadtschlaining.js");
 const destination=registry.destinations.find(d=>d.id==="at-stadtschlaining");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
 setRelationAssets({fetch:async request=>new URL(request.url).pathname.endsWith("/at-stadtschlaining.json")

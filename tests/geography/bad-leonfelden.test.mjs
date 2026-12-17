@@ -21,7 +21,7 @@ setRelationAssets({
 })
 
 test('Bad Leonfelden localized stories, main-square photo attribution and Nearest 8 satisfy the destination contract', async () => {
-  const route = await import('../../functions/[lang]/places/austria/bad-leonfelden.js')
+  const route = await import('../../seo-pages/places/austria/bad-leonfelden.js')
   for (const locale of ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Bad Leonfelden page returns HTTP 200 for ' + locale)

@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/italy/civitavecchia.js'
+import { onRequestGet } from '../../seo-pages/places/italy/civitavecchia.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
@@ -23,7 +23,7 @@ test('Civitavecchia is registered as an active global seven-language city destin
   assert.equal(item.discovery_scope, undefined)
   assert.equal(item.parent_id, null)
   assert.equal(item.route, slug)
-  assert.equal(item.source_file, 'functions/[lang]/places/italy/civitavecchia.js')
+  assert.equal(item.source_file, 'seo-pages/places/italy/civitavecchia.js')
   assert.deepEqual(item.supported_languages, locales)
   assert.deepEqual(item.localized_names, Object.fromEntries(locales.map(lang => [lang, 'Civitavecchia'])))
   assert.deepEqual(item.coordinates, { lat: 42.0934, lon: 11.7921 })

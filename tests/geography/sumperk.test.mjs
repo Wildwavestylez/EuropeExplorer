@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/sumperk.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/sumperk.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

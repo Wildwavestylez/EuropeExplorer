@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
-const route = await import('../../functions/[lang]/places/czechia/kladruby-nad-labem.js')
+const route = await import('../../seo-pages/places/czechia/kladruby-nad-labem.js')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')

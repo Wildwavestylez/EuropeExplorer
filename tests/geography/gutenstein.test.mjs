@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import addFormats from 'ajv-formats'
-import { onRequestGet } from '../../functions/[lang]/places/austria/gutenstein.js'
+import { onRequestGet } from '../../seo-pages/places/austria/gutenstein.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
@@ -14,7 +14,7 @@ const regionsSchema = readJson('../../data/geography/regions.schema.json')
 const relations = readJson('../../data/geography/relations/at-gutenstein.json')
 const photos = readJson('../../data/geography/destination-photos.json')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const source = readFileSync(new URL('../../functions/[lang]/places/austria/gutenstein.js', import.meta.url), 'utf8')
+const source = readFileSync(new URL('../../seo-pages/places/austria/gutenstein.js', import.meta.url), 'utf8')
 const languages = SUPPORTED_DESTINATION_LOCALES
 const page = { file: 'austria/gutenstein.js', slug: '/places/austria/gutenstein', name: 'Gutenstein', lat: '47.87628', lon: '15.89073', mapLat: '47.87628', mapLon: '15.89073', entityType: 'City' }
 const visibleText = value => value.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
@@ -28,7 +28,7 @@ test('Gutenstein is registered as a global Lower Austrian city', () => {
  assert.equal(destination.type, 'city'); assert.equal(destination.significance_tier, 'tier_3')
  assert.equal(destination.discovery_scope, 'global'); assert.equal(destination.record_status, 'active')
  assert.equal(destination.publication_status, 'source_implemented'); assert.equal(destination.deployment_verified, false)
- assert.equal(destination.route, page.slug); assert.equal(destination.source_file, 'functions/[lang]/places/austria/gutenstein.js')
+ assert.equal(destination.route, page.slug); assert.equal(destination.source_file, 'seo-pages/places/austria/gutenstein.js')
  assert.deepEqual(destination.coordinates, { lat: 47.87628, lon: 15.89073 }); assert.equal(destination.parent_id, null)
  assert.deepEqual(destination.supported_languages, languages)
  assert.ok(destination.editorial_notes.includes('23. 6. 2026'), 'dated municipal castle access notice is documented')

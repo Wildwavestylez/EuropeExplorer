@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as request } from "../../functions/[lang]/places/austria/ebenfurth.js";
+import { onRequestGet as request } from "../../seo-pages/places/austria/ebenfurth.js";
 import { setRelationAssets } from "../../functions/_lib/relations-loader.js";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
@@ -18,7 +18,7 @@ const sourceIndexManifest = readJson("../../data/geography/spatial/source-index/
 const spatialCell = readJson("../../data/geography/spatial/cells/137-196.json");
 const sourceIndexCell = readJson("../../data/geography/spatial/source-index/137-196.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/ebenfurth.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/ebenfurth.js", import.meta.url), "utf8");
 
 setRelationAssets({
   fetch: async () => new Response(JSON.stringify(relations), {
@@ -50,7 +50,7 @@ test("Ebenfurth is registered as a global Lower Austrian city destination", () =
   assert.equal(destination.publication_status, "source_implemented");
   assert.equal(destination.deployment_verified, false);
   assert.equal(destination.route, "/places/austria/ebenfurth");
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/ebenfurth.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/ebenfurth.js");
   assert.deepEqual(destination.coordinates, { lat: 47.87588, lon: 16.36877 });
   assert.equal(destination.parent_id, null);
   assert.deepEqual(destination.supported_languages, languages);

@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/poloniny-karpatske-bukove-pralesy.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/poloniny-karpatske-bukove-pralesy.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const id='sk-poloniny-karpatske-bukove-pralesy', slug='/places/slovakia/poloniny-karpatske-bukove-pralesy', lat='49.084488', lon='22.557012'
@@ -24,7 +24,7 @@ test('Poloniny and the Carpathian Beech Forests are one standalone global natura
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/poloniny-karpatske-bukove-pralesy.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/poloniny-karpatske-bukove-pralesy.js')
  assert.equal(d.publication_status,'source_implemented')
  assert.equal(d.deployment_verified,false)
  assert.deepEqual(d.coordinates,{lat:Number(lat),lon:Number(lon)})

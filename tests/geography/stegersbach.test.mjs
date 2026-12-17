@@ -24,7 +24,7 @@ test('Stegersbach renders the seven-language destination contract, verified chur
   assert.ok(destination, 'Stegersbach exists in the canonical destination registry')
   assert.equal(destination.country_code, 'AT')
   assert.equal(destination.route, '/places/austria/stegersbach')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/stegersbach.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/stegersbach.js')
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.coordinates, { lat: 47.15972, lon: 16.16639 })
@@ -34,7 +34,7 @@ test('Stegersbach renders the seven-language destination contract, verified chur
   assert.deepEqual(Object.keys(relations.locales), SUPPORTED_DESTINATION_LOCALES, 'global relation shard covers all seven locales')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
 
-  const route = await import(new URL('../../functions/[lang]/places/austria/stegersbach.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/austria/stegersbach.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')

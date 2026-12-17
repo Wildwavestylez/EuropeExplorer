@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/presov-region.js";
-import { onRequestGet as slovakiaCountryRequest } from "../../functions/[lang]/places/slovakia.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/presov-region.js";
+import { onRequestGet as slovakiaCountryRequest } from "../../seo-pages/places/slovakia.js";
 
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
@@ -15,7 +15,7 @@ test("Prešov Region is registered as an active Slovak administrative hub", () =
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/slovakia/presov-region");
-  assert.equal(region.source_file, "functions/[lang]/places/slovakia/presov-region.js");
+  assert.equal(region.source_file, "seo-pages/places/slovakia/presov-region.js");
   assert.deepEqual(region.destination_ids, ["sk-bardejov", "sk-humenne", "sk-kezmarok", "sk-levoca", "sk-medzilaborce", "sk-poprad", "sk-presov", "sk-sabinov", "sk-snina"]);
   assert.deepEqual(region.map_scope.country_codes, ["SK"]);
   assert.ok(region.editorial_notes.includes("13 okresy"));

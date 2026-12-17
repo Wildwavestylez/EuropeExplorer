@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/czechia/novy-bydzov.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/czechia/novy-bydzov.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { readFileSync } from 'node:fs'
 
 const slug='/places/czechia/novy-bydzov',lat='50.24144',lon='15.49089'
@@ -16,7 +16,7 @@ test('Nový Bydžov is an independent global Czech city destination',()=>{
  assert.equal(d.significance_tier,'tier_3')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
- assert.equal(d.source_file,'functions/[lang]/places/czechia/novy-bydzov.js')
+ assert.equal(d.source_file,'seo-pages/places/czechia/novy-bydzov.js')
  assert.deepEqual(d.coordinates,{lat:Number(lat),lon:Number(lon)})
  assert.deepEqual(d.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  assert.equal(d.publication_status,'source_implemented')

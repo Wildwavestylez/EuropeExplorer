@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/novy-jicin.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/novy-jicin.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const photo = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Nov%C3%BD_Ji%C4%8D%C3%ADn%2C_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_%281%29.jpg'

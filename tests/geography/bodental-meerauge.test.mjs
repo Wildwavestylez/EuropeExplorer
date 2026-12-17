@@ -4,8 +4,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/bodental-meerauge.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/austria/bodental-meerauge.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
@@ -25,7 +25,7 @@ test('Bodental and Meerauge are one independent global destination cluster', () 
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/bodental-meerauge.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/bodental-meerauge.js')
   assert.deepEqual(destination.coordinates, { lat: 46.471775, lon: 14.217741 })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(destination.publication_status, 'source_implemented')

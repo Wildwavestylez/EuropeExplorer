@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/lockenhaus.js'
+import { onRequestGet } from '../../seo-pages/places/austria/lockenhaus.js'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
@@ -26,7 +26,7 @@ test('Lockenhaus is registered as an independent global Burgenland town', () => 
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, '/places/austria/lockenhaus')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/lockenhaus.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/lockenhaus.js')
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
   assert.deepEqual(destination.coordinates, { lat: 47.40753, lon: 16.41623 })

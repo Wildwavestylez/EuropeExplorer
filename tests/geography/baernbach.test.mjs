@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/baernbach.js'
+import { onRequestGet } from '../../seo-pages/places/austria/baernbach.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/baernbach', name: 'Bärnbach', lat: '47.070260', lon: '15.125580', entityType: 'City' }

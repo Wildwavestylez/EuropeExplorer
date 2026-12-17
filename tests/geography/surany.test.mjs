@@ -1,9 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/surany.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/surany.js";
 import { SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
-import relations from "../../data/geography/relations/sk-surany.json" assert { type: "json" };
+import relations from "../../data/geography/relations/sk-surany.json" with { type: "json" };
 
 const registry=JSON.parse(readFileSync(new URL("../../data/geography/registry.json",import.meta.url),"utf8"));
 const regions=JSON.parse(readFileSync(new URL("../../data/geography/regions.json",import.meta.url),"utf8"));
@@ -15,7 +15,7 @@ test("Šurany is registered as a global city in the Nitra Region",()=>{
  const matches=registry.destinations.filter(item=>item.id==="sk-surany"||item.route===slug);assert.equal(matches.length,1);
  const city=matches[0];assert.equal(city.name,"Šurany");assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
  assert.deepEqual(city.coordinates,{lat:48.08722,lon:18.18611});assert.deepEqual(city.supported_languages,SUPPORTED_DESTINATION_LOCALES);
- assert.equal(city.source_file,"functions/[lang]/places/slovakia/surany.js");assert.ok(city.aliases.includes("Nagysurány"));
+ assert.equal(city.source_file,"seo-pages/places/slovakia/surany.js");assert.ok(city.aliases.includes("Nagysurány"));
  const region=regions.regions.find(item=>item.id==="sk-nitra-region");assert.ok(region.destination_ids.includes("sk-surany"));assert.equal(region.route,"/places/slovakia/nitra-region");
 });
 

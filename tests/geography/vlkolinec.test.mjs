@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/vlkolinec.js'
-import { onRequestGet as ruzomberokPage } from '../../functions/[lang]/places/slovakia/ruzomberok.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
-import { getLocalLandmarkRelations } from '../../functions/_lib/local-relations-loader.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/vlkolinec.js'
+import { onRequestGet as ruzomberokPage } from '../../seo-pages/places/slovakia/ruzomberok.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
+import { getLocalLandmarkRelations } from '../../seo-pages/_lib/local-relations-loader.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 import { readFileSync } from 'node:fs'
 
@@ -25,7 +25,7 @@ test('Vlkolínec is a local heritage destination attached to Ružomberok', () =>
   assert.equal(destination.discovery_scope, 'local_cluster')
   assert.equal(destination.local_discovery_mode, 'nearest_eight')
   assert.equal(destination.local_discovery_group, 'landmarks')
-  assert.equal(destination.source_file, 'functions/[lang]/places/slovakia/vlkolinec.js')
+  assert.equal(destination.source_file, 'seo-pages/places/slovakia/vlkolinec.js')
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.deepEqual(destination.supported_languages, locales)
   assert.equal(destination.publication_status, 'source_implemented')

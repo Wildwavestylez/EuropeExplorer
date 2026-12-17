@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regionRegistry from '../../data/geography/regions.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/czechia/chotebor.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regionRegistry from '../../data/geography/regions.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/czechia/chotebor.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

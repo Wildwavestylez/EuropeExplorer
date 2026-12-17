@@ -1,11 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/italy/rome/st-peters-square.js");
+const route=await import("../../seo-pages/places/italy/rome/st-peters-square.js");
 
 function storyText(html,lang){
  const start=html.indexOf('<section class="story"');
@@ -57,6 +57,6 @@ test("landmark cards render the square with its verified thumbnail",async()=>{
  assert.match(rendered,/id="destination-local-landmarks"/);
  assert.ok(rendered.includes("st-peters-basilica"),"nearby landmark navigation is rendered");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"no global city graph on a landmark page");
- const basilicaCards=await import("../../functions/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-st-peters-basilica"));
+ const basilicaCards=await import("../../seo-pages/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-st-peters-basilica"));
  assert.match(basilicaCards,/St_Peter_Square\.jpg/,"square thumbnail appears in nearby basilica cards");
 });

@@ -3,7 +3,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/bad-loipersdorf.js'
+import { onRequestGet } from '../../seo-pages/places/austria/bad-loipersdorf.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/bad-loipersdorf', name: 'Bad Loipersdorf', lat: '47.01454', lon: '16.10165', mapLat: '47.012922', mapLon: '16.101151', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }

@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
-const route = await import('../../functions/[lang]/places/czechia/usti-nad-labem.js')
+const route = await import('../../seo-pages/places/czechia/usti-nad-labem.js')
 
 test('Ústí nad Labem keeps its verified Střekov photograph and regional identity in every locale', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {

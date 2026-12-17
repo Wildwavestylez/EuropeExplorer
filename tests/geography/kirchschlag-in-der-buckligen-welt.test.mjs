@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import addFormats from 'ajv-formats'
-import { onRequestGet } from '../../functions/[lang]/places/austria/kirchschlag-in-der-buckligen-welt.js'
+import { onRequestGet } from '../../seo-pages/places/austria/kirchschlag-in-der-buckligen-welt.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 
@@ -15,7 +15,7 @@ const regionsSchema = readJson('../../data/geography/regions.schema.json')
 const relations = readJson('../../data/geography/relations/at-kirchschlag-in-der-buckligen-welt.json')
 const photos = readJson('../../data/geography/destination-photos.json')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const source = readFileSync(new URL('../../functions/[lang]/places/austria/kirchschlag-in-der-buckligen-welt.js', import.meta.url), 'utf8')
+const source = readFileSync(new URL('../../seo-pages/places/austria/kirchschlag-in-der-buckligen-welt.js', import.meta.url), 'utf8')
 const languages = SUPPORTED_DESTINATION_LOCALES
 const page = { file: 'austria/kirchschlag-in-der-buckligen-welt.js', slug: '/places/austria/kirchschlag-in-der-buckligen-welt', name: 'Kirchschlag in der Buckligen Welt', lat: '47.5023', lon: '16.29644', mapLat: '47.5023', mapLon: '16.29644', entityType: 'City' }
 const visibleText = value => value.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
@@ -37,7 +37,7 @@ test('Kirchschlag is registered as a global Lower Austrian city', () => {
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
   assert.equal(destination.route, page.slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/kirchschlag-in-der-buckligen-welt.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/kirchschlag-in-der-buckligen-welt.js')
   assert.deepEqual(destination.coordinates, { lat: 47.5023, lon: 16.29644 })
   assert.equal(destination.parent_id, null)
   assert.deepEqual(destination.supported_languages, languages)

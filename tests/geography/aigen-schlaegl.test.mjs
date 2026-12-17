@@ -5,11 +5,11 @@ import regions from "../../data/geography/regions.json" with { type: "json" };
 import photos from "../../data/geography/destination-photos.json" with { type: "json" };
 import relationShard from "../../data/geography/relations/at-aigen-schlaegl.json" with { type: "json" };
 import { setRelationAssets } from "../../functions/_lib/relations-loader.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 import { readFileSync } from "node:fs";
 
-const route = await import("../../functions/[lang]/places/austria/aigen-schlaegl.js");
+const route = await import("../../seo-pages/places/austria/aigen-schlaegl.js");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 const destination = registry.destinations.find(item => item.id === "at-aigen-schlaegl");
 const region = regions.regions.find(item => item.id === "at-upper-austria");
@@ -29,7 +29,7 @@ test("Aigen-Schlägl is an independent global town destination featuring Stift S
   assert.equal(destination.publication_status, "source_implemented");
   assert.equal(destination.deployment_verified, false);
   assert.equal(destination.route, "/places/austria/aigen-schlaegl");
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/aigen-schlaegl.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/aigen-schlaegl.js");
   assert.deepEqual(destination.coordinates, { lat: 48.645978, lon: 13.971228 });
   assert.equal(destination.parent_id, null);
   assert.equal(destination.discovery_scope, "global");

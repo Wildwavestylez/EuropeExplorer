@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/ricany.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/ricany.js'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))

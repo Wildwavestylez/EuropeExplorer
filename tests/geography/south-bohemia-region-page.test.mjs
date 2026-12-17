@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 
-const page = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/south-bohemia.js', import.meta.url), 'utf8')
+const page = fs.readFileSync(new URL('../../seo-pages/places/czechia/south-bohemia.js', import.meta.url), 'utf8')
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 test('South Bohemia regional guide links to Vimperk in all seven locales', () => {

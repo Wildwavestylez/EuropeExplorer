@@ -5,4 +5,13 @@ dist
 !.env.example
 .DS_Store
 # Generated static relation assets are copied before Vite builds.
-public/data/geography/relations/
+public/data/
+# Generated static SEO pages and routing manifest (built in prebuild).
+public/_routes.json
+public/cs/places/
+public/de/places/
+public/en/places/
+public/es/places/
+public/fr/places/
+public/it/places/
+public/nl/places/

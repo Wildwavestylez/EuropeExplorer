@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
-import { onRequestGet } from "../../functions/[lang]/places/austria/raxalpe.js";
+import { onRequestGet } from "../../seo-pages/places/austria/raxalpe.js";
 const locales=["cs","de","en","es","fr","it","nl"];
 const destination=registry.destinations.find(item=>item.id==="at-raxalpe");
 test("Raxalpe is a standalone global natural destination with verified mountain facts",async()=>{

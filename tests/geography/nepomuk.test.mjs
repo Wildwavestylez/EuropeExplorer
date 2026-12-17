@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import destinationPhotos from '../../data/geography/destination-photos.json' with { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/czechia/nepomuk.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/nepomuk.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const imageUrl = 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nepomuk_446.jpg/1280px-Nepomuk_446.jpg'

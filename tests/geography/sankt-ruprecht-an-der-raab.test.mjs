@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/sankt-ruprecht-an-der-raab.js'
+import { onRequestGet } from '../../seo-pages/places/austria/sankt-ruprecht-an-der-raab.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/sankt-ruprecht-an-der-raab', name: 'Sankt Ruprecht an der Raab', lat: '47.154004', lon: '15.662190', entityType: 'City' }

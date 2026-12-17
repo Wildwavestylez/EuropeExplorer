@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/bechyne.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/bechyne.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
@@ -14,7 +14,7 @@ test('Bechyně is registered as a South Bohemian city with verified representati
   assert.equal(destination.name, 'Bechyně')
   assert.equal(destination.type, 'city')
   assert.equal(destination.route, '/places/czechia/bechyne')
-  assert.equal(destination.source_file, 'functions/[lang]/places/czechia/bechyne.js')
+  assert.equal(destination.source_file, 'seo-pages/places/czechia/bechyne.js')
   assert.deepEqual(destination.coordinates, { lat: 49.2953, lon: 14.4687 })
   assert.deepEqual(destination.supported_languages, locales)
   assert.equal(destination.publication_status, 'source_implemented')

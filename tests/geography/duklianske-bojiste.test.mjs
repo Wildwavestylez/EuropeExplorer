@@ -4,9 +4,9 @@ import { readFileSync } from "node:fs";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import regions from "../../data/geography/regions.json" with { type: "json" };
 import localRelations from "../../data/geography/local-relations/sk-duklianske-bojiste.json" with { type: "json" };
-import { getLocalLandmarkRelations } from "../../functions/_lib/local-relations-loader.js";
-import { localLandmarkDiscoveryHtml } from "../../functions/_lib/local-cluster-discovery.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { getLocalLandmarkRelations } from "../../seo-pages/_lib/local-relations-loader.js";
+import { localLandmarkDiscoveryHtml } from "../../seo-pages/_lib/local-cluster-discovery.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 const slug = "/places/slovakia/duklianske-bojiste";
@@ -39,7 +39,7 @@ test("Dukla is a standalone landmark page in Svidník’s local landmark cluster
   assert.equal(parent.discovery_scope, "global");
   assert.equal(parent.parent_id, null);
   assert.equal(destination.route, slug);
-  assert.equal(destination.source_file, "functions/[lang]/places/slovakia/duklianske-bojiste.js");
+  assert.equal(destination.source_file, "seo-pages/places/slovakia/duklianske-bojiste.js");
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) });
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES);
   assert.equal(destination.publication_status, "source_implemented");
@@ -48,7 +48,7 @@ test("Dukla is a standalone landmark page in Svidník’s local landmark cluster
 });
 
 test("All seven localized pages satisfy SSR, SEO, map, photo and editorial requirements", async () => {
-  const route = await import("../../functions/[lang]/places/slovakia/duklianske-bojiste.js");
+  const route = await import("../../seo-pages/places/slovakia/duklianske-bojiste.js");
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } });
     assert.equal(response.status, 200, locale);
@@ -85,7 +85,7 @@ test("Dukla local nearest-eight shard contains only same-parent landmark peers",
 });
 
 test("Svidník hub lists Dukla above its unchanged global nearest-eight section", async () => {
-  const cityRoute = await import("../../functions/[lang]/places/slovakia/svidnik.js");
+  const cityRoute = await import("../../seo-pages/places/slovakia/svidnik.js");
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const source = await cityRoute.onRequestGet({ params: { lang: locale } });
     const rendered = await onRequest({
@@ -110,6 +110,6 @@ test("Dukla is indexed in all seven sitemap locales exactly once and rejects uns
     assert.ok(sitemap.includes("<loc>" + url + "</loc>"), locale);
     assert.equal(sitemap.split("<loc>" + url + "</loc>").length - 1, 1, locale);
   }
-  const route = await import("../../functions/[lang]/places/slovakia/duklianske-bojiste.js");
+  const route = await import("../../seo-pages/places/slovakia/duklianske-bojiste.js");
   assert.equal((await route.onRequestGet({ params: { lang: "pl" } })).status, 404);
 });

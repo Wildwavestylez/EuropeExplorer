@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import addFormats from 'ajv-formats'
-import { onRequestGet } from '../../functions/[lang]/places/austria/peuerbach.js'
+import { onRequestGet } from '../../seo-pages/places/austria/peuerbach.js'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
@@ -12,7 +12,7 @@ const registrySchema = readJson('../../data/geography/registry.schema.json')
 const regions = readJson('../../data/geography/regions.json')
 const regionsSchema = readJson('../../data/geography/regions.schema.json')
 const relationShard = readJson('../../data/geography/relations/at-peuerbach.json')
-const source = readFileSync(new URL('../../functions/[lang]/places/austria/peuerbach.js', import.meta.url), 'utf8')
+const source = readFileSync(new URL('../../seo-pages/places/austria/peuerbach.js', import.meta.url), 'utf8')
 const languages = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
 

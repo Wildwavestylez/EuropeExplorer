@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/havirov.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/havirov.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const photo = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Hav%C3%AD%C5%99ov_-_Hlavn%C3%AD_t%C5%99%C3%ADda.jpg'

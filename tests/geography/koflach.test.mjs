@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet as request } from "../../functions/[lang]/places/austria/koflach.js";
+import { onRequestGet as request } from "../../seo-pages/places/austria/koflach.js";
 import { setRelationAssets } from "../../functions/_lib/relations-loader.js";
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const registry = readJson("../../data/geography/registry.json");
@@ -10,7 +10,7 @@ const relations = readJson("../../data/geography/relations/at-koflach.json");
 setRelationAssets({fetch: async () => new Response(JSON.stringify({destination_id:"at-koflach",locales:relations.locales}), {status:200,headers:{"content-type":"application/json"}})});
 const photos = readJson("../../data/geography/destination-photos.json").photos;
 const languages = ["cs","de","en","es","fr","it","nl"];
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/koflach.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/koflach.js", import.meta.url), "utf8");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 function visibleText(value){return value.replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");}
 test("Köflach is registered as a standalone global Styria city",()=>{

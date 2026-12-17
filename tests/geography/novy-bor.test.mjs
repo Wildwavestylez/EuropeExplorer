@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/novy-bor.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/novy-bor.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
@@ -14,7 +14,7 @@ test('Nový Bor is registered once in the Northern Bohemia city network with ver
   assert.equal(destination.name, 'Nový Bor')
   assert.equal(destination.type, 'city')
   assert.equal(destination.route, '/places/czechia/novy-bor')
-  assert.equal(destination.source_file, 'functions/[lang]/places/czechia/novy-bor.js')
+  assert.equal(destination.source_file, 'seo-pages/places/czechia/novy-bor.js')
   assert.deepEqual(destination.coordinates, { lat: 50.759731, lon: 14.557217 })
   assert.deepEqual(destination.supported_languages, locales)
   assert.equal(destination.publication_status, 'source_implemented')

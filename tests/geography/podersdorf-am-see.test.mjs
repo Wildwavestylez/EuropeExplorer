@@ -5,12 +5,12 @@ import registry from "../../data/geography/registry.json" with { type: "json" };
 import regionRegistry from "../../data/geography/regions.json" with { type: "json" };
 import relationShard from "../../data/geography/relations/at-podersdorf-am-see.json" with { type: "json" };
 import { setRelationAssets } from "../../functions/_lib/relations-loader.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { readFileSync } from "node:fs";
 
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/austria/podersdorf-am-see.js");
+const route=await import("../../seo-pages/places/austria/podersdorf-am-see.js");
 const destination=registry.destinations.find(d=>d.id==="at-podersdorf-am-see");
 const region=regionRegistry.regions.find(r=>r.id==="at-burgenland");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");

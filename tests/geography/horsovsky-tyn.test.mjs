@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/horsovsky-tyn.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/horsovsky-tyn.js'
 import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

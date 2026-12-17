@@ -1,67 +1,47 @@
+import fs from 'node:fs'
+import path from 'node:path'
+
 export const LOCALES = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-// Prague and its active registered landmarks are selected dynamically by ID prefix.
-export const PRAGUE_HUB_ID = 'cz-prague'
-export const PRAGUE_LANDMARK_PREFIX = 'cz-prague-'
+// Country guide routes served from seo-pages/places/<country>.js.
+// Vatican is listed in the sitemap but has no page source yet; it is skipped
+// with a warning until a source file exists.
+export const COUNTRY_ROUTES = ['czechia', 'austria', 'italy', 'slovakia', 'vatican']
 
-// Current district-seat destinations in Central Bohemia, South Bohemia and South Moravia.
-export const DISTRICT_SEAT_IDS = [
-  'cz-benesov',
-  'cz-beroun',
-  'cz-kladno',
-  'cz-kolin',
-  'cz-kutna-hora',
-  'cz-melnik',
-  'cz-mlada-boleslav',
-  'cz-nymburk',
-  'cz-pribram',
-  'cz-rakovnik',
-  'cz-ricany',
-  'cz-cernosice',
-  'cz-ceske-budejovice',
-  'cz-cesky-krumlov',
-  'cz-jindrichuv-hradec',
-  'cz-pisek',
-  'cz-prachatice',
-  'cz-strakonice',
-  'cz-tabor',
-  'cz-brno',
-  'cz-blansko',
-  'cz-breclav',
-  'cz-hodonin',
-  'cz-vyskov',
-  'cz-znojmo'
-]
-
-// Explicit landmark and tourism priorities. Lednice currently has only the
-// registered Lednice-Valtice Area guide, not a standalone Lednice destination.
-export const EXTRA_DESTINATION_IDS = [
-  'cz-lednice',
-  'cz-lednicko-valticky-areal',
-  'cz-trebon',
-  'cz-hluboka-nad-vltavou',
-  'cz-karlstejn'
-]
-
-export function resolveStaticSeoTargets(registry) {
+// Every active destination, region guide and country guide is rendered to
+// static HTML at build time. Page sources live in seo-pages/ (outside
+// functions/) so they no longer inflate the Pages Functions bundle.
+export function resolveStaticSeoTargets(registry, regionRegistry, root = process.cwd()) {
   const destinations = Array.isArray(registry?.destinations) ? registry.destinations : []
-  const byId = new Map(destinations.map(destination => [destination.id, destination]))
-  const ids = new Set([
-    PRAGUE_HUB_ID,
-    ...destinations.filter(destination => destination.id.startsWith(PRAGUE_LANDMARK_PREFIX)).map(destination => destination.id),
-    ...DISTRICT_SEAT_IDS,
-    ...EXTRA_DESTINATION_IDS
-  ])
-  return [...ids].map(id => byId.get(id)).filter(Boolean)
-}
+  const targets = []
+  const seenRoutes = new Set()
+  const add = target => {
+    if (!target.route || !target.source_file || seenRoutes.has(target.route)) return
+    seenRoutes.add(target.route)
+    targets.push(target)
+  }
 
-export function missingStaticSeoTargetIds(registry) {
-  const destinations = Array.isArray(registry?.destinations) ? registry.destinations : []
-  const existing = new Set(destinations.map(destination => destination.id))
-  const ids = new Set([
-    PRAGUE_HUB_ID,
-    ...DISTRICT_SEAT_IDS,
-    ...EXTRA_DESTINATION_IDS
-  ])
-  return [...ids].filter(id => !existing.has(id))
+  for (const destination of destinations) {
+    if (destination.record_status !== 'active') continue
+    if (!['source_implemented', 'published'].includes(destination.publication_status)) continue
+    if (!Array.isArray(destination.supported_languages)) continue
+    if (!LOCALES.every(lang => destination.supported_languages.includes(lang))) continue
+    add(destination)
+  }
+
+  for (const region of regionRegistry?.regions || []) {
+    if (!region.route || !region.source_file) continue
+    add({ ...region, discovery_scope: region.discovery_scope || 'global' })
+  }
+
+  for (const country of COUNTRY_ROUTES) {
+    const sourceFile = 'seo-pages/places/' + country + '.js'
+    if (!fs.existsSync(path.join(root, sourceFile))) {
+      console.warn('STATIC SEO: country guide source missing, route skipped: /places/' + country)
+      continue
+    }
+    add({ id: 'country-' + country, route: '/places/' + country, source_file: sourceFile, discovery_scope: 'global' })
+  }
+
+  return targets
 }

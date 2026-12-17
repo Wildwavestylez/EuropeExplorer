@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/sastin-straze.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/sastin-straze.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 test('Šaštín-Stráže has localized stories, licensed basilica photo and global nearest-eight links', async () => {

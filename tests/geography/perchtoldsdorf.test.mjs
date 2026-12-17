@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 test('Perchtoldsdorf localized editorial stories, defensive tower photo and map focus meet destination requirements', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/austria/perchtoldsdorf.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/austria/perchtoldsdorf.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')

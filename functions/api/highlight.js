@@ -1,5 +1,5 @@
 import { getSql, json, errorResponse } from './_lib/db.js'
-import destinationRegistry from '../../data/geography/registry.json' with { type: 'json' }
+import destinationRegistry from '../../data/geography/registry.json'
 
 const LANGUAGES = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 

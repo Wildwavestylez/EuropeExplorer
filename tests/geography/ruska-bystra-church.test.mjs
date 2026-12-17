@@ -3,14 +3,14 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import localRelations from "../../data/geography/local-relations/sk-dreveny-chram-ruska-bystra.json" with { type: "json" };
-import { getLocalLandmarkRelations } from "../../functions/_lib/local-relations-loader.js";
-import { localLandmarkDiscoveryHtml } from "../../functions/_lib/local-cluster-discovery.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { getLocalLandmarkRelations } from "../../seo-pages/_lib/local-relations-loader.js";
+import { localLandmarkDiscoveryHtml } from "../../seo-pages/_lib/local-cluster-discovery.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { readFileSync } from "node:fs";
 
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/slovakia/dreveny-chram-ruska-bystra.js");
+const route=await import("../../seo-pages/places/slovakia/dreveny-chram-ruska-bystra.js");
 const destination=registry.destinations.find(item=>item.id==="sk-dreveny-chram-ruska-bystra");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
 const photo="Ruska_Bystra_wooden_church.jpg";

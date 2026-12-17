@@ -15,7 +15,7 @@ Generated relationships used by production are stored in `relations/<destination
 
 ## Current seed
 
-The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. Since then it has expanded; the spatial-shard build currently indexes 95 eligible destination records across the countries represented in the registry, including the separately registered Prague National Theatre page. There are currently no Polish destination records.
+The initial registry was populated from the existing `seo-pages/places/**` landing-page source files present on the main branch on 2026-12-01. Since then it has expanded; the spatial-shard build currently indexes 95 eligible destination records across the countries represented in the registry, including the separately registered Prague National Theatre page. There are currently no Polish destination records.
 
 The source inventory proves that the page implementation exists in the repository. It does **not** prove that every route is deployed, returns a successful production response, or is indexed by Google. Those states are tracked separately in each record.
 
@@ -39,10 +39,10 @@ The registry has no fixed destination count, country count, or fixed tier ceilin
 
 - `candidate`: optional planning record; not a mandatory approval queue.
 - `active`: eligible to be considered by the network once the page and publication state qualify.
-- `paused`: temporarily excluded from new automatic relationships.
+- `paused`: stored in the repo but not published. The page source stays in `seo-pages/`, but static generation, the sitemap, the SEO map export, relationship generation and the highlight API all skip it, so it has no live URL. Set it back to `active` (and regenerate spatial shards + relations) to publish it again.
 - `archived`: retained for history and excluded from active relationship generation.
 
-Publication state is independent of significance tier. Changing a tier must not unpublish a page. Pausing or archiving a record must not silently delete its page, change its URL, or remove it from the sitemap.
+Publication state is independent of significance tier. Changing a tier must not unpublish a page. Pausing a record keeps its page source and URL reserved in the repo while removing it from the live site and sitemap; reactivating restores the same URL. Archiving retains history only.
 
 ## Relationship generator and approved network model
 
@@ -75,7 +75,7 @@ The global nearest-eight implementation is now present in the repository:
 - `scripts/geography/generate-relations.mjs` generates every active destination with a real source file and publication state `source_implemented` or `published`.
 - The generator has one full-network mode. The former 250 km radius, pilot selector, preview mode, parent-child boosts, and manual include/exclude/pin ranking have been removed from execution.
 - The production runtime fetches only the requested per-destination relation shard from the static Pages asset directory. The generated loader contains no shard imports, so relation data is not part of the Functions bundle. The old global files are not part of the production import chain.
-- `functions/[lang]/places/_middleware.js` injects the localized generated discovery section into destination pages that do not already render the shared West Bohemia discovery section. The National Theatre's former manually maintained cards have been replaced by this generated section.
+- `seo-pages/places/_middleware.js` injects the localized generated discovery section into destination pages that do not already render the shared West Bohemia discovery section. The National Theatre's former manually maintained cards have been replaced by this generated section.
 - `npm run geography:generate` performs a full nearest-eight rebuild from the spatial-cell shards.
 - `npm run geography:local:generate` independently rebuilds local landmark nearest-eight shards from registry coordinates. It does not read or modify global relation shards, spatial cells, or the source-impact index.
 - `npm run geography:generate -- --add <destination-id>` incrementally adds one active destination using the spatial-cell manifest and source-impact index. It updates the new page plus only existing pages whose current top-eight may be displaced.
@@ -117,7 +117,7 @@ The registry has no fixed destination count, country count, or fixed tier ceilin
 
 - `candidate`: optional planning record; not eligible for public links.
 - `active`: available for relationship generation once its public route and publication state qualify.
-- `paused`: temporarily excluded from new automatic relationships.
+- `paused`: stored in the repo but not published. The page source stays in `seo-pages/`, but static generation, the sitemap, the SEO map export, relationship generation and the highlight API all skip it, so it has no live URL. Set it back to `active` (and regenerate spatial shards + relations) to publish it again.
 - `archived`: retained for history and excluded from active relationship generation.
 
 A source file or successful build does not prove production deployment. Only genuinely published routes may appear as public clickable destinations. Publication state is independent of significance tier.
@@ -170,7 +170,7 @@ Střední Morava is an editorial tourism-geographic area combining the Olomouc a
 Bavaria and Provence remain candidate planning records without public page routes. All regional pages marked `source_implemented` still require independent deployment verification before they can be described as publicly deployed or indexed.
 ### West Bohemia regional page pilot
 
-The first regional page source is implemented at `functions/[lang]/places/czechia/west-bohemia.js` for all seven supported locales, using the route `/{lang}/places/czechia/west-bohemia`. The registry record is marked `source_implemented`, not published: deployment and indexability must be verified before changing those states or adding the page to the sitemap.
+The first regional page source is implemented at `seo-pages/places/czechia/west-bohemia.js` for all seven supported locales, using the route `/{lang}/places/czechia/west-bohemia`. The registry record is marked `source_implemented`, not published: deployment and indexability must be verified before changing those states or adding the page to the sitemap.
 
 The page links only to the four existing destination page sources currently selected for this pilot: Plzeň, Karlovy Vary, Mariánské Lázně, and Cheb. The map CTA reuses the established map query parameters and opens a regional focus near 50.05 N, 12.95 E at zoom 8. This is a useful map focus, not a precise regional boundary or a region-only filtered map. Do not describe it as a clipped regional map until the map application supports and verifies that behavior.
 
@@ -194,12 +194,12 @@ The picker is an entry into the editorial hierarchy. The country page then links
 
 The following country-level SSR guides are source-implemented for all seven supported locales and are registered in `countries.json`:
 
-- Czechia: `functions/[lang]/places/czechia.js`
-- Slovakia: `functions/[lang]/places/slovakia.js`
-- Austria: `functions/[lang]/places/austria.js`
-- Italy: `functions/[lang]/places/italy.js`
+- Czechia: `seo-pages/places/czechia.js`
+- Slovakia: `seo-pages/places/slovakia.js`
+- Austria: `seo-pages/places/austria.js`
+- Italy: `seo-pages/places/italy.js`
 
-Slovakia and Italy link only to destination pages that already have source implementations. Austria currently has no regional landing-page routes. Its country guide presents the nine federal provinces as non-clickable editorial cards; featured destinations become links only when their own source pages exist. Vienna and Schönbrunn now have localized destination landing pages and are linked from the country guide. The three new country pages share `functions/_lib/country-guide-renderer.js` and use localized editorial data in `functions/_data/country-guides.js`.
+Slovakia and Italy link only to destination pages that already have source implementations. Austria currently has no regional landing-page routes. Its country guide presents the nine federal provinces as non-clickable editorial cards; featured destinations become links only when their own source pages exist. Vienna and Schönbrunn now have localized destination landing pages and are linked from the country guide. The three new country pages share `seo-pages/_lib/country-guide-renderer.js` and use localized editorial data in `seo-pages/_data/country-guides.js`.
 
 All three new catalogue records are marked `source_implemented` with `deployment_verified: false`. A successful source build or test run does not establish production deployment or search indexing.
 
@@ -256,7 +256,7 @@ The global nearest-eight cards reuse the representative hero photography already
 - `scripts/geography/generate-destination-photos.mjs` reads each eligible global destination's source file and extracts its existing `PHOTO` metadata. It does not choose, download, modify or invent images.
 - `npm run geography:photos:generate` refreshes the index. The normal `npm run build` runs this generator automatically before Vite builds.
 - `npm run geography:photos:check` verifies that the committed index matches current landing-page photo metadata. `npm run test:geography` runs this check before the geography tests.
-- The shared `functions/_lib/destination-discovery.js` renderer uses the indexed image and displays a separate Wikimedia file-page and license attribution beneath each photo card. A destination without complete reusable photo metadata keeps its text-only card.
+- The shared `seo-pages/_lib/destination-discovery.js` renderer uses the indexed image and displays a separate Wikimedia file-page and license attribution beneath each photo card. A destination without complete reusable photo metadata keeps its text-only card.
 - New destination pages should continue to define a complete `PHOTO` object with `src`, `filePage`, `author`, `license`, and `licenseUrl`. The generator automatically adds eligible photos; no manual nearest-eight list or relationship data is changed.
 
 This is strictly a presentation enhancement. It does not modify global/local discovery scope, nearest-eight eligibility, Haversine ranking, locale filtering, relation shards, spatial indexes, destination coordinates, or map data.

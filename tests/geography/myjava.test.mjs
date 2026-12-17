@@ -1,15 +1,15 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet as myjavaGet } from "../../functions/[lang]/places/slovakia/myjava.js";
-import { onRequestGet as regionGet } from "../../functions/[lang]/places/slovakia/trencin-region.js";
-import { onRequestGet as countryGet } from "../../functions/[lang]/places/slovakia.js";
+import { onRequestGet as myjavaGet } from "../../seo-pages/places/slovakia/myjava.js";
+import { onRequestGet as regionGet } from "../../seo-pages/places/slovakia/trencin-region.js";
+import { onRequestGet as countryGet } from "../../seo-pages/places/slovakia.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 // Exercise the Myjava page contract against its generated Europe-wide nearest-eight shard.
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
-const page = JSON.parse(readFileSync(new URL("../../functions/_data/myjava-page.json", import.meta.url), "utf8"));
+const page = JSON.parse(readFileSync(new URL("../../seo-pages/_data/myjava-page.json", import.meta.url), "utf8"));
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 
 test("Myjava satisfies the shared destination contract in all seven locales", async () => {

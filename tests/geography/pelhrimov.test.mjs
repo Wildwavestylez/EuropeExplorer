@@ -1,11 +1,11 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/czechia/pelhrimov.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/czechia/pelhrimov.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 
 const slug = '/places/czechia/pelhrimov'
 const lat = '49.430778'

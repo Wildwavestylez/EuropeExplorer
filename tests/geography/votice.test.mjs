@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/votice.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/votice.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const slug = '/places/czechia/votice'
@@ -10,7 +10,7 @@ const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.js
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-votice.json', import.meta.url), 'utf8'))
 const photos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
-const source = readFileSync(new URL('../../functions/[lang]/places/czechia/votice.js', import.meta.url), 'utf8')
+const source = readFileSync(new URL('../../seo-pages/places/czechia/votice.js', import.meta.url), 'utf8')
 
 function story(html) {
   const sectionStart = html.indexOf('<section class="story"')

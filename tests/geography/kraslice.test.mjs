@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import destinationPhotos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/kraslice.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import destinationPhotos from '../../data/geography/destination-photos.json' with { type: 'json' }
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/kraslice.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales=['cs','de','en','es','fr','it','nl']

@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/czechia/vyskov.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/czechia/vyskov.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 
 const slug = '/places/czechia/vyskov'
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

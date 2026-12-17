@@ -22,7 +22,7 @@ test('Purbach am Neusiedler See renders its seven-language destination contract,
   assert.ok(destination, 'Purbach exists in the canonical destination registry')
   assert.equal(destination.country_code, 'AT')
   assert.equal(destination.route, '/places/austria/purbach-am-neusiedler-see')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/purbach-am-neusiedler-see.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/purbach-am-neusiedler-see.js')
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.coordinates, { lat: 47.914722, lon: 16.693333 })
@@ -32,7 +32,7 @@ test('Purbach am Neusiedler See renders its seven-language destination contract,
   for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
   assert.deepEqual(photoIndex.photos['at-purbach-am-neusiedler-see'], { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kellergasse_im_Purbach_am_Neusiedler_See_01.jpg/1280px-Kellergasse_im_Purbach_am_Neusiedler_See_01.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:Kellergasse_im_Purbach_am_Neusiedler_See_01.jpg', author: 'Kstipek', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }, 'verified hero photo metadata is in the destination photo index')
 
-  const route = await import(new URL('../../functions/[lang]/places/austria/purbach-am-neusiedler-see.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/austria/purbach-am-neusiedler-see.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')

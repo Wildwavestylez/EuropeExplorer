@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/austria/lesachtal.js'
+import { onRequestGet } from '../../seo-pages/places/austria/lesachtal.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destination = registry.destinations.find(item => item.id === 'at-lesachtal')

@@ -1,11 +1,11 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import relationShard from '../../data/geography/relations/at-burg-clam.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import relationShard from '../../data/geography/relations/at-burg-clam.json' with { type: 'json' }
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/burg-clam.js'
+import { onRequestGet } from '../../seo-pages/places/austria/burg-clam.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const route = '/places/austria/burg-clam'

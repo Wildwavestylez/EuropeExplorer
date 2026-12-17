@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
-const route = await import('../../functions/[lang]/places/austria/innsbruck.js')
+const route = await import('../../seo-pages/places/austria/innsbruck.js')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const PAGE = { file:'austria/innsbruck.js', slug:'/places/austria/innsbruck', name:'Innsbruck', lat:'47.2692', lon:'11.4041', mapLat:'47.2692', mapLon:'11.4041' }
@@ -34,7 +34,7 @@ test('Innsbruck registry and seven localized sitemap routes are complete',()=>{
  assert.ok(item)
  assert.equal(item.country_code,'AT')
  assert.equal(item.route,PAGE.slug)
- assert.equal(item.source_file,'functions/[lang]/places/austria/innsbruck.js')
+ assert.equal(item.source_file,'seo-pages/places/austria/innsbruck.js')
  assert.equal(item.publication_status,'source_implemented')
  assert.equal(item.deployment_verified,false)
  assert.deepEqual(item.coordinates,{lat:47.2692,lon:11.4041})

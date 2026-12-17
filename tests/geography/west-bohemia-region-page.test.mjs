@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 
-const page = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/west-bohemia.js', import.meta.url), 'utf8')
+const page = fs.readFileSync(new URL('../../seo-pages/places/czechia/west-bohemia.js', import.meta.url), 'utf8')
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const routes = [
   '/places/czechia/plzen',

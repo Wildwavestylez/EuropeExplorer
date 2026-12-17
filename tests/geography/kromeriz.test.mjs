@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/kromeriz.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/kromeriz.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))

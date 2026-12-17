@@ -1,14 +1,14 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/ceske-svycarsko.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/ceske-svycarsko.js'
 
 const read = path => fs.readFileSync(new URL(path, import.meta.url), 'utf8')
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const regions = JSON.parse(read('../../data/geography/regions.json'))
 const destinations = JSON.parse(read('../../data/geography/registry.json'))
 const sitemap = read('../../public/sitemap.xml')
-const parentPage = read('../../functions/[lang]/places/czechia/north-bohemia.js')
+const parentPage = read('../../seo-pages/places/czechia/north-bohemia.js')
 const region = regions.regions.find(item => item.id === 'cz-ceske-svycarsko')
 const parent = regions.regions.find(item => item.id === 'cz-north-bohemia')
 const destination = destinations.destinations.find(item => item.id === 'cz-ceske-svycarsko')

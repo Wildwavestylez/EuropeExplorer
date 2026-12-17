@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/rozmital-pod-tremsinem.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/rozmital-pod-tremsinem.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'cz-rozmital-pod-tremsinem'

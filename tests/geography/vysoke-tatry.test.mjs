@@ -14,7 +14,7 @@ function extractStory(html) {
 }
 
 test('Vysoké Tatry localized pages, map link, photo attribution and editorial stories satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/slovakia/vysoke-tatry.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/slovakia/vysoke-tatry.js', import.meta.url))
   for (const locale of locales) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Vysoké Tatry returns HTTP 200 for ' + locale)

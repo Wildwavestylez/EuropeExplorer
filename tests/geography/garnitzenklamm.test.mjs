@@ -2,13 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import localShard from "../../data/geography/local-relations/at-garnitzenklamm.json" with {type:"json"};
-import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 import {readFileSync} from "node:fs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/austria/garnitzenklamm.js");
-const parentRoute=await import("../../functions/[lang]/places/austria/hermagor-pressegger-see.js");
+const route=await import("../../seo-pages/places/austria/garnitzenklamm.js");
+const parentRoute=await import("../../seo-pages/places/austria/hermagor-pressegger-see.js");
 const destination=registry.destinations.find(d=>d.id==="at-garnitzenklamm");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
 test("Garnitzenklamm has seven localized SSR pages and a verified landmark hero",async()=>{

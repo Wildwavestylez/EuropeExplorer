@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import addFormats from 'ajv-formats'
-import { onRequestGet } from '../../functions/[lang]/places/austria/eggenburg.js'
+import { onRequestGet } from '../../seo-pages/places/austria/eggenburg.js'
 import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
@@ -13,7 +13,7 @@ const registrySchema = readJson('../../data/geography/registry.schema.json')
 const regions = readJson('../../data/geography/regions.json')
 const regionsSchema = readJson('../../data/geography/regions.schema.json')
 const relations = readJson('../../data/geography/relations/at-eggenburg.json')
-const source = readFileSync(new URL('../../functions/[lang]/places/austria/eggenburg.js', import.meta.url), 'utf8')
+const source = readFileSync(new URL('../../seo-pages/places/austria/eggenburg.js', import.meta.url), 'utf8')
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const page = {
   file: 'austria/eggenburg.js',
@@ -47,7 +47,7 @@ test('Eggenburg is registered as a global Lower Austrian city destination', () =
   assert.equal(destination.record_status, 'active')
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.route, '/places/austria/eggenburg')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/eggenburg.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/eggenburg.js')
   assert.deepEqual(destination.coordinates, { lat: 48.64313, lon: 15.81631 })
   assert.deepEqual(destination.supported_languages, languages)
   const lowerAustria = regions.regions.find(item => item.id === 'at-lower-austria')

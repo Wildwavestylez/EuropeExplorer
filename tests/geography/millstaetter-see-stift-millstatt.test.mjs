@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import photos from '../../data/geography/destination-photos.json' with { type: 'json' }
 import { getDestinationRelations, setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/millstaetter-see-stift-millstatt.js'
+import { onRequestGet } from '../../seo-pages/places/austria/millstaetter-see-stift-millstatt.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const id = 'at-millstaetter-see-stift-millstatt'

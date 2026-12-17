@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/tscheppaschlucht.js'
+import { onRequestGet } from '../../seo-pages/places/austria/tscheppaschlucht.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destination = registry.destinations.find(item => item.id === 'at-tscheppaschlucht')

@@ -3,14 +3,14 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as tirolRequest } from "../../functions/[lang]/places/austria/tirol-region.js";
-import { onRequestGet as austriaCountryRequest } from "../../functions/[lang]/places/austria.js";
+import { onRequestGet as tirolRequest } from "../../seo-pages/places/austria/tirol-region.js";
+import { onRequestGet as austriaCountryRequest } from "../../seo-pages/places/austria.js";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
 const schema = readJson("../../data/geography/regions.schema.json");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/tirol-region.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/tirol-region.js", import.meta.url), "utf8");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const names = {cs:"Tyrolsko",de:"Tirol",en:"Tyrol",es:"Tirol",fr:"Tyrol",it:"Tirolo",nl:"Tirol"};
 
@@ -22,7 +22,7 @@ test("Tyrol is registered as an active administrative regional guide", () => {
   assert.ok(region); assert.equal(region.name, "Tirol"); assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active"); assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/austria/tirol-region");
-  assert.equal(region.source_file, "functions/[lang]/places/austria/tirol-region.js");
+  assert.equal(region.source_file, "seo-pages/places/austria/tirol-region.js");
   assert.deepEqual(region.country_codes, ["AT"]); assert.deepEqual(region.supported_languages, languages);
   assert.deepEqual(region.destination_ids, []); assert.deepEqual(region.map_scope.country_codes, ["AT"]);
   assert.deepEqual(region.map_scope.bbox, [10.1,46.7,12.95,47.75]);

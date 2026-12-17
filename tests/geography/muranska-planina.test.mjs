@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/muranska-planina.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/muranska-planina.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 const id='sk-muranska-planina', slug='/places/slovakia/muranska-planina'
 const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug===slug)
@@ -28,7 +28,7 @@ test('Muránska planina renders seven localized SSR pages with its licensed land
 test('Muránska planina is a standalone global natural destination, not a child of the village Muráň',()=>{
  const matches=registry.destinations.filter(item=>item.id===id||item.route===slug);assert.equal(matches.length,1)
  const d=matches[0];assert.equal(d.name,'Muránska planina');assert.equal(d.type,'natural_place');assert.equal(d.country_code,'SK');assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/muranska-planina.js');assert.equal(d.parent_id,null);assert.equal(d.discovery_scope,'global')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/muranska-planina.js');assert.equal(d.parent_id,null);assert.equal(d.discovery_scope,'global')
  assert.equal(d.publication_status,'published');assert.equal(d.deployment_verified,true);assert.equal(d.indexing_status,'unknown')
  assert.deepEqual(d.coordinates,{lat:48.7722222,lon:20.0213889});assert.deepEqual(d.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  const region=regions.regions.find(item=>item.id==='sk-banska-bystrica-region');assert.ok(region&&region.destination_ids.includes(id))

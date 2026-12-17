@@ -72,7 +72,7 @@ function writeLocalRelationLoader(output){
   "const loaders = {",
   ...ids.map(id=>{
    if(!/^[a-z0-9-]+$/.test(id))throw Error("Unsafe local relation loader ID: "+id);
-   return "  "+JSON.stringify(id)+": () => import(\"../../data/geography/local-relations/"+id+".json\", { assert: { type: \"json\" } }),";
+   return "  "+JSON.stringify(id)+": () => import(\"../../data/geography/local-relations/"+id+".json\", { with: { type: \"json\" } }),";
   }),
   "};"
  ]:["const loaders = {};"];
@@ -89,7 +89,7 @@ function writeLocalRelationLoader(output){
   "}",
   ""
  ];
- fs.writeFileSync(path.join(ROOT,"functions/_lib/local-relations-loader.js"),lines.join("\n"));
+ fs.writeFileSync(path.join(ROOT,"seo-pages/_lib/local-relations-loader.js"),lines.join("\n"));
 }
 
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){

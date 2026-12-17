@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/bratislava/stara-radnica.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/bratislava/stara-radnica.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 const SLUG = "/places/slovakia/bratislava/stara-radnica";

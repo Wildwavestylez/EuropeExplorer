@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/bohumin.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/bohumin.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const photo = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/N%C3%A1dra%C5%BE%C3%AD_Bohum%C3%ADn%2C_l%C3%A1vka.jpg'

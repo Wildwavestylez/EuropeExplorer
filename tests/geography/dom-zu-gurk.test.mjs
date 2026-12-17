@@ -3,13 +3,13 @@ import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import registry from "../../data/geography/registry.json" assert { type: "json" };
-import geographySchema from "../../data/geography/registry.schema.json" assert { type: "json" };
+import registry from "../../data/geography/registry.json" with { type: "json" };
+import geographySchema from "../../data/geography/registry.schema.json" with { type: "json" };
 import { validateRegistry } from "../../scripts/geography/validate-registry.mjs";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
-const route = await import("../../functions/[lang]/places/austria/dom-zu-gurk.js");
+const route = await import("../../seo-pages/places/austria/dom-zu-gurk.js");
 const destination = registry.destinations.find(item => item.id === "at-dom-zu-gurk");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 
@@ -18,7 +18,7 @@ test("Dom zu Gurk is a standalone, unparented landmark outside the global discov
   assert.equal(destination.type, "landmark");
   assert.equal(destination.country_code, "AT");
   assert.equal(destination.route, "/places/austria/dom-zu-gurk");
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/dom-zu-gurk.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/dom-zu-gurk.js");
   assert.deepEqual(destination.coordinates, { lat: 46.874681, lon: 14.293153 });
   assert.equal(destination.parent_id, null);
   assert.equal(destination.discovery_scope, "local_cluster");

@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/frydek-mistek.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/frydek-mistek.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const photo = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Fr%C3%BDdek_-_n%C3%A1m%C4%9Bst%C3%AD.jpg'

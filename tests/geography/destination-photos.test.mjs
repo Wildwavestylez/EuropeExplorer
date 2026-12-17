@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
+import photos from '../../data/geography/destination-photos.json' with { type: 'json' }
 
 // Keep the checked-in image index synchronized with reusable hero-photo metadata; reject incomplete Commons licensing and stale source mappings.
 test('generated destination photo index matches the source landing-page PHOTO metadata', () => {

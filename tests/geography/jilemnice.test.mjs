@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/jilemnice.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/jilemnice.js'
 const locales=['cs','de','en','es','fr','it','nl']
 const registry=JSON.parse(readFileSync(new URL('../../data/geography/registry.json',import.meta.url),'utf8'))
 const regions=JSON.parse(readFileSync(new URL('../../data/geography/regions.json',import.meta.url),'utf8'))
@@ -12,7 +12,7 @@ test('Jilemnice is registered once in Northern Bohemia with representative centr
  const d=matches[0]
  assert.equal(d.name,'Jilemnice')
  assert.equal(d.type,'city')
- assert.equal(d.source_file,'functions/[lang]/places/czechia/jilemnice.js')
+ assert.equal(d.source_file,'seo-pages/places/czechia/jilemnice.js')
  assert.deepEqual(d.coordinates,{lat:50.60901,lon:15.50669})
  assert.deepEqual(d.supported_languages,locales)
  assert.equal(d.publication_status,'source_implemented')

@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/dreveny-chram-bodruzal.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/dreveny-chram-bodruzal.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const ID='sk-dreveny-chram-bodruzal'
@@ -20,7 +20,7 @@ test('Bodružal is an independent global landmark, not an artificial town hub',(
  assert.equal(destination.parent_id,null)
  assert.equal(destination.discovery_scope,'global')
  assert.equal(destination.route,SLUG)
- assert.equal(destination.source_file,'functions/[lang]/places/slovakia/dreveny-chram-bodruzal.js')
+ assert.equal(destination.source_file,'seo-pages/places/slovakia/dreveny-chram-bodruzal.js')
  assert.deepEqual(destination.coordinates,{lat:Number(LAT),lon:Number(LON)})
  assert.deepEqual(destination.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  assert.equal(destination.publication_status,'source_implemented')

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as ybbsRequest } from "../../functions/[lang]/places/austria/ybbs-an-der-donau.js";
+import { onRequestGet as ybbsRequest } from "../../seo-pages/places/austria/ybbs-an-der-donau.js";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const registry = readJson("../../data/geography/registry.json");
@@ -11,7 +11,7 @@ const registrySchema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
 const relations = readJson("../../data/geography/relations/at-ybbs-an-der-donau.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/ybbs-an-der-donau.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/ybbs-an-der-donau.js", import.meta.url), "utf8");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 
 function visibleText(value) {
@@ -33,7 +33,7 @@ test("Ybbs an der Donau is registered as a global Lower Austrian city", () => {
   assert.equal(destination.publication_status, "source_implemented");
   assert.equal(destination.deployment_verified, false);
   assert.equal(destination.route, "/places/austria/ybbs-an-der-donau");
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/ybbs-an-der-donau.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/ybbs-an-der-donau.js");
   assert.deepEqual(destination.coordinates, { lat: 48.177373, lon: 15.084705 });
   assert.deepEqual(destination.supported_languages, languages);
   const region = regions.regions.find(item => item.id === "at-lower-austria");

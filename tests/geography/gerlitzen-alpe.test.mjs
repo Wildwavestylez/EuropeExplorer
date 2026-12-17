@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import regions from '../../data/geography/regions.json' with { type: 'json' }
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/gerlitzen-alpe.js'
+import { onRequestGet } from '../../seo-pages/places/austria/gerlitzen-alpe.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const id = 'at-gerlitzen-alpe'

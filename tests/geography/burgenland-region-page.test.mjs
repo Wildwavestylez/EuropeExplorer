@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as burgenlandRequest } from "../../functions/[lang]/places/austria/burgenland.js";
-import { onRequestGet as austriaCountryRequest } from "../../functions/[lang]/places/austria.js";
+import { onRequestGet as burgenlandRequest } from "../../seo-pages/places/austria/burgenland.js";
+import { onRequestGet as austriaCountryRequest } from "../../seo-pages/places/austria.js";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
@@ -21,7 +21,7 @@ test("Burgenland is a registered administrative regional guide", () => {
   assert.equal(region.name, "Burgenland");
   assert.equal(region.type, "administrative");
   assert.equal(region.route, "/places/austria/burgenland");
-  assert.equal(region.source_file, "functions/[lang]/places/austria/burgenland.js");
+  assert.equal(region.source_file, "seo-pages/places/austria/burgenland.js");
   assert.equal(region.publication_status, "source_implemented");
   assert.deepEqual(region.country_codes, ["AT"]);
   assert.deepEqual(region.supported_languages, languages);

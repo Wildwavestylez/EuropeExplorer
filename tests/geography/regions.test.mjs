@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as centralMoraviaRequest } from "../../functions/[lang]/places/czechia/central-moravia.js";
+import { onRequestGet as centralMoraviaRequest } from "../../seo-pages/places/czechia/central-moravia.js";
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
@@ -51,7 +51,7 @@ test("regional pilot seeds are planning records, not falsely published pages", (
 });
 
 test("North Moravia and Silesia directory links only to implemented city guides", () => {
-  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/north-moravia-silesia.js", import.meta.url), "utf8");
+  const pageSource = readFileSync(new URL("../../seo-pages/places/czechia/north-moravia-silesia.js", import.meta.url), "utf8");
   const region = regions.regions.find(entry => entry.id === "cz-north-moravia-silesia");
   const expected = region.destination_ids.map(id => destinations.destinations.find(entry => entry.id === id));
   assert.equal(expected.length, 22);
@@ -76,8 +76,8 @@ test("North Moravia and Silesia directory links only to implemented city guides"
 
 
 test("Central Moravia hub links all implemented city guides from both administrative regions", async () => {
-  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
-  const countrySource = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
+  const pageSource = readFileSync(new URL("../../seo-pages/places/czechia/central-moravia.js", import.meta.url), "utf8");
+  const countrySource = readFileSync(new URL("../../seo-pages/places/czechia.js", import.meta.url), "utf8");
   const region = regions.regions.find(entry => entry.id === "cz-central-moravia");
   const expectedIds = ["cz-holesov","cz-hranice","cz-jesenik","cz-kromeriz","cz-lipnik-nad-becvou","cz-litovel","cz-luhacovice","cz-mohelnice","cz-olomouc","cz-prerov","cz-prostejov","cz-roznov-pod-radhostem","cz-sternberk","cz-sumperk","cz-uherske-hradiste","cz-uhersky-brod","cz-unicov","cz-valasske-mezirici","cz-vizovice","cz-vsetin","cz-zabreh","cz-zlin","cz-bystrice-pod-hostynem","cz-otrokovice","cz-valasske-klobouky"];
   assert.ok(region, "Central Moravia region record exists");
@@ -121,7 +121,7 @@ test("Central Moravia hub links all implemented city guides from both administra
 });
 
 test("Central Moravia regional URLs are present in all supported sitemap locales", () => {
-  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
+  const pageSource = readFileSync(new URL("../../seo-pages/places/czechia/central-moravia.js", import.meta.url), "utf8");
   const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
   assert.ok(pageSource.includes("49.55° N · 17.55° E"), "regional map label matches its focus");
   for (const language of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
@@ -160,7 +160,7 @@ test("Central Moravia destination breadcrumbs include the regional ancestor in H
 test("West Bohemia includes Sušice as an implemented regional destination", () => {
   const region = regions.regions.find(entry => entry.id === "cz-west-bohemia");
   const destination = destinations.destinations.find(entry => entry.id === "cz-susice");
-  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/west-bohemia.js", import.meta.url), "utf8");
+  const pageSource = readFileSync(new URL("../../seo-pages/places/czechia/west-bohemia.js", import.meta.url), "utf8");
   assert.ok(region.destination_ids.includes("cz-susice"));
   assert.equal(destination.route, "/places/czechia/susice");
   assert.equal(destination.publication_status, "source_implemented");
@@ -170,7 +170,7 @@ test("West Bohemia includes Sušice as an implemented regional destination", () 
 test("South Bohemia includes Vimperk as an implemented regional destination", async () => {
   const region = regions.regions.find(entry => entry.id === "cz-south-bohemia");
   const destination = destinations.destinations.find(entry => entry.id === "cz-vimperk");
-  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/south-bohemia.js", import.meta.url), "utf8");
+  const pageSource = readFileSync(new URL("../../seo-pages/places/czechia/south-bohemia.js", import.meta.url), "utf8");
   const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
   assert.ok(region.destination_ids.includes("cz-vimperk"));
   assert.equal(destination.route, "/places/czechia/vimperk");

@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
-const route = await import('../../functions/[lang]/places/austria/ansfelden.js')
+const route = await import('../../seo-pages/places/austria/ansfelden.js')
 
 test('Ansfelden page links to Anton Bruckner and renders a localized map deep link in all seven languages', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -47,7 +47,7 @@ test('Ansfelden nearest-eight changes preserve SSR and relation data for every a
     const shard = JSON.parse(readFileSync(new URL('../../data/geography/relations/' + destination.id + '.json', import.meta.url), 'utf8'))
     assert.equal(shard.destination_id, destination.id, destination.id + ' relation shard identifies its destination')
     const routePath = destination.route.slice('/places/'.length) + '.js'
-    const route = await import(new URL('../../functions/[lang]/places/' + routePath, import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/' + routePath, import.meta.url))
     const page = CURRENT_DESTINATION_PAGES.find(candidate => candidate.slug === destination.route)
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       assert.equal(shard.locales[locale]?.length, 8, destination.name + ' has eight generated neighbours for ' + locale)

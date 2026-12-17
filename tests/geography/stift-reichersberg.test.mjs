@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import shard from '../../data/geography/relations/at-stift-reichersberg.json' with { type: 'json' }
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/stift-reichersberg.js'
+import { onRequestGet } from '../../seo-pages/places/austria/stift-reichersberg.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const route='/places/austria/stift-reichersberg'

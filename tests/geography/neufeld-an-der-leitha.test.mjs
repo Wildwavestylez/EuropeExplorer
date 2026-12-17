@@ -27,7 +27,7 @@ test('Neufeld an der Leitha renders the seven-language destination contract, clo
   assert.ok(destination, 'Neufeld exists in the canonical destination registry')
   assert.equal(destination.country_code, 'AT')
   assert.equal(destination.route, '/places/austria/neufeld-an-der-leitha')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/neufeld-an-der-leitha.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/neufeld-an-der-leitha.js')
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.coordinates, { lat: 47.86778, lon: 16.37667 })
@@ -39,7 +39,7 @@ test('Neufeld an der Leitha renders the seven-language destination contract, clo
   assert.equal(relations.locales.cs[0].name, 'Ebenfurth', 'the nearest eligible destination is ordered first')
   assert.equal(relations.locales.cs[0].distance_km, 1, 'nearest destination distance is rounded correctly')
 
-  const route = await import(new URL('../../functions/[lang]/places/austria/neufeld-an-der-leitha.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/austria/neufeld-an-der-leitha.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')

@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import page from '../../functions/_data/belianska-jaskyna-page.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/belianska-jaskyna.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import page from '../../seo-pages/_data/belianska-jaskyna-page.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/belianska-jaskyna.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 
 const id = 'sk-belianska-jaskyna'
 const slug = '/places/slovakia/belianska-jaskyna'

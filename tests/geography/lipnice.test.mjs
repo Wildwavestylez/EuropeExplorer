@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/lipnice.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
-import { getLocalLandmarkRelations } from '../../functions/_lib/local-relations-loader.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/lipnice.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
+import { getLocalLandmarkRelations } from '../../seo-pages/_lib/local-relations-loader.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 const locales=['cs','de','en','es','fr','it','nl'],slug='/places/czechia/lipnice',lat='49.6141361',lon='15.4131428'
 const story=html=>{const s=html.indexOf('<section class="story"'),p=html.indexOf('<p>',s)+3;return html.slice(p,html.indexOf('</p>',p))}

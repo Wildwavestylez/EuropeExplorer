@@ -7,14 +7,7 @@ import { resolveStaticSeoTargets, LOCALES } from './static-seo-targets.mjs'
 const ROOT = process.cwd()
 const DIST = path.join(ROOT, 'dist')
 const ORIGIN = 'https://europe-explorer.org'
-const targets = resolveStaticSeoTargets(registry).filter(destination =>
-  destination.record_status === 'active'
-  && ['source_implemented', 'published'].includes(destination.publication_status)
-  && destination.source_file
-  && destination.route
-  && Array.isArray(destination.supported_languages)
-  && LOCALES.every(lang => destination.supported_languages.includes(lang))
-)
+const targets = resolveStaticSeoTargets(registry, regionRegistry)
 const routesFile = path.join(DIST, '_routes.json')
 if (!fs.existsSync(routesFile)) throw new Error('dist/_routes.json missing after Vite build')
 const routes = JSON.parse(fs.readFileSync(routesFile, 'utf8'))
@@ -23,21 +16,7 @@ if (routes.version !== 1 || !Array.isArray(routes.include) || !routes.include.in
 }
 if (routes.include.length + routes.exclude.length > 100) throw new Error('_routes.json exceeds Cloudflare Pages 100-rule limit')
 
-const pageRoutes = new Set()
-function walk(dir) {
-  if (!fs.existsSync(dir)) return
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const file = path.join(dir, entry.name)
-    if (entry.isDirectory()) walk(file)
-    else if (entry.isFile() && file.endsWith('.js') && !file.endsWith('/_middleware.js')) {
-      const relative = path.relative(path.join(ROOT, 'functions/[lang]/places'), file).split(path.sep).join('/')
-      let route = '/places/' + relative.replace(/\.js$/, '')
-      route = route.replace(/\/index$/, '')
-      pageRoutes.add(route)
-    }
-  }
-}
-walk(path.join(ROOT, 'functions/[lang]/places'))
+const pageRoutes = new Set(targets.map(destination => destination.route))
 for (const region of regionRegistry.regions || []) if (region.route) pageRoutes.add(region.route)
 pageRoutes.add('/places/czechia')
 pageRoutes.add('/places/austria')
@@ -47,8 +26,7 @@ pageRoutes.add('/places/vatican')
 
 let checked = 0
 for (const destination of targets) {
-  const exclusion = '/*' + destination.route + '*'
-  if (!routes.exclude.includes(exclusion)) throw new Error('Functions exclusion missing for ' + destination.route)
+  if (!routes.exclude.includes('/*/places*')) throw new Error('Functions exclusion /*/places* missing')
   for (const lang of LOCALES) {
     const pathname = '/' + lang + destination.route
     const file = path.join(DIST, lang, destination.route.slice(1), 'index.html')
@@ -89,4 +67,4 @@ for (const destination of targets) {
     checked++
   }
 }
-console.log('Static SEO output/routing/link/Nearest 8 check PASS: ' + checked + ' files; ' + targets.length + ' route families excluded from Pages Functions.')
+console.log('Static SEO output/routing/link/Nearest 8 check PASS: ' + checked + ' files; ' + targets.length + ' routes excluded from Pages Functions via /*/places*.')

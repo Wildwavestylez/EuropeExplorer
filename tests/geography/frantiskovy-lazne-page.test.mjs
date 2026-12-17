@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/frantiskovy-lazne.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/frantiskovy-lazne.js'
 
 const registry = JSON.parse(fs.readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const destination = registry.destinations.find(item => item.id === 'cz-frantiskovy-lazne')
@@ -10,7 +10,7 @@ test('Františkovy Lázně is registered once with its verified UNESCO component
   assert.ok(destination)
   assert.equal(registry.destinations.filter(item => item.id === 'cz-frantiskovy-lazne').length, 1)
   assert.equal(destination.route, '/places/czechia/frantiskovy-lazne')
-  assert.equal(destination.source_file, 'functions/[lang]/places/czechia/frantiskovy-lazne.js')
+  assert.equal(destination.source_file, 'seo-pages/places/czechia/frantiskovy-lazne.js')
   assert.deepEqual(destination.coordinates, { lat: 50.117222, lon: 12.350556 })
   assert.deepEqual(destination.supported_languages, ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
   assert.equal(destination.publication_status, 'source_implemented')

@@ -28,9 +28,9 @@ Před zahájením práce v aktuální pracovní sérii načti a prostuduj (pokud
 
 1. `docs/CITY_LANDING_CONTENT_STANDARD.md`
 2. Aktuální strukturální a vizuální referenční implementaci:
-   `functions/[lang]/places/czechia/plzen.js`
+   `seo-pages/places/czechia/plzen.js`
 3. Technickou referenční implementaci pro SEO, SSR a mapové deep linky:
-   `functions/[lang]/places/czechia/ceske-budejovice.js`
+   `seo-pages/places/czechia/ceske-budejovice.js`
 4. Aktuální strukturu projektu, routování a sitemap.
 
 Dokument CITY_LANDING_CONTENT_STANDARD.md je závazný obsahový a vizuální standard.

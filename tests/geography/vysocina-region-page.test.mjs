@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/vysocina.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/vysocina.js'
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const region = registry.regions.find(item => item.id === 'cz-vysocina')
 test('Vysočina is registered as a geographic region, not an administrative region', () => {
@@ -29,7 +29,7 @@ test('Vysočina page renders all seven localized variants, map links and existin
  }
 })
 test('Vysočina is linked from the Czechia country hub', () => {
- const source = readFileSync(new URL('../../functions/[lang]/places/czechia.js', import.meta.url), 'utf8')
+ const source = readFileSync(new URL('../../seo-pages/places/czechia.js', import.meta.url), 'utf8')
  assert.ok(source.includes("regionCard(t.vysocina, '/' + lang + '/places/czechia/vysocina')"))
 })
 

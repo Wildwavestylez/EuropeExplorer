@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/bad-ischl.js'
+import { onRequestGet } from '../../seo-pages/places/austria/bad-ischl.js'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 

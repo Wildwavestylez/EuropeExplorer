@@ -3,13 +3,13 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as bratislavaRegionRequest } from "../../functions/[lang]/places/slovakia/bratislava-region.js";
-import { onRequestGet as slovakiaCountryRequest } from "../../functions/[lang]/places/slovakia.js";
-import { onRequestGet as modraRequest } from "../../functions/[lang]/places/slovakia/modra.js";
-import { onRequestGet as svatyJurRequest } from "../../functions/[lang]/places/slovakia/svaty-jur.js";
-import { onRequestGet as stupavaRequest } from "../../functions/[lang]/places/slovakia/stupava.js";
+import { onRequestGet as bratislavaRegionRequest } from "../../seo-pages/places/slovakia/bratislava-region.js";
+import { onRequestGet as slovakiaCountryRequest } from "../../seo-pages/places/slovakia.js";
+import { onRequestGet as modraRequest } from "../../seo-pages/places/slovakia/modra.js";
+import { onRequestGet as svatyJurRequest } from "../../seo-pages/places/slovakia/svaty-jur.js";
+import { onRequestGet as stupavaRequest } from "../../seo-pages/places/slovakia/stupava.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
-import { COUNTRY_GUIDES } from "../../functions/_data/country-guides.js";
+import { COUNTRY_GUIDES } from "../../seo-pages/_data/country-guides.js";
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
@@ -78,7 +78,7 @@ test("Modra is an independent city destination without a parent city page", () =
   assert.equal(modra.type, "city");
   assert.equal(modra.parent_id, null);
   assert.equal(modra.route, "/places/slovakia/modra");
-  assert.equal(modra.source_file, "functions/[lang]/places/slovakia/modra.js");
+  assert.equal(modra.source_file, "seo-pages/places/slovakia/modra.js");
   assert.deepEqual(modra.supported_languages, languages);
 });
 
@@ -114,7 +114,7 @@ test("Svätý Jur is an independent city destination without a parent city page"
   assert.equal(destination.type, "city");
   assert.equal(destination.parent_id, null);
   assert.equal(destination.route, "/places/slovakia/svaty-jur");
-  assert.equal(destination.source_file, "functions/[lang]/places/slovakia/svaty-jur.js");
+  assert.equal(destination.source_file, "seo-pages/places/slovakia/svaty-jur.js");
   assert.deepEqual(destination.supported_languages, languages);
 });
 
@@ -149,7 +149,7 @@ test("Stupava is an independent city destination without a parent city page", ()
   assert.equal(destination.type, "city");
   assert.equal(destination.parent_id, null);
   assert.equal(destination.route, "/places/slovakia/stupava");
-  assert.equal(destination.source_file, "functions/[lang]/places/slovakia/stupava.js");
+  assert.equal(destination.source_file, "seo-pages/places/slovakia/stupava.js");
   assert.deepEqual(destination.supported_languages, languages);
 });
 

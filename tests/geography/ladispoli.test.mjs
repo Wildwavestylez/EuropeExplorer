@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/italy/ladispoli.js'
+import { onRequestGet } from '../../seo-pages/places/italy/ladispoli.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'it-ladispoli'
@@ -16,7 +16,7 @@ test('Ladispoli is registered as an active global seven-language city destinatio
   assert.equal(item.discovery_scope, undefined)
   assert.equal(item.parent_id, null)
   assert.equal(item.route, '/places/italy/ladispoli')
-  assert.equal(item.source_file, 'functions/[lang]/places/italy/ladispoli.js')
+  assert.equal(item.source_file, 'seo-pages/places/italy/ladispoli.js')
   assert.deepEqual(item.supported_languages, locales)
   assert.deepEqual(item.coordinates, { lat: 41.95372, lon: 12.07346 })
 })

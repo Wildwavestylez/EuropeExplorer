@@ -96,7 +96,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/czechia/west-bohemia",
-      "source_file": "functions/[lang]/places/czechia/west-bohemia.js"
+      "source_file": "seo-pages/places/czechia/west-bohemia.js"
     },
     {
       "id": "cz-north-bohemia",
@@ -185,7 +185,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/czechia/north-bohemia",
-      "source_file": "functions/[lang]/places/czechia/north-bohemia.js"
+      "source_file": "seo-pages/places/czechia/north-bohemia.js"
     },
     {
       "id": "cz-south-bohemia",
@@ -255,7 +255,7 @@
       "editorial_notes": "Turisticko-geografická oblast, nikoli přesně vymezená správní jednotka. Stránka propojuje významná jihočeská města a samostatné návštěvnické cíle. Mezi šumavská města regionu patří také Vimperk, historické sídlo na Zlaté stezce s renesančním zámkem.",
       "created_from": "regional_hub_pilot",
       "route": "/places/czechia/south-bohemia",
-      "source_file": "functions/[lang]/places/czechia/south-bohemia.js",
+      "source_file": "seo-pages/places/czechia/south-bohemia.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -303,7 +303,7 @@
       "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy. Výchozí mapový pohled používá střed 48.745, 14.107 u Černé v Pošumaví a zoom 9, aby zůstal viditelný širší rozsah přehrady; detailní místa se otevírají samostatně při zoomu 13.",
       "created_from": "new_tourism_region_page",
       "route": "/places/czechia/lipensko",
-      "source_file": "functions/[lang]/places/czechia/lipensko.js",
+      "source_file": "seo-pages/places/czechia/lipensko.js",
       "deployment_verified": false,
       "indexing_status": "unknown",
       "parent_region_id": "cz-south-bohemia"
@@ -432,7 +432,7 @@
       "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/czechia/central-bohemia",
-      "source_file": "functions/[lang]/places/czechia/central-bohemia.js"
+      "source_file": "seo-pages/places/czechia/central-bohemia.js"
     },
     {
       "id": "cz-east-bohemia",
@@ -511,7 +511,7 @@
       "editorial_notes": "Společná turisticko-geografická oblast zahrnující části Královéhradeckého a Pardubického kraje; nejde o samostatnou správní jednotku. Rozcestník propojuje všechny aktuálně implementované průvodce okresních center i dalších historických a kulturně významných měst v oblasti.",
       "created_from": "regional_hub_pilot",
       "route": "/places/czechia/east-bohemia",
-      "source_file": "functions/[lang]/places/czechia/east-bohemia.js",
+      "source_file": "seo-pages/places/czechia/east-bohemia.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -589,7 +589,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/czechia/vysocina",
-      "source_file": "functions/[lang]/places/czechia/vysocina.js"
+      "source_file": "seo-pages/places/czechia/vysocina.js"
     },
     {
       "id": "cz-north-moravia-silesia",
@@ -658,7 +658,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/czechia/north-moravia-silesia",
-      "source_file": "functions/[lang]/places/czechia/north-moravia-silesia.js"
+      "source_file": "seo-pages/places/czechia/north-moravia-silesia.js"
     },
     {
       "id": "cz-central-moravia",
@@ -672,7 +672,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/czechia/central-moravia",
-      "source_file": "functions/[lang]/places/czechia/central-moravia.js",
+      "source_file": "seo-pages/places/czechia/central-moravia.js",
       "destination_ids": [
         "cz-holesov",
         "cz-hranice",
@@ -805,7 +805,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/czechia/south-moravia",
-      "source_file": "functions/[lang]/places/czechia/south-moravia.js"
+      "source_file": "seo-pages/places/czechia/south-moravia.js"
     },
     {
       "id": "cz-moravian-karst",
@@ -858,7 +858,7 @@
       "editorial_notes": "Přírodní oblast a chráněná krajinná oblast; nejde o správní region. Stránka představuje krajinu jako celek a návštěvnické body nechává na existující interaktivní mapové/PSČ vrstvě.",
       "created_from": "regional_hub_landing_page",
       "route": "/places/czechia/moravsky-kras",
-      "source_file": "functions/[lang]/places/czechia/moravsky-kras.js"
+      "source_file": "seo-pages/places/czechia/moravsky-kras.js"
     },
     {
       "id": "sk-bratislava-region",
@@ -917,7 +917,7 @@
       "editorial_notes": "Administrativní kraj na jihozápadě Slovenska při hranicích s Rakouskem a Maďarskem. Zahrnuje hlavní město Bratislavu, Malé Karpaty, Záhorie, Podunajskou nížinu a část Žitného ostrova. Do destination_ids jsou zařazeny pouze existující a implementované průvodce; aktuálně zahrnují Bratislavu, Malacky, Pezinok, Senec, Modru, Svätý Jur a Stupavu. Další města a cíle se připojí po dokončení vlastních stránek.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/bratislava-region",
-      "source_file": "functions/[lang]/places/slovakia/bratislava-region.js",
+      "source_file": "seo-pages/places/slovakia/bratislava-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -979,7 +979,7 @@
       "editorial_notes": "Administrativní kraj na západě Slovenska se sedmi okresy: Dunajská Streda, Galanta, Hlohovec, Piešťany, Senica, Skalica a Trnava. Kraj propojuje historickou Trnavu, lázeňské Piešťany, Malé Karpaty a jeskyni Driny, Záhoří, Skalici, Podunajskou nížinu a Žitný ostrov. Regionální landing page je implementována v sedmi jazycích; dokončené městské destinace jsou Trnava, Senica, Skalica, Piešťany a Šaštín-Stráže a Veľký Meder. Další města se budou do destination_ids doplňovat po dokončení jejich landing pages.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/trnava-region",
-      "source_file": "functions/[lang]/places/slovakia/trnava-region.js",
+      "source_file": "seo-pages/places/slovakia/trnava-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -1044,7 +1044,7 @@
       "editorial_notes": "Administrativní kraj na severozápadě Slovenska s devíti okresy: Bánovce nad Bebravou, Ilava, Myjava, Nové Mesto nad Váhom, Partizánske, Považská Bystrica, Prievidza, Púchov a Trenčín. Přirozenou osou je údolí Váhu; kraj zahrnuje Bílé Karpaty, Javorníky, Strážovské vrchy i hornonitranskou oblast. Výraznými cíli jsou Trenčín, hrady Beckov a Čachtice, Bojnický zámek, historická Prievidza a lázeňská místa. Sedmijazyčný regionální rozcestník propojuje dokončené městské průvodce Trenčínem, Novým Mestom nad Váhom, Prievidzou, Bojnicemi, Myjavou, Ilavou, Považskou Bystricí, Bánovcemi nad Bebravou, Partizánským, Púchovem, Trenčianskými Teplicemi a Dubnicí nad Váhom. Další města a cíle kraje budou doplněny po vzniku samostatných průvodců.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/trencin-region",
-      "source_file": "functions/[lang]/places/slovakia/trencin-region.js",
+      "source_file": "seo-pages/places/slovakia/trencin-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -1109,7 +1109,7 @@
       "editorial_notes": "Administrativní kraj na jihozápadě Slovenska o rozloze přibližně 6 343,7 km², rozdělený do sedmi okresů: Komárno, Levice, Nitra, Nové Zámky, Šaľa, Topoľčany a Zlaté Moravce. Přirozenou osou je řeka Nitra; kraj zahrnuje převážně Podunajskou nížinu, pohoří Tribeč, okraj Štiavnických vrchů a povodí Dunaje, Hronu a Ipeľu. Výraznými cíli jsou historická Nitra, pevnostní Komárno, skalní obydlí v Brhlovcích, Topoľčianky, termální areály a přírodní území Podunají. Regionální rozcestník je vytvořen v sedmi jazycích. Samostatný sedmijazyčný průvodce Nitrou je nyní součástí regionálního rozcestníku; další městské průvodce budou doplňovány postupně.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/nitra-region",
-      "source_file": "functions/[lang]/places/slovakia/nitra-region.js",
+      "source_file": "seo-pages/places/slovakia/nitra-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -1181,7 +1181,7 @@
       "editorial_notes": "Administrativní kraj na severozápadě Slovenska o rozloze 6 808,4 km² s 11 okresy: Žilina, Bytča, Kysucké Nové Mesto, Čadca, Martin, Turčianske Teplice, Dolný Kubín, Námestovo, Tvrdošín, Ružomberok a Liptovský Mikuláš. Zahrnuje pět historických oblastí Horní Pováží, Kysuce, Turiec, Liptov a Orava. Výrazné krajinné celky tvoří Malá a Velká Fatra, Západní a Nízké Tatry, Chočské vrchy, Javorníky a Strážovské vrchy; hlavními řekami jsou Váh, Kysuca, Turiec a Orava. Mezi významné cíle patří Oravský hrad, Strečno, Budatín, Čičmany, skanzeny ve Vychylovce, Zuberci a Pribylině, lázně Rajecké a Turčianske Teplice a lokalita UNESCO Vlkolínec. Regionální rozcestník propojuje dokončené městské průvodce Žilinou, Bytčou, Čadcou, Dolným Kubínem a Kysuckým Novým Mestem; další odkazy se přidají po dokončení příslušných stránek. Liptovský Mikuláš je doplněn jako samostatná městská landing page pro historický Liptov. Liptovský Mikuláš je městským centrem historického Liptova a důležitým výchozím bodem k Nízkým a Západním Tatrám. Martin je doplněn jako samostatná městská destinace historického Turce, spojená s Memorandem národa slovenského, Maticí slovenskou a Martinskou deklarací. Námestovo je doplněno jako samostatná městská destinace historické Oravy, jejíž příběh zásadně změnila Oravská přehrada a zachovaný Slanický ostrov umění. Ružomberok je doplněn jako samostatná městská destinace historického Liptova; jeho příběh propojuje středověké městské výsady, papírenskou a průmyslovou tradici, historické náměstí Andreje Hlinky a městskou část Vlkolínec zapsanou na seznamu UNESCO. Turčianske Teplice jsou doplněny jako samostatná městská destinace historického Turce, známá lázeňskou tradicí spojenou s prameny doloženými od roku 1281, historickým Modrým kúpeľem a lázeňským parkem. Tvrdošín je doplněn jako samostatná městská destinace historické Horní Oravy, doložená jako mýtnice roku 1265 a s městskými právy od roku 1369; jeho centrum se soustředí kolem Trojičného náměstí a obec zahrnuje i horské Oravice. Krásno nad Kysucou je doplněno jako samostatná městská destinace historických Kysuc, ležící na soutoku Kysuce a Bystrice; jeho příběh spojuje první písemnou zmínku z roku 1325, kostel sv. Ondřeje, dva historické mosty a rozhlednu U Jantov. Liptovský Hrádok je doplněn jako samostatná městská destinace historického Liptova na soutoku Váhu a Belej; jeho příběh spojuje gotický hrad střežící cestu Via Magna, renesanční kaštieľ, lesnickou tradici a arboretum. Rajec je doplněn jako samostatná městská destinace historické Rajecké doliny, nejstaršího sídla údolí doloženého roku 1193; jeho historické jádro tvoří čtvercové Náměstí SNP s renesanční radnicí, kostelem sv. Ladislava a tradicí kožedělných řemesel. Rajecké Teplice jsou doplněny jako samostatná městská destinace lázeňského charakteru v Rajecké dolině, doložená roku 1376; jejich příběh spojuje termální prameny, thurzovské lázeňství, rozvoj po roce 1882 a dnešní komplex Spa Aphrodite. Trstená je doplněna jako samostatná městská destinace historické Oravy, založená roku 1371 jako privilegované tržní městečko; její příběh propojuje čtyři výroční jarmarky povolené roku 1609, historické náměstí, kostely sv. Martina a sv. Juraja a tradici keramiky s červeným střepem a bílou hlinkou. Turany jsou doplněny jako samostatná městská destinace historického Turce, doložená písemně roku 1319 a obdařená krupinskými městskými privilegii roku 1397; její dominantou je raně gotický kostel sv. Gála a poloha mezi rameny Váhu pod Malou Fatrou. Turzovka je doplněna jako samostatná městská destinace historických Kysuc, založená Jurajem Turzem roku 1598; její příběh spojuje privilegium z roku 1602, barokní kostel Nanebevzetí Panny Marie, tradici drotářství a krajinu horní Kysuce mezi Javorníky a Turzovskou vrchovinou. Vrútky jsou doplněny jako samostatná městská destinace historického Turce na soutoku Váhu a Turce; jejich novodobý růst zásadně ovlivnil železniční uzel Košicko-bohumínské dráhy a trať směrem k Budapešti.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/zilina-region",
-      "source_file": "functions/[lang]/places/slovakia/zilina-region.js",
+      "source_file": "seo-pages/places/slovakia/zilina-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -1254,7 +1254,7 @@
       "editorial_notes": "Administrativní kraj ve středním a jižním Slovensku, největší slovenský kraj podle rozlohy (přibližně 9 454 km²), s 13 okresy: Banská Bystrica, Banská Štiavnica, Brezno, Detva, Krupina, Lučenec, Poltár, Revúca, Rimavská Sobota, Veľký Krtíš, Zvolen, Žarnovica a Žiar nad Hronom. Území zahrnuje horní Pohroní a Horehroní, Poľanu a Podpoľanie, historický Gemer a Malohont i jižní Novohrad, Poiplí a Hont. Významné jsou hornické městské dědictví Banské Štiavnice a Kremnice, Nízké Tatry, Muránská planina, dřevěný artikulární kostel v Hronseku zapsaný v UNESCO a geopark Novohrad–Nógrád. Regionální rozcestník je vytvořen v sedmi jazycích; samostatné městské průvodce se připojují po dokončení; samostatné průvodce mají také Banská Bystrica, Banská Štiavnica, Brezno a Detva. Samostatný průvodce městem Zvolen je dostupný v sedmi jazycích. Samostatný průvodce městem Žarnovica je dostupný v sedmi jazycích. Samostatný průvodce městem Žiar nad Hronom je dostupný v sedmi jazycích. Samostatný průvodce městem Kremnica je dostupný v sedmi jazycích. Samostatný sedmijazyčný průvodce městem Nová Baňa představuje historické svobodné královské horní město, těžbu zlata a stříbra, výrobu mlýnských kamenů a Potterův atmosférický stroj z roku 1722. Samostatný sedmijazyčný průvodce městem Hriňová představuje rozptýlené lazy, tradiční lidovou architekturu, kulturní krajinu Podpoľania a Vodopád Bystrô.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/banska-bystrica-region",
-      "source_file": "functions/[lang]/places/slovakia/banska-bystrica-region.js",
+      "source_file": "seo-pages/places/slovakia/banska-bystrica-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -1345,7 +1345,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/slovakia/presov-region",
-      "source_file": "functions/[lang]/places/slovakia/presov-region.js"
+      "source_file": "seo-pages/places/slovakia/presov-region.js"
     },
     {
       "id": "sk-kosice-region",
@@ -1415,7 +1415,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/slovakia/kosice-region",
-      "source_file": "functions/[lang]/places/slovakia/kosice-region.js"
+      "source_file": "seo-pages/places/slovakia/kosice-region.js"
     },
     {
       "id": "at-steiermark",
@@ -1500,7 +1500,7 @@
       "editorial_notes": "Administrativní spolková země na jihovýchodě Rakouska, jedna z devíti rakouských spolkových zemí. Hlavním městem je Graz; zahrnuje 13 okresů. Krajinné celky zahrnují severní Alpy s Dachsteinem, Gesäuse a Hochschwabem, údolí řek Mur a Mürz, Ennstal a Ausseerland, Grazer Becken, jihovýchodní Vulkanland a jižní vinařské oblasti při hranici se Slovinskem. Samostatná destination stránka je zatím dostupná pro Graz; další města a cíle se připojí po dokončení vlastních průvodců. Samostatná městská landing page Bruck an der Mur je nyní dostupná v sedmi jazycích. Samostatná městská landing page Judenburg je dostupná v sedmi jazycích. Samostatná městská landing page Leibnitz je dostupná v sedmi jazycích. Samostatná městská landing page Leoben je nyní dostupná v sedmi jazycích. Samostatná městská landing page Liezen je nyní dostupná v sedmi jazycích. Samostatná městská landing page Murau je nyní dostupná v sedmi jazycích. Samostatná městská landing page Feldbach je nyní dostupná v sedmi jazycích. Samostatná městská landing page Voitsberg je nyní dostupná v sedmi jazycích. Samostatná městská landing page Weiz je připravena v sedmi jazycích. Samostatná městská landing page Aflenz je připravena v sedmi jazycích. Samostatná městská landing page Kapfenberg je připravena v sedmi jazycích. Samostatná městská landing page Mariazell je připravena v sedmi jazycích. Samostatná městská landing page Seckau je připravena v sedmi jazycích. Samostatná městská landing page Bad Radkersburg je nyní připravena v sedmi jazycích. Samostatná městská landing page Fehring je připravena v sedmi jazycích. Samostatná městská landing page Mureck je připravena v sedmi jazycích. Samostatná městská landing page Bad Gleichenberg je připravena v sedmi jazycích. Samostatná městská landing page Straden je připravena v sedmi jazycích. Samostatná městská landing page Ligist je připravena v sedmi jazycích. Samostatná městská landing page Maria Lankowitz je připravena v sedmi jazycích. Samostatná městská landing page Sankt Ruprecht an der Raab je připravena v sedmi jazycích.",
       "created_from": "austria_regional_hub",
       "route": "/places/austria/steiermark",
-      "source_file": "functions/[lang]/places/austria/steiermark.js",
+      "source_file": "seo-pages/places/austria/steiermark.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -1558,7 +1558,7 @@
       "editorial_notes": "Administrativní spolková země v západní části Rakouska. Má šest politických okresů včetně statutárního města Salcburk, 119 obcí a rozlohu přibližně 7 154,5 km². Tradiční krajinné oblasti tvoří Flachgau, Tennengau, Pongau, Pinzgau a Lungau; zahrnují jezerní sever, solnou historii Halleinu, údolí Salzachu, Vysoké Taury a biosférickou rezervaci Lungau. Regionální stránka představuje geografické a kulturní celky spolkové země; samostatné destination průvodce se doplňují nezávisle.",
       "created_from": "austria_regional_hub",
       "route": "/places/austria/salzburg-region",
-      "source_file": "functions/[lang]/places/austria/salzburg-region.js",
+      "source_file": "seo-pages/places/austria/salzburg-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -1606,7 +1606,7 @@
       "editorial_notes": "Přírodní regionální průvodce věnovaný Národnímu parku České Švýcarsko, nikoli celé širší oblasti Českosaského Švýcarska. Reprezentativní mapový bod u Na Zámečku (50.85865, 14.348877) je orientačním středem pro široký pohled, ne hranicí parku. Nadřazeným turisticko-geografickým regionem jsou Severní Čechy. Hlavní témata: křídové pískovce, skalní města, kaňony Labe a Kamenice, lesní ekosystémy a přeshraniční návaznost na Saské Švýcarsko.",
       "created_from": "new_natural_region_page",
       "route": "/places/czechia/ceske-svycarsko",
-      "source_file": "functions/[lang]/places/czechia/ceske-svycarsko.js",
+      "source_file": "seo-pages/places/czechia/ceske-svycarsko.js",
       "deployment_verified": false,
       "indexing_status": "unknown",
       "parent_region_id": "cz-north-bohemia"
@@ -1719,7 +1719,7 @@
       "editorial_notes": "Největší rakouská spolková země podle rozlohy (přibližně 19 180 km²), s hlavním městem Sankt Pölten od roku 1986. Zahrnuje 20 politických okresů a 573 obcí. Tradiční historicko-geografické krajiny tvoří Waldviertel, Weinviertel, Mostviertel a Industrieviertel; turistická organizace používá šest návštěvnických oblastí včetně Dunajského Dolního Rakouska, Vídeňského lesa a Vídeňských Alp. Regionální stránka výslovně odlišuje tradiční krajinné členění od turistických oblastí a od správních jednotek.",
       "created_from": "austria_regional_hub",
       "route": "/places/austria/lower-austria",
-      "source_file": "functions/[lang]/places/austria/lower-austria.js",
+      "source_file": "seo-pages/places/austria/lower-austria.js",
       "deployment_verified": true,
       "indexing_status": "unknown"
     },
@@ -1735,7 +1735,7 @@
       "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/austria/burgenland",
-      "source_file": "functions/[lang]/places/austria/burgenland.js",
+      "source_file": "seo-pages/places/austria/burgenland.js",
       "destination_ids": [
         "at-neusiedl-am-see",
         "at-eisenstadt",
@@ -1800,7 +1800,7 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/austria/kaernten",
-      "source_file": "functions/[lang]/places/austria/kaernten.js",
+      "source_file": "seo-pages/places/austria/kaernten.js",
       "destination_ids": [
         "at-bodental-meerauge",
         "at-feldkirchen-in-kaernten",
@@ -1964,7 +1964,7 @@
       "editorial_notes": "Administrativní spolková země na severu Rakouska. Hlavním městem je Linz; rozloha 11 982,97 km², 18 politických okresů (včetně statutárních měst Linz, Steyr a Wels) a 438 obcí. Předběžný počet obyvatel k 1. 1. 2026: 1 537 159 (Statistik Austria). Tradiční krajinné celky jsou Innviertel, Hausruckviertel, Mühlviertel a Traunviertel; nejde o dnešní správní jednotky. Významné geografické prvky: Dunaj, Schlögener Schlinge, žulová vrchovina Mühlviertelu, jezera Traunsee a Attersee, Solná komora, Hallstatt-Dachstein / Salzkammergut UNESCO a národní park Kalkalpen. Reprezentativní mapový střed: 48.15, 13.95, zoom 8. Hero fotografie: Traunsee, Traunstein, Schloss Ort.jpg, autor Malephi, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Statistik Austria, https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Land Oberösterreich, https://www.land-oberoesterreich.gv.at/files/publikationen/ooe_in_zahlen_en.pdf ; UNESCO Hallstatt-Dachstein / Salzkammergut, https://whc.unesco.org/en/list/806/ ; Oberösterreich Tourismus, https://www.upperaustria.com/en/regions-/-towns.html ; Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Traunsee,_Traunstein,_Schloss_Ort.jpg",
       "created_from": "SEO_SEQUENCE.md item 483",
       "route": "/places/austria/upper-austria",
-      "source_file": "functions/[lang]/places/austria/upper-austria.js",
+      "source_file": "seo-pages/places/austria/upper-austria.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     },
@@ -2019,7 +2019,7 @@
       "editorial_notes": "Rakouská spolková země v centrálních Alpách, hlavní město Innsbruck. Statistik Austria uvádí rozlohu 12 648,52 km², 9 okresů, 277 obcí a k 1. 1. 2026 předběžně 779 060 obyvatel. Přibližně 85 % území leží nad 1 000 m n. m.; krajinu určují údolí Innu, Severní vápencové Alpy, Ötztalské, Stubaiské a Zillertalské Alpy a Vysoké Taury. Osttirol je geograficky oddělené od hlavní části země územím Salcburska. Historie průsmykového regionu sahá k římské Via Claudia Augusta; Meinhard II. ve 13. století spojil území severně a jižně od Brenneru do hrabství Tyrolsko. Margareta Maultasch předala hrabství Habsburkům roku 1363. Po první světové válce připadla historická jižní část Tyrolska Itálii. Turistický rok 2024/25 přinesl 49,6 milionu přenocování. Reprezentativní mapový střed 47.25, 11.35, zoom 8. Hero fotografie: Nordkette.jpg, autor Blommetjie1, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Land Tirol https://www.tirol.gv.at/en/facts-figures/ ; Statistik Austria https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Land Tirol history https://www.tirol.gv.at/en/history/ ; Tirol Werbung https://presse.tirol.at/en/figures-about-tourism/117314/ ; Tirol Tourism regions https://en.tiroltourismus.com/regionen/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Nordkette.jpg",
       "created_from": "SEO_SEQUENCE.md item 620; seven-language regional landing page",
       "route": "/places/austria/tirol-region",
-      "source_file": "functions/[lang]/places/austria/tirol-region.js",
+      "source_file": "seo-pages/places/austria/tirol-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     }

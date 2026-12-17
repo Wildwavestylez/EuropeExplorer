@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/cerveny-klastor.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/cerveny-klastor.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const id='sk-cerveny-klastor',slug='/places/slovakia/cerveny-klastor',lat='49.3994',lon='20.41667',zoom='17'
@@ -26,7 +26,7 @@ test('Červený kláštor is a standalone global landmark destination',()=>{
  assert.equal(d.discovery_scope,'global')
  // Keep the canonical public route distinct from the source-file path.
  assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/cerveny-klastor.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/cerveny-klastor.js')
  assert.equal(d.publication_status,'source_implemented')
  assert.equal(d.deployment_verified,false)
  assert.deepEqual(d.coordinates,{lat:Number(lat),lon:Number(lon)})

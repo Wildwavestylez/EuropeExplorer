@@ -1,12 +1,12 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/north-bohemia.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/north-bohemia.js'
 
 const regions = JSON.parse(fs.readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const destinations = JSON.parse(fs.readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const region = regions.regions.find(item => item.id === 'cz-north-bohemia')
-const page = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/north-bohemia.js', import.meta.url), 'utf8')
+const page = fs.readFileSync(new URL('../../seo-pages/places/czechia/north-bohemia.js', import.meta.url), 'utf8')
 
 test('Northern Bohemia is registered as a geographic travel region, not an administrative region', () => {
   assert.ok(region)
@@ -54,7 +54,7 @@ test('Northern Bohemia links only to registered implemented destination pages', 
 })
 
 test('Czechia country hub links to the Northern Bohemia guide', () => {
-  const countryHub = fs.readFileSync(new URL('../../functions/[lang]/places/czechia.js', import.meta.url), 'utf8')
+  const countryHub = fs.readFileSync(new URL('../../seo-pages/places/czechia.js', import.meta.url), 'utf8')
   assert.ok(countryHub.includes("regionCard(t.north, '/' + lang + '/places/czechia/north-bohemia')"))
 })
 

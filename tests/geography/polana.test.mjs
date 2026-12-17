@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/polana.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/polana.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 const id='sk-polana',slug='/places/slovakia/polana'
 const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug===slug)
@@ -30,7 +30,7 @@ test('Poľana renders seven localized SSR pages with licensed landscape photogra
 test('Poľana is a standalone global natural destination in the Banská Bystrica Region',()=>{
  const matches=registry.destinations.filter(item=>item.id===id||item.route===slug);assert.equal(matches.length,1)
  const d=matches[0];assert.equal(d.name,'Poľana');assert.equal(d.type,'natural_place');assert.equal(d.country_code,'SK');assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/polana.js');assert.equal(d.parent_id,null);assert.equal(d.discovery_scope,'global')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/polana.js');assert.equal(d.parent_id,null);assert.equal(d.discovery_scope,'global')
  assert.equal(d.publication_status,'source_implemented');assert.equal(d.deployment_verified,false);assert.equal(d.indexing_status,'unknown')
  assert.deepEqual(d.coordinates,{lat:48.64,lon:19.49});assert.deepEqual(d.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  const region=regions.regions.find(item=>item.id==='sk-banska-bystrica-region');assert.ok(region&&region.destination_ids.includes(id))

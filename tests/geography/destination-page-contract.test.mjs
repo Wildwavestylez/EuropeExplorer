@@ -40,7 +40,7 @@ function extractStory(html, label, locale) {
 for (const page of pages) {
   test(page.name + ' renders the shared destination contract in all seven locales', async () => {
     const routePath = page.slug.replace(/^\/places\//, '') + '.js'
-    const route = await import(new URL('../../functions/[lang]/places/' + routePath, import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/' + routePath, import.meta.url))
     assert.equal(typeof route.onRequestGet, 'function', page.file + ' must export onRequestGet')
 
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -60,7 +60,7 @@ for (const page of pages) {
 
 if (!requested || requested.includes('*') || requested.includes('/places/slovakia/kosice')) {
   test('Košice localized stories and cathedral photo attribution satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/slovakia/kosice.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/slovakia/kosice.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Košice page returns HTTP 200 for ' + locale)
@@ -76,7 +76,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
 
 if (shouldRunCitySpecific('olomouc')) {
   test('Olomouc editorial stories stay within the 700–800 character target in all locales', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/olomouc.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/olomouc.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       const html = await response.text()
@@ -91,7 +91,7 @@ if (shouldRunCitySpecific('olomouc')) {
 
 if (shouldRunCitySpecific('prerov')) {
   test('Přerov editorial stories and landmark photo credit satisfy the localized contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/prerov.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/prerov.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Přerov page returns HTTP 200 for ' + locale)
@@ -111,7 +111,7 @@ if (shouldRunCitySpecific('prerov')) {
 
 if (shouldRunCitySpecific('litovel')) {
   test('Litovel localized story and public-domain town hall photo satisfy the page contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/litovel.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/litovel.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Litovel page returns HTTP 200 for ' + locale)
@@ -129,7 +129,7 @@ if (shouldRunCitySpecific('litovel')) {
 
 if (shouldRunCitySpecific('unicov')) {
   test('Uničov localized stories and town hall photo credit satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/unicov.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/unicov.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Uničov page returns HTTP 200 for ' + locale)
@@ -146,7 +146,7 @@ if (shouldRunCitySpecific('unicov')) {
 
 if (shouldRunCitySpecific('hranice')) {
   test('Hranice localized stories and Baroque church photo credit satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/hranice.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/hranice.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Hranice page returns HTTP 200 for ' + locale)
@@ -164,7 +164,7 @@ if (shouldRunCitySpecific('hranice')) {
 
 if (shouldRunCitySpecific('blansko')) {
   test('Blansko localized stories and Wikimedia photo credit satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/blansko.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/blansko.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Blansko page returns HTTP 200 for ' + locale)
@@ -180,7 +180,7 @@ if (shouldRunCitySpecific('blansko')) {
 
 
 test('Castel Gandolfo localized stories and Apostolic Palace photo attribution satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/italy/castel-gandolfo.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/italy/castel-gandolfo.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Castel Gandolfo page returns HTTP 200 for ' + locale)
@@ -195,7 +195,7 @@ test('Castel Gandolfo localized stories and Apostolic Palace photo attribution s
 
 
 test('Albano Laziale localized stories and Porta Pretoria photo attribution satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/italy/albano-laziale.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/italy/albano-laziale.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Albano Laziale page returns HTTP 200 for ' + locale)
@@ -213,7 +213,7 @@ test('Albano Laziale localized stories and Porta Pretoria photo attribution sati
 
 
 test('Frascati localized stories and Villa Aldobrandini photo attribution satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/italy/frascati.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/italy/frascati.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Frascati page returns HTTP 200 for ' + locale)
@@ -236,7 +236,7 @@ test('Frascati localized stories and Villa Aldobrandini photo attribution satisf
 
 
 test('Anzio localized stories and Paradiso sul Mare photo attribution satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/italy/anzio.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/italy/anzio.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Anzio page returns HTTP 200 for ' + locale)
@@ -261,7 +261,7 @@ test('Anzio localized stories and Paradiso sul Mare photo attribution satisfy th
 
 if (shouldRunCitySpecific('stribro')) {
   test('Stříbro localized stories and Renaissance bridge photo attribution satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/stribro.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/stribro.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Stříbro page returns HTTP 200 for ' + locale)
@@ -280,7 +280,7 @@ if (shouldRunCitySpecific('stribro')) {
 
 if (shouldRunCitySpecific('litvinov')) {
   test('Litvínov localized stories and St Michael church photo attribution satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/litvinov.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/litvinov.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Litvínov page returns HTTP 200 for ' + locale)
@@ -302,7 +302,7 @@ if (shouldRunCitySpecific('litvinov')) {
 
 if (shouldRunCitySpecific('klasterec-nad-ohri')) {
   test('Klášterec nad Ohří localized stories, porcelain history and castle photo attribution satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/klasterec-nad-ohri.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/klasterec-nad-ohri.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Klášterec nad Ohří page returns HTTP 200 for ' + locale)
@@ -328,7 +328,7 @@ if (shouldRunCitySpecific('klasterec-nad-ohri')) {
 
 if (shouldRunCitySpecific('terezin')) {
   test('Terezín localized memorial history, UNESCO Tentative List status and fortress photo attribution satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/czechia/terezin.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/czechia/terezin.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Terezín page returns HTTP 200 for ' + locale)
@@ -352,7 +352,7 @@ if (shouldRunCitySpecific('terezin')) {
 
 
 test('Hlučín localized stories and town-hall photo attribution satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/czechia/hlucin.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/czechia/hlucin.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Hlučín page returns HTTP 200 for ' + locale)
@@ -373,8 +373,8 @@ test('Hlučín localized stories and town-hall photo attribution satisfy the des
 
 if (!requested || requested.includes('*') || requested.includes('/places/slovakia/galanta')) {
   test('Galanta localized stories, Renaissance manor photo and generated Nearest 8 satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/slovakia/galanta.js', import.meta.url))
-    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/slovakia/galanta.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../seo-pages/places/_middleware.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-galanta.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -402,8 +402,8 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
 
 if (!requested || requested.includes('*') || requested.includes('/places/slovakia/hlohovec')) {
   test('Hlohovec localized stories, castle photo attribution, map focus and Nearest 8 satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/slovakia/hlohovec.js', import.meta.url))
-    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/slovakia/hlohovec.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../seo-pages/places/_middleware.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-hlohovec.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -434,8 +434,8 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
 
 if (!requested || requested.includes('*') || requested.includes('/places/slovakia/holic')) {
   test('Holíč localized stories, Habsburg castle photo, map focus and Nearest 8 satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/slovakia/holic.js', import.meta.url))
-    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/slovakia/holic.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../seo-pages/places/_middleware.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-holic.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -462,8 +462,8 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
 
 if (!requested || requested.includes('*') || requested.includes('/places/slovakia/smolenice')) {
   test('Smolenice Castle and Driny Cave combined destination satisfies the seven-locale contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/slovakia/smolenice.js', import.meta.url))
-    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/slovakia/smolenice.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../seo-pages/places/_middleware.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-smolenice.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -491,7 +491,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
 
 if (!requested || requested.includes('*') || requested.includes('/places/austria/maria-taferl')) {
   test('Maria Taferl localized stories and pilgrimage basilica photo attribution satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/austria/maria-taferl.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/austria/maria-taferl.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Maria Taferl page returns HTTP 200 for ' + locale)
@@ -510,7 +510,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
 
 if (!requested || requested.includes('*') || requested.includes('/places/austria/laa-an-der-thaya')) {
   test('Laa an der Thaya localized stories and castle photo attribution satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/austria/laa-an-der-thaya.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/austria/laa-an-der-thaya.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Laa an der Thaya page returns HTTP 200 for ' + locale)
@@ -530,7 +530,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
 
 if (!requested || requested.includes('*') || requested.includes('/places/austria/eibiswald')) {
   test('Eibiswald localized stories, Rathaus photo attribution and Nearest 8 satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/austria/eibiswald.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/austria/eibiswald.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-eibiswald.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -554,7 +554,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
 
 if (!requested || requested.includes('*') || requested.includes('/places/austria/bad-schwanberg')) {
   test('Bad Schwanberg localized stories, main-square photo attribution and Nearest 8 satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/austria/bad-schwanberg.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/austria/bad-schwanberg.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-bad-schwanberg.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -578,7 +578,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
 
 if (!requested || requested.includes('*') || requested.includes('/places/austria/gross-sankt-florian')) {
   test('Groß Sankt Florian localized stories, parish church photo attribution and generated Nearest 8 satisfy the destination contract', async () => {
-    const route = await import(new URL('../../functions/[lang]/places/austria/gross-sankt-florian.js', import.meta.url))
+    const route = await import(new URL('../../seo-pages/places/austria/gross-sankt-florian.js', import.meta.url))
     const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-gross-sankt-florian.json', import.meta.url), 'utf8'))
     setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { status: 200, headers: { 'content-type': 'application/json' } }) })
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {

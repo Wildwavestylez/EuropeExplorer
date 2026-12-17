@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 
-const route = await import('../../functions/[lang]/places/czechia/kadan.js')
+const route = await import('../../seo-pages/places/czechia/kadan.js')
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 test('Kadaň is a complete localized server-rendered destination with its verified Commons image', async () => {

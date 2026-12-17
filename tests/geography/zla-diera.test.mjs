@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/zla-diera.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/zla-diera.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug==='/places/slovakia/zla-diera')
 const registry=JSON.parse(readFileSync(new URL('../../data/geography/registry.json',import.meta.url),'utf8'))

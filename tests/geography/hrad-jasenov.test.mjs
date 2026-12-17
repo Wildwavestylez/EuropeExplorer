@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/hrad-jasenov.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/hrad-jasenov.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const ID='sk-hrad-jasenov'
@@ -21,7 +21,7 @@ test('Hrad Jasenov is a standalone global landmark without an artificial village
  assert.equal(destination.type,'landmark')
  assert.equal(destination.parent_id,null)
  assert.equal(destination.discovery_scope,'global')
- assert.equal(destination.source_file,'functions/[lang]/places/slovakia/hrad-jasenov.js')
+ assert.equal(destination.source_file,'seo-pages/places/slovakia/hrad-jasenov.js')
  assert.deepEqual(destination.coordinates,{lat:Number(LAT),lon:Number(LON)})
  assert.deepEqual(destination.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  assert.equal(destination.publication_status,'source_implemented')

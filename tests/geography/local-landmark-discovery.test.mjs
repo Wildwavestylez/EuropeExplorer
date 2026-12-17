@@ -2,33 +2,33 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {buildLocalLandmarkRelations,haversineKm} from "../../scripts/geography/generate-local-relations.mjs";
 import {validateRegistry} from "../../scripts/geography/validate-registry.mjs";
-import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
-import {onRequestGet as orlojGet} from "../../functions/[lang]/places/czechia/prague/orloj.js";
-import {onRequestGet as stVitusGet} from "../../functions/[lang]/places/czechia/prague/st-vitus-cathedral.js";
-import {onRequestGet as vysehradGet} from "../../functions/[lang]/places/czechia/prague/vysehrad.js";
-import {onRequestGet as powderGateGet} from "../../functions/[lang]/places/czechia/prague/powder-gate.js";
-import {onRequestGet as petrinGet} from "../../functions/[lang]/places/czechia/prague/petrin-lookout-tower.js";
-import {onRequestGet as nationalMuseumGet} from "../../functions/[lang]/places/czechia/prague/national-museum.js";
-import {onRequestGet as municipalHouseGet} from "../../functions/[lang]/places/czechia/prague/obecni-dum.js";
-import {onRequestGet as klementinumGet} from "../../functions/[lang]/places/czechia/prague/klementinum.js";
-import {onRequestGet as strahovGet} from "../../functions/[lang]/places/czechia/prague/strahov-monastery.js";
-import {onRequestGet as loretaGet} from "../../functions/[lang]/places/czechia/prague/loreta.js";
-import {onRequestGet as devinGet} from "../../functions/[lang]/places/slovakia/bratislava/devin.js";
+import {localLandmarkDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
+import {onRequestGet as orlojGet} from "../../seo-pages/places/czechia/prague/orloj.js";
+import {onRequestGet as stVitusGet} from "../../seo-pages/places/czechia/prague/st-vitus-cathedral.js";
+import {onRequestGet as vysehradGet} from "../../seo-pages/places/czechia/prague/vysehrad.js";
+import {onRequestGet as powderGateGet} from "../../seo-pages/places/czechia/prague/powder-gate.js";
+import {onRequestGet as petrinGet} from "../../seo-pages/places/czechia/prague/petrin-lookout-tower.js";
+import {onRequestGet as nationalMuseumGet} from "../../seo-pages/places/czechia/prague/national-museum.js";
+import {onRequestGet as municipalHouseGet} from "../../seo-pages/places/czechia/prague/obecni-dum.js";
+import {onRequestGet as klementinumGet} from "../../seo-pages/places/czechia/prague/klementinum.js";
+import {onRequestGet as strahovGet} from "../../seo-pages/places/czechia/prague/strahov-monastery.js";
+import {onRequestGet as loretaGet} from "../../seo-pages/places/czechia/prague/loreta.js";
+import {onRequestGet as devinGet} from "../../seo-pages/places/slovakia/bratislava/devin.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
-import realRegistry from "../../data/geography/registry.json" assert {type:"json"};
+import geographySchema from "../../data/geography/registry.schema.json" with {type:"json"};
+import realRegistry from "../../data/geography/registry.json" with {type:"json"};
 
 const locales=["cs","en"];
 const place=(id,lat,lon,extra={})=>({
  id,name:id,country_code:"IT",type:"landmark",significance_tier:"tier_3",
  record_status:"active",publication_status:"published",route:"/places/italy/rome/"+id,
- source_file:"functions/[lang]/places/italy/rome/"+id+".js",
+ source_file:"seo-pages/places/italy/rome/"+id+".js",
  coordinates:{lat,lon},parent_id:"it-rome",supported_languages:[...locales],
  discovery_scope:"local_cluster",local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks",
  ...extra
 });
-const hub={id:"it-rome",name:"Rome",country_code:"IT",type:"city",significance_tier:"tier_1",record_status:"active",publication_status:"published",route:"/places/italy/rome",source_file:"functions/[lang]/places/italy/rome.js",coordinates:{lat:41.9,lon:12.5},parent_id:null,supported_languages:[...locales]};
+const hub={id:"it-rome",name:"Rome",country_code:"IT",type:"city",significance_tier:"tier_1",record_status:"active",publication_status:"published",route:"/places/italy/rome",source_file:"seo-pages/places/italy/rome.js",coordinates:{lat:41.9,lon:12.5},parent_id:null,supported_languages:[...locales]};
 const otherHub={...hub,id:"other-city",name:"Other city",route:"/places/italy/other-city"};
 const registry=destinations=>({registry_version:1,destinations:[hub,otherHub,...destinations]});
 
@@ -41,7 +41,7 @@ test("geography JSON Schema accepts valid local landmarks and rejects inconsiste
   id:"it-rome-schema-test",name:"Schema test landmark",country_code:"IT",type:"landmark",
   significance_tier:"tier_3",record_status:"active",publication_status:"source_implemented",
   route:"/places/italy/rome/schema-test-landmark",
-  source_file:"functions/[lang]/places/italy/rome/schema-test-landmark.js",
+  source_file:"seo-pages/places/italy/rome/schema-test-landmark.js",
   coordinates:{lat:41.9,lon:12.5},parent_id:"it-rome",supported_languages:["cs","en"],
   discovery_scope:"local_cluster",local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks"
  };
@@ -364,7 +364,7 @@ test("Prague Loreto renders seven localized landmark pages with verified image a
   const story=html.split('<section class="story"')[1]?.split('<p>')[1]?.split('</p>')[0];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
- const {onRequest}=await import("../../functions/[lang]/places/_middleware.js");
+ const {onRequest}=await import("../../seo-pages/places/_middleware.js");
  const html=await loretaGet({params:{lang:"cs"}}).then(r=>r.text());
  const wrapped=await onRequest({request:new Request("https://europe-explorer.org/cs/places/czechia/prague/loreta"),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
  const rendered=await wrapped.text();

@@ -1,14 +1,14 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/jablunkov.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/jablunkov.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const photo = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Jablunkov-square2.jpg'
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const regionPageSource = readFileSync(new URL('../../functions/[lang]/places/czechia/north-moravia-silesia.js', import.meta.url), 'utf8')
+const regionPageSource = readFileSync(new URL('../../seo-pages/places/czechia/north-moravia-silesia.js', import.meta.url), 'utf8')
 
 test('Jablunkov renders seven localized city pages with verified editorial and map data', async () => {
   for (const locale of locales) {

@@ -3,10 +3,10 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import localRelations from "../../data/geography/local-relations/sk-hrad-gymes.json" with { type: "json" };
-import { getLocalLandmarkRelations } from "../../functions/_lib/local-relations-loader.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/hrad-gymes.js";
-import { onRequestGet as nitraOnRequestGet } from "../../functions/[lang]/places/slovakia/nitra.js";
+import { getLocalLandmarkRelations } from "../../seo-pages/_lib/local-relations-loader.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/hrad-gymes.js";
+import { onRequestGet as nitraOnRequestGet } from "../../seo-pages/places/slovakia/nitra.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 const SLUG = "/places/slovakia/hrad-gymes";
@@ -25,7 +25,7 @@ test("Gýmeš Castle is registered in the Nitra landmark cluster, not the global
   assert.equal(destination.local_discovery_mode, "nearest_eight");
   assert.equal(destination.local_discovery_group, "landmarks");
   assert.equal(destination.route, SLUG);
-  assert.equal(destination.source_file, "functions/[lang]/places/slovakia/hrad-gymes.js");
+  assert.equal(destination.source_file, "seo-pages/places/slovakia/hrad-gymes.js");
   assert.deepEqual(destination.coordinates, { lat: 48.378611, lon: 18.223611 });
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES);
   assert.ok(parent && parent.discovery_scope === "global" && parent.parent_id === null);

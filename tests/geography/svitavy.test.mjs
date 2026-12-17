@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/svitavy.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/svitavy.js'
 
 const supported = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 

@@ -2,11 +2,11 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import pantheonRelations from "../../data/geography/local-relations/it-pantheon.json" with { type: "json" };
-import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/italy/rome/pantheon.js");
+const route=await import("../../seo-pages/places/italy/rome/pantheon.js");
 const destination=registry.destinations.find(d=>d.id==="it-pantheon");
 test("Pantheon has seven localized SSR pages and valid Rome landmark membership",async()=>{
  assert.ok(destination);

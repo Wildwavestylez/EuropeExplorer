@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/czechia/palava.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/czechia/palava.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { readFileSync } from 'node:fs'
 
 const slug = '/places/czechia/palava'
@@ -19,7 +19,7 @@ test('Pálava is an independent global landscape destination, not a town child p
   assert.equal(destination.type, 'destination_cluster')
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
-  assert.equal(destination.source_file, 'functions/[lang]/places/czechia/palava.js')
+  assert.equal(destination.source_file, 'seo-pages/places/czechia/palava.js')
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(destination.publication_status, 'source_implemented')

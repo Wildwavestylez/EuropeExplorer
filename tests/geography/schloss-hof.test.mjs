@@ -3,10 +3,10 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-schloss-hof.json" with {type:"json"};
-import {onRequestGet} from "../../functions/[lang]/places/austria/schloss-hof.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {onRequestGet} from "../../seo-pages/places/austria/schloss-hof.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
-import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {localLandmarkDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/schloss-hof",destination=registry.destinations.find(d=>d.id==="at-schloss-hof");
 test("Schloss Hof has seven localized SSR pages and verified landmark membership",async()=>{
  assert.ok(destination);assert.equal(destination.type,"landmark");assert.equal(destination.parent_id,"at-marchegg");assert.equal(destination.discovery_scope,"local_cluster");assert.equal(destination.local_discovery_mode,"nearest_eight");assert.equal(destination.local_discovery_group,"landmarks");assert.deepEqual(destination.coordinates,{lat:48.21389,lon:16.93726});assert.deepEqual(destination.supported_languages,locales);

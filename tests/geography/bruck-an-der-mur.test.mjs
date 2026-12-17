@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/steiermark.js'
+import { onRequestGet } from '../../seo-pages/places/austria/steiermark.js'
 
 test('Bruck an der Mur is linked from the Styria regional guide in all seven locales', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {

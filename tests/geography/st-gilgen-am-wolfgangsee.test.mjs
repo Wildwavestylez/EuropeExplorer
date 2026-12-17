@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/st-gilgen-am-wolfgangsee.js'
+import { onRequestGet } from '../../seo-pages/places/austria/st-gilgen-am-wolfgangsee.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/st-gilgen-am-wolfgangsee', name: 'St. Gilgen am Wolfgangsee', lat: '47.76674', lon: '13.36570', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }

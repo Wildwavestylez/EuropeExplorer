@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/gleisdorf.js'
+import { onRequestGet } from '../../seo-pages/places/austria/gleisdorf.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/gleisdorf', name: 'Gleisdorf', lat: '47.10573', lon: '15.71042', entityType: 'City' }

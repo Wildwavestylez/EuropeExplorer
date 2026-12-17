@@ -5,7 +5,7 @@ import localShard from '../../data/geography/local-relations/at-roemerburgus-obe
 import globalParentShard from '../../data/geography/relations/at-engelhartszell.json' with { type: 'json' }
 import { buildLocalLandmarkRelations } from '../../scripts/geography/generate-local-relations.mjs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { readFileSync } from 'node:fs'
 
 const locales = ['cs','de','en','es','fr','it','nl']
@@ -19,8 +19,8 @@ const photoPage = 'https://commons.wikimedia.org/wiki/File:Burgus_Oberranna_Pr%C
 const destination = registry.destinations.find(item => item.id === id)
 const parent = registry.destinations.find(item => item.id === parentId)
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const landmarkRoute = await import('../../functions/[lang]/places/austria/roemerburgus-oberranna.js')
-const parentRoute = await import('../../functions/[lang]/places/austria/engelhartszell.js')
+const landmarkRoute = await import('../../seo-pages/places/austria/roemerburgus-oberranna.js')
+const parentRoute = await import('../../seo-pages/places/austria/engelhartszell.js')
 
 setRelationAssets({
   fetch: async request => new URL(request.url).pathname.endsWith('/at-engelhartszell.json')
@@ -37,7 +37,7 @@ test('Römerburgus is a local UNESCO landmark belonging to Engelhartszell, not a
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
   assert.equal(destination.route, slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/roemerburgus-oberranna.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/roemerburgus-oberranna.js')
   assert.deepEqual(destination.coordinates, coordinates)
   assert.equal(destination.parent_id, parentId)
   assert.equal(destination.discovery_scope, 'local_cluster')

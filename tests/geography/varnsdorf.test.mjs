@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/varnsdorf.js'
-import { onRequestGet as onNorthBohemiaGet } from '../../functions/[lang]/places/czechia/north-bohemia.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/varnsdorf.js'
+import { onRequestGet as onNorthBohemiaGet } from '../../seo-pages/places/czechia/north-bohemia.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import relationsData from './relation-shard-fixture.mjs'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 

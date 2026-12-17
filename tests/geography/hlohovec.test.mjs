@@ -4,8 +4,8 @@ import assert from 'node:assert/strict'
 const LOCALES = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 test('Hlohovec renders its localized story, castle photo and generated Nearest 8 in all seven locales', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/slovakia/hlohovec.js', import.meta.url))
-  const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/slovakia/hlohovec.js', import.meta.url))
+  const { onRequest } = await import(new URL('../../seo-pages/places/_middleware.js', import.meta.url))
   for (const locale of LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Hlohovec returns HTTP 200 for ' + locale)

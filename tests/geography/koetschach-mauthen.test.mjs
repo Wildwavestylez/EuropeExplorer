@@ -1,11 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with {type:"json"};
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 import {readFileSync} from "node:fs";
 const locales=["cs","de","en","es","fr","it","nl"];
-const route=await import("../../functions/[lang]/places/austria/koetschach-mauthen.js");
+const route=await import("../../seo-pages/places/austria/koetschach-mauthen.js");
 const destination=registry.destinations.find(d=>d.id==="at-koetschach-mauthen");
 const landmark=registry.destinations.find(d=>d.id==="at-mauthner-klamm");
 const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/brandys-nad-labem-stara-boleslav.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/brandys-nad-labem-stara-boleslav.js'
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'cz-brandys-nad-labem-stara-boleslav'
 const slug = '/places/czechia/brandys-nad-labem-stara-boleslav'

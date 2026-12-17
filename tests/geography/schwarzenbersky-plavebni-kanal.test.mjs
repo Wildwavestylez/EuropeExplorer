@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/czechia/schwarzenbersky-plavebni-kanal.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/czechia/schwarzenbersky-plavebni-kanal.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
 
 installRelationAssetFetch()
@@ -24,7 +24,7 @@ test('Schwarzenberg Canal is an independent global Czech landmark destination', 
   assert.equal(item.name, 'Schwarzenberský plavební kanál')
   assert.equal(item.type, 'landmark')
   assert.equal(item.route, slug)
-  assert.equal(item.source_file, 'functions/[lang]/places/czechia/schwarzenbersky-plavebni-kanal.js')
+  assert.equal(item.source_file, 'seo-pages/places/czechia/schwarzenbersky-plavebni-kanal.js')
   assert.deepEqual(item.coordinates, { lat:Number(lat), lon:Number(lon) })
   assert.equal(item.parent_id, null)
   assert.equal(item.discovery_scope, 'global')

@@ -1,11 +1,11 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import destinationPhotos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import relations from '../../data/geography/relations/cz-kralovice.json' assert { type: 'json' }
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/kralovice.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import destinationPhotos from '../../data/geography/destination-photos.json' with { type: 'json' }
+import relations from '../../data/geography/relations/cz-kralovice.json' with { type: 'json' }
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/kralovice.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 const locales=['cs','de','en','es','fr','it','nl'],slug='/places/czechia/kralovice'
 const lat='49.9795966',lon='13.4839299',mapLat='49.9795966',mapLon='13.4839299'

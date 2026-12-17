@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/brno/spilberk.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/brno/spilberk.js'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 test('Špilberk has complete localized editorial content and a licensed landmark photograph', async () => {

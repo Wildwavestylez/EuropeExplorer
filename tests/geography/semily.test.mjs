@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/semily.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/semily.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 test('Semily satisfies the destination-page contract in all seven locales', async () => {

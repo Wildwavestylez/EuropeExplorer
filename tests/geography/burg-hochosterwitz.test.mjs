@@ -2,14 +2,14 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import localRelations from "../../data/geography/local-relations/at-burg-hochosterwitz.json" with { type: "json" };
-import { getLocalLandmarkRelations } from "../../functions/_lib/local-relations-loader.js";
-import { localLandmarkDiscoveryHtml } from "../../functions/_lib/local-cluster-discovery.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { getLocalLandmarkRelations } from "../../seo-pages/_lib/local-relations-loader.js";
+import { localLandmarkDiscoveryHtml } from "../../seo-pages/_lib/local-cluster-discovery.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { readFileSync } from "node:fs";
 
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const route = await import("../../functions/[lang]/places/austria/burg-hochosterwitz.js");
+const route = await import("../../seo-pages/places/austria/burg-hochosterwitz.js");
 const destination = registry.destinations.find(item => item.id === "at-burg-hochosterwitz");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 
@@ -71,7 +71,7 @@ test("Sankt Veit hub lists Hochosterwitz once with its verified photo", async ()
   assert.ok(hubHtml.includes("Uoaei1"));
   assert.ok(hubHtml.includes("CC BY-SA 4.0"));
 
-  const cityRoute = await import("../../functions/[lang]/places/austria/sankt-veit-an-der-glan.js");
+  const cityRoute = await import("../../seo-pages/places/austria/sankt-veit-an-der-glan.js");
   const cityHtml = await (await cityRoute.onRequestGet({ params: { lang: "cs" } })).text();
   const rendered = await onRequest({
     request: new Request("https://europe-explorer.org/cs/places/austria/sankt-veit-an-der-glan"),

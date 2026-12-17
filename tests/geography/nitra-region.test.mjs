@@ -1,11 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/nitra-region.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/nitra-region.js";
 
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
-const countryGuide = readFileSync(new URL("../../functions/_data/country-guides.js", import.meta.url), "utf8");
+const countryGuide = readFileSync(new URL("../../seo-pages/_data/country-guides.js", import.meta.url), "utf8");
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
 
 test("Nitra Region is registered as an active administrative region with seven districts", () => {

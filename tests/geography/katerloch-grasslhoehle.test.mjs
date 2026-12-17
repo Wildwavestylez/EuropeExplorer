@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/katerloch-grasslhoehle.js'
+import { onRequestGet } from '../../seo-pages/places/austria/katerloch-grasslhoehle.js'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))

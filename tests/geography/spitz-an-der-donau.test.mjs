@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/spitz-an-der-donau.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/spitz-an-der-donau.js", import.meta.url), "utf8");
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
 const start = source.indexOf("const LANGS = ") + "const LANGS = ".length;
 const end = source.indexOf("\n\nfunction mapUrl", start);

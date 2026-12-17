@@ -1,14 +1,14 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/trstena.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/trstena.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slovakia/trstena')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const pageData = JSON.parse(readFileSync(new URL('../../functions/_data/trstena-page.json', import.meta.url), 'utf8'))
+const pageData = JSON.parse(readFileSync(new URL('../../seo-pages/_data/trstena-page.json', import.meta.url), 'utf8'))
 
 test('Trstená is registered in the Žilina Region and all seven sitemap locales', () => {
   const destination = registry.destinations.find(item => item.id === 'sk-trstena')

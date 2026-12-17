@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/neusiedl-am-see.js'
+import { onRequestGet } from '../../seo-pages/places/austria/neusiedl-am-see.js'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
@@ -25,7 +25,7 @@ test('Neusiedl am See is registered as a global Burgenland city', () => {
   assert.equal(destination.type, 'city')
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, '/places/austria/neusiedl-am-see')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/neusiedl-am-see.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/neusiedl-am-see.js')
   assert.equal(destination.publication_status, 'published')
   assert.deepEqual(destination.coordinates, { lat: 47.9491367, lon: 16.8419371 })
   assert.deepEqual(destination.supported_languages, languages)

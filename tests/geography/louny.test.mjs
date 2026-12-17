@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-const route = await import('../../functions/[lang]/places/czechia/louny.js')
+const route = await import('../../seo-pages/places/czechia/louny.js')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 test('Louny renders localized late-Gothic church story and credited Commons photograph', async () => {

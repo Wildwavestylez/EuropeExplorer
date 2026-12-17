@@ -1,12 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/trencin-region.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/trencin-region.js";
 
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
 const destinations = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
-const countryGuide = readFileSync(new URL("../../functions/_data/country-guides.js", import.meta.url), "utf8");
+const countryGuide = readFileSync(new URL("../../seo-pages/_data/country-guides.js", import.meta.url), "utf8");
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
 
 test("Trenčín Region is registered as an active administrative region with all seven completed city guides", () => {

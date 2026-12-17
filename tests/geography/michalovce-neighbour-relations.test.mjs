@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 
 const affectedNeighbours = ["sk-hrad-jasenov","sk-humenne","sk-vranov-nad-toplou","sk-snina","sk-poloniny-karpatske-bukove-pralesy","sk-dreveny-chram-topola"]
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
-const route = await import(new URL('../../functions/[lang]/places/austria/zeltweg.js', import.meta.url))
+const route = await import(new URL('../../seo-pages/places/austria/zeltweg.js', import.meta.url))
 const decode = value => value.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 
 test('Zeltweg has seven complete localized SSR pages, verified heritage photography and the correct map focus', async () => {

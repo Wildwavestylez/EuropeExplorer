@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/veseli-nad-luznici.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/veseli-nad-luznici.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 

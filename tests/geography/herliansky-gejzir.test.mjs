@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import destinationPhotos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import page from '../../functions/_data/herliansky-gejzir-page.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/herliansky-gejzir.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import destinationPhotos from '../../data/geography/destination-photos.json' with { type: 'json' }
+import page from '../../seo-pages/_data/herliansky-gejzir-page.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/herliansky-gejzir.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 import { readFileSync } from 'node:fs'
 
@@ -39,7 +39,7 @@ test('Herliansky gejzír is a standalone global natural destination',()=>{
  assert.equal(d.type,'natural_place')
  assert.equal(d.country_code,'SK')
  assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/herliansky-gejzir.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/herliansky-gejzir.js')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.publication_status,'source_implemented')

@@ -3,11 +3,11 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-stift-goettweig.json" with {type:"json"};
-import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
-import {onRequestGet} from "../../functions/[lang]/places/austria/stift-goettweig.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {onRequestGet} from "../../seo-pages/places/austria/stift-goettweig.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
-import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {localLandmarkDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
 const locales=["cs","de","en","es","fr","it","nl"],route="/places/austria/stift-goettweig",destination=registry.destinations.find(d=>d.id==="at-stift-goettweig");
 const names={cs:"Klášter Göttweig",de:"Stift Göttweig",en:"Göttweig Abbey",es:"Abadía de Göttweig",fr:"Abbaye de Göttweig",it:"Abbazia di Göttweig",nl:"Abdij Göttweig"};
 test("Göttweig Abbey has seven localized SSR pages and local landmark membership",async()=>{

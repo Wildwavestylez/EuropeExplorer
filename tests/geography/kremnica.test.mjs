@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/kremnica.js";
-import pageContent from "../../functions/_data/kremnica-page.json" assert { type: "json" };
+import { onRequestGet } from "../../seo-pages/places/slovakia/kremnica.js";
+import pageContent from "../../seo-pages/_data/kremnica-page.json" with { type: "json" };
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { getDestinationRelations } from "../../functions/_lib/relations-loader.js";
 

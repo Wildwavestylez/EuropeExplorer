@@ -3,13 +3,13 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as upperAustriaRequest } from "../../functions/[lang]/places/austria/upper-austria.js";
-import { onRequestGet as austriaCountryRequest } from "../../functions/[lang]/places/austria.js";
+import { onRequestGet as upperAustriaRequest } from "../../seo-pages/places/austria/upper-austria.js";
+import { onRequestGet as austriaCountryRequest } from "../../seo-pages/places/austria.js";
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
 const schema = readJson("../../data/geography/regions.schema.json");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/upper-austria.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/upper-austria.js", import.meta.url), "utf8");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const names = {cs:"Horní Rakousko",de:"Oberösterreich",en:"Upper Austria",es:"Alta Austria",fr:"Haute-Autriche",it:"Alta Austria",nl:"Opper-Oostenrijk"};
 test("Upper Austria is a registered administrative region with no unimplemented child links", () => {
@@ -20,7 +20,7 @@ test("Upper Austria is a registered administrative region with no unimplemented 
   assert.ok(region); assert.equal(region.name, "Oberösterreich"); assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active"); assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/austria/upper-austria");
-  assert.equal(region.source_file, "functions/[lang]/places/austria/upper-austria.js");
+  assert.equal(region.source_file, "seo-pages/places/austria/upper-austria.js");
   assert.deepEqual(region.country_codes, ["AT"]); assert.deepEqual(region.supported_languages, languages);
   assert.deepEqual(region.destination_ids, []); assert.deepEqual(region.map_scope.country_codes, ["AT"]);
   assert.deepEqual(region.map_scope.bbox, [12.75,47.4,14.95,48.8]);

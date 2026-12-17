@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/abtenau.js'
+import { onRequestGet } from '../../seo-pages/places/austria/abtenau.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/abtenau', name: 'Abtenau', lat: '47.5639', lon: '13.3465', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }

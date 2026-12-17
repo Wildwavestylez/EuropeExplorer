@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import regions from '../../data/geography/regions.json' with { type: 'json' }
 import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const slug = '/places/slovakia/michalovce'
@@ -11,7 +11,7 @@ const lat = '48.755833'
 const lon = '21.918333'
 const mapLat = '48.757222'
 const mapLon = '21.925278'
-const route = await import('../../functions/[lang]/places/slovakia/michalovce.js')
+const route = await import('../../seo-pages/places/slovakia/michalovce.js')
 const destination = registry.destinations.find(item => item.id === 'sk-michalovce')
 const region = regions.regions.find(item => item.id === 'sk-kosice-region')
 
@@ -38,7 +38,7 @@ test('Michalovce is a global city destination in the Košice Region', () => {
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
   assert.equal(destination.route, slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/slovakia/michalovce.js')
+  assert.equal(destination.source_file, 'seo-pages/places/slovakia/michalovce.js')
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')

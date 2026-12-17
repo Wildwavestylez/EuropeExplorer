@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { onRequestGet } from '../../functions/[lang]/places/austria/mannersdorf-am-leithagebirge.js'
+import { onRequestGet } from '../../seo-pages/places/austria/mannersdorf-am-leithagebirge.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'at-mannersdorf-am-leithagebirge'

@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import registry from "../../data/geography/registry.json" with {type:"json"};
 import shard from "../../data/geography/local-relations/at-musikverein.json" with {type:"json"};
-import {onRequestGet} from "../../functions/[lang]/places/austria/musikverein.js";
-import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {onRequestGet} from "../../seo-pages/places/austria/musikverein.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 
 const locales=["cs","de","en","es","fr","it","nl"];

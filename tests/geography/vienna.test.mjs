@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { COUNTRY_GUIDES } from '../../functions/_data/country-guides.js'
+import { COUNTRY_GUIDES } from '../../seo-pages/_data/country-guides.js'
 import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
-const route = await import('../../functions/[lang]/places/austria/vienna.js')
+const route = await import('../../seo-pages/places/austria/vienna.js')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const PAGE = {
@@ -49,7 +49,7 @@ test('Vienna is a registered Austrian city destination and all seven routes are 
   assert.ok(vienna)
   assert.equal(vienna.country_code, 'AT')
   assert.equal(vienna.route, PAGE.slug)
-  assert.equal(vienna.source_file, 'functions/[lang]/places/austria/vienna.js')
+  assert.equal(vienna.source_file, 'seo-pages/places/austria/vienna.js')
   assert.equal(vienna.publication_status, 'source_implemented')
   assert.equal(vienna.deployment_verified, false)
   assert.deepEqual(vienna.coordinates, { lat: 48.2083, lon: 16.3731 })

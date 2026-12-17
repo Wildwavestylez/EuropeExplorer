@@ -7,7 +7,7 @@ import registry from "../../data/geography/registry.json" with { type: "json" };
 import relations from "../../data/geography/relations/at-muckenkogel-hinteralm.json" with { type: "json" };
 import photoIndex from "../../data/geography/destination-photos.json" with { type: "json" };
 import registrySchema from "../../data/geography/registry.schema.json" with { type: "json" };
-import { onRequestGet } from "../../functions/[lang]/places/austria/muckenkogel-hinteralm.js";
+import { onRequestGet } from "../../seo-pages/places/austria/muckenkogel-hinteralm.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
@@ -40,7 +40,7 @@ test("Muckenkogel and Hinteralm are registered as a global natural destination",
   assert.equal(destination.deployment_verified, false);
   assert.equal(destination.discovery_scope, "global");
   assert.equal(destination.route, route);
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/muckenkogel-hinteralm.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/muckenkogel-hinteralm.js");
   assert.deepEqual(destination.coordinates, { lat: 47.9762, lon: 15.609 });
   assert.equal(destination.parent_id, null);
   assert.deepEqual(destination.supported_languages, locales);

@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/pyramidenkogel.js'
+import { onRequestGet } from '../../seo-pages/places/austria/pyramidenkogel.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destination = registry.destinations.find(item => item.id === 'at-pyramidenkogel')

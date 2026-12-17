@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
 import relations from './relation-shard-fixture.mjs'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/litomysl.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/litomysl.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 const locales=['cs','de','en','es','fr','it','nl'],slug='/places/czechia/litomysl',lat='49.87361',lon='16.31444'
 test('Litomyšl is registered at the UNESCO castle coordinates', async () => {const item=registry.destinations.find(x=>x.id==='cz-litomysl');assert.ok(item);assert.deepEqual(item.coordinates,{lat:Number(lat),lon:Number(lon)});assert.equal(item.route,slug);assert.equal(item.publication_status,'source_implemented');assert.equal(item.deployment_verified,false);assert.deepEqual(item.supported_languages,locales)})

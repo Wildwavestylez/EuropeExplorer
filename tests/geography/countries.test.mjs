@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { COUNTRY_GUIDES } from "../../functions/_data/country-guides.js";
+import { COUNTRY_GUIDES } from "../../seo-pages/_data/country-guides.js";
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const countries = readJson("../../data/geography/countries.json");
@@ -31,7 +31,7 @@ test("country guide records have unique codes and real source routes", () => {
     for (const language of country.supported_languages) {
       assert.ok(country.localized_names[language], `Missing ${language} name for ${country.country_code}`);
       assert.ok(country.localized_descriptions[language], `Missing ${language} description for ${country.country_code}`);
-      const localizedSource = country.country_code === "CZ" ? source : readFileSync(new URL("../../functions/_data/country-guides.js", import.meta.url), "utf8");
+      const localizedSource = country.country_code === "CZ" ? source : readFileSync(new URL("../../seo-pages/_data/country-guides.js", import.meta.url), "utf8");
       assert.ok(localizedSource.includes(language), `Source does not appear to support ${language} for ${country.country_code}`);
     }
   }
@@ -47,9 +47,9 @@ test("the welcome picker only has active country guide entries", () => {
 
 test("Slovakia, Austria and Italy have complete localized SSR country guides", () => {
   const expected = [
-    ["SK", "slovakia", "/places/slovakia", "functions/[lang]/places/slovakia.js"],
-    ["AT", "austria", "/places/austria", "functions/[lang]/places/austria.js"],
-    ["IT", "italy", "/places/italy", "functions/[lang]/places/italy.js"]
+    ["SK", "slovakia", "/places/slovakia", "seo-pages/places/slovakia.js"],
+    ["AT", "austria", "/places/austria", "seo-pages/places/austria.js"],
+    ["IT", "italy", "/places/italy", "seo-pages/places/italy.js"]
   ];
   for (const [code, key, route, sourceFile] of expected) {
     const record = countries.countries.find(country => country.country_code === code);
@@ -69,7 +69,7 @@ test("country guide cards link only to existing destination source files", () =>
   for (const guide of Object.values(COUNTRY_GUIDES)) {
     for (const place of guide.places || []) {
       if (!place.route) continue;
-      const sourcePath = "functions/[lang]/places/" + place.route.slice("/places/".length) + ".js";
+      const sourcePath = "seo-pages/places/" + place.route.slice("/places/".length) + ".js";
       assert.ok(existsSync(new URL("../../" + sourcePath, import.meta.url)), `Missing destination route source: ${sourcePath}`);
     }
   }
@@ -110,7 +110,7 @@ test("Austria country guide presents all nine federal provinces in every locale"
 
 
 test("Austria country route links implemented regional guides and leaves remaining provinces informative in all locales", async () => {
-  const route = await import("../../functions/[lang]/places/austria.js");
+  const route = await import("../../seo-pages/places/austria.js");
   for (const language of languages) {
     const response = await route.onRequestGet({ params: { lang: language } });
     assert.equal(response.status, 200, `Austria route should render for ${language}`);
@@ -134,7 +134,7 @@ test("Austria country guide links Vienna to its implemented city landing page", 
   const vienna = COUNTRY_GUIDES.austria.places.find(place => place.names.en === "Vienna");
   assert.ok(vienna);
   assert.equal(vienna.route, "/places/austria/vienna");
-  const route = await import("../../functions/[lang]/places/austria.js");
+  const route = await import("../../seo-pages/places/austria.js");
   for (const language of languages) {
     const response = await route.onRequestGet({ params: { lang: language } });
     assert.equal(response.status, 200, language);
@@ -148,7 +148,7 @@ test("Austria country guide links Schönbrunn to its implemented landmark landin
   const landmark = COUNTRY_GUIDES.austria.places.find(place => place.names.en === "Schönbrunn Palace");
   assert.ok(landmark);
   assert.equal(landmark.route, "/places/austria/schoenbrunn");
-  const route = await import("../../functions/[lang]/places/austria.js");
+  const route = await import("../../seo-pages/places/austria.js");
   for (const language of languages) {
     const response = await route.onRequestGet({ params: { lang: language } });
     assert.equal(response.status, 200, language);
@@ -162,7 +162,7 @@ test("Austria country guide links Salzburg to its implemented city landing page"
   const salzburg = COUNTRY_GUIDES.austria.places.find(place => place.names.en === "Salzburg");
   assert.ok(salzburg);
   assert.equal(salzburg.route, "/places/austria/salzburg");
-  const route = await import("../../functions/[lang]/places/austria.js");
+  const route = await import("../../seo-pages/places/austria.js");
   for (const language of languages) {
     const response = await route.onRequestGet({ params: { lang: language } });
     assert.equal(response.status, 200, language);

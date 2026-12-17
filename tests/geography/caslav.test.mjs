@@ -1,15 +1,15 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/caslav.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/caslav.js'
 const locales=['cs','de','en','es','fr','it','nl'],id='cz-caslav',slug='/places/czechia/caslav'
 const registry=JSON.parse(readFileSync(new URL('../../data/geography/registry.json',import.meta.url),'utf8'))
 const regions=JSON.parse(readFileSync(new URL('../../data/geography/regions.json',import.meta.url),'utf8'))
 const relations=JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-caslav.json',import.meta.url),'utf8'))
 const photos=JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json',import.meta.url),'utf8'))
 const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8')
-const regionSource=readFileSync(new URL('../../functions/[lang]/places/czechia/central-bohemia.js',import.meta.url),'utf8')
-const source=readFileSync(new URL('../../functions/[lang]/places/czechia/caslav.js',import.meta.url),'utf8')
+const regionSource=readFileSync(new URL('../../seo-pages/places/czechia/central-bohemia.js',import.meta.url),'utf8')
+const source=readFileSync(new URL('../../seo-pages/places/czechia/caslav.js',import.meta.url),'utf8')
 function story(html){const s=html.indexOf('<section class="story"'),a=html.indexOf('<p>',s)+3,b=html.indexOf('</p>',a);assert.ok(s>=0&&a>=3&&b>a);return html.slice(a,b).replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')}
 test('Čáslav is registered as a seven-language Central Bohemia city',()=>{const d=registry.destinations.find(x=>x.id===id);assert.ok(d);assert.equal(d.type,'city');assert.equal(d.route,slug);assert.equal(d.publication_status,'published');assert.equal(d.deployment_verified,true);assert.deepEqual(d.supported_languages,locales);assert.deepEqual(d.coordinates,{lat:49.91096,lon:15.39057});assert.ok(regions.regions.find(x=>x.id==='cz-central-bohemia').destination_ids.includes(id))})
 test('Čáslav renders seven localized SSR pages and 700–800 character stories',async()=>{for(const lang of locales){const r=await onRequestGet({params:{lang}});assert.equal(r.status,200,lang);const h=await r.text();assert.ok(h.includes('<html lang="'+lang+'">'),lang);assert.ok(h.includes('rel="canonical"'),lang);assert.ok(h.includes('hreflang="'+lang+'"'),lang);assert.ok(h.includes('class="map-support"'),lang);assert.ok(h.includes('class="cta"'),lang);assert.ok(h.includes('view=map'),lang);assert.ok(h.includes('lat=49.91096'),lang);assert.ok(h.includes('lon=15.39057'),lang);assert.ok(story(h).length>=700&&story(h).length<=800,lang+': '+story(h).length)}})

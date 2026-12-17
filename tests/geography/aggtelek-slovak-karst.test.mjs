@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/aggtelek-slovak-karst.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/aggtelek-slovak-karst.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const id='sk-aggtelek-slovak-karst'
@@ -40,7 +40,7 @@ test('the UNESCO karst is an independent transboundary natural destination in th
  assert.equal(d.type,'natural_place')
  assert.equal(d.country_code,'SK')
  assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/aggtelek-slovak-karst.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/aggtelek-slovak-karst.js')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.ok(['source_implemented','published'].includes(d.publication_status))

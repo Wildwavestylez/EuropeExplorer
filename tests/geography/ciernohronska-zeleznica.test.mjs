@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import registry from '../../data/geography/registry.json' with {type:'json'};
 import {CURRENT_DESTINATION_PAGES,SUPPORTED_DESTINATION_LOCALES,inspectDestinationHtml} from './destination-page-contract.mjs';
-import {onRequestGet} from '../../functions/[lang]/places/slovakia/ciernohronska-zeleznica.js';
+import {onRequestGet} from '../../seo-pages/places/slovakia/ciernohronska-zeleznica.js';
 const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug==='/places/slovakia/ciernohronska-zeleznica');
 const destination=registry.destinations.find(item=>item.id==='sk-ciernohronska-zeleznica');
 const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8');

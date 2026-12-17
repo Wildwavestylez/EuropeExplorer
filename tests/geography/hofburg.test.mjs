@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { COUNTRY_GUIDES } from '../../functions/_data/country-guides.js'
+import { COUNTRY_GUIDES } from '../../seo-pages/_data/country-guides.js'
 import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
-const route = await import('../../functions/[lang]/places/austria/hofburg.js')
+const route = await import('../../seo-pages/places/austria/hofburg.js')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const PAGE = { file:'austria/hofburg.js', slug:'/places/austria/hofburg', name:'Hofburg', lat:'48.2066', lon:'16.3665', mapLat:'48.2066', mapLon:'16.3665', entityType:'TouristAttraction' }
@@ -34,7 +34,7 @@ test('Hofburg is registered as a Vienna landmark, linked from Austria, and liste
  assert.equal(landmark.type,'landmark')
  assert.equal(landmark.parent_id,'at-vienna')
  assert.equal(landmark.route,PAGE.slug)
- assert.equal(landmark.source_file,'functions/[lang]/places/austria/hofburg.js')
+ assert.equal(landmark.source_file,'seo-pages/places/austria/hofburg.js')
  assert.equal(landmark.publication_status,'source_implemented')
  assert.equal(landmark.deployment_verified,false)
  assert.deepEqual(landmark.coordinates,{lat:48.2066,lon:16.3665})

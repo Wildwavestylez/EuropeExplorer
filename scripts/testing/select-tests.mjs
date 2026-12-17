@@ -260,7 +260,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file === 'functions/_lib/destination-discovery.js' || file === 'functions/[lang]/places/_middleware.js') {
+    if (file === 'seo-pages/_lib/destination-discovery.js' || file === 'seo-pages/places/_middleware.js') {
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
@@ -269,7 +269,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file === 'functions/_lib/local-relations-loader.js') {
+    if (file === 'seo-pages/_lib/local-relations-loader.js') {
       add('local-landmark-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
@@ -277,7 +277,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file === 'functions/_lib/local-cluster-discovery.js' || file === 'functions/[lang]/places/_middleware.js') {
+    if (file === 'seo-pages/_lib/local-cluster-discovery.js' || file === 'seo-pages/places/_middleware.js') {
       add('local-landmark-discovery.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
@@ -287,10 +287,10 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file === 'functions/[lang]/places/italy/rome.js' || file.startsWith('functions/[lang]/places/italy/rome/')) {
-      if (file === 'functions/[lang]/places/italy/rome/pantheon.js') add('pantheon.test.mjs')
-      if (file === 'functions/[lang]/places/italy/rome/trevi-fountain.js') add('trevi-fountain.test.mjs')
-      if (file === 'functions/[lang]/places/italy/rome/roman-forum.js') add('roman-forum.test.mjs')
+    if (file === 'seo-pages/places/italy/rome.js' || file.startsWith('seo-pages/places/italy/rome/')) {
+      if (file === 'seo-pages/places/italy/rome/pantheon.js') add('pantheon.test.mjs')
+      if (file === 'seo-pages/places/italy/rome/trevi-fountain.js') add('trevi-fountain.test.mjs')
+      if (file === 'seo-pages/places/italy/rome/roman-forum.js') add('roman-forum.test.mjs')
       const route = file.match(/^functions\/\[lang\]\/places\/([^/]+)\/(.+)\.js$/)
       if (route) {
         const [, country, routeSlug] = route
@@ -305,14 +305,14 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file === 'functions/_lib/prague-navigation.js') {
+    if (file === 'seo-pages/_lib/prague-navigation.js') {
       add('prague-navigation.test.mjs')
       runBuild = true
       hasApplicationChange = true
       continue
     }
 
-    if (file === 'functions/_lib/west-bohemia-navigation.js') {
+    if (file === 'seo-pages/_lib/west-bohemia-navigation.js') {
       add('west-bohemia-navigation.test.mjs')
       add('west-bohemia-region-page.test.mjs')
       runBuild = true
@@ -320,7 +320,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file === 'functions/_lib/country-guide-renderer.js' || file.startsWith('functions/_data/')) {
+    if (file === 'seo-pages/_lib/country-guide-renderer.js' || file.startsWith('seo-pages/_data/')) {
       add('countries.test.mjs')
       runBuild = true
       hasApplicationChange = true
@@ -368,7 +368,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file.startsWith('data/geography/regions/') || file.startsWith('functions/[lang]/places/czechia/') && /-(?:bohemia|region|lipensko)\.js$/.test(file)) {
+    if (file.startsWith('data/geography/regions/') || file.startsWith('seo-pages/places/czechia/') && /-(?:bohemia|region|lipensko)\.js$/.test(file)) {
       add('regions.test.mjs')
       regionTests().forEach(add)
       runBuild = true

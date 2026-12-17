@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import addFormats from 'ajv-formats'
-import { onRequestGet } from '../../functions/[lang]/places/austria/schrems.js'
+import { onRequestGet } from '../../seo-pages/places/austria/schrems.js'
 import { CURRENT_DESTINATION_PAGES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
@@ -13,7 +13,7 @@ const regions = readJson('../../data/geography/regions.json')
 const regionsSchema = readJson('../../data/geography/regions.schema.json')
 const relations = readJson('../../data/geography/relations/at-schrems.json')
 const languages = ['cs','de','en','es','fr','it','nl']
-const source = readFileSync(new URL('../../functions/[lang]/places/austria/schrems.js', import.meta.url), 'utf8')
+const source = readFileSync(new URL('../../seo-pages/places/austria/schrems.js', import.meta.url), 'utf8')
 const contractPage = CURRENT_DESTINATION_PAGES.find(page => page.slug === '/places/austria/schrems')
 function visibleText(value) { return value.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>') }
 
@@ -26,7 +26,7 @@ test('Schrems is registered as a global Lower Austrian city destination',()=>{
  assert.equal(d.significance_tier,'tier_3');assert.equal(d.discovery_scope,'global')
  assert.equal(d.record_status,'active');assert.equal(d.publication_status,'source_implemented')
  assert.equal(d.deployment_verified,false);assert.equal(d.route,'/places/austria/schrems')
- assert.equal(d.source_file,'functions/[lang]/places/austria/schrems.js')
+ assert.equal(d.source_file,'seo-pages/places/austria/schrems.js')
  assert.deepEqual(d.coordinates,{lat:48.7835,lon:15.0685});assert.equal(d.parent_id,null)
  assert.deepEqual(d.supported_languages,languages)
  const r=regions.regions.find(x=>x.id==='at-lower-austria');assert.ok(r);assert.ok(r.destination_ids.includes('at-schrems'))

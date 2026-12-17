@@ -14,7 +14,7 @@ function storyText(html) {
 }
 
 test('Štrbské pleso renders a localized seven-language lake destination with verified history and map framing', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/slovakia/strbske-pleso.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/slovakia/strbske-pleso.js', import.meta.url))
   for (const locale of locales) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Štrbské pleso returns HTTP 200 for ' + locale)

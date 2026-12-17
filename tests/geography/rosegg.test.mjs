@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
-import { onRequestGet } from '../../functions/[lang]/places/austria/rosegg.js'
+import { onRequestGet } from '../../seo-pages/places/austria/rosegg.js'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
@@ -30,7 +30,7 @@ test('Rosegg is one standalone combined destination, not a town hub or three dup
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, slug)
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/rosegg.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/rosegg.js')
   assert.deepEqual(destination.coordinates, { lat: 46.591494, lon: 14.024287 })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(destination.publication_status, 'source_implemented')

@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet as mondseeLakeRequest } from "../../functions/[lang]/places/austria/mondsee-lake.js";
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/mondsee-lake.js", import.meta.url), "utf8");
+import { onRequestGet as mondseeLakeRequest } from "../../seo-pages/places/austria/mondsee-lake.js";
+const source = readFileSync(new URL("../../seo-pages/places/austria/mondsee-lake.js", import.meta.url), "utf8");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 test("Lake Mondsee is a distinct seven-language natural destination", async () => {

@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/trinec.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/trinec.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const photo = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Widok_na_Hut%C4%99_trzynieck%C4%85_i_Beskid_%C5%9Al%C4%85sko-Morawski_01.JPG'

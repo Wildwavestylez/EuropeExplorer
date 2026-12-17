@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/vihorlatsky-prales.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/vihorlatsky-prales.js'
 
 const locales=['cs','de','en','es','fr','it','nl']
 const id='sk-vihorlatsky-prales'
@@ -36,7 +36,7 @@ test('Vihorlat is an independent global natural destination at UNESCO component 
  assert.equal(d.country_code,'SK')
  assert.equal(d.type,'natural_place')
  assert.equal(d.route,slug)
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/vihorlatsky-prales.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/vihorlatsky-prales.js')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.publication_status,'source_implemented')

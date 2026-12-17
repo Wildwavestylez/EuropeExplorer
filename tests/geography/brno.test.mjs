@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/brno.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/brno.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 test('Brno satisfies the current destination-page contract in all seven locales', async () => {

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/pezinok.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/pezinok.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 test("Pezinok satisfies the shared destination contract in all seven locales", async () => {

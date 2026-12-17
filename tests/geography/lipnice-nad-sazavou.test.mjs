@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/lipnice-nad-sazavou.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/lipnice-nad-sazavou.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 const locales=['cs','de','en','es','fr','it','nl'],slug='/places/czechia/lipnice-nad-sazavou',lat='49.613025',lon='15.413564'
 const story=html=>{const s=html.indexOf('<section class="story"'),p=html.indexOf('<p>',s)+3;return html.slice(p,html.indexOf('</p>',p))}

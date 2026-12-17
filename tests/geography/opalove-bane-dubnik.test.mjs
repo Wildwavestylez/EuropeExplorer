@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/opalove-bane-dubnik.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/opalove-bane-dubnik.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const id='sk-opalove-bane-dubnik',slug='/places/slovakia/opalove-bane-dubnik',lat='48.9040705',lon='21.4593696'
@@ -26,7 +26,7 @@ test('Dubník Opal Mines are a standalone global landmark destination',()=>{
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.route,slug)
  assert.ok(d.aliases.includes('Dubnícke bane'))
- assert.equal(d.source_file,'functions/[lang]/places/slovakia/opalove-bane-dubnik.js')
+ assert.equal(d.source_file,'seo-pages/places/slovakia/opalove-bane-dubnik.js')
  assert.equal(d.publication_status,'source_implemented')
  assert.equal(d.deployment_verified,false)
  assert.deepEqual(d.coordinates,{lat:Number(lat),lon:Number(lon)})

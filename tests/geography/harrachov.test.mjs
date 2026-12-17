@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/harrachov.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/harrachov.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 
 const locales=['cs','de','en','es','fr','it','nl']
 const slug='/places/czechia/harrachov'
@@ -17,7 +17,7 @@ test('Harrachov is registered once as an independent global Czech city',()=>{
  const d=matches[0]
  assert.equal(d.name,'Harrachov')
  assert.equal(d.type,'city')
- assert.equal(d.source_file,'functions/[lang]/places/czechia/harrachov.js')
+ assert.equal(d.source_file,'seo-pages/places/czechia/harrachov.js')
  assert.deepEqual(d.coordinates,{lat:Number(lat),lon:Number(lon)})
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')

@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import regions from '../../data/geography/regions.json' with { type: 'json' }
+import photos from '../../data/geography/destination-photos.json' with { type: 'json' }
 import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/aurolzmunster.js'
+import { onRequestGet } from '../../seo-pages/places/austria/aurolzmunster.js'
 import { CURRENT_DESTINATION_PAGES } from './destination-page-contract.mjs'
 const locales=['cs','de','en','es','fr','it','nl'],id='at-aurolzmunster',slug='/places/austria/aurolzmunster'
 const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8')

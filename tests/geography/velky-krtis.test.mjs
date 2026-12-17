@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/velky-krtis.js";
-import pageData from "../../functions/_data/velky-krtis-page.json" assert { type: "json" };
+import { onRequestGet } from "../../seo-pages/places/slovakia/velky-krtis.js";
+import pageData from "../../seo-pages/_data/velky-krtis-page.json" with { type: "json" };
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === "/places/slovakia/velky-krtis");
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
@@ -28,7 +28,7 @@ test("Veľký Krtíš renders seven localized SSR pages with its licensed Evange
 test("Veľký Krtíš is a standalone global city in the Banská Bystrica Region", () => {
  const destination = registry.destinations.find(item => item.id === "sk-velky-krtis"); assert.ok(destination);
  assert.equal(destination.type, "city"); assert.equal(destination.country_code, "SK"); assert.equal(destination.route, "/places/slovakia/velky-krtis");
- assert.equal(destination.source_file, "functions/[lang]/places/slovakia/velky-krtis.js");
+ assert.equal(destination.source_file, "seo-pages/places/slovakia/velky-krtis.js");
  assert.equal(destination.publication_status, "source_implemented"); assert.equal(destination.deployment_verified, false); assert.equal(destination.indexing_status, "unknown");
  assert.equal(destination.parent_id, null); assert.equal(destination.discovery_scope, "global");
  assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES);

@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/rumburk.js'
-import { onRequestGet as onNorthBohemiaGet } from '../../functions/[lang]/places/czechia/north-bohemia.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/rumburk.js'
+import { onRequestGet as onNorthBohemiaGet } from '../../seo-pages/places/czechia/north-bohemia.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 // Keep the city check scoped to Rumburk while also verifying its regional card.

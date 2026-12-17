@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/oberndorf-bei-salzburg.js'
+import { onRequestGet } from '../../seo-pages/places/austria/oberndorf-bei-salzburg.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/oberndorf-bei-salzburg', name: 'Oberndorf bei Salzburg', lat: '47.94555', lon: '12.93655', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }

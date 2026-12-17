@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
 const destinations = readJson("../../data/geography/registry.json");
-const page = readFileSync(new URL("../../functions/[lang]/places/czechia/central-bohemia.js", import.meta.url), "utf8");
+const page = readFileSync(new URL("../../seo-pages/places/czechia/central-bohemia.js", import.meta.url), "utf8");
 const region = regions.regions.find(item => item.id === "cz-central-bohemia");
 
 test("Central Bohemia is registered as a separate active administrative region", () => {
@@ -54,7 +54,7 @@ test("all seven localized Votice routes are present in the sitemap", () => {
 });
 
 test("Czechia country hub links to the Central Bohemia guide", () => {
-  const countryHub = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
+  const countryHub = readFileSync(new URL("../../seo-pages/places/czechia.js", import.meta.url), "utf8");
   assert.match(countryHub, /regionCard\(t\.central, '\/' \+ lang \+ '\/places\/czechia\/central-bohemia'\)/);
 });
 

@@ -14,7 +14,7 @@ test("Lipensko is a real localized child region of South Bohemia", () => {
   assert.equal(lipno.publication_status, "source_implemented");
   assert.equal(lipno.parent_region_id, "cz-south-bohemia");
   assert.equal(lipno.route, "/places/czechia/lipensko");
-  assert.equal(lipno.source_file, "functions/[lang]/places/czechia/lipensko.js");
+  assert.equal(lipno.source_file, "seo-pages/places/czechia/lipensko.js");
   assert.deepEqual(lipno.supported_languages, locales);
 });
 
@@ -31,7 +31,7 @@ test("Lipensko is also an independent destination in the Europe-wide nearest-eig
 });
 
 test("Lipensko page contains localized editorial story, verified photo credit and existing map deep link", () => {
-  const page = read("../../functions/[lang]/places/czechia/lipensko.js");
+  const page = read("../../seo-pages/places/czechia/lipensko.js");
   for (const locale of locales) {
     assert.match(page, new RegExp("^\\s*[\"']?" + locale + "[\"']?: \\{", "m"));
     assert.ok(page.includes("title:") && page.includes("text:"), "story content must exist");
@@ -50,8 +50,8 @@ test("Lipensko page contains localized editorial story, verified photo credit an
 });
 
 test("Lipensko is linked from South Bohemia but intentionally omitted from the Czechia country directory", () => {
-  const country = read("../../functions/[lang]/places/czechia.js");
-  const south = read("../../functions/[lang]/places/czechia/south-bohemia.js");
+  const country = read("../../seo-pages/places/czechia.js");
+  const south = read("../../seo-pages/places/czechia/south-bohemia.js");
   assert.doesNotMatch(country, /lipnoRegionName/);
   assert.ok(!country.includes("/places/czechia/lipensko"));
   assert.ok(south.includes("/places/czechia/lipensko"));

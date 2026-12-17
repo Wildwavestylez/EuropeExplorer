@@ -7,7 +7,7 @@ function storyFrom(html) {
  return match[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
 }
 test("Žiar nad Hronom localized landing page, manor photo and stories satisfy the seven-language contract",async()=>{
- const route=await import(new URL("../../functions/[lang]/places/slovakia/ziar-nad-hronom.js",import.meta.url));
+ const route=await import(new URL("../../seo-pages/places/slovakia/ziar-nad-hronom.js",import.meta.url));
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
   const response=await route.onRequestGet({params:{lang:locale}}); assert.equal(response.status,200,"HTTP 200 for "+locale);
   const html=await response.text();

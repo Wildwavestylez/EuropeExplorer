@@ -1,11 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet as prievidzaGet } from "../../functions/[lang]/places/slovakia/prievidza.js";
-import { onRequestGet as bojniceGet } from "../../functions/[lang]/places/slovakia/bojnice.js";
-import { onRequestGet as regionGet } from "../../functions/[lang]/places/slovakia/trencin-region.js";
-import { onRequestGet as countryGet } from "../../functions/[lang]/places/slovakia.js";
-import { onRequestGet as legacyGet } from "../../functions/[lang]/places/slovakia/bojnice-prievidza.js";
+import { onRequestGet as prievidzaGet } from "../../seo-pages/places/slovakia/prievidza.js";
+import { onRequestGet as bojniceGet } from "../../seo-pages/places/slovakia/bojnice.js";
+import { onRequestGet as regionGet } from "../../seo-pages/places/slovakia/trencin-region.js";
+import { onRequestGet as countryGet } from "../../seo-pages/places/slovakia.js";
+import { onRequestGet as legacyGet } from "../../seo-pages/places/slovakia/bojnice-prievidza.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/breznice.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/breznice.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'cz-breznice'
@@ -11,7 +11,7 @@ const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.js
 const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-breznice.json', import.meta.url), 'utf8'))
 const photos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const centralBohemiaSource = readFileSync(new URL('../../functions/[lang]/places/czechia/central-bohemia.js', import.meta.url), 'utf8')
+const centralBohemiaSource = readFileSync(new URL('../../seo-pages/places/czechia/central-bohemia.js', import.meta.url), 'utf8')
 
 function story(html) {
   const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)

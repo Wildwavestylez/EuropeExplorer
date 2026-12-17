@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as badenRequest } from "../../functions/[lang]/places/austria/baden.js";
+import { onRequestGet as badenRequest } from "../../seo-pages/places/austria/baden.js";
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
@@ -11,7 +11,7 @@ const registry = readJson("../../data/geography/registry.json");
 const registrySchema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
 const regionsSchema = readJson("../../data/geography/regions.schema.json");
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/baden.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/baden.js", import.meta.url), "utf8");
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === "/places/austria/baden");
 const photoUrl = "https://upload.wikimedia.org/wikipedia/commons/e/e7/Baden_bei_Wien_-_Casino_%284%29.JPG";
 
@@ -37,7 +37,7 @@ test("Baden is registered as a global Lower Austrian city destination", () => {
   assert.equal(destination.deployment_verified, true);
   assert.equal(destination.indexing_status, "unknown");
   assert.equal(destination.route, "/places/austria/baden");
-  assert.equal(destination.source_file, "functions/[lang]/places/austria/baden.js");
+  assert.equal(destination.source_file, "seo-pages/places/austria/baden.js");
   assert.deepEqual(destination.coordinates, { lat: 48.01018, lon: 16.23207 });
   assert.equal(destination.parent_id, null);
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES);

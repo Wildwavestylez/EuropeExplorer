@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { onRequestGet } from '../../functions/[lang]/places/czechia/tyn-nad-vltavou.js'
+import { onRequestGet } from '../../seo-pages/places/czechia/tyn-nad-vltavou.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
@@ -14,7 +14,7 @@ test('Týn nad Vltavou is registered as a South Bohemian city with verified repr
   assert.equal(destination.name, 'Týn nad Vltavou')
   assert.equal(destination.type, 'city')
   assert.equal(destination.route, '/places/czechia/tyn-nad-vltavou')
-  assert.equal(destination.source_file, 'functions/[lang]/places/czechia/tyn-nad-vltavou.js')
+  assert.equal(destination.source_file, 'seo-pages/places/czechia/tyn-nad-vltavou.js')
   assert.deepEqual(destination.coordinates, { lat: 49.2231932, lon: 14.4212106 })
   assert.deepEqual(destination.supported_languages, locales)
   assert.equal(destination.publication_status, 'source_implemented')

@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/rimavska-sobota.js";
-import pageData from "../../functions/_data/rimavska-sobota-page.json" assert { type: "json" };
+import { onRequestGet } from "../../seo-pages/places/slovakia/rimavska-sobota.js";
+import pageData from "../../seo-pages/_data/rimavska-sobota-page.json" with { type: "json" };
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === "/places/slovakia/rimavska-sobota");
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));

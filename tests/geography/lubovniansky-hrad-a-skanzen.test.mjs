@@ -2,12 +2,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import localRelations from "../../data/geography/local-relations/sk-lubovniansky-hrad-a-skanzen.json" with { type: "json" };
-import { getLocalLandmarkRelations } from "../../functions/_lib/local-relations-loader.js";
-import { localLandmarkDiscoveryHtml } from "../../functions/_lib/local-cluster-discovery.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { getLocalLandmarkRelations } from "../../seo-pages/_lib/local-relations-loader.js";
+import { localLandmarkDiscoveryHtml } from "../../seo-pages/_lib/local-cluster-discovery.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/lubovniansky-hrad-a-skanzen.js";
-import * as staraLubovnaRoute from "../../functions/[lang]/places/slovakia/stara-lubovna.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/lubovniansky-hrad-a-skanzen.js";
+import * as staraLubovnaRoute from "../../seo-pages/places/slovakia/stara-lubovna.js";
 
 const id = "sk-lubovniansky-hrad-a-skanzen";
 const slug = "/places/slovakia/lubovniansky-hrad-a-skanzen";

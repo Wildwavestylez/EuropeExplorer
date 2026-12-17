@@ -1,12 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet as request } from "../../functions/[lang]/places/austria/melk.js";
+import { onRequestGet as request } from "../../seo-pages/places/austria/melk.js";
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const registry = readJson("../../data/geography/registry.json");
 const relations = readJson("../../data/geography/relations/at-melk.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/melk.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/melk.js", import.meta.url), "utf8");
 test("Melk registry entry and global nearest-eight shard are complete",()=>{
  const d=registry.destinations.find(x=>x.id==="at-melk");assert.ok(d);assert.equal(d.type,"city");assert.equal(d.significance_tier,"tier_2");assert.equal(d.discovery_scope,"global");assert.equal(d.route,"/places/austria/melk");assert.deepEqual(d.coordinates,{lat:48.228196,lon:15.330514});assert.deepEqual(d.supported_languages,languages);assert.ok(d.aliases.includes("Melk, Austria"));
  for(const lang of languages)assert.equal(relations.locales[lang].length,8,lang+": exactly eight nearest destinations");

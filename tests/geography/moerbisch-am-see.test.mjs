@@ -27,7 +27,7 @@ test('Mörbisch am See renders the seven-language destination contract, lake-sta
   assert.ok(destination, 'Mörbisch exists in the canonical destination registry')
   assert.equal(destination.country_code, 'AT')
   assert.equal(destination.route, '/places/austria/moerbisch-am-see')
-  assert.equal(destination.source_file, 'functions/[lang]/places/austria/moerbisch-am-see.js')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/moerbisch-am-see.js')
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.coordinates, { lat: 47.75, lon: 16.66667 })
@@ -37,7 +37,7 @@ test('Mörbisch am See renders the seven-language destination contract, lake-sta
   for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
   assert.deepEqual(photoIndex.photos['at-moerbisch-am-see'], { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/M%C3%B6rbisch_am_See%2C_Blick_zur_Seeb%C3%BChne.jpg/1280px-M%C3%B6rbisch_am_See%2C_Blick_zur_Seeb%C3%BChne.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:M%C3%B6rbisch_am_See,_Blick_zur_Seeb%C3%BChne.jpg', author: 'Dguendel', license: 'CC BY 3.0', licenseUrl: 'https://creativecommons.org/licenses/by/3.0/' }, 'verified hero photo metadata is in the generated image index')
 
-  const route = await import(new URL('../../functions/[lang]/places/austria/moerbisch-am-see.js', import.meta.url))
+  const route = await import(new URL('../../seo-pages/places/austria/moerbisch-am-see.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale + ' route responds successfully')

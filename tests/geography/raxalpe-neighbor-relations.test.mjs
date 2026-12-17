@@ -11,19 +11,19 @@ import puchberg from "../../data/geography/relations/at-puchberg-am-schneeberg.j
 import reichenau from "../../data/geography/relations/at-reichenau-an-der-rax.json" with { type: "json" };
 import semmering from "../../data/geography/relations/at-semmering.json" with { type: "json" };
 import { setRelationAssets } from "../../functions/_lib/relations-loader.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
+import { onRequest } from "../../seo-pages/places/_middleware.js";
 const locales=["cs","de","en","es","fr","it","nl"];
 const pages=[
- {id:"at-raxalpe",route:"/places/austria/raxalpe",shard:rax,load:()=>import("../../functions/[lang]/places/austria/raxalpe.js")},
- {id:"at-annaberg",route:"/places/austria/annaberg",shard:annaberg,load:()=>import("../../functions/[lang]/places/austria/annaberg.js")},
- {id:"at-erlaufsee",route:"/places/austria/erlaufsee",shard:erlaufsee,load:()=>import("../../functions/[lang]/places/austria/erlaufsee.js")},
- {id:"at-falkenschlucht",route:"/places/austria/falkenschlucht",shard:falkenschlucht,load:()=>import("../../functions/[lang]/places/austria/falkenschlucht.js")},
- {id:"at-graz",route:"/places/austria/graz",shard:graz,load:()=>import("../../functions/[lang]/places/austria/graz.js")},
- {id:"at-mitterbach-am-erlaufsee",route:"/places/austria/mitterbach-am-erlaufsee",shard:mitterbach,load:()=>import("../../functions/[lang]/places/austria/mitterbach-am-erlaufsee.js")},
- {id:"at-neunkirchen",route:"/places/austria/neunkirchen",shard:neunkirchen,load:()=>import("../../functions/[lang]/places/austria/neunkirchen.js")},
- {id:"at-puchberg-am-schneeberg",route:"/places/austria/puchberg-am-schneeberg",shard:puchberg,load:()=>import("../../functions/[lang]/places/austria/puchberg-am-schneeberg.js")},
- {id:"at-reichenau-an-der-rax",route:"/places/austria/reichenau-an-der-rax",shard:reichenau,load:()=>import("../../functions/[lang]/places/austria/reichenau-an-der-rax.js")},
- {id:"at-semmering",route:"/places/austria/semmering",shard:semmering,load:()=>import("../../functions/[lang]/places/austria/semmering.js")}
+ {id:"at-raxalpe",route:"/places/austria/raxalpe",shard:rax,load:()=>import("../../seo-pages/places/austria/raxalpe.js")},
+ {id:"at-annaberg",route:"/places/austria/annaberg",shard:annaberg,load:()=>import("../../seo-pages/places/austria/annaberg.js")},
+ {id:"at-erlaufsee",route:"/places/austria/erlaufsee",shard:erlaufsee,load:()=>import("../../seo-pages/places/austria/erlaufsee.js")},
+ {id:"at-falkenschlucht",route:"/places/austria/falkenschlucht",shard:falkenschlucht,load:()=>import("../../seo-pages/places/austria/falkenschlucht.js")},
+ {id:"at-graz",route:"/places/austria/graz",shard:graz,load:()=>import("../../seo-pages/places/austria/graz.js")},
+ {id:"at-mitterbach-am-erlaufsee",route:"/places/austria/mitterbach-am-erlaufsee",shard:mitterbach,load:()=>import("../../seo-pages/places/austria/mitterbach-am-erlaufsee.js")},
+ {id:"at-neunkirchen",route:"/places/austria/neunkirchen",shard:neunkirchen,load:()=>import("../../seo-pages/places/austria/neunkirchen.js")},
+ {id:"at-puchberg-am-schneeberg",route:"/places/austria/puchberg-am-schneeberg",shard:puchberg,load:()=>import("../../seo-pages/places/austria/puchberg-am-schneeberg.js")},
+ {id:"at-reichenau-an-der-rax",route:"/places/austria/reichenau-an-der-rax",shard:reichenau,load:()=>import("../../seo-pages/places/austria/reichenau-an-der-rax.js")},
+ {id:"at-semmering",route:"/places/austria/semmering",shard:semmering,load:()=>import("../../seo-pages/places/austria/semmering.js")}
 ];
 // The nine pre-existing source shards below were regenerated because Raxalpe entered their exact global nearest eight.
 const shardById=Object.fromEntries(pages.map(p=>[p.id,p.shard]));

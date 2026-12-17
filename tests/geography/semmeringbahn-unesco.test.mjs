@@ -1,13 +1,13 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import relationShard from '../../data/geography/relations/at-semmeringbahn-unesco.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import photos from '../../data/geography/destination-photos.json' with { type: 'json' }
+import relationShard from '../../data/geography/relations/at-semmeringbahn-unesco.json' with { type: 'json' }
 import { getDestinationRelations, setRelationAssets } from '../../functions/_lib/relations-loader.js'
 
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relationShard), { headers: { 'content-type': 'application/json' } }) })
-import { onRequestGet } from '../../functions/[lang]/places/austria/semmeringbahn-unesco.js'
+import { onRequestGet } from '../../seo-pages/places/austria/semmeringbahn-unesco.js'
 
 // The generated relation shard is produced by the pre-test geography sync step.
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']

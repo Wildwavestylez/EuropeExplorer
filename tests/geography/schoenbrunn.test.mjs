@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { COUNTRY_GUIDES } from '../../functions/_data/country-guides.js'
+import { COUNTRY_GUIDES } from '../../seo-pages/_data/country-guides.js'
 import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
-const route = await import('../../functions/[lang]/places/austria/schoenbrunn.js')
+const route = await import('../../seo-pages/places/austria/schoenbrunn.js')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const PAGE = { file:'austria/schoenbrunn.js', slug:'/places/austria/schoenbrunn', name:'Schönbrunn Palace', lat:'48.18575', lon:'16.31275', mapLat:'48.18575', mapLon:'16.31275', entityType:'TouristAttraction' }
@@ -34,7 +34,7 @@ test('Schönbrunn is registered as a Vienna landmark and all seven routes are in
  assert.equal(landmark.type,'landmark')
  assert.equal(landmark.parent_id,'at-vienna')
  assert.equal(landmark.route,PAGE.slug)
- assert.equal(landmark.source_file,'functions/[lang]/places/austria/schoenbrunn.js')
+ assert.equal(landmark.source_file,'seo-pages/places/austria/schoenbrunn.js')
  assert.equal(landmark.publication_status,'source_implemented')
  assert.equal(landmark.deployment_verified,false)
  assert.deepEqual(landmark.coordinates,{lat:48.18575,lon:16.31275})

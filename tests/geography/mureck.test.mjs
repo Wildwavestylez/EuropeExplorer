@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/mureck.js'
+import { onRequestGet } from '../../seo-pages/places/austria/mureck.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/mureck', name: 'Mureck', lat: '46.7075', lon: '15.77472', mapLat: '46.7075', mapLon: '15.77472', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }

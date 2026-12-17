@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestGet } from "../../functions/[lang]/places/slovakia/nove-zamky.js";
+import { onRequestGet } from "../../seo-pages/places/slovakia/nove-zamky.js";
 import { SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 const registry=JSON.parse(readFileSync(new URL("../../data/geography/registry.json",import.meta.url),"utf8"));
@@ -15,7 +15,7 @@ test("Nové Zámky is registered as a global city in the Nitra Region",()=>{
  const matches=registry.destinations.filter(item=>item.id==="sk-nove-zamky"||item.route===slug);assert.equal(matches.length,1);
  const city=matches[0];assert.equal(city.name,"Nové Zámky");assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
  assert.deepEqual(city.coordinates,{lat:47.98611,lon:18.16417});assert.deepEqual(city.supported_languages,SUPPORTED_DESTINATION_LOCALES);
- assert.equal(city.source_file,"functions/[lang]/places/slovakia/nove-zamky.js");assert.ok(city.aliases.includes("Érsekújvár"));
+ assert.equal(city.source_file,"seo-pages/places/slovakia/nove-zamky.js");assert.ok(city.aliases.includes("Érsekújvár"));
  const region=regions.regions.find(item=>item.id==="sk-nitra-region");assert.ok(region.destination_ids.includes("sk-nove-zamky"));assert.equal(region.route,"/places/slovakia/nitra-region");
 });
 

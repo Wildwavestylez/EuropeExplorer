@@ -8,7 +8,7 @@ import { selectTestPlan } from '../../scripts/testing/select-tests.mjs'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
 test('one Czech destination route selects only its focused tests and shared contract entry', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/czechia/litomysl.js'])
+  const plan = selectTestPlan(['seo-pages/places/czechia/litomysl.js'])
   assert.ok(plan.tests.includes('litomysl.test.mjs'))
   assert.ok(plan.tests.includes('destination-page-contract.test.mjs'), JSON.stringify(plan))
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/litomysl'])
@@ -18,7 +18,7 @@ test('one Czech destination route selects only its focused tests and shared cont
 })
 
 test('a current-contract destination without a unique test still gets its targeted contract', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/czechia/plzen.js'])
+  const plan = selectTestPlan(['seo-pages/places/czechia/plzen.js'])
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/plzen'])
   assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
   assert.equal(plan.runFullGeography, false)
@@ -34,7 +34,7 @@ test('spatial implementation changes select spatial work without unrelated city 
 })
 
 test('shared destination discovery changes select comprehensive registry-wide integration checks', () => {
-  const plan = selectTestPlan(['functions/_lib/destination-discovery.js'])
+  const plan = selectTestPlan(['seo-pages/_lib/destination-discovery.js'])
   assert.equal(plan.tests.includes('destination-discovery.test.mjs'), true)
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
@@ -98,7 +98,7 @@ test('unknown application dependencies use shared smoke tests instead of the ful
 })
 
 test('an unregistered legacy route does not fan out into unrelated city audits', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/czechia/zelezna-ruda.js'])
+  const plan = selectTestPlan(['seo-pages/places/czechia/zelezna-ruda.js'])
   assert.deepEqual(plan.contractSlugs, [])
   assert.deepEqual(plan.tests, [])
   assert.equal(plan.runFullGeography, false)
@@ -116,7 +116,7 @@ test('workflow changes validate the selector and production build without unrela
 })
 
 test('a real destination change runs its focused test and only its shared SSR contract', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/czechia/chrudim.js'])
+  const plan = selectTestPlan(['seo-pages/places/czechia/chrudim.js'])
   const files = plan.tests.map(name => 'tests/geography/' + name)
   const result = spawnSync(process.execPath, ['--test', ...files], {
     cwd: ROOT,
@@ -149,23 +149,23 @@ test('destination registry changes regenerate geography without re-testing unrel
 })
 
 test('a regional landing-page change selects only that region page test', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/czechia/central-bohemia.js'])
+  const plan = selectTestPlan(['seo-pages/places/czechia/central-bohemia.js'])
   assert.deepEqual(plan.tests, ['central-bohemia-region-page.test.mjs'])
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
 
 test('a Slovak regional landing-page change selects only its focused region test', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/slovakia/banska-bystrica-region.js'])
+  const plan = selectTestPlan(['seo-pages/places/slovakia/banska-bystrica-region.js'])
   assert.deepEqual(plan.tests, ['banska-bystrica-region-page.test.mjs'])
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
 
 test('shared navigation changes select only their dependent navigation checks', () => {
-  const prague = selectTestPlan(['functions/_lib/prague-navigation.js'])
+  const prague = selectTestPlan(['seo-pages/_lib/prague-navigation.js'])
   assert.deepEqual(prague.tests, ['prague-navigation.test.mjs'])
-  const west = selectTestPlan(['functions/_lib/west-bohemia-navigation.js'])
+  const west = selectTestPlan(['seo-pages/_lib/west-bohemia-navigation.js'])
   assert.ok(west.tests.includes('west-bohemia-navigation.test.mjs'))
   assert.ok(west.tests.includes('west-bohemia-region-page.test.mjs'))
   assert.equal(west.runFullGeography, false)
@@ -173,8 +173,8 @@ test('shared navigation changes select only their dependent navigation checks', 
 
 test('combined destination and shared discovery changes merge only their required checks', () => {
   const plan = selectTestPlan([
-    'functions/[lang]/places/czechia/chrudim.js',
-    'functions/_lib/destination-discovery.js',
+    'seo-pages/places/czechia/chrudim.js',
+    'seo-pages/_lib/destination-discovery.js',
     'data/geography/relations/czechia/chrudim.json',
   ])
   assert.ok(plan.tests.includes('chrudim.test.mjs'))
@@ -187,7 +187,7 @@ test('combined destination and shared discovery changes merge only their require
 })
 
 test("Trevi Fountain route selects its focused localized landing-page test", () => {
-  const plan = selectTestPlan(['functions/[lang]/places/italy/rome/trevi-fountain.js'])
+  const plan = selectTestPlan(['seo-pages/places/italy/rome/trevi-fountain.js'])
   assert.ok(plan.tests.includes('trevi-fountain.test.mjs'))
   assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
   assert.equal(plan.tests.includes('pages-functions-relations.test.mjs'), false)
@@ -196,7 +196,7 @@ test("Trevi Fountain route selects its focused localized landing-page test", () 
 })
 
 test("Pantheon route selects its focused localized landing-page test", () => {
-  const plan = selectTestPlan(['functions/[lang]/places/italy/rome/pantheon.js'])
+  const plan = selectTestPlan(['seo-pages/places/italy/rome/pantheon.js'])
   assert.ok(plan.tests.includes('pantheon.test.mjs'))
   assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
   assert.equal(plan.tests.includes('pages-functions-relations.test.mjs'), false)
@@ -205,13 +205,13 @@ test("Pantheon route selects its focused localized landing-page test", () => {
 })
 
 test("local-cluster renderer and Rome hub use targeted navigation tests", () => {
-  const localRenderer = selectTestPlan(['functions/_lib/local-cluster-discovery.js'])
+  const localRenderer = selectTestPlan(['seo-pages/_lib/local-cluster-discovery.js'])
   assert.ok(localRenderer.tests.includes('destination-discovery.test.mjs'))
   assert.ok(localRenderer.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(localRenderer.runFullGeography, false)
   assert.equal(localRenderer.runBuild, true)
 
-  const rome = selectTestPlan(['functions/[lang]/places/italy/rome.js'])
+  const rome = selectTestPlan(['seo-pages/places/italy/rome.js'])
   assert.deepEqual(rome.contractSlugs, ['/places/italy/rome'])
   assert.ok(rome.tests.includes('destination-page-contract.test.mjs'))
   assert.equal(rome.tests.includes('destination-discovery.test.mjs'), false)
@@ -261,7 +261,7 @@ test('registry schema changes validate local discovery contracts without global 
 })
 
 test("Roman Forum route selects its focused localized landing-page test", () => {
-  const plan = selectTestPlan(['functions/[lang]/places/italy/rome/roman-forum.js'])
+  const plan = selectTestPlan(['seo-pages/places/italy/rome/roman-forum.js'])
   assert.deepEqual(plan.tests, ['destination-page-contract.test.mjs', 'roman-forum.test.mjs'])
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
@@ -288,7 +288,7 @@ test('generated destination photo index changes select focused card checks witho
 
 
 test('Stříbro route selects only its focused shared destination contract', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/czechia/stribro.js'])
+  const plan = selectTestPlan(['seo-pages/places/czechia/stribro.js'])
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/stribro'])
   assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
   assert.equal(plan.runFullGeography, false)
@@ -298,7 +298,7 @@ test('Stříbro route selects only its focused shared destination contract', () 
 
 
 test('Horšovský Týn route selects its focused test and shared destination contract', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/czechia/horsovsky-tyn.js'])
+  const plan = selectTestPlan(['seo-pages/places/czechia/horsovsky-tyn.js'])
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/horsovsky-tyn'])
   assert.ok(plan.tests.includes('horsovsky-tyn.test.mjs'))
   assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
@@ -312,7 +312,7 @@ test('one destination addition regenerates the network without testing unrelated
   const plan = selectTestPlan([
     'data/geography/registry.json',
     'data/geography/regions.json',
-    'functions/[lang]/places/czechia/blatna.js',
+    'seo-pages/places/czechia/blatna.js',
     'tests/geography/blatna.test.mjs'
   ], { globalRegistryChanged: true, localRegistryChanged: false })
   assert.ok(plan.tests.includes('blatna.test.mjs'))
@@ -336,7 +336,7 @@ test('one destination addition regenerates the network without testing unrelated
 test('adding a destination to the shared contract tests only that changed destination', () => {
   const targeted = selectTestPlan([
     'tests/geography/destination-page-contract.mjs',
-    'functions/[lang]/places/czechia/blatna.js'
+    'seo-pages/places/czechia/blatna.js'
   ])
   assert.deepEqual(targeted.contractSlugs, ['/places/czechia/blatna'])
   assert.ok(targeted.tests.includes('destination-page-contract.test.mjs'))
@@ -350,7 +350,7 @@ test('adding a destination to the shared contract tests only that changed destin
 test('a sitemap update alongside a city change runs only the changed city test and build', () => {
   const plan = selectTestPlan([
     'public/sitemap.xml',
-    'functions/[lang]/places/czechia/cernosice.js',
+    'seo-pages/places/czechia/cernosice.js',
     'tests/geography/cernosice.test.mjs'
   ])
   assert.ok(plan.tests.includes('cernosice.test.mjs'))
@@ -368,7 +368,7 @@ test('a sitemap-only update does not trigger a full geography audit', () => {
 
 test('a city contract entry with a country-relative file path is selected for that route only', () => {
   const plan = selectTestPlan([
-    'functions/[lang]/places/czechia/cernosice.js',
+    'seo-pages/places/czechia/cernosice.js',
     'tests/geography/cernosice.test.mjs'
   ])
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/cernosice'])
@@ -379,7 +379,7 @@ test('a city contract entry with a country-relative file path is selected for th
 
 test('Černošice route selects its focused test and country-relative shared contract', () => {
   const plan = selectTestPlan([
-    'functions/[lang]/places/czechia/cernosice.js',
+    'seo-pages/places/czechia/cernosice.js',
     'tests/geography/cernosice.test.mjs'
   ])
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/cernosice'])
@@ -391,7 +391,7 @@ test('Černošice route selects its focused test and country-relative shared con
 
 
 test('a Slovak city hub in the shared destination contract selects its localized SSR contract', () => {
-  const plan = selectTestPlan(['functions/[lang]/places/slovakia/bratislava.js'])
+  const plan = selectTestPlan(['seo-pages/places/slovakia/bratislava.js'])
   assert.deepEqual(plan.contractSlugs, ['/places/slovakia/bratislava'])
   assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
   assert.equal(plan.runFullGeography, false)

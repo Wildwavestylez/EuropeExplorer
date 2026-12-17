@@ -3,14 +3,14 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { onRequestGet as request } from "../../functions/[lang]/places/austria/poechlarn.js";
+import { onRequestGet as request } from "../../seo-pages/places/austria/poechlarn.js";
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const registry = readJson("../../data/geography/registry.json");
 const schema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
 const relations = readJson("../../data/geography/relations/at-poechlarn.json");
 const languages = ["cs","de","en","es","fr","it","nl"];
-const source = readFileSync(new URL("../../functions/[lang]/places/austria/poechlarn.js", import.meta.url), "utf8");
+const source = readFileSync(new URL("../../seo-pages/places/austria/poechlarn.js", import.meta.url), "utf8");
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 function visibleText(value){return value.replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");}
 test("Pöchlarn is registered as a global Lower Austrian city",()=>{

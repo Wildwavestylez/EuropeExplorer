@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
+import registry from '../../data/geography/registry.json' with { type: 'json' }
 import { getDestinationRelations, setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/gmuend-in-kaernten.js'
+import { onRequestGet } from '../../seo-pages/places/austria/gmuend-in-kaernten.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const id = 'at-gmuend-in-kaernten'

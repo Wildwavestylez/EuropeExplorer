@@ -2,32 +2,16 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
-import { resolveStaticSeoTargets, missingStaticSeoTargetIds, LOCALES } from './static-seo-targets.mjs'
+const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
+import { resolveStaticSeoTargets, LOCALES } from './static-seo-targets.mjs'
 
-// The static SEO subset is rendered through the existing page and discovery middleware at build time.
+// All SEO pages are rendered through the existing page and discovery middleware
+// at build time; page sources live in seo-pages/, outside the Functions bundle.
 const ROOT = process.cwd()
 const PUBLIC = path.join(ROOT, 'public')
 const ORIGIN = 'https://europe-explorer.org'
 const RELATIONS = path.join(ROOT, 'data/geography/relations')
-const TARGETS = resolveStaticSeoTargets(registry).filter(destination =>
-  destination.record_status === 'active'
-  && ['source_implemented', 'published'].includes(destination.publication_status)
-  && destination.source_file
-  && destination.route
-  && Array.isArray(destination.supported_languages)
-  && LOCALES.every(lang => destination.supported_languages.includes(lang))
-)
-
-const missing = missingStaticSeoTargetIds(registry)
-if (missing.length) {
-  for (const id of missing) {
-    if (id === 'cz-lednice') {
-      console.warn('STATIC SEO: requested standalone destination cz-lednice is absent from registry; using existing cz-lednicko-valticky-areal guide instead.')
-    } else {
-      console.warn('STATIC SEO: requested destination is absent from registry and will be skipped: ' + id)
-    }
-  }
-}
+const TARGETS = resolveStaticSeoTargets(registry, regionRegistry)
 
 const relationAssets = {
   async fetch(request) {
@@ -46,13 +30,14 @@ const relationAssets = {
 const relationLoader = await import(pathToFileURL(path.join(ROOT, 'functions/_lib/relations-loader.js')).href)
 relationLoader.setRelationAssets(relationAssets)
 
-const pageMiddleware = await import(pathToFileURL(path.join(ROOT, 'functions/[lang]/places/_middleware.js')).href)
+const pageMiddleware = await import(pathToFileURL(path.join(ROOT, 'seo-pages/places/_middleware.js')).href)
 const globalMiddleware = await import(pathToFileURL(path.join(ROOT, 'functions/_middleware.js')).href)
 
 function routeFile(destination) {
   return path.join(ROOT, destination.source_file)
 }
 
+const validationWarnings = []
 function validateHtml(html, destination, lang, route) {
   const errors = []
   const canonical = ORIGIN + '/' + lang + route
@@ -81,10 +66,10 @@ function validateHtml(html, destination, lang, route) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Local Nearest 8 internal link missing: ' + link.route)
         }
       } else {
-        console.warn('STATIC SEO: local nearest-eight shard has no localized links for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
+        validationWarnings.push('STATIC SEO: local nearest-eight shard has no localized links for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
       }
     } else {
-      console.warn('STATIC SEO: local nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
+      validationWarnings.push('STATIC SEO: local nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
     }
   } else {
     const relationFile = path.join(RELATIONS, destination.id + '.json')
@@ -99,17 +84,18 @@ function validateHtml(html, destination, lang, route) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Nearest 8 internal link missing: ' + link.route)
         }
       } else {
-        console.warn('STATIC SEO: nearest-eight shard does not contain 8 localized relations for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
+        validationWarnings.push('STATIC SEO: nearest-eight shard does not contain 8 localized relations for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
       }
     } else {
-      console.warn('STATIC SEO: nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
+      validationWarnings.push('STATIC SEO: nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
     }
   }
-  if (errors.length) throw new Error(destination.id + ' [' + lang + ']: ' + errors.join(', '))
+  return errors
 }
 
-const exclude = TARGETS.map(destination => '/*' + destination.route + '*')
-const routes = { version: 1, include: ['/*'], exclude }
+// One wildcard keeps every static SEO page out of Pages Functions while the
+// API and global middleware keep running for the rest of the site.
+const routes = { version: 1, include: ['/*'], exclude: ['/*/places*'] }
 if (routes.include.length + routes.exclude.length > 100) {
   throw new Error('_routes.json exceeds Cloudflare Pages 100-rule limit: ' + (routes.include.length + routes.exclude.length))
 }
@@ -117,25 +103,35 @@ for (const rule of [...routes.include, ...routes.exclude]) {
   if (rule.length > 100) throw new Error('Cloudflare Pages route rule exceeds 100 characters: ' + rule)
 }
 
+for (const lang of LOCALES) fs.rmSync(path.join(PUBLIC, lang, 'places'), { recursive: true, force: true })
 let generated = 0
+const validationErrors = []
 for (const destination of TARGETS) {
   const file = routeFile(destination)
   if (!fs.existsSync(file)) {
     throw new Error('STATIC SEO: registered page source missing: ' + destination.id + ': ' + destination.source_file)
   }
-  const page = await import(pathToFileURL(file).href)
+  let page
+  try {
+    page = await import(pathToFileURL(file).href)
+  } catch (error) {
+    validationErrors.push(destination.id + ': page module import failed: ' + error.message)
+    continue
+  }
   const handler = page.onRequest || page.onRequestGet
   if (typeof handler !== 'function') {
-    throw new Error('STATIC SEO: page module has no supported request handler: ' + destination.source_file)
+    validationErrors.push(destination.id + ': page module has no supported request handler: ' + destination.source_file)
+    continue
   }
 
   for (const lang of LOCALES) {
+   try {
     const pathname = '/' + lang + destination.route
     const request = new Request(ORIGIN + pathname)
     const context = { request, params: { lang }, env: { ASSETS: relationAssets } }
     let response = await handler(context)
     if (!(response instanceof Response) || !response.ok) {
-      throw new Error('Page handler failed for ' + destination.id + ' [' + lang + ']')
+      throw new Error('Page handler failed (status ' + (response?.status ?? 'none') + ')')
     }
 
     response = await pageMiddleware.onRequest({
@@ -153,14 +149,30 @@ for (const destination of TARGETS) {
     })
 
     const html = await response.text()
-    validateHtml(html, destination, lang, destination.route)
+    for (const error of validateHtml(html, destination, lang, destination.route)) {
+      validationErrors.push(destination.id + ' [' + lang + ']: ' + error)
+    }
     const output = path.join(PUBLIC, lang, destination.route.slice(1), 'index.html')
     fs.mkdirSync(path.dirname(output), { recursive: true })
     fs.writeFileSync(output, html, 'utf8')
     generated++
+   } catch (error) {
+    validationErrors.push(destination.id + ' [' + lang + ']: render failed: ' + error.message)
+   }
   }
 }
 
 fs.writeFileSync(path.join(PUBLIC, '_routes.json'), JSON.stringify(routes, null, 2) + '\n')
+if (validationErrors.length) {
+  const byKind = {}
+  for (const error of validationErrors) {
+    const kind = error.replace(/^[^:]+: /, '').replace(/: .*$/, '')
+    byKind[kind] = (byKind[kind] || 0) + 1
+  }
+  console.error('STATIC SEO validation errors: ' + validationErrors.length + ' ' + JSON.stringify(byKind))
+  for (const error of validationErrors.slice(0, 500)) console.error('  ' + error)
+  process.exit(1)
+}
+if (validationWarnings.length) console.warn('STATIC SEO warnings: ' + validationWarnings.length + ' (first: ' + validationWarnings[0] + ')')
 console.log('Static SEO build PASS: ' + TARGETS.length + ' destinations × ' + LOCALES.length + ' locales = ' + generated + ' HTML files.')
-console.log('Pages Functions exclusions generated for ' + TARGETS.length + ' destination URL families; route manifest uses ' + (routes.include.length + routes.exclude.length) + '/100 rules.')
+console.log('Pages Functions exclusion: /*/places* (route manifest uses ' + (routes.include.length + routes.exclude.length) + '/100 rules).')

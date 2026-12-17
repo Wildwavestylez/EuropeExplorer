@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import photos from '../../data/geography/destination-photos.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/austria/pregarten.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import photos from '../../data/geography/destination-photos.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/austria/pregarten.js'
 const locales=['cs','de','en','es','fr','it','nl'],id='at-pregarten',slug='/places/austria/pregarten'
 const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8')
 function story(html){const start=html.indexOf('<p class="story-text">')+'<p class="story-text">'.length,end=html.indexOf('</p>',start);assert.ok(start>0&&end>start);return html.slice(start,end).replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')}

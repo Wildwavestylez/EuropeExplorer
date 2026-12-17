@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequestGet } from '../../functions/[lang]/places/austria/weiz.js'
+import { onRequestGet } from '../../seo-pages/places/austria/weiz.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = { slug: '/places/austria/weiz', name: 'Weiz', lat: '47.217124', lon: '15.621594', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }

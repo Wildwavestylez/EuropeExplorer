@@ -5,9 +5,9 @@ import registry from '../../data/geography/registry.json' with { type: 'json' }
 import regions from '../../data/geography/regions.json' with { type: 'json' }
 import { readFileSync } from 'node:fs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
-import { onRequest } from '../../functions/[lang]/places/_middleware.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-const route = await import('../../functions/[lang]/places/austria/weyer.js')
+const route = await import('../../seo-pages/places/austria/weyer.js')
 const destination = registry.destinations.find(item => item.id === 'at-weyer')
 const region = regions.regions.find(item => item.id === 'at-upper-austria')
 const shard = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-weyer.json', import.meta.url), 'utf8'))
@@ -18,7 +18,7 @@ setRelationAssets({ fetch: async () => new Response(JSON.stringify(shard), { hea
 test('Weyer is registered as an independent global city destination', () => {
  assert.ok(destination); assert.equal(registry.destinations.filter(item => item.id === 'at-weyer' || item.route === slug).length, 1)
  assert.equal(destination.type, 'city'); assert.equal(destination.record_status, 'active'); assert.equal(destination.publication_status, 'source_implemented')
- assert.equal(destination.deployment_verified, false); assert.equal(destination.route, slug); assert.equal(destination.source_file, 'functions/[lang]/places/austria/weyer.js')
+ assert.equal(destination.deployment_verified, false); assert.equal(destination.route, slug); assert.equal(destination.source_file, 'seo-pages/places/austria/weyer.js')
  assert.deepEqual(destination.coordinates, { lat: 47.857478, lon: 14.664486 }); assert.equal(destination.parent_id, null); assert.equal(destination.discovery_scope, 'global')
  assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES); assert.ok(region && region.destination_ids.includes('at-weyer'))
 })
@@ -69,7 +69,7 @@ test('The five existing nearest-eight neighbours affected by Weyer retain correc
   }
  })
  for (const [id, file] of affected) {
-  const page = await import('../../functions/[lang]/places/austria/' + file + '.js')
+  const page = await import('../../seo-pages/places/austria/' + file + '.js')
   const relation = shards.get(id)
   assert.equal(relation.destination_id, id)
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {

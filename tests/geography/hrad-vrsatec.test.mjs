@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import registry from '../../data/geography/registry.json' assert { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/hrad-vrsatec.js'
+import registry from '../../data/geography/registry.json' with { type: 'json' }
+import { onRequestGet } from '../../seo-pages/places/slovakia/hrad-vrsatec.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { readFileSync } from 'node:fs'
 
 const slug = '/places/slovakia/hrad-vrsatec'
@@ -19,7 +19,7 @@ test('Hrad Vršatec is an independent global landmark with no town parent', () =
   assert.equal(destination.type, 'landmark')
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
-  assert.equal(destination.source_file, 'functions/[lang]/places/slovakia/hrad-vrsatec.js')
+  assert.equal(destination.source_file, 'seo-pages/places/slovakia/hrad-vrsatec.js')
   assert.deepEqual(destination.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(destination.publication_status, 'source_implemented')

@@ -2,8 +2,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
-import { onRequestGet } from '../../functions/[lang]/places/slovakia/hrad-modry-kamen.js'
-import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { onRequestGet } from '../../seo-pages/places/slovakia/hrad-modry-kamen.js'
+import { destinationDiscoveryHtml } from '../../seo-pages/_lib/destination-discovery.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const ID = 'sk-hrad-modry-kamen'
@@ -21,7 +21,7 @@ test('Modrý Kameň Castle is a standalone global landmark without an invented c
   assert.equal(destination.parent_id, null)
   assert.equal(destination.discovery_scope, 'global')
   assert.equal(destination.route, SLUG)
-  assert.equal(destination.source_file, 'functions/[lang]/places/slovakia/hrad-modry-kamen.js')
+  assert.equal(destination.source_file, 'seo-pages/places/slovakia/hrad-modry-kamen.js')
   assert.deepEqual(destination.coordinates, { lat: Number(LAT), lon: Number(LON) })
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(destination.publication_status, 'source_implemented')
