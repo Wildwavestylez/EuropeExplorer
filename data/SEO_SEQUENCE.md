@@ -1836,4 +1836,7 @@ První společně potvrzené destinace v pořadí výroby:
 1822. Bad Hersfeld – Kreisstadt Landkreis Hersfeld-Rotenburg, historické centrum s románskou Stiftsruine, každoročními Hersfelder Festspielen a významnou polohou na dopravním uzlu středního Německa
 1823. Bebra – druhé největší město Landkreis Hersfeld-Rotenburg, železniční uzel s historickou železniční tradicí, muzeem a polohou v údolí řeky Fuldy
 1824. Rotenburg an der Fulda – třetí největší město Landkreis Hersfeld-Rotenburg, malebné hrázděné historické centrum, zámek Landgrafenschloss a poloha na řece Fulda
+1825. Kassel – samostatné statutární město a centrum Regierungsbezirk Kassel, kulturní město s Bergpark Wilhelmshöhe UNESCO, Herkulesem, zámkem a významnými muzei
+1826. Baunatal – největší město Landkreis Kassel, průmyslové a regionální centrum s Volkswagenwerk, městskými parky a dobrou dostupností do Kasselu
+1827. Vellmar – druhé největší město Landkreis Kassel, zelené příměstské centrum severně od Kasselu s rekreačními plochami podél řeky Ahne a městským parkem Ahnepark
 <!-- SEQUENCE_END -->
