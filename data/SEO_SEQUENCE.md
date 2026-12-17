@@ -9,6 +9,7 @@ Pořadník výroby SEO landing pages pro Europe Explorer.
 - Kompletní výrobu stránky od začátku do konce provádí ChatGPT podle stávajícího produkčního promptu pro landing pages v repozitáři.
 - Stávající prompt, kvalita, formát a publikační postup se nemění.
 - Dokončené položky se označují výhradně krátce jako „— HOTOVO“, bez technických podrobností; při problému se položka označí jako blokovaná a nepřeskakuje se bez zaznamenání.
+- Položky označené „— PSČ“ se jako SEO stránka nevyrábějí; pokryje je PSČ vrstva (zeštíhlení sekvence 2026-12-17). Výroba je přeskakuje.
 
 ## Česká republika
 
@@ -668,61 +669,61 @@ První společně potvrzené destinace v pořadí výroby:
 651. Kaunertal a Gepatschferner – vysokohorské údolí, ledovec, přehrada Gepatsch a okolní alpské štíty — HOTOVO
 652. Paznauntal a Ischgl – společná alpská destinace údolí Paznaun, horských obcí a vysokohorské krajiny — HOTOVO
 653. Matrei in Osttirol – historické městečko pod Vysokými Taurami včetně farního kostela sv. Albana a Schloss Weißenstein — HOTOVO
-654. Heinfels – historické městečko včetně hradu Burg Heinfels a mostu Punbrugge
-655. Obertilliach – zachovalá historická alpská vesnice s tradičními dřevěnými statky
-656. Anras – historická obec včetně někdejší biskupské rezidence Schloss Anras
-657. Aguntum – archeologický areál římského města u Dölsachu
-658. Lavant a Lavanter Kirchbichl – raně křesťanské archeologické památky a poutní kostely
-659. Virgental a Umbalfälle – vysokohorské údolí, řeka Isel a stupňovité vodopády
+654. Heinfels – historické městečko včetně hradu Burg Heinfels a mostu Punbrugge — PSČ
+655. Obertilliach – zachovalá historická alpská vesnice s tradičními dřevěnými statky — PSČ
+656. Anras – historická obec včetně někdejší biskupské rezidence Schloss Anras — PSČ
+657. Aguntum – archeologický areál římského města u Dölsachu — PSČ
+658. Lavant a Lavanter Kirchbichl – raně křesťanské archeologické památky a poutní kostely — PSČ
+659. Virgental a Umbalfälle – vysokohorské údolí, řeka Isel a stupňovité vodopády — PSČ
 660. Kalser Tal a Großglockner – vysokohorská alpská krajina pod nejvyšší horou Rakouska
-661. Defereggental – tradiční horské údolí s historickým osídlením a alpskou krajinou
-662. Villgratental a Oberstalleralm – horské údolí a historická skupina alpských usedlostí
-663. Lienzer Dolomiten a Tristacher See – vápencové horské masivy, horská jezera a alpská krajina
+661. Defereggental – tradiční horské údolí s historickým osídlením a alpskou krajinou — PSČ
+662. Villgratental a Oberstalleralm – horské údolí a historická skupina alpských usedlostí — PSČ
+663. Lienzer Dolomiten a Tristacher See – vápencové horské masivy, horská jezera a alpská krajina — PSČ
 664. Burgenwelt Ehrenberg – středověký hradní komplex s pevnostmi, opevněním a historickou celní stanicí
-665. Vils – historické městečko na hranici s hradem Vilsegg a městským jádrem
-666. Elbigenalp – kulturní centrum Lechtalu s řezbářskou tradicí a příběhem Geierwally
-667. Holzgau – historická obec s malovanými domy, kostelem a visutým mostem přes Höhenbachtal
-668. Pinswang a Fürstenweg – historická obec, hradní pozůstatky a stará cesta v pohraniční krajině
-669. Plansee a Heiterwanger See – společná alpská jezerní krajina
-670. Jenbach – historické železniční městečko na vstupu do Zillertalu s Achenseebahn a Zillertalbahn
+665. Vils – historické městečko na hranici s hradem Vilsegg a městským jádrem — PSČ
+666. Elbigenalp – kulturní centrum Lechtalu s řezbářskou tradicí a příběhem Geierwally — PSČ
+667. Holzgau – historická obec s malovanými domy, kostelem a visutým mostem přes Höhenbachtal — PSČ
+668. Pinswang a Fürstenweg – historická obec, hradní pozůstatky a stará cesta v pohraniční krajině — PSČ
+669. Plansee a Heiterwanger See – společná alpská jezerní krajina — PSČ
+670. Jenbach – historické železniční městečko na vstupu do Zillertalu s Achenseebahn a Zillertalbahn — PSČ
 671. Mayrhofen – horské město v srdci Zillertalu
-672. Zell am Ziller – historické tržní městečko v dolním Zillertalu
-673. Fügen – historické centrum Zillertalu včetně farního kostela, zámku a muzea Widumspfiste
+672. Zell am Ziller – historické tržní městečko v dolním Zillertalu — PSČ
+673. Fügen – historické centrum Zillertalu včetně farního kostela, zámku a muzea Widumspfiste — PSČ
 674. Schloss Tratzberg – renesanční zámek mezi Jenbachem a Stans
-675. St. Georgenberg – historický poutní klášter nad soutěskou Wolfsklamm
+675. St. Georgenberg – historický poutní klášter nad soutěskou Wolfsklamm — PSČ
 676. Achensee – alpské jezero a okolní horská sídla
 677. Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera
-678. Tuxertal a Hintertuxer Gletscher – vysokohorské údolí a ledovcová krajina
+678. Tuxertal a Hintertuxer Gletscher – vysokohorské údolí a ledovcová krajina — PSČ
 679. Vorarlbersko – regionální rozcestník
 680. Bludenz – okresní město
 681. Bregenz – okresní město
 682. Dornbirn – okresní město
 683. Feldkirch – okresní město
-684. Schruns – historické tržní městečko a kulturní centrum Montafonu
-685. Nenzing – historické sídlo ve Walgau včetně hradní zříceniny Ramschwag
+684. Schruns – historické tržní městečko a kulturní centrum Montafonu — PSČ
+685. Nenzing – historické sídlo ve Walgau včetně hradní zříceniny Ramschwag — PSČ
 686. Lech am Arlberg – historická horská obec a kulturní krajina Arlbergu
 687. Großes Walsertal – biosférická rezervace UNESCO a horská kulturní krajina
 688. Lünersee a pohoří Rätikon – vysokohorské jezero a okolní horský masiv
-689. Formarinsee a Rote Wand – vysokohorské jezero a horská krajina Lechquellengebirge
-690. Brandnertal – horské údolí a alpská kulturní krajina
+689. Formarinsee a Rote Wand – vysokohorské jezero a horská krajina Lechquellengebirge — PSČ
+690. Brandnertal – horské údolí a alpská kulturní krajina — PSČ
 691. Montafon – historická horská kulturní krajina a sídla v údolí
-692. Bürser Schlucht – soutěska a geologická krajina
+692. Bürser Schlucht – soutěska a geologická krajina — PSČ
 693. Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero
-694. Bezau – historické tržní městečko a kulturní centrum Bregenzerwaldu
-695. Egg – historické tržní městečko v Bregenzerwaldu
-696. Schwarzenberg im Bregenzerwald – historická památková obec s muzeem Angeliky Kauffmann
-697. Hittisau – historická obec a kulturní centrum severního Bregenzerwaldu
-698. Hohenems – historické město s renesančním palácem, židovským dědictvím a hradem Alt-Ems
-699. Lustenau – historické tržní městečko na Rýnu s textilní tradicí
-700. Rankweil – historické tržní městečko a poutní centrum s bazilikou na Liebfrauenbergu
-701. Götzis – historické tržní městečko včetně hradu Neu-Montfort a Jonas-Schlössle
-702. Frastanz – historické tržní městečko ve Walgau včetně textilního dědictví a Vorarlberger Museumswelt
+694. Bezau – historické tržní městečko a kulturní centrum Bregenzerwaldu — PSČ
+695. Egg – historické tržní městečko v Bregenzerwaldu — PSČ
+696. Schwarzenberg im Bregenzerwald – historická památková obec s muzeem Angeliky Kauffmann — PSČ
+697. Hittisau – historická obec a kulturní centrum severního Bregenzerwaldu — PSČ
+698. Hohenems – historické město s renesančním palácem, židovským dědictvím a hradem Alt-Ems — PSČ
+699. Lustenau – historické tržní městečko na Rýnu s textilní tradicí — PSČ
+700. Rankweil – historické tržní městečko a poutní centrum s bazilikou na Liebfrauenbergu — PSČ
+701. Götzis – historické tržní městečko včetně hradu Neu-Montfort a Jonas-Schlössle — PSČ
+702. Frastanz – historické tržní městečko ve Walgau včetně textilního dědictví a Vorarlberger Museumswelt — PSČ
 703. Lichtenštejnsko – samostatná hlavní stránka státu (bez mezilehlé regionální vrstvy)
 704. Vaduz – hlavní město Lichtenštejnska
-705. Schaan – největší obec Lichtenštejnska
-706. Balzers – historická obec s hradem Gutenberg
+705. Schaan – největší obec Lichtenštejnska — PSČ
+706. Balzers – historická obec s hradem Gutenberg — PSČ
 707. Burg Gutenberg – středověký hrad nad obcí Balzers
-708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska
+708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska — PSČ
 709. Švýcarsko – samostatná hlavní stránka státu
 710. Kanton Zürich – kantonální hub
 711. Kanton Bern – kantonální hub
@@ -751,197 +752,197 @@ První společně potvrzené destinace v pořadí výroby:
 735. Kanton Jura – kantonální hub
 736. Aarau – hlavní město kantonu Aargau a historické centrum
 737. Baden (Aargau) – historické lázeňské město na řece Limmat
-738. Bremgarten – středověké město v meandru řeky Reuss
+738. Bremgarten – středověké město v meandru řeky Reuss — PSČ
 739. Lenzburg – historické město pod hradem Lenzburg
-740. Rheinfelden (Aargau) – historické město na Rýnu
-741. Zofingen – zachovalé historické město s kašnami a městskými hradbami
-742. Brugg – historické město na řece Aare s římským a habsburským dědictvím
-743. Laufenburg (Aargau) – historické dvojměstí na Rýnu
-744. Aarburg – historické město s dominantní pevností nad řekou Aare
-745. Bad Zurzach – lázeňské město s termálními prameny
-746. Kaiserstuhl (Aargau) – historické městečko na Rýnu
-747. Klingnau – historické městečko u přírodní oblasti Klingnauer Stausee
-748. Mellingen – historické městečko na řece Reuss
-749. Beinwil am See – Ägelmoos – pravěké kůlové stavby na Hallwilersee
-750. Seengen – Riesi – pravěké kůlové stavby na Hallwilersee
+740. Rheinfelden (Aargau) – historické město na Rýnu — PSČ
+741. Zofingen – zachovalé historické město s kašnami a městskými hradbami — PSČ
+742. Brugg – historické město na řece Aare s římským a habsburským dědictvím — PSČ
+743. Laufenburg (Aargau) – historické dvojměstí na Rýnu — PSČ
+744. Aarburg – historické město s dominantní pevností nad řekou Aare — PSČ
+745. Bad Zurzach – lázeňské město s termálními prameny — PSČ
+746. Kaiserstuhl (Aargau) – historické městečko na Rýnu — PSČ
+747. Klingnau – historické městečko u přírodní oblasti Klingnauer Stausee — PSČ
+748. Mellingen – historické městečko na řece Reuss — PSČ
+749. Beinwil am See – Ägelmoos – pravěké kůlové stavby na Hallwilersee — PSČ
+750. Seengen – Riesi – pravěké kůlové stavby na Hallwilersee — PSČ
 751. Herisau – hlavní město kantonu Appenzell Ausserrhoden
-752. Trogen – historická obec s paláci obchodnické rodiny Zellweger
-753. Heiden – historické lázeňské městečko s architekturou Biedermeier
-754. Gais – historická lázeňská obec s tradiční appenzellskou architekturou
+752. Trogen – historická obec s paláci obchodnické rodiny Zellweger — PSČ
+753. Heiden – historické lázeňské městečko s architekturou Biedermeier — PSČ
+754. Gais – historická lázeňská obec s tradiční appenzellskou architekturou — PSČ
 755. Appenzell – hlavní sídlo kantonu, historické centrum a kulturní srdce regionu
 756. Seealpsee – ikonické horské jezero v oblasti Alpsteinu
 757. Liestal – hlavní město kantonu Basel-Landschaft a historické centrum
-758. Laufen – středověké město s dochovanými hradbami a městskými branami
-759. Waldenburg – historické městečko pod zříceninou hradu Waldenburg
-760. Sissach – regionální centrum s historickým jádrem v oblasti Baselbietu
+758. Laufen – středověké město s dochovanými hradbami a městskými branami — PSČ
+759. Waldenburg – historické městečko pod zříceninou hradu Waldenburg — PSČ
+760. Sissach – regionální centrum s historickým jádrem v oblasti Baselbietu — PSČ
 761. Augusta Raurica – významné římské archeologické město s amfiteátrem a muzeem
 762. Basel – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
 763. Basler Münster – podstránka Basileje
-764. Basler Rathaus – podstránka Basileje
-765. Spalentor – podstránka Basileje
-766. Mittlere Brücke – podstránka Basileje
+764. Basler Rathaus – podstránka Basileje — PSČ
+765. Spalentor – podstránka Basileje — PSČ
+766. Mittlere Brücke – podstránka Basileje — PSČ
 767. Fondation Beyeler – podstránka Basileje
 768. Kunstmuseum Basel – podstránka Basileje
 769. Museum Tinguely – podstránka Basileje
-770. Basler Papiermühle – podstránka Basileje
-771. St. Alban – historická čtvrť, podstránka Basileje
-772. Dreiländereck Basel – trojmezí Švýcarska, Německa a Francie, podstránka Basileje
+770. Basler Papiermühle – podstránka Basileje — PSČ
+771. St. Alban – historická čtvrť, podstránka Basileje — PSČ
+772. Dreiländereck Basel – trojmezí Švýcarska, Německa a Francie, podstránka Basileje — PSČ
 773. Bern – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
 774. Zytglogge – podstránka Bernu
 775. Berner Münster – podstránka Bernu
 776. Bundeshaus – podstránka Bernu
-777. Rosengarten Bern – podstránka Bernu
+777. Rosengarten Bern – podstránka Bernu — PSČ
 778. Thun – historické město u Thunského jezera
 779. Biel/Bienne – dvojjazyčné město u Bielského jezera
-780. Burgdorf – historické město s dominantním hradem
+780. Burgdorf – historické město s dominantním hradem — PSČ
 781. Interlaken – světoznámé turistické centrum mezi jezery Thun a Brienz
 782. Grindelwald – alpská destinace pod severní stěnou Eigeru
 783. Lauterbrunnen – horská obec v ikonickém údolí vodopádů
 784. Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch
 785. Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch
-786. Lauterbrunnental – ikonické alpské údolí vodopádů
+786. Lauterbrunnental – ikonické alpské údolí vodopádů — PSČ
 787. Aletschgletscher – Aletschský ledovec, přírodní dědictví UNESCO Jungfrau-Aletsch
-788. Schloss Thun – středověký hrad nad městem Thun
-789. Schloss Oberhofen – romantický zámek na břehu Thunského jezera
-790. Schloss Spiez – historický hrad a kostel na poloostrově Thunského jezera
+788. Schloss Thun – středověký hrad nad městem Thun — PSČ
+789. Schloss Oberhofen – romantický zámek na břehu Thunského jezera — PSČ
+790. Schloss Spiez – historický hrad a kostel na poloostrově Thunského jezera — PSČ
 791. Fribourg – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
-792. Cathédrale Saint-Nicolas – podstránka Fribourgu
-793. Fortifications de Fribourg – středověké hradby a věže, podstránka Fribourgu
-794. Vieille Ville de Fribourg – historické centrum, podstránka Fribourgu
+792. Cathédrale Saint-Nicolas – podstránka Fribourgu — PSČ
+793. Fortifications de Fribourg – středověké hradby a věže, podstránka Fribourgu — PSČ
+794. Vieille Ville de Fribourg – historické centrum, podstránka Fribourgu — PSČ
 795. Gruyères – středověké městečko s opevněným historickým centrem
 796. Murten / Morat – středověké město s dochovanými hradbami u jezera Murtensee
-797. Estavayer-le-Lac – historické město u Neuchâtelského jezera
-798. Romont – historické město s hradem a tradicí vitrážového umění
-799. Bulle – významné město regionu Gruyère s historickým centrem
-800. Château de Gruyères – monumentální středověký hrad nad městečkem Gruyères
-801. Château de Chenaux – středověký hrad v Estavayer-le-Lac
-802. Château de Romont – historický hrad s muzeem vitráží Vitromusée
+797. Estavayer-le-Lac – historické město u Neuchâtelského jezera — PSČ
+798. Romont – historické město s hradem a tradicí vitrážového umění — PSČ
+799. Bulle – významné město regionu Gruyère s historickým centrem — PSČ
+800. Château de Gruyères – monumentální středověký hrad nad městečkem Gruyères — PSČ
+801. Château de Chenaux – středověký hrad v Estavayer-le-Lac — PSČ
+802. Château de Romont – historický hrad s muzeem vitráží Vitromusée — PSČ
 803. Genève – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
 804. Jet d’Eau – ikonická ženevská vodní fontána, podstránka Ženevy
 805. Cathédrale Saint-Pierre a Vieille Ville de Genève – katedrála a historické centrum, podstránka Ženevy
-806. Jardin Anglais a Horloge fleurie – anglická zahrada a květinové hodiny, podstránka Ženevy
+806. Jardin Anglais a Horloge fleurie – anglická zahrada a květinové hodiny, podstránka Ženevy — PSČ
 807. Palais des Nations a Broken Chair – sídlo OSN a ikonická socha, podstránka Ženevy
-808. Mur des Réformateurs – památník reformace, podstránka Ženevy
-809. Carouge – historické městečko s výraznou sardinskou architekturou
+808. Mur des Réformateurs – památník reformace, podstránka Ženevy — PSČ
+809. Carouge – historické městečko s výraznou sardinskou architekturou — PSČ
 810. Delémont – hlavní město kantonu Jura, historické centrum, městské brány a kašny
 811. Porrentruy – historické město s hradem a zachovalým starým centrem
 812. Saint-Ursanne – středověké městečko s kamenným mostem přes řeku Doubs
-813. Saignelégier – centrum oblasti Franches-Montagnes a tradice koní Freiberger
-814. Château de Porrentruy – středověký hrad nad historickým městem
-815. Étang de la Gruère – rašelinné jezero a přírodní rezervace
-816. Parc naturel régional du Doubs – říční údolí a přírodní krajina
-817. Grottes de Réclère a Préhisto-Parc – jeskyně a pravěký park
-818. Stopy dinosaurů v Courtedoux – významné paleontologické naleziště
-819. Château de Pleujouse – středověký hrad v krajině Ajoie
-820. Gorges du Pichoux – vápencová soutěska v pohoří Jura
+813. Saignelégier – centrum oblasti Franches-Montagnes a tradice koní Freiberger — PSČ
+814. Château de Porrentruy – středověký hrad nad historickým městem — PSČ
+815. Étang de la Gruère – rašelinné jezero a přírodní rezervace — PSČ
+816. Parc naturel régional du Doubs – říční údolí a přírodní krajina — PSČ
+817. Grottes de Réclère a Préhisto-Parc – jeskyně a pravěký park — PSČ
+818. Stopy dinosaurů v Courtedoux – významné paleontologické naleziště — PSČ
+819. Château de Pleujouse – středověký hrad v krajině Ajoie — PSČ
+820. Gorges du Pichoux – vápencová soutěska v pohoří Jura — PSČ
 821. Glarus – hlavní město kantonu, historické centrum, náměstí Landsgemeindeplatz a horská kulisa
-822. Braunwald – bezautomobilové horské středisko s lanovkami a alpskými panoramaty
-823. Elm – horská destinace pod Tschingelhörnern v oblasti UNESCO Sardona
-824. Näfels – historické městečko spojené s bitvou u Näfels a renesančním palácem Freulerpalast
+822. Braunwald – bezautomobilové horské středisko s lanovkami a alpskými panoramaty — PSČ
+823. Elm – horská destinace pod Tschingelhörnern v oblasti UNESCO Sardona — PSČ
+824. Näfels – historické městečko spojené s bitvou u Näfels a renesančním palácem Freulerpalast — PSČ
 825. Tektonikarena Sardona – přírodní dědictví UNESCO a jedinečná geologická krajina Alp
-826. Martinsloch a Tschingelhörner – slavné skalní okno a výrazná horská formace nad Elmem
+826. Martinsloch a Tschingelhörner – slavné skalní okno a výrazná horská formace nad Elmem — PSČ
 827. Klöntalersee – ikonické horské jezero v kantonu Glarus
-828. Oberblegisee – vysokohorské jezero s výhledy na masiv Glärnisch
-829. Berglistüber – impozantní vodopád u Linthalu
-830. Mettmen a Freiberg Kärpf – horská oblast s jezerem Garichti a přírodní rezervací
-831. Freulerpalast – renesanční palác a muzeum historie kantonu v Näfels
-832. Landesplattenberg Engi – historický břidlicový důl a průmyslové dědictví regionu
+828. Oberblegisee – vysokohorské jezero s výhledy na masiv Glärnisch — PSČ
+829. Berglistüber – impozantní vodopád u Linthalu — PSČ
+830. Mettmen a Freiberg Kärpf – horská oblast s jezerem Garichti a přírodní rezervací — PSČ
+831. Freulerpalast – renesanční palác a muzeum historie kantonu v Näfels — PSČ
+832. Landesplattenberg Engi – historický břidlicový důl a průmyslové dědictví regionu — PSČ
 833. Chur – hlavní město kantonu Graubünden a nejstarší město Švýcarska
 834. St. Moritz – světoznámé luxusní horské středisko u jezera
 835. Davos – mezinárodně známé horské a kongresové středisko
 836. Arosa – horské středisko s jezerem, lanovkami a alpskými panoramaty
-837. Scuol – lázeňské město v Dolním Engadinu s minerálními prameny
-838. Pontresina – významné horské středisko pod masivem Berniny
-839. Poschiavo – historické městečko v jižním údolí Val Poschiavo
-840. Klosters – tradiční horské a lyžařské středisko v oblasti Davosu
+837. Scuol – lázeňské město v Dolním Engadinu s minerálními prameny — PSČ
+838. Pontresina – významné horské středisko pod masivem Berniny — PSČ
+839. Poschiavo – historické městečko v jižním údolí Val Poschiavo — PSČ
+840. Klosters – tradiční horské a lyžařské středisko v oblasti Davosu — PSČ
 841. Rhétská železnice UNESCO – Albula/Bernina a Bernina Express, souvislé vyprávění o panoramatické trase, železničním dědictví a cestě přes Alpy
 842. Kloster St. Johann in Müstair – klášterní komplex UNESCO se středověkými freskami
 843. Landwasserviadukt – ikonický železniční viadukt Rhétské železnice
-844. Kloster Disentis – historické benediktinské opatství v alpském údolí Surselva
-845. Lai da Palpuogna – slavné horské jezero u Predy
-846. Morteratschgletscher – významný ledovec v oblasti Berniny
-847. Berninapass a Lago Bianco – vysokohorský průsmyk, jezero a panoramatická železniční krajina
+844. Kloster Disentis – historické benediktinské opatství v alpském údolí Surselva — PSČ
+845. Lai da Palpuogna – slavné horské jezero u Predy — PSČ
+846. Morteratschgletscher – významný ledovec v oblasti Berniny — PSČ
+847. Berninapass a Lago Bianco – vysokohorský průsmyk, jezero a panoramatická železniční krajina — PSČ
 848. Ruinaulta – Rheinschlucht – velkolepá soutěska Rýna, švýcarský Grand Canyon
 849. Schweizerischer Nationalpark – jediný švýcarský národní park
-850. Stazersee (Lai da Staz) – lesní jezero v oblasti St. Moritz a Pontresiny
+850. Stazersee (Lai da Staz) – lesní jezero v oblasti St. Moritz a Pontresiny — PSČ
 851. Caumasee a Flims – tyrkysové jezero a okolní turistická oblast
-852. Crestasee – malebné horské jezero nedaleko Flims
+852. Crestasee – malebné horské jezero nedaleko Flims — PSČ
 853. Silsersee a Silvaplanersee – dvě ikonická jezera Horního Engadinu
-854. Diavolezza – vysokohorská vyhlídka na ledovce a masiv Berniny
-855. Viamala-Schlucht – monumentální skalní soutěska na historické alpské trase
+854. Diavolezza – vysokohorská vyhlídka na ledovce a masiv Berniny — PSČ
+855. Viamala-Schlucht – monumentální skalní soutěska na historické alpské trase — PSČ
 856. Schloss Tarasp – monumentální hrad nad Dolním Engadinem
 857. 7132 Therme Vals – světoznámé termální lázně s architekturou Petera Zumthora
-858. Il Spir – ikonická vyhlídková plošina nad Rýnskou soutěskou
-859. Kreisviadukt Brusio – kruhový železniční viadukt na trase Bernina Express
+858. Il Spir – ikonická vyhlídková plošina nad Rýnskou soutěskou — PSČ
+859. Kreisviadukt Brusio – kruhový železniční viadukt na trase Bernina Express — PSČ
 861. Luzern – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
-862. Willisau – historické město s dochovaným centrem a městskými věžemi
-863. Sursee – historické město na břehu Sempacherského jezera
-864. Sempach – středověké město spojené se slavnou švýcarskou bitvou
-865. Beromünster – historické městečko s významnou kolegiátní kapitulou a kostelem sv. Michala
+862. Willisau – historické město s dochovaným centrem a městskými věžemi — PSČ
+863. Sursee – historické město na břehu Sempacherského jezera — PSČ
+864. Sempach – středověké město spojené se slavnou švýcarskou bitvou — PSČ
+865. Beromünster – historické městečko s významnou kolegiátní kapitulou a kostelem sv. Michala — PSČ
 866. Kapellbrücke a Wasserturm – ikonický krytý dřevěný most a vodárenská věž, podstránka Luzernu
 867. Löwendenkmal – slavný Lví památník, podstránka Luzernu
-868. Museggmauer – středověké městské hradby a věže, podstránka Luzernu
-869. Altstadt Luzern – historické centrum a malované domy, podstránka Luzernu
-870. Jesuitenkirche Luzern – barokní jezuitský kostel, podstránka Luzernu
+868. Museggmauer – středověké městské hradby a věže, podstránka Luzernu — PSČ
+869. Altstadt Luzern – historické centrum a malované domy, podstránka Luzernu — PSČ
+870. Jesuitenkirche Luzern – barokní jezuitský kostel, podstránka Luzernu — PSČ
 871. Verkehrshaus der Schweiz – Švýcarské muzeum dopravy, podstránka Luzernu
 872. Pilatus – ikonický horský masiv a vyhlídková oblast nad Luzernem
 873. Rigi – slavná panoramatická hora nad Lucernským jezerem
 874. Vierwaldstättersee – Lucernské jezero a jeho ikonická jezerní krajina
 875. UNESCO Biosphäre Entlebuch – biosférická rezervace UNESCO s rašeliništi, krasem a horskou krajinou
-876. Sörenberg a Brienzer Rothorn – horská oblast s panoramatickými výhledy a historickou ozubnicovou železnicí
-877. Sempachersee – jezero s historickými sídly a přírodní krajinou
-878. Baldeggersee – chráněná jezerní krajina a významná přírodní oblast
-879. Hallwilersee a Seetal – jezerní kulturní krajina s historickými sídly a zámky
-880. Schloss Heidegg – historický zámek s parkem nad jezerem Baldeggersee
-881. Schloss Meggenhorn – romantický zámek a park na břehu Lucernského jezera
-882. Schloss Wyher – vodní zámek s historickým areálem u Ettiswilu
-883. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou
+876. Sörenberg a Brienzer Rothorn – horská oblast s panoramatickými výhledy a historickou ozubnicovou železnicí — PSČ
+877. Sempachersee – jezero s historickými sídly a přírodní krajinou — PSČ
+878. Baldeggersee – chráněná jezerní krajina a významná přírodní oblast — PSČ
+879. Hallwilersee a Seetal – jezerní kulturní krajina s historickými sídly a zámky — PSČ
+880. Schloss Heidegg – historický zámek s parkem nad jezerem Baldeggersee — PSČ
+881. Schloss Meggenhorn – romantický zámek a park na břehu Lucernského jezera — PSČ
+882. Schloss Wyher – vodní zámek s historickým areálem u Ettiswilu — PSČ
+883. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou — PSČ
 884. Neuchâtel – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
 885. La Chaux-de-Fonds – hodinářské město UNESCO a rodiště Le Corbusiera
 886. Le Locle – historické hodinářské město UNESCO
-887. Le Landeron – zachovalé středověké městečko s historickým centrem
-888. Boudry – historické město s hradem a vinařskou tradicí
-889. Valangin – historické městečko s výrazným středověkým hradem
-890. Môtiers – historické sídlo ve Val-de-Travers spojené s Jean-Jacquesem Rousseauem a historií absintu
-891. Château de Neuchâtel a Collégiale – dominantní hradní a církevní komplex, podstránka Neuchâtelu
-892. Vieille Ville de Neuchâtel – historické centrum s náměstími, kašnami a měšťanskými domy, podstránka Neuchâtelu
-893. Hôtel DuPeyrou – reprezentativní historický palác, podstránka Neuchâtelu
-894. La Chaux-de-Fonds a Le Locle – urbanisme horloger UNESCO, společné světové dědictví hodinářského urbanismu
-895. Centre Dürrenmatt – muzeum a kulturní centrum věnované Friedrichu Dürrenmattovi
+887. Le Landeron – zachovalé středověké městečko s historickým centrem — PSČ
+888. Boudry – historické město s hradem a vinařskou tradicí — PSČ
+889. Valangin – historické městečko s výrazným středověkým hradem — PSČ
+890. Môtiers – historické sídlo ve Val-de-Travers spojené s Jean-Jacquesem Rousseauem a historií absintu — PSČ
+891. Château de Neuchâtel a Collégiale – dominantní hradní a církevní komplex, podstránka Neuchâtelu — PSČ
+892. Vieille Ville de Neuchâtel – historické centrum s náměstími, kašnami a měšťanskými domy, podstránka Neuchâtelu — PSČ
+893. Hôtel DuPeyrou – reprezentativní historický palác, podstránka Neuchâtelu — PSČ
+894. La Chaux-de-Fonds a Le Locle – urbanisme horloger UNESCO, společné světové dědictví hodinářského urbanismu — PSČ
+895. Centre Dürrenmatt – muzeum a kulturní centrum věnované Friedrichu Dürrenmattovi — PSČ
 896. Creux du Van – monumentální skalní amfiteátr a ikonická přírodní scenérie pohoří Jura
 897. Gorges de l’Areuse – vápencová soutěska s řekou, vodopády a historickými mosty
-898. Gorges de la Poëta-Raisse – divoká soutěska s vodopády a lesními stezkami
-899. Mines d’asphalte de Travers – historické asfaltové doly s podzemními štolami
-900. Moulins souterrains du Col-des-Roches – unikátní podzemní vodní mlýny
+898. Gorges de la Poëta-Raisse – divoká soutěska s vodopády a lesními stezkami — PSČ
+899. Mines d’asphalte de Travers – historické asfaltové doly s podzemními štolami — PSČ
+900. Moulins souterrains du Col-des-Roches – unikátní podzemní vodní mlýny — PSČ
 901. Lac de Neuchâtel a vinařská krajina – jezero, vinice a historická sídla na jeho březích
-902. Chaumont – vyhlídková hora nad Neuchâtelem
-903. Grande Cariçaie – rozsáhlá mokřadní a jezerní přírodní oblast
-904. Chasseral – výrazný jurský horský masiv s panoramatickými výhledy
-905. Château de Boudry – historický hrad s muzeem vína a vinařství
-906. Château de Valangin – středověký hrad s věžemi a historickým muzeem
-907. Château de Colombier – historický hradní areál u Neuchâtelského jezera
+902. Chaumont – vyhlídková hora nad Neuchâtelem — PSČ
+903. Grande Cariçaie – rozsáhlá mokřadní a jezerní přírodní oblast — PSČ
+904. Chasseral – výrazný jurský horský masiv s panoramatickými výhledy — PSČ
+905. Château de Boudry – historický hrad s muzeem vína a vinařství — PSČ
+906. Château de Valangin – středověký hrad s věžemi a historickým muzeem — PSČ
+907. Château de Colombier – historický hradní areál u Neuchâtelského jezera — PSČ
 908. Stans – přepracovat na hlavní městskou stránku kantonu s turisticky významnými podstránkami
-909. Hergiswil – historické sídlo na břehu Lucernského jezera se sklářskou tradicí
-910. Stansstad – historické jezerní sídlo s věží Schnitzturm a pozůstatky opevnění
-911. Beckenried – malebné sídlo u jezera pod horským masivem Klewenalp
-912. Buochs – historická obec s jezerní promenádou a výhledy na okolní hory
-913. Ennetbürgen – jezerní obec pod Bürgenstockem s výhledy a historickými kaplemi
-914. Emmetten – horské sídlo nad jezerem s panoramatickými výhledy a lanovkami
-915. Stanser Dorfplatz a Schmiedgasse – historické náměstí a ulička, podstránka Stansu
-916. Pfarrkirche St. Peter und Paul – historický kostel na náměstí, podstránka Stansu
-917. Winkelrieddenkmal – monumentální památník Arnolda von Winkelrieda, podstránka Stansu
-918. Winkelriedhaus – významný historický dům s renesanční architekturou, podstránka Stansu
+909. Hergiswil – historické sídlo na břehu Lucernského jezera se sklářskou tradicí — PSČ
+910. Stansstad – historické jezerní sídlo s věží Schnitzturm a pozůstatky opevnění — PSČ
+911. Beckenried – malebné sídlo u jezera pod horským masivem Klewenalp — PSČ
+912. Buochs – historická obec s jezerní promenádou a výhledy na okolní hory — PSČ
+913. Ennetbürgen – jezerní obec pod Bürgenstockem s výhledy a historickými kaplemi — PSČ
+914. Emmetten – horské sídlo nad jezerem s panoramatickými výhledy a lanovkami — PSČ
+915. Stanser Dorfplatz a Schmiedgasse – historické náměstí a ulička, podstránka Stansu — PSČ
+916. Pfarrkirche St. Peter und Paul – historický kostel na náměstí, podstránka Stansu — PSČ
+917. Winkelrieddenkmal – monumentální památník Arnolda von Winkelrieda, podstránka Stansu — PSČ
+918. Winkelriedhaus – významný historický dům s renesanční architekturou, podstránka Stansu — PSČ
 919. Stanserhorn – ikonická hora nad Stansem s otevřenou lanovkou CabriO
 920. Bürgenstock, Felsenweg a Hammetschwand-Lift – skalní stezka, vyhlídky a historický venkovní výtah
-921. Klewenalp–Stockhütte – horská oblast s lanovkami, horskými loukami a panoramaty jezera
-922. Bannalpsee a Bannalp – horské jezero obklopené výraznými alpskými štíty
-923. Buochserhorn – výrazná horská vyhlídka nad Buochsem a jezerem
-924. Wirzweli – horská rekreační oblast nad Dallenwilem s tradičními alpskými scenériemi
-925. Maria-Rickenbach – významné horské poutní místo dostupné lanovkou
-926. Festung Fürigen – historická vojenská pevnost vybudovaná ve skalním masivu nad Stansstadem
-927. Schnitzturm Stansstad – historická strážní věž u jezera
-928. Kapelle St. Jost – historická poutní kaple nad Ennetbürgenem
-929. Herrenhaus Grafenort – historické panské sídlo v údolí Engelbergertal
+921. Klewenalp–Stockhütte – horská oblast s lanovkami, horskými loukami a panoramaty jezera — PSČ
+922. Bannalpsee a Bannalp – horské jezero obklopené výraznými alpskými štíty — PSČ
+923. Buochserhorn – výrazná horská vyhlídka nad Buochsem a jezerem — PSČ
+924. Wirzweli – horská rekreační oblast nad Dallenwilem s tradičními alpskými scenériemi — PSČ
+925. Maria-Rickenbach – významné horské poutní místo dostupné lanovkou — PSČ
+926. Festung Fürigen – historická vojenská pevnost vybudovaná ve skalním masivu nad Stansstadem — PSČ
+927. Schnitzturm Stansstad – historická strážní věž u jezera — PSČ
+928. Kapelle St. Jost – historická poutní kaple nad Ennetbürgenem — PSČ
+929. Herrenhaus Grafenort – historické panské sídlo v údolí Engelbergertal — PSČ
 930. Sarnen – hlavní město kantonu Obwalden, historické centrum a jezerní krajina Sarnersee
 931. Engelberg – významné alpské turistické středisko s benediktinským klášterem a horskou krajinou
 932. Titlis – ikonický vysokohorský cíl s ledovcem, vyhlídkami a horskými atrakcemi
@@ -960,28 +961,28 @@ První společně potvrzené destinace v pořadí výroby:
 945. Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou
 946. Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou
 947. Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska
-948. Hölloch a Muotathal – rozsáhlý jeskynní systém a mimořádná krasová krajina
+948. Hölloch a Muotathal – rozsáhlý jeskynní systém a mimořádná krasová krajina — PSČ
 949. Solothurn – hlavní město kantonu, barokní historické centrum a katedrála sv. Ursena
 950. Olten – významné město na řece Aare s historickým centrem a krytým dřevěným mostem
-951. Weissenstein – ikonická horská vyhlídka nad Solothurnem s panoramaty Jury a Alp
-952. Verenaschlucht a Einsiedelei St. Verena – romantická skalní soutěska s historickou poustevnou a kaplemi
-953. Bettlachstock – přírodní lokalita UNESCO se starými bukovými lesy
+951. Weissenstein – ikonická horská vyhlídka nad Solothurnem s panoramaty Jury a Alp — PSČ
+952. Verenaschlucht a Einsiedelei St. Verena – romantická skalní soutěska s historickou poustevnou a kaplemi — PSČ
+953. Bettlachstock – přírodní lokalita UNESCO se starými bukovými lesy — PSČ
 954. Bellinzona – hlavní město kantonu Ticino s historickým centrem a třemi středověkými hrady
 955. Lugano – největší město kantonu u jezera Ceresio s historickým centrem a horskými vyhlídkami
 956. Locarno – historické město na břehu Lago Maggiore se slavnou Piazza Grande a filmovým festivalem
 957. Ascona – známé jezerní letovisko s malebnou promenádou a středomořskou atmosférou
 958. Fortezza di Bellinzona – soustava tří středověkých hradů Castelgrande, Montebello a Sasso Corbaro, světové dědictví UNESCO
-959. Monte San Giorgio – světové přírodní dědictví UNESCO a významné naleziště triasových fosilií
+959. Monte San Giorgio – světové přírodní dědictví UNESCO a významné naleziště triasových fosilií — PSČ
 960. Valle Verzasca – ikonické alpské údolí s tyrkysovou řekou, kamennými vesnicemi a mostem Ponte dei Salti
-961. Isole di Brissago – botanické ostrovy na Lago Maggiore s mimořádnou středomořskou a subtropickou vegetací
+961. Isole di Brissago – botanické ostrovy na Lago Maggiore s mimořádnou středomořskou a subtropickou vegetací — PSČ
 962. Altdorf – hlavní město kantonu Uri, historické centrum a slavný pomník Viléma Tella
 963. Andermatt – významné celoroční horské středisko a výchozí bod k alpským průsmykům
-964. Rütli (Grütli) – legendární louka spojovaná se vznikem Švýcarské konfederace nad Urnersee
+964. Rütli (Grütli) – legendární louka spojovaná se vznikem Švýcarské konfederace nad Urnersee — PSČ
 965. Schöllenenschlucht a Teufelsbrücke – dramatická soutěska řeky Reuss a slavný Ďáblův most na historické gotthardské cestě
 966. Gotthardpass a Tremola – historický alpský průsmyk a slavná dlážděná serpentinová silnice
-967. Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera
-968. Tellskapelle a Tellsplatte – historická kaple a skalní plošina spojené s legendou o Vilémovi Tellovi
-969. Dampfbahn Furka-Bergstrecke – historická horská parní železnice s výchozí stanicí v Realpu a mimořádnou alpskou trasou
+967. Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera — PSČ
+968. Tellskapelle a Tellsplatte – historická kaple a skalní plošina spojené s legendou o Vilémovi Tellovi — PSČ
+969. Dampfbahn Furka-Bergstrecke – historická horská parní železnice s výchozí stanicí v Realpu a mimořádnou alpskou trasou — PSČ
 970. Sion (Sitten) – hlavní město kantonu Valais, historické centrum a dominantní návrší s bazilikou Valère a hradem Tourbillon
 971. Zermatt – světoznámé horské městečko pod Matterhornem a výchozí bod k ledovcovým oblastem
 972. Martigny – historické město s římským dědictvím, amfiteátrem a kulturním centrem Fondation Pierre Gianadda
@@ -989,28 +990,28 @@ První společně potvrzené destinace v pořadí výroby:
 974. Saas-Fee – bezautomobilová alpská obec obklopená čtyřtisícovkami a ledovci
 975. Crans-Montana – významné horské středisko na slunné náhorní plošině s panoramaty Alp a jezery
 976. Grande Dixence – monumentální vysokohorská přehrada a technická památka vodního stavitelství ve Val des Dix
-977. Abbaye de Saint-Maurice – významné opatství založené roku 515 a jedno z nejstarších stále fungujících klášterních center západní Evropy
+977. Abbaye de Saint-Maurice – významné opatství založené roku 515 a jedno z nejstarších stále fungujících klášterních center západní Evropy — PSČ
 978. Lausanne – hlavní město kantonu Vaud, olympijské město s katedrálou, historickým centrem a jezerní čtvrtí Ouchy
 979. Montreux – slavné město na břehu Ženevského jezera, proslulé jazzovým festivalem a jezerní promenádou
 980. Vevey – historické město na Ženevském jezeře spojené s Charliem Chaplinem a vinařskou krajinou
-981. Nyon – historické město s římskými kořeny, hradem a výhledy na Ženevské jezero
-982. Avenches – římské město Aventicum s mimořádně zachovaným amfiteátrem a archeologickým dědictvím
+981. Nyon – historické město s římskými kořeny, hradem a výhledy na Ženevské jezero — PSČ
+982. Avenches – římské město Aventicum s mimořádně zachovaným amfiteátrem a archeologickým dědictvím — PSČ
 983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
-985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp
+985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp — PSČ
 986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda
-987. Höllgrotten Baar – pozoruhodný jeskynní systém s krápníkovou výzdobou v údolí Lorze
-988. Zugersee – jezero Zug s jezerními městy, promenádami, lodní dopravou a panoramaty Alp
-989. Ägerisee a Ägerital – jezerní a údolní krajina s obcemi Unterägeri a Oberägeri a historickým odkazem regionu
-990. Zugerberg – vyhlídková hora nad městem Zug s panoramaty jezera a Alp a sítí turistických tras
-991. Morgartendenkmal – památník bitvy u Morgartenu z roku 1315, významné místo švýcarských dějin na břehu Ägerisee
+987. Höllgrotten Baar – pozoruhodný jeskynní systém s krápníkovou výzdobou v údolí Lorze — PSČ
+988. Zugersee – jezero Zug s jezerními městy, promenádami, lodní dopravou a panoramaty Alp — PSČ
+989. Ägerisee a Ägerital – jezerní a údolní krajina s obcemi Unterägeri a Oberägeri a historickým odkazem regionu — PSČ
+990. Zugerberg – vyhlídková hora nad městem Zug s panoramaty jezera a Alp a sítí turistických tras — PSČ
+991. Morgartendenkmal – památník bitvy u Morgartenu z roku 1315, významné místo švýcarských dějin na břehu Ägerisee — PSČ
 992. Zürich – hlavní stránka největšího švýcarského města, historické centrum, řeka Limmat a Zürichsee
 993. Grossmünster – významný kostel s dvojvěžím, symbol Zürichu a místo spojené se švýcarskou reformací; podstránka Zürichu
 994. Fraumünster – historický kostel v Zürichu proslulý vitrážemi Marca Chagalla a Augusta Giacomettiho; podstránka Zürichu
 995. Kunsthaus Zürich – významné muzeum umění s rozsáhlými sbírkami od starého po moderní umění; podstránka Zürichu
 996. Schweizerisches Nationalmuseum – národní muzeum švýcarských dějin a kultury v historické budově u hlavního nádraží; podstránka Zürichu
 997. Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
-998. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem
-999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu
+998. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem — PSČ
+999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu — PSČ
 1000. Bundesrepublik Deutschland – hlavní stránka Německa jako evropské země a rozcestník pro německé regiony, města a turistické destinace
 1001. Freistaat Bayern – spolková země Německa s Mnichovem, Alpami, historickými městy, hrady a jezerní krajinou
 1002. Oberbayern – regionální rozcestník (vládní okrsek Bavorska)
@@ -1021,143 +1022,143 @@ První společně potvrzené destinace v pořadí výroby:
 1007. Unterfranken – regionální rozcestník (vládní okrsek Bavorska)
 1008. Schwaben – regionální rozcestník (vládní okrsek Bavorska)
 1009. Altötting – významné evropské poutní město s historickým centrem a Kapellplatz
-1010. Neuötting – historické obchodní město s charakteristickým náměstím a architekturou regionu Inn-Salzach
+1010. Neuötting – historické obchodní město s charakteristickým náměstím a architekturou regionu Inn-Salzach — PSČ
 1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu
 1012. Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě
-1013. Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě
+1013. Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě — PSČ
 1014. Bad Tölz – hlavní město okresu, historická Marktstraße s malovanými fasádami, staré centrum a poloha na řece Isar
-1015. Wolfratshausen – historické město s tradicí voroplavby, starým centrem a polohou mezi řekami Isar a Loisach
-1016. Lenggries a Brauneck – horské středisko v údolí Isaru a výchozí bod k vrcholu Brauneck s horskou lanovkou
-1017. Kloster Benediktbeuern – raně středověký klášterní areál s mimořádnou barokní architekturou a bazilikou sv. Benedikta
+1015. Wolfratshausen – historické město s tradicí voroplavby, starým centrem a polohou mezi řekami Isar a Loisach — PSČ
+1016. Lenggries a Brauneck – horské středisko v údolí Isaru a výchozí bod k vrcholu Brauneck s horskou lanovkou — PSČ
+1017. Kloster Benediktbeuern – raně středověký klášterní areál s mimořádnou barokní architekturou a bazilikou sv. Benedikta — PSČ
 1018. Walchensee – alpské jezero proslulé průzračnou tyrkysovou vodou a horskou krajinou
-1019. Kochelsee a Loisach-Kochelsee-Moore – alpské jezero a rozsáhlá mokřadní krajina s mimořádnou přírodní hodnotou
-1020. Sylvensteinsee – alpská přehradní nádrž s ikonickým mostem a horskou krajinou v oblasti Isarwinkel
-1021. Herzogstand – výrazný vyhlídkový vrchol nad Walchensee s panoramaty bavorských jezer a Alp
+1019. Kochelsee a Loisach-Kochelsee-Moore – alpské jezero a rozsáhlá mokřadní krajina s mimořádnou přírodní hodnotou — PSČ
+1020. Sylvensteinsee – alpská přehradní nádrž s ikonickým mostem a horskou krajinou v oblasti Isarwinkel — PSČ
+1021. Herzogstand – výrazný vyhlídkový vrchol nad Walchensee s panoramaty bavorských jezer a Alp — PSČ
 1022. Berchtesgaden – historické alpské město, bývalá knížecí rezidence a hlavní turistické centrum oblasti
 1023. Bad Reichenhall – historické lázeňské město s tradicí těžby a zpracování soli a horskou kulisou
-1024. Laufen an der Salzach – historické město na rakouské hranici se starým centrem, kolegiátním kostelem a mostem přes Salzach
-1025. Ramsau bei Berchtesgaden – alpská obec s ikonickým kostelem sv. Šebestiána a malebnou krajinou horského údolí
-1026. Schönau am Königssee – turistické středisko a výchozí bod k jezeru Königssee a do národního parku
+1024. Laufen an der Salzach – historické město na rakouské hranici se starým centrem, kolegiátním kostelem a mostem přes Salzach — PSČ
+1025. Ramsau bei Berchtesgaden – alpská obec s ikonickým kostelem sv. Šebestiána a malebnou krajinou horského údolí — PSČ
+1026. Schönau am Königssee – turistické středisko a výchozí bod k jezeru Königssee a do národního parku — PSČ
 1027. Königssee a St. Bartholomä – slavné alpské jezero s lodní dopravou a poutním kostelem s charakteristickými červenými věžemi
 1028. Nationalpark Berchtesgaden – jediný německý národní park v Alpách, rozsáhlá vysokohorská příroda a mimořádná biodiverzita
 1029. Watzmann – legendární horský masiv s výraznou východní stěnou, symbolem Berchtesgadenských Alp
-1030. Hintersee a Zauberwald – horské jezero a pohádkový les s balvany, potoky a turistickými stezkami
+1030. Hintersee a Zauberwald – horské jezero a pohádkový les s balvany, potoky a turistickými stezkami — PSČ
 1031. Kehlsteinhaus a Obersalzberg – historické místo spojené s nacistickým režimem, s dokumentačním a paměťovým kontextem 20. století
-1032. Salzbergwerk Berchtesgaden – historický a dodnes činný solný důl s návštěvnickou trasou v podzemí
-1033. Alte Saline Bad Reichenhall – významná technická a průmyslová památka dokumentující staletou historii výroby soli
-1034. Almbachklamm – horská soutěska s vodopády, lávkami a potokem u Marktschellenbergu
-1035. Wimbachklamm – horská soutěska s vodopády a dřevěnými chodníky u Ramsau
-1036. Freilassing – významné město na železničním a dopravním uzlu u rakouské hranice, s historickým centrem
-1037. Bischofswiesen – alpská obec v údolí Bischofswiesener Ache s tradičními osadami a výhledy na horské masivy
+1032. Salzbergwerk Berchtesgaden – historický a dodnes činný solný důl s návštěvnickou trasou v podzemí — PSČ
+1033. Alte Saline Bad Reichenhall – významná technická a průmyslová památka dokumentující staletou historii výroby soli — PSČ
+1034. Almbachklamm – horská soutěska s vodopády, lávkami a potokem u Marktschellenbergu — PSČ
+1035. Wimbachklamm – horská soutěska s vodopády a dřevěnými chodníky u Ramsau — PSČ
+1036. Freilassing – významné město na železničním a dopravním uzlu u rakouské hranice, s historickým centrem — PSČ
+1037. Bischofswiesen – alpská obec v údolí Bischofswiesener Ache s tradičními osadami a výhledy na horské masivy — PSČ
 1038. Dachau – významné historické město severozápadně od Mnichova s historickým centrem, zámkem, kulturními institucemi a pamětí 20. století
-1039. Altomünster – historické tržní městečko s výrazným klášterním areálem a kostelem sv. Alta a sv. Birgitty
-1040. Markt Indersdorf – historické tržní městečko s bývalým augustiniánským klášterem a významným klášterním kostelem
-1041. Karlsfeld – největší obec okresu Dachau, významné sídlo na severním okraji Mnichova s rekreačním zázemím
+1039. Altomünster – historické tržní městečko s výrazným klášterním areálem a kostelem sv. Alta a sv. Birgitty — PSČ
+1040. Markt Indersdorf – historické tržní městečko s bývalým augustiniánským klášterem a významným klášterním kostelem — PSČ
+1041. Karlsfeld – největší obec okresu Dachau, významné sídlo na severním okraji Mnichova s rekreačním zázemím — PSČ
 1042. KZ-Gedenkstätte Dachau – samostatná paměťová a vzdělávací stránka věnovaná místu bývalého nacistického koncentračního tábora a jeho historickému odkazu
-1043. Basilika St. Peter am Petersberg – významná románská bazilika z počátku 12. století na vrchu Petersberg u Erdwegu
+1043. Basilika St. Peter am Petersberg – významná románská bazilika z počátku 12. století na vrchu Petersberg u Erdwegu — PSČ
 1044. Ebersberg – okresní město s historickým centrem, poutním kostelem sv. Šebestiána a kulturním areálem Klosterbauhof
-1045. Grafing bei München – historické město s tradičním centrem, městským muzeem a významnou polohou východně od Mnichova
-1046. Vaterstetten – největší obec okresu Ebersberg, významné sídlo na východním okraji Mnichova
-1047. Poing – rozvíjející se obec s římskými archeologickými stopami a významným rekreačním zázemím
-1048. Markt Schwaben – historické tržní městečko s dochovaným centrem a kulturní tradicí
-1049. Kirchseeon – významné tržní městečko na železničním spojení Mnichova s jihovýchodním Bavorskem
-1050. Glonn – historické tržní městečko v jižní části okresu, zasazené do podhorské krajiny
+1045. Grafing bei München – historické město s tradičním centrem, městským muzeem a významnou polohou východně od Mnichova — PSČ
+1046. Vaterstetten – největší obec okresu Ebersberg, významné sídlo na východním okraji Mnichova — PSČ
+1047. Poing – rozvíjející se obec s římskými archeologickými stopami a významným rekreačním zázemím — PSČ
+1048. Markt Schwaben – historické tržní městečko s dochovaným centrem a kulturní tradicí — PSČ
+1049. Kirchseeon – významné tržní městečko na železničním spojení Mnichova s jihovýchodním Bavorskem — PSČ
+1050. Glonn – historické tržní městečko v jižní části okresu, zasazené do podhorské krajiny — PSČ
 1051. Erding – okresní město a historické bavorské vévodské město s dochovaným centrem, Schrannenplatz, Schönem Turmem a městskými kostely
-1052. Dorfen – historické město s výrazným náměstím, městskými branami a církevní architekturou
-1053. Taufkirchen (Vils) – významné sídlo na řece Vils s historickým centrem a vodním zámkem
-1054. Isen – historické tržní městečko s bývalým klášterním kostelem St. Zeno a významným románským dědictvím
-1055. Wartenberg – historické tržní městečko v údolí řeky Strogen s tradičním centrem a církevními památkami
+1052. Dorfen – historické město s výrazným náměstím, městskými branami a církevní architekturou — PSČ
+1053. Taufkirchen (Vils) – významné sídlo na řece Vils s historickým centrem a vodním zámkem — PSČ
+1054. Isen – historické tržní městečko s bývalým klášterním kostelem St. Zeno a významným románským dědictvím — PSČ
+1055. Wartenberg – historické tržní městečko v údolí řeky Strogen s tradičním centrem a církevními památkami — PSČ
 1056. Eichstätt – historické biskupské a univerzitní město s barokním Residenzplatz, dómem a významným kulturním dědictvím
-1057. Beilngries – historické město v údolí Altmühlu s dochovanými středověkými věžemi, barokním centrem a zámkem Hirschberg
-1058. Gaimersheim – významné tržní městečko u Ingolstadtu s historickým centrem a kostelem sv. Martina
-1059. Kösching – historické tržní městečko s dědictvím sahajícím do římského období a kostelem sv. Mořice
-1060. Kipfenberg – historické tržní městečko na Altmühlu s hradem, římsko-bavorským muzeem a polohou u geografického středu Bavorska
-1061. Altmannstein – historické tržní městečko s hradní zříceninou a středověkým dědictvím údolí Schambach
-1062. Dollnstein – historické tržní městečko v údolí Altmühlu s historickým centrem, hradem a vápencovou krajinou
-1063. Wellheim – tržní městečko v údolí Urdonautal s hradní zříceninou a výraznou krasovou krajinou
-1064. Kinding – historické tržní městečko v údolí Altmühlu obklopené skalními útvary a církevními památkami
-1065. UNESCO-Welterbe Römischer Limes bei Pfünz und Böhming – pozůstatky římského pohraničního systému a pevností Pfünz a Böhming, součást světového dědictví Frontiers of the Roman Empire
+1057. Beilngries – historické město v údolí Altmühlu s dochovanými středověkými věžemi, barokním centrem a zámkem Hirschberg — PSČ
+1058. Gaimersheim – významné tržní městečko u Ingolstadtu s historickým centrem a kostelem sv. Martina — PSČ
+1059. Kösching – historické tržní městečko s dědictvím sahajícím do římského období a kostelem sv. Mořice — PSČ
+1060. Kipfenberg – historické tržní městečko na Altmühlu s hradem, římsko-bavorským muzeem a polohou u geografického středu Bavorska — PSČ
+1061. Altmannstein – historické tržní městečko s hradní zříceninou a středověkým dědictvím údolí Schambach — PSČ
+1062. Dollnstein – historické tržní městečko v údolí Altmühlu s historickým centrem, hradem a vápencovou krajinou — PSČ
+1063. Wellheim – tržní městečko v údolí Urdonautal s hradní zříceninou a výraznou krasovou krajinou — PSČ
+1064. Kinding – historické tržní městečko v údolí Altmühlu obklopené skalními útvary a církevními památkami — PSČ
+1065. UNESCO-Welterbe Römischer Limes bei Pfünz und Böhming – pozůstatky římského pohraničního systému a pevností Pfünz a Böhming, součást světového dědictví Frontiers of the Roman Empire — PSČ
 1066. Freising – historické biskupské a univerzitní město s více než 1 300letou historií, starým centrem a Dombergem s dómem Mariendom
-1067. Moosburg an der Isar – historické město s malebným centrem, významným kostelem St. Kastulus a polohou mezi Isarou a Amperou
-1068. Neufahrn bei Freising – významná obec severně od Mnichova s rozsáhlým sídelním a rekreačním zázemím
-1069. Eching – významná obec mnichovské aglomerace s vlastním centrem a rekreační krajinou v okolí
-1070. Hallbergmoos – rychle se rozvíjející obec u mnichovského letiště s mezinárodním dopravním a hospodářským významem
-1071. Au in der Hallertau – historické tržní městečko v srdci chmelařské oblasti Hallertau s výraznou pivovarnickou tradicí
-1072. Nandlstadt – historické tržní městečko v oblasti Hallertau, spojené s tradičním pěstováním chmele
-1073. Allershausen – významná obec v západní části okresu Freising s historickým centrem a polohou na důležitých dopravních trasách
-1074. Schloss Hohenkammer – renesanční vodní zámek ze 16. století, významná historická památka obce Hohenkammer
+1067. Moosburg an der Isar – historické město s malebným centrem, významným kostelem St. Kastulus a polohou mezi Isarou a Amperou — PSČ
+1068. Neufahrn bei Freising – významná obec severně od Mnichova s rozsáhlým sídelním a rekreačním zázemím — PSČ
+1069. Eching – významná obec mnichovské aglomerace s vlastním centrem a rekreační krajinou v okolí — PSČ
+1070. Hallbergmoos – rychle se rozvíjející obec u mnichovského letiště s mezinárodním dopravním a hospodářským významem — PSČ
+1071. Au in der Hallertau – historické tržní městečko v srdci chmelařské oblasti Hallertau s výraznou pivovarnickou tradicí — PSČ
+1072. Nandlstadt – historické tržní městečko v oblasti Hallertau, spojené s tradičním pěstováním chmele — PSČ
+1073. Allershausen – významná obec v západní části okresu Freising s historickým centrem a polohou na důležitých dopravních trasách — PSČ
+1074. Schloss Hohenkammer – renesanční vodní zámek ze 16. století, významná historická památka obce Hohenkammer — PSČ
 1075. Fürstenfeldbruck – okresní město s historickým centrem na řece Amper a významným kulturním dědictvím bývalého kláštera Fürstenfeld
-1076. Germering – velké město na západním okraji Mnichova s archeologickým dědictvím, muzeem a moderním kulturním životem
-1077. Olching – město na řece Amper s historickými částmi, rekreační krajinou a výraznou místní tradicí
-1078. Puchheim – město s historickou částí Puchheim-Ort a moderním centrem Puchheim-Bahnhof
-1079. Maisach – významná obec s tradičním bavorským charakterem, pivovarnickou historií a venkovskými sídly
-1080. Gröbenzell – hustě osídlená obec na okraji Mnichova s vlastní kulturní identitou a příměstským charakterem
-1081. Mammendorf – významná obec západní části okresu s historickým jádrem a železničním spojením
-1082. Grafrath – historická obec v údolí Amperu známá poutním kostelem sv. Rassa a okolní přírodní krajinou
-1083. Jesenwang – historická obec s poutním kostelem sv. Willibalda a tradičním jezdeckým svátkem Willibaldsritt
-1084. Kloster Fürstenfeld – bývalý cisterciácký klášter s mimořádným barokním kostelem Nanebevzetí Panny Marie a významným kulturním areálem
+1076. Germering – velké město na západním okraji Mnichova s archeologickým dědictvím, muzeem a moderním kulturním životem — PSČ
+1077. Olching – město na řece Amper s historickými částmi, rekreační krajinou a výraznou místní tradicí — PSČ
+1078. Puchheim – město s historickou částí Puchheim-Ort a moderním centrem Puchheim-Bahnhof — PSČ
+1079. Maisach – významná obec s tradičním bavorským charakterem, pivovarnickou historií a venkovskými sídly — PSČ
+1080. Gröbenzell – hustě osídlená obec na okraji Mnichova s vlastní kulturní identitou a příměstským charakterem — PSČ
+1081. Mammendorf – významná obec západní části okresu s historickým jádrem a železničním spojením — PSČ
+1082. Grafrath – historická obec v údolí Amperu známá poutním kostelem sv. Rassa a okolní přírodní krajinou — PSČ
+1083. Jesenwang – historická obec s poutním kostelem sv. Willibalda a tradičním jezdeckým svátkem Willibaldsritt — PSČ
+1084. Kloster Fürstenfeld – bývalý cisterciácký klášter s mimořádným barokním kostelem Nanebevzetí Panny Marie a významným kulturním areálem — PSČ
 1085. Garmisch-Partenkirchen – okresní město s historickými centry, olympijskou tradicí a polohou pod Zugspitze
 1086. Murnau am Staffelsee – historické městečko a kulturní centrum oblasti Blaues Land spojené se skupinou Der Blaue Reiter
 1087. Mittenwald – alpské městečko s malovanými fasádami, tradicí výroby houslí a horskou kulisou Karwendelu
 1088. Oberammergau – světoznámé městečko pašijových her, malovaných domů a tradiční řezbářské tvorby
-1089. Grainau – alpská obec pod Zugspitze a výchozí bod k jezeru Eibsee
-1090. Bad Kohlgrub – tradiční lázeňská obec v Ammergauských Alpách s horskou krajinou
-1091. Farchant – obec v údolí Loisach s historickým centrem a přístupem k alpským vodopádům
-1092. Uffing am Staffelsee – obec na břehu Staffelsee s tradičním centrem a jezerní krajinou
-1093. Seehausen am Staffelsee – historická obec u Staffelsee s ostrovní a jezerní krajinou
-1094. Krün – tradiční alpská obec v horním údolí Isaru, známá krajinou Buckelwiesen
-1095. Wallgau – horská obec s tradiční bavorskou architekturou a výhledy na Karwendel
-1096. Ohlstadt – historická obec na úpatí Alp mezi Murnau a údolím Loisach
-1097. Oberau – obec v údolí Loisach na historické dopravní trase mezi Garmischem a Ettalem
+1089. Grainau – alpská obec pod Zugspitze a výchozí bod k jezeru Eibsee — PSČ
+1090. Bad Kohlgrub – tradiční lázeňská obec v Ammergauských Alpách s horskou krajinou — PSČ
+1091. Farchant – obec v údolí Loisach s historickým centrem a přístupem k alpským vodopádům — PSČ
+1092. Uffing am Staffelsee – obec na břehu Staffelsee s tradičním centrem a jezerní krajinou — PSČ
+1093. Seehausen am Staffelsee – historická obec u Staffelsee s ostrovní a jezerní krajinou — PSČ
+1094. Krün – tradiční alpská obec v horním údolí Isaru, známá krajinou Buckelwiesen — PSČ
+1095. Wallgau – horská obec s tradiční bavorskou architekturou a výhledy na Karwendel — PSČ
+1096. Ohlstadt – historická obec na úpatí Alp mezi Murnau a údolím Loisach — PSČ
+1097. Oberau – obec v údolí Loisach na historické dopravní trase mezi Garmischem a Ettalem — PSČ
 1098. Schloss Linderhof – královský zámek Ludvíka II. s historickými zahradami, součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského
-1099. Königshaus am Schachen – horské královské sídlo Ludvíka II., součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského
+1099. Königshaus am Schachen – horské královské sídlo Ludvíka II., součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského — PSČ
 1100. Zugspitze – nejvyšší hora Německa a mimořádný vysokohorský turistický cíl v pohoří Wetterstein
 1101. Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou
 1102. Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach
 1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí
 1104. Ingolstadt – samostatné statutární město na Dunaji, významné historické centrum s dochovaným starým městem, pevnostním dědictvím a průmyslovou historií
 1105. Landsberg am Lech – okresní město s mimořádně zachovalým historickým centrem, městskými branami, radnicí a vodními díly na řece Lech
-1106. Dießen am Ammersee – historické tržní městečko s významným barokním Marienmünsterem, uměleckou tradicí a polohou u Ammersee
-1107. Kaufering – významné tržní městečko na řece Lech s historickým jádrem a důležitou polohou v aglomeraci Landsbergu
-1108. Utting am Ammersee – rekreační obec na západním břehu Ammersee s jezerní promenádou a kulturní tradicí
-1109. Schondorf am Ammersee – historická obec na západním břehu Ammersee s románským kostelem sv. Jakuba
-1110. Geltendorf – významná obec s historickými sídelními částmi a archeologickým dědictvím v podobě pravěké lokality Unfriedshausen
-1111. Penzing – významná obec v centrální části okresu s tradičním venkovským charakterem a historickými sídelními částmi
-1112. Denklingen – historická obec v oblasti Lechrain spojená s trasou Via Claudia Augusta a římským dědictvím
-1113. Fuchstal – obec tvořená částmi Leeder a Asch s historickým venkovským dědictvím oblasti Lechrain
-1114. Windach – významná obec východní části okresu s tradičním centrem mezi Landsbergem a Ammersee
-1115. UNESCO-Welterbe Prähistorische Pfahlbauten in Pestenacker und Unfriedshausen – dvě archeologické lokality v okrese, součást světového dědictví pravěkých kůlových staveb kolem Alp
-1116. Erzabtei Sankt Ottilien – významný benediktinský misijní klášter u Eresingu s rozsáhlým areálem a bazilikou
-1117. Wallfahrtskirche Vilgertshofen – významné barokní poutní místo s mimořádnou architekturou a uměleckou výzdobou
+1106. Dießen am Ammersee – historické tržní městečko s významným barokním Marienmünsterem, uměleckou tradicí a polohou u Ammersee — PSČ
+1107. Kaufering – významné tržní městečko na řece Lech s historickým jádrem a důležitou polohou v aglomeraci Landsbergu — PSČ
+1108. Utting am Ammersee – rekreační obec na západním břehu Ammersee s jezerní promenádou a kulturní tradicí — PSČ
+1109. Schondorf am Ammersee – historická obec na západním břehu Ammersee s románským kostelem sv. Jakuba — PSČ
+1110. Geltendorf – významná obec s historickými sídelními částmi a archeologickým dědictvím v podobě pravěké lokality Unfriedshausen — PSČ
+1111. Penzing – významná obec v centrální části okresu s tradičním venkovským charakterem a historickými sídelními částmi — PSČ
+1112. Denklingen – historická obec v oblasti Lechrain spojená s trasou Via Claudia Augusta a římským dědictvím — PSČ
+1113. Fuchstal – obec tvořená částmi Leeder a Asch s historickým venkovským dědictvím oblasti Lechrain — PSČ
+1114. Windach – významná obec východní části okresu s tradičním centrem mezi Landsbergem a Ammersee — PSČ
+1115. UNESCO-Welterbe Prähistorische Pfahlbauten in Pestenacker und Unfriedshausen – dvě archeologické lokality v okrese, součást světového dědictví pravěkých kůlových staveb kolem Alp — PSČ
+1116. Erzabtei Sankt Ottilien – významný benediktinský misijní klášter u Eresingu s rozsáhlým areálem a bazilikou — PSČ
+1117. Wallfahrtskirche Vilgertshofen – významné barokní poutní místo s mimořádnou architekturou a uměleckou výzdobou — PSČ
 1118. Miesbach – okresní město s historickým náměstím, tradiční bavorskou architekturou a kulturní tradicí regionu
 1119. Tegernsee – historické město na břehu stejnojmenného jezera s bývalým benediktinským klášterem a významným kulturním dědictvím
-1120. Holzkirchen – významné tržní město a regionální centrum severní části okresu Miesbach
+1120. Holzkirchen – významné tržní město a regionální centrum severní části okresu Miesbach — PSČ
 1121. Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí
-1122. Rottach-Egern – známé rekreační sídlo na jižním břehu Tegernsee s historickými částmi a horskou kulisou Wallbergu
-1123. Bad Wiessee – lázeňské městečko na západním břehu Tegernsee proslulé jodovo-sirnými prameny
-1124. Bayrischzell – výrazná alpská obec pod Wendelsteinem s tradičním centrem a celoroční turistickou nabídkou
+1122. Rottach-Egern – známé rekreační sídlo na jižním břehu Tegernsee s historickými částmi a horskou kulisou Wallbergu — PSČ
+1123. Bad Wiessee – lázeňské městečko na západním břehu Tegernsee proslulé jodovo-sirnými prameny — PSČ
+1124. Bayrischzell – výrazná alpská obec pod Wendelsteinem s tradičním centrem a celoroční turistickou nabídkou — PSČ
 1125. Tegernsee – alpské jezero – významná jezerní krajina obklopená historickými obcemi, promenádami a horskými vyhlídkami
-1126. Schloss Ringberg – architektonicky pozoruhodný zámek nad Tegernsee s výhledy na jezero a okolní Alpy
+1126. Schloss Ringberg – architektonicky pozoruhodný zámek nad Tegernsee s výhledy na jezero a okolní Alpy — PSČ
 1127. Mühldorf am Inn – okresní město s mimořádně zachovalým historickým náměstím, podloubími a typickou architekturou regionu Inn-Salzach
-1128. Waldkraiburg – největší město okresu s poválečnou historií, kulturními institucemi a industriálním dědictvím
-1129. Neumarkt-Sankt Veit – historické město s bývalým benediktinským klášterem, starým náměstím a sakrálními památkami
-1130. Haag in Oberbayern – historické tržní městečko s výrazným hradním areálem a zámeckou věží
-1131. Kraiburg am Inn – historické tržní městečko nad údolím Innu s centrem, Schlossbergem a výhledy do krajiny
-1132. Gars am Inn – historické tržní sídlo s významným klášterním areálem a barokním kostelem
-1133. Burg Haag – historický hradní areál s mohutnou věží a panoramatickými výhledy v Haagu in Oberbayern
-1134. Schloss Schwindegg – renesanční vodní zámek s výraznou historickou architekturou v obci Schwindegg
-1135. Garching bei München – univerzitní a vědecké město severně od Mnichova s významným výzkumným kampusem a vědeckými institucemi
-1136. Unterschleißheim – významné město severně od Mnichova s historickými kořeny a vlastním městským centrem
-1137. Haar – město na východním okraji Mnichova s vlastní historií a kulturními institucemi
-1138. Grünwald – historicky významná obec v údolí Isaru s vlastním centrem a hradem Grünwald, který bude součástí městské landing page
-1139. Ismaning – historická obec se zámkem, zámeckým parkem a muzeem
-1140. Oberschleißheim – historické sídlo s mimořádným zámeckým komplexem a významnou leteckou historií
-1141. Pullach im Isartal – obec v údolí Isaru s historickými sídelními částmi a výraznou přírodní krajinou
+1128. Waldkraiburg – největší město okresu s poválečnou historií, kulturními institucemi a industriálním dědictvím — PSČ
+1129. Neumarkt-Sankt Veit – historické město s bývalým benediktinským klášterem, starým náměstím a sakrálními památkami — PSČ
+1130. Haag in Oberbayern – historické tržní městečko s výrazným hradním areálem a zámeckou věží — PSČ
+1131. Kraiburg am Inn – historické tržní městečko nad údolím Innu s centrem, Schlossbergem a výhledy do krajiny — PSČ
+1132. Gars am Inn – historické tržní sídlo s významným klášterním areálem a barokním kostelem — PSČ
+1133. Burg Haag – historický hradní areál s mohutnou věží a panoramatickými výhledy v Haagu in Oberbayern — PSČ
+1134. Schloss Schwindegg – renesanční vodní zámek s výraznou historickou architekturou v obci Schwindegg — PSČ
+1135. Garching bei München – univerzitní a vědecké město severně od Mnichova s významným výzkumným kampusem a vědeckými institucemi — PSČ
+1136. Unterschleißheim – významné město severně od Mnichova s historickými kořeny a vlastním městským centrem — PSČ
+1137. Haar – město na východním okraji Mnichova s vlastní historií a kulturními institucemi — PSČ
+1138. Grünwald – historicky významná obec v údolí Isaru s vlastním centrem a hradem Grünwald, který bude součástí městské landing page — PSČ
+1139. Ismaning – historická obec se zámkem, zámeckým parkem a muzeem — PSČ
+1140. Oberschleißheim – historické sídlo s mimořádným zámeckým komplexem a významnou leteckou historií — PSČ
+1141. Pullach im Isartal – obec v údolí Isaru s historickými sídelními částmi a výraznou přírodní krajinou — PSČ
 1142. Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim
 1143. München – samostatné bavorské zemské hlavní město a významná evropská metropole s historickým centrem, mimořádným kulturním dědictvím a rozsáhlou nabídkou městských památek
 1144. Marienplatz a Neues Rathaus – historické srdce Mnichova s novou radnicí, slavnou zvonkohrou a Mariensäule
 1145. Frauenkirche – ikonická pozdně gotická katedrála s charakteristickými dvojvěžemi, symbolem mnichovského panoramatu
-1146. Alter Peter – kostel sv. Petra, jeden z nejstarších chrámů města s vyhlídkovou věží nad historickým centrem
+1146. Alter Peter – kostel sv. Petra, jeden z nejstarších chrámů města s vyhlídkovou věží nad historickým centrem — PSČ
 1147. Münchner Residenz a Hofgarten – bývalá panovnická rezidence Wittelsbachů s reprezentačními sály, pokladnicí a historickou zahradou
 1148. Viktualienmarkt – tradiční mnichovský trh v historickém centru s dlouhou gastronomickou a společenskou tradicí
 1149. Odeonsplatz, Theatinerkirche a Feldherrnhalle – monumentální náměstí s výraznou barokní architekturou a významnou historií
@@ -1165,430 +1166,431 @@ První společně potvrzené destinace v pořadí výroby:
 1151. Schloss Nymphenburg a zámecký park – rozsáhlá barokní rezidence bavorských panovníků s historickými pavilony a zahradami
 1152. Englischer Garten – rozsáhlý městský park s ikonickými místy Eisbachwelle, Monopteros a Chinesischer Turm
 1153. Olympiapark a Olympiastadion – areál olympijských her 1972 s charakteristickou architekturou, sportovní historií a veřejným parkem
-1154. Königsplatz – monumentální klasicistní náměstí obklopené významnými kulturními institucemi a antikizující architekturou
-1155. Bavaria a Ruhmeshalle – monumentální socha Bavorska a sousední síň slávy nad prostranstvím Theresienwiese
+1154. Königsplatz – monumentální klasicistní náměstí obklopené významnými kulturními institucemi a antikizující architekturou — PSČ
+1155. Bavaria a Ruhmeshalle – monumentální socha Bavorska a sousední síň slávy nad prostranstvím Theresienwiese — PSČ
 1156. Deutsches Museum – významné muzeum vědy a techniky s rozsáhlými expozicemi na ostrově v řece Isar
-1157. Kunstareal München – významná muzejní a kulturní čtvrť s Pinakotheken, Lenbachhausem, Museum Brandhorst a dalšími institucemi
-1158. Bayerisches Nationalmuseum – významné muzeum evropského a bavorského umění, řemesel a kulturních dějin
-1159. NS-Dokumentationszentrum München – veřejná dokumentační a vzdělávací instituce věnovaná dějinám nacismu a roli Mnichova
+1157. Kunstareal München – významná muzejní a kulturní čtvrť s Pinakotheken, Lenbachhausem, Museum Brandhorst a dalšími institucemi — PSČ
+1158. Bayerisches Nationalmuseum – významné muzeum evropského a bavorského umění, řemesel a kulturních dějin — PSČ
+1159. NS-Dokumentationszentrum München – veřejná dokumentační a vzdělávací instituce věnovaná dějinám nacismu a roli Mnichova — PSČ
 1160. Neuburg an der Donau – historické rezidenční město nad Dunajem s mimořádně zachovalým renesančním a barokním centrem
 1161. Schrobenhausen – historické město s dochovanými městskými hradbami, městským valem a kulturní tradicí spojenou s Franzem von Lenbachem
-1162. Burgheim – historické tržní městečko na severu okresu Neuburg-Schrobenhausen s tradičním centrem a sakrálními památkami
-1163. Hofkirche Zu Unserer Lieben Frau – významný pozdně renesanční a manýristický kostel na Karlsplatzu v Neuburgu an der Donau
+1162. Burgheim – historické tržní městečko na severu okresu Neuburg-Schrobenhausen s tradičním centrem a sakrálními památkami — PSČ
+1163. Hofkirche Zu Unserer Lieben Frau – významný pozdně renesanční a manýristický kostel na Karlsplatzu v Neuburgu an der Donau — PSČ
 1164. Pfaffenhofen an der Ilm – okresní město s historickým Hauptplatzem, radnicí, městskými věžemi a zachovalým centrem
-1165. Geisenfeld – historické město s bývalým benediktinským klášterem, klášterním kostelem a polohou v oblasti Hallertau
-1166. Vohburg an der Donau – historické město na Dunaji s hradním areálem, městskými branami a dochovaným historickým jádrem
-1167. Wolnzach – významné tržní městečko v centru chmelařské oblasti Hallertau s výraznou regionální identitou
-1168. Manching – významná obec s mimořádným keltským a římským archeologickým dědictvím
-1169. Reichertshofen – historické tržní městečko na řece Paar s tradičním centrem a regionálním významem
+1165. Geisenfeld – historické město s bývalým benediktinským klášterem, klášterním kostelem a polohou v oblasti Hallertau — PSČ
+1166. Vohburg an der Donau – historické město na Dunaji s hradním areálem, městskými branami a dochovaným historickým jádrem — PSČ
+1167. Wolnzach – významné tržní městečko v centru chmelařské oblasti Hallertau s výraznou regionální identitou — PSČ
+1168. Manching – významná obec s mimořádným keltským a římským archeologickým dědictvím — PSČ
+1169. Reichertshofen – historické tržní městečko na řece Paar s tradičním centrem a regionálním významem — PSČ
 1170. Wasserburg am Inn – výjimečně zachovalé historické centrum na poloostrově v meandru Innu s městskými branami a barevnými fasádami
-1171. Bad Aibling – historické lázeňské město s centrem, městskými parky a tradicí rašelinového lázeňství
-1172. Kolbermoor – město s průmyslovou historií spojenou s textilní výrobou a zajímavým industriálním dědictvím
+1171. Bad Aibling – historické lázeňské město s centrem, městskými parky a tradicí rašelinového lázeňství — PSČ
+1172. Kolbermoor – město s průmyslovou historií spojenou s textilní výrobou a zajímavým industriálním dědictvím — PSČ
 1173. Prien am Chiemsee – významné turistické městečko a hlavní výchozí přístav pro výlety na Chiemsee a jeho ostrovy
-1174. Aschau im Chiemgau – alpská obec pod Kampenwandem s historickým zámkem Hohenaschau a výraznou horskou krajinou
-1175. Bad Endorf – lázeňské městečko u Eggstätt-Hemhofer Seenplatte s historickým centrem a polohou v jezerní krajině
-1176. Neubeuern – malebné historické tržní městečko s barevným náměstím, tradičními domy a zámkem nad obcí
-1177. Bernau am Chiemsee – významné rekreační sídlo na jižním břehu jezera s výhledy na Chiemsee a Alpy
+1174. Aschau im Chiemgau – alpská obec pod Kampenwandem s historickým zámkem Hohenaschau a výraznou horskou krajinou — PSČ
+1175. Bad Endorf – lázeňské městečko u Eggstätt-Hemhofer Seenplatte s historickým centrem a polohou v jezerní krajině — PSČ
+1176. Neubeuern – malebné historické tržní městečko s barevným náměstím, tradičními domy a zámkem nad obcí — PSČ
+1177. Bernau am Chiemsee – významné rekreační sídlo na jižním břehu jezera s výhledy na Chiemsee a Alpy — PSČ
 1178. Schloss Herrenchiemsee a Herreninsel – královský zámek Ludvíka II. inspirovaný Versailles, zámecké zahrady, muzeum a bývalý klášterní areál
 1179. Fraueninsel a klášter Frauenwörth – malebný ostrov Chiemsee s benediktinským klášterem, historickým kostelem a tradiční ostrovní zástavbou
 1180. Wendelstein – výrazný alpský vrchol s horským kostelem, observatoří, jeskyní a panoramatickými výhledy
 1181. Kampenwand – charakteristický skalnatý horský masiv nad Chiemsee a jeden ze symbolů Chiemgauských Alp
-1182. Hochries a Samerberg – panoramatický horský vrchol a okolní krajina tradičních osad s výhledy do Alp
-1183. Eggstätt-Hemhofer Seenplatte – přírodní rezervace tvořená soustavou jezer, mokřadů a pozůstatků ledovcové krajiny
-1184. Schloss Hohenaschau – významný hradní a zámecký komplex nad údolím Prienu a historická dominanta Aschau
+1182. Hochries a Samerberg – panoramatický horský vrchol a okolní krajina tradičních osad s výhledy do Alp — PSČ
+1183. Eggstätt-Hemhofer Seenplatte – přírodní rezervace tvořená soustavou jezer, mokřadů a pozůstatků ledovcové krajiny — PSČ
+1184. Schloss Hohenaschau – významný hradní a zámecký komplex nad údolím Prienu a historická dominanta Aschau — PSČ
 1185. Chiemsee – významné alpské jezero a ostrovní krajina s přírodními a kulturními hodnotami
 1186. Rosenheim – samostatné statutární město s historickým centrem, architekturou regionu Inn-Salzach a kulturní nabídkou
-1187. Max-Josefs-Platz a historické centrum Rosenheimu – hlavní městské náměstí s barevnými fasádami, podloubími a historickou zástavbou
-1188. Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem
-1189. Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami
-1190. Innspitz a soutok Inn–Mangfall – veřejně přístupná přírodní a rekreační oblast u soutoku řek
+1187. Max-Josefs-Platz a historické centrum Rosenheimu – hlavní městské náměstí s barevnými fasádami, podloubími a historickou zástavbou — PSČ
+1188. Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem — PSČ
+1189. Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami — PSČ
+1190. Innspitz a soutok Inn–Mangfall – veřejně přístupná přírodní a rekreační oblast u soutoku řek — PSČ
 1191. Starnberg – okresní město na břehu Starnberger See s historickým centrem, přístavem a kulturními památkami
-1192. Herrsching am Ammersee – významné letovisko na břehu Ammersee s dlouhou promenádou, přístavem a přístupem k poutnímu areálu Andechs
-1193. Tutzing – historické sídlo na západním břehu Starnberger See s promenádou, přístavem a kulturní tradicí
-1194. Gauting – významná obec v údolí Würmu s historickým jádrem a archeologickými stopami římského osídlení
-1195. Andechs – poutní obec na posvátném kopci nad Ammersee, spojená s benediktinským klášterem
-1196. Feldafing – historické letovisko u Starnberger See s krajinářským parkem Lenné a přístupem k ostrovu Roseninsel
-1197. Pöcking a Possenhofen – obec a historická lokalita spojená s císařovnou Alžbětou, veřejným zámeckým parkem a muzeem Sisi
-1198. Gilching – významná obec s archeologickým dědictvím z římského období a regionální historií
+1192. Herrsching am Ammersee – významné letovisko na břehu Ammersee s dlouhou promenádou, přístavem a přístupem k poutnímu areálu Andechs — PSČ
+1193. Tutzing – historické sídlo na západním břehu Starnberger See s promenádou, přístavem a kulturní tradicí — PSČ
+1194. Gauting – významná obec v údolí Würmu s historickým jádrem a archeologickými stopami římského osídlení — PSČ
+1195. Andechs – poutní obec na posvátném kopci nad Ammersee, spojená s benediktinským klášterem — PSČ
+1196. Feldafing – historické letovisko u Starnberger See s krajinářským parkem Lenné a přístupem k ostrovu Roseninsel — PSČ
+1197. Pöcking a Possenhofen – obec a historická lokalita spojená s císařovnou Alžbětou, veřejným zámeckým parkem a muzeem Sisi — PSČ
+1198. Gilching – významná obec s archeologickým dědictvím z římského období a regionální historií — PSČ
 1199. Roseninsel a UNESCO – ostrov ve Starnberger See s růžovou zahradou a královským kasinem, součást světového dědictví pravěkých kůlových staveb v Alpách
 1200. Kloster Andechs – benediktinský poutní klášter s významným barokním kostelem a dlouhou poutní tradicí
-1201. Votivkapelle a Gedenkkreuz König Ludwig II. – pamětní kaple a kříž u místa tragického úmrtí bavorského krále Ludvíka II.
-1202. Bismarckturm bei Assenhausen – historická vyhlídková věž na východním břehu Starnberger See
-1203. Schloss Seefeld – historický zámecký areál nad Pilsensee s dochovanými stavebními částmi a kulturním zázemím
+1201. Votivkapelle a Gedenkkreuz König Ludwig II. – pamětní kaple a kříž u místa tragického úmrtí bavorského krále Ludvíka II. — PSČ
+1202. Bismarckturm bei Assenhausen – historická vyhlídková věž na východním břehu Starnberger See — PSČ
+1203. Schloss Seefeld – historický zámecký areál nad Pilsensee s dochovanými stavebními částmi a kulturním zázemím — PSČ
 1204. Starnberger See – významné alpské jezero s historickými sídly, královskými památkami a rekreační krajinou
 1205. Traunstein – okresní město s historickým náměstím, solnou historií a tradičním pivovarnictvím
-1206. Tittmoning – historické město s hradem, městským náměstím a zachovalou zástavbou
-1207. Trostberg – historické centrum v inn-salzachském stylu a průmyslová historie na řece Alz
-1208. Traunreut – modernější město s poválečnou historií a kulturním zázemím
+1206. Tittmoning – historické město s hradem, městským náměstím a zachovalou zástavbou — PSČ
+1207. Trostberg – historické centrum v inn-salzachském stylu a průmyslová historie na řece Alz — PSČ
+1208. Traunreut – modernější město s poválečnou historií a kulturním zázemím — PSČ
 1209. Ruhpolding – významné alpské turistické středisko s tradiční bavorskou architekturou
 1210. Reit im Winkl – známé horské letovisko a centrum pěší i zimní turistiky
-1211. Inzell – alpské rekreační středisko známé také rychlobruslařskou tradicí
-1212. Waging am See – historické městečko a hlavní turistické centrum u jezera Waginger See
-1213. Siegsdorf – obec s významným paleontologickým nálezem a muzeem mamuta
-1214. Grassau – historická obec v Achentalu s regionálními muzei a tradicí zpracování rašeliny
-1215. Chieming – významné sídlo na východním břehu Chiemsee
-1216. Bergen – horská obec a důležité nástupní místo do oblasti Hochfellnu
-1217. Kloster Seeon – historický benediktinský klášterní areál na ostrově v jezeře Seeoner See
-1218. Burg Stein an der Traun – mimořádný hradní komplex s částmi vytesanými do skalního masivu
+1211. Inzell – alpské rekreační středisko známé také rychlobruslařskou tradicí — PSČ
+1212. Waging am See – historické městečko a hlavní turistické centrum u jezera Waginger See — PSČ
+1213. Siegsdorf – obec s významným paleontologickým nálezem a muzeem mamuta — PSČ
+1214. Grassau – historická obec v Achentalu s regionálními muzei a tradicí zpracování rašeliny — PSČ
+1215. Chieming – významné sídlo na východním břehu Chiemsee — PSČ
+1216. Bergen – horská obec a důležité nástupní místo do oblasti Hochfellnu — PSČ
+1217. Kloster Seeon – historický benediktinský klášterní areál na ostrově v jezeře Seeoner See — PSČ
+1218. Burg Stein an der Traun – mimořádný hradní komplex s částmi vytesanými do skalního masivu — PSČ
 1219. Weilheim in Oberbayern – okresní město s historickým Marienplatzem, městskými branami a zachovalým centrem
 1220. Schongau – středověké město nad Lechem s dochovanými hradbami a historickými branami
-1221. Penzberg – město s výraznou hornickou historií a průmyslovým dědictvím
-1222. Peißenberg – historické hornické městečko spojené s těžbou uhlí a průmyslovou minulostí
-1223. Peiting – významné sídlo v Pfaffenwinkelu s historickými kořeny a regionální identitou
-1224. Steingaden – historická klášterní obec a důležité centrum kulturní krajiny Pfaffenwinkel
-1225. Bernried am Starnberger See – historická obec u jezera s klášterní minulostí a kulturním zázemím
-1226. Iffeldorf – obec u známé jezerní krajiny Osterseen
-1227. Wessobrunn – historická klášterní obec spojená s významnou bavorskou štukatérskou tradicí
-1228. Polling – historická klášterní obec s významným kostelem a barokním kulturním dědictvím
-1229. Rottenbuch – historická obec s bývalým augustiniánským klášterem a významným kostelem
+1221. Penzberg – město s výraznou hornickou historií a průmyslovým dědictvím — PSČ
+1222. Peißenberg – historické hornické městečko spojené s těžbou uhlí a průmyslovou minulostí — PSČ
+1223. Peiting – významné sídlo v Pfaffenwinkelu s historickými kořeny a regionální identitou — PSČ
+1224. Steingaden – historická klášterní obec a důležité centrum kulturní krajiny Pfaffenwinkel — PSČ
+1225. Bernried am Starnberger See – historická obec u jezera s klášterní minulostí a kulturním zázemím — PSČ
+1226. Iffeldorf – obec u známé jezerní krajiny Osterseen — PSČ
+1227. Wessobrunn – historická klášterní obec spojená s významnou bavorskou štukatérskou tradicí — PSČ
+1228. Polling – historická klášterní obec s významným kostelem a barokním kulturním dědictvím — PSČ
+1229. Rottenbuch – historická obec s bývalým augustiniánským klášterem a významným kostelem — PSČ
 1230. Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO
-1231. Kloster Wessobrunn – historický klášterní areál s barokním prelátstvím a významnou uměleckou tradicí
-1232. Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem
-1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury
+1231. Kloster Wessobrunn – historický klášterní areál s barokním prelátstvím a významnou uměleckou tradicí — PSČ
+1232. Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem — PSČ
+1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou — PSČ
+1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury — PSČ
 1235. Deggendorf – okresní město s historickým centrem, radnicí, městskými hradbami a významnými kostely
-1236. Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí
-1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu
-1238. Hengersberg – historické tržní městečko s poutními kostely na Frauenbergu a Rohrbergu
-1239. Metten – historické sídlo spojené s významným benediktinským klášterem
-1240. Niederalteich – historická klášterní obec na Dunaji s výraznou kulturní a duchovní tradicí
-1241. Winzer – historické tržní městečko nad Dunajem s pozůstatky středověkého hradu
-1242. Benediktinerabtei Metten – významný benediktinský klášter s barokním kostelem a proslulou knihovnou
-1243. Abtei Niederaltaich – historický benediktinský klášter s mimořádným významem pro regionální dějiny
-1244. Asambasilika Altenmarkt – mimořádný barokní kostel bratří Asamů, jedna z nejvýraznějších sakrálních památek Dolního Bavorska
-1245. Schloss Egg – středověký vodní hrad přestavěný v romantickém novogotickém stylu
-1246. Museum Quintana a římské dědictví Künzingu – archeologické muzeum a lokalita římského vicu, součást světového dědictví UNESCO Dunajský limes
+1236. Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí — PSČ
+1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu — PSČ
+1238. Hengersberg – historické tržní městečko s poutními kostely na Frauenbergu a Rohrbergu — PSČ
+1239. Metten – historické sídlo spojené s významným benediktinským klášterem — PSČ
+1240. Niederalteich – historická klášterní obec na Dunaji s výraznou kulturní a duchovní tradicí — PSČ
+1241. Winzer – historické tržní městečko nad Dunajem s pozůstatky středověkého hradu — PSČ
+1242. Benediktinerabtei Metten – významný benediktinský klášter s barokním kostelem a proslulou knihovnou — PSČ
+1243. Abtei Niederaltaich – historický benediktinský klášter s mimořádným významem pro regionální dějiny — PSČ
+1244. Asambasilika Altenmarkt – mimořádný barokní kostel bratří Asamů, jedna z nejvýraznějších sakrálních památek Dolního Bavorska — PSČ
+1245. Schloss Egg – středověký vodní hrad přestavěný v romantickém novogotickém stylu — PSČ
+1246. Museum Quintana a římské dědictví Künzingu – archeologické muzeum a lokalita římského vicu, součást světového dědictví UNESCO Dunajský limes — PSČ
 1247. Dingolfing – okresní město s historickým centrem, Herzogsburg, městskými branami a průmyslovou historií
 1248. Landau an der Isar – historické vévodské město s výrazným náměstím, kostely a archeologickým dědictvím
-1249. Frontenhausen – historické tržní městečko známé také díky filmové sérii Eberhofer
-1250. Reisbach – významný tržní celek ve Vilstalu s historickými sídly a regionální tradicí
-1251. Eichendorf – historické tržní městečko a správní centrum venkovské oblasti Vilstalu
-1252. Kloster Niederviehbach – historický klášterní areál s kostelem a dlouhou řeholní tradicí
+1249. Frontenhausen – historické tržní městečko známé také díky filmové sérii Eberhofer — PSČ
+1250. Reisbach – významný tržní celek ve Vilstalu s historickými sídly a regionální tradicí — PSČ
+1251. Eichendorf – historické tržní městečko a správní centrum venkovské oblasti Vilstalu — PSČ
+1252. Kloster Niederviehbach – historický klášterní areál s kostelem a dlouhou řeholní tradicí — PSČ
 1253. Freyung – okresní město s historickým centrem, zámkem Wolfstein a významnou polohou u hranic
 1254. Grafenau – historické město a důležité centrum turistické oblasti Bavorského lesa
-1255. Waldkirchen – historické město s kostelem sv. Petra a Pavla a pozůstatky městského opevnění
-1256. Schönberg – historické tržní městečko na západním okraji národního parku
-1257. Spiegelau – tradiční sklářská obec a významné výchozí místo do národního parku
-1258. Neuschönau – významná turistická obec a vstupní brána k návštěvnickému centru Lusen
-1259. Mauth – pohraniční obec v Bavorském lese s historickou tradicí a vazbou na staré obchodní stezky
-1260. Finsterau a Freilichtmuseum Finsterau – pohraniční sídlo a muzeum v přírodě s historickými usedlostmi, dílnami a tradiční architekturou Bavorského lesa
-1261. Dreisessel a kamenné moře – charakteristický horský masiv s rozsáhlými žulovými skalními útvary a geologickými zvláštnostmi
+1255. Waldkirchen – historické město s kostelem sv. Petra a Pavla a pozůstatky městského opevnění — PSČ
+1256. Schönberg – historické tržní městečko na západním okraji národního parku — PSČ
+1257. Spiegelau – tradiční sklářská obec a významné výchozí místo do národního parku — PSČ
+1258. Neuschönau – významná turistická obec a vstupní brána k návštěvnickému centru Lusen — PSČ
+1259. Mauth – pohraniční obec v Bavorském lese s historickou tradicí a vazbou na staré obchodní stezky — PSČ
+1260. Finsterau a Freilichtmuseum Finsterau – pohraniční sídlo a muzeum v přírodě s historickými usedlostmi, dílnami a tradiční architekturou Bavorského lesa — PSČ
+1261. Dreisessel a kamenné moře – charakteristický horský masiv s rozsáhlými žulovými skalními útvary a geologickými zvláštnostmi — PSČ
 1262. Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví
-1263. Bad Abbach – historické lázeňské město na Dunaji s termální tradicí a pozůstatky hradu
+1263. Bad Abbach – historické lázeňské město na Dunaji s termální tradicí a pozůstatky hradu — PSČ
 1264. Kelheim – okresní město na soutoku Dunaje a Altmühlu s historickým centrem
-1265. Mainburg – významné město v srdci chmelařské oblasti Hallertau
-1266. Neustadt an der Donau – historické město spojené s římským dědictvím a lázeňskou oblastí Bad Gögging
-1267. Riedenburg – město tří hradů v malebném údolí Altmühlu
-1268. Essing – mimořádně malebný historický trh v údolí Altmühlu, sevřený vápencovými skalami
-1269. Langquaid – historické tržní městečko s dochovaným centrem a regionálním významem
+1265. Mainburg – významné město v srdci chmelařské oblasti Hallertau — PSČ
+1266. Neustadt an der Donau – historické město spojené s římským dědictvím a lázeňskou oblastí Bad Gögging — PSČ
+1267. Riedenburg – město tří hradů v malebném údolí Altmühlu — PSČ
+1268. Essing – mimořádně malebný historický trh v údolí Altmühlu, sevřený vápencovými skalami — PSČ
+1269. Langquaid – historické tržní městečko s dochovaným centrem a regionálním významem — PSČ
 1270. Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem
-1271. Römerkastell Abusina v Einingu – pozůstatky římského pohraničního kastelu, součást světového dědictví UNESCO Dunajský limes
-1272. Rottenburg an der Laaber – historické město s tradičním centrem a regionálním významem
-1273. Vilsbiburg – historické město na řece Vils s městským centrem a poutní tradicí
-1274. Geisenhausen – historické tržní městečko s výrazným kostelem sv. Martina
-1275. Velden – historické tržní městečko v údolí Vils s tradičním náměstím
-1276. Pfeffenhausen – historické tržní městečko v oblasti Hallertau
-1277. Ergoldsbach – významný historický trh mezi Landshutem a Regensburgem
-1278. Essenbach – významné sídlo v údolí Isaru s historickými kořeny
-1279. Schloss Kronwinkl – historický hradní a zámecký areál nad údolím Isaru u obce Eching
-1280. Wallfahrtskirche Mariä Himmelfahrt Heiligenbrunn – významné poutní místo s barokním kostelem a dlouhou tradicí
+1271. Römerkastell Abusina v Einingu – pozůstatky římského pohraničního kastelu, součást světového dědictví UNESCO Dunajský limes — PSČ
+1272. Rottenburg an der Laaber – historické město s tradičním centrem a regionálním významem — PSČ
+1273. Vilsbiburg – historické město na řece Vils s městským centrem a poutní tradicí — PSČ
+1274. Geisenhausen – historické tržní městečko s výrazným kostelem sv. Martina — PSČ
+1275. Velden – historické tržní městečko v údolí Vils s tradičním náměstím — PSČ
+1276. Pfeffenhausen – historické tržní městečko v oblasti Hallertau — PSČ
+1277. Ergoldsbach – významný historický trh mezi Landshutem a Regensburgem — PSČ
+1278. Essenbach – významné sídlo v údolí Isaru s historickými kořeny — PSČ
+1279. Schloss Kronwinkl – historický hradní a zámecký areál nad údolím Isaru u obce Eching — PSČ
+1280. Wallfahrtskirche Mariä Himmelfahrt Heiligenbrunn – významné poutní místo s barokním kostelem a dlouhou tradicí — PSČ
 1281. Landshut – historické město na Isaru a správní centrum Dolního Bavorska
 1282. Passau – historické město na soutoku Dunaje, Innu a Ilzu, známé barokním centrem a dómem sv. Štěpána
 1283. Passau – Dom St. Stephan – monumentální barokní katedrála v historickém centru města, proslulá mimořádnými chrámovými varhanami
 1284. Passau – Veste Oberhaus – rozsáhlá středověká pevnost na Georgsbergu nad Dunajem s muzeem a panoramatickým výhledem na město
-1285. Passau – Dreiflüsseeck – ikonické místo soutoku Dunaje, Innu a Ilzu
-1286. Passau – Altes Rathaus – historická radnice s věží, freskami a povodňovými značkami na nábřeží Dunaje
-1287. Passau – Wallfahrtskirche Mariahilf – významný poutní kostel a klášterní areál nad údolím Innu s krytým poutním schodištěm
+1285. Passau – Dreiflüsseeck – ikonické místo soutoku Dunaje, Innu a Ilzu — PSČ
+1286. Passau – Altes Rathaus – historická radnice s věží, freskami a povodňovými značkami na nábřeží Dunaje — PSČ
+1287. Passau – Wallfahrtskirche Mariahilf – významný poutní kostel a klášterní areál nad údolím Innu s krytým poutním schodištěm — PSČ
 1288. Vilshofen an der Donau – největší město okresu Passau, historické centrum na Dunaji a významná poloha na soutoku Vilsu a Dunaje
-1289. Pocking – významné město v jižní části okresu s historickým centrem a regionální identitou oblasti Rottal
-1290. Hauzenberg – město v Bavorském lese s žulovou historií, tradičním centrem a charakteristickou krajinou
-1291. Bad Griesbach im Rottal – historické město v oblasti Rottal s lázeňskou tradicí a venkovským kulturním zázemím
-1292. Fürstenzell – historické tržní městečko s výrazným bývalým cisterciáckým klášterním areálem a barokním dědictvím
+1289. Pocking – významné město v jižní části okresu s historickým centrem a regionální identitou oblasti Rottal — PSČ
+1290. Hauzenberg – město v Bavorském lese s žulovou historií, tradičním centrem a charakteristickou krajinou — PSČ
+1291. Bad Griesbach im Rottal – historické město v oblasti Rottal s lázeňskou tradicí a venkovským kulturním zázemím — PSČ
+1292. Fürstenzell – historické tržní městečko s výrazným bývalým cisterciáckým klášterním areálem a barokním dědictvím — PSČ
 1293. Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra
-1294. Tittling – historické tržní městečko v Bavorském lese s tradičním centrem a regionální historií
-1295. Hutthurm – historické tržní městečko severně od Pasova s tradičním centrem a významem pro okolní venkovskou oblast
-1296. Aldersbach – historické tržní městečko s bývalým cisterciáckým Kloster Aldersbach a mimořádnou barokní Asamkirche
-1297. Kößlarn – historické tržní městečko s mimořádně zachovalou opevněnou Kirchenburg Kößlarn a poutní tradicí
+1294. Tittling – historické tržní městečko v Bavorském lese s tradičním centrem a regionální historií — PSČ
+1295. Hutthurm – historické tržní městečko severně od Pasova s tradičním centrem a významem pro okolní venkovskou oblast — PSČ
+1296. Aldersbach – historické tržní městečko s bývalým cisterciáckým Kloster Aldersbach a mimořádnou barokní Asamkirche — PSČ
+1297. Kößlarn – historické tržní městečko s mimořádně zachovalou opevněnou Kirchenburg Kößlarn a poutní tradicí — PSČ
 1298. Eggenfelden – největší město okresu Rottal-Inn s historickým centrem a výraznou sakrální architekturou
 1299. Pfarrkirchen – okresní město s historickým centrem a poutním areálem Gartlberg
-1300. Simbach am Inn – pohraniční město na Innu s historickým centrem a vazbou na sousední Braunau
-1301. Arnstorf – historické tržní městečko s tradičním centrem a zámeckými areály
-1302. Gangkofen – historické tržní městečko s tradičním centrem a sakrálními památkami
-1303. Bad Birnbach – historické tržní městečko v krajině Rottalu s tradiční bavorskou architekturou
-1304. Triftern – historické tržní městečko v kopcovité krajině Rottalu
-1305. Wallfahrtskirche Gartlberg – výrazný barokní poutní kostel na návrší nad Pfarrkirchen
-1306. Schloss Mariakirchen – historický zámecký areál v Mariakirchen u Arnstorfu
-1307. Wasserschloss Schönau – historický vodní zámek s parkovým areálem v Schönau
-1308. Wallfahrtskirche Anzenberg – výrazný poutní kostel v malé venkovské lokalitě Anzenberg u Massingu
+1300. Simbach am Inn – pohraniční město na Innu s historickým centrem a vazbou na sousední Braunau — PSČ
+1301. Arnstorf – historické tržní městečko s tradičním centrem a zámeckými areály — PSČ
+1302. Gangkofen – historické tržní městečko s tradičním centrem a sakrálními památkami — PSČ
+1303. Bad Birnbach – historické tržní městečko v krajině Rottalu s tradiční bavorskou architekturou — PSČ
+1304. Triftern – historické tržní městečko v kopcovité krajině Rottalu — PSČ
+1305. Wallfahrtskirche Gartlberg – výrazný barokní poutní kostel na návrší nad Pfarrkirchen — PSČ
+1306. Schloss Mariakirchen – historický zámecký areál v Mariakirchen u Arnstorfu — PSČ
+1307. Wasserschloss Schönau – historický vodní zámek s parkovým areálem v Schönau — PSČ
+1308. Wallfahrtskirche Anzenberg – výrazný poutní kostel v malé venkovské lokalitě Anzenberg u Massingu — PSČ
 1309. Regen – okresní město na řece Schwarzer Regen s historickým centrem a výraznou polohou v Bavorském lese
 1310. Zwiesel – historické sklářské město s tradičním centrem a kostelem sv. Mikuláše
-1311. Viechtach – historické město v údolí řeky Schwarzer Regen, známé také geologickou lokalitou Großer Pfahl
+1311. Viechtach – historické město v údolí řeky Schwarzer Regen, známé také geologickou lokalitou Großer Pfahl — PSČ
 1312. Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií
 1313. Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy
-1314. Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa
-1315. Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu
+1314. Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa — PSČ
+1315. Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu — PSČ
 1316. Straubing – samostatné historické město na Dunaji s významným středověkým centrem, městskou věží a bohatým kulturním dědictvím
-1317. Bogen – největší město okresu Straubing-Bogen, historické centrum a významná poloha nad Dunajem
-1318. Geiselhöring – historické město v úrodné oblasti Gäuboden s tradičním centrem a sakrálními památkami
-1319. Mallersdorf-Pfaffenberg – historický tržní celek s výraznou klášterní dominantou a kulturním dědictvím
-1320. Sankt Englmar – horská obec v Bavorském lese s výraznou krajinou a připravenou návazností na místní turistickou stezku
-1321. Wallfahrtskirche Bogenberg – významný poutní kostel na výrazném návrší nad Dunajem s dlouhou mariánskou tradicí
-1322. Klosterkirche Oberalteich – monumentální barokní klášterní kostel bývalého benediktinského opatství u Bogenu
+1317. Bogen – největší město okresu Straubing-Bogen, historické centrum a významná poloha nad Dunajem — PSČ
+1318. Geiselhöring – historické město v úrodné oblasti Gäuboden s tradičním centrem a sakrálními památkami — PSČ
+1319. Mallersdorf-Pfaffenberg – historický tržní celek s výraznou klášterní dominantou a kulturním dědictvím — PSČ
+1320. Sankt Englmar – horská obec v Bavorském lese s výraznou krajinou a připravenou návazností na místní turistickou stezku — PSČ
+1321. Wallfahrtskirche Bogenberg – významný poutní kostel na výrazném návrší nad Dunajem s dlouhou mariánskou tradicí — PSČ
+1322. Klosterkirche Oberalteich – monumentální barokní klášterní kostel bývalého benediktinského opatství u Bogenu — PSČ
 1323. Amberg – samostatné historické město Horní Falce s mimořádně zachovalým středověkým centrem, městskými hradbami a gotickou architekturou
 1324. Sulzbach-Rosenberg – historické hornické a správní centrum Horní Falce se zachovalým starým městem a výrazným zámeckým areálem
-1325. Auerbach in der Oberpfalz – historické město na severozápadě okresu s tradičním centrem a kulturním dědictvím místní části Michelfeld
-1326. Vilseck – historické město s hradem Dagestein, městskými branami a dochovanými pozůstatky opevnění
-1327. Hirschau – historické město spojené s těžbou kaolinu a charakteristickou průmyslovou krajinou severovýchodní Horní Falce
-1328. Schnaittenbach – historické město v oblasti kaolinové těžby s tradičním centrem a regionální historií
-1329. Klosteranlage Michelfeld a Asamkirche – bývalý benediktinský klášter s významným barokním kostelem a výzdobou spojenou s Cosmasem Damianem Asamem
-1330. Klosterburg Kastl – monumentální románský klášterní a hradní areál na skalnatém ostrohu nad údolím Lauterach
-1331. Kloster Ensdorf a kostel sv. Jakuba – historický benediktinský klášterní areál s barokním kostelem a uměleckou tradicí rodiny Asamů
-1332. Burg Dagestein – středověký hrad ve Vilsecku s románským bergfriedem, dochovanými stavebními částmi a historickými malbami
+1325. Auerbach in der Oberpfalz – historické město na severozápadě okresu s tradičním centrem a kulturním dědictvím místní části Michelfeld — PSČ
+1326. Vilseck – historické město s hradem Dagestein, městskými branami a dochovanými pozůstatky opevnění — PSČ
+1327. Hirschau – historické město spojené s těžbou kaolinu a charakteristickou průmyslovou krajinou severovýchodní Horní Falce — PSČ
+1328. Schnaittenbach – historické město v oblasti kaolinové těžby s tradičním centrem a regionální historií — PSČ
+1329. Klosteranlage Michelfeld a Asamkirche – bývalý benediktinský klášter s významným barokním kostelem a výzdobou spojenou s Cosmasem Damianem Asamem — PSČ
+1330. Klosterburg Kastl – monumentální románský klášterní a hradní areál na skalnatém ostrohu nad údolím Lauterach — PSČ
+1331. Kloster Ensdorf a kostel sv. Jakuba – historický benediktinský klášterní areál s barokním kostelem a uměleckou tradicí rodiny Asamů — PSČ
+1332. Burg Dagestein – středověký hrad ve Vilsecku s románským bergfriedem, dochovanými stavebními částmi a historickými malbami — PSČ
 1333. Cham – okresní město Horní Falce s historickým náměstím, Biertorem, městskými věžemi a kostelem sv. Jakuba
-1334. Furth im Wald – historické pohraniční město s tradičním náměstím a kulturním dědictvím na česko-bavorské hranici
-1335. Bad Kötzting – historické lázeňské město s kostely, poutní tradicí a významnými místními slavnostmi
-1336. Roding – historické město na řece Regen s tradičním centrem a sakrálními památkami
-1337. Rötz – historické město pod vrchem Schwarzwihrberg s vazbou na zříceninu hradu Schwarzenburg
-1338. Waldmünchen – historické pohraniční město v podhůří Českého lesa s dochovaným centrem a okolní přírodou
-1339. Falkenstein – historický trh s výrazným hradem a zámeckým parkem s žulovými skalními útvary
-1340. Neukirchen beim Heiligen Blut – historické pohraniční poutní městečko s mariánskou poutní tradicí
-1341. Marienmünster Chammünster – významný historický kostelní areál s gotickým kostelem a raně středověkými kořeny
-1342. Biertor Cham – dochovaná středověká městská brána Chamu s příběhem proměny z Burgtoru na pivovarskou bránu a dramatickým poškozením v roce 1742
+1334. Furth im Wald – historické pohraniční město s tradičním náměstím a kulturním dědictvím na česko-bavorské hranici — PSČ
+1335. Bad Kötzting – historické lázeňské město s kostely, poutní tradicí a významnými místními slavnostmi — PSČ
+1336. Roding – historické město na řece Regen s tradičním centrem a sakrálními památkami — PSČ
+1337. Rötz – historické město pod vrchem Schwarzwihrberg s vazbou na zříceninu hradu Schwarzenburg — PSČ
+1338. Waldmünchen – historické pohraniční město v podhůří Českého lesa s dochovaným centrem a okolní přírodou — PSČ
+1339. Falkenstein – historický trh s výrazným hradem a zámeckým parkem s žulovými skalními útvary — PSČ
+1340. Neukirchen beim Heiligen Blut – historické pohraniční poutní městečko s mariánskou poutní tradicí — PSČ
+1341. Marienmünster Chammünster – významný historický kostelní areál s gotickým kostelem a raně středověkými kořeny — PSČ
+1342. Biertor Cham – dochovaná středověká městská brána Chamu s příběhem proměny z Burgtoru na pivovarskou bránu a dramatickým poškozením v roce 1742 — PSČ
 1343. Neumarkt in der Oberpfalz – velké okresní město s historickým náměstím, Münster St. Johannes, falckraběcím zámkem a výrazným kulturním dědictvím
 1344. Berching – mimořádně zachovalé středověké město s téměř kompletním městským opevněním, věžemi, branami a historickými uličkami
-1345. Dietfurt an der Altmühl – historické město v údolí Altmühlu, známé jako město sedmi údolí, s tradičním centrem a sakrálními památkami
-1346. Freystadt – historické město s opevněným centrem a významnou barokní poutní tradicí
-1347. Parsberg – historické město s dominantním hradním a zámeckým areálem a dědictvím někdejšího rytířského panství
-1348. Velburg – historické město v krajině Bavorského Jury s tradičním centrem, hradními pozůstatky a vápencovou krajinou
-1349. Breitenbrunn – historický trh v údolí Breitenbrunner Laber, obklopený krajinou vápencových kopců a lesů
-1350. Hohenfels – historický trh s venkovským charakterem a stopami někdejšího hradního a šlechtického dědictví
-1351. Lauterhofen – starobylé tržní sídlo na historických cestách mezi Norimberkem a Horní Falcí s tradičním centrem a sakrálními památkami
-1352. Lupburg – historický trh s výrazným hradem z 12. století nad obcí a dochovaným historickým jádrem
-1353. Postbauer-Heng – tržní obec na severu okresu s historickými místními částmi a polohou na okraji Norimberské pánve
-1354. Pyrbaum – historický trh s tradičním centrem a venkovskou kulturní krajinou severní části okresu
-1355. Burgruine Wolfstein – hradní zřícenina nad Neumarktem, poprvé písemně doložená roku 1120, s panoramatickými výhledy na město a okolní krajinu
-1356. Benediktinerabtei Plankstetten – benediktinské opatství u Berchingu s dlouhou duchovní tradicí, historickým klášterním areálem a významnou sakrální architekturou
-1357. Wallfahrtskirche Maria Hilf Freystadt – barokní poutní kostel z počátku 18. století s výraznou kupolí a uměleckou výzdobou spojenou s bratry Asamovými
-1358. Burg Parsberg – dochovaný hradní a zámecký areál, připomínající dějiny rytířského rodu Parsbergů a tvořící dominantu města
-1359. Wallfahrtskirche Maria Heil der Kranken am Habsberg – rokokový poutní kostel z 18. století na výrazném návrší s dlouhou poutní tradicí a výhledy do krajiny
-1360. Ludwig-Donau-Main-Kanal – historická vodní cesta z 19. století s dochovanými plavebními komorami a technickými památkami mezi Dunajem a Mohanem
+1345. Dietfurt an der Altmühl – historické město v údolí Altmühlu, známé jako město sedmi údolí, s tradičním centrem a sakrálními památkami — PSČ
+1346. Freystadt – historické město s opevněným centrem a významnou barokní poutní tradicí — PSČ
+1347. Parsberg – historické město s dominantním hradním a zámeckým areálem a dědictvím někdejšího rytířského panství — PSČ
+1348. Velburg – historické město v krajině Bavorského Jury s tradičním centrem, hradními pozůstatky a vápencovou krajinou — PSČ
+1349. Breitenbrunn – historický trh v údolí Breitenbrunner Laber, obklopený krajinou vápencových kopců a lesů — PSČ
+1350. Hohenfels – historický trh s venkovským charakterem a stopami někdejšího hradního a šlechtického dědictví — PSČ
+1351. Lauterhofen – starobylé tržní sídlo na historických cestách mezi Norimberkem a Horní Falcí s tradičním centrem a sakrálními památkami — PSČ
+1352. Lupburg – historický trh s výrazným hradem z 12. století nad obcí a dochovaným historickým jádrem — PSČ
+1353. Postbauer-Heng – tržní obec na severu okresu s historickými místními částmi a polohou na okraji Norimberské pánve — PSČ
+1354. Pyrbaum – historický trh s tradičním centrem a venkovskou kulturní krajinou severní části okresu — PSČ
+1355. Burgruine Wolfstein – hradní zřícenina nad Neumarktem, poprvé písemně doložená roku 1120, s panoramatickými výhledy na město a okolní krajinu — PSČ
+1356. Benediktinerabtei Plankstetten – benediktinské opatství u Berchingu s dlouhou duchovní tradicí, historickým klášterním areálem a významnou sakrální architekturou — PSČ
+1357. Wallfahrtskirche Maria Hilf Freystadt – barokní poutní kostel z počátku 18. století s výraznou kupolí a uměleckou výzdobou spojenou s bratry Asamovými — PSČ
+1358. Burg Parsberg – dochovaný hradní a zámecký areál, připomínající dějiny rytířského rodu Parsbergů a tvořící dominantu města — PSČ
+1359. Wallfahrtskirche Maria Heil der Kranken am Habsberg – rokokový poutní kostel z 18. století na výrazném návrší s dlouhou poutní tradicí a výhledy do krajiny — PSČ
+1360. Ludwig-Donau-Main-Kanal – historická vodní cesta z 19. století s dochovanými plavebními komorami a technickými památkami mezi Dunajem a Mohanem — PSČ
 1361. Neustadt an der Waldnaab – okresní město s historickým centrem, Lobkowiczkým zámkem a barokní zahradou
-1362. Vohenstrauß – historické město s renesančním zámkem Friedrichsburg a dochovaným městským jádrem
-1363. Windischeschenbach – historické město u údolí Waldnaabtal s výraznou místní částí Neuhaus
-1364. Pleystein – historické město s poutním kostelem na mimořádném křemencovém vrchu Kreuzberg
-1365. Grafenwöhr – historické město s výraznou vojenskou historií a charakteristickou vodárenskou věží
-1366. Eschenbach in der Oberpfalz – historické město s tradičním centrem u rybniční krajiny Großer Rußweiher
-1367. Neustadt am Kulm – malé historické město pod výrazným vulkanickým vrchem Rauher Kulm
-1368. Pressath – historické město v západní části okresu s tradičním městským centrem
-1369. Leuchtenberg – historický trh s dominantní hradní zříceninou Burg Leuchtenberg
-1370. Kloster Speinshart – významný barokní klášterní areál s mimořádným klášterním kostelem
+1362. Vohenstrauß – historické město s renesančním zámkem Friedrichsburg a dochovaným městským jádrem — PSČ
+1363. Windischeschenbach – historické město u údolí Waldnaabtal s výraznou místní částí Neuhaus — PSČ
+1364. Pleystein – historické město s poutním kostelem na mimořádném křemencovém vrchu Kreuzberg — PSČ
+1365. Grafenwöhr – historické město s výraznou vojenskou historií a charakteristickou vodárenskou věží — PSČ
+1366. Eschenbach in der Oberpfalz – historické město s tradičním centrem u rybniční krajiny Großer Rußweiher — PSČ
+1367. Neustadt am Kulm – malé historické město pod výrazným vulkanickým vrchem Rauher Kulm — PSČ
+1368. Pressath – historické město v západní části okresu s tradičním městským centrem — PSČ
+1369. Leuchtenberg – historický trh s dominantní hradní zříceninou Burg Leuchtenberg — PSČ
+1370. Kloster Speinshart – významný barokní klášterní areál s mimořádným klášterním kostelem — PSČ
 1371. KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti
-1372. Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou
+1372. Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou — PSČ
 1373. Regensburg – hlavní městská landing page historického města na Dunaji, s římským dědictvím, středověkým centrem a dvojím UNESCO
 1374. Dom St. Peter – samostatná SEO podstránka Regensburgu
 1375. Steinerne Brücke – samostatná SEO podstránka Regensburgu
-1376. Porta Praetoria – samostatná SEO podstránka Regensburgu
-1377. Altes Rathaus und Reichssaal – samostatná SEO podstránka Regensburgu
+1376. Porta Praetoria – samostatná SEO podstránka Regensburgu — PSČ
+1377. Altes Rathaus und Reichssaal – samostatná SEO podstránka Regensburgu — PSČ
 1378. Schloss St. Emmeram / Schloss Thurn und Taxis – samostatná SEO podstránka Regensburgu
-1379. Goliathhaus – samostatná SEO podstránka Regensburgu
-1380. document Neupfarrplatz – samostatná SEO podstránka Regensburgu
-1381. Schottenportal St. Jakob – samostatná SEO podstránka Regensburgu
-1382. Ostentor – samostatná SEO podstránka Regensburgu
-1383. Alte Kapelle – samostatná SEO podstránka Regensburgu
-1384. Dreieinigkeitskirche – samostatná SEO podstránka Regensburgu
-1385. document Niedermünster – samostatná SEO podstránka Regensburgu
-1386. Hemau – historické město na náhorní plošině Bavorského Jury s tradičním centrem a sakrálními památkami
-1387. Neutraubling – město s poválečným příběhem osídlení a proměnou někdejšího letištního prostoru
-1388. Wörth an der Donau – historické město nad Dunajem s výrazným zámeckým areálem
-1389. Donaustauf – historický trh pod Walhallou, se zříceninou středověkého hradu a významnou polohou nad Dunajem
-1390. Kallmünz – malebné historické městečko na soutoku Naabu a Vilsu s hradní dominantou
-1391. Laaber – historický trh v údolí Schwarze Laber s hradní zříceninou
-1392. Regenstauf – historický trh na řece Regen se Schlossbergem a vyhlídkovou věží
+1379. Goliathhaus – samostatná SEO podstránka Regensburgu — PSČ
+1380. document Neupfarrplatz – samostatná SEO podstránka Regensburgu — PSČ
+1381. Schottenportal St. Jakob – samostatná SEO podstránka Regensburgu — PSČ
+1382. Ostentor – samostatná SEO podstránka Regensburgu — PSČ
+1383. Alte Kapelle – samostatná SEO podstránka Regensburgu — PSČ
+1384. Dreieinigkeitskirche – samostatná SEO podstránka Regensburgu — PSČ
+1385. document Niedermünster – samostatná SEO podstránka Regensburgu — PSČ
+1386. Hemau – historické město na náhorní plošině Bavorského Jury s tradičním centrem a sakrálními památkami — PSČ
+1387. Neutraubling – město s poválečným příběhem osídlení a proměnou někdejšího letištního prostoru — PSČ
+1388. Wörth an der Donau – historické město nad Dunajem s výrazným zámeckým areálem — PSČ
+1389. Donaustauf – historický trh pod Walhallou, se zříceninou středověkého hradu a významnou polohou nad Dunajem — PSČ
+1390. Kallmünz – malebné historické městečko na soutoku Naabu a Vilsu s hradní dominantou — PSČ
+1391. Laaber – historický trh v údolí Schwarze Laber s hradní zříceninou — PSČ
+1392. Regenstauf – historický trh na řece Regen se Schlossbergem a vyhlídkovou věží — PSČ
 1393. Walhalla – monumentální klasicistní síň slávy nad Dunajem, vybudovaná bavorským králem Ludvíkem I.
-1394. Burg Wolfsegg – výjimečně zachovalý středověký hrad s příběhy šlechtických rodů a místními pověstmi
-1395. Burgruine Donaustauf – rozsáhlá středověká hradní zřícenina na kopci nad Dunajem
-1396. Burgruine Kallmünz – hradní zřícenina nad soutokem Naabu a Vilsu s výraznou středověkou a válečnou historií
-1397. Kloster Pielenhofen – bývalý cisterciácký klášter s výrazným barokním kostelem a duchovní historií
-1398. Burgruine Brennberg – středověký hrad na žulovém návrší spojený s dějinami rodu Brennbergerů
-1399. Schloss Wörth an der Donau – historický zámecký komplex nad Dunajem s kořeny ve středověkém hradě
-1400. Höllbachtal – Die Hölle – divoké chráněné údolí s mohutnými žulovými balvany, lesem a potokem
-1401. Kloster Frauenzell – bývalé benediktinské opatství s barokním kostelem a historií klášterního života
-1402. Burglengenfeld – historické město nad Naabou s výrazným hradem a zachovalým městským jádrem
-1403. Maxhütte-Haidhof – město s průmyslovou historií spojenou s někdejší železárnou Maxhütte
+1394. Burg Wolfsegg – výjimečně zachovalý středověký hrad s příběhy šlechtických rodů a místními pověstmi — PSČ
+1395. Burgruine Donaustauf – rozsáhlá středověká hradní zřícenina na kopci nad Dunajem — PSČ
+1396. Burgruine Kallmünz – hradní zřícenina nad soutokem Naabu a Vilsu s výraznou středověkou a válečnou historií — PSČ
+1397. Kloster Pielenhofen – bývalý cisterciácký klášter s výrazným barokním kostelem a duchovní historií — PSČ
+1398. Burgruine Brennberg – středověký hrad na žulovém návrší spojený s dějinami rodu Brennbergerů — PSČ
+1399. Schloss Wörth an der Donau – historický zámecký komplex nad Dunajem s kořeny ve středověkém hradě — PSČ
+1400. Höllbachtal – Die Hölle – divoké chráněné údolí s mohutnými žulovými balvany, lesem a potokem — PSČ
+1401. Kloster Frauenzell – bývalé benediktinské opatství s barokním kostelem a historií klášterního života — PSČ
+1402. Burglengenfeld – historické město nad Naabou s výrazným hradem a zachovalým městským jádrem — PSČ
+1403. Maxhütte-Haidhof – město s průmyslovou historií spojenou s někdejší železárnou Maxhütte — PSČ
 1404. Nabburg – mimořádně zachovalé středověké město s hradbami, branami a gotickým kostelem
-1405. Neunburg vorm Wald – historické město s městským opevněním, hradem a kulturní tradicí
-1406. Nittenau – historické město na řece Regen s vazbami na okolní hrady a říční krajinu
-1407. Oberviechtach – historické město spojené s hornickou minulostí a tradicí těžby zlata
-1408. Pfreimd – historické město na soutoku řek Pfreimd a Naab s významnými sakrálními památkami
-1409. Schönsee – historické pohraniční město v krajině Hornofalckého lesa
+1405. Neunburg vorm Wald – historické město s městským opevněním, hradem a kulturní tradicí — PSČ
+1406. Nittenau – historické město na řece Regen s vazbami na okolní hrady a říční krajinu — PSČ
+1407. Oberviechtach – historické město spojené s hornickou minulostí a tradicí těžby zlata — PSČ
+1408. Pfreimd – historické město na soutoku řek Pfreimd a Naab s významnými sakrálními památkami — PSČ
+1409. Schönsee – historické pohraniční město v krajině Hornofalckého lesa — PSČ
 1410. Schwandorf – Große Kreisstadt s historickým centrem, Blasturmem a dědictvím hornictví a průmyslu
-1411. Teublitz – historické město na jihu okresu s tradičním centrem a zámeckým dědictvím
-1412. Bruck in der Oberpfalz – historický trh v údolí řeky, s tradičním centrem a regionální historií
-1413. Schwarzenfeld – historický trh na řece Naab s významnými sakrálními památkami
-1414. Oberpfälzer Freilandmuseum Neusath-Perschen – muzeum v přírodě představující historickou venkovskou architekturu a život Horní Falce
-1415. Burg Haus Murach – středověký hradní areál nad krajinou u Oberviechtachu
-1416. Burg Stockenfels – romantická hradní zřícenina nad údolím řeky Regen, opředená pověstmi
-1417. Burg Trausnitz im Tal – historický hradní areál v údolí řeky Pfreimd
-1418. Historische Felsenkeller Schwandorf – rozsáhlý historický systém podzemních sklepů spojený s pivovarnictvím a skladováním
-1419. Schloss Guteneck – historický zámecký areál s gotickými kořeny a pozdějšími stavebními úpravami
-1420. Bärnau – historické pohraniční město s dlouhou tradicí řemesel a obchodních cest mezi Bavorskem a Čechami
-1421. Erbendorf – historické město na úpatí Steinwaldu s hornickou minulostí a tradičním městským centrem
-1422. Kemnath – historické město s dochovaným centrem, městskými branami a polohou mezi rybniční krajinou a Steinwaldem
-1423. Mitterteich – město spojené s tradiční výrobou porcelánu a keramiky a průmyslovou historií regionu
+1411. Teublitz – historické město na jihu okresu s tradičním centrem a zámeckým dědictvím — PSČ
+1412. Bruck in der Oberpfalz – historický trh v údolí řeky, s tradičním centrem a regionální historií — PSČ
+1413. Schwarzenfeld – historický trh na řece Naab s významnými sakrálními památkami — PSČ
+1414. Oberpfälzer Freilandmuseum Neusath-Perschen – muzeum v přírodě představující historickou venkovskou architekturu a život Horní Falce — PSČ
+1415. Burg Haus Murach – středověký hradní areál nad krajinou u Oberviechtachu — PSČ
+1416. Burg Stockenfels – romantická hradní zřícenina nad údolím řeky Regen, opředená pověstmi — PSČ
+1417. Burg Trausnitz im Tal – historický hradní areál v údolí řeky Pfreimd — PSČ
+1418. Historische Felsenkeller Schwandorf – rozsáhlý historický systém podzemních sklepů spojený s pivovarnictvím a skladováním — PSČ
+1419. Schloss Guteneck – historický zámecký areál s gotickými kořeny a pozdějšími stavebními úpravami — PSČ
+1420. Bärnau – historické pohraniční město s dlouhou tradicí řemesel a obchodních cest mezi Bavorskem a Čechami — PSČ
+1421. Erbendorf – historické město na úpatí Steinwaldu s hornickou minulostí a tradičním městským centrem — PSČ
+1422. Kemnath – historické město s dochovaným centrem, městskými branami a polohou mezi rybniční krajinou a Steinwaldem — PSČ
+1423. Mitterteich – město spojené s tradiční výrobou porcelánu a keramiky a průmyslovou historií regionu — PSČ
 1424. Tirschenreuth – okresní město s historickým centrem a jedinečnou tradicí rybníkářství v krajině Stiftlandu
-1425. Waldershof – město na okraji přírodního parku Steinwald s vazbami na historické hrady a žulovou krajinu
-1426. Waldsassen – historické město Stiftlandu s mimořádným cisterciáckým klášterním dědictvím
-1427. Bad Neualbenreuth – historický pohraniční trh ve Stiftlandu s tradiční venkovskou architekturou
-1428. Falkenberg – malebný historický trh sevřený kolem středověkého hradu nad řekou Waldnaab
-1429. Burg Falkenberg – středověký hrad nad obcí s historií sahající do 12. století a významnou vazbou na dějiny Stiftlandu
+1425. Waldershof – město na okraji přírodního parku Steinwald s vazbami na historické hrady a žulovou krajinu — PSČ
+1426. Waldsassen – historické město Stiftlandu s mimořádným cisterciáckým klášterním dědictvím — PSČ
+1427. Bad Neualbenreuth – historický pohraniční trh ve Stiftlandu s tradiční venkovskou architekturou — PSČ
+1428. Falkenberg – malebný historický trh sevřený kolem středověkého hradu nad řekou Waldnaab — PSČ
+1429. Burg Falkenberg – středověký hrad nad obcí s historií sahající do 12. století a významnou vazbou na dějiny Stiftlandu — PSČ
 1430. Stiftsbasilika und Kloster Waldsassen – monumentální barokní klášterní areál s mimořádným interiérem baziliky a cisterciáckou historií
-1431. Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice
-1432. Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny
+1431. Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice — PSČ
+1432. Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny — PSČ
 1433. Weiden in der Oberpfalz – samostatné statutární město Horní Falce s historickým centrem, renesančním Altem Rathaus, kostely a tradicí výroby porcelánu a skla
-1434. Baunach – historické městečko na soutoku několika řek s tradičním náměstím a starými měšťanskými domy
-1435. Hallstadt – historické město severně od Bambergu s dlouhou tradicí osídlení v údolí Mohanu
-1436. Scheßlitz – historické město na okraji Fränkische Schweiz, obklopené hrady, skalami a poutními místy
-1437. Schlüsselfeld – historické město s městskými branami, tradičním centrem a vazbou na staré obchodní cesty
-1438. Ebrach – historický trh spojený s významným cisterciáckým klášterním dědictvím
+1434. Baunach – historické městečko na soutoku několika řek s tradičním náměstím a starými měšťanskými domy — PSČ
+1435. Hallstadt – historické město severně od Bambergu s dlouhou tradicí osídlení v údolí Mohanu — PSČ
+1436. Scheßlitz – historické město na okraji Fränkische Schweiz, obklopené hrady, skalami a poutními místy — PSČ
+1437. Schlüsselfeld – historické město s městskými branami, tradičním centrem a vazbou na staré obchodní cesty — PSČ
+1438. Ebrach – historický trh spojený s významným cisterciáckým klášterním dědictvím — PSČ
 1439. Bamberg – hlavní městská landing page historického města zapsaného na seznamu UNESCO World Heritage v roce 1993
 1440. Bamberger Dom St. Peter und St. Georg – samostatná SEO podstránka Bambergu
 1441. Altes Rathaus Bamberg – samostatná SEO podstránka Bambergu
 1442. Neue Residenz Bamberg – samostatná SEO podstránka Bambergu
-1443. Alte Hofhaltung Bamberg – samostatná SEO podstránka Bambergu
-1444. Kloster St. Michael Bamberg – samostatná SEO podstránka Bambergu
-1445. Altenburg Bamberg – samostatná SEO podstránka Bambergu
+1443. Alte Hofhaltung Bamberg – samostatná SEO podstránka Bambergu — PSČ
+1444. Kloster St. Michael Bamberg – samostatná SEO podstránka Bambergu — PSČ
+1445. Altenburg Bamberg – samostatná SEO podstránka Bambergu — PSČ
 1446. Klein Venedig Bamberg – samostatná SEO podstránka Bambergu
-1447. Gärtnerstadt Bamberg – samostatná SEO podstránka Bambergu
-1448. Schloss Seehof – rokoková letní rezidence bamberských knížecích biskupů v Memmelsdorfu s parkem, kaskádami a zahradní architekturou
+1447. Gärtnerstadt Bamberg – samostatná SEO podstránka Bambergu — PSČ
+1448. Schloss Seehof – rokoková letní rezidence bamberských knížecích biskupů v Memmelsdorfu s parkem, kaskádami a zahradní architekturou — PSČ
 1449. Schloss Weißenstein Pommersfelden – mimořádný barokní zámecký komplex vybudovaný pro knížete-biskupa Lothara Franze von Schönborn
-1450. Ehemaliges Zisterzienserkloster Ebrach – významný cisterciácký klášter založený ve 12. století s monumentálním klášterním kostelem
-1451. Giechburg – středověký hrad na výrazném kopci nad krajinou u Scheßlitz, poprvé písemně doložený roku 1125
-1452. Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století
+1450. Ehemaliges Zisterzienserkloster Ebrach – významný cisterciácký klášter založený ve 12. století s monumentálním klášterním kostelem — PSČ
+1451. Giechburg – středověký hrad na výrazném kopci nad krajinou u Scheßlitz, poprvé písemně doložený roku 1125 — PSČ
+1452. Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století — PSČ
 1453. Bayreuth – hlavní městská landing page samostatného statutárního města Horních Frank, s markraběcí historií, barokním urbanismem a kulturním dědictvím
-1454. Hofgarten Bayreuth – volně přístupná historická zámecká zahrada v centru města, založená v 16. století a později rozšířená v markraběcí době
+1454. Hofgarten Bayreuth – volně přístupná historická zámecká zahrada v centru města, založená v 16. století a později rozšířená v markraběcí době — PSČ
 1455. Hofgarten Eremitage – volně přístupný historický park Markraběnky Vilemíny s alejemi, vodními prvky, grottami a romantickými zahradními stavbami
-1456. Barockgarten Schloss Birken – bezplatně přístupná obnovená barokní zahrada s historickým čajovým pavilonem
-1457. St. Georgen Bayreuth – samostatná SEO podstránka barokní městské čtvrti s Ordenskirche, Matrosengasse a dochovanou urbanistickou strukturou
-1458. Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou
-1459. Felsengarten Sanspareil – celoročně volně přístupná historická skalní zahrada s bizarními skalními útvary, jeskyněmi a romantickým zahradním divadlem
+1456. Barockgarten Schloss Birken – bezplatně přístupná obnovená barokní zahrada s historickým čajovým pavilonem — PSČ
+1457. St. Georgen Bayreuth – samostatná SEO podstránka barokní městské čtvrti s Ordenskirche, Matrosengasse a dochovanou urbanistickou strukturou — PSČ
+1458. Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou — PSČ
+1459. Felsengarten Sanspareil – celoročně volně přístupná historická skalní zahrada s bizarními skalními útvary, jeskyněmi a romantickým zahradním divadlem — PSČ
 1460. Markgräfliches Opernhaus Bayreuth – samostatná SEO podstránka města Bayreuth; mimořádně zachovalé barokní dvorní divadlo zapsané na seznam UNESCO World Heritage v roce 2012
-1461. Bad Berneck im Fichtelgebirge – historické lázeňské město s kolonádami, lázeňskými parky a hradními zříceninami
-1462. Betzenstein – malé historické město s městskou branou, věžemi a pozůstatky středověkého opevnění
-1463. Creußen – historické město proslulé tradiční kameninou a dochovaným městským jádrem
-1464. Gefrees – historické město na rozhraní Fichtelgebirge a franské krajiny
-1465. Goldkronach – historické hornické město spojené s těžbou zlata a geologickým dědictvím Fichtelgebirge
-1466. Hollfeld – historické centrum s charakteristickými barevnými domy, kostely a středověkou atmosférou
-1467. Pegnitz – historické město u pramenné oblasti řeky Pegnitz s tradičním centrem
+1461. Bad Berneck im Fichtelgebirge – historické lázeňské město s kolonádami, lázeňskými parky a hradními zříceninami — PSČ
+1462. Betzenstein – malé historické město s městskou branou, věžemi a pozůstatky středověkého opevnění — PSČ
+1463. Creußen – historické město proslulé tradiční kameninou a dochovaným městským jádrem — PSČ
+1464. Gefrees – historické město na rozhraní Fichtelgebirge a franské krajiny — PSČ
+1465. Goldkronach – historické hornické město spojené s těžbou zlata a geologickým dědictvím Fichtelgebirge — PSČ
+1466. Hollfeld – historické centrum s charakteristickými barevnými domy, kostely a středověkou atmosférou — PSČ
+1467. Pegnitz – historické město u pramenné oblasti řeky Pegnitz s tradičním centrem — PSČ
 1468. Pottenstein – historické město pod dominantním středověkým hradem v krajině Fränkische Schweiz
-1469. Waischenfeld – historické město s dominantou Steinerner Beutel a hradem nad údolím Wiesent
-1470. Plech – tržní obec v krajině franského Jura s tradičním venkovským jádrem
-1471. Schnabelwaid – historická tržní obec na starých regionálních dopravních cestách
-1472. Weidenberg – tržní obec se zachovalou historickou horní částí, tradičními domy a markraběcími stopami
-1473. Burg Pottenstein – středověký hrad nad městem, spojený také s pobytem svaté Alžběty Durynské
-1474. Burg Rabenstein – výrazný hradní areál nad údolím Ailsbachu s dlouhou šlechtickou historií
+1469. Waischenfeld – historické město s dominantou Steinerner Beutel a hradem nad údolím Wiesent — PSČ
+1470. Plech – tržní obec v krajině franského Jura s tradičním venkovským jádrem — PSČ
+1471. Schnabelwaid – historická tržní obec na starých regionálních dopravních cestách — PSČ
+1472. Weidenberg – tržní obec se zachovalou historickou horní částí, tradičními domy a markraběcími stopami — PSČ
+1473. Burg Pottenstein – středověký hrad nad městem, spojený také s pobytem svaté Alžběty Durynské — PSČ
+1474. Burg Rabenstein – výrazný hradní areál nad údolím Ailsbachu s dlouhou šlechtickou historií — PSČ
 1475. Coburg – hlavní městská landing page samostatného statutárního města Horních Frank, s vévodskou historií, historickým centrem a mimořádným souborem památek
 1476. Veste Coburg – samostatná SEO podstránka Coburgu; monumentální středověká pevnost a jedna z nejvýznamnějších hradních dominant Frank
 1477. Schloss Ehrenburg – samostatná SEO podstránka Coburgu; bývalá vévodská rezidence s výraznou novogotickou fasádou a bohatou panovnickou historií
-1478. Schloss Callenberg – samostatná SEO podstránka Coburgu; historické vévodské sídlo spojené s rodem Sachsen-Coburg und Gotha
-1479. Marktplatz und Rathaus Coburg – samostatná SEO podstránka Coburgu; historické náměstí s renesanční radnicí a měšťanskou architekturou
-1480. Morizkirche Coburg – samostatná SEO podstránka Coburgu; významný gotický městský kostel spojený s pobytem Martina Luthera
-1481. St. Augustin Coburg – samostatná SEO podstránka Coburgu; historický kostel s vévodskou hrobkou rodu Sachsen-Coburg und Gotha
-1482. Landestheater Coburg – samostatná SEO podstránka Coburgu; reprezentativní historická divadelní budova na Schlossplatz
-1483. Hofgarten Coburg – samostatná SEO podstránka Coburgu; historický park propojující centrum města s pevností Veste
-1484. Ketschentor Coburg – samostatná SEO podstránka Coburgu; dochovaná historická městská brána a součást někdejšího opevnění
-1485. Münzmeisterhaus Coburg – samostatná SEO podstránka Coburgu; významný historický měšťanský dům s hrázděnou architekturou
-1486. Bad Rodach – historické lázeňské město s náměstím, městskými domy a dlouhou tradicí lázeňství
-1487. Neustadt bei Coburg – historické město s řemeslnou a hračkářskou tradicí a kostelem Stadtkirche St. Georg
-1488. Rödental – město s vévodskou historií, zámkem Rosenau a klášterním dědictvím Mönchröden
-1489. Seßlach – mimořádně zachovalé středověké město s hradbami a historickými branami
-1490. Ahorn – obec s historickými zámeckými areály Hohenstein a Ahorn
-1491. Sonnefeld – obec s významným středověkým cisterciáckým klášterním dědictvím
-1492. Schloss Rosenau – novogotický vévodský zámek v Rödentalu, rodiště prince Alberta, obklopený anglickým krajinářským parkem
-1493. Schloss Hohenstein – výrazný historický zámecký areál v obci Ahorn
-1494. Schloss Ahorn – historické šlechtické sídlo v centru obce Ahorn
-1495. Schloss Tambach – historický zámecký areál s klášterními kořeny v části Tambach u Weitramsdorfu
+1478. Schloss Callenberg – samostatná SEO podstránka Coburgu; historické vévodské sídlo spojené s rodem Sachsen-Coburg und Gotha — PSČ
+1479. Marktplatz und Rathaus Coburg – samostatná SEO podstránka Coburgu; historické náměstí s renesanční radnicí a měšťanskou architekturou — PSČ
+1480. Morizkirche Coburg – samostatná SEO podstránka Coburgu; významný gotický městský kostel spojený s pobytem Martina Luthera — PSČ
+1481. St. Augustin Coburg – samostatná SEO podstránka Coburgu; historický kostel s vévodskou hrobkou rodu Sachsen-Coburg und Gotha — PSČ
+1482. Landestheater Coburg – samostatná SEO podstránka Coburgu; reprezentativní historická divadelní budova na Schlossplatz — PSČ
+1483. Hofgarten Coburg – samostatná SEO podstránka Coburgu; historický park propojující centrum města s pevností Veste — PSČ
+1484. Ketschentor Coburg – samostatná SEO podstránka Coburgu; dochovaná historická městská brána a součást někdejšího opevnění — PSČ
+1485. Münzmeisterhaus Coburg – samostatná SEO podstránka Coburgu; významný historický měšťanský dům s hrázděnou architekturou — PSČ
+1486. Bad Rodach – historické lázeňské město s náměstím, městskými domy a dlouhou tradicí lázeňství — PSČ
+1487. Neustadt bei Coburg – historické město s řemeslnou a hračkářskou tradicí a kostelem Stadtkirche St. Georg — PSČ
+1488. Rödental – město s vévodskou historií, zámkem Rosenau a klášterním dědictvím Mönchröden — PSČ
+1489. Seßlach – mimořádně zachovalé středověké město s hradbami a historickými branami — PSČ
+1490. Ahorn – obec s historickými zámeckými areály Hohenstein a Ahorn — PSČ
+1491. Sonnefeld – obec s významným středověkým cisterciáckým klášterním dědictvím — PSČ
+1492. Schloss Rosenau – novogotický vévodský zámek v Rödentalu, rodiště prince Alberta, obklopený anglickým krajinářským parkem — PSČ
+1493. Schloss Hohenstein – výrazný historický zámecký areál v obci Ahorn — PSČ
+1494. Schloss Ahorn – historické šlechtické sídlo v centru obce Ahorn — PSČ
+1495. Schloss Tambach – historický zámecký areál s klášterními kořeny v části Tambach u Weitramsdorfu — PSČ
 1496. Forchheim – okresní město s historickým centrem, hrázděnou radnicí, Kaiserpfalz a dochovaným městským opevněním
-1497. Ebermannstadt – historické město na řece Wiesent s tradičním centrem, hrázděnými domy a sakrálními památkami
-1498. Gräfenberg – historické město s tradičním náměstím a dochovaným městským charakterem na okraji Fränkische Schweiz
-1499. Eggolsheim – historická tržní obec v údolí Regnitz s tradiční zástavbou a sakrálními památkami
-1500. Egloffstein – historická tržní obec v údolí Trubach s dominantou středověkého hradu
+1497. Ebermannstadt – historické město na řece Wiesent s tradičním centrem, hrázděnými domy a sakrálními památkami — PSČ
+1498. Gräfenberg – historické město s tradičním náměstím a dochovaným městským charakterem na okraji Fränkische Schweiz — PSČ
+1499. Eggolsheim – historická tržní obec v údolí Regnitz s tradiční zástavbou a sakrálními památkami — PSČ
+1500. Egloffstein – historická tržní obec v údolí Trubach s dominantou středověkého hradu — PSČ
 1501. Gößweinstein – historické poutní městečko s hradem, bazilikou a výraznou polohou v krajině Fränkische Schweiz
-1502. Wallfahrtsbasilika Gößweinstein – samostatná SEO podstránka Gößweinsteinu; významná barokní poutní bazilika, dílo architekta Balthasara Neumanna
-1503. Burg Gößweinstein – samostatná SEO podstránka Gößweinsteinu; středověký hrad nad poutním městečkem s dominantní polohou nad údolím
-1504. Bad Steben – lázeňské městečko s historickým lázeňským parkem a architekturou tradičních bavorských lázní
-1505. Lichtenberg – historické městečko ve Frankenwaldu s dochovaným městským charakterem a dominantou hradní zříceniny
-1506. Münchberg – historické město s textilní a řemeslnou tradicí v severovýchodním Bavorsku
-1507. Naila – historické město ve Frankenwaldu s tradičním centrem a regionálním dědictvím
-1508. Schauenstein – historické městečko s hradem a výraznou polohou nad okolní krajinou
-1509. Schwarzenbach an der Saale – historické město na řece Saale s průmyslovou a řemeslnou minulostí
-1510. Schwarzenbach am Wald – městečko ve Frankenwaldu v krajině kolem vrchu Döbraberg
-1511. Helmbrechts – historické město s významnou textilní a řemeslnou tradicí
-1512. Burgruine Lichtenberg – zřícenina někdejšího hradu nad městečkem Lichtenberg, samostatná SEO podstránka města
+1502. Wallfahrtsbasilika Gößweinstein – samostatná SEO podstránka Gößweinsteinu; významná barokní poutní bazilika, dílo architekta Balthasara Neumanna — PSČ
+1503. Burg Gößweinstein – samostatná SEO podstránka Gößweinsteinu; středověký hrad nad poutním městečkem s dominantní polohou nad údolím — PSČ
+1504. Bad Steben – lázeňské městečko s historickým lázeňským parkem a architekturou tradičních bavorských lázní — PSČ
+1505. Lichtenberg – historické městečko ve Frankenwaldu s dochovaným městským charakterem a dominantou hradní zříceniny — PSČ
+1506. Münchberg – historické město s textilní a řemeslnou tradicí v severovýchodním Bavorsku — PSČ
+1507. Naila – historické město ve Frankenwaldu s tradičním centrem a regionálním dědictvím — PSČ
+1508. Schauenstein – historické městečko s hradem a výraznou polohou nad okolní krajinou — PSČ
+1509. Schwarzenbach an der Saale – historické město na řece Saale s průmyslovou a řemeslnou minulostí — PSČ
+1510. Schwarzenbach am Wald – městečko ve Frankenwaldu v krajině kolem vrchu Döbraberg — PSČ
+1511. Helmbrechts – historické město s významnou textilní a řemeslnou tradicí — PSČ
+1512. Burgruine Lichtenberg – zřícenina někdejšího hradu nad městečkem Lichtenberg, samostatná SEO podstránka města — PSČ
 1513. Hof – samostatné statutární město a historické centrum Horních Frank
-1514. Ludwigstraße und Biedermeierviertel Hof – dochovaný architektonický celek z období obnovy města po požáru roku 1823
-1515. Rathaus und Rathausturm Hof – historická radnice s renesanční věží, významná dominanta města
-1516. St. Michaeliskirche Hof – hlavní evangelický kostel města s historií sahající do středověku
-1517. St. Lorenzkirche Hof – nejstarší kostel města, písemně doložený již ve 13. století
-1518. Theater Hof – významná divadelní a kulturní instituce města s vlastním historickým příběhem
-1519. Bürgerpark Theresienstein Hof – rozsáhlý historický městský park s krajinářskou a zahradní hodnotou
+1514. Ludwigstraße und Biedermeierviertel Hof – dochovaný architektonický celek z období obnovy města po požáru roku 1823 — PSČ
+1515. Rathaus und Rathausturm Hof – historická radnice s renesanční věží, významná dominanta města — PSČ
+1516. St. Michaeliskirche Hof – hlavní evangelický kostel města s historií sahající do středověku — PSČ
+1517. St. Lorenzkirche Hof – nejstarší kostel města, písemně doložený již ve 13. století — PSČ
+1518. Theater Hof – významná divadelní a kulturní instituce města s vlastním historickým příběhem — PSČ
+1519. Bürgerpark Theresienstein Hof – rozsáhlý historický městský park s krajinářskou a zahradní hodnotou — PSČ
 1520. Kronach – historické okresní město s mimořádně zachovalým centrem, rodiště malíře Lucase Cranacha staršího
-1521. Ludwigsstadt – historické pohraniční město na severu Frankenwaldu s tradičním centrem a železniční historií
-1522. Mitwitz – historický tržní městys s výraznou šlechtickou historií a vodním zámkem
-1523. Küps – historický tržní městys s pozoruhodným souborem šlechtických sídel a zámků
-1524. Wallenfels – historické město ve Frankenwaldu s tradicí voroplavby a dřevařského hospodářství
-1525. Teuschnitz – historické městečko ve Frankenwaldu s vlastní správní a církevní minulostí
+1521. Ludwigsstadt – historické pohraniční město na severu Frankenwaldu s tradičním centrem a železniční historií — PSČ
+1522. Mitwitz – historický tržní městys s výraznou šlechtickou historií a vodním zámkem — PSČ
+1523. Küps – historický tržní městys s pozoruhodným souborem šlechtických sídel a zámků — PSČ
+1524. Wallenfels – historické město ve Frankenwaldu s tradicí voroplavby a dřevařského hospodářství — PSČ
+1525. Teuschnitz – historické městečko ve Frankenwaldu s vlastní správní a církevní minulostí — PSČ
 1526. Festung Rosenberg – rozsáhlá raně novověká pevnost nad Kronachem, významná obranná stavba někdejšího bamberského knížecího biskupství
-1527. Burg Lauenstein – středověký hrad nad údolím Loquitz u Ludwigsstadtu, s výraznou pohraniční a šlechtickou historií
-1528. Wasserschloss Mitwitz – významný vodní zámek spojený s rodem von Würtzburg a dějinami šlechty v Horních Frankách
-1529. Heunischenburg – archeologické opevnění z pozdní doby bronzové u Gehülz, mimořádná památka evropského pravěku
+1527. Burg Lauenstein – středověký hrad nad údolím Loquitz u Ludwigsstadtu, s výraznou pohraniční a šlechtickou historií — PSČ
+1528. Wasserschloss Mitwitz – významný vodní zámek spojený s rodem von Würtzburg a dějinami šlechty v Horních Frankách — PSČ
+1529. Heunischenburg – archeologické opevnění z pozdní doby bronzové u Gehülz, mimořádná památka evropského pravěku — PSČ
 1530. Kulmbach – historické okresní město na soutoku Červeného a Bílého Mohanu s dochovaným centrem a markraběcí historií
-1531. Thurnau – historický tržní městys s dochovaným centrem, zámeckým areálem a významným sakrálním dědictvím
-1532. Stadtsteinach – historické město v údolí Steinach s městským dědictvím a vazbou na okolní přírodní krajinu
-1533. Neudrossenfeld – historická obec s markraběcím zámeckým areálem a barokní zahradní architekturou
+1531. Thurnau – historický tržní městys s dochovaným centrem, zámeckým areálem a významným sakrálním dědictvím — PSČ
+1532. Stadtsteinach – historické město v údolí Steinach s městským dědictvím a vazbou na okolní přírodní krajinu — PSČ
+1533. Neudrossenfeld – historická obec s markraběcím zámeckým areálem a barokní zahradní architekturou — PSČ
 1534. Plassenburg Kulmbach – mohutná renesanční pevnost Hohenzollernů nad městem Kulmbach, významná památka německých dějin
-1535. Schloss Thurnau – rozsáhlý historický zámecký komplex s nádvořími a unikátním krytým mostem ke kostelu
-1536. Burg Zwernitz – středověký hrad na dolomitové skále u Wonsees, písemně doložený již v roce 1156
-1537. Wallfahrtsbasilika Marienweiher – významný mariánský poutní kostel a historické poutní místo v Marktleugastu
-1538. Ehemaliges Zisterzienserkloster Himmelkron – bývalý cisterciácký klášter s pozdně gotickým chórem a mimořádnou sochařskou výzdobou
-1539. Schloss und Terrassengärten Neudrossenfeld – historický zámecký areál s barokními terasovými zahradami a markraběcí historií
-1540. Steinachklamm – výrazná přírodní soutěska řeky Steinach a geologicky cenná přírodní památka u Stadtsteinachu
+1535. Schloss Thurnau – rozsáhlý historický zámecký komplex s nádvořími a unikátním krytým mostem ke kostelu — PSČ
+1536. Burg Zwernitz – středověký hrad na dolomitové skále u Wonsees, písemně doložený již v roce 1156 — PSČ
+1537. Wallfahrtsbasilika Marienweiher – významný mariánský poutní kostel a historické poutní místo v Marktleugastu — PSČ
+1538. Ehemaliges Zisterzienserkloster Himmelkron – bývalý cisterciácký klášter s pozdně gotickým chórem a mimořádnou sochařskou výzdobou — PSČ
+1539. Schloss und Terrassengärten Neudrossenfeld – historický zámecký areál s barokními terasovými zahradami a markraběcí historií — PSČ
+1540. Steinachklamm – výrazná přírodní soutěska řeky Steinach a geologicky cenná přírodní památka u Stadtsteinachu — PSČ
 1541. Lichtenfels – historické okresní město Horních Frank, známé košíkářskou tradicí, zachovalým centrem a barokní radnicí
 1542. Bad Staffelstein – historické lázeňské město v údolí Mohanu, obklopené významnými poutními, klášterními a přírodními památkami
-1543. Weismain – historické městečko na okraji franského Jury s tradičním centrem a vazbou na krajinu Kleinziegenfelder Tal
-1544. Burgkunstadt – historické město na Mohanu s tradičním centrem, radnicí a dlouhou obchodní a řemeslnou minulostí
+1543. Weismain – historické městečko na okraji franského Jury s tradičním centrem a vazbou na krajinu Kleinziegenfelder Tal — PSČ
+1544. Burgkunstadt – historické město na Mohanu s tradičním centrem, radnicí a dlouhou obchodní a řemeslnou minulostí — PSČ
 1545. Wallfahrtsbasilika Vierzehnheiligen – významná barokní poutní bazilika navržená Balthasarem Neumannem, jedna z nejvýznamnějších církevních staveb Frank
 1546. Kloster Banz – bývalé benediktinské opatství nad údolím Mohanu, mimořádný barokní klášterní komplex
-1547. Staffelberg – výrazná stolová hora nad Bad Staffelsteinem, významné keltské archeologické naleziště a přírodní vyhlídková dominanta
-1548. Kleinziegenfelder Tal – malebné vápencové údolí s výraznými skalními útvary, loukami a přírodními scenériemi franského Jury
+1547. Staffelberg – výrazná stolová hora nad Bad Staffelsteinem, významné keltské archeologické naleziště a přírodní vyhlídková dominanta — PSČ
+1548. Kleinziegenfelder Tal – malebné vápencové údolí s výraznými skalními útvary, loukami a přírodními scenériemi franského Jury — PSČ
 1549. Wunsiedel – historické okresní město s klasicistním centrem, stopami středověkého opevnění a kulturním odkazem Jeana Paula
-1550. Marktredwitz – historické město Egerlandu s výrazným náměstím, starou radnicí a tradicí obchodního pohraničního sídla
-1551. Selb – město porcelánu s osobitou průmyslovou architekturou, porcelánovým uměním ve veřejném prostoru a designovým dědictvím
-1552. Arzberg – historické město s pozoruhodnou opevněnou Kirchenburg a kulturní krajinou údolí Röslau
-1553. Hohenberg an der Eger – historické pohraniční městečko s výrazným středověkým hradem nad údolím Ohře
-1554. Thierstein – historické městečko s dominantní hradní zříceninou a dochovaným charakterem starého sídla
-1555. Kirchenlamitz – historické město na úpatí Epprechtsteinu s tradicí zpracování žuly a osobitou krajinou severního Fichtelgebirge
-1556. Weißenstadt – historické město s tradiční zástavbou, starými hospodářskými sklepy a kulturní krajinou horního údolí Ohře
+1550. Marktredwitz – historické město Egerlandu s výrazným náměstím, starou radnicí a tradicí obchodního pohraničního sídla — PSČ
+1551. Selb – město porcelánu s osobitou průmyslovou architekturou, porcelánovým uměním ve veřejném prostoru a designovým dědictvím — PSČ
+1552. Arzberg – historické město s pozoruhodnou opevněnou Kirchenburg a kulturní krajinou údolí Röslau — PSČ
+1553. Hohenberg an der Eger – historické pohraniční městečko s výrazným středověkým hradem nad údolím Ohře — PSČ
+1554. Thierstein – historické městečko s dominantní hradní zříceninou a dochovaným charakterem starého sídla — PSČ
+1555. Kirchenlamitz – historické město na úpatí Epprechtsteinu s tradicí zpracování žuly a osobitou krajinou severního Fichtelgebirge — PSČ
+1556. Weißenstadt – historické město s tradiční zástavbou, starými hospodářskými sklepy a kulturní krajinou horního údolí Ohře — PSČ
 1557. Luisenburg-Felsenlabyrinth – mimořádné žulové skalní město a Národní přírodní památka s jedinečným geologickým i kulturním příběhem
-1558. Katharinenberg bei Wunsiedel – pozůstatky středověkého poutního kostela sv. Kateřiny a historická parková krajina na výrazném vrchu
+1558. Katharinenberg bei Wunsiedel – pozůstatky středověkého poutního kostela sv. Kateřiny a historická parková krajina na výrazném vrchu — PSČ
 1559. Rothenburg ob der Tauber – mimořádně zachovalé středověké město s městskými hradbami, věžemi, branami a jedinečným historickým centrem
 1560. Dinkelsbühl – výjimečně dochované středověké město s hradbami, městskými branami a pozoruhodným kostelem sv. Jiří
-1561. Feuchtwangen – historické město s bývalým benediktinským klášterem, románským ambitem a významným tržištěm
-1562. Wolframs-Eschenbach – opevněné středověké město s historickými branami a kulturním odkazem básníka Wolframa von Eschenbach
-1563. Herrieden – historické město s klášterními kořeny, kolegiátním kostelem a dochovaným historickým jádrem v údolí Altmühl
-1564. Festung Lichtenau – mohutná renesanční pevnost spojená s dějinami svobodného říšského města Norimberku
+1561. Feuchtwangen – historické město s bývalým benediktinským klášterem, románským ambitem a významným tržištěm — PSČ
+1562. Wolframs-Eschenbach – opevněné středověké město s historickými branami a kulturním odkazem básníka Wolframa von Eschenbach — PSČ
+1563. Herrieden – historické město s klášterními kořeny, kolegiátním kostelem a dochovaným historickým jádrem v údolí Altmühl — PSČ
+1564. Festung Lichtenau – mohutná renesanční pevnost spojená s dějinami svobodného říšského města Norimberku — PSČ
 1565. Römerpark Ruffenhofen – archeologická lokalita římského vojenského tábora na hranici římského Limes, součást světového dědictví UNESCO
 1566. Ansbach – historické rezidenční město markrabat z rodu Hohenzollernů s barokním centrem a významným kulturním dědictvím
 1567. Residenz Ansbach – barokní markraběcí rezidence s reprezentativními sály, slavnostními interiéry a výzdobou Carla Carloneho
-1568. St. Gumbertus Ansbach – významný kolegiátní kostel s kořeny v raně středověkém klášteře, knížecí hrobkou a bohatou stavební historií
-1569. Hofgarten Ansbach und Orangerie – historická barokní zahrada s reprezentativní oranžerií a pozdějšími krajinářskými úpravami
-1570. St. Johannis Ansbach – historický městský kostel s pozdně středověkým původem a významnou rolí v duchovních dějinách Ansbachu
-1571. Markgräfliche Hofkanzlei Ansbach – reprezentativní historická budova někdejší markraběcí správy a součást rezidenčního urbanismu města
-1572. Synagoge Ansbach – výjimečně dochovaná barokní synagoga z 18. století, významná památka dějin židovské komunity ve městě
-1573. Herrieder Tor und Stadtbefestigung Ansbach – historická městská brána a dochované části někdejšího opevnění Ansbachu
-1574. Höchstadt an der Aisch – historické město s dochovaným centrem, městskou věží a někdejším biskupským zámkem
+1568. St. Gumbertus Ansbach – významný kolegiátní kostel s kořeny v raně středověkém klášteře, knížecí hrobkou a bohatou stavební historií — PSČ
+1569. Hofgarten Ansbach und Orangerie – historická barokní zahrada s reprezentativní oranžerií a pozdějšími krajinářskými úpravami — PSČ
+1570. St. Johannis Ansbach – historický městský kostel s pozdně středověkým původem a významnou rolí v duchovních dějinách Ansbachu — PSČ
+1571. Markgräfliche Hofkanzlei Ansbach – reprezentativní historická budova někdejší markraběcí správy a součást rezidenčního urbanismu města — PSČ
+1572. Synagoge Ansbach – výjimečně dochovaná barokní synagoga z 18. století, významná památka dějin židovské komunity ve městě — PSČ
+1573. Herrieder Tor und Stadtbefestigung Ansbach – historická městská brána a dochované části někdejšího opevnění Ansbachu — PSČ
+1574. Höchstadt an der Aisch – historické město s dochovaným centrem, městskou věží a někdejším biskupským zámkem — PSČ
 1575. Herzogenaurach – středověké město s hrázděným centrem, historickými věžemi, starou radnicí a městským zámkem
-1576. Schloss Höchstadt – někdejší hrad a pozdější biskupská rezidence s historií sahající do počátku 13. století
-1577. Wehrkirche Hannberg – mimořádný opevněný církevní areál s mohutným obranným systémem, jeden z nejvýznamnějších svého druhu v Německu
-1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou
-1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu
-1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem
+1576. Schloss Höchstadt – někdejší hrad a pozdější biskupská rezidence s historií sahající do počátku 13. století — PSČ
+1577. Wehrkirche Hannberg – mimořádný opevněný církevní areál s mohutným obranným systémem, jeden z nejvýznamnějších svého druhu v Německu — PSČ
+1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou — PSČ
+1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu — PSČ
+1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem — PSČ
 <!-- SEQUENCE_END -->
