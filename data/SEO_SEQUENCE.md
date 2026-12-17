@@ -702,7 +702,7 @@ První společně potvrzené destinace v pořadí výroby:
 684. Schruns – historické tržní městečko a kulturní centrum Montafonu — PSČ
 685. Nenzing – historické sídlo ve Walgau včetně hradní zříceniny Ramschwag — PSČ
 686. Lech am Arlberg – historická horská obec a kulturní krajina Arlbergu — HOTOVO
-687. Großes Walsertal – biosférická rezervace UNESCO a horská kulturní krajina
+687. Großes Walsertal – biosférická rezervace UNESCO a horská kulturní krajina — HOTOVO
 688. Lünersee a pohoří Rätikon – vysokohorské jezero a okolní horský masiv
 689. Formarinsee a Rote Wand – vysokohorské jezero a horská krajina Lechquellengebirge — PSČ
 690. Brandnertal – horské údolí a alpská kulturní krajina — PSČ
