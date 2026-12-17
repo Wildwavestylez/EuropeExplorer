@@ -686,6 +686,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/voecklamarkt.js', slug: '/places/austria/voecklamarkt', name: 'Vöcklamarkt', lat: '48.00270', lon: '13.48482', mapLat: '48.002700', mapLon: '13.484820', entityType: 'City', photoPolicy: 'required', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/stift-stams.js', slug: '/places/austria/stift-stams', name: 'Stams Abbey', lat: '47.2767', lon: '10.9907', mapLat: '47.2767', mapLon: '10.9907', entityType: 'TouristAttraction', photoPolicy: 'required', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/soelden.js', slug: '/places/austria/soelden', name: 'Sölden', lat: '46.9667', lon: '11.0100', mapLat: '46.9667', mapLon: '11.0100', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/stuibenfall-umhausen.js', slug: '/places/austria/stuibenfall-umhausen', name: 'Stuibenfall and Umhausen', lat: '47.1264', lon: '10.9494', mapLat: '47.1264', mapLon: '10.9494', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
