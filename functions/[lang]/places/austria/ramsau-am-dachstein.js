@@ -22,7 +22,7 @@ function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
 
-const LANGS = {
+const LANGS = const LANGS = {
   "cs": {
     "locale": "cs_AT",
     "region": "Štýrsko",
@@ -44,7 +44,7 @@ const LANGS = {
     "landmarksIntro": "Prozkoumejte jezero, okolní sídla, vyhlídky a výletní trasy v mapě Europe Exploreru.",
     "relatedHeading": "Pokračujte v objevování Evropy",
     "relatedIntro": "Prozkoumejte jezero, okolní sídla, vyhlídky a výletní trasy v mapě Europe Exploreru.",
-    "story": "Ramsau am Dachstein leží na slunné horské plošině nad údolím Ennsu. Rozptýlené osady, louky, statky a horské pastviny vytvářejí kulturní krajinu, v níž se zemědělský život po generace přizpůsoboval krátkému létu a dlouhé zimě. Nad ní se zvedá Dachstein, jehož jižní stěna padá k Ramsau v mohutném skalním pásu vysokém přes 850 metrů. Tato stěna se stala klasickým cílem alpinismu: Steinerweg, přímá linie vedená bratry Steinerovými, byla poprvé přelezena roku 1909. V obci stojí evangelický kostel, významný doklad místní duchovní a kulturní historie. Ramsau je dnes známé jako centrum pěší turistiky, lezení i běžeckého lyžování. Lanovka na Dachstein zpřístupnila horské výšiny také z jižní strany, ale vlastní charakter Ramsau zůstává spojený s otevřenými loukami, horskými usedlostmi a dramatickým horizontem."
+    "story": "Ramsau am Dachstein leží na slunné horské plošině nad údolím Ennsu. Rozptýlené osady, louky, statky a horské pastviny vytvářejí kulturní krajinu, v níž se zemědělský život po generace přizpůsoboval krátkému létu a dlouhé zimě. Nad ní se zvedá Dachstein, jehož jižní stěna padá k Ramsau v mohutném skalním pásu vysokém přes 850 metrů. Tato stěna se stala klasickým cílem alpinismu: Steinerweg, přímá linie vedená bratry Steinerovými, byla poprvé přelezena roku 1909. V obci stojí evangelický kostel, významný doklad místní duchovní a kulturní historie. Ramsau je dnes známé jako centrum pěší turistiky, lezení i běžeckého lyžování."
   },
   "de": {
     "locale": "de_AT",
@@ -67,7 +67,7 @@ const LANGS = {
     "landmarksIntro": "Entdecken Sie See, Orte, Aussichtspunkte und Ausflugswege auf der Europe-Explorer-Karte.",
     "relatedHeading": "Europa weiter entdecken",
     "relatedIntro": "Entdecken Sie See, Orte, Aussichtspunkte und Ausflugswege auf der Europe-Explorer-Karte.",
-    "story": "Ramsau am Dachstein liegt auf einem breiten, sonnigen Hochplateau über dem Ennstal. Die verstreuten Ortsteile, Wiesen, Bauernhöfe und Almen bilden eine Kulturlandschaft, in der sich die Landwirtschaft über Generationen an kurze Sommer und lange Winter angepasst hat. Darüber erhebt sich das Dachsteinmassiv; seine Südwand fällt als gewaltige, mehr als 850 Meter hohe Felsflanke gegen Ramsau ab. Sie wurde zu einem klassischen Ziel des Alpinismus: Der Steinerweg, eine direkte Linie durch die Wand, gelang den Brüdern Steiner erstmals 1909. Im Ort steht die evangelische Kirche, ein bedeutendes Zeugnis der regionalen Religions- und Kulturgeschichte. Heute ist Ramsau ein Zentrum für Wandern, Klettern und Langlauf. Die Dachstein-Südwandbahn erschloss die hochalpine Welt auch von der steirischen Seite, doch Ramsaus Charakter bleibt mit offenen Wiesen, Bergbauernhöfen und dem dramatischen Felsblick verbunden."
+    "story": "Ramsau am Dachstein liegt auf einem breiten, sonnigen Hochplateau über dem Ennstal. Die verstreuten Ortsteile, Wiesen, Bauernhöfe und Almen bilden eine Kulturlandschaft, in der sich die Landwirtschaft über Generationen an kurze Sommer und lange Winter angepasst hat. Darüber erhebt sich das Dachsteinmassiv; seine Südwand fällt als gewaltige, mehr als 850 Meter hohe Felsflanke gegen Ramsau ab. Sie wurde zu einem klassischen Ziel des Alpinismus: Der Steinerweg, eine direkte Linie durch die Wand, gelang den Brüdern Steiner erstmals 1909. Im Ort steht die evangelische Kirche, ein bedeutendes Zeugnis der regionalen Religions- und Kulturgeschichte. Heute ist Ramsau ein Zentrum für Wandern, Klettern und Langlauf."
   },
   "en": {
     "locale": "en_AT",
@@ -90,7 +90,7 @@ const LANGS = {
     "landmarksIntro": "Explore the lake, nearby villages, viewpoints and excursion routes on the Europe Explorer map.",
     "relatedHeading": "Keep discovering Europe",
     "relatedIntro": "Explore the lake, nearby villages, viewpoints and excursion routes on the Europe Explorer map.",
-    "story": "Ramsau am Dachstein occupies a broad, sunny plateau above the Enns Valley. Its scattered settlements, meadows, farmsteads and alpine pastures form a cultural landscape shaped by generations of farming through short summers and long winters. Above it rises the Dachstein massif, whose south face drops towards Ramsau as a vast wall of rock more than 850 metres high. The face became a classic mountaineering challenge: the Steinerweg, a direct route through the wall, was first climbed by the Steiner brothers in 1909. The village’s Protestant church witnesses local religious and cultural history, while Ramsau is now known for hiking, climbing and cross-country skiing. The Dachstein South Wall cable car opened the high alpine world from the Styrian side, yet Ramsau’s distinctive character still lies in its open meadows, mountain farms and dramatic rocky horizon."
+    "story": "Ramsau am Dachstein occupies a broad, sunny plateau above the Enns Valley. Its scattered settlements, meadows, farmsteads and alpine pastures form a cultural landscape shaped by generations of farming through short summers and long winters. Above it rises the Dachstein massif, whose south face drops towards Ramsau as a vast wall of rock more than 850 metres high. The face became a classic mountaineering challenge: the Steinerweg, a direct route through the wall, was first climbed by the Steiner brothers in 1909. The village’s Protestant church witnesses local religious and cultural history, while Ramsau is now known for hiking, climbing and cross-country skiing."
   },
   "es": {
     "locale": "es_AT",
@@ -113,7 +113,7 @@ const LANGS = {
     "landmarksIntro": "Explore el lago, pueblos cercanos, miradores y rutas en el mapa de Europe Explorer.",
     "relatedHeading": "Siga descubriendo Europa",
     "relatedIntro": "Explore el lago, pueblos cercanos, miradores y rutas en el mapa de Europe Explorer.",
-    "story": "Ramsau am Dachstein ocupa una amplia meseta soleada sobre el valle del Enns. Sus núcleos dispersos, prados, granjas y pastos alpinos forman un paisaje cultural en el que la agricultura se adaptó durante generaciones a veranos cortos e inviernos largos. Por encima se alza el macizo del Dachstein, cuya cara sur cae hacia Ramsau como una enorme pared rocosa de más de 850 metros. Se convirtió en un destino clásico del alpinismo: la ruta Steinerweg fue escalada por primera vez por los hermanos Steiner en 1909. La iglesia protestante del pueblo es un importante testimonio de su historia religiosa y cultural. Hoy Ramsau es un centro de senderismo, escalada y esquí de fondo. El teleférico de la cara sur abrió el mundo alpino también desde Estiria, aunque Ramsau sigue ligado a sus prados, granjas de montaña y horizonte rocoso."
+    "story": "Ramsau am Dachstein ocupa una amplia meseta soleada sobre el valle del Enns. Sus núcleos dispersos, prados, granjas y pastos alpinos forman un paisaje cultural en el que la agricultura se adaptó durante generaciones a veranos cortos e inviernos largos. Por encima se alza el macizo del Dachstein, cuya cara sur cae hacia Ramsau como una enorme pared rocosa de más de 850 metros. Se convirtió en un destino clásico del alpinismo: la ruta Steinerweg fue escalada por primera vez por los hermanos Steiner en 1909. La iglesia protestante del pueblo es un importante testimonio de su historia religiosa y cultural. Hoy Ramsau es un centro de senderismo, escalada y esquí de fondo."
   },
   "fr": {
     "locale": "fr_AT",
@@ -136,7 +136,7 @@ const LANGS = {
     "landmarksIntro": "Explorez le lac, les villages voisins, les belvédères et les itinéraires sur la carte Europe Explorer.",
     "relatedHeading": "Poursuivez votre découverte de l’Europe",
     "relatedIntro": "Explorez le lac, les villages voisins, les belvédères et les itinéraires sur la carte Europe Explorer.",
-    "story": "Ramsau am Dachstein occupe un vaste plateau ensoleillé au-dessus de la vallée de l’Enns. Ses hameaux dispersés, prairies, fermes et alpages composent un paysage culturel façonné par des générations d’agriculteurs, entre étés courts et longs hivers. Au-dessus se dresse le massif du Dachstein, dont la face sud plonge vers Ramsau en une immense paroi rocheuse de plus de 850 mètres. Elle est devenue un objectif classique de l’alpinisme : le Steinerweg, une ligne directe à travers la paroi, fut gravi pour la première fois par les frères Steiner en 1909. L’église protestante du village témoigne de son histoire religieuse et culturelle. Ramsau est aujourd’hui un centre de randonnée, d’escalade et de ski de fond. Le téléphérique a rendu la haute montagne accessible depuis la Styrie, mais l’identité de Ramsau reste liée aux prairies, aux fermes d’altitude et à l’horizon rocheux."
+    "story": "Ramsau am Dachstein occupe un vaste plateau ensoleillé au-dessus de la vallée de l’Enns. Ses hameaux dispersés, prairies, fermes et alpages composent un paysage culturel façonné par des générations d’agriculteurs, entre étés courts et longs hivers. Au-dessus se dresse le massif du Dachstein, dont la face sud plonge vers Ramsau en une immense paroi rocheuse de plus de 850 mètres. Elle est devenue un objectif classique de l’alpinisme : le Steinerweg, une ligne directe à travers la paroi, fut gravi pour la première fois par les frères Steiner en 1909. L’église protestante du village témoigne de son histoire religieuse et culturelle. Ramsau est aujourd’hui un centre de randonnée, d’escalade et de ski de fond."
   },
   "it": {
     "locale": "it_AT",
@@ -182,7 +182,7 @@ const LANGS = {
     "landmarksIntro": "Verken het meer, omliggende dorpen, uitzichtpunten en excursieroutes op de Europe Explorer-kaart.",
     "relatedHeading": "Ontdek verder in Europa",
     "relatedIntro": "Verken het meer, omliggende dorpen, uitzichtpunten en excursieroutes op de Europe Explorer-kaart.",
-    "story": "Ramsau am Dachstein ligt op een breed, zonnig plateau boven het Ennsdal. De verspreide gehuchten, weiden, boerderijen en alpenweiden vormen een cultuurlandschap dat generaties lang is aangepast aan korte zomers en lange winters. Daarboven verheft zich het Dachsteinmassief, waarvan de zuidwand als een rotsmuur van meer dan 850 meter naar Ramsau afdaalt. De wand werd een klassiek doel voor bergbeklimmers: de Steinerweg werd in 1909 voor het eerst beklommen door de gebroeders Steiner. De protestantse dorpskerk getuigt van de religieuze en culturele geschiedenis. Tegenwoordig is Ramsau een centrum voor wandelen, klimmen en langlaufen. De kabelbaan ontsloot het hoogalpiene gebied vanaf de Stiermarkse kant, maar het karakter blijft verbonden met open weiden, bergboerderijen en de dramatische rotsachtige horizon."
+    "story": "Ramsau am Dachstein ligt op een breed, zonnig plateau boven het Ennsdal. De verspreide gehuchten, weiden, boerderijen en alpenweiden vormen een cultuurlandschap dat generaties lang is aangepast aan korte zomers en lange winters. Daarboven verheft zich het Dachsteinmassief, waarvan de zuidwand als een rotsmuur van meer dan 850 meter naar Ramsau afdaalt. De wand werd een klassiek doel voor bergbeklimmers: de Steinerweg werd in 1909 voor het eerst beklommen door de gebroeders Steiner. De protestantse dorpskerk getuigt van de religieuze en culturele geschiedenis. Tegenwoordig is Ramsau een centrum voor wandelen, klimmen en langlaufen."
   }
 }
 
