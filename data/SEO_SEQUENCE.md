@@ -708,7 +708,7 @@ První společně potvrzené destinace v pořadí výroby:
 690. Brandnertal – horské údolí a alpská kulturní krajina — PSČ
 691. Montafon – historická horská kulturní krajina a sídla v údolí — HOTOVO
 692. Bürser Schlucht – soutěska a geologická krajina — PSČ
-693. Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero
+693. Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero — HOTOVO
 694. Bezau – historické tržní městečko a kulturní centrum Bregenzerwaldu — PSČ
 695. Egg – historické tržní městečko v Bregenzerwaldu — PSČ
 696. Schwarzenberg im Bregenzerwald – historická památková obec s muzeem Angeliky Kauffmann — PSČ
