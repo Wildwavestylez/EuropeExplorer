@@ -1,7 +1,7 @@
 {
-  "registry_version": 1125,
+  "registry_version": 1126,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T18:15:00Z",
+  "updated_at": "2026-12-17T18:31:03.173Z",
   "supported_languages": [
     "cs",
     "de",
@@ -41869,6 +41869,56 @@
         "https://commons.wikimedia.org/wiki/File:Achensee_mountain_reflection.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace – Achensee, největší přírodní jezero Tyrolska severně od Jenbachu mezi Karwendlem a Rofanem. Ledovcové jezero vzniklo před přibližně 20 000 lety po poslední době ledové jako jezero hrazené koncovou morénou; leží v nadmořské výšce okolo 929 m, má rozlohu 6,8 km², délku přibližně 9 km a maximální hloubku 133 m. Region tvoří pět obcí: Achenkirch, Maurach/Eben am Achensee, Pertisau, Steinberg am Rofan a Wiesing. Roku 1887 začala na jezeře plavba prvního parníku St. Josef; z Jenbachu vede historická ozubnicová Achenseebahn, která na 6,7 km překonává asi 400 m převýšení. Reprezentativní bod je střed jezera 47.4362,11.7108, zoom 12. Hero foto Achensee mountain reflection.jpg z Wikimedia Commons; ověřit konkrétního autora a licenci na stránce souboru před publikací. Zdroje: oficiální Achensee Tourismus, Tirol Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "at-zillertal-zillertaler-alpen",
+      "name": "Zillertal a Zillertalské Alpy",
+      "country_code": "AT",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/zillertal-zillertaler-alpen",
+      "source_file": "seo-pages/places/austria/zillertal-zillertaler-alpen.js",
+      "coordinates": {
+        "lat": 47.0388,
+        "lon": 11.829
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zillertal a Zillertalské Alpy",
+        "de": "Zillertal und Zillertaler Alpen",
+        "en": "Zillertal and the Zillertal Alps",
+        "es": "Zillertal y Alpes de Zillertal",
+        "fr": "Zillertal et Alpes de Zillertal",
+        "it": "Zillertal e Alpi dello Zillertal",
+        "nl": "Zillertal en de Zillertaler Alpen"
+      },
+      "aliases": [
+        "Zillertal",
+        "Zillertal Alps",
+        "Ziller Valley",
+        "Zillertaler Alpen"
+      ],
+      "sources": [
+        "https://www.zillertal.at/en/the-zillertal/zillertal-at-a-glance",
+        "https://www.austria.info/en-us/regions/zillertal/",
+        "https://www.zillertal.at/en/info/service-information/stories-from-zillertal/high-mountain-nature-park-zillertal-alps",
+        "https://commons.wikimedia.org/wiki/File:Zillertal_Panorama.jpg"
+      ],
+      "editorial_notes": "Samostatná regionální landing page pro Zillertal a Zillertalské Alpy v Tyrolsku. Souřadnice reprezentativního vysokohorského panoramatu u Schwarzsee/Zemmgrund 47.0388, 11.8290, mapový zoom 11. V údolí se Ziller od Jenbachu stáčí na jih, od zelených obcí a luk vede do bočních údolí Zillergrund, Stilluptal, Zemmgrund a Tuxertal. Hochfeiler 3 509 m je nejvyšším vrcholem; přírodní park Zillertaler Alpen zahrnuje ledovce, vysokohorská jezera a desítky třítisícových vrcholů. Hero panorama Zillertal Panorama.jpg, Gehirnpfirsich, CC BY-SA 3.0. Oficiální zdroje Zillertal Tourism, Austria Tourism a Tyrol Tourism."
     }
   ],
   "version": 1106
