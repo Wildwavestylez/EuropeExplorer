@@ -651,7 +651,7 @@ První společně potvrzené destinace v pořadí výroby:
 634. Nassereith – historická obec, poutní kostel Dormitz a tradice Schellerlaufen — HOTOVO
 635. Hall in Tirol – historické město včetně Burg Hasegg, Münzerturm a kostela sv. Mikuláše — HOTOVO
 636. Seefeld in Tirol – historické horské a poutní středisko včetně Seekirchl a kostela sv. Oswalda — HOTOVO
-637. Stubaital – společná horská kulturní krajina včetně Neustiftu a Stubaiského ledovce
+637. Stubaital – společná horská kulturní krajina včetně Neustiftu a Stubaiského ledovce — HOTOVO
 638. Wallfahrtskloster Maria Waldrast – historický poutní klášter pod Serles
 639. Schloss Friedberg – historický hrad u Volders
 640. St. Johann in Tirol – historické tržní město s děkanským kostelem Maria Himmelfahrt
@@ -1592,4 +1592,3 @@ První společně potvrzené destinace v pořadí výroby:
 1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu
 1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem
 <!-- SEQUENCE_END -->
-
