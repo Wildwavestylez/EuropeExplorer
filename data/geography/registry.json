@@ -1,5 +1,5 @@
 {
-  "registry_version": 1108,
+  "registry_version": 1109,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -41112,6 +41112,48 @@
         "Rattenberg, Austria"
       ],
       "editorial_notes": "Samostatné historické město v údolí řeky Inn, známé jako nejmenší historické město Rakouska; středověké jádro, zřícenina hradu Schlossberg s Bienerturm, bývalý augustiniánský klášter a sklářská tradice. Reprezentativní mapový bod: 47.4390, 11.8933, zoom 16. Samostatná landing page v sedmi jazycích."
+    },
+    {
+      "id": "at-alpbach",
+      "name": "Alpbach",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/alpbach",
+      "source_file": "functions/[lang]/places/austria/alpbach.js",
+      "coordinates": {
+        "lat": 47.39835,
+        "lon": 11.94393
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alpbach",
+        "de": "Alpbach",
+        "en": "Alpbach",
+        "es": "Alpbach",
+        "fr": "Alpbach",
+        "it": "Alpbach",
+        "nl": "Alpbach"
+      },
+      "aliases": [
+        "Alpbach, Tyrol",
+        "Alpbach, Austria"
+      ],
+      "editorial_notes": "Historická horská obec v Kitzbühelských Alpách s jednotnou tradiční dřevěnou architekturou, květinovými balkony, stavebními pravidly od roku 1953 a živými tyrolskými tradicemi. Reprezentativní mapový bod: 47.39835, 11.94393, zoom 16. Samostatná landing page v sedmi jazycích."
     }
   ],
   "version": 1103
