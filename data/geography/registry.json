@@ -1,5 +1,5 @@
 {
-  "registry_version": 1081,
+  "registry_version": 1082,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17T00:00:00Z",
   "supported_languages": [
@@ -39216,6 +39216,52 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-mattsee-obertrumer-see",
+      "name": "Mattsee a Obertrumer See",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mattsee-obertrumer-see",
+      "source_file": "functions/[lang]/places/austria/mattsee-obertrumer-see.js",
+      "coordinates": {
+        "lat": 47.9678,
+        "lon": 13.1052
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mattsee a Obertrumer See",
+        "de": "Mattsee und Obertrumer See",
+        "en": "Lake Mattsee and Obertrumer See",
+        "es": "Mattsee y Obertrumer See",
+        "fr": "Mattsee et Obertrumer See",
+        "it": "Mattsee e Obertrumer See",
+        "nl": "Mattsee en Obertrumer See"
+      },
+      "aliases": [
+        "Mattsee",
+        "Obertrumer See",
+        "Trumer Seen",
+        "Mattsee Obertrumer See",
+        "Salzburg Seenland lakes"
+      ],
+      "editorial_notes": "Samostatná společná přírodní destinace pro jezerní krajinu Mattsee a Obertrumer See v Salzburg Seenland, nikoli duplicitní městská stránka Mattsee. Mattsee má rozlohu cca 3,58 km² a max. hloubku 42,3 m, Obertrumer See cca 4,74–4,8 km² a max. hloubku 36,3 m; obě jezera leží přibližně v 502,8 m n. m. a jsou pozůstatky ledovcového jezera formovaného ústupem Salzachského ledovce. Mattsee je historické městečko s kolegiátním kostelem sv. Michaela, klášterní institucí založenou kolem roku 770 Tassilem III. a Schlossbergem se zámkem, jehož počátky jsou kolem 1100. Zámek byl prodán salcburskému arcibiskupství roku 1398; obec jej získala roku 1949 a renovace začala 1996. Výletní loď spojuje Mattsee a Obertrumer See; motorové čluny jsou na Trumer Seen zakázány. Břehy zahrnují koupací místa, rákosiny, louky a mokřady s přírodní hodnotou. Reprezentativní bod 47.9678,13.1052 je v oblasti Mattsee a mapový zoom 12 pokrývá dvojici jezer. Hero fotografie: Aerial image of the Trumer Seen (view from the southwest).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, originální rozměr 4400×3400. Zdroje: Land Salzburg – Obertrumer See geografie https://www.salzburg.gv.at/themen/wasser/see/obertrumersee3d ; Land Salzburg – publikace Die großen Seen Salzburgs https://salzburg.gv.at/umweltnaturwasser_/Documents/Publikationen%20Wasser/Pub-Seen/Die_gro%C3%9Fen_Seen_Salzburgs.pdf ; Marktgemeinde Mattsee – historie https://www.mattsee.salzburg.at/Geschichte_Mattsees_1 ; Salzburg Seenland – Mattsee a jezera https://www.salzburger-seenland.at/en/our-lakes/mattsee/ ; Schloss Mattsee https://www.salzburger-seenland.at/en/seenland-highlights/mattsee-castle ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Trumer_Seen_%28view_from_the_southwest%29.jpg",
+      "created_from": "SEO_SEQUENCE.md item 604; seven-language shared lake landscape landing page"
     }
   ],
   "version": 1056
