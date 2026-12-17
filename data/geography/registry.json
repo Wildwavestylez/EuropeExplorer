@@ -1,7 +1,7 @@
 {
-  "registry_version": 1074,
+  "registry_version": 1075,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T06:00:00Z",
+  "updated_at": "2026-12-17T06:15:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38946,6 +38946,52 @@
         "Abtenau, Austria"
       ],
       "editorial_notes": "Samostatná historická městská destinace v údolí Lammertal v Salcbursku; nejde o mateřskou stránku pro okolní obce ani landmark child. Farní kostel sv. Blažeje je poprvé písemně doložen 6. 5. 1191; roku 1124 daroval arcibiskup Konrád I. část území klášteru sv. Petra v Salzburgu. Patronát sv. Blažeje je doložen od 1411; pozdně gotická přestavba byla dokončena kolem 1501 a barokní hlavní oltář pochází z 1684. Abtenau se stalo součástí Rakouska 1816 a později rozvíjelo lázeňství a turistiku. Reprezentativní mapový bod odpovídá historickému centru a farnímu kostelu: 47.5639,13.3465, zoom 16. Hero fotografie: Abtenau Kirche 2697C1.jpg, Herbert r, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.abtenau.at/Gemeindeleben/ ; https://en.abtenau-info.at/general-a/the-history-of-abtenau/ ; https://www.edsbg.at/pfarre/5580/kirchen ; https://commons.wikimedia.org/wiki/File:Abtenau_Kirche_2697C1.jpg. Historické údaje a fotografie odkazují na farní kostel St. Blasius, ne na samostatnou mateřskou stránku Salcburska."
+    },
+    {
+      "id": "at-st-gilgen-am-wolfgangsee",
+      "name": "St. Gilgen am Wolfgangsee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/st-gilgen-am-wolfgangsee",
+      "source_file": "functions/[lang]/places/austria/st-gilgen-am-wolfgangsee.js",
+      "coordinates": {
+        "lat": 47.76674,
+        "lon": 13.3657
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Gilgen am Wolfgangsee",
+        "de": "St. Gilgen am Wolfgangsee",
+        "en": "St. Gilgen am Wolfgangsee",
+        "es": "St. Gilgen am Wolfgangsee",
+        "fr": "St. Gilgen am Wolfgangsee",
+        "it": "St. Gilgen am Wolfgangsee",
+        "nl": "St. Gilgen am Wolfgangsee"
+      },
+      "aliases": [
+        "St. Gilgen",
+        "Sankt Gilgen",
+        "St. Gilgen am Wolfgangsee",
+        "Sankt Gilgen am Wolfgangsee",
+        "Mozart village St. Gilgen",
+        "St. Gilgen, Salzburg, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace (Marktgemeinde) u Wolfgangsee v Salcbursku, nikoli mateřská stránka ani landmark. První kostel sv. Ägydia kolem roku 1300; dnešní barokní farní kostel byl zásadně přestavěn 1767–1769. Mozartovi prarodiče se v kostele vzali roku 1712 a matka Anna Maria Pertl zde byla pokřtěna 25. 12. 1720; narodila se v soudním domě, který její otec Wolfgang Nikolaus Pertl postavil v letech 1719–1720. Mozartova sestra Nannerl se do domu přestěhovala po svatbě v roce 1784. St. Gilgen byl přístavem pro poutníky plující ke kostelu sv. Wolfganga na protějším břehu Wolfgangsee; později se rozvinul jako letovisko. Souřadnice reprezentují historické centrum a farní kostel: 47.76674,13.36570, zoom 16. Hlavní fotografie: St. Gilgen - Kirche mit Friedhof.JPG, C. Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Gemeinde St. Gilgen https://gemgilgen.at/unsere-gemeinde/wissenswertes ; Salzburg Mozarteum Foundation https://mozarteum.at/en/wolfgang-amade-mozart ; Salzkammergut Tourismus – Mozart House https://fuschlsee.salzkammergut.at/en/oesterreich-poi/detail/402182/monument-mozart-house-in-sankt-gilgen.html ; Salzkammergut Tourismus – Parish Church St. Gilgen https://wolfgangsee.salzkammergut.at/en/oesterreich-poi/detail/402397/parish-church-st-gilgen.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:St._Gilgen_-_Kirche_mit_Friedhof.JPG. Poutní kostel sv. Wolfganga leží na protějším břehu jezera; není mylně označován jako místní farní kostel St. Gilgen."
     }
   ],
   "version": 1055
