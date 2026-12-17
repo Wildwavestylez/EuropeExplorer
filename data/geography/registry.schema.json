@@ -203,6 +203,15 @@
               "type": "string"
             }
           },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "uniqueItems": true,
+            "description": "Optional provenance URLs for editorial research and destination verification."
+          },
           "editorial_notes": {
             "type": "string"
           },
