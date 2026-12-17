@@ -37,6 +37,29 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-landeck",
+      "name": "Landeck",
+      "route": "/places/austria/landeck",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1392,
+        "lon": 10.5658
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
