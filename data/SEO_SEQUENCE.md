@@ -1808,4 +1808,7 @@ První společně potvrzené destinace v pořadí výroby:
 1794. Bad König – třetí významné město Odenwaldkreis, lázeňské a rekreační centrum s termálními prameny, lázeňským parkem a zeleným okolím Odenwaldu
 1795. Dietzenbach – Kreisstadt Landkreis Offenbach, moderní správní a regionální centrum s historickým jádrem, městskými parky a dobrou dostupností do frankfurtské metropolitní oblasti
 1796. Dreieich – významné město Landkreis Offenbach, soubor historických městských částí s hradem Hayn, hrázděným centrem Dreieichenhain a zeleným okolím
+1797. Bad Schwalbach – Kreisstadt Rheingau-Taunus-Kreis, tradiční lázeňské město s termálními prameny, Kurparkem a historickým centrem v krajině Taunusu
+1798. Taunusstein – největší město Rheingau-Taunus-Kreis, regionální centrum tvořené několika městskými částmi, s historickým zázemím a přístupem do přírody Taunusu
+1799. Idstein – druhé největší město Rheingau-Taunus-Kreis, malebné historické centrum s hrázděnými domy, věží Hexenturm a zámkem
 <!-- SEQUENCE_END -->
