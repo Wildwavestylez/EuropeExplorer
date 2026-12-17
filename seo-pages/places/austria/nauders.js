@@ -8,8 +8,8 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/tirol-region'
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Naudersberg_16.9.2012.JPG?width=1280',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Schloss_Naudersberg_16.9.2012.JPG',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nauders_-_Ledererturm.JPG/960px-Nauders_-_Ledererturm.JPG',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Nauders_-_Ledererturm.JPG',
   author: 'Stefan (Citylights)',
   license: 'CC BY-SA 3.0 AT',
   licenseUrl: 'https://creativecommons.org/licenses/by/3.0/at/',
@@ -142,4 +142,3 @@ const LANGS = {
     "story": "Nauders ligt op ongeveer 1.394 meter hoogte op een strategisch plateau ten noorden van de Reschenpas. De Romeinse Via Claudia Augusta liep ooit over deze Alpenroute en verbond Noord-Italië met de streek van het huidige Augsburg. Eeuwenlang trokken handelaren, reizigers en legers door deze bergcorridor. Het dorp wordt voor het eerst schriftelijk vermeld in 1150; de ligging tussen Tirol, Engadin en Vinschgau gaf het een uitgesproken grenskarakter. Boven de huizen staat Schloss Naudersberg, een vorstelijke gerechtsburcht die aan het begin van de veertiende eeuw werd gebouwd en in 1325 voor het eerst wordt genoemd. Tot 1919 was het de zetel van de rechtbank en andere overheidsdiensten. De historische vertrekken herinneren aan gerechtskamers, een kapel en voormalige cellen."
   }
 }
-
