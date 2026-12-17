@@ -1731,4 +1731,7 @@ První společně potvrzené destinace v pořadí výroby:
 1717. Balingen – Kreisstadt Zollernalbkreis, historické správní a hospodářské centrum na úpatí Švábské Alby s dochovaným starým městem, Zollernschloss a přístupem k přírodním trasám Zollernalb
 1718. Albstadt – největší město Zollernalbkreis, rozlehlé městské centrum na Švábské Albě s textilní průmyslovou historií, muzei a rozsáhlou sítí turistických i cyklistických tras
 1719. Hechingen – třetí největší město Zollernalbkreis, historické sídlo Hohenzollernů s významnými památkami a výchozí bod k ikonickému hradu Burg Hohenzollern
+1720. Freiburg im Breisgau – sídelní město Regierungsbezirk Freiburg a správní sídlo Landkreis Breisgau-Hochschwarzwald, univerzitní a historické centrum s katedrálou Münster, starým městem a charakteristickými městskými potůčky
+1721. Bad Krozingen – největší město Landkreis Breisgau-Hochschwarzwald, významné lázeňské centrum s termálními prameny, Kurparkem a historickým jádrem v oblasti Breisgau
+1722. Müllheim im Markgräflerland – druhé největší město Landkreis Breisgau-Hochschwarzwald, historické a vinařské centrum Markgräflerlandu s regionální kulturou a blízkostí lázeňského Badenweileru
 <!-- SEQUENCE_END -->
