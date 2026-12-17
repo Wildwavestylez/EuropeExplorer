@@ -103,16 +103,16 @@ for (const destination of TARGETS) {
     continue
   }
   const page = await import(pathToFileURL(file).href)
-  if (typeof page.onRequest !== 'function') {
-    console.warn('STATIC SEO: page module has no onRequest; skipping ' + destination.id)
-    continue
+  const handler = page.onRequest || page.onRequestGet
+  if (typeof handler !== 'function') {
+    throw new Error('STATIC SEO: page module has no supported request handler: ' + destination.source_file)
   }
 
   for (const lang of LOCALES) {
     const pathname = '/' + lang + destination.route
     const request = new Request(ORIGIN + pathname)
     const context = { request, params: { lang }, env: { ASSETS: relationAssets } }
-    let response = await page.onRequest(context)
+    let response = await handler(context)
     if (!(response instanceof Response) || !response.ok) {
       throw new Error('Page handler failed for ' + destination.id + ' [' + lang + ']')
     }
