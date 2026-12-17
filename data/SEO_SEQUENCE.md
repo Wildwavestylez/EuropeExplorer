@@ -1646,4 +1646,7 @@ První společně potvrzené destinace v pořadí výroby:
 1631. Augsburg – samostatné statutární město, správní a kulturní centrum Schwaben, historické město s římskými kořeny a památkami UNESCO
 1632. Königsbrunn – největší město Landkreis Augsburg, významné sídlo jižně od Augsburgu v metropolitní oblasti
 1633. Gersthofen – druhé největší město okresu, průmyslové a regionální centrum severozápadně od Augsburgu
+1634. Dillingen an der Donau – Kreisstadt Landkreis Dillingen, historické město na Dunaji a správní centrum regionu
+1635. Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu
+1636. Höchstädt an der Donau – historické město na Dunaji, významné regionální centrum s dědictvím bitvy u Höchstädtu
 <!-- SEQUENCE_END -->
