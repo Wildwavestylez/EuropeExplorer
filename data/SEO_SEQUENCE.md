@@ -595,7 +595,7 @@ První společně potvrzené destinace v pořadí výroby:
 578. Rottenmann – historické město se středověkým centrem — HOTOVO
 579. Trieben – město v Paltentalu — HOTOVO
 580. Admont – včetně benediktinského kláštera a knihovny — HOTOVO
-581. Gröbming – historické tržní městečko
+581. Gröbming – historické tržní městečko — HOTOVO
 582. Nationalpark Gesäuse
 583. Grundlsee – jezero a okolní přírodní krajina
 584. Ramsau am Dachstein – horská kulturní krajina a jižní stěna Dachsteinu
