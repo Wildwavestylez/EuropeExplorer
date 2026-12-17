@@ -1,7 +1,7 @@
 {
-  "registry_version": 1106,
+  "registry_version": 1107,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T11:40:00Z",
+  "updated_at": "2026-12-17T12:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40888,6 +40888,57 @@
         "https://commons.wikimedia.org/wiki/File:Maria_Waldrast.jpg"
       ],
       "editorial_notes": "Samostatná historická poutní destinace a servitský klášter Maria Waldrast pod Serles, mezi Stubaital a Wipptal; vlastní souřadnice areálu 47.13075, 11.40561. Poutní tradice začíná nálezem mariánského obrazu v dutém modřínu roku 1407; kaple povolena 1409, dnešní klášter základní kámen 1621 a dokončení 1644 pod Claudií de’ Medici. Zrušení Josefem II. 1785, návrat servitů a obnova v 19. století, uzavření za nacistického režimu 1941 a návrat 1945; rozsáhlá renovace 1986–1995. Výška přibližně 1 638 m. Hero foto Maria Waldrast.jpg, Simon Legner (User:simon04), CC BY-SA 4.0, Wikimedia Commons. Sources: official Maria Waldrast FAQ and pilgrimage history; Tirol tourism; Servite order; Wikimedia Commons. Registry schema/route and seven-language source coverage confirmed; full spatial and nearest-eight generation is delegated to CI."
+    },
+    {
+      "id": "at-schloss-friedberg-volders",
+      "name": "Schloss Friedberg bei Volders",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schloss-friedberg-volders",
+      "source_file": "functions/[lang]/places/austria/schloss-friedberg-volders.js",
+      "coordinates": {
+        "lat": 47.28242,
+        "lon": 11.56595
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Friedberg",
+        "de": "Schloss Friedberg",
+        "en": "Schloss Friedberg",
+        "es": "Schloss Friedberg",
+        "fr": "Schloss Friedberg",
+        "it": "Schloss Friedberg",
+        "nl": "Schloss Friedberg"
+      },
+      "aliases": [
+        "Schloss Friedberg bei Volders",
+        "Friedberg Castle Tyrol",
+        "Schloss Friedberg Volders",
+        "Burg Friedberg Tirol"
+      ],
+      "sources": [
+        "https://www.tirol.ch/highlights/nordtirol-tirol/schloss-friedberg",
+        "https://de.wikipedia.org/wiki/Schloss_Friedberg_(Volders)",
+        "https://commons.wikimedia.org/wiki/Category:Schloss_Friedberg_(Tirol)",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Friedberg_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Friedberg_from_SE.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page Schloss Friedberg u Volders, nikoli mateřská stránka Volders ani Innsbrucku. Středověká výšinná hradní rezidence nad údolím Innu, počátky kolem 1230; písemná zmínka o Sighardovi Kolbe von Friedberg roku 1286. Hradní areál s bergfriedem, nádvořím a arkádami, pozdně gotické prvky, rytířský sál s freskovým panoramatem kolem 1510 (odkryto 1968), tzv. císařský pokoj s 24 portréty římských císařů a manželek ze 17. století, kaple sv. Bartoloměje (doložena 1469, pozdně gotická úprava počátkem 16. století). Renovace Ludwigem hrabětem Trappem 1847–1854; rozsáhlá rekonstrukce 2006–2009. Soukromá rezidence, veřejný interiér není pravidelně otevřen. Souřadnice 47.28242,11.56595, mapový zoom 17. Hero photo Schloss Friedberg 1.jpg, Haneburger, public domain; exact Commons file verified. Sources: Tirol.ch destination summary, Schloss Friedberg Volders historical article, Wikimedia Commons photo/category, German Wikipedia factual cross-reference. Seven-language page source added; CI verifies relation shard and sitemap."
     }
   ],
   "version": 1102
