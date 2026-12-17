@@ -1,7 +1,7 @@
 {
-  "registry_version": 1110,
+  "registry_version": 1111,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-17T16:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -41319,15 +41319,38 @@
       "indexing_status": "unknown",
       "route": "/places/austria/altfinstermunz",
       "source_file": "seo-pages/places/austria/altfinstermunz.js",
-      "coordinates": { "lat": 46.929077, "lon": 10.487887 },
+      "coordinates": {
+        "lat": 46.929077,
+        "lon": 10.487887
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
-        "cs": "Altfinstermünz", "de": "Altfinstermünz", "en": "Altfinstermünz",
-        "es": "Altfinstermünz", "fr": "Altfinstermünz", "it": "Altfinstermünz", "nl": "Altfinstermünz"
+        "cs": "Altfinstermünz",
+        "de": "Altfinstermünz",
+        "en": "Altfinstermünz",
+        "es": "Altfinstermünz",
+        "fr": "Altfinstermünz",
+        "it": "Altfinstermünz",
+        "nl": "Altfinstermünz"
       },
-      "aliases": ["Erlebnisburg Altfinstermünz", "Festung Altfinstermünz", "Grenzfestung Finstermünz", "Finstermünz", "Altfinstermünz, Nauders", "Altfinstermünz, Tirol, Österreich"],
+      "aliases": [
+        "Erlebnisburg Altfinstermünz",
+        "Festung Altfinstermünz",
+        "Grenzfestung Finstermünz",
+        "Finstermünz",
+        "Altfinstermünz, Nauders",
+        "Altfinstermünz, Tirol, Österreich"
+      ],
       "sources": [
         "https://www.altfinstermuenz.com/geschichte/geschichte",
         "https://www.altfinstermuenz.com/",
@@ -41336,6 +41359,58 @@
         "https://commons.wikimedia.org/wiki/File:Altfinstermuenz_(7).JPG"
       ],
       "editorial_notes": "Samostatná landmark landing page Altfinstermünz, nikoli městská stránka Nauders. Historická pevnost a hraniční celnice v soutěsce Innu na Via Claudia Augusta, poblíž dnešní hranice Rakouska a Švýcarska. První písemná zmínka o pevnosti 1263, výběr mýta doložen kolem 1300, první významné opevnění a mostní věž od 1472, rozsáhlý Klausenturm z počátku 16. století. Kaple Nanebevzetí Panny Marie pochází z počátku 17. století. Reprezentativní bod přesné památky 46.929077, 10.487887, zoom 17. Hero photo Altfinstermuenz (7).JPG, Franz Geiger, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: oficiální Verein Altfinstermünz historie a informace; Tirol tourism; Bundesdenkmalamt; Wikimedia Commons."
+    },
+    {
+      "id": "at-nauders",
+      "name": "Nauders",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/nauders",
+      "source_file": "seo-pages/places/austria/nauders.js",
+      "coordinates": {
+        "lat": 46.891223,
+        "lon": 10.501921
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nauders",
+        "de": "Nauders",
+        "en": "Nauders",
+        "es": "Nauders",
+        "fr": "Nauders",
+        "it": "Nauders",
+        "nl": "Nauders"
+      },
+      "aliases": [
+        "Nauders am Reschenpass",
+        "Nauders, Tirol, Österreich",
+        "Schloss Naudersberg",
+        "Naudersberg"
+      ],
+      "sources": [
+        "https://www.nauders.com/de/Ihr-Nauders/Schloss-Naudersberg_i-2979",
+        "https://de.tiroltourismus.com/orte/nauders/",
+        "https://www.nauders.com/de/Service/Karten-Ortsplaene",
+        "https://www.bda.gv.at/dam/jcr:cf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Naudersberg_16.9.2012.JPG"
+      ],
+      "editorial_notes": "Samostatná horská obec v Tyrolsku, na plató nad údolím Innu severně od Reschenpassu a poblíž trojmezí Rakouska, Itálie a Švýcarska. Obec ve výšce asi 1 394 m, poprvé písemně doložena 1150; historická Via Claudia Augusta vedla přes Reschenpass. Schloss Naudersberg je zemská soudní pevnost z počátku 14. století, první písemná zmínka 1325, do 1919 sídlo okresního soudu; dnes muzeum a soukromý objekt. Festung Nauders je samostatná obranná pevnost 19. století u úzkého průchodu. Reprezentativní mapový bod Nauders 46.891223, 10.501921 zoom 16. Hero fotografie Schloss Naudersberg 16.9.2012.JPG, autor Stefan (Citylights), Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: Nauders tourism https://www.nauders.com/de/Ihr-Nauders/Schloss-Naudersberg_i-2979 ; Tirol Tourism https://de.tiroltourismus.com/orte/nauders/ ; official Nauders map guide https://www.nauders.com/de/Service/Karten-Ortsplaene ; Austrian Federal Monuments Office Tirol list 2026 ; Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 649; seven-language city landing page"
     }
   ],
   "version": 1105

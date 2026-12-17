@@ -663,7 +663,7 @@ První společně potvrzené destinace v pořadí výroby:
 646. Mariastein – poutní areál s opevněnou věží a historickými kaplemi — HOTOVO
 647. Kaisertal a Kaisergebirge – alpská horská krajina s vápencovými masivy, vysokohorskými loukami, horskými chatami a údolím Kaisertal — HOTOVO
 648. Altfinstermünz – středověká hraniční pevnost a historický přechod přes řeku Inn — HOTOVO
-649. Nauders – historické horské městečko na Reschenpassu včetně pevnosti Festung Nauders
+649. Nauders – horská obec u Reschenpassu včetně hradu Schloss Naudersberg
 650. St. Anton am Arlberg – alpské horské středisko s historií lyžování a muzeem Arlberg
 651. Kaunertal a Gepatschferner – vysokohorské údolí, ledovec, přehrada Gepatsch a okolní alpské štíty
 652. Paznauntal a Ischgl – společná alpská destinace údolí Paznaun, horských obcí a vysokohorské krajiny
