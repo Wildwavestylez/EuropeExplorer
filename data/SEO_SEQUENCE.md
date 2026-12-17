@@ -1749,4 +1749,7 @@ První společně potvrzené destinace v pořadí výroby:
 1735. Rottweil – Kreisstadt Landkreis Rottweil a největší město okresu, historické centrum s dochovaným středověkým jádrem, římskou minulostí a výraznou vyhlídkovou věží Thyssenkrupp Testturm
 1736. Schramberg – druhé největší město Landkreis Rottweil, město v údolí Černého lesa s průmyslovou historií, muzeem automobilů a hodinářství a malebnou okolní krajinou
 1737. Oberndorf am Neckar – třetí největší město Landkreis Rottweil, historické sídlo na Neckaru s kulturními památkami, přírodním okolím a průmyslovou tradicí
+1738. Villingen-Schwenningen – Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu, dvojměstí s historickým centrem Villingen, městskými hradbami a významnou regionální kulturní i hospodářskou funkcí
+1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí
+1740. Bad Dürrheim – třetí největší město Schwarzwald-Baar-Kreis, tradiční solné a klimatické lázně s wellness nabídkou, Kurparkem a polohou na náhorní plošině Baar
 <!-- SEQUENCE_END -->
