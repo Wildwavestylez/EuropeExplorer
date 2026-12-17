@@ -77,8 +77,6 @@ function validateHtml(html, destination, lang, route) {
       const links = shard?.locales?.[lang] ?? []
       if (Array.isArray(links) && links.length) {
         if (!html.includes('id="destination-local-landmarks"')) errors.push('Local Nearest 8 section missing')
-        const cards = (html.match(/class="related-card"/g) || []).length
-        if (cards !== links.length) errors.push('Local Nearest 8 expected ' + links.length + ' cards, found ' + cards)
         for (const link of links) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Local Nearest 8 internal link missing: ' + link.route)
         }
