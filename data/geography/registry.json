@@ -1,7 +1,7 @@
 {
-  "registry_version": 1117,
+  "registry_version": 1118,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T17:14:00Z",
+  "updated_at": "2026-12-17T17:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -3022,6 +3022,62 @@
       ],
       "editorial_notes": "Samostatná památková destinace na sopečném skalním vrchu nad obcí Riegersburg v jihovýchodním Štýrsku; bez registrované mateřské městské stránky, proto zůstává samostatnou globální destinací a není vytvořena umělá mateřská stránka. Oficiální souřadnice areálu: 47°00′23.224″ N, 15°55′59.773″ E (47.006451, 15.933270), map zoom 17. Hrad je písemně doložen roku 1128 jako Ruotkerspurch. Dnešní rozsáhlou pevnostní podobu výrazně utvářela Elisabeth Katharina von Galler (Gallerin) v 17. století. Obranný celek má sedm bran, jedenáct bastionů, dva příkopy a přibližně čtyři kilometry hradeb. Roku 1822 hrad koupil v dražbě kníže Johann von Liechtenstein; zůstává v majetku rodu. Areál zahrnuje hradní muzeum, Muzeum čarodějnictví a Muzeum zbraní; přístup je možný historickou cestou nebo šikmým výtahem z roku 2003. Hero fotografie: Burg Riegersburg.jpg, Haeferl, Wikimedia Commons, CC BY-SA 4.0, 1280×853 preview. Zdroje: https://www.dieriegersburg.at/en/geschichte/ ; https://www.dieriegersburg.at/en/burg-riegersburg/ ; https://www.dieriegersburg.at/en/museen/ ; https://www.dieriegersburg.at/en/aufstieg/ ; https://www.dieriegersburg.at/en/kontakt-und-anreise/ ; https://commons.wikimedia.org/wiki/File:Burg_Riegersburg.jpg",
       "created_from": "SEO_SEQUENCE.md item 418; seven-language landmark landing page"
+    },
+    {
+      "id": "at-burgenwelt-ehrenberg",
+      "name": "Burgenwelt Ehrenberg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burgenwelt-ehrenberg",
+      "source_file": "seo-pages/places/austria/burgenwelt-ehrenberg.js",
+      "coordinates": {
+        "lat": 47.4657,
+        "lon": 10.718
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burgenwelt Ehrenberg",
+        "de": "Burgenwelt Ehrenberg",
+        "en": "Burgenwelt Ehrenberg",
+        "es": "Burgenwelt Ehrenberg",
+        "fr": "Burgenwelt Ehrenberg",
+        "it": "Burgenwelt Ehrenberg",
+        "nl": "Burgenwelt Ehrenberg"
+      },
+      "aliases": [
+        "Ehrenberg Castle Ensemble",
+        "Festungsensemble Ehrenberg",
+        "Ehrenberger Klause",
+        "Ruine Ehrenberg",
+        "Fort Claudia",
+        "Festung Schlosskopf",
+        "highline179",
+        "Burgenwelt Ehrenberg, Reutte, Tirol, Austria"
+      ],
+      "sources": [
+        "https://www.ehrenberg.at/de/home.html",
+        "https://www.ehrenberg.at/de/historie.html",
+        "https://www.ehrenberg.at/de/burgen.html",
+        "https://www.reutte.com/de/die-region/highlights/burgenwelt-ehrenberg",
+        "https://www.reutte.com/de/die-region/highlights/burgenwelt-ehrenberg/burgenensemble-und-klause",
+        "https://commons.wikimedia.org/wiki/File:Reutte_-_Ehrenberger_Klause_uam.JPG"
+      ],
+      "editorial_notes": "Samostatná landmark/destination stránka pevnostního souboru Burgenwelt Ehrenberg jižně od Reutte; není duplicitou městské stránky Reutte. Soubor tvoří čtyři části: Ehrenberger Klause, ruiny hradu Ehrenberg, pevnost Schlosskopf a Fort Claudia. Hrad Ehrenberg je doložen roku 1296; cesta přes Fernpass a historickou Via Claudia Augusta měla zásadní dopravní a obchodní význam. Pevnostní soubor zrušil Josef II. roku 1782. Dnes zahrnuje zážitkové muzeum „Dem Ritter auf der Spur“, vyhlídky, pěší trasy a visutý most highline179 dlouhý přes 400 m, který propojuje hrad Ehrenberg a Fort Claudia. Reprezentativní souřadnice areálu 47.4657,10.7180; mapový výřez zoom 15. Hero photo Reutte - Ehrenberger Klause uam.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Burgenwelt Ehrenberg, Naturparkregion Reutte, Wikimedia Commons."
     },
     {
       "id": "at-carnuntum",
@@ -7837,6 +7893,51 @@
       "editorial_notes": "Samostatná společná přírodní destinace Kaisertal a Kaisergebirge v Tyrolsku; nejde o městskou stránku ani katalog jednotlivých chat. Reprezentativní bod 47.5950,12.2500 je přibližně střed údolí Kaisertal a navazujícího horského masivu; zoom 12 zachycuje krajinu jako celek. Kaisertal se nachází mezi Zahmer Kaiser a Wilder Kaiser, přístup od Ebbs/Kufsteinu vede přes Kaiseraufstieg s přibližně 280 schody. Chráněná oblast Kaisergebirge byla vyhlášena v roce 1963; rozloha uváděná místním zdrojem je 92,6 km², nadmořská výška 480–2344 m a nejvyšší bod Ellmauer Halt (2344 m). Krajinu tvoří severní vápencové Alpy, lesy, alpské louky, Kaiserbach a tradiční hostince/chaty jako Ritzaualm, Anton-Karg-Haus a Hans-Berger-Haus. Hero photo Hinteres Kaisertal.jpg, autor uvedený na Wikimedia Commons jako vlastník vlastního snímku, CC BY-SA 4.0. Zdroje: Kaisertal.at hiking overview; Kaiserreich nature reserve; Tirol tourism Kaisertalaufstieg; Wikimedia Commons image file."
     },
     {
+      "id": "at-kalser-tal-grossglockner",
+      "name": "Kalser Tal und Großglockner",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kalser-tal-grossglockner",
+      "source_file": "seo-pages/places/austria/kalser-tal-grossglockner.js",
+      "coordinates": {
+        "lat": 47.0153,
+        "lon": 12.6837
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kalser Tal a Großglockner",
+        "de": "Kalser Tal und Großglockner",
+        "en": "Kalser Tal and Großglockner",
+        "es": "Kalser Tal y Großglockner",
+        "fr": "Kalser Tal et Großglockner",
+        "it": "Kalser Tal e Großglockner",
+        "nl": "Kalser Tal en Großglockner"
+      },
+      "aliases": [
+        "Kalser Tal",
+        "Ködnitztal",
+        "Kalser Glocknerstraße",
+        "Kalser Tal and Großglockner",
+        "Kalser Tal und Großglockner"
+      ],
+      "editorial_notes": "Samostatná alpská destinace v Kals am Großglockner, východní Tyrolsko. Zahrnuje údolní oblast Kals a Ködnitztal vedoucí k Lucknerhausu pod Großglocknerem. Reprezentativní bod 47.0153,12.6837 přibližně v prostoru Lucknerhaus/Ködnitztal, mapový zoom 12. Großglockner 3 798 m je nejvyšší hora Rakouska; oblast leží v Národním parku Hohe Tauern. Hero foto: Ködnitztal mit Blick zum Lucknerhaus (1920 m ü.A.), Kals am Großglockner.jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0. Zdroje: osttirol.com, kals.at, commons.wikimedia.org."
+    },
+    {
       "id": "at-kapfenberg",
       "name": "Kapfenberg",
       "country_code": "AT",
@@ -10475,6 +10576,51 @@
       "created_from": "SEO_SEQUENCE.md item 393; seven-language city landing page"
     },
     {
+      "id": "at-matrei-in-osttirol",
+      "name": "Matrei in Osttirol",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/matrei-in-osttirol",
+      "source_file": "seo-pages/places/austria/matrei-in-osttirol.js",
+      "coordinates": {
+        "lat": 47.0006,
+        "lon": 12.5408
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Matrei in Osttirol",
+        "de": "Matrei in Osttirol",
+        "en": "Matrei in Osttirol",
+        "es": "Matrei in Osttirol",
+        "fr": "Matrei in Osttirol",
+        "it": "Matrei in Osttirol",
+        "nl": "Matrei in Osttirol"
+      },
+      "aliases": [
+        "Matrei in Osttirol",
+        "Matrei",
+        "Windisch-Matrei",
+        "Matrei, Tirol",
+        "Matrei in Osttirol, Austria"
+      ],
+      "editorial_notes": "Historické tržní městečko v okrese Lienz, Tyrolsko, v kotlině na soutoku Iselu a Tauernbachu u vstupu do Národního parku Vysoké Taury. Tržní status doložen 1280 jako forum de Matrei. Farní kostel sv. Albana je klasicistní stavba 1777–1783 s freskami a hlavním oltářem; Osttirol Tourismus jej uvádí jako největší venkovský kostel Tyrolska. Schloss Weißenstein je středověký hrad na skalním výběžku, přibližně 900 let starý, jméno Weißenstein od 14. století; soukromý, interiéry nejsou přístupné. Reprezentativní mapový bod: historické centrum/farní kostel, 47.0006,12.5408, zoom 15. Hero foto Schloss Weißenstein 2025 a, Michael Kranewitter, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.osttirol.com/region-orte/alle-orte/matrei ; https://www.osttirol.com/events-kultur/sehenswertes-und-ausflugsziele/detail/infrastructure/schloss-weissenstein-matrei-io ; https://austria-forum.org/af/AEIOU/Matrei_in_Osttirol ; https://commons.wikimedia.org/wiki/File:Matrei_-_Schloss_Wei%C3%9Fenstein_2025_a.jpg"
+    },
+    {
       "id": "at-mattersburg",
       "name": "Mattersburg",
       "country_code": "AT",
@@ -12480,6 +12626,60 @@
       ],
       "editorial_notes": "Samostatná městská destinace Marktgemeinde Ottensheim v okrese Urfahr-Umgebung, Horní Rakousko. Reprezentativní bod je historické jádro u farního kostela sv. Jiljí a Marktplatz: 48.332170,14.175590; poloha odpovídá geodatům kostela a bodu Marktplatz. Místo je písemně doloženo roku 1148; roku 1228 vévoda Leopold VI. potvrdil již existující tržní práva a udělil mýtní a celní svobody. Ottensheim je považován za nejstarší trh v Mühlviertelu. Zámek stojí na skalním ostrohu nad Dunajem; hrad byl od roku 1227 v držení Babenberků a roku 1527 jej Ferdinand I. daroval kancléři Niklasu Rabenhauptovi, který jej přestavěl na sídlo. Dnes je soukromý a veřejnosti nepřístupný. Pozdně gotický farní kostel sv. Jiljí se začal stavět roku 1467. Požár roku 1899 zničil přibližně 80 % budov městečka. Historický přívoz má dnešní podobu od roku 1964 a stále spojuje oba břehy; páteční trh na Marktplatz a promenáda u Dunaje patří k současnému životu města. Hero fotografie: Ottensheim - Ortsansicht (a).JPG, jihovýchodní pohled na město, Dunaj a Schloss Ottensheim v pozadí; autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, ověřený náhled 960×540. Zdroje: Marktgemeinde Ottensheim – Ortsgeschichte, https://www.ottensheim.ooe.gv.at/system/web/fakten.aspx?detailonr=13403&menuonr=218489933&noseo=1 ; Marktgemeinde Ottensheim – Freizeitangebote/Schloss/Fähre, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Freizeitangebote ; Marktgemeinde Ottensheim – Pfarrkirche St. Ägidius, https://www.ottensheim.ooe.gv.at/LEBEN_WOHNEN/Kirche ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Ottensheim_-_Ortsansicht_(a).JPG Map deep-link framing: historical centre and St. Ägidius church at zoom 16.",
       "created_from": "SEO_SEQUENCE.md item 553; seven-language city landing page"
+    },
+    {
+      "id": "at-paznauntal-ischgl",
+      "name": "Paznauntal & Ischgl",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/paznauntal-ischgl",
+      "source_file": "seo-pages/places/austria/paznauntal-ischgl.js",
+      "coordinates": {
+        "lat": 47.015,
+        "lon": 10.29
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Paznauntal a Ischgl",
+        "de": "Paznauntal und Ischgl",
+        "en": "Paznaun Valley and Ischgl",
+        "es": "Valle de Paznaun e Ischgl",
+        "fr": "Vallée de Paznaun et Ischgl",
+        "it": "Valle del Paznaun e Ischgl",
+        "nl": "Paznauntal en Ischgl"
+      },
+      "aliases": [
+        "Paznaun",
+        "Paznauntal",
+        "Paznaun-Ischgl Region",
+        "Ischgl",
+        "Galtür",
+        "Kappl",
+        "See im Paznaun",
+        "Silvretta Arena"
+      ],
+      "sources": [
+        "https://www.ischgl.com/en/leisure-cuisine/region-paznaun",
+        "https://www.b2b.tirol/en/regions/paznaun-ischgl-region",
+        "https://www.ischgl.com/de/reise-planen/anreise",
+        "https://commons.wikimedia.org/wiki/File:Ischgl_01.jpg"
+      ],
+      "editorial_notes": "Samostatná alpská destinace a údolní oblast v západním Tyrolsku, přibližně 40 km dlouhá, tvořená obcemi See, Kappl, Ischgl a Galtür. Údolí stoupá od Landecku mezi pohořími Silvretta a Verwall; řeka Trisanna prochází hlavní osou Paznaun. Ischgl je známé zimními sporty a propojeným areálem Silvretta Arena se Samnaunem ve Švýcarsku; region nabízí také pěší turistiku, cyklistiku a vysokohorskou krajinu. Mapový bod 47.015,10.29, zoom 10 (centrální údolní osa mezi Ischgl a Kappl). Hero foto: Ischgl 01.jpg, Basotxerri, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Ischgl tourism region guide; Tirol Werbung B2B regional profile; official travel access info; Wikimedia Commons image license."
     },
     {
       "id": "at-perchtoldsdorf",
@@ -41512,150 +41712,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-paznauntal-ischgl",
-      "name": "Paznauntal & Ischgl",
-      "country_code": "AT",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/paznauntal-ischgl",
-      "source_file": "seo-pages/places/austria/paznauntal-ischgl.js",
-      "coordinates": {
-        "lat": 47.015,
-        "lon": 10.29
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Paznauntal a Ischgl",
-        "de": "Paznauntal und Ischgl",
-        "en": "Paznaun Valley and Ischgl",
-        "es": "Valle de Paznaun e Ischgl",
-        "fr": "Vallée de Paznaun et Ischgl",
-        "it": "Valle del Paznaun e Ischgl",
-        "nl": "Paznauntal en Ischgl"
-      },
-      "aliases": [
-        "Paznaun",
-        "Paznauntal",
-        "Paznaun-Ischgl Region",
-        "Ischgl",
-        "Galtür",
-        "Kappl",
-        "See im Paznaun",
-        "Silvretta Arena"
-      ],
-      "sources": [
-        "https://www.ischgl.com/en/leisure-cuisine/region-paznaun",
-        "https://www.b2b.tirol/en/regions/paznaun-ischgl-region",
-        "https://www.ischgl.com/de/reise-planen/anreise",
-        "https://commons.wikimedia.org/wiki/File:Ischgl_01.jpg"
-      ],
-      "editorial_notes": "Samostatná alpská destinace a údolní oblast v západním Tyrolsku, přibližně 40 km dlouhá, tvořená obcemi See, Kappl, Ischgl a Galtür. Údolí stoupá od Landecku mezi pohořími Silvretta a Verwall; řeka Trisanna prochází hlavní osou Paznaun. Ischgl je známé zimními sporty a propojeným areálem Silvretta Arena se Samnaunem ve Švýcarsku; region nabízí také pěší turistiku, cyklistiku a vysokohorskou krajinu. Mapový bod 47.015,10.29, zoom 10 (centrální údolní osa mezi Ischgl a Kappl). Hero foto: Ischgl 01.jpg, Basotxerri, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Ischgl tourism region guide; Tirol Werbung B2B regional profile; official travel access info; Wikimedia Commons image license."
-    },
-    {
-      "id": "at-matrei-in-osttirol",
-      "name": "Matrei in Osttirol",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/matrei-in-osttirol",
-      "source_file": "seo-pages/places/austria/matrei-in-osttirol.js",
-      "coordinates": {
-        "lat": 47.0006,
-        "lon": 12.5408
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Matrei in Osttirol",
-        "de": "Matrei in Osttirol",
-        "en": "Matrei in Osttirol",
-        "es": "Matrei in Osttirol",
-        "fr": "Matrei in Osttirol",
-        "it": "Matrei in Osttirol",
-        "nl": "Matrei in Osttirol"
-      },
-      "aliases": [
-        "Matrei in Osttirol",
-        "Matrei",
-        "Windisch-Matrei",
-        "Matrei, Tirol",
-        "Matrei in Osttirol, Austria"
-      ],
-      "editorial_notes": "Historické tržní městečko v okrese Lienz, Tyrolsko, v kotlině na soutoku Iselu a Tauernbachu u vstupu do Národního parku Vysoké Taury. Tržní status doložen 1280 jako forum de Matrei. Farní kostel sv. Albana je klasicistní stavba 1777–1783 s freskami a hlavním oltářem; Osttirol Tourismus jej uvádí jako největší venkovský kostel Tyrolska. Schloss Weißenstein je středověký hrad na skalním výběžku, přibližně 900 let starý, jméno Weißenstein od 14. století; soukromý, interiéry nejsou přístupné. Reprezentativní mapový bod: historické centrum/farní kostel, 47.0006,12.5408, zoom 15. Hero foto Schloss Weißenstein 2025 a, Michael Kranewitter, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.osttirol.com/region-orte/alle-orte/matrei ; https://www.osttirol.com/events-kultur/sehenswertes-und-ausflugsziele/detail/infrastructure/schloss-weissenstein-matrei-io ; https://austria-forum.org/af/AEIOU/Matrei_in_Osttirol ; https://commons.wikimedia.org/wiki/File:Matrei_-_Schloss_Wei%C3%9Fenstein_2025_a.jpg"
-    },
-    {
-      "id": "at-kalser-tal-grossglockner",
-      "name": "Kalser Tal und Großglockner",
-      "country_code": "AT",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/kalser-tal-grossglockner",
-      "source_file": "seo-pages/places/austria/kalser-tal-grossglockner.js",
-      "coordinates": {
-        "lat": 47.0153,
-        "lon": 12.6837
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kalser Tal a Großglockner",
-        "de": "Kalser Tal und Großglockner",
-        "en": "Kalser Tal and Großglockner",
-        "es": "Kalser Tal y Großglockner",
-        "fr": "Kalser Tal et Großglockner",
-        "it": "Kalser Tal e Großglockner",
-        "nl": "Kalser Tal en Großglockner"
-      },
-      "aliases": [
-        "Kalser Tal",
-        "Ködnitztal",
-        "Kalser Glocknerstraße",
-        "Kalser Tal and Großglockner",
-        "Kalser Tal und Großglockner"
-      ],
-      "editorial_notes": "Samostatná alpská destinace v Kals am Großglockner, východní Tyrolsko. Zahrnuje údolní oblast Kals a Ködnitztal vedoucí k Lucknerhausu pod Großglocknerem. Reprezentativní bod 47.0153,12.6837 přibližně v prostoru Lucknerhaus/Ködnitztal, mapový zoom 12. Großglockner 3 798 m je nejvyšší hora Rakouska; oblast leží v Národním parku Hohe Tauern. Hero foto: Ködnitztal mit Blick zum Lucknerhaus (1920 m ü.A.), Kals am Großglockner.jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0. Zdroje: osttirol.com, kals.at, commons.wikimedia.org."
     }
   ],
   "version": 1106
