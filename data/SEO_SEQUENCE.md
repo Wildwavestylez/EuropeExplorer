@@ -675,7 +675,7 @@ První společně potvrzené destinace v pořadí výroby:
 657. Aguntum – archeologický areál římského města u Dölsachu — PSČ
 658. Lavant a Lavanter Kirchbichl – raně křesťanské archeologické památky a poutní kostely — PSČ
 659. Virgental a Umbalfälle – vysokohorské údolí, řeka Isel a stupňovité vodopády — PSČ
-660. Kalser Tal a Großglockner – vysokohorská alpská krajina pod nejvyšší horou Rakouska
+660. Kalser Tal a Großglockner – vysokohorská alpská krajina pod nejvyšší horou Rakouska — HOTOVO
 661. Defereggental – tradiční horské údolí s historickým osídlením a alpskou krajinou — PSČ
 662. Villgratental a Oberstalleralm – horské údolí a historická skupina alpských usedlostí — PSČ
 663. Lienzer Dolomiten a Tristacher See – vápencové horské masivy, horská jezera a alpská krajina — PSČ
