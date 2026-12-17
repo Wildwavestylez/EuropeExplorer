@@ -1,7 +1,7 @@
 {
-  "registry_version": 1104,
+  "registry_version": 1105,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T12:00:00.000Z",
+  "updated_at": "2026-12-17T12:15:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40671,6 +40671,61 @@
         "Nassereith, Austria"
       ],
       "editorial_notes": "Samostatná historická obec v okrese Imst na jižním úpatí Fernpassu, globální městská destinace (nikoli child landmark). Reprezentativní bod 47.30793, 10.85148 u poutního kostela sv. Mikuláše v Dormitz; mapový výřez zoom 16. Osídlení v Dormitz doloženo archeologicky kolem 200–300 př. n. l.; Dormitz písemně kolem 1150, Nassereith kolem 1300. Dormitz pilgrimage church St. Nikolaus je pozdně gotická, barokně upravená 1726–1746, poutní tradice spojená s mariánskou sochou s dítětem z 15. století. Schellerlaufen se koná každé tři roky, tradiční masky, zvony a hedvábné kostýmy; symbolizuje vítězství jara nad zimou a zapsáno do rakouského nehmotného kulturního dědictví UNESCO v roce 2012. Hlavní fotografie: A Dormitz StNikolausA.jpg, autor Bbb, Wikimedia Commons, CC BY-SA 3.0, 893×1203. Zdroje: https://www.imst.at/en/your-holiday-in-nassereith.html ; https://www.nassereith.at/Dorf-_und_Vereinsgeschehen/Religion/Wallfahrtskirche_Dormitz ; https://www.dibk.at/Media/Pfarren/nassereith-dekanat-imst/wallfahrtskirche-dormitz ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/nassereith-carnival-schellerlaufen ; https://commons.wikimedia.org/wiki/File:A_Dormitz_StNikolausA.jpg"
+    },
+    {
+      "id": "at-hall-in-tirol",
+      "name": "Hall in Tirol",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hall-in-tirol",
+      "source_file": "functions/[lang]/places/austria/hall-in-tirol.js",
+      "coordinates": {
+        "lat": 47.4866,
+        "lon": 11.505
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hall in Tirol",
+        "de": "Hall in Tirol",
+        "en": "Hall in Tirol",
+        "es": "Hall in Tirol",
+        "fr": "Hall in Tirol",
+        "it": "Hall in Tirol",
+        "nl": "Hall in Tirol"
+      },
+      "aliases": [
+        "Hall",
+        "Hall in Tirol",
+        "Hall in Tirol, Tyrol",
+        "Hall in Tirol, Tirol",
+        "Burg Hasegg",
+        "Münzerturm",
+        "Hall Mint",
+        "Hall in Tirol, Austria"
+      ],
+      "sources": [
+        "https://www.hall-wattens.at/en/hall-in-tirol.html",
+        "https://www.muenze-hall.at/en/",
+        "https://www.hall-wattens.at/en/hall-in-tirol/sights/mint-tower.html",
+        "https://www.hall-wattens.at/en/hall-in-tirol/sights/st-nicholas-church.html",
+        "https://commons.wikimedia.org/wiki/File:Burg_Hasegg_Hall_in_Tirol.jpg"
+      ],
+      "editorial_notes": "Historické město Hall in Tirol ve středním Tyrolsku v údolí Innu, samostatná city landing page (ne parent). Zachovalé středověké centrum, obchod se solí z Halltalu, Burg Hasegg jako ochrana a správa solného obchodu od 13. století, později tyrolská mincovna. Roku 1486 arcivévoda Zikmund Tyrolský nechal razit velký stříbrný Guldiner, předchůdce tolaru. Münzerturm je výrazná věž hradního mincovního areálu. Farní kostel sv. Mikuláše jako významná gotická dominanta města. Reprezentativní mapový bod 47.4866,11.5050 v historickém centru, zoom 17. Hero photo Burg Hasegg Hall in Tirol, Commons file to verify author and CC BY-SA 4.0; exact image dimensions not currently confirmed. Sources: Hall-Wattens tourism https://www.hall-wattens.at/en/hall-in-tirol.html ; Hall Mint Museum https://www.muenze-hall.at/en/ ; tourism Mint Tower https://www.hall-wattens.at/en/hall-in-tirol/sights/mint-tower.html ; St Nicholas https://www.hall-wattens.at/en/hall-in-tirol/sights/st-nicholas-church.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Burg_Hasegg_Hall_in_Tirol.jpg"
     }
   ],
   "version": 1101
