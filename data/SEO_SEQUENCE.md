@@ -653,7 +653,7 @@ První společně potvrzené destinace v pořadí výroby:
 636. Seefeld in Tirol – historické horské a poutní středisko včetně Seekirchl a kostela sv. Oswalda — HOTOVO
 637. Stubaital – společná horská kulturní krajina včetně Neustiftu a Stubaiského ledovce — HOTOVO
 638. Wallfahrtskloster Maria Waldrast – historický poutní klášter pod Serles — HOTOVO
-639. Schloss Friedberg – historický hrad u Volders — HOTOVO
+639. Schloss Friedberg – historický hrad u Volders
 640. St. Johann in Tirol – historické tržní město s děkanským kostelem Maria Himmelfahrt
 641. Hopfgarten im Brixental – historické tržní městečko s barokním kostelem sv. Jakuba a sv. Leonarda
 642. Brixen im Thale – historické tržní městečko v údolí Brixental
