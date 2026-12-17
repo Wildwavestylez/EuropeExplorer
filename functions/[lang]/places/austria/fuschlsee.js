@@ -2,6 +2,7 @@ import { destinationDiscoveryHtml } from "../../../_lib/destination-discovery.js
 
 const SITE = "https://europe-explorer.org";
 const SLUG = "/places/austria/fuschlsee";
+const COUNTRY_PATH = "/places/austria";
 const DESTINATION_ID = "at-fuschlsee";
 const CENTER = { lat: "47.8002", lon: "13.2997", zoom: "13" };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
