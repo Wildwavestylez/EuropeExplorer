@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-untersberg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salcburské muzeum v přírodě",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salzburger Freilichtmuseum",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salzburg Open-Air Museum",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Museo al Aire Libre de Salzburgo",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Musée en plein air de Salzbourg",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Museo all’aperto di Salisburgo",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salzburgs openluchtmuseum",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}
