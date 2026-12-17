@@ -1,7 +1,7 @@
 {
-  "registry_version": 1094,
+  "registry_version": 1095,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-17T09:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40103,7 +40103,60 @@
         "Imst, Österreich"
       ],
       "editorial_notes": "Samostatná městská destinace a okresní město v Tyrolsku, v horním údolí Innu při ústí Gurgltalu. Imst je doložen roku 763 jako Oppidum Humiste, název bývá vykládán jako „vyvěrající pramen“. Středověké město prosperovalo z polohy na dopravních cestách, řemesel a těžby stříbra a olova. Historické centrum tvoří Kramergasse, městské náměstí a farní kostel Mariä Himmelfahrt s 84,5 m věží – nejvyšší v Tyrolsku. Ve středu města začíná Rosengartenschlucht, 1,5 km dlouhá soutěska podél Schinderbachu s vodopády a geologicky starými vápencovými stěnami. Schemenlaufen, tradiční masopustní průvod s postavami Roller a Scheller, je zapsán na UNESCO seznamu nehmotného kulturního dědictví (2012). Imst je také místem založení prvního SOS-Kinderdorfu Hermannem Gmeinerem roku 1949. Reprezentativní mapový bod: historické centrum/Kramergasse 47.2404,10.7394, zoom 16. Hero fotografie: Imst from Platteinspitze.jpg, Wualex, Wikimedia Commons, public domain. Zdroje: https://www.imst.gv.at/Herzlich_willkommen_in_Imst_4 ; https://www.imst.at/en/infrastructures/pfarrkirche-imst.html ; https://www.imst.at/de/infrastrukturen/rosengartenschlucht.html ; https://de.tiroltourismus.com/orte/imst/ ; https://commons.wikimedia.org/wiki/File:Imst_from_Platteinspitze.jpg"
+    },
+    {
+      "id": "at-kitzbuehel",
+      "name": "Kitzbühel",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kitzbuehel",
+      "source_file": "functions/[lang]/places/austria/kitzbuehel.js",
+      "coordinates": {
+        "lat": 47.44639,
+        "lon": 12.39194
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kitzbühel",
+        "de": "Kitzbühel",
+        "en": "Kitzbühel",
+        "es": "Kitzbühel",
+        "fr": "Kitzbühel",
+        "it": "Kitzbühel",
+        "nl": "Kitzbühel"
+      },
+      "aliases": [
+        "Kitzbühel",
+        "Kitzbuehel",
+        "Kitzbühel, Tirol",
+        "Kitzbühel, Tyrol",
+        "Bezirkshauptstadt Kitzbühel",
+        "Kitzbühel, Austria",
+        "Kitzbühel, Österreich"
+      ],
+      "sources": [
+        "https://www.kitzbuehel.com/fileadmin/userdaten/docs/Ortsplan_Kitzb%C3%BChel_2025_A3_WEB_V1.pdf",
+        "https://www.kitzbuehel.com/fileadmin/userdaten/docs/Pocket_Guide_Kitzb%C3%BChel_Sommer_2025_A3_WEB.pdf",
+        "https://commons.wikimedia.org/wiki/File:Kitzbuehel07.JPG",
+        "https://commons.wikimedia.org/wiki/Kitzb%C3%BChel"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v Tyrolsku, v Kitzbühelských Alpách. Historický rozvoj podpořila těžba stříbra a mědi; městská práva udělil vévoda Ludvík II. 6. 6. 1271. Historické centrum Vorderstadt/Hinterstadt si zachovává středověkou strukturu a někdejší opevnění, včetně městských bran. Reprezentativní památky: kostel sv. Ondřeje, Liebfrauenkirche, gotická Katharinenkirche, Rathaus a Museum Kitzbühel se sbírkou Alfonsa Waldeho. Železnice z roku 1875 přinesla novou turistickou etapu. Město je dnes známé také závodem Hahnenkamm a sjezdovkou Streif, ale landing page zdůrazňuje městský charakter a historii. Reprezentativní bod historického centra 47.44639,12.39194, zoom 16. Hero fotografie Kitzbuehel07.JPG, Wolfgang Glock, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Kitzbühel tourism map 2025, Pocket Guide summer 2025; Wikimedia Commons Kitzbühel photo and municipality page."
     }
   ],
-  "version": 1093
+  "version": 1094
 }
