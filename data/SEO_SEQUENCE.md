@@ -1811,4 +1811,7 @@ První společně potvrzené destinace v pořadí výroby:
 1797. Bad Schwalbach – Kreisstadt Rheingau-Taunus-Kreis, tradiční lázeňské město s termálními prameny, Kurparkem a historickým centrem v krajině Taunusu
 1798. Taunusstein – největší město Rheingau-Taunus-Kreis, regionální centrum tvořené několika městskými částmi, s historickým zázemím a přístupem do přírody Taunusu
 1799. Idstein – druhé největší město Rheingau-Taunus-Kreis, malebné historické centrum s hrázděnými domy, věží Hexenturm a zámkem
+1800. Friedberg (Hessen) – Kreisstadt Wetteraukreis, historické město s hradem, středověkým starým městem a významnými památkami včetně kostela Liebfrauenkirche
+1801. Bad Nauheim – největší město Wetteraukreis, proslulé lázeňské centrum s termálními prameny, lázeňskými parky a výraznou architekturou Jugendstil
+1802. Bad Vilbel – druhé největší město Wetteraukreis, známé minerálními prameny, historickým hradem, městskými parky a polohou v severním zázemí Frankfurtu
 <!-- SEQUENCE_END -->
