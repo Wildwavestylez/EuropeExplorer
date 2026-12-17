@@ -1,7 +1,7 @@
 {
-  "registry_version": 1098,
+  "registry_version": 1099,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T10:00:00Z",
+  "updated_at": "2026-12-17T09:59:22.931Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40338,7 +40338,61 @@
         "Bezirkshauptstadt Reutte"
       ],
       "created_from": "SEO_SEQUENCE.md item 627; seven-language city landing page"
+    },
+    {
+      "id": "at-schwaz",
+      "name": "Schwaz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schwaz",
+      "source_file": "functions/[lang]/places/austria/schwaz.js",
+      "coordinates": {
+        "lat": 47.3517,
+        "lon": 11.7109
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwaz",
+        "de": "Schwaz",
+        "en": "Schwaz",
+        "es": "Schwaz",
+        "fr": "Schwaz",
+        "it": "Schwaz",
+        "nl": "Schwaz"
+      },
+      "aliases": [
+        "Schwaz",
+        "Schwaz, Tirol",
+        "Schwaz, Tyrol",
+        "Bezirkshauptstadt Schwaz",
+        "Schwaz, Austria",
+        "Schwaz, Österreich"
+      ],
+      "sources": [
+        "https://www.schwaz.at/stadtleben/silberstadt/",
+        "https://www.schwaz.at/stadtleben/stadtmarketing/stadt-und-kulturfuehrungen/",
+        "https://www.schwaz.at/stadtleben/kultur/schwaz-die-kulturstadt/",
+        "https://www.silberbergwerk.at/en/history",
+        "https://commons.wikimedia.org/wiki/File:Burg_Freundsberg_Schwaz-1.jpg"
+      ],
+      "editorial_notes": "Schwaz, okresní město v tyrolském Unterinntalu, historická stříbrná a měděná hornická metropole 15.–16. století; písemně doloženo 930/931. Těžba přilákala tisíce horníků a financovala obchodní dynastie Fuggerů a Welserů, čímž město ovlivnilo habsburskou Evropu. Historické centrum zahrnuje gotické měšťanské domy, bývalý Fuggerhaus a Rathaus postavený kolem 1500 jako obytný a obchodní dům. Stadtpfarrkirche Maria Himmelfahrt byla rozšířena 1490–1502/1520 na monumentální čtyřlodní gotickou halovou stavbu. Burg Freundsberg nad městem je výrazná historická dominanta; mapový bod 47.3517,11.7109, zoom 16. Hero fotografie Burg Freundsberg Schwaz-1.jpg, autor Rufus46, Wikimedia Commons CC BY-SA 3.0. Zdroje: Stadt Schwaz Silberstadt, Stadt- und Kulturführungen, Kulturstadt; Schwazer Silberbergwerk history; Wikimedia Commons photo page.",
+      "created_from": "SEO_SEQUENCE.md item 628; seven-language city landing page"
     }
   ],
-  "version": 1098
+  "version": 1099
 }
