@@ -7,6 +7,7 @@ const loaders = {
   "at-eckartsau": () => import("../../data/geography/local-relations/at-eckartsau.json", { assert: { type: "json" } }),
   "at-frauenberg-bei-leibnitz": () => import("../../data/geography/local-relations/at-frauenberg-bei-leibnitz.json", { assert: { type: "json" } }),
   "at-garnitzenklamm": () => import("../../data/geography/local-relations/at-garnitzenklamm.json", { assert: { type: "json" } }),
+  "at-hellbrunn": () => import("../../data/geography/local-relations/at-hellbrunn.json", { assert: { type: "json" } }),
   "at-hofburg": () => import("../../data/geography/local-relations/at-hofburg.json", { assert: { type: "json" } }),
   "at-hohensalzburg": () => import("../../data/geography/local-relations/at-hohensalzburg.json", { assert: { type: "json" } }),
   "at-hundertwasserhaus": () => import("../../data/geography/local-relations/at-hundertwasserhaus.json", { assert: { type: "json" } }),
