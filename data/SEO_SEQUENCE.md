@@ -1694,4 +1694,7 @@ První společně potvrzené destinace v pořadí výroby:
 1680. Tauberbischofsheim – Kreisstadt Main-Tauber-Kreis, historické správní centrum na řece Tauber s hradem Kurmainzisches Schloss
 1681. Bad Mergentheim – největší město Main-Tauber-Kreis, známé lázeňské město s historickým centrem a zámkem řádu německých rytířů
 1682. Wertheim – druhé největší město Main-Tauber-Kreis, historické centrum na soutoku Mohanu a Tauberu s výrazným hradem
+1683. Aalen – Kreisstadt a největší město Ostalbkreis, správní a hospodářské centrum východního Württemberska s historickým jádrem a římským dědictvím
+1684. Schwäbisch Gmünd – druhé největší město Ostalbkreis, historické město s významným středověkým centrem, kostely a kulturní tradicí
+1685. Ellwangen (Jagst) – třetí největší město Ostalbkreis, historické centrum s barokním zámkem a významným klášterním dědictvím
 <!-- SEQUENCE_END -->
