@@ -1,7 +1,7 @@
 {
   "registry_version": 1108,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T12:15:00Z",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -41070,6 +41070,48 @@
         "Brixen im Thale, Austria"
       ],
       "editorial_notes": "Samostatná historická obec a tržní městečko v údolí Brixental, nikoli mateřská stránka pro okolní obce ani stránka landmarku. Charakteristickou dominantou centra je děkanský kostel Nanebevzetí Panny Marie a tradiční Antlassritt. Reprezentativní mapový bod: 47.4504, 12.2510, zoom 16. Samostatná landing page v sedmi jazycích."
+    },
+    {
+      "id": "at-rattenberg",
+      "name": "Rattenberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/rattenberg",
+      "source_file": "functions/[lang]/places/austria/rattenberg.js",
+      "coordinates": {
+        "lat": 47.439,
+        "lon": 11.8933
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rattenberg",
+        "de": "Rattenberg",
+        "en": "Rattenberg",
+        "es": "Rattenberg",
+        "fr": "Rattenberg",
+        "it": "Rattenberg",
+        "nl": "Rattenberg"
+      },
+      "aliases": [
+        "Rattenberg, Tyrol",
+        "Rattenberg, Austria"
+      ],
+      "editorial_notes": "Samostatné historické město v údolí řeky Inn, známé jako nejmenší historické město Rakouska; středověké jádro, zřícenina hradu Schlossberg s Bienerturm, bývalý augustiniánský klášter a sklářská tradice. Reprezentativní mapový bod: 47.4390, 11.8933, zoom 16. Samostatná landing page v sedmi jazycích."
     }
   ],
   "version": 1103
