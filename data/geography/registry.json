@@ -1,7 +1,7 @@
 {
-  "registry_version": 1100,
+  "registry_version": 1101,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T10:06:57.082Z",
+  "updated_at": "2026-12-17T10:39:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40438,7 +40438,53 @@
       "discovery_scope": "local_cluster",
       "editorial_notes": "Samostatný landmark klášterního areálu, bez mateřské SEO stránky malé obce Stams. Založen 1273 hrabětem Meinhardem II. a Elisabeth Bavorskou jako pohřebiště tyrolských vládců; kostel vysvěcen 5. 11. 1284; románská bazilika přestavěna v 18. století barokně, fresky Johann Georg Wolcker, štuky Franz Xaver Feuchtmayer, přestavba Georg Anton Gumpp; ikonický raně barokní Lebensbaumaltar; minor basilica od 1984; požár 1593, zrušení 1807 a obnovení 1816, nacistické rozpuštění 1939 a návrat mnišského života po 1945. Mapa: 47.2767,10.9907, zoom 17. Fotografie: Stift Stams 6370.jpg, Pelz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.stiftstams.at/?page_id=15 ; https://www.innsbruck.gv.at/_Resources/Persistent/df90e0194f4cdfb930408a7a757cb00f9bd9c032/Orgelbroschuere_2024.pdf ; https://www.bda.gv.at/dam/jcr:c5c3f59c-d772-44e1-a93e-889f3c9de321/Stams_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Stift_Stams_6370.jpg",
       "created_from": "SEO_SEQUENCE.md item 629; standalone seven-language landmark page"
+    },
+    {
+      "id": "at-soelden",
+      "name": "Sölden",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/soelden",
+      "source_file": "functions/[lang]/places/austria/soelden.js",
+      "coordinates": {
+        "lat": 46.9667,
+        "lon": 11.01
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sölden",
+        "de": "Sölden",
+        "en": "Sölden",
+        "es": "Sölden",
+        "fr": "Sölden",
+        "it": "Sölden",
+        "nl": "Sölden"
+      },
+      "aliases": [
+        "Sölden",
+        "Soelden",
+        "Sölden, Ötztal",
+        "Sölden, Tirol",
+        "Sölden ski resort"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská/obecní landing page pro Sölden, alpské a lyžařské středisko v horním Ötztalu. Název Seldon písemně doložen kolem 1150; po staletí zemědělství a chov dobytka; turistický rozvoj po 2. světové válce, lanovka Hochsölden 1948, Rettenbach glacier skiing 1975 a propojení s Tiefenbach; BIG3: Gaislachkogl 3 048 m, Tiefenbachkogl 3 250 m, Schwarze Schneid 3 340 m; 007 ELEMENTS otevřeno 2018, spojeno s natáčením Spectre. Mapový bod 46.9667, 11.0100, zoom 15. Hero photo Sölden - buildings.jpg, Tiia Monto, Wikimedia Commons, CC BY 4.0. Zdroje: Tirol Tourismus history; Bergbahnen Sölden chronology and company history; Ötztal official ski area; Wikimedia Commons image page.",
+      "created_from": "SEO_SEQUENCE.md item 630; seven-language destination landing page"
     }
   ],
-  "version": 1100
+  "version": 1101
 }
