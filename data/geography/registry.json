@@ -1,7 +1,7 @@
 {
-  "registry_version": 1078,
+  "registry_version": 1079,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T07:25:00Z",
+  "updated_at": "2026-12-17T06:35:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39037,6 +39037,51 @@
         "Oberndorf near Salzburg"
       ],
       "editorial_notes": "Samostatná městská destinace na Salzachu v Salcbursku; nikoli mateřská stránka ani landmark. První veřejné provedení koledy Stille Nacht / Tichá noc 24. 12. 1818 v kostele sv. Mikuláše, dnešní Stille-Nacht-Gedächtniskapelle na místě zbořeného kostela (vysvěcena 1937), muzeum v bývalém farním domě. Městská stránka odkazuje na kapli a muzeum jako hlavní kulturní body."
+    },
+    {
+      "id": "at-benediktinerabtei-michaelbeuern",
+      "name": "Benediktinerabtei Michaelbeuern",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/benediktinerabtei-michaelbeuern",
+      "source_file": "functions/[lang]/places/austria/benediktinerabtei-michaelbeuern.js",
+      "coordinates": {
+        "lat": 48.0203,
+        "lon": 13.0297
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Benediktinské opatství Michaelbeuern",
+        "de": "Benediktinerabtei Michaelbeuern",
+        "en": "Michaelbeuern Abbey",
+        "es": "Abadía de Michaelbeuern",
+        "fr": "Abbaye de Michaelbeuern",
+        "it": "Abbazia di Michaelbeuern",
+        "nl": "Abdij Michaelbeuern"
+      },
+      "aliases": [
+        "Benediktinerabtei Michaelbeuern",
+        "Stift Michaelbeuern",
+        "Michaelbeuern Abbey",
+        "Abtei Michaelbeuern",
+        "Benediktinerkloster Michaelbeuern"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřské stránky obce Dorfbeuern; type landmark, parent_id null, discovery_scope global. Benediktinské opatství v Oichtentalu ve Flachgau, asi 30 km severně od Salcburku. Počátky tradičně spojovány s mnišskou celou kolem 736, založení není jisté; obnovu po uherských válkách od 977, románský kostel vysvěcen 18. 7. 1072. Obří Waltherova Bible cca 1140, významné barokní umění 17.–18. století, mniši dnes pastorace, školství a vzdělávání. Souřadnice areálu 48.020300,13.029700, zoom 17. Hlavní foto: Arne Müseler, Dorfbeuern benediktinerabtei michaelbeuern.jpg, Wikimedia Commons, CC BY-SA 3.0 DE. Zdroje: https://www.abtei-michaelbeuern.at/kloster/geschichte/ ; https://www.abtei-michaelbeuern.at/ ; https://www.abtei-michaelbeuern.at/anfahrt/ ; https://commons.wikimedia.org/wiki/File:Dorfbeuern_benediktinerabtei_michaelbeuern.jpg"
     }
   ],
   "version": 1055
