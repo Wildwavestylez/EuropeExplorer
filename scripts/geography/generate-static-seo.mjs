@@ -70,22 +70,42 @@ function validateHtml(html, destination, lang, route) {
   if (!html.includes('src="/umami-control.js"')) errors.push('Umami preference helper missing')
   if (!html.includes('</main>')) errors.push('main content missing')
 
-  const relationFile = path.join(RELATIONS, destination.id + '.json')
-  if (fs.existsSync(relationFile)) {
-    const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
-    const links = shard?.locales?.[lang]
-    if (Array.isArray(links) && links.length === 8) {
-      if (!html.includes('id="destination-discovery"')) errors.push('Nearest 8 section missing')
-      const cards = (html.match(/class="destination-discovery-card"/g) || []).length
-      if (cards !== 8) errors.push('Nearest 8 expected 8 cards, found ' + cards)
-      for (const link of links) {
-        if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Nearest 8 internal link missing: ' + link.route)
+  if (destination.discovery_scope === 'local_cluster' && destination.local_discovery_mode === 'nearest_eight') {
+    const localRelationFile = path.join(ROOT, 'data/geography/local-relations', destination.id + '.json')
+    if (fs.existsSync(localRelationFile)) {
+      const shard = JSON.parse(fs.readFileSync(localRelationFile, 'utf8'))
+      const links = shard?.locales?.[lang] ?? []
+      if (Array.isArray(links) && links.length) {
+        if (!html.includes('id="destination-local-landmarks"')) errors.push('Local Nearest 8 section missing')
+        const cards = (html.match(/class="related-card"/g) || []).length
+        if (cards !== links.length) errors.push('Local Nearest 8 expected ' + links.length + ' cards, found ' + cards)
+        for (const link of links) {
+          if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Local Nearest 8 internal link missing: ' + link.route)
+        }
+      } else {
+        console.warn('STATIC SEO: local nearest-eight shard has no localized links for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
       }
     } else {
-      console.warn('STATIC SEO: nearest-eight shard does not contain 8 localized relations for ' + destination.id + ' [' + lang + ']; existing runtime behavior (no global section) retained.')
+      console.warn('STATIC SEO: local nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
     }
   } else {
-    console.warn('STATIC SEO: nearest-eight shard absent for ' + destination.id + '; existing runtime behavior retained.')
+    const relationFile = path.join(RELATIONS, destination.id + '.json')
+    if (fs.existsSync(relationFile)) {
+      const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
+      const links = shard?.locales?.[lang]
+      if (Array.isArray(links) && links.length === 8) {
+        if (!html.includes('id="destination-discovery"')) errors.push('Nearest 8 section missing')
+        const cards = (html.match(/class="destination-discovery-card"/g) || []).length
+        if (cards !== 8) errors.push('Nearest 8 expected 8 cards, found ' + cards)
+        for (const link of links) {
+          if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Nearest 8 internal link missing: ' + link.route)
+        }
+      } else {
+        console.warn('STATIC SEO: nearest-eight shard does not contain 8 localized relations for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
+      }
+    } else {
+      console.warn('STATIC SEO: nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
+    }
   }
   if (errors.length) throw new Error(destination.id + ' [' + lang + ']: ' + errors.join(', '))
 }
