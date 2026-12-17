@@ -1,7 +1,7 @@
 {
-  "registry_version": 1119,
+  "registry_version": 1120,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-17T17:45:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -15205,6 +15205,59 @@
         "Unternberg Schloss Moosham"
       ],
       "editorial_notes": "Samostatná historická památková destinace v obci Unternberg v salcburském Lungau; lokální památkový cluster pod regionálním městským hubem Tamsweg, nikdy globální city nearest-eight. Hrad je doložen roku 1191, roku 1281 přešel pod salcburské arcibiskupství a do roku 1790 sloužil jako sídlo soudní správy Lungau. V 17. století byl místem procesů proti lidem obviněným z čarodějnictví, součásti širší salcburské perzekuce. Po chátrání jej roku 1886 koupil hrabě Hans Nepomuk Wilczek a obnovil jako muzeum regionálního dědictví. Reprezentativní bod objektu: 47.102038,13.706851; zoom 17. Hero photo: Unternberg - Schloss Moosham.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schlossmoosham.at/die-geschichte.html ; https://www.schlossmoosham.at/das-schloss.html ; https://www.euregio-salzburg.info/objekt/schloss-moosham/ ; https://www.burgenwelt.org/oesterreich/moosham/object.php ; https://commons.wikimedia.org/wiki/File:Unternberg_-_Schloss_Moosham.JPG"
+    },
+    {
+      "id": "at-schloss-tratzberg",
+      "name": "Schloss Tratzberg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schloss-tratzberg",
+      "source_file": "seo-pages/places/austria/schloss-tratzberg.js",
+      "coordinates": {
+        "lat": 47.3849,
+        "lon": 11.7428
+      },
+      "parent_id": "at-schwaz",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Tratzberg",
+        "de": "Schloss Tratzberg",
+        "en": "Schloss Tratzberg",
+        "es": "Schloss Tratzberg",
+        "fr": "Schloss Tratzberg",
+        "it": "Schloss Tratzberg",
+        "nl": "Schloss Tratzberg"
+      },
+      "aliases": [
+        "Tratzberg Castle",
+        "Schloss Tratzberg bei Jenbach",
+        "Schloss Tratzberg, Stans, Tirol",
+        "Zámek Tratzberg"
+      ],
+      "sources": [
+        "https://www.schloss-tratzberg.at/en/castle-history/",
+        "https://www.schloss-tratzberg.at/en/guided-tours/",
+        "https://www.schloss-tratzberg.at/en/opening-hours-rates/",
+        "https://www.tirol.at/aktivitaeten/ausflugsziele/pois/schloss-tratzberg-2",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg.8961.jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Schloss Tratzberg u Jenbachu a Stans, v obci Stans, okres Schwaz, Tyrolsko. První písemná zmínka ve 13. století; původně hraniční pevnost proti Bavorsku, lovecké sídlo císaře Maxmiliána I.; původní hrad zničil požár roku 1492. Rod Tänzelů vybudoval kolem roku 1500 pozdně gotické jádro, Georg von Ilsung koupil zámek 1554 a rozšířil jej v renesančním duchu; později vlastnictví Fuggerů, malované nádvoří a původní vybavení. Roku 1847 získali zámek Enzenbergové; dodnes soukromé sídlo rodiny Goëss-Enzenberg, otevřené veřejnosti na komentované prohlídky. Reprezentativní bod 47.3849,11.7428 (mapové souřadnice z OSM/Commons), zoom 16. Lokální cluster parent at-schwaz je nejbližší existující městská landing page; scope local_cluster, local_discovery_mode nearest_eight, group landmarks, stránka není součástí globální evropské sítě. Hero fotografie Schloss Tratzberg.8961.jpg, autor Paul David Doherty (PDD), Wikimedia Commons; autor výslovně povoluje komerční i jiné opětovné použití při uvedení autora (attribution-only permission). Zdroje: oficiální Schloss Tratzberg historie, guided tours, opening hours; Tirol Tourism; Wikimedia Commons."
     },
     {
       "id": "at-schlosspark-laxenburg",
