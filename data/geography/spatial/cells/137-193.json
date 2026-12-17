@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-fuschlsee",
+      "name": "Fuschlsee",
+      "route": "/places/austria/fuschlsee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.8002,
+        "lon": 13.2997
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fuschlsee",
+        "de": "Fuschlsee",
+        "en": "Lake Fuschl",
+        "es": "Fuschlsee",
+        "fr": "Fuschlsee",
+        "it": "Fuschlsee",
+        "nl": "Fuschlsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-gmunden",
       "name": "Gmunden",
       "route": "/places/austria/gmunden",
@@ -592,6 +623,37 @@
         "fr": "Route alpine de Malta et barrage de Kölnbrein",
         "it": "Strada alpina di Malta e diga di Kölnbrein",
         "nl": "Malta Hochalmstraße en Kölnbreindam"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-mattsee-obertrumer-see",
+      "name": "Mattsee a Obertrumer See",
+      "route": "/places/austria/mattsee-obertrumer-see",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.9678,
+        "lon": 13.1052
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mattsee a Obertrumer See",
+        "de": "Mattsee und Obertrumer See",
+        "en": "Lake Mattsee and Obertrumer See",
+        "es": "Mattsee y Obertrumer See",
+        "fr": "Mattsee et Obertrumer See",
+        "it": "Mattsee e Obertrumer See",
+        "nl": "Mattsee en Obertrumer See"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
