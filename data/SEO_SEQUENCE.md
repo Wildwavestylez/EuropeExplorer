@@ -605,7 +605,7 @@ První společně potvrzené destinace v pořadí výroby:
 588. Schloss Hellbrunn – samostatná podstránka Salzburgu — HOTOVO
 589. Schloss Mirabell a Mirabellgarten – samostatná podstránka Salzburgu — HOTOVO
 590. Salzburger Dom – samostatná podstránka Salzburgu — HOTOVO
-591. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung
+591. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung — HOTOVO
 592. Hallein – okresní město Tennengau
 593. St. Johann im Pongau – okresní město Pongau
 594. Tamsweg – okresní město Lungau
