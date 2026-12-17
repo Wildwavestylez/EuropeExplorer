@@ -637,7 +637,7 @@ První společně potvrzené destinace v pořadí výroby:
 620. Tyrolsko – regionální rozcestník — HOTOVO
 621. Innsbruck – hlavní město Tyrolska a sídlo okresní správy Innsbruck-Land — HOTOVO
 622. Imst – okresní město — HOTOVO
-623. Kitzbühel – okresní město
+623. Kitzbühel – okresní město — HOTOVO
 624. Kufstein – okresní město
 625. Landeck – okresní město
 626. Lienz – okresní město Východního Tyrolska
