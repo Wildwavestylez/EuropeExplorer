@@ -17,12 +17,18 @@ if (!files.length) {
   console.error('No Pages Functions JavaScript files found.')
   process.exit(1)
 }
+const errors = []
 for (const file of files) {
   const result = spawnSync(process.execPath, ['--check', file], { encoding: 'utf8' })
   if (result.status !== 0) {
     console.error('Pages Function syntax error: ' + path.relative(process.cwd(), file))
     if (result.stderr) process.stderr.write(result.stderr)
-    process.exit(result.status ?? 1)
+    errors.push({ file, status: result.status ?? 1 })
   }
+}
+if (errors.length) {
+  console.error('Pages Functions syntax check FAILED (' + errors.length + ' errors in ' + files.length + ' JavaScript files):')
+  for (const error of errors) console.error(' - ' + path.relative(process.cwd(), error.file) + ' (exit ' + error.status + ')')
+  process.exit(1)
 }
 console.log('Pages Functions syntax check PASS (' + files.length + ' JavaScript files).')
