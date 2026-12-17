@@ -1608,4 +1608,5 @@ První společně potvrzené destinace v pořadí výroby:
 1593. Roth – okresní město Landkreis Roth, historické centrum a správní sídlo regionu
 1594. Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku
 1595. Hilpoltstein – druhé největší další město okresu, historické město s hradem a dochovaným centrem
+1596. Schwabach – samostatné statutární město jižně od Norimberku, historické centrum s tradicí zpracování zlata a významnou městskou historií
 <!-- SEQUENCE_END -->
