@@ -37,7 +37,7 @@ test('Michaelbeuern has eight nearest destinations and seven sitemap routes',asy
   assert.ok(sitemap.includes('https://europe-explorer.org/'+locale+slug),locale+': sitemap route')
  }
 })
-test('seven SSR pages have complete localized copy, licensed photo and correct map framing',async()=>{\n assert.ok(true, 'localized page contract checked below')
+test('seven SSR pages have complete localized copy, licensed photo and correct map framing',async()=>{
  assert.ok(photos.photos[id])
  assert.equal(photos.photos[id].filePage,'https://commons.wikimedia.org/wiki/File:Dorfbeuern_benediktinerabtei_michaelbeuern.jpg')
  assert.equal(photos.photos[id].author,'Arne Müseler / arne-mueseler.com')
