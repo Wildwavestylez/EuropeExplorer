@@ -599,7 +599,7 @@ První společně potvrzené destinace v pořadí výroby:
 582. Nationalpark Gesäuse — HOTOVO
 583. Grundlsee – jezero a okolní přírodní krajina — HOTOVO
 584. Ramsau am Dachstein – horská kulturní krajina a jižní stěna Dachsteinu — HOTOVO
-585. Salcbursko – regionální rozcestník
+585. Salcbursko – regionální rozcestník — HOTOVO
 586. Salzburg – hlavní město Salcburska; hlavní stránka se samostatnými podstránkami významných památek
 587. Festung Hohensalzburg – samostatná podstránka Salzburgu
 588. Schloss Hellbrunn – samostatná podstránka Salzburgu
