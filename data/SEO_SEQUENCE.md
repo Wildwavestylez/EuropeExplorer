@@ -617,7 +617,7 @@ První společně potvrzené destinace v pořadí výroby:
 600. Benediktinerabtei Michaelbeuern – benediktinský klášter — HOTOVO
 601. Salzburger Freilichtmuseum – Großgmain — HOTOVO
 602. Untersberg – horský masiv a krasová krajina — HOTOVO
-603. Fuschlsee – jezero a okolní přírodní krajina
+603. Fuschlsee – jezero a okolní přírodní krajina — HOTOVO
 604. Mattsee a Obertrumer See – společná jezerní krajina
 605. Schloss Anif – historický vodní zámek
 606. Radstadt – historické město se středověkým opevněním
