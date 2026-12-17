@@ -1,7 +1,7 @@
 {
-  "registry_version": 1120,
+  "registry_version": 1121,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T17:45:00Z",
+  "updated_at": "2026-12-17T17:48:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -3039,8 +3039,8 @@
         "lat": 47.4657,
         "lon": 10.718
       },
-      "parent_id": null,
-      "discovery_scope": "global",
+      "parent_id": "at-reutte",
+      "discovery_scope": "local_cluster",
       "supported_languages": [
         "cs",
         "de",
@@ -3077,7 +3077,9 @@
         "https://www.reutte.com/de/die-region/highlights/burgenwelt-ehrenberg/burgenensemble-und-klause",
         "https://commons.wikimedia.org/wiki/File:Reutte_-_Ehrenberger_Klause_uam.JPG"
       ],
-      "editorial_notes": "Samostatná landmark/destination stránka pevnostního souboru Burgenwelt Ehrenberg jižně od Reutte; není duplicitou městské stránky Reutte. Soubor tvoří čtyři části: Ehrenberger Klause, ruiny hradu Ehrenberg, pevnost Schlosskopf a Fort Claudia. Hrad Ehrenberg je doložen roku 1296; cesta přes Fernpass a historickou Via Claudia Augusta měla zásadní dopravní a obchodní význam. Pevnostní soubor zrušil Josef II. roku 1782. Dnes zahrnuje zážitkové muzeum „Dem Ritter auf der Spur“, vyhlídky, pěší trasy a visutý most highline179 dlouhý přes 400 m, který propojuje hrad Ehrenberg a Fort Claudia. Reprezentativní souřadnice areálu 47.4657,10.7180; mapový výřez zoom 15. Hero photo Reutte - Ehrenberger Klause uam.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Burgenwelt Ehrenberg, Naturparkregion Reutte, Wikimedia Commons."
+      "editorial_notes": "Samostatná landmark/destination stránka pevnostního souboru Burgenwelt Ehrenberg jižně od Reutte; není duplicitou městské stránky Reutte. Soubor tvoří čtyři části: Ehrenberger Klause, ruiny hradu Ehrenberg, pevnost Schlosskopf a Fort Claudia. Hrad Ehrenberg je doložen roku 1296; cesta přes Fernpass a historickou Via Claudia Augusta měla zásadní dopravní a obchodní význam. Pevnostní soubor zrušil Josef II. roku 1782. Dnes zahrnuje zážitkové muzeum „Dem Ritter auf der Spur“, vyhlídky, pěší trasy a visutý most highline179 dlouhý přes 400 m, který propojuje hrad Ehrenberg a Fort Claudia. Reprezentativní souřadnice areálu 47.4657,10.7180; mapový výřez zoom 15. Hero photo Reutte - Ehrenberger Klause uam.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Burgenwelt Ehrenberg, Naturparkregion Reutte, Wikimedia Commons. Klasifikace lokální památkové stránky opravena: parent at-reutte, discovery_scope local_cluster, local_discovery_mode nearest_eight, group landmarks; vyřazena z globální sítě měst a zařazena do místního clusteru Reutte.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "at-carnuntum",
