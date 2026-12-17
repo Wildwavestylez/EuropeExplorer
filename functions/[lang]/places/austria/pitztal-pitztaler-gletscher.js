@@ -1,6 +1,4 @@
-import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' };
-import destinationPhotoIndex from '../../../../data/geography/destination-photos.json' assert { type: 'json' };
-import { getDestinationRelations } from '../../../_lib/relations-loader.js';
+import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js';
 
 const SITE='https://europe-explorer.org';
 const SLUG='/places/austria/pitztal-pitztaler-gletscher';
