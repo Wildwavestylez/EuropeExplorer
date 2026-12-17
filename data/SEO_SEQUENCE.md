@@ -658,7 +658,7 @@ První společně potvrzené destinace v pořadí výroby:
 641. Hopfgarten im Brixental – historické tržní městečko s barokním kostelem sv. Jakuba a sv. Leonarda — HOTOVO
 642. Brixen im Thale – historické tržní městečko v údolí Brixental — HOTOVO
 643. Rattenberg – historické nejmenší město Rakouska, hradní zřícenina, augustiniánský klášter a sklářská tradice — HOTOVO
-644. Alpbach – historická horská obec s tradiční tyrolskou architekturou a kulturní krajinou
+644. Alpbach – historická horská obec s tradiční tyrolskou architekturou a kulturní krajinou — HOTOVO
 645. Brixlegg – historické hornické městečko s dědictvím těžby mědi a stříbra
 646. Mariastein – poutní areál s opevněnou věží a historickými kaplemi
 647. Kaisertal a Kaisergebirge – alpská horská krajina s vápencovými masivy, vysokohorskými loukami, horskými chatami a údolím Kaisertal
