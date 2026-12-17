@@ -37,6 +37,29 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-lienz",
+      "name": "Lienz",
+      "route": "/places/austria/lienz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8299,
+        "lon": 12.7694
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
