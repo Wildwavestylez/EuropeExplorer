@@ -724,7 +724,7 @@ První společně potvrzené destinace v pořadí výroby:
 706. Balzers – historická obec s hradem Gutenberg — PSČ
 707. Burg Gutenberg – středověký hrad nad obcí Balzers — IN PROGRESS (source and registry added; CI pending)
 708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska — PSČ
-709. Švýcarsko – samostatná hlavní stránka státu
+709. Švýcarsko – samostatná hlavní stránka státu — IN PROGRESS (country guide source and catalogue added; CI pending)
 710. Kanton Zürich – kantonální hub
 711. Kanton Bern – kantonální hub
 712. Kanton Luzern – kantonální hub
