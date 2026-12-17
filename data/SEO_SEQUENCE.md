@@ -1600,4 +1600,7 @@ První společně potvrzené destinace v pořadí výroby:
 1585. Neustadt an der Aisch – okresní město Landkreis Neustadt an der Aisch-Bad Windsheim a historické centrum regionu Aischgrund
 1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem
 1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu
+1588. Lauf an der Pegnitz – okresní město Landkreis Nürnberger Land, historické centrum na řece Pegnitz a správní sídlo regionu
+1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem
+1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí
 <!-- SEQUENCE_END -->
