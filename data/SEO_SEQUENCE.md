@@ -612,7 +612,7 @@ První společně potvrzené destinace v pořadí výroby:
 595. Zell am See – okresní město Pinzgau — HOTOVO
 596. Golling an der Salzach – historické městečko včetně Burg Golling a muzea — HOTOVO
 597. Abtenau – historické městečko a kostel sv. Blažeje — HOTOVO
-598. St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel
+598. St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel — HOTOVO
 599. Oberndorf bei Salzburg – místo vzniku koledy Tichá noc
 600. Benediktinerabtei Michaelbeuern – benediktinský klášter
 601. Salzburger Freilichtmuseum – Großgmain
