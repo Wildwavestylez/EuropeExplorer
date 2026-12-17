@@ -36,9 +36,9 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 export async function destinationDiscoveryHtml(lang,id){
  const t=COPY[lang];
  if(!t)return"";
- const relations=await getDestinationRelations(id);
+ const relations=await getDestinationRelations(id) ?? LOCAL_RELATIONS[id];
  const links=relations?.[lang]??[];
- if(!links.length)return"";
+ if(!Array.isArray(links)||links.length!==8)return "";
  const region=(regionRegistry.regions||[]).find(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.source_file&&item.route&&item.supported_languages?.includes(lang)&&item.destination_ids?.includes(id));
  const regionName=region?.localized_names?.[lang]||region?.name||"";
  const regionContext=region?'<p class="destination-discovery-region">'+esc(regionName)+'</p>':"";
