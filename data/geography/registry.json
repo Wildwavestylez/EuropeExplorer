@@ -1,7 +1,7 @@
 {
-  "registry_version": 1103,
+  "registry_version": 1104,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T10:52:22.646Z",
+  "updated_at": "2026-12-17T12:00:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40626,6 +40626,51 @@
         "Oetz im Ötztal"
       ],
       "editorial_notes": "Kombinovaná destinace obce Oetz a horského jezera Piburger See, nikoli nová mateřská stránka údolí Ötztal. Oetz leží v rozšíření Ötztalu pod Acherkogelem; jméno Ez je doloženo 1166–1170, historické centrum má malované fasády a Turmmuseum ve středověké obytné věži z doby kolem 1350. Piburger See je ve výšce 913 m, délka cca 800 m, hloubka cca 25 m, chráněné území Achstürze-Piburger See bylo přírodní památkou od roku 1929. Reprezentativní mapový bod 47.1950,10.8940, zoom 14 přibližně mezi historickým Oetz a jezerem, zachycuje společnou destinaci. Hero fotografie Piburger See: Unsplash photo uploaded to Wikimedia Commons, CC0 1.0; exact file metadata verified at https://commons.wikimedia.org/wiki/File:Piburger_See,_%C3%96tz,_Austria_(Unsplash_unmA0TJr3r0).jpg. Zdroje: https://www.oetztal.com/en/regions-villages/oetz-region/villages/oetz ; https://www.oetztal.com/en/regions-villages/oetztal-a-z/lake-piburg.i-87a16e4d-2804-45e0-aaf0-e2f2bd8d6f22 ; https://www.oetztal.com/en/activities/excursion-destinations/rco/piburger-see ; https://www.tirol.at/aktivitaeten/ausflugsziele/naturparks/naturpark-oetztal ; https://de.tiroltourismus.com/orte/oetz/ ; https://commons.wikimedia.org/wiki/File:Piburger_See,_%C3%96tz,_Austria_(Unsplash_unmA0TJr3r0).jpg"
+    },
+    {
+      "id": "at-nassereith",
+      "name": "Nassereith",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/nassereith",
+      "source_file": "functions/[lang]/places/austria/nassereith.js",
+      "coordinates": {
+        "lat": 47.30793,
+        "lon": 10.85148
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nassereith",
+        "de": "Nassereith",
+        "en": "Nassereith",
+        "es": "Nassereith",
+        "fr": "Nassereith",
+        "it": "Nassereith",
+        "nl": "Nassereith"
+      },
+      "aliases": [
+        "Nassereith",
+        "Dormitz",
+        "Nassereith, Tirol",
+        "Nassereith, Tyrol",
+        "Nassereith, Austria"
+      ],
+      "editorial_notes": "Samostatná historická obec v okrese Imst na jižním úpatí Fernpassu, globální městská destinace (nikoli child landmark). Reprezentativní bod 47.30793, 10.85148 u poutního kostela sv. Mikuláše v Dormitz; mapový výřez zoom 16. Osídlení v Dormitz doloženo archeologicky kolem 200–300 př. n. l.; Dormitz písemně kolem 1150, Nassereith kolem 1300. Dormitz pilgrimage church St. Nikolaus je pozdně gotická, barokně upravená 1726–1746, poutní tradice spojená s mariánskou sochou s dítětem z 15. století. Schellerlaufen se koná každé tři roky, tradiční masky, zvony a hedvábné kostýmy; symbolizuje vítězství jara nad zimou a zapsáno do rakouského nehmotného kulturního dědictví UNESCO v roce 2012. Hlavní fotografie: A Dormitz StNikolausA.jpg, autor Bbb, Wikimedia Commons, CC BY-SA 3.0, 893×1203. Zdroje: https://www.imst.at/en/your-holiday-in-nassereith.html ; https://www.nassereith.at/Dorf-_und_Vereinsgeschehen/Religion/Wallfahrtskirche_Dormitz ; https://www.dibk.at/Media/Pfarren/nassereith-dekanat-imst/wallfahrtskirche-dormitz ; https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/nassereith-carnival-schellerlaufen ; https://commons.wikimedia.org/wiki/File:A_Dormitz_StNikolausA.jpg"
     }
   ],
   "version": 1101
