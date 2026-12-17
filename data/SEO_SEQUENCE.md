@@ -588,7 +588,7 @@ První společně potvrzené destinace v pořadí výroby:
 571. Frauenberg bei Leibnitz – keltské a římské archeologické dědictví — HOTOVO
 572. Eisenerz – historické hornické město pod Erzbergem — HOTOVO
 573. Trofaiach – historické město na Štýrské železné cestě — HOTOVO
-574. Vordernberg – historické hornické městečko včetně Radwerk IV
+574. Vordernberg – historické hornické městečko včetně Radwerk IV — HOTOVO
 575. Radmer – horské údolí a poutní kostel sv. Antonína
 576. Schladming – historické horské město
 577. Bad Aussee – historické centrum Ausseerlandu
