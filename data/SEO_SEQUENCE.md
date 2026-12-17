@@ -1681,4 +1681,7 @@ První společně potvrzené destinace v pořadí výroby:
 1667. Göppingen – Kreisstadt Landkreis Göppingen, významné město v údolí Fils s historickým centrem, zámkem a regionální kulturní i hospodářskou funkcí
 1668. Geislingen an der Steige – druhé největší město okresu, historické centrum v údolí Fils a brána do krajiny Švábské Alby
 1669. Eislingen/Fils – třetí největší město okresu, významné sídlo a průmyslové centrum v údolí Fils
+1670. Neckarsulm – největší město Landkreis Heilbronn, významné průmyslové a regionální centrum u soutoku Neckaru a Sulmu, s historickým centrem a Deutschordensschloss
+1671. Bad Rappenau – druhé největší město okresu, lázeňské a regionální centrum s historickými památkami a zámeckým areálem
+1672. Eppingen – třetí největší město okresu, historické město s mimořádně zachovalými hrázděnými domy a středověkým centrem
 <!-- SEQUENCE_END -->
