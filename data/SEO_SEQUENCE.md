@@ -697,7 +697,7 @@ První společně potvrzené destinace v pořadí výroby:
 679. Vorarlbersko – regionální rozcestník — HOTOVO
 680. Bludenz – okresní město — HOTOVO
 681. Bregenz – okresní město — HOTOVO
-682. Dornbirn – okresní město
+682. Dornbirn – okresní město — HOTOVO
 683. Feldkirch – okresní město
 684. Schruns – historické tržní městečko a kulturní centrum Montafonu — PSČ
 685. Nenzing – historické sídlo ve Walgau včetně hradní zříceniny Ramschwag — PSČ
