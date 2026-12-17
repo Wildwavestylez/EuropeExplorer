@@ -1,7 +1,7 @@
 {
-  "registry_version": 1061,
+  "registry_version": 1062,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T03:16:07.630Z",
+  "updated_at": "2026-12-17T03:25:09.055Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38479,6 +38479,51 @@
         "Hohensalzburg"
       ],
       "editorial_notes": "Monumentální pevnost nad historickým Salcburkem; stavba zahájena roku 1077 pod arcibiskupem Gebhardem, výrazné rozšíření kolem roku 1500 za Leonharda von Keutschach. Místní landmark cluster města Salzburg.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-hellbrunn",
+      "name": "Schloss Hellbrunn",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hellbrunn",
+      "source_file": "functions/[lang]/places/austria/hellbrunn.js",
+      "coordinates": {
+        "lat": 47.7611,
+        "lon": 13.06239
+      },
+      "parent_id": "at-salzburg",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Hellbrunn",
+        "de": "Schloss Hellbrunn",
+        "en": "Hellbrunn Palace",
+        "es": "Palacio de Hellbrunn",
+        "fr": "Château de Hellbrunn",
+        "it": "Palazzo di Hellbrunn",
+        "nl": "Paleis Hellbrunn"
+      },
+      "aliases": [
+        "Hellbrunn Palace",
+        "Schloss Hellbrunn",
+        "Hellbrunn"
+      ],
+      "editorial_notes": "Letní vila salcburského knížecího arcibiskupa Markuse Sittika, postavená Santinem Solarim v letech 1613–1615; manýristický park s překvapivými vodními fontánami, grottami a mechanickým divadlem z roku 1750. Samostatná památková stránka v salcburském místním clusteru.",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
     }
