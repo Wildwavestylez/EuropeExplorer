@@ -8,7 +8,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/tirol-region'
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_St. Anton am Arlbergberg_16.9.2012.JPG?width=1280',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pfarrkirche_St._Anton_am_Arlberg.jpg?width=1280',
   filePage: 'https://commons.wikimedia.org/wiki/File:Pfarrkirche_St._Anton_am_Arlberg.jpg',
   author: 'Gemeinde St. Anton am Arlberg',
   license: 'CC BY-SA 4.0',
