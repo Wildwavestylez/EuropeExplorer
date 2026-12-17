@@ -1728,4 +1728,7 @@ První společně potvrzené destinace v pořadí výroby:
 1714. Tübingen – Kreisstadt Landkreis Tübingen, univerzitní město s téměř tisíciletou historií, malebným historickým centrem, zámkem a charakteristickými stocherkahnskými čluny na Neckaru
 1715. Rottenburg am Neckar – druhé největší město Landkreis Tübingen, historická biskupská a římská osada Sumelocenna s dochovaným starým městem, dómem a kulturními památkami
 1716. Mössingen – třetí největší město Landkreis Tübingen, centrum oblasti Früchtetrauf na úpatí Švábské Alby s přírodními stezkami, geologickým sesuvem a industriální památkou Pausa
+1717. Balingen – Kreisstadt Zollernalbkreis, historické správní a hospodářské centrum na úpatí Švábské Alby s dochovaným starým městem, Zollernschloss a přístupem k přírodním trasám Zollernalb
+1718. Albstadt – největší město Zollernalbkreis, rozlehlé městské centrum na Švábské Albě s textilní průmyslovou historií, muzei a rozsáhlou sítí turistických i cyklistických tras
+1719. Hechingen – třetí největší město Zollernalbkreis, historické sídlo Hohenzollernů s významnými památkami a výchozí bod k ikonickému hradu Burg Hohenzollern
 <!-- SEQUENCE_END -->
