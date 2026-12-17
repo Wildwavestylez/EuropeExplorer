@@ -1,5 +1,5 @@
 {
-  "registry_version": 1134,
+  "registry_version": 1135,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -42410,6 +42410,55 @@
         "https://commons.wikimedia.org/wiki/File:Vaduz_Castle.jpg"
       ],
       "editorial_notes": "Capital and political/cultural centre of Liechtenstein on the Rhine Valley. Vaduz Castle is the princely residence; the compact centre contains national museums, Städtle and vineyards, with Alpine walking routes nearby."
+    },
+    {
+      "id": "li-burg-gutenberg",
+      "name": "Burg Gutenberg",
+      "country_code": "LI",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/liechtenstein/burg-gutenberg",
+      "source_file": "seo-pages/places/liechtenstein/burg-gutenberg.js",
+      "coordinates": {
+        "lat": 47.0667,
+        "lon": 9.501
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Gutenberg",
+        "de": "Burg Gutenberg",
+        "en": "Gutenberg Castle",
+        "es": "Castillo de Gutenberg",
+        "fr": "Château de Gutenberg",
+        "it": "Castello di Gutenberg",
+        "nl": "Burcht Gutenberg"
+      },
+      "aliases": [
+        "Burg Gutenberg",
+        "Gutenberg Castle",
+        "Burg Gutenberg Balzers",
+        "Gutenberg, Liechtenstein"
+      ],
+      "sources": [
+        "https://www.liechtenstein.li/en/country-and-people/country/municipalities/balzers/",
+        "https://tourismus.li/en/",
+        "https://commons.wikimedia.org/wiki/File:Burg_Gutenberg.jpg"
+      ],
+      "editorial_notes": "Medieval landmark castle above Balzers in southern Liechtenstein, on a rocky hill overlooking the Alpine Rhine Valley. A separate landmark landing page, not a parent city page; coordinates 47.0667, 9.5010, map zoom 17. Editorial themes: fortified hilltop, chapel and courtyard, historical control of Rhine Valley routes, restoration and occasional guided visits/events. Main photo candidate Wikimedia Commons File:Burg Gutenberg.jpg; verify actual file/author/license before publishing."
     }
   ],
   "version": 1108
