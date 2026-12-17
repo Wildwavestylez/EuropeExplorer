@@ -58,7 +58,11 @@ function validateHtml(html, destination, lang, route) {
   const canonical = ORIGIN + '/' + lang + route
   if (!/<title>[^<]+<\/title>/i.test(html)) errors.push('missing title')
   if (!/<meta\s+name=["']description["']\s+content=["'][^"']+["']/i.test(html)) errors.push('missing meta description')
-  if (!html.includes('rel="canonical"') || !html.includes(canonical)) errors.push('missing/wrong canonical')
+  const canonicalMarker = 'rel="canonical" href="'
+  const canonicalIndex = html.indexOf(canonicalMarker)
+  const canonicalValueStart = canonicalIndex + canonicalMarker.length
+  const actualCanonical = canonicalIndex >= 0 ? html.slice(canonicalValueStart, html.indexOf('"', canonicalValueStart)) : ''
+  if (actualCanonical !== canonical) errors.push('missing/wrong canonical; expected ' + canonical + ', found ' + (actualCanonical || '(none)'))
   for (const locale of LOCALES) {
     if (!html.includes('hreflang="' + locale + '"')) errors.push('missing hreflang ' + locale)
   }
