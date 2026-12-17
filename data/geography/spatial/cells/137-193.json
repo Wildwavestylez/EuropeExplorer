@@ -349,6 +349,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-groebming",
+      "name": "Gröbming",
+      "route": "/places/austria/groebming",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.439,
+        "lon": 13.901
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gröbming",
+        "de": "Gröbming",
+        "en": "Gröbming",
+        "es": "Gröbming",
+        "fr": "Gröbming",
+        "it": "Gröbming",
+        "nl": "Gröbming"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-grundlsee",
+      "name": "Grundlsee",
+      "route": "/places/austria/grundlsee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.629722,
+        "lon": 13.850833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grundlsee",
+        "de": "Grundlsee",
+        "en": "Grundlsee",
+        "es": "Grundlsee",
+        "fr": "Grundlsee",
+        "it": "Grundlsee",
+        "nl": "Grundlsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hallstatt",
       "name": "Hallstatt",
       "route": "/places/austria/hallstatt",

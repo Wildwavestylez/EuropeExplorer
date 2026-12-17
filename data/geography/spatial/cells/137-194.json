@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-admont",
+      "name": "Admont",
+      "route": "/places/austria/admont",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.575176,
+        "lon": 14.463254
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Admont",
+        "de": "Admont",
+        "en": "Admont",
+        "es": "Admont",
+        "fr": "Admont",
+        "it": "Admont",
+        "nl": "Admont"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-basilika-sonntagberg",
       "name": "Basilika Sonntagberg",
       "route": "/places/austria/basilika-sonntagberg",
@@ -65,6 +96,37 @@
         "fr": "Eisenerz",
         "it": "Eisenerz",
         "nl": "Eisenerz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-gesaeuse",
+      "name": "Nationalpark Gesäuse",
+      "route": "/places/austria/gesaeuse",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.5834,
+        "lon": 14.635
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nationalpark Gesäuse",
+        "de": "Nationalpark Gesäuse",
+        "en": "Gesäuse National Park",
+        "es": "Parque Nacional de Gesäuse",
+        "fr": "Parc national du Gesäuse",
+        "it": "Parco nazionale del Gesäuse",
+        "nl": "Nationaal Park Gesäuse"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
