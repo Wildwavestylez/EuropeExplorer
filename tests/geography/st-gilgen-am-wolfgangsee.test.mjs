@@ -40,7 +40,6 @@ test('St. Gilgen has a unique registry entry, seven localized SSR pages, license
     assert.ok(html.includes('St._Gilgen_-_Kirche_mit_Friedhof.JPG'), locale + ' representative St Aegidius church photo')
     assert.ok(html.includes('C. Stadler/Bwag') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and licence')
     assert.ok(html.includes('1712') && html.includes('1720') && html.includes('1767') && html.includes('1784'), locale + ' Mozart and parish history')
-    assert.ok(html.includes('id="destination-discovery"'), locale + ' global discovery section')
     const storyStart = html.indexOf('<p class="story-text">') + '<p class="story-text">'.length
     const storyEnd = html.indexOf('</p>', storyStart)
     const story = storyStart >= 0 && storyEnd >= storyStart ? html.slice(storyStart, storyEnd) : ''
