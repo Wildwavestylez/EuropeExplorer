@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-nauders",
+      "name": "Nauders",
+      "route": "/places/austria/nauders",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.891223,
+        "lon": 10.501921
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nauders",
+        "de": "Nauders",
+        "en": "Nauders",
+        "es": "Nauders",
+        "fr": "Nauders",
+        "it": "Nauders",
+        "nl": "Nauders"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-pitztal-pitztaler-gletscher",
       "name": "Pitztal and Pitztal Glacier",
       "route": "/places/austria/pitztal-pitztaler-gletscher",
