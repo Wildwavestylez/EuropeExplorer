@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
     (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>'
   ).join("");
   const jsonLd = [
-    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Wiener Staatsoper","Vienna State Opera","Vienna Court Opera","Wiener Hofoper"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:48.20327,longitude:16.36921},address:{"@type":"PostalAddress",streetAddress:"Opernring 2",postalCode:"1010",addressLocality:"Vienna",addressCountry:"AT"}},
+    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Festung Hohensalzburg","Hohensalzburg Fortress","Hohensalzburg Castle"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:47.795,longitude:13.04775},address:{"@type":"PostalAddress",streetAddress:"Mönchsberg 34",postalCode:"5020",addressLocality:"Salzburg",addressCountry:"AT"}},
     {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
       {"@type":"ListItem",position:1,name:COUNTRY[lang],item:SITE+"/"+lang+"/places/austria"},
       {"@type":"ListItem",position:2,name:PARENT_CITY[lang],item:SITE+"/"+lang+"/places/austria/salzburg"},
