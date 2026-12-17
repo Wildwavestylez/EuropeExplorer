@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-bischofshofen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/cs/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/cs/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/cs/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/cs/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/cs/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/cs/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/cs/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/cs/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/de/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/de/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/de/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/de/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/de/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/de/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/de/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/de/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/en/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/en/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/en/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/en/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/en/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/en/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/en/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/en/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/es/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/es/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/es/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/es/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/es/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/es/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/es/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/es/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/fr/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/fr/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/fr/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/fr/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/fr/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/fr/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/fr/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/fr/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/it/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/it/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/it/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/it/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/it/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/it/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/it/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/it/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/nl/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/nl/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/nl/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/nl/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/nl/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/nl/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/nl/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/nl/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}
