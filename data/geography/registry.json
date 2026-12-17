@@ -1,7 +1,7 @@
 {
-  "registry_version": 1091,
+  "registry_version": 1092,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T09:18:00Z",
+  "updated_at": "2026-12-17T10:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39913,6 +39913,51 @@
       ],
       "editorial_notes": "Samostatná landmark destinace, nikoli mateřská stránka Kaprunu; společný přírodní a technický celek tvoří dvě hlavní nádrže Wasserfallboden a výše položený Mooserboden v oblasti Hohe Tauern. Oficiální VERBUND popisuje oba jako významné zásobníky vodní energie, návštěvnické centrum, komentované prohlídky hrází, naučné trasy a horské stezky. Turistický portál Kaprun uvádí výšku oblasti okolo 2 040 m n. m. a atrakce jako Kräuterlehrpfad, dětskou naučnou stezku a Klettersteig Höhenburg/MOBO107. Přístup a provoz sezónní a závislé na počasí, nutno ověřovat aktuálně u provozovatele. Reprezentativní bod 47.1740,12.7270 mezi nádržemi, zoom 13. Hero photo Kapruner Hochgebirgsstaussen01.jpg, Friedrich Fröbel, Wikimedia Commons CC BY-SA 3.0. Zdroje: VERBUND Kaprun, Kaprun tourism, Commons file page.",
       "created_from": "SEO_SEQUENCE.md item 617; seven-language landmark landing page"
+    },
+    {
+      "id": "at-maria-alm-am-steinernen-meer",
+      "name": "Maria Alm am Steinernen Meer",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-alm-am-steinernen-meer",
+      "source_file": "functions/[lang]/places/austria/maria-alm-am-steinernen-meer.js",
+      "coordinates": {
+        "lat": 47.40487,
+        "lon": 12.90009
+      },
+      "parent_id": "at-salzburg",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Alm am Steinernen Meer",
+        "de": "Maria Alm am Steinernen Meer",
+        "en": "Maria Alm am Steinernen Meer",
+        "es": "Maria Alm am Steinernen Meer",
+        "fr": "Maria Alm am Steinernen Meer",
+        "it": "Maria Alm am Steinernen Meer",
+        "nl": "Maria Alm am Steinernen Meer"
+      },
+      "aliases": [
+        "Maria Alm",
+        "Maria Alm am Steinernen Meer",
+        "Maria Alm, Pinzgau",
+        "Maria Alm, Salzburg",
+        "Maria Alm, Austria"
+      ],
+      "editorial_notes": "Samostatná horská obec v Pinzgau pod masivem Steinernes Meer a Hochkönig; globální městská destinace, nikoli landmark child. Farní a poutní kostel Panny Marie je poprvé písemně doložen roku 1374; pozdně gotická stavba získala podobu kolem přelomu 15. a 16. století, v 18. století byla barokně upravena. Fresky z roku 1757, pozdně barokní hlavní oltář a milostná Madona s dítětem z roku 1636 souvisejí s živou mariánskou poutní tradicí. Věž má podle obecního zdroje 84 m. Reprezentativní mapový bod kostela 47.40487,12.90009, zoom 16. Hero fotografie: Pfarrkirche Maria Alm am Steinernen Meer Austria.JPG, Geert Van Pamel (Geertivp), Wikimedia Commons, CC BY-SA 4.0. Zdroje: obec Maria Alm – https://www.maria-alm.at/Unsere_Gemeinde/Der_Ort/Kirche ; obecní kronika – https://www.maria-alm.at/Unsere_Gemeinde/Wissenswertes/Chronik ; farnost – https://www.pfarre-mariaalm.at/geschichte ; https://www.pfarre-mariaalm.at/wallfahrt-maria-alm-am-steinernen-meer ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Pfarrkirche_Maria_Alm_am_Steinernen_Meer_Austria.JPG"
     }
   ],
   "version": 1085
