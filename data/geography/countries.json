@@ -1,7 +1,7 @@
 {
   "registry_version": 1,
   "purpose": "Country-level editorial landing pages available from the Europe Explorer welcome-page area picker. This catalogue is separate from postal-area map coverage.",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -150,6 +150,41 @@
         "fr": "Des Alpes et des villes historiques à la Méditerranée",
         "it": "Dalle Alpi e città storiche al Mediterraneo",
         "nl": "Van de Alpen en historische steden tot de Middellandse Zee"
+      }
+    },
+    {
+      "country_code": "CH",
+      "route": "/places/switzerland",
+      "source_file": "seo-pages/places/switzerland.js",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Švýcarsko",
+        "de": "Schweiz",
+        "en": "Switzerland",
+        "es": "Suiza",
+        "fr": "Suisse",
+        "it": "Svizzera",
+        "nl": "Zwitserland"
+      },
+      "localized_descriptions": {
+        "cs": "Alpy, jezera, historická města a čtyři národní jazyky",
+        "de": "Alpen, Seen, historische Städte und vier Landessprachen",
+        "en": "Alps, lakes, historic cities and four national languages",
+        "es": "Alpes, lagos, ciudades históricas y cuatro lenguas nacionales",
+        "fr": "Alpes, lacs, villes historiques et quatre langues nationales",
+        "it": "Alpi, laghi, città storiche e quattro lingue nazionali",
+        "nl": "Alpen, meren, historische steden en vier landstalen"
       }
     }
   ]
