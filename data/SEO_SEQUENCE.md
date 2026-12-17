@@ -1845,4 +1845,7 @@ První společně potvrzené destinace v pořadí výroby:
 1831. Korbach – Kreisstadt Waldeck-Frankenberg, historické hanzovní město s hrázděným starým jádrem, gotickým kostelem sv. Kiliána a zámkem Schloss Korbach
 1832. Frankenberg (Eder) – druhé největší město Waldeck-Frankenberg, proslulé hrázděnou radnicí s deseti věžičkami, historickým tržištěm a polohou u řeky Eder
 1833. Bad Wildungen – třetí největší město Waldeck-Frankenberg, významné lázeňské centrum s historickým starým městem, lázeňskými parky a blízkostí národního parku Kellerwald-Edersee
+1834. Eschwege – Kreisstadt Werra-Meißner-Kreis, historické centrum s hrázděnými domy, tržištěm, zámkem Landgrafenschloss a malebnou polohou na řece Werra
+1835. Witzenhausen – druhé největší město Werra-Meißner-Kreis, historické hrázděné centrum, univerzitní a zemědělská tradice, známé také jako město třešní
+1836. Sontra – třetí významné město Werra-Meißner-Kreis, historické centrum s hrázděnými domy a kostelem sv. Jiří, obklopené kopcovitou krajinou východního Hesenska
 <!-- SEQUENCE_END -->
