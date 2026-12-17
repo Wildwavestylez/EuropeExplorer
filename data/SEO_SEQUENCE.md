@@ -1593,4 +1593,5 @@ První společně potvrzené destinace v pořadí výroby:
 1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou — PSČ
 1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu — PSČ
 1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem — PSČ
+1581. Kalser Tal a Großglockner – alpské údolí Kals a Ködnitztal pod nejvyšší horou Rakouska, s cestou ke Lucknerhausu a panoramaty Národního parku Vysoké Taury
 <!-- SEQUENCE_END -->
