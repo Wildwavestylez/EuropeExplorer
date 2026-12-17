@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-bregenz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal a Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 68
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "de": [
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal und Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 68
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "en": [
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznaun Valley and Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 68
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "es": [
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle de Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 68
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Vallée de Paznaun et Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 68
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "it": [
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle del Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 68
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal en Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 68
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 73
+      }
+    ]
+  }
+}

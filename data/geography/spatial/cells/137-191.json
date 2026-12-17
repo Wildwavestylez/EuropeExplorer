@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-achensee",
+      "name": "Achensee",
+      "route": "/places/austria/achensee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.4362,
+        "lon": 11.7108
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Achensee",
+        "de": "Achensee",
+        "en": "Achensee",
+        "es": "Achensee",
+        "fr": "Achensee",
+        "it": "Achensee",
+        "nl": "Achensee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-alpbach",
       "name": "Alpbach",
       "route": "/places/austria/alpbach",
@@ -344,6 +375,37 @@
         "fr": "Vallée de Stubai",
         "it": "Valle dello Stubai",
         "nl": "Stubaital"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-zillertal-zillertaler-alpen",
+      "name": "Zillertal a Zillertalské Alpy",
+      "route": "/places/austria/zillertal-zillertaler-alpen",
+      "country_code": "AT",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.0388,
+        "lon": 11.829
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zillertal a Zillertalské Alpy",
+        "de": "Zillertal und Zillertaler Alpen",
+        "en": "Zillertal and the Zillertal Alps",
+        "es": "Zillertal y Alpes de Zillertal",
+        "fr": "Zillertal et Alpes de Zillertal",
+        "it": "Zillertal e Alpi dello Zillertal",
+        "nl": "Zillertal en de Zillertaler Alpen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
