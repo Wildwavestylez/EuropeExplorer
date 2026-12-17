@@ -1,5 +1,5 @@
 {
-  "registry_version": 1070,
+  "registry_version": 1071,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -38768,7 +38768,51 @@
       ],
       "editorial_notes": "Okresní město a nejlidnatější obec Pongau v Salcbursku, na terase nad Salzachem. První písemná zmínka „ad sanctum Johannem in villa“ z roku 1074; tržní rozvoj doložen od 1290, kostel na dnešním místě kolem 1329. V selských válkách 1525–26 se přidalo k protestantským povstalcům a bylo vypleněno; počátkem 18. století postiženo vyhnáním protestantů z Pongau. Velký požár 31. 5. 1855 zničil téměř celý městys včetně kostela; novogotický kostel po pádu věže dokončen se dvěma 62m věžemi roku 1876, známý jako Pongauer Dom. Městská práva získal 24. 6. 2000. Reprezentativní bod historického centra/Pongauer Dom 47.3490,13.2028; zoom 16. Hero fotografie City centre of St. Johann i.Pongau.JPG, High Contrast, Wikimedia Commons, CC BY 3.0 Germany. Zdroje: https://www.st.johann.at/Historisches ; https://commons.wikimedia.org/wiki/File:City_centre_of_St._Johann_i.Pongau.JPG ; https://commons.wikimedia.org/wiki/File:Pongauer_Dom.jpg",
       "created_from": "SEO_SEQUENCE.md item 593; seven-language district-town landing page"
+    },
+    {
+      "id": "at-tamsweg",
+      "name": "Tamsweg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/tamsweg",
+      "source_file": "functions/[lang]/places/austria/tamsweg.js",
+      "coordinates": {
+        "lat": 47.1667,
+        "lon": 13.81
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tamsweg",
+        "de": "Tamsweg",
+        "en": "Tamsweg",
+        "es": "Tamsweg",
+        "fr": "Tamsweg",
+        "it": "Tamsweg",
+        "nl": "Tamsweg"
+      },
+      "aliases": [
+        "Tamsweg",
+        "Tamsweg im Lungau",
+        "Tamsweg, Salzburg, Austria"
+      ],
+      "editorial_notes": "Okresní město Lungau a historická Marktgemeinde v Salcbursku, přibližně 1 024 m n. m. Název Tamsweg/Taemswich písemně doložen v polovině 12. století; tržní význam potvrzen 1246, týdenní tržní privilegium 1416. Tržiště je hospodářským a správním centrem Lungau, tradiční obchod se solí a železem. Poutní kostel St. Leonhard na svahu Schwarzenbergu nad městem vybudován 1428–1433, gotický a historicky opevněný, s výraznými barevnými okny. Tamsweg je okresním správním centrem a součástí UNESCO Biosphärenpark Salzburger Lungau. Reprezentativní bod historického tržiště 47.1667,13.8100; mapový výřez zoom 16. Hero fotografie Tamsweg marktplatz.jpg, Arne Müseler / arne-mueseler.com, Wikimedia Commons CC BY-SA 3.0 Germany. Zdroje: https://www.lungau.at/en/region/places/tamsweg ; https://salzburg-erfahren.at/en/tour/tamsweg-through-time/ ; https://vs-tamsweg.salzburg.at/html/heimatkunde/heimatort/TamswegerKulturfuehrer.pdf ; https://commons.wikimedia.org/wiki/File:Tamsweg_marktplatz.jpg",
+      "created_from": "SEO_SEQUENCE.md item 594; seven-language district-town landing page"
     }
   ],
-  "version": 1054
+  "version": 1055
 }
