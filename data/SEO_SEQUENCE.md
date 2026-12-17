@@ -656,7 +656,7 @@ První společně potvrzené destinace v pořadí výroby:
 639. Schloss Friedberg – historický hrad u Volders — HOTOVO
 640. St. Johann in Tirol – historické tržní město s děkanským kostelem Maria Himmelfahrt — HOTOVO
 641. Hopfgarten im Brixental – historické tržní městečko s barokním kostelem sv. Jakuba a sv. Leonarda — HOTOVO
-642. Brixen im Thale – historické tržní městečko v údolí Brixental
+642. Brixen im Thale – historické tržní městečko v údolí Brixental — HOTOVO
 643. Rattenberg – historické nejmenší město Rakouska, hradní zřícenina, augustiniánský klášter a sklářská tradice
 644. Alpbach – historická horská obec s tradiční tyrolskou architekturou a kulturní krajinou
 645. Brixlegg – historické hornické městečko s dědictvím těžby mědi a stříbra
