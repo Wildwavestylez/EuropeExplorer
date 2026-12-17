@@ -1,7 +1,7 @@
 {
-  "registry_version": 1067,
+  "registry_version": 1068,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T04:32:00.000Z",
+  "updated_at": "2026-12-17T05:10:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38637,6 +38637,49 @@
         "https://whc.unesco.org/en/list/784/",
         "https://commons.wikimedia.org/wiki/File:20230610_Salzburger_Dom.jpg"
       ]
+    },
+    {
+      "id": "at-seekirchen-am-wallersee",
+      "name": "Seekirchen am Wallersee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/seekirchen-am-wallersee",
+      "source_file": "functions/[lang]/places/austria/seekirchen-am-wallersee.js",
+      "coordinates": {
+        "lat": 47.8956,
+        "lon": 13.1308
+      },
+      "parent_id": "at-salzburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seekirchen am Wallersee",
+        "de": "Seekirchen am Wallersee",
+        "en": "Seekirchen am Wallersee",
+        "es": "Seekirchen am Wallersee",
+        "fr": "Seekirchen am Wallersee",
+        "it": "Seekirchen am Wallersee",
+        "nl": "Seekirchen am Wallersee"
+      },
+      "aliases": [
+        "Seekirchen",
+        "Seekirchen am Wallersee",
+        "Seekirchen am See"
+      ],
+      "editorial_notes": "Historické město u Wallersee s tradicí kostela sv. Petra spojovanou se sv. Rupertem a rokem 696; tržní práva 1424, železnice 1860, spojení Seekirchen-Markt a Seekirchen-Land 1974, městský titul 24. 9. 2000. Dnes sídlo Bezirkshauptmannschaft Salzburg-Umgebung. Reprezentativní mapový bod: historické centrum/kolegiátní kostel 47.8956,13.1308. Hero fotografie: Seekirchen_am_wallersee.jpg, Arne Müseler, CC BY-SA 3.0.",
+      "created_from": "new_city_landing_page"
     }
   ],
   "version": 1053
