@@ -641,7 +641,7 @@ První společně potvrzené destinace v pořadí výroby:
 624. Kufstein – okresní město — HOTOVO
 625. Landeck – okresní město — HOTOVO
 626. Lienz – okresní město Východního Tyrolska — HOTOVO
-627. Reutte – okresní město
+627. Reutte – okresní město — HOTOVO
 628. Schwaz – okresní město
 629. Stift Stams – cisterciácký klášter s barokním kostelem a císařskou kryptou
 630. Sölden – alpské a lyžařské středisko v Ötztalu
