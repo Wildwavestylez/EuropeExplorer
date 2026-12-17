@@ -1,7 +1,7 @@
 {
   "registry_version": 1106,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T12:30:00.000Z",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -40836,6 +40836,58 @@
         "https://commons.wikimedia.org/wiki/File:Stubaital_seen_from_Ruhegebiet_Kalkk%C3%B6gel_in_Telfes_im_Stubai_2026-05-09_01.jpg"
       ],
       "editorial_notes": "Stubaital je společná horská kulturní krajina jižně od Innsbrucku, samostatná SEO destinace global, nikoli parent pro obce ani katalog atrakcí. Pět obcí Schönberg, Mieders, Telfes, Fulpmes a Neustift; historický název Stupeia doložen kolem roku 1000, údolí formovaly zemědělství, řemesla, obchod přes Brenner a poutě k Maria Waldrast. Neustift a kostel sv. Jiří, divoká voda, vodopády, Stubaiské Alpy a Stubaiský ledovec jako dominantní vysokohorský závěr. Reprezentativní bod 47.145,11.300, zoom 10 (orientační přehled údolí). Hero foto Stubaital seen from Ruhegebiet Kalkkögel in Telfes im Stubai 2026-05-09 01.jpg, Leonhard Lenz, CC0, Commons. Zdroje: Tirol Tourism region profile; Austria Tourism; TVB Stubai Tirol Short History; Stubaital history; Wikimedia Commons. Sitemap regenerated and checked against the canonical route generator after initial CI failure."
+    },
+    {
+      "id": "at-maria-waldrast",
+      "name": "Maria Waldrast",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/maria-waldrast",
+      "source_file": "functions/[lang]/places/austria/maria-waldrast.js",
+      "coordinates": {
+        "lat": 47.13075,
+        "lon": 11.40561
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maria Waldrast",
+        "de": "Maria Waldrast",
+        "en": "Maria Waldrast",
+        "es": "Maria Waldrast",
+        "fr": "Maria Waldrast",
+        "it": "Maria Waldrast",
+        "nl": "Maria Waldrast"
+      },
+      "aliases": [
+        "Wallfahrtskloster Maria Waldrast",
+        "Servitenkloster Maria Waldrast",
+        "Maria Waldrast pilgrimage monastery",
+        "Maria Waldrast pilgrimage church",
+        "Kloster Maria Waldrast"
+      ],
+      "sources": [
+        "https://www.mariawaldrast.at/faq/",
+        "https://www.mariawaldrast.at/maria-waldrast/wallfahrtsort/",
+        "https://www.tirol.tl/de/highlights/sehenswuerdigkeiten/wallfahrtskloster-maria-waldrast/",
+        "https://www.serviten.de/oesterreich/KLOESTER/K_WALDRAST/HAUPTTEIL_K_WALDRAST.HTML",
+        "https://commons.wikimedia.org/wiki/File:Maria_Waldrast.jpg"
+      ],
+      "editorial_notes": "Samostatná historická poutní destinace a servitský klášter Maria Waldrast pod Serles, mezi Stubaital a Wipptal; vlastní souřadnice areálu 47.13075, 11.40561. Poutní tradice začíná nálezem mariánského obrazu v dutém modřínu roku 1407; kaple povolena 1409, dnešní klášter základní kámen 1621 a dokončení 1644 pod Claudií de’ Medici. Zrušení Josefem II. 1785, návrat servitů a obnova v 19. století, uzavření za nacistického režimu 1941 a návrat 1945; rozsáhlá renovace 1986–1995. Výška přibližně 1 638 m. Hero foto Maria Waldrast.jpg, Simon Legner (User:simon04), CC BY-SA 4.0, Wikimedia Commons. Sources: official Maria Waldrast FAQ and pilgrimage history; Tirol tourism; Servite order; Wikimedia Commons."
     }
   ],
   "version": 1102
