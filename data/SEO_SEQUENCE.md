@@ -626,7 +626,7 @@ První společně potvrzené destinace v pořadí výroby:
 609. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně — HOTOVO
 610. Mauterndorf – historické městečko včetně Burg Mauterndorf — HOTOVO
 611. Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra — HOTOVO
-612. Ramingstein – historické hornické městečko včetně Burg Finstergrün
+612. Ramingstein – historické hornické městečko včetně Burg Finstergrün — HOTOVO
 613. Schloss Moosham – historický hradní komplex u Unternbergu
 614. Saalfelden am Steinernen Meer – historické město včetně Schloss Ritzen a regionálního muzea
 615. Mittersill – historické městečko včetně Felberturm a Nationalparkzentrum Hohe Tauern
