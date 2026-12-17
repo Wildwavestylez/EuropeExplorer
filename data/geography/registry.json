@@ -1,7 +1,7 @@
 {
-  "registry_version": 1073,
+  "registry_version": 1074,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-17T06:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38901,6 +38901,51 @@
       ],
       "editorial_notes": "Historické tržní městečko v údolí Salzachu, cca 40 km jižně od Salcburku, u strategické trasy průsmykem Lueg. Jméno Golling poprvé písemně doloženo 1241; archeologické nálezy z okolních výšin ukazují pravěké osídlení. Burg Golling byla ve 13. století zřízena salcburským arcibiskupem Eberhardem II. na skalním výběžku nad tržištěm jako strážní a správní sídlo; během selských povstání 16. století byla poškozena. Muzeum Burg Golling, založené 1969 a otevřené 1971, představuje přírodní a kulturní dějiny Salzachregionu; sbírky zahrnují fosilie, minerály, archeologické nálezy, lokální umění a historické hodiny. Reprezentativní mapový bod Burg Golling 47.59724,13.16688, zoom 17. Hero fotografie Golling - Burg.JPG, autor C. Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 4125×2750, jižní pohled na hrad. Zdroje: https://www.burg-golling.at/13-burg/7-geschichte ; https://www.museumgolling.at/ ; https://www.golling.salzburg.at/Einrichtungen/Museum_Burg_Golling ; https://www.euregio-salzburg.info/objekt/golling/ ; https://commons.wikimedia.org/wiki/File:Golling_-_Burg.JPG",
       "created_from": "SEO_SEQUENCE.md item 596; seven-language historical town landing page"
+    },
+    {
+      "id": "at-abtenau",
+      "name": "Abtenau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/abtenau",
+      "source_file": "functions/[lang]/places/austria/abtenau.js",
+      "coordinates": {
+        "lat": 47.5639,
+        "lon": 13.3465
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Abtenau",
+        "de": "Abtenau",
+        "en": "Abtenau",
+        "es": "Abtenau",
+        "fr": "Abtenau",
+        "it": "Abtenau",
+        "nl": "Abtenau"
+      },
+      "aliases": [
+        "Abtenau",
+        "Marktgemeinde Abtenau",
+        "Abtenau im Lammertal",
+        "Abtenau, Salzburg",
+        "Abtenau, Austria"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v údolí Lammertal v Salcbursku; nejde o mateřskou stránku pro okolní obce ani landmark child. Farní kostel sv. Blažeje je poprvé písemně doložen 6. 5. 1191; roku 1124 daroval arcibiskup Konrád I. část území klášteru sv. Petra v Salzburgu. Patronát sv. Blažeje je doložen od 1411; pozdně gotická přestavba byla dokončena kolem 1501 a barokní hlavní oltář pochází z 1684. Abtenau se stalo součástí Rakouska 1816 a později rozvíjelo lázeňství a turistiku. Reprezentativní mapový bod odpovídá historickému centru a farnímu kostelu: 47.5639,13.3465, zoom 16. Hero fotografie: Abtenau Kirche 2697C1.jpg, Herbert r, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.abtenau.at/Gemeindeleben/ ; https://en.abtenau-info.at/general-a/the-history-of-abtenau/ ; https://www.edsbg.at/pfarre/5580/kirchen ; https://commons.wikimedia.org/wiki/File:Abtenau_Kirche_2697C1.jpg. Historické údaje a fotografie odkazují na farní kostel St. Blasius, ne na samostatnou mateřskou stránku Salcburska."
     }
   ],
   "version": 1055
