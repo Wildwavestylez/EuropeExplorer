@@ -1889,4 +1889,7 @@ První společně potvrzené destinace v pořadí výroby:
 1875. Cochem – Kreisstadt Landkreis Cochem-Zell, historické město na Mosele s proslulým hradem Reichsburg, starým centrem a významnou turistickou i správní funkcí
 1876. Zell (Mosel) – největší město Landkreis Cochem-Zell po Kreisstadt, historické vinařské centrum na Mosele známé vínem Zeller Schwarze Katz
 1877. Kaisersesch – druhé největší další město Landkreis Cochem-Zell, regionální centrum v Eifelu s historickým jádrem a dobrou polohou mezi Moselou a vulkanickou krajinou
+1878. Kirchheimbolanden – Kreisstadt Donnersbergkreis, historické centrum s renesančním zámkem, tržištěm a významnou správní funkcí v severní části Falce
+1879. Eisenberg (Pfalz) – nejlidnatější město Donnersbergkreis, regionální centrum s historickým jádrem a polohou u okraje přírodního parku Pfälzerwald
+1880. Rockenhausen – třetí nejlidnatější město Donnersbergkreis, historické centrum v údolí Alsenz s muzei, regionálními službami a okolní krajinou Donnersbergu
 <!-- SEQUENCE_END -->
