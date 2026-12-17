@@ -1,7 +1,7 @@
 {
-  "registry_version": 1090,
+  "registry_version": 1091,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T12:00:00Z",
+  "updated_at": "2026-12-17T09:18:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39862,7 +39862,58 @@
         "https://commons.wikimedia.org/wiki/File:Krimmler_wasserf%C3%A4lle.jpg"
       ],
       "editorial_notes": "Samostatná přírodní landmark destinace bez mateřské stránky Krimmlu, discovery_scope global a parent_id null; sjednocuje Krimmler Wasserfälle a Krimmler Achental jako jednu geograficky a hydrologicky související destinaci. Krimmler Ache pramení v oblasti Krimmler Kees a protéká asi 20 km širokým vysokohorským Krimmler Achentalem; na výstupu z údolí padá ve třech stupních s celkovou výškou 380 m. Průtok výrazně reaguje na sezónní tání, v červnu/červenci je 30–40× vyšší než únorový průměr; zdrojový web uvádí průměr 5,6 m³/s. Waterfall trail 4 km a více vyhlídek, podél vodopádů; cesta do Krimmler Tauernhaus v údolí cca 3,5 h. Reprezentativní mapový bod 47.2053,12.1717 u hlavních vodopádů, zoom 14 zahrnuje kaskády a vstup do údolí. Hero foto: Krimmler Wasserfälle, Arne Müseler, Wikimedia Commons CC BY-SA 3.0 DE. Sources: official waterfall site, Hohe Tauern National Park, Austrian government trail page, Austria.info, Commons file page."
+    },
+    {
+      "id": "at-hochgebirgsstauseen-kaprun",
+      "name": "Kaprun High Alpine Reservoirs",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hochgebirgsstauseen-kaprun",
+      "source_file": "functions/[lang]/places/austria/hochgebirgsstauseen-kaprun.js",
+      "coordinates": {
+        "lat": 47.174,
+        "lon": 12.727
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vysokohorské přehrady Kaprun",
+        "de": "Kapruner Hochgebirgsstauseen",
+        "en": "Kaprun High Alpine Reservoirs",
+        "es": "Embalses alpinos de Kaprun",
+        "fr": "Retenues alpines de Kaprun",
+        "it": "Bacini alpini di Kaprun",
+        "nl": "Hoogalpiene stuwmeren van Kaprun"
+      },
+      "aliases": [
+        "Hochgebirgsstauseen Kaprun",
+        "Mooserboden",
+        "Wasserfallboden",
+        "Kaprun reservoirs",
+        "Kaprun high mountain reservoirs"
+      ],
+      "sources": [
+        "https://visit.verbund.com/de/kaprun",
+        "https://www.kaprun.at/de/highlights/mooserboden",
+        "https://commons.wikimedia.org/wiki/File:Kapruner_Hochgebirgsstaussen01.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark destinace, nikoli mateřská stránka Kaprunu; společný přírodní a technický celek tvoří dvě hlavní nádrže Wasserfallboden a výše položený Mooserboden v oblasti Hohe Tauern. Oficiální VERBUND popisuje oba jako významné zásobníky vodní energie, návštěvnické centrum, komentované prohlídky hrází, naučné trasy a horské stezky. Turistický portál Kaprun uvádí výšku oblasti okolo 2 040 m n. m. a atrakce jako Kräuterlehrpfad, dětskou naučnou stezku a Klettersteig Höhenburg/MOBO107. Přístup a provoz sezónní a závislé na počasí, nutno ověřovat aktuálně u provozovatele. Reprezentativní bod 47.1740,12.7270 mezi nádržemi, zoom 13. Hero photo Kapruner Hochgebirgsstaussen01.jpg, Friedrich Fröbel, Wikimedia Commons CC BY-SA 3.0. Zdroje: VERBUND Kaprun, Kaprun tourism, Commons file page.",
+      "created_from": "SEO_SEQUENCE.md item 617; seven-language landmark landing page"
     }
   ],
-  "version": 1084
+  "version": 1085
 }
