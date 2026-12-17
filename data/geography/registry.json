@@ -1,7 +1,7 @@
 {
-  "registry_version": 1087,
+  "registry_version": 1088,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T10:00:00Z",
+  "updated_at": "2026-12-17T11:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39545,6 +39545,60 @@
         "Mauterndorf, Salzburg, Austria"
       ],
       "editorial_notes": "Historická tržní obec v Lungau, Salcbursko, reprezentativní bod historického centra a Burg Mauterndorf: 47.13739,13.67834. Tržní právo udělil král Fridrich II. roku 1217; město označováno za nejstarší tržní obec Salcburska. Význam jako mýtní stanice na alpské trase přes Radstädter Tauern, název odvozený od mýta. Burg Mauterndorf je hradní komplex z 13. století, rozšířen v 15. století; arcibiskup Leonhard von Keutschach jej využíval jako letní sídlo. Dnes hradní expozice, Lungauer Landschaftsmuseum a 44m Wehrturm přístupný veřejnosti. Hero foto Burg Mauterndorf.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0 de. Zdroje: https://www.burg-mauterndorf.at/en/the-castle/history ; https://www.lungauer-landschaftsmuseum.at/de/burg-mauterndorf-lungau-geschichte-ausstellungen-oeffnungszeiten.html ; https://www.lungau.at/en/region/places/mauterndorf ; https://www.mauterndorf.gv.at/mauterndorf2017 ; https://commons.wikimedia.org/wiki/File:Burg_Mauterndorf.jpg"
+    },
+    {
+      "id": "at-mariapfarr",
+      "name": "Mariapfarr",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mariapfarr",
+      "source_file": "functions/[lang]/places/austria/mariapfarr.js",
+      "coordinates": {
+        "lat": 47.1505,
+        "lon": 13.7445
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mariapfarr",
+        "de": "Mariapfarr",
+        "en": "Mariapfarr",
+        "es": "Mariapfarr",
+        "fr": "Mariapfarr",
+        "it": "Mariapfarr",
+        "nl": "Mariapfarr"
+      },
+      "aliases": [
+        "Mariapfarr",
+        "Wallfahrtsbasilika Mariapfarr",
+        "Joseph Mohr Mariapfarr",
+        "Mariapfarr, Lungau",
+        "Mariapfarr, Salzburg, Austria"
+      ],
+      "sources": [
+        "https://www.mariapfarr.gv.at/Basilika_und_Pfarrhof",
+        "https://www.mariapfarr.gv.at/Pfarr-_Wallfahrts-_und_Stille_Nacht_Museum",
+        "https://www.stillenacht.at/en/history-of-the-song",
+        "https://www.stillenacht.at/en/museums/silent-night-museum-and-museum-of-local-history-in-mariapfarr",
+        "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/silent-night-the-christmas-carol",
+        "https://commons.wikimedia.org/wiki/File:Mariapfarr_wallfahrtsbasilika_kirche.jpg"
+      ],
+      "editorial_notes": "Samostatná historická a poutní městská destinace v Lungau, nikoli mateřská stránka pro okolní obce ani landmark child. Mariapfarr je tradiční mariánské poutní místo a někdejší Mutterpfarre Lungau; obecní zdroj uvádí první zmínku 923 (ecclesia ad lungouve, pravděpodobně kostel sv. Vavřince v Althofenu), kostel a farní dvůr na návrší se vyvíjely v dalších etapách. Poutní bazilika Nanebevzetí Panny Marie vychází z románské stavby, v 15. století goticky přestavěné; fresky 13.–14. století byly odkryty roku 1946. Joseph Mohr působil jako pomocný kněz 1815–1817 a v Mariapfarr napsal roku 1816 text básně Stille Nacht; Franz Xaver Gruber složil melodii v Oberndorfu 1818. Poutní a Stille-Nacht muzeum má Mohr věnované části a církevní sbírky. Reprezentativní mapový bod: historické centrum a bazilika 47.1505,13.7445, zoom 17. Hero photo: Mariapfarr wallfahrtsbasilika kirche.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0; source and license verified. Sources: Mariapfarr municipal basilica/museum pages; Stille Nacht Society history and museum pages; Austrian UNESCO Commission; Wikimedia Commons image page. No parent page for small towns; global discovery scope.",
+      "created_from": "SEO_SEQUENCE.md item 611; seven-language historical and pilgrimage destination landing page"
     }
   ],
   "version": 1083
