@@ -664,7 +664,7 @@ První společně potvrzené destinace v pořadí výroby:
 647. Kaisertal a Kaisergebirge – alpská horská krajina s vápencovými masivy, vysokohorskými loukami, horskými chatami a údolím Kaisertal — HOTOVO
 648. Altfinstermünz – středověká hraniční pevnost a historický přechod přes řeku Inn — HOTOVO
 649. Nauders – horská obec u Reschenpassu včetně hradu Schloss Naudersberg — HOTOVO (focused seven-language SSR/SEO/map/story/photo tests PASS; nearest-eight shard generated for all 7 locales; sitemap validation PASS; production build and Cloudflare Pages deploy PASS; IndexNow submission completed; public URL not independently HTTP-checked)
-650. St. Anton am Arlberg – alpské horské středisko s historií lyžování a muzeem Arlberg (landing page vytvořena; čeká na CI PASS)
+650. St. Anton am Arlberg – alpské horské středisko s historií lyžování a muzeem Arlberg — HOTOVO
 651. Kaunertal a Gepatschferner – vysokohorské údolí, ledovec, přehrada Gepatsch a okolní alpské štíty
 652. Paznauntal a Ischgl – společná alpská destinace údolí Paznaun, horských obcí a vysokohorské krajiny
 653. Matrei in Osttirol – historické městečko pod Vysokými Taurami včetně farního kostela sv. Albana a Schloss Weißenstein
