@@ -694,7 +694,7 @@ První společně potvrzené destinace v pořadí výroby:
 676. Achensee – alpské jezero a okolní horská sídla — HOTOVO
 677. Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera — HOTOVO
 678. Tuxertal a Hintertuxer Gletscher – vysokohorské údolí a ledovcová krajina — PSČ
-679. Vorarlbersko – regionální rozcestník
+679. Vorarlbersko – regionální rozcestník — HOTOVO
 680. Bludenz – okresní město
 681. Bregenz – okresní město
 682. Dornbirn – okresní město
