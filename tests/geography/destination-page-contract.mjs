@@ -11,6 +11,8 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/radmer.js', slug: '/places/austria/radmer', name: 'Radmer', lat: '47.545898', lon: '14.760582', mapLat: '47.545898', mapLon: '14.760582', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/vordernberg.js', slug: '/places/austria/vordernberg', name: 'Vordernberg', lat: '47.4869', lon: '14.9946', mapLat: '47.4869', mapLon: '14.9946', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/seekirchen-am-wallersee.js', slug: '/places/austria/seekirchen-am-wallersee', name: 'Seekirchen am Wallersee', lat: '47.8956', lon: '13.1308', mapLat: '47.8956', mapLon: '13.1308', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
   { file: 'austria/trofaiach.js', slug: '/places/austria/trofaiach', name: 'Trofaiach', lat: '47.424843', lon: '15.009808', mapLat: '47.424843', mapLon: '15.009808', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/andorf.js', slug: '/places/austria/andorf', name: 'Andorf', lat: '48.371525', lon: '13.577788', mapLat: '48.371525', mapLon: '13.577788', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/weyer.js', slug: '/places/austria/weyer', name: 'Weyer', lat: '47.857478', lon: '14.664486', mapLat: '47.857478', mapLon: '14.664486', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
