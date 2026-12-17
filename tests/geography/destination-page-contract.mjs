@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'austria/st-anton-am-arlberg.js', slug: '/places/austria/st-anton-am-arlberg', name: 'St. Anton am Arlberg', lat: '47.1275', lon: '10.2687', mapLat: '47.1275', mapLon: '10.2687', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/nauders.js', slug: '/places/austria/nauders', name: 'Nauders', lat: '46.891223', lon: '10.501921', mapLat: '46.891223', mapLon: '10.501921', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/radmer.js', slug: '/places/austria/radmer', name: 'Radmer', lat: '47.545898', lon: '14.760582', mapLat: '47.545898', mapLon: '14.760582', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/vordernberg.js', slug: '/places/austria/vordernberg', name: 'Vordernberg', lat: '47.4869', lon: '14.9946', mapLat: '47.4869', mapLon: '14.9946', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
