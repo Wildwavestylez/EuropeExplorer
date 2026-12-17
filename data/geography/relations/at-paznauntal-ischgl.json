@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-paznauntal-ischgl",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal a Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal a Pitztalský ledovec",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz a Piburger See – historická obec a horské jezero",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 50
+      }
+    ],
+    "de": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal und Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal und Pitztaler Gletscher",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz und Piburger See – historischer Ort und Bergsee",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 50
+      }
+    ],
+    "en": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal and Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal and Pitztal Glacier",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz and Lake Piburger See – historic village and mountain lake",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 50
+      }
+    ],
+    "es": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal y Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal y glaciar de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz y Piburger See – pueblo histórico y lago alpino",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 50
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal et Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal et glacier de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz et Piburger See – village historique et lac alpin",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 50
+      }
+    ],
+    "it": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal e Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal e ghiacciaio del Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz e Piburger See – borgo storico e lago alpino",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 50
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal en Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal en de Pitztalgletsjer",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz en Piburger See – historisch dorp en bergmeer",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 50
+      }
+    ]
+  }
+}
