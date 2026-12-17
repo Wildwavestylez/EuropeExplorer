@@ -1,6 +1,6 @@
 const SITE = "https://europe-explorer.org";
 const SLUG = "/places/austria/hellbrunn";
-const CENTER = { lat: "47.76110", lon: "13.06239", zoom: "17" };
+const CENTER = { lat: "47.761100", lon: "13.062390", zoom: "17" };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {"cs":"Rakousko","de":"Österreich","en":"Austria","es":"Austria","fr":"Autriche","it":"Austria","nl":"Oostenrijk"};
 const CITY = {"cs":"Zámek Hellbrunn","de":"Schloss Hellbrunn","en":"Hellbrunn Palace","es":"Palacio de Hellbrunn","fr":"Château de Hellbrunn","it":"Palazzo di Hellbrunn","nl":"Paleis Hellbrunn"};
