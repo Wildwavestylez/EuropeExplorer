@@ -695,7 +695,7 @@ První společně potvrzené destinace v pořadí výroby:
 677. Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera — HOTOVO
 678. Tuxertal a Hintertuxer Gletscher – vysokohorské údolí a ledovcová krajina — PSČ
 679. Vorarlbersko – regionální rozcestník — HOTOVO
-680. Bludenz – okresní město
+680. Bludenz – okresní město — HOTOVO
 681. Bregenz – okresní město
 682. Dornbirn – okresní město
 683. Feldkirch – okresní město
