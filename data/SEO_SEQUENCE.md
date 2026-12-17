@@ -1746,4 +1746,7 @@ První společně potvrzené destinace v pořadí výroby:
 1732. Offenburg – Kreisstadt Ortenaukreis a největší město okresu, historické centrum Ortenau s barokní radnicí, tradičním tržištěm a významnou regionální kulturní i hospodářskou funkcí
 1733. Lahr/Schwarzwald – druhé největší město Ortenaukreis, historické město na úpatí Černého lesa známé chryzantémovým festivalem, starým centrem a regionální průmyslovou tradicí
 1734. Kehl – třetí největší město Ortenaukreis, přeshraniční město na Rýně naproti Štrasburku s promenádami, zahradami a významnou evropskou dopravní i kulturní polohou
+1735. Rottweil – Kreisstadt Landkreis Rottweil a největší město okresu, historické centrum s dochovaným středověkým jádrem, římskou minulostí a výraznou vyhlídkovou věží Thyssenkrupp Testturm
+1736. Schramberg – druhé největší město Landkreis Rottweil, město v údolí Černého lesa s průmyslovou historií, muzeem automobilů a hodinářství a malebnou okolní krajinou
+1737. Oberndorf am Neckar – třetí největší město Landkreis Rottweil, historické sídlo na Neckaru s kulturními památkami, přírodním okolím a průmyslovou tradicí
 <!-- SEQUENCE_END -->
