@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-zell-am-see",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße a Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 49
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Raggaschlucht",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppensteinschlucht",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "de": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße und Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 49
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Raggaschlucht",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppensteinschlucht",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "en": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta High Alpine Road and Kölnbrein Dam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 49
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Ragga Gorge (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppenstein Gorge",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "es": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Carretera alpina de Malta y presa de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 49
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Garganta de Ragga (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Garganta de Groppenstein",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Route alpine de Malta et barrage de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 49
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Gorge de la Ragga (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Gorge de Groppenstein",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "it": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Strada alpina di Malta e diga di Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 49
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Gola della Ragga (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Gola di Groppenstein",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße en Kölnbreindam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 49
+      },
+      {
+        "id": "at-raggaschlucht",
+        "name": "Raggakloof (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppensteinschlucht",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 52
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ]
+  }
+}

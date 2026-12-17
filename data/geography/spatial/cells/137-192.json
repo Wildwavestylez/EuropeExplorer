@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-zell-am-see",
+      "name": "Zell am See",
+      "route": "/places/austria/zell-am-see",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.323,
+        "lon": 12.7982
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zell am See",
+        "de": "Zell am See",
+        "en": "Zell am See",
+        "es": "Zell am See",
+        "fr": "Zell am See",
+        "it": "Zell am See",
+        "nl": "Zell am See"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
