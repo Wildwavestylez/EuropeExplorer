@@ -1,7 +1,7 @@
 {
-  "registry_version": 1059,
+  "registry_version": 1060,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T02:40:00Z",
+  "updated_at": "2026-12-17T02:34:59.690Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38390,6 +38390,52 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace – jezero Grundlsee a okolní alpská krajina v Ausseerlandu, severní Štýrsko. Je největším jezerem Štýrska (4,22 km²), přibližně 5,7 km dlouhé; leží v oblasti Totes Gebirge. Název Grundlsee je v obecních dějinách doložen písemně roku 1188. Východní konec u Gößlu je výchozím místem pěší trasy k Toplitzsee a Kammersee; tradiční lodě zajišťují Tříjezerovou túru. Reprezentativní bod 47.629722, 13.850833; mapový výřez zoom 13. Hero foto View of Grundlsee.jpg, acediscovery, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.grundlsee.at/ ; https://www.grundlsee.at/toplitzsee.html ; https://www.ages.at/fileadmin/badegewaesser/pdf/AT2220001500230030.pdf ; https://presseservice.salzkammergut.at/en/oesterreich-stadt-ort/detail/430001798/grundlsee.html ; https://commons.wikimedia.org/wiki/File:View_of_Grundlsee.jpg",
       "created_from": "SEO_SEQUENCE.md item 583; seven-language natural-place landing page"
+    },
+    {
+      "id": "at-ramsau-am-dachstein",
+      "name": "Ramsau am Dachstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/ramsau-am-dachstein",
+      "source_file": "functions/[lang]/places/austria/ramsau-am-dachstein.js",
+      "coordinates": {
+        "lat": 47.4218,
+        "lon": 13.655
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ramsau am Dachstein",
+        "de": "Ramsau am Dachstein",
+        "en": "Ramsau am Dachstein",
+        "es": "Ramsau am Dachstein",
+        "fr": "Ramsau am Dachstein",
+        "it": "Ramsau am Dachstein",
+        "nl": "Ramsau am Dachstein"
+      },
+      "aliases": [
+        "Ramsau am Dachstein",
+        "Ramsau",
+        "Ramsau am Dachstein, Steiermark",
+        "Ramsau am Dachstein, Styria",
+        "Ramsau am Dachstein, Austria"
+      ],
+      "editorial_notes": "Samostatná horská obec a kulturní krajina na slunné plošině nad Ennstalem pod jižní stěnou Dachsteinu. Reprezentativní mapový bod: obecní centrum u evangelického kostela, 47.4218,13.6550; zoom 14. Jižní stěna Dachsteinu je přírodní památka a skalní stěna vysoká přes 850 m. Steinerweg, klasická přímá lezecká linie, byla poprvé přelezena bratry Steinerovými roku 1909. Ramsau je alpské centrum turistiky, lezení a běžeckého lyžování; místní evangelický kostel představuje kulturní a náboženské dědictví. Hero fotografie: Ramsau Blick auf den Dachstein.jpg, oursana, Wikimedia Commons, CC0 1.0. Zdroje: https://www.dachsteinrundwanderweg.at/en/tours/Steinerweg_tour_13548 ; https://commons.wikimedia.org/wiki/File:Ramsau_am_Dachstein_-_Dachsteins%C3%BCdwand_(a).JPG ; https://commons.wikimedia.org/wiki/File:Ramsau_Blick_auf_den_Dachstein.jpg",
+      "created_from": "SEO_SEQUENCE.md item 584; seven-language city landing page"
     }
   ],
   "version": 1053
