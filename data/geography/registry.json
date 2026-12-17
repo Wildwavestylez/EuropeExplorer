@@ -1,7 +1,7 @@
 {
-  "registry_version": 1114,
+  "registry_version": 1115,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T13:00:00Z",
+  "updated_at": "2026-12-17T16:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -41512,6 +41512,60 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-paznauntal-ischgl",
+      "name": "Paznauntal & Ischgl",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/paznauntal-ischgl",
+      "source_file": "seo-pages/places/austria/paznauntal-ischgl.js",
+      "coordinates": {
+        "lat": 47.015,
+        "lon": 10.29
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Paznauntal a Ischgl",
+        "de": "Paznauntal und Ischgl",
+        "en": "Paznaun Valley and Ischgl",
+        "es": "Valle de Paznaun e Ischgl",
+        "fr": "Vallée de Paznaun et Ischgl",
+        "it": "Valle del Paznaun e Ischgl",
+        "nl": "Paznauntal en Ischgl"
+      },
+      "aliases": [
+        "Paznaun",
+        "Paznauntal",
+        "Paznaun-Ischgl Region",
+        "Ischgl",
+        "Galtür",
+        "Kappl",
+        "See im Paznaun",
+        "Silvretta Arena"
+      ],
+      "sources": [
+        "https://www.ischgl.com/en/leisure-cuisine/region-paznaun",
+        "https://www.b2b.tirol/en/regions/paznaun-ischgl-region",
+        "https://www.ischgl.com/de/reise-planen/anreise",
+        "https://commons.wikimedia.org/wiki/File:Ischgl_01.jpg"
+      ],
+      "editorial_notes": "Samostatná alpská destinace a údolní oblast v západním Tyrolsku, přibližně 40 km dlouhá, tvořená obcemi See, Kappl, Ischgl a Galtür. Údolí stoupá od Landecku mezi pohořími Silvretta a Verwall; řeka Trisanna prochází hlavní osou Paznaun. Ischgl je známé zimními sporty a propojeným areálem Silvretta Arena se Samnaunem ve Švýcarsku; region nabízí také pěší turistiku, cyklistiku a vysokohorskou krajinu. Mapový bod 47.015,10.29, zoom 10 (centrální údolní osa mezi Ischgl a Kappl). Hero foto: Ischgl 01.jpg, Basotxerri, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Ischgl tourism region guide; Tirol Werbung B2B regional profile; official travel access info; Wikimedia Commons image license."
     }
   ],
   "version": 1106
