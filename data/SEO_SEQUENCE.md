@@ -592,7 +592,7 @@ První společně potvrzené destinace v pořadí výroby:
 575. Radmer – horské údolí a poutní kostel sv. Antonína — HOTOVO
 576. Schladming – historické horské město — HOTOVO
 577. Bad Aussee – historické centrum Ausseerlandu — HOTOVO
-578. Rottenmann – historické město se středověkým centrem
+578. Rottenmann – historické město se středověkým centrem — HOTOVO
 579. Trieben – město v Paltentalu
 580. Admont – včetně benediktinského kláštera a knihovny
 581. Gröbming – historické tržní městečko
