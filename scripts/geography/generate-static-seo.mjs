@@ -99,8 +99,7 @@ let generated = 0
 for (const destination of TARGETS) {
   const file = routeFile(destination)
   if (!fs.existsSync(file)) {
-    console.warn('STATIC SEO: registered page source missing; skipping ' + destination.id + ': ' + destination.source_file)
-    continue
+    throw new Error('STATIC SEO: registered page source missing: ' + destination.id + ': ' + destination.source_file)
   }
   const page = await import(pathToFileURL(file).href)
   const handler = page.onRequest || page.onRequestGet
