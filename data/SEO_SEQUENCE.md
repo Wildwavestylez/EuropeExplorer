@@ -1603,4 +1603,5 @@ První společně potvrzené destinace v pořadí výroby:
 1588. Lauf an der Pegnitz – okresní město Landkreis Nürnberger Land, historické centrum na řece Pegnitz a správní sídlo regionu
 1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem
 1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí
+1591. Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií
 <!-- SEQUENCE_END -->
