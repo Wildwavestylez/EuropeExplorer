@@ -1864,4 +1864,7 @@ První společně potvrzené destinace v pořadí výroby:
 1850. St. Wendel – Kreisstadt Landkreis St. Wendel, historické centrum s bazilikou, tržištěm a významnou regionální funkcí v severním Sársku
 1851. Tholey – největší další obec Landkreis St. Wendel, známá benediktinským opatstvím a bazilikou sv. Mauritius i polohou pod vrchem Schaumberg
 1852. Marpingen – druhá největší další obec Landkreis St. Wendel, regionální centrum s poutním místem Härtelwald a venkovskou krajinou
+1853. Saarbrücken – Verwaltungssitz Regionalverband Saarbrücken a hlavní město Sárska, historické centrum, barokní Ludwigskirche a významná francouzsko-německá kulturní metropole
+1854. Völklingen – druhé největší sídlo Regionalverband Saarbrücken, známé průmyslovým areálem Völklinger Hütte zapsaným na seznamu UNESCO
+1855. Heusweiler – třetí nejlidnatější obec Regionalverband Saarbrücken, regionální centrum s historickými místními částmi a dobrým dopravním napojením
 <!-- SEQUENCE_END -->
