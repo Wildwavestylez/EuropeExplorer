@@ -1,7 +1,7 @@
 {
-  "registry_version": 1082,
+  "registry_version": 1083,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T08:00:00Z",
+  "updated_at": "2026-12-17T08:25:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39315,7 +39315,51 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-radstadt",
+      "name": "Radstadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/radstadt",
+      "source_file": "functions/[lang]/places/austria/radstadt.js",
+      "coordinates": {
+        "lat": 47.3859,
+        "lon": 13.4653
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radstadt",
+        "de": "Radstadt",
+        "en": "Radstadt",
+        "es": "Radstadt",
+        "fr": "Radstadt",
+        "it": "Radstadt",
+        "nl": "Radstadt"
+      },
+      "aliases": [
+        "Radstadt",
+        "Rastat",
+        "Radestat"
+      ],
+      "editorial_notes": "Historické město v horním údolí Enže na skalní terase mezi Dachsteinem a Radstadtskými Taurami. Městská práva získalo 27. 7. 1289 od salcburského arcibiskupa Rudolfa von Hohenegg. Dochované středověké opevnění s hradbami a kruhovými věžemi; odolalo selskému povstání 1525–1526 a roku 1527 získalo privilegia a titul Allzeit Getreu. Historické centrum zahrnuje pozdně románský farní kostel, bývalý kapucínský klášter a gotickou světelnou věž na hřbitově. Reprezentativní bod: 47.3859,13.4653, centrum u městských hradeb. Hero foto: City wall Radstadt, north side 02.jpg, Herzi Pinki, Wikimedia Commons CC BY-SA 4.0. Zdroje: https://www.radstadt.com/en/radstadt/culture-history/ ; https://www.radstadt.com/wp-content/uploads/A-Z-Sommer2025-web-komprimiert.pdf ; https://commons.wikimedia.org/wiki/File:City_wall_Radstadt,_north_side_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 606; seven-language city landing page"
     }
   ],
-  "version": 1056
+  "version": 1083
 }
