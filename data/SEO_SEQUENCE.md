@@ -689,7 +689,7 @@ První společně potvrzené destinace v pořadí výroby:
 671. Mayrhofen – horské město v srdci Zillertalu — HOTOVO
 672. Zell am Ziller – historické tržní městečko v dolním Zillertalu — PSČ
 673. Fügen – historické centrum Zillertalu včetně farního kostela, zámku a muzea Widumspfiste — PSČ
-674. Schloss Tratzberg – renesanční zámek mezi Jenbachem a Stans
+674. Schloss Tratzberg – renesanční zámek mezi Jenbachem a Stans — HOTOVO
 675. St. Georgenberg – historický poutní klášter nad soutěskou Wolfsklamm — PSČ
 676. Achensee – alpské jezero a okolní horská sídla
 677. Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera
