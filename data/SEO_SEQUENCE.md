@@ -1639,4 +1639,5 @@ První společně potvrzené destinace v pořadí výroby:
 1624. Würzburg – samostatné statutární město a správní sídlo Landkreis Würzburg, významné historické a kulturní centrum Frank
 1625. Ochsenfurt – největší město uvnitř Landkreis Würzburg, historické město na Mohanu s dochovaným středověkým jádrem
 1626. Veitshöchheim – významné městečko na Mohanu, známé würzburskou rezidencí letních zahrad a kulturním areálem
+1627. Festung Marienberg – monumentální würzburgská pevnost nad Mohanem, historická biskupská rezidence, rozsáhlé opevnění, nádvoří, zahrady a vyhlídky na město
 <!-- SEQUENCE_END -->
