@@ -601,7 +601,7 @@ První společně potvrzené destinace v pořadí výroby:
 584. Ramsau am Dachstein – horská kulturní krajina a jižní stěna Dachsteinu — HOTOVO
 585. Salcbursko – regionální rozcestník — HOTOVO
 586. Salzburg – hlavní město Salcburska; hlavní stránka se samostatnými podstránkami významných památek — HOTOVO
-587. Festung Hohensalzburg – samostatná podstránka Salzburgu
+587. Festung Hohensalzburg – samostatná podstránka Salzburgu — HOTOVO
 588. Schloss Hellbrunn – samostatná podstránka Salzburgu
 589. Schloss Mirabell a Mirabellgarten – samostatná podstránka Salzburgu
 590. Salzburger Dom – samostatná podstránka Salzburgu
