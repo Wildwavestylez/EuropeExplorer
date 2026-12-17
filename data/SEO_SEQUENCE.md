@@ -613,7 +613,7 @@ První společně potvrzené destinace v pořadí výroby:
 596. Golling an der Salzach – historické městečko včetně Burg Golling a muzea — HOTOVO
 597. Abtenau – historické městečko a kostel sv. Blažeje — HOTOVO
 598. St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel — HOTOVO
-599. Oberndorf bei Salzburg – místo vzniku koledy Tichá noc
+599. Oberndorf bei Salzburg – místo vzniku koledy Tichá noc — HOTOVO
 600. Benediktinerabtei Michaelbeuern – benediktinský klášter
 601. Salzburger Freilichtmuseum – Großgmain
 602. Untersberg – horský masiv a krasová krajina
