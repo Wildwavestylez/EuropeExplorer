@@ -608,7 +608,7 @@ První společně potvrzené destinace v pořadí výroby:
 591. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung — HOTOVO
 592. Hallein – okresní město Tennengau — HOTOVO
 593. St. Johann im Pongau – okresní město Pongau — HOTOVO
-594. Tamsweg – okresní město Lungau
+594. Tamsweg – okresní město Lungau — HOTOVO
 595. Zell am See – okresní město Pinzgau
 596. Golling an der Salzach – historické městečko včetně Burg Golling a muzea
 597. Abtenau – historické městečko a kostel sv. Blažeje
