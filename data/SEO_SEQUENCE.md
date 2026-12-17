@@ -594,7 +594,7 @@ První společně potvrzené destinace v pořadí výroby:
 577. Bad Aussee – historické centrum Ausseerlandu — HOTOVO
 578. Rottenmann – historické město se středověkým centrem — HOTOVO
 579. Trieben – město v Paltentalu — HOTOVO
-580. Admont – včetně benediktinského kláštera a knihovny
+580. Admont – včetně benediktinského kláštera a knihovny — HOTOVO
 581. Gröbming – historické tržní městečko
 582. Nationalpark Gesäuse
 583. Grundlsee – jezero a okolní přírodní krajina
