@@ -1,7 +1,7 @@
 {
-  "registry_version": 1102,
+  "registry_version": 1103,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T11:10:00.000Z",
+  "updated_at": "2026-12-17T10:52:22.646Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40581,6 +40581,51 @@
         "Stuibenfall, Tyrol, Austria"
       ],
       "editorial_notes": "Kombinovaná přírodní destinace s vlastním návštěvnickým záměrem: obec Umhausen v Ötztalu a Stuibenfall, nejvyšší vodopád Tyrolska (159 m). Horlachbach padá ve dvou kaskádách. Vodopád vznikl po dávném sesuvu u Köfels, který změnil odtok údolí Horlach. Výstupní turistická trasa vede přes Ötzi-Dorf, lesní kavárnu, cca 700 schodů, vyhlídkové plošiny a 80m visutý most; zajištěná via ferrata vede podél skály. Souřadnice reprezentují vyhlídkový bod vodopádu 47.1264,10.9494. Hero fotografie Stuibenfall-Umhausen.jpg, Friedrich-Karl Mohr, Wikimedia Commons, CC BY-SA 3.0 DE. Zdroje: https://www.umhausen.gv.at/gemeinde/geschichte/naturdenkmaeler/stuibenfall ; https://www.oetztal.com/de/regionen-orte/oetztal-a-z/stuibenfall-tirols-groesster-wasserfall.i-2e167aba-7e9a-4900-997c-fb7229210867 ; https://www.oetztal.com/de/aktivitaeten/alle-routen-touren/wanderung-stuibenfall-umhausen.r-7013321 ; https://www.naturpark-oetztal.at/besuchen/hot-spots-natur/stuibenfall ; https://commons.wikimedia.org/wiki/File:Stuibenfall-Umhausen.jpg"
+    },
+    {
+      "id": "at-oetz-piburger-see",
+      "name": "Oetz a Piburger See – historická obec a horské jezero",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/oetz-piburger-see",
+      "source_file": "functions/[lang]/places/austria/oetz-piburger-see.js",
+      "coordinates": {
+        "lat": 47.195,
+        "lon": 10.894
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oetz a Piburger See – historická obec a horské jezero",
+        "de": "Oetz und Piburger See – historischer Ort und Bergsee",
+        "en": "Oetz and Lake Piburger See – historic village and mountain lake",
+        "es": "Oetz y Piburger See – pueblo histórico y lago alpino",
+        "fr": "Oetz et Piburger See – village historique et lac alpin",
+        "it": "Oetz e Piburger See – borgo storico e lago alpino",
+        "nl": "Oetz en Piburger See – historisch dorp en bergmeer"
+      },
+      "aliases": [
+        "Oetz",
+        "Ötz",
+        "Piburger See",
+        "Lake Piburg",
+        "Oetz im Ötztal"
+      ],
+      "editorial_notes": "Kombinovaná destinace obce Oetz a horského jezera Piburger See, nikoli nová mateřská stránka údolí Ötztal. Oetz leží v rozšíření Ötztalu pod Acherkogelem; jméno Ez je doloženo 1166–1170, historické centrum má malované fasády a Turmmuseum ve středověké obytné věži z doby kolem 1350. Piburger See je ve výšce 913 m, délka cca 800 m, hloubka cca 25 m, chráněné území Achstürze-Piburger See bylo přírodní památkou od roku 1929. Reprezentativní mapový bod 47.1950,10.8940, zoom 14 přibližně mezi historickým Oetz a jezerem, zachycuje společnou destinaci. Hero fotografie Piburger See: Unsplash photo uploaded to Wikimedia Commons, CC0 1.0; exact file metadata verified at https://commons.wikimedia.org/wiki/File:Piburger_See,_%C3%96tz,_Austria_(Unsplash_unmA0TJr3r0).jpg. Zdroje: https://www.oetztal.com/en/regions-villages/oetz-region/villages/oetz ; https://www.oetztal.com/en/regions-villages/oetztal-a-z/lake-piburg.i-87a16e4d-2804-45e0-aaf0-e2f2bd8d6f22 ; https://www.oetztal.com/en/activities/excursion-destinations/rco/piburger-see ; https://www.tirol.at/aktivitaeten/ausflugsziele/naturparks/naturpark-oetztal ; https://de.tiroltourismus.com/orte/oetz/ ; https://commons.wikimedia.org/wiki/File:Piburger_See,_%C3%96tz,_Austria_(Unsplash_unmA0TJr3r0).jpg"
     }
   ],
   "version": 1101
