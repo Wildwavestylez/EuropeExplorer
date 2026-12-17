@@ -1,5 +1,5 @@
 {
-  "registry_version": 1056,
+  "registry_version": 1057,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -38069,6 +38069,51 @@
       ],
       "created_from": "SEO_SEQUENCE.md item 576; seven-language historical alpine town landing page",
       "editorial_notes": "Historická horská městská destinace v horním údolí Ennsu, Štýrsko. Souřadnice historického centra Rathausplatz/Salzburger Tor 47.39164,13.68673, zoom 16. První zmínka názvu kolem 1180; listina 27. 7. 1322 označuje Schladming jako město, nikoli jistý doklad formálního povýšení. Středověké stříbrné hornictví a role hraničního místa mezi Štýrskem a Salcburskem; 1525 hornické a selské povstání, ztráta městských privilegií a vypálení, 1530 znovu tržní svoboda. Staré centrum, zbytky městského opevnění, Salzburger Tor (poslední ze tří bran), Bruderladehaus/městské muzeum, kostely sv. Achazia a Petra a Pavla; železnice přijela 1875. Hero photo: Schladming (1).JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schladming.at/index.php/gemeinde/schladming/historisches.html ; https://museum.schladming.at/images/article/heimatkundliche_blaetter/Heimatblatter_Sommer_2022_FIN_4scrn.pdf ; https://www.schladming-dachstein.at/en/activities/tours/Schladming-Town-Tour_tour_6059 ; https://commons.wikimedia.org/wiki/File:Schladming_(1).JPG"
+    },
+    {
+      "id": "at-bad-aussee",
+      "name": "Bad Aussee",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bad-aussee",
+      "source_file": "functions/[lang]/places/austria/bad-aussee.js",
+      "coordinates": {
+        "lat": 47.61124,
+        "lon": 13.78598
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Aussee",
+        "de": "Bad Aussee",
+        "en": "Bad Aussee",
+        "es": "Bad Aussee",
+        "fr": "Bad Aussee",
+        "it": "Bad Aussee",
+        "nl": "Bad Aussee"
+      },
+      "aliases": [
+        "Bad Aussee",
+        "Bad Aussee, Steiermark",
+        "Bad Aussee, Styria",
+        "Bad Aussee, Austria"
+      ],
+      "editorial_notes": "Historisches Zentrum des Ausseerlandes im steirischen Salzkammergut, eingebettet zwischen Totes Gebirge und Dachstein. Die Ortsgeschichte ist von Salzgewinnung und Handel geprägt; Oberer und Unterer Markt bilden die geschützte historische Ortsmitte (Ortsbildschutzgebiet seit 1986). Kurort seit 1868, Stadtrechte seit 1994; lebendige Trachten-, Musik-, Tanz- und Faschingstradition. Als geografischer Mittelpunkt Österreichs gilt der Ort seit einer Universitäts-Wien-Expertise von 1949. Repräsentativer Map-Punkt und Hero-Foto: südöstlicher Blick auf den Ortskern (47.61124, 13.78598).",
+      "created_from": "user_requested_city_landing_page"
     }
   ],
   "version": 1051
