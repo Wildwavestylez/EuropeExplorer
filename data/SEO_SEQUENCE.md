@@ -1880,4 +1880,7 @@ První společně potvrzené destinace v pořadí výroby:
 1866. Bad Kreuznach – Kreisstadt Landkreis Bad Kreuznach, lázeňské město na řece Nahe s historickým centrem, mostními domy a vinicemi
 1867. Kirn – největší další město Landkreis Bad Kreuznach, historické centrum v údolí Nahe s hradem Kyrburg a vinařskou tradicí
 1868. Meisenheim – druhé největší další město Landkreis Bad Kreuznach, zachovalé historické město s hrázděnými domy a středověkým půdorysem
+1869. Wittlich – Kreisstadt Landkreis Bernkastel-Wittlich, historické centrum v oblasti Mosely s tržištěm, kostely a vinařskou krajinou
+1870. Bernkastel-Kues – největší další město Landkreis Bernkastel-Wittlich, známé hrázděným starým městem, vinařstvím a polohou na Mosele
+1871. Traben-Trarbach – druhé největší další město Landkreis Bernkastel-Wittlich, secesní architekturou, historickými vinnými sklepy a malebnou polohou na Mosele
 <!-- SEQUENCE_END -->
