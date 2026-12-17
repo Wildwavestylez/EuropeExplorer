@@ -1,5 +1,5 @@
 {
-  "registry_version": 1109,
+  "registry_version": 1110,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -41154,7 +41154,57 @@
         "Alpbach, Austria"
       ],
       "editorial_notes": "Historická horská obec v Kitzbühelských Alpách s jednotnou tradiční dřevěnou architekturou, květinovými balkony, stavebními pravidly od roku 1953 a živými tyrolskými tradicemi. Reprezentativní mapový bod: 47.39835, 11.94393, zoom 16. Samostatná landing page v sedmi jazycích."
+    },
+    {
+      "id": "at-brixlegg",
+      "name": "Brixlegg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/brixlegg",
+      "source_file": "functions/[lang]/places/austria/brixlegg.js",
+      "coordinates": {
+        "lat": 47.428,
+        "lon": 11.878
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brixlegg",
+        "de": "Brixlegg",
+        "en": "Brixlegg",
+        "es": "Brixlegg",
+        "fr": "Brixlegg",
+        "it": "Brixlegg",
+        "nl": "Brixlegg"
+      },
+      "aliases": [
+        "Brixlegg, Tyrol",
+        "Brixlegg, Austria",
+        "Marktgemeinde Brixlegg",
+        "Brixlegg mining town"
+      ],
+      "sources": [
+        "https://www.brixlegg.gv.at/Unser_Brixlegg/Wissenswertes/Chronik",
+        "https://www.alpbachtal.at/en/discover-the-alpbachtal/10-villages/brixlegg/Tyrolean-Museum-of-Mining-and-Metallurgy_isd_39843",
+        "https://www.montanwerke-brixlegg.com/wp-content/uploads/2020/05/MB_Imagebrosch%C3%BCre_EN.pdf#page=4",
+        "https://commons.wikimedia.org/wiki/File:Bergbau-_und_H%C3%BCttenmuseum_Brixlegg_2.jpg"
+      ],
+      "editorial_notes": "Historické hornické městečko v tyrolském Unterinntalu u vstupu do Alpbachtalu, se starobylým osídlením a archeologickými doklady raného zpracování měděné rudy. Měděná a stříbrná huť je doložena 1463; v 16. století v Brixleggu fungovalo několik hutí a stříbro se dodávalo mincovně v Hallu a později do Vídně. Tyrolské Bergbau- und Hüttenmuseum představuje geologii, archeologické nálezy, důlní nástroje a historické hutnické postupy. Montanwerke Brixlegg dnes pokračují v průmyslové tradici zpracováním kovových druhotných surovin a recyklací, nikoli místní těžbou rud. Reprezentativní mapový bod historického centra: 47.4280,11.8780, zoom 16. Hero photo Bergbau- und Hüttenmuseum Brixlegg 2.jpg, Ricardalovesmonuments, CC BY 4.0, Commons. Sources: official Brixlegg municipality chronicle, Alpbachtal Tourism museum page, Montanwerke company historical brochure, Wikimedia Commons photo file page. Seven-language page source implemented; CI validates relation shard and sitemap."
     }
   ],
-  "version": 1103
+  "version": 1104
 }
