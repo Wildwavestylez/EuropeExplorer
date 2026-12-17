@@ -620,7 +620,7 @@ První společně potvrzené destinace v pořadí výroby:
 603. Fuschlsee – jezero a okolní přírodní krajina — HOTOVO
 604. Mattsee a Obertrumer See – společná jezerní krajina — HOTOVO
 605. Schloss Anif – historický vodní zámek — HOTOVO
-606. Radstadt – historické město se středověkým opevněním
+606. Radstadt – historické město se středověkým opevněním — HOTOVO
 607. Bischofshofen – historické město, kostel sv. Maxmiliána a archeologické dědictví
 608. Werfen – historické městečko včetně pevnosti Hohenwerfen
 609. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně
