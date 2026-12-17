@@ -646,7 +646,7 @@ První společně potvrzené destinace v pořadí výroby:
 629. Stift Stams – cisterciácký klášter s barokním kostelem a císařskou kryptou — HOTOVO
 630. Sölden – alpské a lyžařské středisko v Ötztalu — HOTOVO
 631. Stuibenfall a Umhausen – vodopád a okolní přírodní krajina — HOTOVO
-632. Pitztal a Pitztaler Gletscher – společná vysokohorská destinace
+632. Pitztal a Pitztaler Gletscher – společná vysokohorská destinace — HOTOVO
 633. Oetz a Piburger See – historická obec a horské jezero
 634. Nassereith – historická obec, poutní kostel Dormitz a tradice Schellerlaufen
 635. Hall in Tirol – historické město včetně Burg Hasegg, Münzerturm a kostela sv. Mikuláše
