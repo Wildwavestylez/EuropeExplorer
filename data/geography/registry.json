@@ -1,7 +1,7 @@
 {
-  "registry_version": 1058,
+  "registry_version": 1059,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-17T02:40:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38343,6 +38343,53 @@
       ],
       "editorial_notes": "Jediný národní park Štýrska, založený 26. 10. 2002. Divoká řeka Enns se zařezává do průlomové soutěsky mezi vápencové masivy Buchstein a Hochtor; park chrání přibližně 11 000 ha, výškový rozdíl od řeky k vrcholům dosahuje 1 800 m, oblast je bohatá na endemické druhy a zahrnuje Enns, Johnsbach, Weidendom a návštěvnický pavilon Gstatterboden. Map center 47.5834,14.6350 zoom 12. Hero photo Nationalpark Gesäuse CF9A8989.jpg by Christian Pirkl, Wikimedia Commons CC BY-SA 4.0. Sources: https://nationalpark-gesaeuse.at/ ; https://www.nationalparksaustria.at/en/national-park-gesaeuse.html ; https://www.bmluk.gv.at/themen/klima-und-umwelt/natur-und-artenschutz-und-biodiversitaet/biologische-vielfalt/biodiversitaetsstrategie/vielfaltleben/mitglieder-der-vielfaltleben-allianz/nationalparksaustria/gesaeuse.html ; https://commons.wikimedia.org/wiki/File:Nationalpark_Ges%C3%A4use_CF9A8989.jpg",
       "created_from": "SEO_SEQUENCE.md item 582; seven-language Nationalpark Gesäuse destination landing page"
+    },
+    {
+      "id": "at-grundlsee",
+      "name": "Grundlsee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/grundlsee",
+      "source_file": "functions/[lang]/places/austria/grundlsee.js",
+      "coordinates": {
+        "lat": 47.629722,
+        "lon": 13.850833
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grundlsee",
+        "de": "Grundlsee",
+        "en": "Grundlsee",
+        "es": "Grundlsee",
+        "fr": "Grundlsee",
+        "it": "Grundlsee",
+        "nl": "Grundlsee"
+      },
+      "aliases": [
+        "Grundlsee",
+        "Grundlsee lake",
+        "Grundlsee, Styria",
+        "Grundlsee, Steiermark",
+        "Grundlsee, Austria",
+        "Ausseerland"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – jezero Grundlsee a okolní alpská krajina v Ausseerlandu, severní Štýrsko. Je největším jezerem Štýrska (4,22 km²), přibližně 5,7 km dlouhé; leží v oblasti Totes Gebirge. Název Grundlsee je v obecních dějinách doložen písemně roku 1188. Východní konec u Gößlu je výchozím místem pěší trasy k Toplitzsee a Kammersee; tradiční lodě zajišťují Tříjezerovou túru. Reprezentativní bod 47.629722, 13.850833; mapový výřez zoom 13. Hero foto View of Grundlsee.jpg, acediscovery, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.grundlsee.at/ ; https://www.grundlsee.at/toplitzsee.html ; https://www.ages.at/fileadmin/badegewaesser/pdf/AT2220001500230030.pdf ; https://presseservice.salzkammergut.at/en/oesterreich-stadt-ort/detail/430001798/grundlsee.html ; https://commons.wikimedia.org/wiki/File:View_of_Grundlsee.jpg",
+      "created_from": "SEO_SEQUENCE.md item 583; seven-language natural-place landing page"
     }
   ],
   "version": 1053
