@@ -124,6 +124,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-paznauntal-ischgl",
+      "name": "Paznauntal & Ischgl",
+      "route": "/places/austria/paznauntal-ischgl",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.015,
+        "lon": 10.29
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Paznauntal a Ischgl",
+        "de": "Paznauntal und Ischgl",
+        "en": "Paznaun Valley and Ischgl",
+        "es": "Valle de Paznaun e Ischgl",
+        "fr": "Vallée de Paznaun et Ischgl",
+        "it": "Valle del Paznaun e Ischgl",
+        "nl": "Paznauntal en Ischgl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-reutte",
       "name": "Reutte",
       "route": "/places/austria/reutte",

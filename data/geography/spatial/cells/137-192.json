@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-kalser-tal-grossglockner",
+      "name": "Kalser Tal und Großglockner",
+      "route": "/places/austria/kalser-tal-grossglockner",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.0153,
+        "lon": 12.6837
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kalser Tal a Großglockner",
+        "de": "Kalser Tal und Großglockner",
+        "en": "Kalser Tal and Großglockner",
+        "es": "Kalser Tal y Großglockner",
+        "fr": "Kalser Tal et Großglockner",
+        "it": "Kalser Tal e Großglockner",
+        "nl": "Kalser Tal en Großglockner"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-kaprun",
       "name": "Kaprun",
       "route": "/places/austria/kaprun",
@@ -344,6 +375,37 @@
         "fr": "Mariastein",
         "it": "Mariastein",
         "nl": "Mariastein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-matrei-in-osttirol",
+      "name": "Matrei in Osttirol",
+      "route": "/places/austria/matrei-in-osttirol",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0006,
+        "lon": 12.5408
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Matrei in Osttirol",
+        "de": "Matrei in Osttirol",
+        "en": "Matrei in Osttirol",
+        "es": "Matrei in Osttirol",
+        "fr": "Matrei in Osttirol",
+        "it": "Matrei in Osttirol",
+        "nl": "Matrei in Osttirol"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

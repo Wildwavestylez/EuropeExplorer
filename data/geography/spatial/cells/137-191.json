@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-mayrhofen",
+      "name": "Mayrhofen",
+      "route": "/places/austria/mayrhofen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1677,
+        "lon": 11.8653
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mayrhofen",
+        "de": "Mayrhofen",
+        "en": "Mayrhofen",
+        "es": "Mayrhofen",
+        "fr": "Mayrhofen",
+        "it": "Mayrhofen",
+        "nl": "Mayrhofen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-rattenberg",
       "name": "Rattenberg",
       "route": "/places/austria/rattenberg",
