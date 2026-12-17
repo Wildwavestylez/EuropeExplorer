@@ -643,7 +643,7 @@ První společně potvrzené destinace v pořadí výroby:
 626. Lienz – okresní město Východního Tyrolska — HOTOVO
 627. Reutte – okresní město — HOTOVO
 628. Schwaz – okresní město — HOTOVO
-629. Stift Stams – cisterciácký klášter s barokním kostelem a císařskou kryptou
+629. Stift Stams – cisterciácký klášter s barokním kostelem a císařskou kryptou — HOTOVO
 630. Sölden – alpské a lyžařské středisko v Ötztalu
 631. Stuibenfall a Umhausen – vodopád a okolní přírodní krajina
 632. Pitztal a Pitztaler Gletscher – společná vysokohorská destinace
