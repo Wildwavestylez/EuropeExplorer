@@ -1849,8 +1849,7 @@ První společně potvrzené destinace v pořadí výroby:
 1835. Witzenhausen – druhé největší město Werra-Meißner-Kreis, historické hrázděné centrum, univerzitní a zemědělská tradice, známé také jako město třešní
 1836. Sontra – třetí významné město Werra-Meißner-Kreis, historické centrum s hrázděnými domy a kostelem sv. Jiří, obklopené kopcovitou krajinou východního Hesenska
 1837. Saarland – nejmenší německá spolková země na západě Německa, s hlavním městem Saarbrücken, průmyslovou a francouzsko-německou historií, památkami UNESCO Völklinger Hütte a přírodní krajinou údolí Sáry, Saarschleife a Hunsrücku
-1838. Merzig – Kreisstadt Landkreis Merzig-Wadern, historické město na řece Saar s románským kostelem St. Peter, Wolfspark Werner Freund, zahradou Garten der Sinne a zeleným okolím přírodního parku Saar-Hunsrück
-1839. Mettlach – město na řece Saar známé sídlem Villeroy & Boch, historickým opatstvím a především ikonickou Saarschleife s vyhlídkou Cloef a stezkou Baumwipfelpfad
-1840. Losheim am See – významná turistická obec Landkreis Merzig-Wadern s jezerem Losheimer Stausee, koupalištěm, zahradou SeeGarten, kulturním areálem a sítí prémiových turistických tras
-1841. Wadern – historické město na okraji Schwarzwälder Hochwald v přírodním parku Saar-Hunsrück, s hradem Dagstuhl, Schloss Münchweiler, historickým centrem a přírodními stezkami
+1838. Merzig – Kreisstadt Landkreis Merzig-Wadern, největší sídlo okresu s historickým centrem na řece Saar, románským kostelem St. Peter a významnou správní i regionální funkcí
+1839. Losheim am See – největší další obec Landkreis Merzig-Wadern, významné regionální centrum s přibližně 16,5 tisíci obyvateli, polohou v přírodním parku Saar-Hunsrück a jezerem Losheimer Stausee
+1840. Wadern – druhé největší další město Landkreis Merzig-Wadern, historické regionální centrum s přibližně 16,5 tisíci obyvateli, hradem Dagstuhl a polohou u Schwarzwälder Hochwald
 <!-- SEQUENCE_END -->
