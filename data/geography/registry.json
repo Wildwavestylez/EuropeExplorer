@@ -1,7 +1,7 @@
 {
-  "registry_version": 1105,
+  "registry_version": 1106,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T12:15:00.000Z",
+  "updated_at": "2026-12-17T12:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40726,6 +40726,62 @@
         "https://commons.wikimedia.org/wiki/File:Burg_Hasegg_Hall_in_Tirol.jpg"
       ],
       "editorial_notes": "Historické město Hall in Tirol ve středním Tyrolsku v údolí Innu, samostatná city landing page (ne parent). Zachovalé středověké centrum, obchod se solí z Halltalu, Burg Hasegg jako ochrana a správa solného obchodu od 13. století, později tyrolská mincovna. Roku 1486 arcivévoda Zikmund Tyrolský nechal razit velký stříbrný Guldiner, předchůdce tolaru. Münzerturm je výrazná věž hradního mincovního areálu. Farní kostel sv. Mikuláše jako významná gotická dominanta města. Reprezentativní mapový bod 47.4866,11.5050 v historickém centru, zoom 17. Hero photo Burg Hasegg Hall in Tirol, Commons file to verify author and CC BY-SA 4.0; exact image dimensions not currently confirmed. Sources: Hall-Wattens tourism https://www.hall-wattens.at/en/hall-in-tirol.html ; Hall Mint Museum https://www.muenze-hall.at/en/ ; tourism Mint Tower https://www.hall-wattens.at/en/hall-in-tirol/sights/mint-tower.html ; St Nicholas https://www.hall-wattens.at/en/hall-in-tirol/sights/st-nicholas-church.html ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Burg_Hasegg_Hall_in_Tirol.jpg"
+    },
+    {
+      "id": "at-seefeld-in-tirol",
+      "name": "Seefeld in Tirol",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/seefeld-in-tirol",
+      "source_file": "functions/[lang]/places/austria/seefeld-in-tirol.js",
+      "coordinates": {
+        "lat": 47.33,
+        "lon": 11.187
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seefeld in Tirol",
+        "de": "Seefeld in Tirol",
+        "en": "Seefeld in Tirol",
+        "es": "Seefeld in Tirol",
+        "fr": "Seefeld in Tirol",
+        "it": "Seefeld in Tirol",
+        "nl": "Seefeld in Tirol"
+      },
+      "aliases": [
+        "Seefeld",
+        "Seefeld in Tirol",
+        "Seefeld, Tyrol",
+        "Seefeld, Tirol",
+        "Seekirchl",
+        "Heiligkreuzkirche",
+        "St Oswald Church",
+        "Seefeld pilgrimage",
+        "Seefeld in Tirol, Austria"
+      ],
+      "sources": [
+        "https://www.seefeld.com/en/the-history-of-seefeld.html",
+        "https://www.seefeld.com/en/seekirchl.html",
+        "https://www.seefeld.com/en/churches-chapels-historical-sites.html",
+        "https://www.seefeld.com/media/blaetterkataloge/en/Activities-and-Excursions.pdf#page=16",
+        "https://commons.wikimedia.org/wiki/File:Seefeld_im_Tirol-Seekirchl.jpg"
+      ],
+      "editorial_notes": "Seefeld in Tirol, historické horské a poutní středisko na tyrolské náhorní plošině, městská destinace global. První písemná zmínka 1077, poloha na historické trase přes alpské průsmyky a poutní ekonomika. Farní kostel sv. Oswalda doložen 1263, známý po Hostienwunder/Eucharistickém zázraku 1384. Seekirchl/Heiligkreuzkirche: barokní votivní kostel, vystavěn 1628 arcivévodou Leopoldem V., zasvěcený uctívanému kříži; oktagonální stavba a kupole, zasvěcení 1666 podle oficiálního turistického textu. Současný celoroční horský turismus a zimní sporty. Mapové centrum 47.3300,11.1870 (obecní jádro/poutní lokalita), zoom 16. Hero photo: Wikimedia Commons File:Seefeld im Tirol-Seekirchl.jpg, autor Civvi, public domain; rozměry 3515×2416 dle Commons. Sources: official Region Seefeld history https://www.seefeld.com/en/the-history-of-seefeld.html ; Seekirchl https://www.seefeld.com/en/seekirchl.html ; church and historical sites https://www.seefeld.com/en/churches-chapels-historical-sites.html ; official brochure https://www.seefeld.com/media/blaetterkataloge/en/Activities-and-Excursions.pdf#page=16 ; Commons image page https://commons.wikimedia.org/wiki/File:Seefeld_im_Tirol-Seekirchl.jpg"
     }
   ],
   "version": 1101
