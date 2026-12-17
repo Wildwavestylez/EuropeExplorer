@@ -632,7 +632,7 @@ První společně potvrzené destinace v pořadí výroby:
 615. Mittersill – historické městečko včetně Felberturm a Nationalparkzentrum Hohe Tauern — HOTOVO
 616. Krimmler Wasserfälle a Krimmler Achental – společná přírodní destinace — HOTOVO
 617. Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden — HOTOVO
-618. Maria Alm am Steinernen Meer – horská obec a poutní kostel
+618. Maria Alm am Steinernen Meer – horská obec a poutní kostel — HOTOVO
 619. Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel
 620. Tyrolsko – regionální rozcestník
 621. Innsbruck – hlavní město Tyrolska a sídlo okresní správy Innsbruck-Land
