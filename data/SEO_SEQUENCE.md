@@ -1786,4 +1786,7 @@ První společně potvrzené destinace v pořadí výroby:
 1772. Heppenheim – Kreisstadt Landkreis Bergstraße, historické město na úpatí Odenwaldu s malebným hrázděným centrem, tržištěm a hradem Starkenburg
 1773. Bensheim – největší město Landkreis Bergstraße, historické centrum na Bergstraße s vinařskou tradicí, zámkem Auerbach a blízkostí Odenwaldu
 1774. Viernheim – třetí významné město Landkreis Bergstraße, regionální centrum u metropolitní oblasti Mannheimu s městskými parky, kulturním zázemím a nákupními i rekreačními možnostmi
+1775. Griesheim – největší město Landkreis Darmstadt-Dieburg, hustě osídlené regionální centrum na západním okraji Darmstadtu s městskou historií, parky a dobrou dopravní dostupností
+1776. Weiterstadt – druhé největší město okresu, moderní regionální centrum těsně u Darmstadtu s historickým jádrem, kulturními zařízeními a významnou obchodní i dopravní funkcí
+1777. Pfungstadt – třetí největší město Landkreis Darmstadt-Dieburg, historické město na Bergstraße s tradičním pivovarem, starým centrem a regionálním zázemím
 <!-- SEQUENCE_END -->
