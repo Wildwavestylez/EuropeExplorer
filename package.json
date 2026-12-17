@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && npm run static-seo:check",
+    "build": "node scripts/check-pages-functions.mjs && vite build && npm run static-seo:check",
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
     "geography:generate:spatial": "node scripts/geography/generate-relations.mjs --spatial",
