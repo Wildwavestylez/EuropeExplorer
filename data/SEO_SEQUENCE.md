@@ -1594,4 +1594,7 @@ První společně potvrzené destinace v pořadí výroby:
 1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu — PSČ
 1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem — PSČ
 1581. Kalser Tal a Großglockner – alpské údolí Kals a Ködnitztal pod nejvyšší horou Rakouska, s cestou ke Lucknerhausu a panoramaty Národního parku Vysoké Taury
+1582. Zirndorf – okresní město Landkreis Fürth, největší sídlo okresu s historickým centrem a městským dědictvím
+1583. Oberasbach – největší další město Landkreis Fürth, předměstské sídlo norimberské metropolitní oblasti s místní historií
+1584. Stein – významné třetí město Landkreis Fürth, sídlo na jihozápadním okraji Norimberku s historickým centrem a vazbou na řeku Rednitz
 <!-- SEQUENCE_END -->
