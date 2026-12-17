@@ -1886,4 +1886,7 @@ První společně potvrzené destinace v pořadí výroby:
 1872. Birkenfeld – Kreisstadt Landkreis Birkenfeld, historické správní centrum na horní Nahe s hradem a starým městem
 1873. Idar-Oberstein – největší město Landkreis Birkenfeld, proslulé tradicí drahokamů, muzeem minerálů a hradem Oberstein
 1874. Baumholder – druhé největší další město Landkreis Birkenfeld, historické městečko na okraji Hunsrücku a regionální centrum Verbandsgemeinde
+1875. Cochem – Kreisstadt Landkreis Cochem-Zell, historické město na Mosele s proslulým hradem Reichsburg, starým centrem a významnou turistickou i správní funkcí
+1876. Zell (Mosel) – největší město Landkreis Cochem-Zell po Kreisstadt, historické vinařské centrum na Mosele známé vínem Zeller Schwarze Katz
+1877. Kaisersesch – druhé největší další město Landkreis Cochem-Zell, regionální centrum v Eifelu s historickým jádrem a dobrou polohou mezi Moselou a vulkanickou krajinou
 <!-- SEQUENCE_END -->
