@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-tamsweg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-groebming",
+        "name": "Gröbming",
+        "route": "/places/austria/groebming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße a Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 37
+      }
+    ],
+    "de": [
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-groebming",
+        "name": "Gröbming",
+        "route": "/places/austria/groebming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße und Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 37
+      }
+    ],
+    "en": [
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-groebming",
+        "name": "Gröbming",
+        "route": "/places/austria/groebming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta High Alpine Road and Kölnbrein Dam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 37
+      }
+    ],
+    "es": [
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-groebming",
+        "name": "Gröbming",
+        "route": "/places/austria/groebming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Carretera alpina de Malta y presa de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 37
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-groebming",
+        "name": "Gröbming",
+        "route": "/places/austria/groebming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Route alpine de Malta et barrage de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 37
+      }
+    ],
+    "it": [
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-groebming",
+        "name": "Gröbming",
+        "route": "/places/austria/groebming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Strada alpina di Malta e diga di Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 37
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-murau",
+        "name": "Murau",
+        "route": "/places/austria/murau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-groebming",
+        "name": "Gröbming",
+        "route": "/places/austria/groebming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße en Kölnbreindam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 37
+      }
+    ]
+  }
+}
