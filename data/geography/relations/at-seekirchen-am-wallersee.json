@@ -3,12 +3,36 @@
   "locales": {
     "cs": [
       {
+        "id": "at-mirabell",
+        "name": "Zámek Mirabell a Mirabellgarten",
+        "route": "/places/austria/mirabell",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
         "id": "at-salzburg",
         "name": "Salcburk",
         "route": "/places/austria/salzburg",
         "country_code": "AT",
         "type": "city",
         "distance_km": 12
+      },
+      {
+        "id": "at-salzburger-dom",
+        "name": "Salcburský dóm",
+        "route": "/places/austria/salzburger-dom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-hohensalzburg",
+        "name": "Pevnost Hohensalzburg",
+        "route": "/places/austria/hohensalzburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
       },
       {
         "id": "at-oberndorf-bei-salzburg",
@@ -27,47 +51,31 @@
         "distance_km": 16
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Mondsee – jezero a přírodní krajina",
-        "route": "/places/austria/mondsee-lake",
+        "id": "at-hellbrunn",
+        "name": "Zámek Hellbrunn",
+        "route": "/places/austria/hellbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salcburské muzeum v přírodě",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 16
       }
     ],
     "de": [
+      {
+        "id": "at-mirabell",
+        "name": "Schloss Mirabell und Mirabellgarten",
+        "route": "/places/austria/mirabell",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
       {
         "id": "at-salzburg",
         "name": "Salzburg",
@@ -75,6 +83,22 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 12
+      },
+      {
+        "id": "at-salzburger-dom",
+        "name": "Salzburger Dom",
+        "route": "/places/austria/salzburger-dom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-hohensalzburg",
+        "name": "Festung Hohensalzburg",
+        "route": "/places/austria/hohensalzburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
       },
       {
         "id": "at-oberndorf-bei-salzburg",
@@ -93,47 +117,31 @@
         "distance_km": 16
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Mondsee – See und Naturlandschaft",
-        "route": "/places/austria/mondsee-lake",
+        "id": "at-hellbrunn",
+        "name": "Schloss Hellbrunn",
+        "route": "/places/austria/hellbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburger Freilichtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 16
       }
     ],
     "en": [
+      {
+        "id": "at-mirabell",
+        "name": "Mirabell Palace and Gardens",
+        "route": "/places/austria/mirabell",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
       {
         "id": "at-salzburg",
         "name": "Salzburg",
@@ -141,6 +149,22 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 12
+      },
+      {
+        "id": "at-salzburger-dom",
+        "name": "Salzburg Cathedral",
+        "route": "/places/austria/salzburger-dom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-hohensalzburg",
+        "name": "Hohensalzburg Fortress",
+        "route": "/places/austria/hohensalzburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
       },
       {
         "id": "at-oberndorf-bei-salzburg",
@@ -159,47 +183,31 @@
         "distance_km": 16
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lake Mondsee and its natural landscape",
-        "route": "/places/austria/mondsee-lake",
+        "id": "at-hellbrunn",
+        "name": "Hellbrunn Palace",
+        "route": "/places/austria/hellbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Lake Fuschl",
+        "route": "/places/austria/fuschlsee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburg Open-Air Museum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 16
       }
     ],
     "es": [
+      {
+        "id": "at-mirabell",
+        "name": "Palacio y jardines de Mirabell",
+        "route": "/places/austria/mirabell",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
       {
         "id": "at-salzburg",
         "name": "Salzburgo",
@@ -207,6 +215,22 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 12
+      },
+      {
+        "id": "at-salzburger-dom",
+        "name": "Catedral de Salzburgo",
+        "route": "/places/austria/salzburger-dom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-hohensalzburg",
+        "name": "Fortaleza de Hohensalzburg",
+        "route": "/places/austria/hohensalzburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
       },
       {
         "id": "at-oberndorf-bei-salzburg",
@@ -225,47 +249,31 @@
         "distance_km": 16
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lago Mondsee y su paisaje natural",
-        "route": "/places/austria/mondsee-lake",
+        "id": "at-hellbrunn",
+        "name": "Palacio de Hellbrunn",
+        "route": "/places/austria/hellbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo al Aire Libre de Salzburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 16
       }
     ],
     "fr": [
+      {
+        "id": "at-mirabell",
+        "name": "Palais et jardins de Mirabell",
+        "route": "/places/austria/mirabell",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
       {
         "id": "at-salzburg",
         "name": "Salzbourg",
@@ -273,6 +281,22 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 12
+      },
+      {
+        "id": "at-salzburger-dom",
+        "name": "Cathédrale de Salzbourg",
+        "route": "/places/austria/salzburger-dom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-hohensalzburg",
+        "name": "Forteresse de Hohensalzburg",
+        "route": "/places/austria/hohensalzburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
       },
       {
         "id": "at-oberndorf-bei-salzburg",
@@ -291,47 +315,31 @@
         "distance_km": 16
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lac de Mondsee et paysage naturel",
-        "route": "/places/austria/mondsee-lake",
+        "id": "at-hellbrunn",
+        "name": "Château de Hellbrunn",
+        "route": "/places/austria/hellbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Musée en plein air de Salzbourg",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 16
       }
     ],
     "it": [
+      {
+        "id": "at-mirabell",
+        "name": "Palazzo e giardini Mirabell",
+        "route": "/places/austria/mirabell",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
       {
         "id": "at-salzburg",
         "name": "Salisburgo",
@@ -339,6 +347,22 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 12
+      },
+      {
+        "id": "at-salzburger-dom",
+        "name": "Duomo di Salisburgo",
+        "route": "/places/austria/salzburger-dom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-hohensalzburg",
+        "name": "Fortezza Hohensalzburg",
+        "route": "/places/austria/hohensalzburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
       },
       {
         "id": "at-oberndorf-bei-salzburg",
@@ -357,47 +381,31 @@
         "distance_km": 16
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lago Mondsee e paesaggio naturale",
-        "route": "/places/austria/mondsee-lake",
+        "id": "at-hellbrunn",
+        "name": "Palazzo di Hellbrunn",
+        "route": "/places/austria/hellbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo all’aperto di Salisburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 16
       }
     ],
     "nl": [
+      {
+        "id": "at-mirabell",
+        "name": "Schloss Mirabell en Mirabellgarten",
+        "route": "/places/austria/mirabell",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
       {
         "id": "at-salzburg",
         "name": "Salzburg",
@@ -405,6 +413,22 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 12
+      },
+      {
+        "id": "at-salzburger-dom",
+        "name": "Salzburger Dom",
+        "route": "/places/austria/salzburger-dom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-hohensalzburg",
+        "name": "Vesting Hohensalzburg",
+        "route": "/places/austria/hohensalzburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
       },
       {
         "id": "at-oberndorf-bei-salzburg",
@@ -423,44 +447,20 @@
         "distance_km": 16
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Mondsee en het natuurlijke landschap",
-        "route": "/places/austria/mondsee-lake",
+        "id": "at-hellbrunn",
+        "name": "Paleis Hellbrunn",
+        "route": "/places/austria/hellbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburgs openluchtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-mattighofen",
-        "name": "Mattighofen",
-        "route": "/places/austria/mattighofen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 16
       }
     ]
   }
