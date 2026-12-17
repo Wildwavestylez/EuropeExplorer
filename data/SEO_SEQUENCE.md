@@ -589,7 +589,7 @@ První společně potvrzené destinace v pořadí výroby:
 572. Eisenerz – historické hornické město pod Erzbergem — HOTOVO
 573. Trofaiach – historické město na Štýrské železné cestě — HOTOVO
 574. Vordernberg – historické hornické městečko včetně Radwerk IV — HOTOVO
-575. Radmer – horské údolí a poutní kostel sv. Antonína
+575. Radmer – horské údolí a poutní kostel sv. Antonína — HOTOVO
 576. Schladming – historické horské město
 577. Bad Aussee – historické centrum Ausseerlandu
 578. Rottenmann – historické město se středověkým centrem
