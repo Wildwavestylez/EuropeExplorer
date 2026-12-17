@@ -1,7 +1,7 @@
 {
-  "registry_version": 1085,
+  "registry_version": 1086,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T09:00:00Z",
+  "updated_at": "2026-12-17T10:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39447,6 +39447,59 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-eisriesenwelt",
+      "name": "Eisriesenwelt Werfen",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/eisriesenwelt",
+      "source_file": "functions/[lang]/places/austria/eisriesenwelt.js",
+      "coordinates": {
+        "lat": 47.502939,
+        "lon": 13.19025
+      },
+      "parent_id": "at-werfen",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisriesenwelt Werfen",
+        "de": "Eisriesenwelt Werfen",
+        "en": "Eisriesenwelt Werfen",
+        "es": "Eisriesenwelt Werfen",
+        "fr": "Eisriesenwelt Werfen",
+        "it": "Eisriesenwelt Werfen",
+        "nl": "Eisriesenwelt Werfen"
+      },
+      "aliases": [
+        "Eisriesenwelt",
+        "Eisriesenwelt Werfen",
+        "World of Ice",
+        "Giant Ice World",
+        "Eisriesenwelt ice cave"
+      ],
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "sources": [
+        "https://www.eisriesenwelt.at/en/",
+        "https://www.eisriesenwelt.at/en/the-eisriesenwelt/history",
+        "https://www.eisriesenwelt.at/en/plan-your-visit/",
+        "https://commons.wikimedia.org/wiki/File:Eisriesenwelt_Werfen_-_Innenansicht_mit_Eiss%C3%A4ule.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page přírodní jeskyně Eisriesenwelt nad Werfenem; parent at-werfen, lokální landmark scope. Reprezentativní bod je u vstupu do jeskyně 47.502939,13.190250, nikoli centrum Werfenu. Vápencový krasový systém vznikal podzemní vodou po miliony let a známá délka přesahuje 40 km; turistická trasa vede první částí. Anton von Posselt-Czorich ji oficiálně objevil roku 1879; intenzivní průzkum Alexander von Mörk a dalšími začal 1913. Přístup: chůze k lanovce, lanovka, další horský pěší úsek; vstupní trasa uvádí 1 641 m n. m., teploty kolem 0 °C a cca 1 400 schodů. Oficiální návštěvnické informace uvádějí sezónní provoz a prohlídku pouze s průvodcem; časově proměnlivé provozní údaje neuvádět jako trvalá fakta. Hero photo: In der Eisriesenwelt Werfen / Eisriesenwelt Werfen - Innenansicht mit Eissäule.jpg, Boehmt99, Wikimedia Commons, CC BY-SA 4.0. Sources: official Eisriesenwelt history and visit info; Wikimedia Commons image page."
     }
   ],
   "version": 1083
