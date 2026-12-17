@@ -8,6 +8,7 @@ const loaders = {
   "at-frauenberg-bei-leibnitz": () => import("../../data/geography/local-relations/at-frauenberg-bei-leibnitz.json", { assert: { type: "json" } }),
   "at-garnitzenklamm": () => import("../../data/geography/local-relations/at-garnitzenklamm.json", { assert: { type: "json" } }),
   "at-hofburg": () => import("../../data/geography/local-relations/at-hofburg.json", { assert: { type: "json" } }),
+  "at-hohensalzburg": () => import("../../data/geography/local-relations/at-hohensalzburg.json", { assert: { type: "json" } }),
   "at-hundertwasserhaus": () => import("../../data/geography/local-relations/at-hundertwasserhaus.json", { assert: { type: "json" } }),
   "at-karlskirche": () => import("../../data/geography/local-relations/at-karlskirche.json", { assert: { type: "json" } }),
   "at-kunsthistorisches-museum": () => import("../../data/geography/local-relations/at-kunsthistorisches-museum.json", { assert: { type: "json" } }),
