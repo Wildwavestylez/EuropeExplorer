@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && npm run static-seo:check",
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
     "geography:generate:spatial": "node scripts/geography/generate-relations.mjs --spatial",
@@ -17,7 +17,7 @@
     "geography:source-index:build": "node scripts/geography/generate-source-index.mjs",
     "geography:source-index:check": "node scripts/geography/generate-source-index.mjs --check",
     "geography:local:generate": "node scripts/geography/generate-local-relations.mjs",
-    "prebuild": "node scripts/geography/copy-relations-to-public.mjs && node scripts/geography/generate-destination-photos.mjs && node scripts/geography/build-seo-map-export.mjs && node scripts/generate-sitemap.mjs",
+    "prebuild": "node scripts/geography/copy-relations-to-public.mjs && node scripts/geography/generate-destination-photos.mjs && node scripts/geography/build-seo-map-export.mjs && node scripts/generate-sitemap.mjs && node scripts/geography/generate-static-seo.mjs",
     "geography:photos:generate": "node scripts/geography/generate-destination-photos.mjs",
     "geography:photos:check": "node scripts/geography/generate-destination-photos.mjs --check",
     "predev": "node scripts/geography/copy-relations-to-public.mjs && node scripts/geography/build-seo-map-export.mjs",
@@ -25,7 +25,8 @@
     "geography:seo-map:check": "node scripts/geography/build-seo-map-export.mjs --check",
     "indexnow:submit": "node scripts/indexnow-submit.mjs",
     "sitemap:generate": "node scripts/generate-sitemap.mjs",
-    "sitemap:check": "node scripts/generate-sitemap.mjs --check"
+    "sitemap:check": "node scripts/generate-sitemap.mjs --check",
+    "static-seo:check": "node scripts/geography/check-static-seo.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
