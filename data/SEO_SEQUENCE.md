@@ -628,7 +628,7 @@ První společně potvrzené destinace v pořadí výroby:
 611. Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra — HOTOVO
 612. Ramingstein – historické hornické městečko včetně Burg Finstergrün — HOTOVO
 613. Schloss Moosham – historický hradní komplex u Unternbergu — HOTOVO
-614. Saalfelden am Steinernen Meer – historické město včetně Schloss Ritzen a regionálního muzea
+614. Saalfelden am Steinernen Meer – historické město včetně Schloss Ritzen a regionálního muzea — HOTOVO
 615. Mittersill – historické městečko včetně Felberturm a Nationalparkzentrum Hohe Tauern
 616. Krimmler Wasserfälle a Krimmler Achental – společná přírodní destinace
 617. Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden
