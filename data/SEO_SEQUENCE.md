@@ -623,7 +623,7 @@ První společně potvrzené destinace v pořadí výroby:
 606. Radstadt – historické město se středověkým opevněním — HOTOVO
 607. Bischofshofen – historické město, kostel sv. Maxmiliána a archeologické dědictví — HOTOVO
 608. Werfen – historické městečko včetně pevnosti Hohenwerfen — HOTOVO
-609. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně
+609. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně — HOTOVO
 610. Mauterndorf – historické městečko včetně Burg Mauterndorf
 611. Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra
 612. Ramingstein – historické hornické městečko včetně Burg Finstergrün
