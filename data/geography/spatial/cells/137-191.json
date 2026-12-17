@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-191",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "at-innsbruck",
+      "name": "Innsbruck",
+      "route": "/places/austria/innsbruck",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2692,
+        "lon": 11.4041
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Innsbruck",
+        "de": "Innsbruck",
+        "en": "Innsbruck",
+        "es": "Innsbruck",
+        "fr": "Innsbruck",
+        "it": "Innsbruck",
+        "nl": "Innsbruck"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

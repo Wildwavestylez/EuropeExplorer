@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-190",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "at-imst",
+      "name": "Imst",
+      "route": "/places/austria/imst",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2404,
+        "lon": 10.7394
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Imst",
+        "de": "Imst",
+        "en": "Imst",
+        "es": "Imst",
+        "fr": "Imst",
+        "it": "Imst",
+        "nl": "Imst"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
