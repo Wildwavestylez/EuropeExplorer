@@ -1,7 +1,7 @@
 {
-  "registry_version": 957,
+  "registry_version": 958,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -1965,6 +1965,61 @@
       "created_from": "SEO_SEQUENCE.md item 483",
       "route": "/places/austria/upper-austria",
       "source_file": "functions/[lang]/places/austria/upper-austria.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "at-tirol",
+      "name": "Tirol",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tyrolsko",
+        "de": "Tirol",
+        "en": "Tyrol",
+        "es": "Tirol",
+        "fr": "Tyrol",
+        "it": "Tirolo",
+        "nl": "Tirol"
+      },
+      "aliases": [
+        "Tirol",
+        "Tyrol",
+        "Tyrolsko",
+        "Tirolo",
+        "Land Tirol",
+        "Bundesland Tirol"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          10.1,
+          46.7,
+          12.95,
+          47.75
+        ]
+      },
+      "editorial_notes": "Rakouská spolková země v centrálních Alpách, hlavní město Innsbruck. Statistik Austria uvádí rozlohu 12 648,52 km², 9 okresů, 277 obcí a k 1. 1. 2026 předběžně 779 060 obyvatel. Přibližně 85 % území leží nad 1 000 m n. m.; krajinu určují údolí Innu, Severní vápencové Alpy, Ötztalské, Stubaiské a Zillertalské Alpy a Vysoké Taury. Osttirol je geograficky oddělené od hlavní části země územím Salcburska. Historie průsmykového regionu sahá k římské Via Claudia Augusta; Meinhard II. ve 13. století spojil území severně a jižně od Brenneru do hrabství Tyrolsko. Margareta Maultasch předala hrabství Habsburkům roku 1363. Po první světové válce připadla historická jižní část Tyrolska Itálii. Turistický rok 2024/25 přinesl 49,6 milionu přenocování. Reprezentativní mapový střed 47.25, 11.35, zoom 8. Hero fotografie: Nordkette.jpg, autor Blommetjie1, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Land Tirol https://www.tirol.gv.at/en/facts-figures/ ; Statistik Austria https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Land Tirol history https://www.tirol.gv.at/en/history/ ; Tirol Werbung https://presse.tirol.at/en/figures-about-tourism/117314/ ; Tirol Tourism regions https://en.tiroltourismus.com/regionen/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Nordkette.jpg",
+      "created_from": "SEO_SEQUENCE.md item 620; seven-language regional landing page",
+      "route": "/places/austria/tirol-region",
+      "source_file": "functions/[lang]/places/austria/tirol-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     }
