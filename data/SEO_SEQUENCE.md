@@ -1867,4 +1867,5 @@ První společně potvrzené destinace v pořadí výroby:
 1853. Saarbrücken – Verwaltungssitz Regionalverband Saarbrücken a hlavní město Sárska, historické centrum, barokní Ludwigskirche a významná francouzsko-německá kulturní metropole
 1854. Völklingen – druhé největší sídlo Regionalverband Saarbrücken, známé průmyslovým areálem Völklinger Hütte zapsaným na seznamu UNESCO
 1855. Heusweiler – třetí nejlidnatější obec Regionalverband Saarbrücken, regionální centrum s historickými místními částmi a dobrým dopravním napojením
+1856. Rheinland-Pfalz – spolková země na západě Německa s údolím Rýna a Mosely, historickými městy Mainz, Trier a Koblenz, hrady, vinicemi a přírodními oblastmi Eifel, Hunsrück a Pfälzerwald
 <!-- SEQUENCE_END -->
