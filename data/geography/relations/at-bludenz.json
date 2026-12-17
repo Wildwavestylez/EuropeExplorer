@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-bludenz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal a Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal a Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 77
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      }
+    ],
+    "de": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal und Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal und Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 77
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      }
+    ],
+    "en": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznaun Valley and Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal and Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 77
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      }
+    ],
+    "es": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle de Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal y Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 77
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Vallée de Paznaun et Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal et Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 77
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      }
+    ],
+    "it": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle del Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal e Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 77
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal en Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal en Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 77
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      }
+    ]
+  }
+}
