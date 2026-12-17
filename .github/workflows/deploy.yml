@@ -214,6 +214,9 @@ jobs:
             echo "Generated geography shards already match the committed files."
           else
             git commit -m "Regenerate generated geography discovery shards"
+            # Build/prebuild steps may leave tracked generated outputs dirty; clean the
+            # runner workspace so the generated commit can be rebased and pushed safely.
+            git reset --hard HEAD
             # The branch may advance while geography generation runs. Rebase the
             # generated commit onto the latest branch before pushing, retrying
             # if another concurrent commit wins the race.
