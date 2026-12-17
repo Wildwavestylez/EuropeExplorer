@@ -1,7 +1,7 @@
 {
-  "registry_version": 1124,
+  "registry_version": 1125,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T17:54:00Z",
+  "updated_at": "2026-12-17T18:15:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -41818,6 +41818,57 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-achensee",
+      "name": "Achensee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/achensee",
+      "source_file": "seo-pages/places/austria/achensee.js",
+      "coordinates": {
+        "lat": 47.4362,
+        "lon": 11.7108
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Achensee",
+        "de": "Achensee",
+        "en": "Achensee",
+        "es": "Achensee",
+        "fr": "Achensee",
+        "it": "Achensee",
+        "nl": "Achensee"
+      },
+      "aliases": [
+        "Lake Achensee",
+        "Achen Lake",
+        "Achensee Tirol",
+        "Tiroler Meer"
+      ],
+      "sources": [
+        "https://www.achensee.com/en/villages/",
+        "https://www.achensee.com/en/travel-information/facts-figures/",
+        "https://www.achensee.com/en/villages/pertisau/",
+        "https://www.tyrol.com/activities/sport/swimming/lakes-swimming-pools/achensee",
+        "https://commons.wikimedia.org/wiki/File:Achensee_mountain_reflection.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – Achensee, největší přírodní jezero Tyrolska severně od Jenbachu mezi Karwendlem a Rofanem. Ledovcové jezero vzniklo před přibližně 20 000 lety po poslední době ledové jako jezero hrazené koncovou morénou; leží v nadmořské výšce okolo 929 m, má rozlohu 6,8 km², délku přibližně 9 km a maximální hloubku 133 m. Region tvoří pět obcí: Achenkirch, Maurach/Eben am Achensee, Pertisau, Steinberg am Rofan a Wiesing. Roku 1887 začala na jezeře plavba prvního parníku St. Josef; z Jenbachu vede historická ozubnicová Achenseebahn, která na 6,7 km překonává asi 400 m převýšení. Reprezentativní bod je střed jezera 47.4362,11.7108, zoom 12. Hero foto Achensee mountain reflection.jpg z Wikimedia Commons; ověřit konkrétního autora a licenci na stránce souboru před publikací. Zdroje: oficiální Achensee Tourismus, Tirol Tourism, Wikimedia Commons."
     }
   ],
   "version": 1106
