@@ -1609,4 +1609,7 @@ První společně potvrzené destinace v pořadí výroby:
 1594. Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku
 1595. Hilpoltstein – druhé největší další město okresu, historické město s hradem a dochovaným centrem
 1596. Schwabach – samostatné statutární město jižně od Norimberku, historické centrum s tradicí zpracování zlata a významnou městskou historií
+1597. Weißenburg in Bayern – Kreisstadt Landkreis Weißenburg-Gunzenhausen, historické centrum s římským dědictvím, městskými hradbami a významnou regionální rolí
+1598. Gunzenhausen – druhé největší město okresu, historické centrum na okraji Fränkisches Seenland a významná turistická základna
+1599. Treuchtlingen – třetí největší město okresu, historické sídlo v údolí Altmühl a důležitý železniční i turistický uzel
 <!-- SEQUENCE_END -->
