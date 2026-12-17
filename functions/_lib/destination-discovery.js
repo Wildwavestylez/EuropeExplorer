@@ -3,12 +3,20 @@ import frascatiRelations from "../../data/geography/relations/it-frascati.json" 
 import anzioRelations from "../../data/geography/relations/it-anzio.json" assert { type: "json" };
 import litvinovRelations from "../../data/geography/relations/cz-litvinov.json" assert { type: "json" };
 import terezínRelations from "../../data/geography/relations/cz-terezin.json" assert { type: "json" };
+import eisenerzRelations from "../../data/geography/relations/at-eisenerz.json" assert { type: "json" };
+import radmerRelations from "../../data/geography/relations/at-radmer.json" assert { type: "json" };
+import vordernbergRelations from "../../data/geography/relations/at-vordernberg.json" assert { type: "json" };
+import trofaiachRelations from "../../data/geography/relations/at-trofaiach.json" assert { type: "json" };
 
 const LOCAL_RELATIONS = {
  "it-frascati": frascatiRelations.locales,
  "it-anzio": anzioRelations.locales,
  "cz-litvinov": litvinovRelations.locales,
- "cz-terezin": terezínRelations.locales
+ "cz-terezin": terezínRelations.locales,
+ "at-eisenerz": eisenerzRelations.locales,
+ "at-radmer": radmerRelations.locales,
+ "at-vordernberg": vordernbergRelations.locales,
+ "at-trofaiach": trofaiachRelations.locales
 };
 import regionRegistry from "../../data/geography/regions.json" assert { type: "json" };
 import destinationPhotos from "../../data/geography/destination-photos.json" assert { type: "json" };
