@@ -101,7 +101,8 @@ export async function onRequest(context) {
   let html = await response.text()
   const headEnd = html.search(/<\/head\s*>/i)
   if (headEnd < 0) {
-    const isPublicSeoResponse = isPublicSeoGet && !response.headers.has('set-cookie')\n    const output = withHtmlBody(html, response, cacheStatus, isPublicSeoResponse)
+    const isPublicSeoResponse = isPublicSeoGet && !response.headers.has('set-cookie')
+    const output = withHtmlBody(html, response, cacheStatus, isPublicSeoResponse)
     return isPagesPreview ? withPreviewNoIndex(output) : output
   }
 
@@ -114,7 +115,8 @@ export async function onRequest(context) {
   if (!hasUmami) additions += UMAMI_SCRIPT
 
   if (additions) html = html.slice(0, headEnd) + additions + html.slice(headEnd)
-  const isPublicSeoResponse = isPublicSeoGet && !response.headers.has('set-cookie')\n  const output = withHtmlBody(html, response, cacheStatus, isPublicSeoResponse)
+  const isPublicSeoResponse = isPublicSeoGet && !response.headers.has('set-cookie')
+  const output = withHtmlBody(html, response, cacheStatus, isPublicSeoResponse)
 
   if (cache && cacheKey && typeof cache.put === 'function' && !response.headers.has('set-cookie')) {
     try {
