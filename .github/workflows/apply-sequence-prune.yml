@@ -1,0 +1,28 @@
+name: Apply sequence prune
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/apply-sequence-prune.yml
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download and apply patch
+        run: |
+          curl -fsSL -o prune.patch https://muse.ai/files/1000639366466689/2155700935049212/7rbsmyfu1zewz6u7kbxnsd72/sequence-prune.patch
+          git apply prune.patch
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f prune.patch
+          git add -A
+          git commit -m "Mark non-essential sequence items as PSC layer only"
+          git push origin HEAD:main
