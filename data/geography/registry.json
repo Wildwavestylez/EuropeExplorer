@@ -1,5 +1,5 @@
 {
-  "registry_version": 1055,
+  "registry_version": 1056,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -37976,6 +37976,52 @@
         "Vordernberg, Austria"
       ],
       "editorial_notes": "Historischer Markt am Steirischen Erzberg, Zentrum der Eisenverhüttung und Steirischen Eisenstraße. Ortsgeschichte nennt erste Siedlung frühmittelalterlich in Altenmarkt, Hütten am Vordernbergerbach um 1200, erste urkundliche Nennung 1314 und Marktrecht 1453. Im 15. Jh. verlagerten sich die Hütten in den Markt; vierzehn Radwerke prägten fast ein halbes Jahrtausend Eisenproduktion. Erzherzog Johann förderte Reformen, 1840 entstand eine Berg- und Hüttenlehranstalt als Vorläufer der Montanuniversität Leoben. Radwerk IV monumentale Neuanlage 1846, Hochofenstilllegung 1911, Museumsöffnung 1959; vollständig erhaltene Holzkohlehochofenanlage mit Röstanlage, Wasserrad, Erzaufzug, Ofenstock und Abstichhalle, denkmalgeschützt 1928, ASM International Historical Landmark 1989. Map center 47.4869,14.9946 zoom16. Hero image Wikimedia Commons Radwerk IV, Vordernberg.jpg by E.mil.mil, CC BY-SA 3.0 AT. Sources: https://vordernberg.at/sites/ortsgeschichte ; https://vordernberg.at/sites/radwerk-iv ; https://www.eisenstrasse.co.at/montanhistorisches-erbe/montanhistorische-monumente/radwerk-iv-hochofenmuseum-vordernberg-2/ ; https://www.steirischemuseen.at/m/Museum/202/Radwerk%20IV%20Vordernberg ; https://commons.wikimedia.org/wiki/File:Radwerk_IV,_Vordernberg.jpg"
+    },
+    {
+      "id": "at-radmer",
+      "name": "Radmer",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/radmer",
+      "source_file": "functions/[lang]/places/austria/radmer.js",
+      "coordinates": {
+        "lat": 47.545898,
+        "lon": 14.760582
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radmer",
+        "de": "Radmer",
+        "en": "Radmer",
+        "es": "Radmer",
+        "fr": "Radmer",
+        "it": "Radmer",
+        "nl": "Radmer"
+      },
+      "aliases": [
+        "Radmer",
+        "Radmer an der Stube",
+        "Radmer, Steiermark",
+        "Radmer, Styria",
+        "Radmer, Austria"
+      ],
+      "editorial_notes": "Horské údolí pod Lugauerem, mezi Gesäuse a Eisenerzerskými Alpami. Poutní kostel sv. Antonína postavený 1600–1602 za Ferdinanda II., vysvěcen 10. 8. 1602; dvojvěží s cibulovými helmami, hlavní oltář kolem 1727, fresky a kazatelna. Historie mědi od pravěku, důlní tradice, habsburské lovecké území, Schloss Greifenberg a Habsburg-Meile. Mapové souřadnice Radmer an der Stube 47.545898,14.760582; zoom 16. Foto Radmer Kirche.JPG, HermannSchachner, Wikimedia Commons, CC BY-SA 3.0 AT. Sources: https://radmer.at/tourismus/ ; https://www.steiermark.com/en/Erzberg-Leoben/Region/Cities-and-villages-in-the-region/Radmer_c_841667 ; https://www.steiermark.com/en/Erzberg-Leoben/Activities/Excursion-destinations/Wallfahrtskirche-zum-heiligen-Antonius_isd_281774 ; https://www.eisenstrasse.graz-seckau.at/pfarre/93973/pfarren/pfarreradmer ; https://commons.wikimedia.org/wiki/File:Radmer_Kirche.JPG",
+      "created_from": "SEO_SEQUENCE.md item 575; seven-language landing page"
     }
   ],
   "version": 1050
