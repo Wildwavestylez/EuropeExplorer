@@ -47,7 +47,7 @@ test('seven SSR pages have complete localized copy, licensed photo and correct m
   const response=await onRequestGet({params:{lang:locale}})
   assert.equal(response.status,200,locale+': SSR')
   const html=await response.text()
-  assert.ok(story(html).length>=700&&story(html).length<=800,locale+': story length '+story(html).length)
+  assert.ok(story(html).length>=700&&story(html).length<=800,locale+': editorial story length '+story(html).length)
   assert.ok(html.includes('Arne Müseler')&&html.includes('CC BY-SA 3.0 DE'),locale+': photo attribution')
   assert.ok(html.includes('lat=48.020300&amp;lon=13.029700&amp;zoom=17'),locale+': map framing')
   assert.ok(html.includes('1072')&&html.includes('1140'),locale+': historical facts')
