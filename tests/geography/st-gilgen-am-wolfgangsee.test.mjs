@@ -35,7 +35,7 @@ test('St. Gilgen has a unique registry entry, seven localized SSR pages, license
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { locale, ...page }), [], locale + ' shared page contract')
-    assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.76674') && html.includes('lon=13.36570') && html.includes('zoom=16'), locale + ' map deep link')
+    assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.76674') && html.includes('lon=13.36570') && html.includes('zoom=16.5'), locale + ' map deep link')
     assert.ok(html.includes('St._Gilgen_-_Kirche_mit_Friedhof.JPG'), locale + ' representative St Aegidius church photo')
     assert.ok(html.includes('C. Stadler/Bwag') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and licence')
     assert.ok(html.includes('1712') && html.includes('1720') && html.includes('1767') && html.includes('1784'), locale + ' Mozart and parish history')

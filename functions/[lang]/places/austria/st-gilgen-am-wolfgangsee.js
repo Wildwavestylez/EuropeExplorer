@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/austria/st-gilgen-am-wolfgangsee'
 const DESTINATION_ID = 'at-st-gilgen-am-wolfgangsee'
-const CENTER = { lat: '47.76674', lon: '13.36570', zoom: '16' }
+const CENTER = { lat: '47.76674', lon: '13.36570', zoom: '16.5' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/salzburg'
