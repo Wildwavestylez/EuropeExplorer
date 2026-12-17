@@ -339,7 +339,8 @@ export const COUNTRY_GUIDES = {
                       "fr": "Innsbruck, vallées de haute montagne, glaciers et forte tradition alpine.",
                       "it": "Innsbruck, valli d’alta montagna, ghiacciai e una forte cultura alpina.",
                       "nl": "Innsbruck, hoogalpiene dalen, gletsjers en een sterke bergtraditie."
-                }
+                },
+                "route": "/places/austria/tirol-region"
           },
           {
                 "names": {
