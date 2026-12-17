@@ -706,7 +706,7 @@ První společně potvrzené destinace v pořadí výroby:
 688. Lünersee a pohoří Rätikon – vysokohorské jezero a okolní horský masiv — HOTOVO
 689. Formarinsee a Rote Wand – vysokohorské jezero a horská krajina Lechquellengebirge — PSČ
 690. Brandnertal – horské údolí a alpská kulturní krajina — PSČ
-691. Montafon – historická horská kulturní krajina a sídla v údolí
+691. Montafon – historická horská kulturní krajina a sídla v údolí — HOTOVO
 692. Bürser Schlucht – soutěska a geologická krajina — PSČ
 693. Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero
 694. Bezau – historické tržní městečko a kulturní centrum Bregenzerwaldu — PSČ
