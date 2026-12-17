@@ -1,5 +1,5 @@
 {
-  "registry_version": 1093,
+  "registry_version": 1094,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -40012,6 +40012,51 @@
       ],
       "editorial_notes": "Samostatná horská obec v Pinzgau, globální městská destinace (nikoli landmark). Kaprun se z historické zemědělské obce proměnil v mezinárodní horské středisko. Burg Kaprun pravděpodobně pochází z 12. století; hrad chránil údolí a po zničení během selských povstání roku 1526 byl obnoven. Kitzsteinhorn v obci Kaprun dosahuje 3 203 m; v letech 1961–1965 zde vznikalo první rakouské ledovcové lyžařské středisko, otevřené v prosinci 1965. Moderní lanovkové propojení Maiskogelu s ledovcovou oblastí bylo dokončeno v letech 2017–2019. Reprezentativní mapový bod 47.2725,12.7598, zoom 15, centrum Kaprunu a hrad s přehledem údolí. Hero fotografie Burg Kaprun 001.jpg, autor Edelmauswaldgeist, Wikimedia Commons, CC0 1.0, 960×640. Zdroje: Zell am See-Kaprun – https://zellamsee-kaprun.at/en/the-town-of-Kaprun ; Kitzsteinhorn – https://www.kitzsteinhorn.at/en/service/backstage/press/kitzsteinhorn-pr15562 ; https://www.kitzsteinhorn.at/en/service/backstage/company/history ; Ski Kaprun – https://www.ski-kaprun.com/en/alpine-pioneering-spirit-at-the-kitzsteinhorn ; Kaprun tourism – https://www.kaprun.at/en ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Burg_Kaprun.jpg",
       "created_from": "SEO_SEQUENCE.md item 619; seven-language city landing page"
+    },
+    {
+      "id": "at-innsbruck",
+      "name": "Innsbruck",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/innsbruck",
+      "source_file": "functions/[lang]/places/austria/innsbruck.js",
+      "coordinates": {
+        "lat": 47.2692,
+        "lon": 11.4041
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Innsbruck",
+        "de": "Innsbruck",
+        "en": "Innsbruck",
+        "es": "Innsbruck",
+        "fr": "Innsbruck",
+        "it": "Innsbruck",
+        "nl": "Innsbruck"
+      },
+      "aliases": [
+        "Innsbruck",
+        "Innsbruck, Tirol",
+        "Innsbruck, Tyrol",
+        "Innsbruck, Austria",
+        "Innsbruck, Österreich"
+      ],
+      "editorial_notes": "Samostatná významná městská destinace, hlavní město spolkové země Tyrolsko a statutární město; nikoli mateřská stránka pro Innsbruck-Land ani pro samostatné landmarky. Město vzniklo na trase přes Brennerský průsmyk, jméno odkazuje na most přes Inn; doloženo jako město roku 1237. V 15. století sem přenesl dvůr Fridrich IV., za Maxmiliána I. se stalo habsburskou rezidencí. Zlatá stříška dokončena kolem 1500 a má 2 657 pozlacených měděných šindelů. Reprezentativní bod historického centra 47.2692, 11.4041, zoom 14. Fotografie Maria-Theresien-Straße and the Nordkette in winter, Innsbruck.jpg, Wilfredor, Wikimedia Commons, CC0 1.0. Zdroje: Innsbruck Tourism history and Golden Roof pages; City of Innsbruck Golden Roof Museum; Wikimedia Commons photo page."
     }
   ],
   "version": 1093
