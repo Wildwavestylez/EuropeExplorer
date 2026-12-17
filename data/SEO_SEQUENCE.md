@@ -1670,4 +1670,5 @@ První společně potvrzené destinace v pořadí výroby:
 1656. Mindelheim – Kreisstadt Landkreis Unterallgäu, historické správní a hospodářské centrum regionu na řece Mindel
 1657. Bad Wörishofen – největší město okresu, známé lázeňské a Kneippovo léčebné centrum s významnou turistickou tradicí
 1658. Ottobeuren – třetí největší sídlo okresu, proslulé benediktinské opatství a barokní bazilika tvoří výraznou kulturní dominantu Allgäu
+1659. Memmingen – samostatné statutární město v Schwabenu, významné historické centrum Allgäu s zachovalým středověkým jádrem, městskými branami a dějinami reformace
 <!-- SEQUENCE_END -->
