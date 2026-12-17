@@ -1,7 +1,7 @@
 {
-  "registry_version": 1127,
+  "registry_version": 1128,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T19:35:00.000Z",
+  "updated_at": "2026-12-17T19:47:57.237Z",
   "supported_languages": [
     "cs",
     "de",
@@ -42107,6 +42107,56 @@
         "https://commons.wikimedia.org/wiki/File:Schattenburg_in_Feldkirch.jpg"
       ],
       "editorial_notes": "District town of Vorarlberg and historic medieval city near the borders of Liechtenstein and Switzerland. Founded around 1200 by Hugo I von Montfort; Schattenburg castle became Montfort residence and later Habsburg administrative seat. Historic lanes, arcades, Katzenturm and Churer Tor, St Nicholas Cathedral. Coordinates 47.2373,9.5981 with map zoom 16 focused on old town and castle. Hero photo Schattenburg in Feldkirch.jpg, Robinhood50, CC BY-SA 4.0. Sources: Feldkirch city history, Bodensee-Vorarlberg Tourism, Feldkirch tourism, Wikimedia Commons."
+    },
+    {
+      "id": "at-lech-am-arlberg",
+      "name": "Lech am Arlberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/lech-am-arlberg",
+      "source_file": "seo-pages/places/austria/lech-am-arlberg.js",
+      "coordinates": {
+        "lat": 47.2109,
+        "lon": 10.1428
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lech am Arlberg",
+        "de": "Lech am Arlberg",
+        "en": "Lech am Arlberg",
+        "es": "Lech am Arlberg",
+        "fr": "Lech am Arlberg",
+        "it": "Lech am Arlberg",
+        "nl": "Lech am Arlberg"
+      },
+      "aliases": [
+        "Lech am Arlberg, Austria",
+        "Lech am Arlberg, Vorarlberg",
+        "Lech",
+        "Walserdorf Lech"
+      ],
+      "sources": [
+        "https://www.lechzuers.com/en/the-region/lech-am-arlberg",
+        "https://www.arlberg.com/en/villages/lech",
+        "https://www.vorarlberg.travel/en/regions/lech-zuers-am-arlberg/",
+        "https://commons.wikimedia.org/wiki/File:Lech-Kirche-03ASD.jpg"
+      ],
+      "editorial_notes": "Historická horská obec Lech am Arlberg ve Vorarlbersku, Walser osídlení v oblasti Tannbergu, tradice alpského lyžování a celoroční horská krajina. Farní kostel sv. Mikuláše v historickém centru, tradiční domy a mladá řeka Lech. Lech leží přibližně 1 450 m n. m.; místní skiareál je součástí Ski Arlberg. V blízkosti Formarinsee a dálková trasa Lechweg. Mapový bod 47.2109,10.1428, zoom 16 na kostel a obecní centrum. Hero fotografie Lech-Kirche-03ASD.jpg, autor Asurnipal, CC BY-SA 4.0, Wikimedia Commons. Zdroje: Lech Zürs Tourismus, Arlberg tourism, Vorarlberg Tourism, Wikimedia Commons."
     }
   ],
   "version": 1108
