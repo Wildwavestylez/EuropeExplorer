@@ -1,7 +1,7 @@
 {
-  "registry_version": 1095,
+  "registry_version": 1096,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T09:30:00Z",
+  "updated_at": "2026-12-17T10:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40156,7 +40156,59 @@
         "https://commons.wikimedia.org/wiki/Kitzb%C3%BChel"
       ],
       "editorial_notes": "Samostatná městská destinace a okresní město v Tyrolsku, v Kitzbühelských Alpách. Historický rozvoj podpořila těžba stříbra a mědi; městská práva udělil vévoda Ludvík II. 6. 6. 1271. Historické centrum Vorderstadt/Hinterstadt si zachovává středověkou strukturu a někdejší opevnění, včetně městských bran. Reprezentativní památky: kostel sv. Ondřeje, Liebfrauenkirche, gotická Katharinenkirche, Rathaus a Museum Kitzbühel se sbírkou Alfonsa Waldeho. Železnice z roku 1875 přinesla novou turistickou etapu. Město je dnes známé také závodem Hahnenkamm a sjezdovkou Streif, ale landing page zdůrazňuje městský charakter a historii. Reprezentativní bod historického centra 47.44639,12.39194, zoom 16. Hero fotografie Kitzbuehel07.JPG, Wolfgang Glock, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Kitzbühel tourism map 2025, Pocket Guide summer 2025; Wikimedia Commons Kitzbühel photo and municipality page."
+    },
+    {
+      "id": "at-kufstein",
+      "name": "Kufstein",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kufstein",
+      "source_file": "functions/[lang]/places/austria/kufstein.js",
+      "coordinates": {
+        "lat": 47.58333,
+        "lon": 12.16667
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kufstein",
+        "de": "Kufstein",
+        "en": "Kufstein",
+        "es": "Kufstein",
+        "fr": "Kufstein",
+        "it": "Kufstein",
+        "nl": "Kufstein"
+      },
+      "aliases": [
+        "Kufstein",
+        "Kufstein, Tirol",
+        "Kufstein, Tyrol",
+        "Bezirkshauptstadt Kufstein",
+        "Kufstein, Austria",
+        "Kufstein, Österreich"
+      ],
+      "sources": [
+        "https://www.kufstein.com/en/culture/fortress-and-city-history/kufstein-fortress.html",
+        "https://www.kufstein.com/en/plan/the-fortified-town-of-kufstein-in-tyrol.html",
+        "https://www.kufstein.com/en/culture/kufstein-historic-city-walk.html",
+        "https://commons.wikimedia.org/wiki/File:Kufstein_seen_from_fortress.jpeg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v severovýchodním Tyrolsku u řeky Inn poblíž bavorské hranice. Pevnost doložena roku 1205; dobyta Maxmiliánem I. roku 1504 a rozšířena. Historické centrum a Römerhofgasse, Kaiserturm (historické vězení), Bürgerturm s Heldenorgel 4 948 píšťal, denní zvuk v poledne. Městský příběh zdůrazňuje strategickou polohu na vstupu do údolí Innu a vztahy Bavorsko–Tyrolsko. Mapa centrum 47.58333,12.16667 zoom 16. Fotografie Kufstein seen from fortress.jpeg, Wikimedia Commons, file source for attribution/licence. Official Kufsteinerland sources."
     }
   ],
-  "version": 1094
+  "version": 1095
 }
