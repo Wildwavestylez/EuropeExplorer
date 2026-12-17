@@ -1,5 +1,5 @@
 {
-  "registry_version": 1132,
+  "registry_version": 1133,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17",
   "supported_languages": [
@@ -42261,8 +42261,7 @@
         "https://commons.wikimedia.org/wiki/File:L%C3%BCnersee11.jpg"
       ],
       "editorial_notes": "Vysokohorské jezero a vodní nádrž Lünersee ve výšce 1 970 m na konci Brandnertalu, geograficky náležející obci Vandans v Montafonu; leží v pohoří Rätikon pod Schesaplanou (2 965 m), nejvyšším vrcholem masivu. Původně jedno z největších přírodních horských jezer Východních Alp, dnes významná nádrž pro výrobu energie. Hráz byla rozšířena v roce 1959; lanovka Lünerseebahn spojuje údolní stanici u Brandu s jezerem. Okružní trasa kolem jezera cca 6,09 km, 2 h, převýšení 103 m. Mapový bod 47.0594,9.7544, zoom 13 na jezero, hráz a okolní horský masiv. Hero foto Lünersee11.jpg, autor Nikater, public domain, Wikimedia Commons. Zdroje: Vorarlberg Tourism, Lünersee official site, Montafon tourism, Wikimedia Commons."
-    }
-,
+    },
     {
       "id": "at-montafon",
       "name": "Montafon",
@@ -42275,10 +42274,21 @@
       "indexing_status": "unknown",
       "route": "/places/austria/montafon",
       "source_file": "seo-pages/places/austria/montafon.js",
-      "coordinates": { "lat": 47.09, "lon": 9.92 },
+      "coordinates": {
+        "lat": 47.09,
+        "lon": 9.92
+      },
       "parent_id": "at-vorarlberg",
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
         "cs": "Montafon",
         "de": "Montafon",
@@ -42288,7 +42298,11 @@
         "it": "Montafon",
         "nl": "Montafon"
       },
-      "aliases": ["Montafon valley", "Montafontal", "Montafon Vorarlberg"],
+      "aliases": [
+        "Montafon valley",
+        "Montafontal",
+        "Montafon Vorarlberg"
+      ],
       "sources": [
         "https://www.vorarlberg.travel/en/regions/montafon/",
         "https://www.montafon.at/en/my-montafon/mountain-villages",
@@ -42297,6 +42311,56 @@
         "https://commons.wikimedia.org/wiki/File:Bartholom%C3%A4berg04.jpg"
       ],
       "editorial_notes": "Montafon je přibližně 39 km dlouhé alpské údolí v jižním Vorarlbersku mezi Rätikonem, Verwall a Silvrettou, s obcemi Schruns, Bartholomäberg, Silbertal, Gargellen, Gaschurn-Partenen, Tschagguns, Vandans a dalšími horskými sídly. Regionální identitu utváří tříúrovňové hospodaření (údolí, Maisäß ve výšce 1 200–1 600 m, alpské pastviny), tradiční architektura, místní dialekt a sýr Sura Kees. Piz Buin v Silvrettě dosahuje 3 312 m. Reprezentativní mapový bod 47.09,9.92, zoom 9 pro celé údolí. Hero foto Bartholomäberg04.jpg, autor Nikater, public domain. Zdroje: Vorarlberg Tourism, Montafon Tourism, Austria Tourism, Wikimedia Commons."
-    }  ],
+    },
+    {
+      "id": "at-silvretta-stausee",
+      "name": "Silvretta und Silvretta-Stausee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "lifecycle_state": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/silvretta-stausee",
+      "source_file": "seo-pages/places/austria/silvretta-stausee.js",
+      "coordinates": {
+        "lat": 46.9169,
+        "lon": 10.0926
+      },
+      "parent_id": "at-montafon",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Silvretta a Silvretta-Stausee",
+        "de": "Silvretta und Silvretta-Stausee",
+        "en": "Silvretta and Silvretta Reservoir",
+        "es": "Silvretta y Silvretta-Stausee",
+        "fr": "Silvretta et Silvretta-Stausee",
+        "it": "Silvretta e Silvretta-Stausee",
+        "nl": "Silvretta en Silvretta-Stausee"
+      },
+      "aliases": [
+        "Silvretta Reservoir",
+        "Silvrettasee",
+        "Silvretta-Stausee",
+        "Silvretta mountain range"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Silvretta-Stausee11.jpg",
+        "https://www.vorarlberg.travel/en/",
+        "https://www.montafon.at/en/"
+      ],
+      "editorial_notes": "Silvretta je vysokohorský masiv a oblast na pomezí Vorarlberska, Tyrolska a Graubündenu. Silvretta-Stausee je nádrž na Ill ve výšce 2030 m u Bielerhöhe, součást energetického systému Vorarlberger Illwerke a výrazný turistický cíl na Silvretta-Hochalpenstraße. Reprezentativní bod 46.9169, 10.0926, zoom 13. Hero foto Silvretta-Stausee11.jpg, autor Nikater, public domain. Zdroje Wikimedia Commons a regionální turistické portály."
+    }
+  ],
   "version": 1108
 }
