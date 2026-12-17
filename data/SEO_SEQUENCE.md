@@ -698,7 +698,7 @@ První společně potvrzené destinace v pořadí výroby:
 680. Bludenz – okresní město — HOTOVO
 681. Bregenz – okresní město — HOTOVO
 682. Dornbirn – okresní město — HOTOVO
-683. Feldkirch – okresní město
+683. Feldkirch – okresní město — HOTOVO
 684. Schruns – historické tržní městečko a kulturní centrum Montafonu — PSČ
 685. Nenzing – historické sídlo ve Walgau včetně hradní zříceniny Ramschwag — PSČ
 686. Lech am Arlberg – historická horská obec a kulturní krajina Arlbergu
