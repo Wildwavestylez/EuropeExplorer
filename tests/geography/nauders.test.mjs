@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
 const registry = readJson('../../data/geography/registry.json')
-const sitemap = readFileSync('../../public/sitemap.xml', 'utf8')
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const relations = readJson('../../data/geography/relations/at-nauders.json')
 const photoIndex = readJson('../../data/geography/destination-photos.json')
 const destination = registry.destinations.find(item => item.id === 'at-nauders')
