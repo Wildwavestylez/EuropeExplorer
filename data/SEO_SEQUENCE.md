@@ -722,7 +722,7 @@ První společně potvrzené destinace v pořadí výroby:
 704. Vaduz – hlavní město Lichtenštejnska — IN PROGRESS
 705. Schaan – největší obec Lichtenštejnska — PSČ
 706. Balzers – historická obec s hradem Gutenberg — PSČ
-707. Burg Gutenberg – středověký hrad nad obcí Balzers
+707. Burg Gutenberg – středověký hrad nad obcí Balzers — IN PROGRESS
 708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska — PSČ
 709. Švýcarsko – samostatná hlavní stránka státu
 710. Kanton Zürich – kantonální hub
