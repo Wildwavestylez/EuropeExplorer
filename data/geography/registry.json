@@ -40059,6 +40059,59 @@
       "editorial_notes": "Samostatná významná městská destinace, hlavní město spolkové země Tyrolsko a statutární město; nikoli mateřská stránka pro Innsbruck-Land ani pro samostatné landmarky. Město vzniklo na trase přes Brennerský průsmyk, jméno odkazuje na most přes Inn; doloženo jako město roku 1237. V 15. století sem přenesl dvůr Fridrich IV., za Maxmiliána I. se stalo habsburskou rezidencí. Zlatá stříška dokončena kolem 1500 a má 2 657 pozlacených měděných šindelů. Reprezentativní bod historického centra 47.2692, 11.4041, zoom 14. Fotografie Maria-Theresien-Straße and the Nordkette in winter, Innsbruck.jpg, Wilfredor, Wikimedia Commons, CC0 1.0. Zdroje: Innsbruck Tourism history and Golden Roof pages; City of Innsbruck Golden Roof Museum; Wikimedia Commons photo page."
     },
     {
+      "id": "at-pitztal-pitztaler-gletscher",
+      "name": "Pitztal and Pitztal Glacier",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pitztal-pitztaler-gletscher",
+      "source_file": "functions/[lang]/places/austria/pitztal-pitztaler-gletscher.js",
+      "coordinates": {
+        "lat": 46.926186,
+        "lon": 10.879853
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pitztal a Pitztalský ledovec",
+        "de": "Pitztal und Pitztaler Gletscher",
+        "en": "Pitztal and Pitztal Glacier",
+        "es": "Pitztal y glaciar de Pitztal",
+        "fr": "Pitztal et glacier de Pitztal",
+        "it": "Pitztal e ghiacciaio del Pitztal",
+        "nl": "Pitztal en de Pitztalgletsjer"
+      },
+      "aliases": [
+        "Pitztal",
+        "Pitztaler Gletscher",
+        "Pitztal Glacier",
+        "Pitztal and Rifflsee",
+        "Pitztal Glacier & Rifflsee"
+      ],
+      "sources": [
+        "https://www.pitztaler-gletscher.at/en/meta-1/about-us/milestones.html",
+        "https://www.pitztaler-gletscher.at/en/cablecars",
+        "https://www.pitztaler-gletscher.at/en/pitztal-glacier-and-rifflsee/service-and-info/did-you-know.html",
+        "https://www.pitztaler-gletscher.at/en/pitztal-glacier-and-rifflsee/service-and-info/cable-cars/wildspitzbahn.html",
+        "https://commons.wikimedia.org/wiki/File:Pitztal_Glacier.jpg"
+      ],
+      "editorial_notes": "Samostatná společná vysokohorská SEO destinace Pitztal a Pitztaler Gletscher, nikoli mateřská stránka pro jednotlivá velká města ani katalog jednotlivých atrakcí/landmarků. Údolí Ötztalských Alp, horské obce, ledovcová oblast pod Wildspitze (3 774 m) a jezero Rifflsee. Gletscherexpress zahájil osobní provoz v prosinci 1983, vyveze návštěvníky do 2 840 m; Wildspitzbahn pokračuje na Hinterer Brunnenkogel ve 3 440 m a Café 3440. Zdrojové oficiální milníky a údaje: Pitztaler Gletscherbahn; oficiální popis lanovek a Did-you-know uvádí 11 358 schodů v tunelu a cca 1 110 m převýšení za 8 minut. Reprezentativní bod ledovcového panoramatu 46.926186, 10.879853, zoom 11. Hero fotografie Pitztal Glacier.jpg, Tiia Monto, Wikimedia Commons, CC BY 4.0. Zdroje ověřené v prosinci 2026: oficiální Pitztaler Gletscherbahn milestones, cablecars, Wildspitzbahn, did-you-know; Wikimedia Commons soubor Pitztal Glacier.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 632; seven-language high-alpine destination landing page"
+    },
+    {
       "id": "at-imst",
       "name": "Imst",
       "country_code": "AT",
