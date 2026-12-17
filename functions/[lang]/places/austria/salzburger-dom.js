@@ -1,6 +1,6 @@
 const SITE = "https://europe-explorer.org";
 const SLUG = "/places/austria/salzburger-dom";
-const CENTER = { lat: "47.7978", lon: "13.0469", zoom: "17" };
+const CENTER = { lat: "47.797863", lon: "13.046908", zoom: "17" };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {"cs":"Rakousko","de":"Österreich","en":"Austria","es":"Austria","fr":"Autriche","it":"Austria","nl":"Oostenrijk"};
 const CITY = {"cs":"Zámek Salzburger Dom a Salzburger Dom","de":"Salzburger Dom und Salzburger Dom","en":"Salzburg Cathedral and Gardens","es":"Palacio y jardines de Salzburger Dom","fr":"Palais et jardins de Salzburger Dom","it":"Palazzo e giardini Salzburger Dom","nl":"Salzburger Dom en Salzburger Dom"};
@@ -174,7 +174,7 @@ export async function onRequestGet({ params }) {
     (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>'
   ).join("");
   const jsonLd = [
-    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Salzburger Dom","Salzburg Cathedral","Salzburg Cathedral","Salzburger Dom"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:47.7978,longitude:13.0469},address:{"@type":"PostalAddress",streetAddress:"Domplatz 1a",postalCode:"5020",addressLocality:"Salzburg",addressCountry:"AT"}},
+    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Salzburger Dom","Salzburg Cathedral","Salzburg Cathedral","Salzburger Dom"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:47.797863,longitude:13.046908},address:{"@type":"PostalAddress",streetAddress:"Domplatz 1a",postalCode:"5020",addressLocality:"Salzburg",addressCountry:"AT"}},
     {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
       {"@type":"ListItem",position:1,name:COUNTRY[lang],item:SITE+"/"+lang+"/places/austria"},
       {"@type":"ListItem",position:2,name:PARENT_CITY[lang],item:SITE+"/"+lang+"/places/austria/salzburg"},
