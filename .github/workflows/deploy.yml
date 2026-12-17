@@ -60,6 +60,10 @@ jobs:
             node scripts/testing/select-tests.mjs "$PUSH_BEFORE" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
           fi
 
+      - name: Validate sitemap XML and production URLs
+        if: steps.plan.outputs.run_build == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != ''
+        run: node scripts/generate-sitemap.mjs --check
+
       - name: Install dependencies
         if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_build == 'true'
         run: |
