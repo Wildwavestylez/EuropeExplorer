@@ -1780,4 +1780,6 @@ První společně potvrzené destinace v pořadí výroby:
 1766. Sinsheim – druhé největší město Rhein-Neckar-Kreis, známé technickým muzeem s rozsáhlou sbírkou letadel a automobilů a stadionem PreZero Arena
 1767. Wiesloch – třetí největší město Rhein-Neckar-Kreis, historické město s centrem na obchodních trasách, vinařskou tradicí a významným regionálním zdravotnickým zázemím
 1768. Mosbach – Kreisstadt a největší město Neckar-Odenwald-Kreis, historické hrázděné centrum s Palm’scher Haus, malebným tržištěm a polohou v údolí Neckaru
+1769. Buchen (Odenwald) – druhé největší město Neckar-Odenwald-Kreis, historické centrum s hrázděnými domy, zámkem a blízkými krasovými jeskyněmi v Eberstadtu
+1770. Walldürn – třetí největší město okresu, známé poutní bazilikou sv. Jiří, historickým centrem a polohou v oblasti Odenwaldu a Baulandu
 <!-- SEQUENCE_END -->
