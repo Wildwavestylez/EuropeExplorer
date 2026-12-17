@@ -1786,7 +1786,10 @@ První společně potvrzené destinace v pořadí výroby:
 1772. Heppenheim – Kreisstadt Landkreis Bergstraße, historické město na úpatí Odenwaldu s malebným hrázděným centrem, tržištěm a hradem Starkenburg
 1773. Bensheim – největší město Landkreis Bergstraße, historické centrum na Bergstraße s vinařskou tradicí, zámkem Auerbach a blízkostí Odenwaldu
 1774. Viernheim – třetí významné město Landkreis Bergstraße, regionální centrum u metropolitní oblasti Mannheimu s městskými parky, kulturním zázemím a nákupními i rekreačními možnostmi
-1775. Griesheim – největší město Landkreis Darmstadt-Dieburg, hustě osídlené regionální centrum na západním okraji Darmstadtu s městskou historií, parky a dobrou dopravní dostupností
-1776. Weiterstadt – druhé největší město okresu, moderní regionální centrum těsně u Darmstadtu s historickým jádrem, kulturními zařízeními a významnou obchodní i dopravní funkcí
-1777. Pfungstadt – třetí největší město Landkreis Darmstadt-Dieburg, historické město na Bergstraße s tradičním pivovarem, starým centrem a regionálním zázemím
+1775. Darmstadt – samostatné statutární město obklopené Landkreis Darmstadt-Dieburg, významné vědecké a kulturní centrum s Mathildenhöhe UNESCO, rezidenčním palácem a historickým jádrem
+1776. Dieburg – Kreisstadt Landkreis Darmstadt-Dieburg, historické správní centrum s dochovaným starým městem, středověkými památkami a regionální funkcí
+1777. Groß-Umstadt – významné město východní části Landkreis Darmstadt-Dieburg, historické centrum s hrázděnými domy, renesanční radnicí a vinařskou tradicí Odenwaldské „Weininsel“
+1778. Fulda – Kreisstadt Landkreis Fulda, barokní a církevní centrum východního Hesenska s dómem, klášterním areálem, městským zámkem a významnou železniční funkcí
+1779. Hünfeld – druhé významné město Landkreis Fulda, regionální středisko Rhönu s historickým centrem, kulturními památkami a důležitou správní i pracovní funkcí
+1780. Künzell – významná obec Landkreis Fulda v bezprostředním zázemí Fuldy, regionální centrum s rekreačními možnostmi a přístupem do krajiny Rhön
 <!-- SEQUENCE_END -->
