@@ -684,6 +684,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/st-georgen-im-attergau.js', slug: '/places/austria/st-georgen-im-attergau', name: 'St. Georgen im Attergau', lat: '47.93387', lon: '13.49087', mapLat: '47.933870', mapLon: '13.490870', entityType: 'City', photoPolicy: 'required', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/frankenmarkt.js', slug: '/places/austria/frankenmarkt', name: 'Frankenmarkt', lat: '47.98534', lon: '13.42253', mapLat: '47.985340', mapLon: '13.422530', entityType: 'City', photoPolicy: 'required', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/voecklamarkt.js', slug: '/places/austria/voecklamarkt', name: 'Vöcklamarkt', lat: '48.00270', lon: '13.48482', mapLat: '48.002700', mapLon: '13.484820', entityType: 'City', photoPolicy: 'required', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/stift-stams.js', slug: '/places/austria/stift-stams', name: 'Stams Abbey', lat: '47.2767', lon: '10.9907', mapLat: '47.2767', mapLon: '10.9907', entityType: 'TouristAttraction', photoPolicy: 'required', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
