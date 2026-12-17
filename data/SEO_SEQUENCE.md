@@ -1618,4 +1618,7 @@ První společně potvrzené destinace v pořadí výroby:
 1603. Bad Kissingen – Kreisstadt Landkreis Bad Kissingen, významné historické lázeňské město s kolonádami, lázeňskými parky a tradicí evropských panovnických návštěv
 1604. Hammelburg – největší další město okresu, historické vinařské město na Frankách Saale s dlouhou vojenskou a klášterní historií
 1605. Bad Brückenau – významné lázeňské město v jižní části okresu, s historickým lázeňským areálem a zámeckou architekturou
+1606. Haßfurt – Kreisstadt Landkreis Haßberge, historické město na Mohanu a správní i hospodářské centrum regionu
+1607. Ebern – druhé největší město okresu, zachovalé historické centrum a středověká městská struktura
+1608. Knetzgau – třetí největší obec okresu, významné sídlo v oblasti Main a Haßberge
 <!-- SEQUENCE_END -->
