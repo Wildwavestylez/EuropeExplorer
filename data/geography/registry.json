@@ -1,7 +1,7 @@
 {
-  "registry_version": 1084,
+  "registry_version": 1085,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T08:30:00Z",
+  "updated_at": "2026-12-17T09:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -16666,6 +16666,50 @@
       ],
       "editorial_notes": "Samostatná městská destinace Horního Rakouska (tier_2), statutární město. Reprezentativní bod a mapový střed: Stadtplatz, 48.15698, 14.02549, zoom 16. Wels má keltské a římské kořeny; římské Ovilava bylo správním a obchodním centrem provincie Noricum. Město je písemně doloženo jako civitas roku 1222. Z někdejších čtyř městských věží zůstal Ledererturm, poprvé zmíněný 1326, po poškození roku 1610 přestavěný v letech 1616–1619. Hrad Wels má jádro pravděpodobně z 12. století; císař Maxmilián I. zde zemřel 12. ledna 1519. Hero fotografie: Wels - Ledererturm.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, 960×1441. Zdroje: Stadt Wels – Stadtbefestigungen, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/stadtarchiv-und-geschichte/die-stadtbefestigungen/ ; Stadt Wels – Stadtgeschichte, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/welser-stadtmuseen/burg-wels/stadtgeschichte/ ; Stadt Wels – Burg Wels, https://www.wels.gv.at/lebensbereiche/bildung-und-kultur/welser-stadtmuseen/burg-wels/gebaeude/ ; Wels Tourismus – Sehenswürdigkeiten, https://www.wels.at/welsmarketing/tourismusregion/sightseeing/sehenswuerdigkeiten.html ; Wikimedia Commons – Wels - Ledererturm.JPG, https://commons.wikimedia.org/wiki/File:Wels_-_Ledererturm.JPG",
       "created_from": "SEO_SEQUENCE.md item 486; seven-language city landing page"
+    },
+    {
+      "id": "at-werfen",
+      "name": "Werfen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/werfen",
+      "source_file": "functions/[lang]/places/austria/werfen.js",
+      "coordinates": {
+        "lat": 47.4769,
+        "lon": 13.1905
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Werfen",
+        "de": "Werfen",
+        "en": "Werfen",
+        "es": "Werfen",
+        "fr": "Werfen",
+        "it": "Werfen",
+        "nl": "Werfen"
+      },
+      "aliases": [
+        "Werfen",
+        "Markt Werfen",
+        "Werfen im Pongau",
+        "Werfen, Salzburg, Austria"
+      ],
+      "editorial_notes": "Historické tržní městečko v Pongau, údolí Salzachu, pod pevností Hohenwerfen; mezi Tennengebirge a Hagengebirge. Hohenwerfen vybudoval salcburský arcibiskup Gebhard v období investiturního sporu, poprvé doložena 1077; strategicky kontrolovala průchod Lueg. Tržní osada vznikla přibližně 1190–1242; po staletí správní a soudní centrum Pongau. Selská povstání 1525–26 pevnost poškodila; následovaly přestavby na dělostřeleckou fortifikaci, současná velikost po rozšíření 1563–1583. Staré měšťanské domy, Brennhof (1561–65, pozdně gotické prvky), farní kostel (1652–57, barokní oltáře), kapucínský kostel Mariahilf (1737). V 1731 vyhnání protestantů, z Werfenského soudního obvodu odešlo cca 4000 obyvatel. Mapový bod historického centra 47.4769,13.1905, zoom 15, aby zahrnoval centrum i pevnost. Hero fotografie Hohenwerfen, Diego Delso (Poco a poco), Wikimedia Commons, CC BY-SA 4.0, file Castillo_de_Hohenwerfen_Werfen_Austria_2019-05-18_DD_01.jpg. Zdroje: https://www.burg-hohenwerfen.at/en/the-castle/history ; https://www.salzburg-burgen.at/en/950-years-of-fortress-hohensalzburg-and-fortress-hohenwerfen ; https://www.werfen.at/downloaddateien/TvWe088_Jubilaumsfolder777_21x21-extraSmal.pdf ; https://www.euregio-salzburg.info/objekt/werfen/ ; https://www.salzburg.info/en/sights/excursions/hohenwerfen-fortress ; https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-18,_DD_01.jpg"
     },
     {
       "id": "at-weyer",
