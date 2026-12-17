@@ -1,7 +1,7 @@
 {
-  "registry_version": 1116,
+  "registry_version": 1117,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T17:00:00Z",
+  "updated_at": "2026-12-17T17:14:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -41611,6 +41611,51 @@
         "Matrei in Osttirol, Austria"
       ],
       "editorial_notes": "Historické tržní městečko v okrese Lienz, Tyrolsko, v kotlině na soutoku Iselu a Tauernbachu u vstupu do Národního parku Vysoké Taury. Tržní status doložen 1280 jako forum de Matrei. Farní kostel sv. Albana je klasicistní stavba 1777–1783 s freskami a hlavním oltářem; Osttirol Tourismus jej uvádí jako největší venkovský kostel Tyrolska. Schloss Weißenstein je středověký hrad na skalním výběžku, přibližně 900 let starý, jméno Weißenstein od 14. století; soukromý, interiéry nejsou přístupné. Reprezentativní mapový bod: historické centrum/farní kostel, 47.0006,12.5408, zoom 15. Hero foto Schloss Weißenstein 2025 a, Michael Kranewitter, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.osttirol.com/region-orte/alle-orte/matrei ; https://www.osttirol.com/events-kultur/sehenswertes-und-ausflugsziele/detail/infrastructure/schloss-weissenstein-matrei-io ; https://austria-forum.org/af/AEIOU/Matrei_in_Osttirol ; https://commons.wikimedia.org/wiki/File:Matrei_-_Schloss_Wei%C3%9Fenstein_2025_a.jpg"
+    },
+    {
+      "id": "at-kalser-tal-grossglockner",
+      "name": "Kalser Tal und Großglockner",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kalser-tal-grossglockner",
+      "source_file": "seo-pages/places/austria/kalser-tal-grossglockner.js",
+      "coordinates": {
+        "lat": 47.0153,
+        "lon": 12.6837
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kalser Tal a Großglockner",
+        "de": "Kalser Tal und Großglockner",
+        "en": "Kalser Tal and Großglockner",
+        "es": "Kalser Tal y Großglockner",
+        "fr": "Kalser Tal et Großglockner",
+        "it": "Kalser Tal e Großglockner",
+        "nl": "Kalser Tal en Großglockner"
+      },
+      "aliases": [
+        "Kalser Tal",
+        "Ködnitztal",
+        "Kalser Glocknerstraße",
+        "Kalser Tal and Großglockner",
+        "Kalser Tal und Großglockner"
+      ],
+      "editorial_notes": "Samostatná alpská destinace v Kals am Großglockner, východní Tyrolsko. Zahrnuje údolní oblast Kals a Ködnitztal vedoucí k Lucknerhausu pod Großglocknerem. Reprezentativní bod 47.0153,12.6837 přibližně v prostoru Lucknerhaus/Ködnitztal, mapový zoom 12. Großglockner 3 798 m je nejvyšší hora Rakouska; oblast leží v Národním parku Hohe Tauern. Hero foto: Ködnitztal mit Blick zum Lucknerhaus (1920 m ü.A.), Kals am Großglockner.jpg, Naturpuur, Wikimedia Commons, CC BY-SA 4.0. Zdroje: osttirol.com, kals.at, commons.wikimedia.org."
     }
   ],
   "version": 1106
