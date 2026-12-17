@@ -634,7 +634,7 @@ První společně potvrzené destinace v pořadí výroby:
 617. Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden — HOTOVO
 618. Maria Alm am Steinernen Meer – horská obec a poutní kostel — HOTOVO
 619. Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel — HOTOVO
-620. Tyrolsko – regionální rozcestník
+620. Tyrolsko – regionální rozcestník — HOTOVO
 621. Innsbruck – hlavní město Tyrolska a sídlo okresní správy Innsbruck-Land
 622. Imst – okresní město
 623. Kitzbühel – okresní město
