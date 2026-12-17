@@ -2022,6 +2022,53 @@
       "source_file": "seo-pages/places/austria/tirol-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "at-vorarlberg",
+      "name": "Vorarlberg",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/vorarlberg",
+      "source_file": "seo-pages/places/austria/vorarlberg.js",
+      "parent_region_id": null,
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vorarlbersko",
+        "de": "Vorarlberg",
+        "en": "Vorarlberg",
+        "es": "Vorarlberg",
+        "fr": "Vorarlberg",
+        "it": "Vorarlberg",
+        "nl": "Vorarlberg"
+      },
+      "aliases": [
+        "Vorarlbersko",
+        "Vorarlberg",
+        "Vorarlberg State"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ]
+      },
+      "editorial_notes": "Regionální rozcestník nejzápadnější rakouské spolkové země: Bodensee-Vorarlberg, Bregenzerwald, Kleinwalsertal, Lech Zürs/Arlberg, Alpenregion Bludenz a Montafon. Stránka uvádí 7 lokalizací, mapový deep link, ověřenou fotografii Bregenzu a licenční atribuci; destination_ids se doplní až po vytvoření konkrétních destinací Vorarlberska.",
+      "created_from": "regional_hub_landing_page"
     }
   ]
 }
