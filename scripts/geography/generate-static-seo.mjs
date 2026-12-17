@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url'
 import registry from '../../data/geography/registry.json' assert { type: 'json' }
 import { resolveStaticSeoTargets, missingStaticSeoTargetIds, LOCALES } from './static-seo-targets.mjs'
 
-const ROOT = process.cwd()
+// The static SEO subset is rendered through the existing page and discovery middleware at build time.\nconst ROOT = process.cwd()
 const PUBLIC = path.join(ROOT, 'public')
 const ORIGIN = 'https://europe-explorer.org'
 const RELATIONS = path.join(ROOT, 'data/geography/relations')

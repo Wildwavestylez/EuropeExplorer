@@ -397,3 +397,15 @@ test('a Slovak city hub in the shared destination contract selects its localized
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
+
+test('static SEO generation changes run full nearest-eight audit and production build', () => {
+  const plan = selectTestPlan(['scripts/geography/generate-static-seo.mjs'])
+  assert.equal(plan.runSpatial, true)
+  assert.equal(plan.runSpatialTests, false)
+  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runFullGeography, true)
+  assert.equal(plan.runBuild, true)
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
+})

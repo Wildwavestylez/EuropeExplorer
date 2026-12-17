@@ -160,6 +160,26 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
+    if ([
+      'scripts/geography/static-seo-targets.mjs',
+      'scripts/geography/generate-static-seo.mjs',
+      'scripts/geography/check-static-seo.mjs',
+    ].includes(file)) {
+      add('generator.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      add('local-landmark-discovery.test.mjs')
+      add('regions.test.mjs')
+      runSpatial = true
+      runSpatialTests = false
+      runLocal = true
+      runFullGeography = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('static SEO generation/routing changed; rebuild nearest-eight data, run full geography audit and production build')
+      continue
+    }
+
     if (file === 'scripts/geography/generate-local-relations.mjs' || file === 'scripts/geography/validate-registry.mjs') {
       add('local-landmark-discovery.test.mjs')
       add('generator.test.mjs')
