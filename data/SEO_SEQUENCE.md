@@ -606,7 +606,7 @@ První společně potvrzené destinace v pořadí výroby:
 589. Schloss Mirabell a Mirabellgarten – samostatná podstránka Salzburgu — HOTOVO
 590. Salzburger Dom – samostatná podstránka Salzburgu — HOTOVO
 591. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung — HOTOVO
-592. Hallein – okresní město Tennengau
+592. Hallein – okresní město Tennengau — HOTOVO
 593. St. Johann im Pongau – okresní město Pongau
 594. Tamsweg – okresní město Lungau
 595. Zell am See – okresní město Pinzgau
