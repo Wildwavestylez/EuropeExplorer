@@ -692,7 +692,7 @@ První společně potvrzené destinace v pořadí výroby:
 674. Schloss Tratzberg – renesanční zámek mezi Jenbachem a Stans — HOTOVO
 675. St. Georgenberg – historický poutní klášter nad soutěskou Wolfsklamm — PSČ
 676. Achensee – alpské jezero a okolní horská sídla — HOTOVO
-677. Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera
+677. Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera — HOTOVO
 678. Tuxertal a Hintertuxer Gletscher – vysokohorské údolí a ledovcová krajina — PSČ
 679. Vorarlbersko – regionální rozcestník
 680. Bludenz – okresní město
