@@ -636,7 +636,7 @@ První společně potvrzené destinace v pořadí výroby:
 619. Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel — HOTOVO
 620. Tyrolsko – regionální rozcestník — HOTOVO
 621. Innsbruck – hlavní město Tyrolska a sídlo okresní správy Innsbruck-Land — HOTOVO
-622. Imst – okresní město
+622. Imst – okresní město — HOTOVO
 623. Kitzbühel – okresní město
 624. Kufstein – okresní město
 625. Landeck – okresní město
