@@ -32,7 +32,20 @@ const LANGS = {
     "fact": "Klášterní kostel byl vysvěcen roku 1072 a opatství uchovává rukopis obří Bible zhruba z roku 1140.",
     "imageAlt": "Benediktinské opatství Michaelbeuern s kostelem a klášterním areálem",
     "back": "Zpět na průvodce Rakouskem",
-    "story": "Počátky Michaelbeuernu sahají do raného středověku: podle klášterní tradice zde kolem roku 736 existovala mnišská cela, přesné datum založení však není jisté. Po přerušení klášterního života během uherských válek začala obnova roku 977. Významným mezníkem bylo vysvěcení románské baziliky 18. července 1072, při němž se opatství stalo důležitým duchovním centrem salcburského kraje. Za opata Walthera ve 12. století získalo klášter mimořádnou rukopisnou památku: obří Bibli, sepsanou přibližně kolem roku 1140. V dalších staletích se mniši věnovali pastoraci, vzdělávání i správě rozsáhlého hospodářství. Po krizích pozdního středověku se klášter znovu rozvíjel a v 17. a 18. století získal dnešní barokní podobu řady budov a uměleckých interiérů."
+    "story": "Počátky Michaelbeuernu sahají do raného středověku: podle klášterní tradice zde kolem roku 736 existovala mnišská cela, přesné datum založení však není jisté. Po přerušení klášterního života během uherských válek začala obnova roku 977. Významným mezníkem bylo vysvěcení románské baziliky 18. července 1072, při němž se opatství stalo důležitým duchovním centrem salcburského kraje. Za opata Walthera ve 12. století získalo klášter mimořádnou rukopisnou památku: obří Bibli, sepsanou přibližně kolem roku 1140. V dalších staletích se mniši věnovali pastoraci, vzdělávání i správě rozsáhlého hospodářství. Po krizích pozdního středověku se klášter znovu rozvíjel a v 17. a 18. století získal dnešní barokní podobu řady budov a uměleckých interiérů.",
+    "relatedHeading": "Pokračujte v objevování Evropy",
+    "relatedIntro": "Osm nejbližších dalších destinací podle přímé vzdálenosti, bez ohledu na hranice regionů a států.",
+    "distance": "přibližně",
+    "typeLabels": {
+      "city": "Město",
+      "landmark": "Památka",
+      "region": "Region",
+      "natural_place": "Přírodní místo",
+      "historic_area": "Historická oblast",
+      "museum": "Muzeum",
+      "other": "Místo k objevování"
+    },
+    "tag": "MAPA OBJEVŮ"
   },
   "de": {
     "locale": "de_AT",
@@ -48,7 +61,20 @@ const LANGS = {
     "fact": "Die Stiftskirche wurde 1072 geweiht; die Abtei bewahrt eine um 1140 entstandene Riesenbibel.",
     "imageAlt": "Benediktinerabtei Michaelbeuern mit Kirche und Klosteranlage",
     "back": "Zurück zum Österreich-Reiseführer",
-    "story": "Die Anfänge Michaelbeuerns reichen ins frühe Mittelalter zurück: Nach der Klostertradition bestand hier um 736 eine Mönchszelle, das genaue Gründungsjahr ist jedoch nicht gesichert. Nach einer Unterbrechung während der Ungarnkriege begann 977 der Wiederaufbau. Ein bedeutender Höhepunkt war die Weihe der romanischen Basilika am 18. Juli 1072, die Michaelbeuern zu einem wichtigen geistlichen Zentrum im Salzburger Land machte. Unter Abt Walther im 12. Jahrhundert gelangte eine außergewöhnliche Handschrift in die Abtei: die nach ihm benannte Riesenbibel, die um 1140 geschrieben wurde. In den folgenden Jahrhunderten übernahmen die Mönche Seelsorge, Bildungsaufgaben und die Verwaltung des Klosterbesitzes. Nach Krisen im Spätmittelalter entwickelte sich das Stift erneut; im 17. und 18."
+    "story": "Die Anfänge Michaelbeuerns reichen ins frühe Mittelalter zurück: Nach der Klostertradition bestand hier um 736 eine Mönchszelle, das genaue Gründungsjahr ist jedoch nicht gesichert. Nach einer Unterbrechung während der Ungarnkriege begann 977 der Wiederaufbau. Ein bedeutender Höhepunkt war die Weihe der romanischen Basilika am 18. Juli 1072, die Michaelbeuern zu einem wichtigen geistlichen Zentrum im Salzburger Land machte. Unter Abt Walther im 12. Jahrhundert gelangte eine außergewöhnliche Handschrift in die Abtei: die nach ihm benannte Riesenbibel, die um 1140 geschrieben wurde. In den folgenden Jahrhunderten übernahmen die Mönche Seelsorge, Bildungsaufgaben und die Verwaltung des Klosterbesitzes. Nach Krisen im Spätmittelalter entwickelte sich das Stift erneut; im 17. und 18.",
+    "relatedHeading": "Europa weiter entdecken",
+    "relatedIntro": "Die acht nächstgelegenen weiteren Ziele nach Luftlinienentfernung – unabhängig von Regional- und Staatsgrenzen.",
+    "distance": "ca.",
+    "typeLabels": {
+      "city": "Stadt",
+      "landmark": "Sehenswürdigkeit",
+      "region": "Region",
+      "natural_place": "Naturort",
+      "historic_area": "Historisches Gebiet",
+      "museum": "Museum",
+      "other": "Entdeckungsort"
+    },
+    "tag": "ENTDECKUNGSKARTE"
   },
   "en": {
     "locale": "en_AT",
@@ -64,7 +90,20 @@ const LANGS = {
     "fact": "The abbey church was consecrated in 1072, and the monastery preserves a giant Bible manuscript created around 1140.",
     "imageAlt": "Michaelbeuern Benedictine Abbey with its church and monastery buildings",
     "back": "Back to the Austria guide",
-    "story": "Michaelbeuern’s origins reach into the early Middle Ages: according to the abbey’s tradition, a monastic cell existed here around 736, although the exact foundation date is uncertain. After monastic life was interrupted during the Hungarian invasions, rebuilding began in 977. A major milestone came on 18 July 1072, when the Romanesque basilica was consecrated and the abbey emerged as an important spiritual centre in the Salzburg region. In the twelfth century, Abbot Walther acquired an extraordinary manuscript, the giant Bible named after him, written around 1140. Over later centuries the monks served surrounding parishes, supported education and managed the abbey’s lands. The abbey still links spiritual life with education and hospitality for its wider community."
+    "story": "Michaelbeuern’s origins reach into the early Middle Ages: according to the abbey’s tradition, a monastic cell existed here around 736, although the exact foundation date is uncertain. After monastic life was interrupted during the Hungarian invasions, rebuilding began in 977. A major milestone came on 18 July 1072, when the Romanesque basilica was consecrated and the abbey emerged as an important spiritual centre in the Salzburg region. In the twelfth century, Abbot Walther acquired an extraordinary manuscript, the giant Bible named after him, written around 1140. Over later centuries the monks served surrounding parishes, supported education and managed the abbey’s lands. The abbey still links spiritual life with education and hospitality for its wider community.",
+    "relatedHeading": "Continue exploring Europe",
+    "relatedIntro": "The eight closest other destinations by straight-line distance, regardless of regional or national borders.",
+    "distance": "about",
+    "typeLabels": {
+      "city": "City",
+      "landmark": "Landmark",
+      "region": "Region",
+      "natural_place": "Natural place",
+      "historic_area": "Historic area",
+      "museum": "Museum",
+      "other": "Place to discover"
+    },
+    "tag": "DISCOVERY MAP"
   },
   "es": {
     "locale": "es_AT",
@@ -80,7 +119,20 @@ const LANGS = {
     "fact": "La iglesia abacial fue consagrada en 1072 y el monasterio conserva una Biblia monumental manuscrita hacia 1140.",
     "imageAlt": "Abadía benedictina de Michaelbeuern con su iglesia y edificios monásticos",
     "back": "Volver a la guía de Austria",
-    "story": "Los orígenes de Michaelbeuern se remontan a la Alta Edad Media: según la tradición de la abadía, hacia 736 ya existía aquí una celda monástica, aunque no se conoce con certeza la fecha de fundación. Tras la interrupción de la vida conventual durante las guerras contra los húngaros, la reconstrucción comenzó en 977. Un momento decisivo fue la consagración de la basílica románica el 18 de julio de 1072, que convirtió al monasterio en un importante centro espiritual de la región de Salzburgo. En el siglo XII, el abad Walther adquirió un manuscrito excepcional: la Biblia monumental que lleva su nombre, escrita alrededor de 1140. En los siglos siguientes, los monjes atendieron parroquias cercanas, impulsaron la educación y administraron las propiedades de la abadía."
+    "story": "Los orígenes de Michaelbeuern se remontan a la Alta Edad Media: según la tradición de la abadía, hacia 736 ya existía aquí una celda monástica, aunque no se conoce con certeza la fecha de fundación. Tras la interrupción de la vida conventual durante las guerras contra los húngaros, la reconstrucción comenzó en 977. Un momento decisivo fue la consagración de la basílica románica el 18 de julio de 1072, que convirtió al monasterio en un importante centro espiritual de la región de Salzburgo. En el siglo XII, el abad Walther adquirió un manuscrito excepcional: la Biblia monumental que lleva su nombre, escrita alrededor de 1140. En los siglos siguientes, los monjes atendieron parroquias cercanas, impulsaron la educación y administraron las propiedades de la abadía.",
+    "relatedHeading": "Sigue descubriendo Europa",
+    "relatedIntro": "Los otros ocho destinos más cercanos en línea recta, sin importar las fronteras regionales o nacionales.",
+    "distance": "aprox.",
+    "typeLabels": {
+      "city": "Ciudad",
+      "landmark": "Monumento",
+      "region": "Región",
+      "natural_place": "Lugar natural",
+      "historic_area": "Zona histórica",
+      "museum": "Museo",
+      "other": "Lugar por descubrir"
+    },
+    "tag": "MAPA DE DESCUBRIMIENTO"
   },
   "fr": {
     "locale": "fr_AT",
@@ -96,7 +148,20 @@ const LANGS = {
     "fact": "L’église abbatiale fut consacrée en 1072 et l’abbaye conserve une Bible monumentale copiée vers 1140.",
     "imageAlt": "Abbaye bénédictine de Michaelbeuern avec son église et ses bâtiments conventuels",
     "back": "Retour au guide de l’Autriche",
-    "story": "Les origines de Michaelbeuern remontent au haut Moyen Âge : selon la tradition de l’abbaye, une cellule monastique existait ici vers 736, même si la date exacte de fondation demeure incertaine. Après l’interruption de la vie conventuelle pendant les invasions hongroises, la reconstruction commença en 977. Un moment majeur fut la consécration de la basilique romane le 18 juillet 1072, qui fit de l’abbaye un important centre spirituel du pays de Salzbourg. Au XIIe siècle, l’abbé Walther acquit un manuscrit exceptionnel, la Bible monumentale qui porte son nom, copiée vers 1140. Au fil des siècles, les moines assurèrent la pastorale des paroisses voisines, participèrent à l’enseignement et administrèrent les terres du monastère."
+    "story": "Les origines de Michaelbeuern remontent au haut Moyen Âge : selon la tradition de l’abbaye, une cellule monastique existait ici vers 736, même si la date exacte de fondation demeure incertaine. Après l’interruption de la vie conventuelle pendant les invasions hongroises, la reconstruction commença en 977. Un moment majeur fut la consécration de la basilique romane le 18 juillet 1072, qui fit de l’abbaye un important centre spirituel du pays de Salzbourg. Au XIIe siècle, l’abbé Walther acquit un manuscrit exceptionnel, la Bible monumentale qui porte son nom, copiée vers 1140. Au fil des siècles, les moines assurèrent la pastorale des paroisses voisines, participèrent à l’enseignement et administrèrent les terres du monastère.",
+    "relatedHeading": "Continuez à découvrir l’Europe",
+    "relatedIntro": "Les huit autres destinations les plus proches à vol d’oiseau, sans tenir compte des frontières régionales ou nationales.",
+    "distance": "env.",
+    "typeLabels": {
+      "city": "Ville",
+      "landmark": "Monument",
+      "region": "Région",
+      "natural_place": "Site naturel",
+      "historic_area": "Site historique",
+      "museum": "Musée",
+      "other": "Lieu à découvrir"
+    },
+    "tag": "CARTE DE DÉCOUVERTE"
   },
   "it": {
     "locale": "it_AT",
@@ -112,7 +177,20 @@ const LANGS = {
     "fact": "La chiesa abbaziale fu consacrata nel 1072 e il monastero conserva una Bibbia monumentale manoscritta intorno al 1140.",
     "imageAlt": "Abbazia benedettina di Michaelbeuern con chiesa e complesso monastico",
     "back": "Torna alla guida dell’Austria",
-    "story": "Le origini di Michaelbeuern risalgono all’alto Medioevo: secondo la tradizione dell’abbazia, intorno al 736 esisteva qui una cella monastica, anche se la data esatta di fondazione non è certa. Dopo l’interruzione della vita conventuale durante le guerre contro gli Ungari, la ricostruzione iniziò nel 977. Una tappa importante fu la consacrazione della basilica romanica il 18 luglio 1072, che rese l’abbazia un centro spirituale di rilievo nel territorio salisburghese. Nel XII secolo l’abate Walther acquisì un manoscritto eccezionale, la Bibbia monumentale che porta il suo nome, scritta intorno al 1140. Nei secoli successivi i monaci prestarono servizio pastorale nelle parrocchie vicine, si dedicarono all’istruzione e amministrarono i beni del monastero."
+    "story": "Le origini di Michaelbeuern risalgono all’alto Medioevo: secondo la tradizione dell’abbazia, intorno al 736 esisteva qui una cella monastica, anche se la data esatta di fondazione non è certa. Dopo l’interruzione della vita conventuale durante le guerre contro gli Ungari, la ricostruzione iniziò nel 977. Una tappa importante fu la consacrazione della basilica romanica il 18 luglio 1072, che rese l’abbazia un centro spirituale di rilievo nel territorio salisburghese. Nel XII secolo l’abate Walther acquisì un manoscritto eccezionale, la Bibbia monumentale che porta il suo nome, scritta intorno al 1140. Nei secoli successivi i monaci prestarono servizio pastorale nelle parrocchie vicine, si dedicarono all’istruzione e amministrarono i beni del monastero.",
+    "relatedHeading": "Continua a scoprire l’Europa",
+    "relatedIntro": "Le altre otto destinazioni più vicine in linea d’aria, indipendentemente dai confini regionali o nazionali.",
+    "distance": "circa",
+    "typeLabels": {
+      "city": "Città",
+      "landmark": "Monumento",
+      "region": "Regione",
+      "natural_place": "Luogo naturale",
+      "historic_area": "Area storica",
+      "museum": "Museo",
+      "other": "Luogo da scoprire"
+    },
+    "tag": "MAPPA DELLE SCOPERTE"
   },
   "nl": {
     "locale": "nl_AT",
@@ -128,7 +206,20 @@ const LANGS = {
     "fact": "De abdijkerk werd in 1072 ingewijd en het klooster bewaart een reusachtig Bijbelhandschrift uit circa 1140.",
     "imageAlt": "Benedictijner abdij Michaelbeuern met kerk en kloostergebouwen",
     "back": "Terug naar de Oostenrijk-gids",
-    "story": "De oorsprong van Michaelbeuern ligt in de vroege middeleeuwen: volgens de kloostertraditie bestond hier rond 736 al een monnikencel, al is het precieze stichtingsjaar onzeker. Nadat het kloosterleven tijdens de Hongaarse oorlogen werd onderbroken, begon de heropbouw in 977. Een belangrijke mijlpaal was de wijding van de romaanse basiliek op 18 juli 1072; de abdij groeide uit tot een belangrijk geestelijk centrum in de regio Salzburg. In de twaalfde eeuw verwierf abt Walther een uitzonderlijk manuscript, de naar hem genoemde reusachtige Bijbel die rond 1140 werd geschreven. In latere eeuwen verzorgden de monniken omliggende parochies, droegen zij bij aan het onderwijs en beheerden zij het kloosterbezit."
+    "story": "De oorsprong van Michaelbeuern ligt in de vroege middeleeuwen: volgens de kloostertraditie bestond hier rond 736 al een monnikencel, al is het precieze stichtingsjaar onzeker. Nadat het kloosterleven tijdens de Hongaarse oorlogen werd onderbroken, begon de heropbouw in 977. Een belangrijke mijlpaal was de wijding van de romaanse basiliek op 18 juli 1072; de abdij groeide uit tot een belangrijk geestelijk centrum in de regio Salzburg. In de twaalfde eeuw verwierf abt Walther een uitzonderlijk manuscript, de naar hem genoemde reusachtige Bijbel die rond 1140 werd geschreven. In latere eeuwen verzorgden de monniken omliggende parochies, droegen zij bij aan het onderwijs en beheerden zij het kloosterbezit.",
+    "relatedHeading": "Ontdek verder in Europa",
+    "relatedIntro": "De acht dichtstbijzijnde andere bestemmingen hemelsbreed, ongeacht regionale of landsgrenzen.",
+    "distance": "ca.",
+    "typeLabels": {
+      "city": "Stad",
+      "landmark": "Bezienswaardigheid",
+      "region": "Regio",
+      "natural_place": "Natuurplek",
+      "historic_area": "Historische plek",
+      "museum": "Museum",
+      "other": "Te ontdekken plek"
+    },
+    "tag": "ONTDEKKINGSKAART"
   }
 }
 function mapUrl(lang) {
