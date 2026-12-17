@@ -140,7 +140,7 @@ const LANGS = {
     "officialLabel": "Officiële website van de Dom",
     "tourLabel": "Toeristische informatie"
   }
-}
+};
 function escapeHtml(value = "") {
   return String(value).replace(/[&<>"']/g, char => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
