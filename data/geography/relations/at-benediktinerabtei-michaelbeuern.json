@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-benediktinerabtei-michaelbeuern",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-doppelkirche-haigermoos",
+        "name": "Dvojkostelí Haigermoos",
+        "route": "/places/austria/doppelkirche-haigermoos",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-mattighofen",
+        "name": "Mattighofen",
+        "route": "/places/austria/mattighofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-doppelkirche-haigermoos",
+        "name": "Doppelkirche Haigermoos",
+        "route": "/places/austria/doppelkirche-haigermoos",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-mattighofen",
+        "name": "Mattighofen",
+        "route": "/places/austria/mattighofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-doppelkirche-haigermoos",
+        "name": "Haigermoos Double Church",
+        "route": "/places/austria/doppelkirche-haigermoos",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-mattighofen",
+        "name": "Mattighofen",
+        "route": "/places/austria/mattighofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-doppelkirche-haigermoos",
+        "name": "Iglesia doble de Haigermoos",
+        "route": "/places/austria/doppelkirche-haigermoos",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-mattighofen",
+        "name": "Mattighofen",
+        "route": "/places/austria/mattighofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-doppelkirche-haigermoos",
+        "name": "Église double de Haigermoos",
+        "route": "/places/austria/doppelkirche-haigermoos",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-mattighofen",
+        "name": "Mattighofen",
+        "route": "/places/austria/mattighofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-doppelkirche-haigermoos",
+        "name": "Chiesa doppia di Haigermoos",
+        "route": "/places/austria/doppelkirche-haigermoos",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-mattighofen",
+        "name": "Mattighofen",
+        "route": "/places/austria/mattighofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-doppelkirche-haigermoos",
+        "name": "Dubbelkerk van Haigermoos",
+        "route": "/places/austria/doppelkirche-haigermoos",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-mattighofen",
+        "name": "Mattighofen",
+        "route": "/places/austria/mattighofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}
