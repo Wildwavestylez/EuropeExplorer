@@ -1898,4 +1898,8 @@ První společně potvrzené destinace v pořadí výroby:
 1884. Germersheim – Kreisstadt Landkreis Germersheim, historické pevnostní město na Rýně s barokním půdorysem, muzeem a významnou regionální funkcí
 1885. Wörth am Rhein – druhé největší město Landkreis Germersheim, průmyslové a přístavní centrum na Rýně s rozsáhlou říční krajinou
 1886. Kandel – třetí nejlidnatější město Landkreis Germersheim, historické regionální centrum v jižní Falci s tržištěm a okolní zemědělskou krajinou
+1887. Kaiserslautern – samostatné město (kreisfreie Stadt) a správní centrum regionu Westpfalz, významné historické a univerzitní město s průmyslovou tradicí, stadionem Fritz-Walter a blízkostí Pfälzerwaldu
+1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce
+1889. Bruchmühlbach-Miesau – druhá nejlidnatější obec Landkreis Kaiserslautern, regionální sídlo s dopravním napojením a okolní krajinou Westrichu
+1890. Ramstein-Miesenbach – třetí nejlidnatější město/obec Landkreis Kaiserslautern, regionální centrum známé blízkostí letecké základny Ramstein a významnou mezinárodní komunitou
 <!-- SEQUENCE_END -->
