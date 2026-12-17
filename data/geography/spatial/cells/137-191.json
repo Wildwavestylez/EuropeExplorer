@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-schwaz",
+      "name": "Schwaz",
+      "route": "/places/austria/schwaz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3517,
+        "lon": 11.7109
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwaz",
+        "de": "Schwaz",
+        "en": "Schwaz",
+        "es": "Schwaz",
+        "fr": "Schwaz",
+        "it": "Schwaz",
+        "nl": "Schwaz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

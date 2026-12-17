@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-schwaz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmelské vodopády a Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Vysokohorské přehrady Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 79
+      }
+    ],
+    "de": [
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle und Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kapruner Hochgebirgsstauseen",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 79
+      }
+    ],
+    "en": [
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimml Waterfalls and Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kaprun High Alpine Reservoirs",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 79
+      }
+    ],
+    "es": [
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascadas de Krimml y Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Embalses alpinos de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 79
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascades de Krimml et Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Retenues alpines de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 79
+      }
+    ],
+    "it": [
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascate di Krimml e Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Bacini alpini di Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 79
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle en Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Hoogalpiene stuwmeren van Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 79
+      }
+    ]
+  }
+}
