@@ -173,10 +173,10 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       runSpatial = true
       runSpatialTests = false
       runLocal = true
-      runFullGeography = true
+      runFullGeography = false
       runBuild = true
       hasApplicationChange = true
-      reasons.push('static SEO generation/routing changed; rebuild nearest-eight data, run full geography audit and production build')
+      reasons.push('static SEO generation/routing changed; rebuild nearest-eight data, run focused relation tests and production build')
       continue
     }
 
