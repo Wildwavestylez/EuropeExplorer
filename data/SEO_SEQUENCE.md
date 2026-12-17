@@ -1703,4 +1703,5 @@ První společně potvrzené destinace v pořadí výroby:
 1689. Schwäbisch Hall – Kreisstadt a největší město Landkreis Schwäbisch Hall, historické centrum na Kocheru s mimořádně zachovalým středověkým jádrem a gotickým kostelem sv. Michala
 1690. Crailsheim – druhé největší město okresu, významné regionální a železniční centrum na Jagstu s historickým městským jádrem
 1691. Gaildorf – třetí největší město okresu, historické centrum v údolí Kocheru a tradiční správní i kulturní středisko Limpurger Land
+1692. Stuttgart – samostatný Stadtkreis a hlavní město Baden-Württembergu, významné kulturní, hospodářské a dopravní centrum s historickým jádrem, Schlossplatzem a státními muzei
 <!-- SEQUENCE_END -->
