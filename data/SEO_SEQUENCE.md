@@ -719,7 +719,7 @@ První společně potvrzené destinace v pořadí výroby:
 701. Götzis – historické tržní městečko včetně hradu Neu-Montfort a Jonas-Schlössle — PSČ
 702. Frastanz – historické tržní městečko ve Walgau včetně textilního dědictví a Vorarlberger Museumswelt — PSČ
 703. Lichtenštejnsko – samostatná hlavní stránka státu (bez mezilehlé regionální vrstvy) — HOTOVO
-704. Vaduz – hlavní město Lichtenštejnska — IN PROGRESS
+704. Vaduz – hlavní město Lichtenštejnska — IN PROGRESS (existing page checked; breadcrumb and image license attribution corrected; CI pending)
 705. Schaan – největší obec Lichtenštejnska — PSČ
 706. Balzers – historická obec s hradem Gutenberg — PSČ
 707. Burg Gutenberg – středověký hrad nad obcí Balzers — IN PROGRESS (source and registry added; CI pending)
