@@ -696,7 +696,7 @@ První společně potvrzené destinace v pořadí výroby:
 678. Tuxertal a Hintertuxer Gletscher – vysokohorské údolí a ledovcová krajina — PSČ
 679. Vorarlbersko – regionální rozcestník — HOTOVO
 680. Bludenz – okresní město — HOTOVO
-681. Bregenz – okresní město
+681. Bregenz – okresní město — HOTOVO
 682. Dornbirn – okresní město
 683. Feldkirch – okresní město
 684. Schruns – historické tržní městečko a kulturní centrum Montafonu — PSČ
