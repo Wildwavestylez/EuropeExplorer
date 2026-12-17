@@ -1725,4 +1725,7 @@ První společně potvrzené destinace v pořadí výroby:
 1711. Sigmaringen – Kreisstadt Landkreis Sigmaringen, historické město na Dunaji s výrazným zámkem Hohenzollernů, starým centrem a významnou správní i kulturní funkcí
 1712. Bad Saulgau – největší město Landkreis Sigmaringen, tradiční lázeňské a regionální centrum s historickým jádrem, termálními lázněmi a kulturním dědictvím Horního Švábska
 1713. Pfullendorf – třetí největší město Landkreis Sigmaringen, historické město s dochovaným středověkým centrem, městskými věžemi a turistickým zázemím v oblasti Linzgau
+1714. Tübingen – Kreisstadt Landkreis Tübingen, univerzitní město s téměř tisíciletou historií, malebným historickým centrem, zámkem a charakteristickými stocherkahnskými čluny na Neckaru
+1715. Rottenburg am Neckar – druhé největší město Landkreis Tübingen, historická biskupská a římská osada Sumelocenna s dochovaným starým městem, dómem a kulturními památkami
+1716. Mössingen – třetí největší město Landkreis Tübingen, centrum oblasti Früchtetrauf na úpatí Švábské Alby s přírodními stezkami, geologickým sesuvem a industriální památkou Pausa
 <!-- SEQUENCE_END -->
