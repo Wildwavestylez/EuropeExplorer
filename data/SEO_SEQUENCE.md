@@ -1774,4 +1774,5 @@ První společně potvrzené destinace v pořadí výroby:
 1760. Calw – Kreisstadt Landkreis Calw, malebné historické město na řece Nagold s hrázděným centrem a literární tradicí Hermanna Hesseho
 1761. Nagold – druhé významné město Landkreis Calw, historické centrum s hradem Hohennagold a zachovalými hrázděnými domy
 1762. Bad Wildbad – lázeňské město v údolí Enz, známé termálními lázněmi, Kurparkem a horskou lanovkou Sommerbergbahn
+1763. Mannheim – samostatné město na soutoku Rýna a Neckaru, známé barokním čtvercovým půdorysem centra, Mannheimským zámkem a významnou průmyslovou i kulturní tradicí
 <!-- SEQUENCE_END -->
