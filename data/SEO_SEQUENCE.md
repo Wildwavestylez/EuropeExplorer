@@ -1877,4 +1877,7 @@ První společně potvrzené destinace v pořadí výroby:
 1863. Bad Dürkheim – Kreisstadt Landkreis Bad Dürkheim, známé lázeňské město na Německé vinné stezce s historickým centrem a ruinami opatství Limburg
 1864. Grünstadt – největší další město Landkreis Bad Dürkheim, historické regionální centrum v oblasti Pfälzerwald a vinic
 1865. Haßloch – druhá největší další obec Landkreis Bad Dürkheim, významné sídlo v oblasti Vorderpfalz s historickým jádrem a rekreačním parkem
+1866. Bad Kreuznach – Kreisstadt Landkreis Bad Kreuznach, lázeňské město na řece Nahe s historickým centrem, mostními domy a vinicemi
+1867. Kirn – největší další město Landkreis Bad Kreuznach, historické centrum v údolí Nahe s hradem Kyrburg a vinařskou tradicí
+1868. Meisenheim – druhé největší další město Landkreis Bad Kreuznach, zachovalé historické město s hrázděnými domy a středověkým půdorysem
 <!-- SEQUENCE_END -->
