@@ -1,7 +1,7 @@
 {
-  "registry_version": 1099,
+  "registry_version": 1100,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T09:59:22.931Z",
+  "updated_at": "2026-12-17T10:06:57.082Z",
   "supported_languages": [
     "cs",
     "de",
@@ -40392,7 +40392,53 @@
       ],
       "editorial_notes": "Schwaz, okresní město v tyrolském Unterinntalu, historická stříbrná a měděná hornická metropole 15.–16. století; písemně doloženo 930/931. Těžba přilákala tisíce horníků a financovala obchodní dynastie Fuggerů a Welserů, čímž město ovlivnilo habsburskou Evropu. Historické centrum zahrnuje gotické měšťanské domy, bývalý Fuggerhaus a Rathaus postavený kolem 1500 jako obytný a obchodní dům. Stadtpfarrkirche Maria Himmelfahrt byla rozšířena 1490–1502/1520 na monumentální čtyřlodní gotickou halovou stavbu. Burg Freundsberg nad městem je výrazná historická dominanta; mapový bod 47.3517,11.7109, zoom 16. Hero fotografie Burg Freundsberg Schwaz-1.jpg, autor Rufus46, Wikimedia Commons CC BY-SA 3.0. Zdroje: Stadt Schwaz Silberstadt, Stadt- und Kulturführungen, Kulturstadt; Schwazer Silberbergwerk history; Wikimedia Commons photo page.",
       "created_from": "SEO_SEQUENCE.md item 628; seven-language city landing page"
+    },
+    {
+      "id": "at-stift-stams",
+      "name": "Stift Stams",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-stams",
+      "source_file": "functions/[lang]/places/austria/stift-stams.js",
+      "coordinates": {
+        "lat": 47.2767,
+        "lon": 10.9907
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stift Stams",
+        "de": "Stift Stams",
+        "en": "Stams Abbey",
+        "es": "Abadía de Stams",
+        "fr": "Abbaye de Stams",
+        "it": "Abbazia di Stams",
+        "nl": "Stift Stams"
+      },
+      "aliases": [
+        "Stift Stams",
+        "Zisterzienserstift Stams",
+        "Stams Abbey",
+        "Abbazia di Stams",
+        "Abadía de Stams"
+      ],
+      "discovery_scope": "local_cluster",
+      "editorial_notes": "Samostatný landmark klášterního areálu, bez mateřské SEO stránky malé obce Stams. Založen 1273 hrabětem Meinhardem II. a Elisabeth Bavorskou jako pohřebiště tyrolských vládců; kostel vysvěcen 5. 11. 1284; románská bazilika přestavěna v 18. století barokně, fresky Johann Georg Wolcker, štuky Franz Xaver Feuchtmayer, přestavba Georg Anton Gumpp; ikonický raně barokní Lebensbaumaltar; minor basilica od 1984; požár 1593, zrušení 1807 a obnovení 1816, nacistické rozpuštění 1939 a návrat mnišského života po 1945. Mapa: 47.2767,10.9907, zoom 17. Fotografie: Stift Stams 6370.jpg, Pelz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.stiftstams.at/?page_id=15 ; https://www.innsbruck.gv.at/_Resources/Persistent/df90e0194f4cdfb930408a7a757cb00f9bd9c032/Orgelbroschuere_2024.pdf ; https://www.bda.gv.at/dam/jcr:c5c3f59c-d772-44e1-a93e-889f3c9de321/Stams_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Stift_Stams_6370.jpg",
+      "created_from": "SEO_SEQUENCE.md item 629; standalone seven-language landmark page"
     }
   ],
-  "version": 1099
+  "version": 1100
 }
