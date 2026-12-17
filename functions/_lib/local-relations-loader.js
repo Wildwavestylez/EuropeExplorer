@@ -2,6 +2,7 @@
 // These imports are separate from the global nearest-eight relation loader.
 const loaders = {
   "at-albertina": () => import("../../data/geography/local-relations/at-albertina.json", { assert: { type: "json" } }),
+  "at-anif": () => import("../../data/geography/local-relations/at-anif.json", { assert: { type: "json" } }),
   "at-belvedere": () => import("../../data/geography/local-relations/at-belvedere.json", { assert: { type: "json" } }),
   "at-burg-hochosterwitz": () => import("../../data/geography/local-relations/at-burg-hochosterwitz.json", { assert: { type: "json" } }),
   "at-eckartsau": () => import("../../data/geography/local-relations/at-eckartsau.json", { assert: { type: "json" } }),
