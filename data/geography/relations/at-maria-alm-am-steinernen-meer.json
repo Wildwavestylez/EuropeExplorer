@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-maria-alm-am-steinernen-meer",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Vysokohorské přehrady Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kapruner Hochgebirgsstauseen",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kaprun High Alpine Reservoirs",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Embalses alpinos de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Retenues alpines de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Bacini alpini di Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Hoogalpiene stuwmeren van Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}

@@ -27,6 +27,7 @@ const loaders = {
   "at-salzburger-dom": () => import("../../data/geography/local-relations/at-salzburger-dom.json", { assert: { type: "json" } }),
   "at-schloss-grafenegg": () => import("../../data/geography/local-relations/at-schloss-grafenegg.json", { assert: { type: "json" } }),
   "at-schloss-hof": () => import("../../data/geography/local-relations/at-schloss-hof.json", { assert: { type: "json" } }),
+  "at-schloss-moosham": () => import("../../data/geography/local-relations/at-schloss-moosham.json", { assert: { type: "json" } }),
   "at-schoenbrunn": () => import("../../data/geography/local-relations/at-schoenbrunn.json", { assert: { type: "json" } }),
   "at-spanish-riding-school": () => import("../../data/geography/local-relations/at-spanish-riding-school.json", { assert: { type: "json" } }),
   "at-stephansdom": () => import("../../data/geography/local-relations/at-stephansdom.json", { assert: { type: "json" } }),

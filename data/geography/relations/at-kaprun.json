@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-kaprun",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Vysokohorské přehrady Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "de": [
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kapruner Hochgebirgsstauseen",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "en": [
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kaprun High Alpine Reservoirs",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "es": [
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Embalses alpinos de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Retenues alpines de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "it": [
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Bacini alpini di Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Hoogalpiene stuwmeren van Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      }
+    ]
+  }
+}

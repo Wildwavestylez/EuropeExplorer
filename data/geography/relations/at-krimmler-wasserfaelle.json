@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-krimmler-wasserfaelle",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Vysokohorské přehrady Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 42
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "de": [
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kapruner Hochgebirgsstauseen",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 42
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "en": [
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kaprun High Alpine Reservoirs",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 42
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "es": [
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Embalses alpinos de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 42
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Retenues alpines de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 42
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "it": [
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Bacini alpini di Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 42
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Hoogalpiene stuwmeren van Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 42
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ]
+  }
+}

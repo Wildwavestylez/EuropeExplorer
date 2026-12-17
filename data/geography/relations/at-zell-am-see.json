@@ -3,6 +3,46 @@
   "locales": {
     "cs": [
       {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Vysokohorské přehrady Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "at-st-johann-im-pongau",
         "name": "St. Johann im Pongau",
         "route": "/places/austria/st-johann-im-pongau",
@@ -25,50 +65,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "at-werfen",
-        "name": "Werfen",
-        "route": "/places/austria/werfen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 45
-      },
-      {
-        "id": "at-hallein",
-        "name": "Hallein",
-        "route": "/places/austria/hallein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salcburské muzeum v přírodě",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 49
       }
     ],
     "de": [
       {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kapruner Hochgebirgsstauseen",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "at-st-johann-im-pongau",
         "name": "St. Johann im Pongau",
         "route": "/places/austria/st-johann-im-pongau",
@@ -91,50 +131,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "at-werfen",
-        "name": "Werfen",
-        "route": "/places/austria/werfen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 45
-      },
-      {
-        "id": "at-hallein",
-        "name": "Hallein",
-        "route": "/places/austria/hallein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburger Freilichtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 49
       }
     ],
     "en": [
       {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kaprun High Alpine Reservoirs",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "at-st-johann-im-pongau",
         "name": "St. Johann im Pongau",
         "route": "/places/austria/st-johann-im-pongau",
@@ -157,50 +197,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "at-werfen",
-        "name": "Werfen",
-        "route": "/places/austria/werfen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 45
-      },
-      {
-        "id": "at-hallein",
-        "name": "Hallein",
-        "route": "/places/austria/hallein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburg Open-Air Museum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 49
       }
     ],
     "es": [
       {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Embalses alpinos de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "at-st-johann-im-pongau",
         "name": "St. Johann im Pongau",
         "route": "/places/austria/st-johann-im-pongau",
@@ -223,50 +263,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "at-werfen",
-        "name": "Werfen",
-        "route": "/places/austria/werfen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 45
-      },
-      {
-        "id": "at-hallein",
-        "name": "Hallein",
-        "route": "/places/austria/hallein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo al Aire Libre de Salzburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 49
       }
     ],
     "fr": [
       {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Retenues alpines de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "at-st-johann-im-pongau",
         "name": "St. Johann im Pongau",
         "route": "/places/austria/st-johann-im-pongau",
@@ -289,50 +329,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "at-werfen",
-        "name": "Werfen",
-        "route": "/places/austria/werfen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 45
-      },
-      {
-        "id": "at-hallein",
-        "name": "Hallein",
-        "route": "/places/austria/hallein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Musée en plein air de Salzbourg",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 49
       }
     ],
     "it": [
       {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Bacini alpini di Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "at-st-johann-im-pongau",
         "name": "St. Johann im Pongau",
         "route": "/places/austria/st-johann-im-pongau",
@@ -355,50 +395,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "at-werfen",
-        "name": "Werfen",
-        "route": "/places/austria/werfen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 45
-      },
-      {
-        "id": "at-hallein",
-        "name": "Hallein",
-        "route": "/places/austria/hallein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo all’aperto di Salisburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 49
       }
     ],
     "nl": [
       {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-saalfelden",
+        "name": "Saalfelden am Steinernen Meer",
+        "route": "/places/austria/saalfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-alm-am-steinernen-meer",
+        "name": "Maria Alm am Steinernen Meer",
+        "route": "/places/austria/maria-alm-am-steinernen-meer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Hoogalpiene stuwmeren van Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "at-st-johann-im-pongau",
         "name": "St. Johann im Pongau",
         "route": "/places/austria/st-johann-im-pongau",
@@ -421,46 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "at-werfen",
-        "name": "Werfen",
-        "route": "/places/austria/werfen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 45
-      },
-      {
-        "id": "at-hallein",
-        "name": "Hallein",
-        "route": "/places/austria/hallein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburgs openluchtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 49
       }
     ]
   }

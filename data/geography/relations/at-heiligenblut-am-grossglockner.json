@@ -3,12 +3,28 @@
   "locales": {
     "cs": [
       {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Vysokohorské přehrady Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
         "id": "at-raggaschlucht",
         "name": "Raggaschlucht",
         "route": "/places/austria/raggaschlucht",
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 26
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       },
       {
         "id": "at-groppensteinschlucht",
@@ -35,39 +51,31 @@
         "distance_km": 38
       },
       {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
         "id": "at-lesachtal",
         "name": "Lesachtal",
         "route": "/places/austria/lesachtal",
         "country_code": "AT",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "at-koetschach-mauthen",
-        "name": "Kötschach-Mauthen",
-        "route": "/places/austria/koetschach-mauthen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-geopark-karnische-alpen",
-        "name": "Geopark Karnské Alpy",
-        "route": "/places/austria/geopark-karnische-alpen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 46
       }
     ],
     "de": [
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kapruner Hochgebirgsstauseen",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
       {
         "id": "at-raggaschlucht",
         "name": "Raggaschlucht",
@@ -75,6 +83,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 26
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       },
       {
         "id": "at-groppensteinschlucht",
@@ -101,39 +117,31 @@
         "distance_km": 38
       },
       {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
         "id": "at-lesachtal",
         "name": "Lesachtal",
         "route": "/places/austria/lesachtal",
         "country_code": "AT",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "at-koetschach-mauthen",
-        "name": "Kötschach-Mauthen",
-        "route": "/places/austria/koetschach-mauthen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-geopark-karnische-alpen",
-        "name": "Geopark Karnische Alpen",
-        "route": "/places/austria/geopark-karnische-alpen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 46
       }
     ],
     "en": [
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kaprun High Alpine Reservoirs",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
       {
         "id": "at-raggaschlucht",
         "name": "Ragga Gorge (Raggaschlucht)",
@@ -141,6 +149,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 26
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       },
       {
         "id": "at-groppensteinschlucht",
@@ -167,39 +183,31 @@
         "distance_km": 38
       },
       {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
         "id": "at-lesachtal",
         "name": "Lesachtal",
         "route": "/places/austria/lesachtal",
         "country_code": "AT",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "at-koetschach-mauthen",
-        "name": "Kötschach-Mauthen",
-        "route": "/places/austria/koetschach-mauthen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-geopark-karnische-alpen",
-        "name": "Carnic Alps Geopark",
-        "route": "/places/austria/geopark-karnische-alpen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 46
       }
     ],
     "es": [
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Embalses alpinos de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
       {
         "id": "at-raggaschlucht",
         "name": "Garganta de Ragga (Raggaschlucht)",
@@ -207,6 +215,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 26
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       },
       {
         "id": "at-groppensteinschlucht",
@@ -233,39 +249,31 @@
         "distance_km": 38
       },
       {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
         "id": "at-lesachtal",
         "name": "Lesachtal",
         "route": "/places/austria/lesachtal",
         "country_code": "AT",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "at-koetschach-mauthen",
-        "name": "Kötschach-Mauthen",
-        "route": "/places/austria/koetschach-mauthen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-geopark-karnische-alpen",
-        "name": "Geoparque de los Alpes Cárnicos",
-        "route": "/places/austria/geopark-karnische-alpen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 46
       }
     ],
     "fr": [
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Retenues alpines de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
       {
         "id": "at-raggaschlucht",
         "name": "Gorge de la Ragga (Raggaschlucht)",
@@ -273,6 +281,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 26
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       },
       {
         "id": "at-groppensteinschlucht",
@@ -299,39 +315,31 @@
         "distance_km": 38
       },
       {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
         "id": "at-lesachtal",
         "name": "Lesachtal",
         "route": "/places/austria/lesachtal",
         "country_code": "AT",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "at-koetschach-mauthen",
-        "name": "Kötschach-Mauthen",
-        "route": "/places/austria/koetschach-mauthen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-geopark-karnische-alpen",
-        "name": "Géoparc des Alpes carniques",
-        "route": "/places/austria/geopark-karnische-alpen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 46
       }
     ],
     "it": [
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Bacini alpini di Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
       {
         "id": "at-raggaschlucht",
         "name": "Gola della Ragga (Raggaschlucht)",
@@ -339,6 +347,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 26
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       },
       {
         "id": "at-groppensteinschlucht",
@@ -365,39 +381,31 @@
         "distance_km": 38
       },
       {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
         "id": "at-lesachtal",
         "name": "Lesachtal",
         "route": "/places/austria/lesachtal",
         "country_code": "AT",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "at-koetschach-mauthen",
-        "name": "Kötschach-Mauthen",
-        "route": "/places/austria/koetschach-mauthen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-geopark-karnische-alpen",
-        "name": "Geoparco delle Alpi Carniche",
-        "route": "/places/austria/geopark-karnische-alpen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 46
       }
     ],
     "nl": [
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Hoogalpiene stuwmeren van Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
       {
         "id": "at-raggaschlucht",
         "name": "Raggakloof (Raggaschlucht)",
@@ -405,6 +413,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 26
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
       },
       {
         "id": "at-groppensteinschlucht",
@@ -431,36 +447,20 @@
         "distance_km": 38
       },
       {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
         "id": "at-lesachtal",
         "name": "Lesachtal",
         "route": "/places/austria/lesachtal",
         "country_code": "AT",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "at-koetschach-mauthen",
-        "name": "Kötschach-Mauthen",
-        "route": "/places/austria/koetschach-mauthen",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-geopark-karnische-alpen",
-        "name": "Geopark Karnische Alpen",
-        "route": "/places/austria/geopark-karnische-alpen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 46
       }
     ]
   }
