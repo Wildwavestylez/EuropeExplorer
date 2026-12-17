@@ -1,7 +1,7 @@
 {
-  "registry_version": 1063,
+  "registry_version": 1064,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T03:28:12.903Z",
+  "updated_at": "2026-12-17T03:47:58.523Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38530,6 +38530,57 @@
         "https://www.hellbrunn.at/en/",
         "https://www.hellbrunn.at/en/historisches/mehr-ueber-den-historischen-park-hellbrunn",
         "https://commons.wikimedia.org/wiki/File:Hellbrunn_Palace-Schloss_Hellbrunn._Salzburg,_Austria.jpg"
+      ]
+    },
+    {
+      "id": "at-mirabell",
+      "name": "Schloss Mirabell und Mirabellgarten",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mirabell",
+      "source_file": "functions/[lang]/places/austria/mirabell.js",
+      "coordinates": {
+        "lat": 47.805528,
+        "lon": 13.042019
+      },
+      "parent_id": "at-salzburg",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Mirabell a Mirabellgarten",
+        "de": "Schloss Mirabell und Mirabellgarten",
+        "en": "Mirabell Palace and Gardens",
+        "es": "Palacio y jardines de Mirabell",
+        "fr": "Palais et jardins de Mirabell",
+        "it": "Palazzo e giardini Mirabell",
+        "nl": "Schloss Mirabell en Mirabellgarten"
+      },
+      "aliases": [
+        "Schloss Mirabell",
+        "Mirabell Palace",
+        "Mirabell Gardens",
+        "Mirabellgarten"
+      ],
+      "editorial_notes": "Salome Alt a její rodina žili v paláci postaveném Wolfem Dietrichem von Raitenau roku 1606; Markus Sittikus jej pojmenoval Mirabell. Barokní přestavba 18. století, zahradní geometrie, Mramorový sál, Andělské schodiště; dnes sídlo městské správy. Součást UNESCO historického centra Salcburku. Samostatná landmark stránka v salcburském lokálním clusteru.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "sources": [
+        "https://www2.salzburg.info/en/sights/top10/mirabell-palace-gardens",
+        "https://www.stadt-salzburg.at/fileadmin/imports/presseaussendungen/folder_mirabellgarten_aussen_00290216.pdf",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Mirabell_in_Salzburg.jpg"
       ]
     }
   ],
