@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-werfen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/cs/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/cs/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/cs/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/cs/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/cs/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/cs/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/cs/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/cs/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/de/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/de/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/de/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/de/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/de/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/de/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/de/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/de/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/en/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/en/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/en/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/en/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/en/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/en/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/en/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/en/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/es/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/es/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/es/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/es/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/es/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/es/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/es/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/es/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/fr/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/fr/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/fr/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/fr/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/fr/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/fr/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/fr/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/fr/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/it/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/it/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/it/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/it/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/it/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/it/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/it/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/it/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/nl/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/nl/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/nl/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-abtenau",
+        "name": "Abtenau",
+        "route": "/nl/places/austria/abtenau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/nl/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/nl/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/nl/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/nl/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ]
+  }
+}
