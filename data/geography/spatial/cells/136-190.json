@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-190",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "at-pitztal-pitztaler-gletscher",
+      "name": "Pitztal and Pitztal Glacier",
+      "route": "/places/austria/pitztal-pitztaler-gletscher",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.926186,
+        "lon": 10.879853
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pitztal a Pitztalský ledovec",
+        "de": "Pitztal und Pitztaler Gletscher",
+        "en": "Pitztal and Pitztal Glacier",
+        "es": "Pitztal y glaciar de Pitztal",
+        "fr": "Pitztal et glacier de Pitztal",
+        "it": "Pitztal e ghiacciaio del Pitztal",
+        "nl": "Pitztal en de Pitztalgletsjer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

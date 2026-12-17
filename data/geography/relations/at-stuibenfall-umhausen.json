@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-stuibenfall-umhausen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal a Pitztalský ledovec",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmelské vodopády a Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 93
+      }
+    ],
+    "de": [
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal und Pitztaler Gletscher",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle und Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 93
+      }
+    ],
+    "en": [
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal and Pitztal Glacier",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimml Waterfalls and Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 93
+      }
+    ],
+    "es": [
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal y glaciar de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascadas de Krimml y Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 93
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal et glacier de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascades de Krimml et Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 93
+      }
+    ],
+    "it": [
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal e ghiacciaio del Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascate di Krimml e Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 93
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal en de Pitztalgletsjer",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle en Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 93
+      }
+    ]
+  }
+}
