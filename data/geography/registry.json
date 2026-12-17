@@ -42262,6 +42262,41 @@
       ],
       "editorial_notes": "Vysokohorské jezero a vodní nádrž Lünersee ve výšce 1 970 m na konci Brandnertalu, geograficky náležející obci Vandans v Montafonu; leží v pohoří Rätikon pod Schesaplanou (2 965 m), nejvyšším vrcholem masivu. Původně jedno z největších přírodních horských jezer Východních Alp, dnes významná nádrž pro výrobu energie. Hráz byla rozšířena v roce 1959; lanovka Lünerseebahn spojuje údolní stanici u Brandu s jezerem. Okružní trasa kolem jezera cca 6,09 km, 2 h, převýšení 103 m. Mapový bod 47.0594,9.7544, zoom 13 na jezero, hráz a okolní horský masiv. Hero foto Lünersee11.jpg, autor Nikater, public domain, Wikimedia Commons. Zdroje: Vorarlberg Tourism, Lünersee official site, Montafon tourism, Wikimedia Commons."
     }
-  ],
+,
+    {
+      "id": "at-montafon",
+      "name": "Montafon",
+      "country_code": "AT",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/montafon",
+      "source_file": "seo-pages/places/austria/montafon.js",
+      "coordinates": { "lat": 47.09, "lon": 9.92 },
+      "parent_id": "at-vorarlberg",
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Montafon",
+        "de": "Montafon",
+        "en": "Montafon",
+        "es": "Montafon",
+        "fr": "Montafon",
+        "it": "Montafon",
+        "nl": "Montafon"
+      },
+      "aliases": ["Montafon valley", "Montafontal", "Montafon Vorarlberg"],
+      "sources": [
+        "https://www.vorarlberg.travel/en/regions/montafon/",
+        "https://www.montafon.at/en/my-montafon/mountain-villages",
+        "https://www.montafon.at/en/my-montafon/montafon-culture/alpine-pasture-landscape",
+        "https://www.montafon.at/en/my-montafon/montafon-cuisine/sura-kees",
+        "https://commons.wikimedia.org/wiki/File:Bartholom%C3%A4berg04.jpg"
+      ],
+      "editorial_notes": "Montafon je přibližně 39 km dlouhé alpské údolí v jižním Vorarlbersku mezi Rätikonem, Verwall a Silvrettou, s obcemi Schruns, Bartholomäberg, Silbertal, Gargellen, Gaschurn-Partenen, Tschagguns, Vandans a dalšími horskými sídly. Regionální identitu utváří tříúrovňové hospodaření (údolí, Maisäß ve výšce 1 200–1 600 m, alpské pastviny), tradiční architektura, místní dialekt a sýr Sura Kees. Piz Buin v Silvrettě dosahuje 3 312 m. Reprezentativní mapový bod 47.09,9.92, zoom 9 pro celé údolí. Hero foto Bartholomäberg04.jpg, autor Nikater, public domain. Zdroje: Vorarlberg Tourism, Montafon Tourism, Austria Tourism, Wikimedia Commons."
+    }  ],
   "version": 1108
 }
