@@ -1593,7 +1593,6 @@ První společně potvrzené destinace v pořadí výroby:
 1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou — PSČ
 1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu — PSČ
 1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem — PSČ
-1581. Kalser Tal a Großglockner – alpské údolí Kals a Ködnitztal pod nejvyšší horou Rakouska, s cestou ke Lucknerhausu a panoramaty Národního parku Vysoké Taury
 1582. Fürth – samostatné statutární město a hlavní městské centrum oblasti Landkreis Fürth, který jej geograficky obklopuje
 1583. Zirndorf – okresní město Landkreis Fürth, historické centrum a nejvýznamnější sídlo mimo samostatné město Fürth
 1584. Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti
