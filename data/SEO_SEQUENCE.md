@@ -686,7 +686,7 @@ První společně potvrzené destinace v pořadí výroby:
 668. Pinswang a Fürstenweg – historická obec, hradní pozůstatky a stará cesta v pohraniční krajině — PSČ
 669. Plansee a Heiterwanger See – společná alpská jezerní krajina — PSČ
 670. Jenbach – historické železniční městečko na vstupu do Zillertalu s Achenseebahn a Zillertalbahn — PSČ
-671. Mayrhofen – horské město v srdci Zillertalu
+671. Mayrhofen – horské město v srdci Zillertalu — HOTOVO
 672. Zell am Ziller – historické tržní městečko v dolním Zillertalu — PSČ
 673. Fügen – historické centrum Zillertalu včetně farního kostela, zámku a muzea Widumspfiste — PSČ
 674. Schloss Tratzberg – renesanční zámek mezi Jenbachem a Stans
