@@ -1649,4 +1649,7 @@ První společně potvrzené destinace v pořadí výroby:
 1634. Dillingen an der Donau – Kreisstadt Landkreis Dillingen, historické město na Dunaji a správní centrum regionu
 1635. Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu
 1636. Höchstädt an der Donau – historické město na Dunaji, významné regionální centrum s dědictvím bitvy u Höchstädtu
+1637. Günzburg – Große Kreisstadt a správní sídlo Landkreis Günzburg, historické město na Dunaji a známé rodinnou atrakcí Legoland Deutschland v okolí
+1638. Krumbach (Schwaben) – druhé největší město okresu, významné obchodní a kulturní centrum v údolí Kammel
+1639. Burgau – třetí největší město okresu, historické centrum na řece Mindel s regionálním významem
 <!-- SEQUENCE_END -->
