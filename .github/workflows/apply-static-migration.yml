@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
       - name: Download and apply migration patch
         run: |
-          curl -fsSL -o migration.patch https://muse.ai/files/1000639366466689/1153358764130363/re580eidj4h0dn5yk9f2tsd0/migration.patch
+          curl -fsSL -o migration.patch https://muse.ai/files/1000639366466689/1733047348160049/c1tqbw7dhhcpkarbzlvw64c9/migration2.patch
           git apply --stat migration.patch | tail -5
           git apply migration.patch
       - uses: actions/setup-node@v4
