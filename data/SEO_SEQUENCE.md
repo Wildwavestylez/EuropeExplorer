@@ -609,7 +609,7 @@ První společně potvrzené destinace v pořadí výroby:
 592. Hallein – okresní město Tennengau — HOTOVO
 593. St. Johann im Pongau – okresní město Pongau — HOTOVO
 594. Tamsweg – okresní město Lungau — HOTOVO
-595. Zell am See – okresní město Pinzgau
+595. Zell am See – okresní město Pinzgau — HOTOVO
 596. Golling an der Salzach – historické městečko včetně Burg Golling a muzea
 597. Abtenau – historické městečko a kostel sv. Blažeje
 598. St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel
