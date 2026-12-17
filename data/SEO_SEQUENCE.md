@@ -1716,4 +1716,7 @@ První společně potvrzené destinace v pořadí výroby:
 1702. Friedrichshafen – Kreisstadt Bodenseekreis, největší město regionu a významné přístavní, hospodářské i kulturní centrum u Bodamského jezera
 1703. Überlingen – druhé největší město Bodenseekreis, historické jezerní město s dochovaným starým centrem, městskými hradbami a významnou lázeňskou i turistickou tradicí
 1704. Tettnang – třetí největší město Bodenseekreis, historické centrum oblasti s barokním zámkem a dlouhou tradicí pěstování chmele
+1705. Ravensburg – Kreisstadt Landkreis Ravensburg, největší město regionu a významné historické centrum Oberschwaben s dochovaným starým městem, věžemi a kulturní tradicí
+1706. Wangen im Allgäu – druhé největší město okresu, mimořádně zachovalé historické centrum někdejší svobodné říšské městské obce a významné regionální sídlo Westallgäu
+1707. Weingarten – třetí největší město okresu, významné kulturní a historické centrum s barokní bazilikou sv. Martina, jednou z největších barokních kostelních staveb v Německu
 <!-- SEQUENCE_END -->
