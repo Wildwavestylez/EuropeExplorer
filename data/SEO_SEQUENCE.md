@@ -1767,4 +1767,7 @@ První společně potvrzené destinace v pořadí výroby:
 1753. Freudenstadt – Kreisstadt Landkreis Freudenstadt a největší město okresu, známé rozlehlým historickým tržištěm, charakteristickou arkádovou zástavbou a turistickým zázemím v severním Černém lese
 1754. Horb am Neckar – druhé největší město Landkreis Freudenstadt, historické město na Neckaru s malebným starým centrem, kolegiátním kostelem a dominantou Schurkenturm
 1755. Baiersbronn – třetí největší obec Landkreis Freudenstadt, známé horské a turistické středisko v Černém lese s rozsáhlými pěšími trasami a vyhlášenou gastronomií
+1756. Rastatt – Kreisstadt Landkreis Rastatt a největší město okresu, barokní rezidenční centrum s markraběcím zámkem, historickým jádrem a významnou kulturní i správní funkcí
+1757. Gaggenau – druhé největší město Landkreis Rastatt, průmyslové město v údolí Murg s automobilovou tradicí, muzeem Unimog a blízkostí přírodních tras Černého lesa
+1758. Bühl – třetí největší město Landkreis Rastatt, historické centrum na okraji Horního Rýna známé vinařstvím, ovocnářstvím a zachovalým městským jádrem
 <!-- SEQUENCE_END -->
