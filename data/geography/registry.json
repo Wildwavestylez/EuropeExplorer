@@ -1,7 +1,7 @@
 {
-  "registry_version": 1060,
+  "registry_version": 1061,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T02:34:59.690Z",
+  "updated_at": "2026-12-17T03:16:07.630Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38436,6 +38436,51 @@
       ],
       "editorial_notes": "Samostatná horská obec a kulturní krajina na slunné plošině nad Ennstalem pod jižní stěnou Dachsteinu. Reprezentativní mapový bod: obecní centrum u evangelického kostela, 47.4218,13.6550; zoom 14. Jižní stěna Dachsteinu je přírodní památka a skalní stěna vysoká přes 850 m. Steinerweg, klasická přímá lezecká linie, byla poprvé přelezena bratry Steinerovými roku 1909. Ramsau je alpské centrum turistiky, lezení a běžeckého lyžování; místní evangelický kostel představuje kulturní a náboženské dědictví. Hero fotografie: Ramsau Blick auf den Dachstein.jpg, oursana, Wikimedia Commons, CC0 1.0. Zdroje: https://www.dachsteinrundwanderweg.at/en/tours/Steinerweg_tour_13548 ; https://commons.wikimedia.org/wiki/File:Ramsau_am_Dachstein_-_Dachsteins%C3%BCdwand_(a).JPG ; https://commons.wikimedia.org/wiki/File:Ramsau_Blick_auf_den_Dachstein.jpg",
       "created_from": "SEO_SEQUENCE.md item 584; seven-language city landing page"
+    },
+    {
+      "id": "at-hohensalzburg",
+      "name": "Festung Hohensalzburg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hohensalzburg",
+      "source_file": "functions/[lang]/places/austria/hohensalzburg.js",
+      "coordinates": {
+        "lat": 47.795,
+        "lon": 13.04775
+      },
+      "parent_id": "at-salzburg",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pevnost Hohensalzburg",
+        "de": "Festung Hohensalzburg",
+        "en": "Hohensalzburg Fortress",
+        "es": "Fortaleza de Hohensalzburg",
+        "fr": "Forteresse de Hohensalzburg",
+        "it": "Fortezza Hohensalzburg",
+        "nl": "Vesting Hohensalzburg"
+      },
+      "aliases": [
+        "Hohensalzburg Fortress",
+        "Festung Hohensalzburg",
+        "Hohensalzburg"
+      ],
+      "editorial_notes": "Monumentální pevnost nad historickým Salcburkem; stavba zahájena roku 1077 pod arcibiskupem Gebhardem, výrazné rozšíření kolem roku 1500 za Leonharda von Keutschach. Místní landmark cluster města Salzburg.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1053
