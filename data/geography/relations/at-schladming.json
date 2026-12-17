@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-schladming",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße a Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 44
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "de": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße und Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 44
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "en": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta High Alpine Road and Kölnbrein Dam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 44
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "es": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Carretera alpina de Malta y presa de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 44
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Route alpine de Malta et barrage de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 44
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "it": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Strada alpina di Malta e diga di Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 44
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße en Kölnbreindam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 44
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      }
+    ]
+  }
+}

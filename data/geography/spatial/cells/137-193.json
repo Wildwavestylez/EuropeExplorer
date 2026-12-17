@@ -504,6 +504,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-schladming",
+      "name": "Schladming",
+      "route": "/places/austria/schladming",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.39164,
+        "lon": 13.68673
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schladming",
+        "de": "Schladming",
+        "en": "Schladming",
+        "es": "Schladming",
+        "fr": "Schladming",
+        "it": "Schladming",
+        "nl": "Schladming"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-st-georgen-im-attergau",
       "name": "St. Georgen im Attergau",
       "route": "/places/austria/st-georgen-im-attergau",
