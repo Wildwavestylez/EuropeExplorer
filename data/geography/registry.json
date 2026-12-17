@@ -1,7 +1,7 @@
 {
   "registry_version": 1082,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T00:00:00Z",
+  "updated_at": "2026-12-17T08:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39262,6 +39262,59 @@
       ],
       "editorial_notes": "Samostatná společná přírodní destinace pro jezerní krajinu Mattsee a Obertrumer See v Salzburg Seenland, nikoli duplicitní městská stránka Mattsee. Mattsee má rozlohu cca 3,58 km² a max. hloubku 42,3 m, Obertrumer See cca 4,74–4,8 km² a max. hloubku 36,3 m; obě jezera leží přibližně v 502,8 m n. m. a jsou pozůstatky ledovcového jezera formovaného ústupem Salzachského ledovce. Mattsee je historické městečko s kolegiátním kostelem sv. Michaela, klášterní institucí založenou kolem roku 770 Tassilem III. a Schlossbergem se zámkem, jehož počátky jsou kolem 1100. Zámek byl prodán salcburskému arcibiskupství roku 1398; obec jej získala roku 1949 a renovace začala 1996. Výletní loď spojuje Mattsee a Obertrumer See; motorové čluny jsou na Trumer Seen zakázány. Břehy zahrnují koupací místa, rákosiny, louky a mokřady s přírodní hodnotou. Reprezentativní bod 47.9678,13.1052 je v oblasti Mattsee a mapový zoom 12 pokrývá dvojici jezer. Hero fotografie: Aerial image of the Trumer Seen (view from the southwest).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, originální rozměr 4400×3400. Zdroje: Land Salzburg – Obertrumer See geografie https://www.salzburg.gv.at/themen/wasser/see/obertrumersee3d ; Land Salzburg – publikace Die großen Seen Salzburgs https://salzburg.gv.at/umweltnaturwasser_/Documents/Publikationen%20Wasser/Pub-Seen/Die_gro%C3%9Fen_Seen_Salzburgs.pdf ; Marktgemeinde Mattsee – historie https://www.mattsee.salzburg.at/Geschichte_Mattsees_1 ; Salzburg Seenland – Mattsee a jezera https://www.salzburger-seenland.at/en/our-lakes/mattsee/ ; Schloss Mattsee https://www.salzburger-seenland.at/en/seenland-highlights/mattsee-castle ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Trumer_Seen_%28view_from_the_southwest%29.jpg",
       "created_from": "SEO_SEQUENCE.md item 604; seven-language shared lake landscape landing page"
+    },
+    {
+      "id": "at-anif",
+      "name": "Schloss Anif",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/anif",
+      "source_file": "functions/[lang]/places/austria/anif.js",
+      "coordinates": {
+        "lat": 47.745,
+        "lon": 13.070278
+      },
+      "parent_id": "at-salzburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Anif",
+        "de": "Wasserschloss Anif",
+        "en": "Anif Water Castle",
+        "es": "Castillo de Anif",
+        "fr": "Château d’Anif",
+        "it": "Castello di Anif",
+        "nl": "Waterburcht Anif"
+      },
+      "aliases": [
+        "Schloss Anif",
+        "Wasserschloss Anif",
+        "Anif Water Castle",
+        "Anif Palace",
+        "Zámek Anif"
+      ],
+      "sources": [
+        "https://www.anif.info/en/activities/all-activities/activity-detail/anif-water-castle/",
+        "https://www.euregio-salzburg.info/objekt/wasserschloss-anif/",
+        "https://commons.wikimedia.org/wiki/File:Anif-04-Schloss_bei_Salzburg-1987-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page v salcburském lokálním landmark clusteru. Vodní zámek v umělém jezírku; historický správní dvůr doložen od 14. století, zámek v 16. století, kolem 1530 udělován jako arcibiskupské léno; 1689 akvizice Johannem Ernstem von Thunem; 1693–1807/1811 letní sídlo biskupů Chiemsee; 1837 koupě Aloisem von Arco-Stepperg; novogotická přestavba 1838–1848 dle anglických vzorů; tři křídla, nádvoří, někdejší lodní přístav a sloupová galerie k vodě. Soukromé vlastnictví, interiéry nejsou veřejně přístupné; park se mimořádně otevírá na Corpus Christi a 8. prosince. Souřadnice: 47.745, 13.070278. Hero photo: Anif-04-Schloss bei Salzburg-1987-gje.jpg, Gerd Eichmann, CC BY-SA 4.0. Zdroje: obec Anif, Euregio Salzburg/Bundesdenkmalamt, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 605; seven-language landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1056
