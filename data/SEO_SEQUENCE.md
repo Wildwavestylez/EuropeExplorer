@@ -1801,4 +1801,6 @@ První společně potvrzené destinace v pořadí výroby:
 1787. Gelnhausen – Kreisstadt Main-Kinzig-Kreis, Barbarossastadt s mimořádně zachovalým středověkým centrem, hrázděnými domy, císařským palácem a kostelem Marienkirche
 1788. Maintal – největší město Main-Kinzig-Kreis, městské centrum na soutoku metropolitního zázemí Frankfurtu a Hanau, s polohou u řeky Mohan a zelenými říčními oblastmi
 1789. Bruchköbel – třetí největší město Main-Kinzig-Kreis, historické centrum s hrázděnými domy, starou radnicí a příjemným městským prostředím v blízkosti Hanau
+1790. Hanau – samostatné statutární město v Regierungsbezirk Darmstadt, město bratří Grimmů s historickým centrem, zámkem Philippsruhe, kulturními památkami a polohou na Mohanu
+1791. Offenbach am Main – samostatné statutární město v Regierungsbezirk Darmstadt, kreativní a průmyslové centrum s tradicí kožedělnictví, zámkem Isenburg, muzei a nábřežím Mohanu
 <!-- SEQUENCE_END -->
