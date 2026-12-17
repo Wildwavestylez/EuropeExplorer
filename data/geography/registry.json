@@ -38203,6 +38203,54 @@
         "Trieben, Austria"
       ],
       "editorial_notes": "Historische Stadtgemeinde im Paltental, Steiermark. 1160 urkundliche Erwähnung einer Andreaskapelle, 1171 Kirche; Kirche und Hof gehörten jahrhundertelang zum Benediktinerstift Admont. Hammerwerke und Hammerherrnhaus prägten die örtliche Eisenverarbeitung; 1871 Umgestaltung des Hammerwerks zu einem Schwarz- und Weißblechwerk. Stadtzentrum 47.48716,14.47186. Hero image Wikimedia Commons Trieben - neue Pfarrkirche.JPG by Bwag, CC BY-SA 4.0. Sources: https://www.trieben.net/ueber-trieben/ ; https://www.trieben.net/kirchen-pfarraemter/ ; https://commons.wikimedia.org/wiki/File:Trieben_-_neue_Pfarrkirche.JPG"
+    },
+    {
+      "id": "at-admont",
+      "name": "Admont",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/admont",
+      "source_file": "functions/[lang]/places/austria/admont.js",
+      "coordinates": {
+        "lat": 47.575176,
+        "lon": 14.463254
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Admont",
+        "de": "Admont",
+        "en": "Admont",
+        "es": "Admont",
+        "fr": "Admont",
+        "it": "Admont",
+        "nl": "Admont"
+      },
+      "aliases": [
+        "Admont",
+        "Marktgemeinde Admont",
+        "Stift Admont",
+        "Admont Abbey",
+        "Admont, Styria",
+        "Admont, Steiermark",
+        "Admont, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Liezen ve Štýrsku. Admont leží v údolí Enns u vstupu do Gesäuse; benediktinské opatství založil roku 1074 salcburský arcibiskup Gebhard, knihovní sál navrhl Josef Hueber a knihovna přežila požár roku 1865. Vlastní sedmijazyčná landing page, globální scope.",
+      "created_from": "SEO_SEQUENCE.md item 578; seven-language historical city landing page"
     }
   ],
   "version": 1051
