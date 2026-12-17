@@ -34,13 +34,13 @@ test('public localized SEO HTML is cached before downstream Pages Functions run'
     const first = await onRequest(context(url))
     await Promise.all(pending)
 
-    assert.equal(first.headers.get('cache-control'), 'no-store, no-cache, must-revalidate, max-age=0')
+    assert.equal(first.headers.get('cache-control'), 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800')
     assert.match(await first.text(), /data-website-id=/)
     assert.equal(downstreamCalls, 1)
     assert.equal(entries.size, 1)
 
     const stored = [...entries.values()][0]
-    assert.equal(stored.headers.get('cache-control'), 'public, max-age=0, s-maxage=900')
+    assert.equal(stored.headers.get('cache-control'), 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800')
 
     const second = await onRequest({
       request: new Request(url),
@@ -49,12 +49,18 @@ test('public localized SEO HTML is cached before downstream Pages Functions run'
       }
     })
     assert.match(await second.text(), /SEO page/)
-    assert.equal(second.headers.get('cache-control'), 'no-store, no-cache, must-revalidate, max-age=0')
+    assert.equal(second.headers.get('cache-control'), 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800')
     assert.equal(downstreamCalls, 1)
 
     await onRequest(context('https://europe-explorer.org/de/places/austria/wels', new Headers({ cookie: 'session=private' })))
     assert.equal(downstreamCalls, 2, 'cookie-bearing requests must bypass the shared cache')
     assert.equal(entries.size, 1)
+
+    await onRequest(context('https://europe-explorer.org/de/places/austria/salzburg', new Headers({ authorization: 'Bearer private' })))
+    assert.equal(downstreamCalls, 3, 'authorized requests must bypass shared cache')
+    await onRequest(context('https://branch.europe-explorer.pages.dev/de/places/austria/linz'))
+    assert.equal(downstreamCalls, 4, 'Pages preview hosts must bypass shared cache')
+    assert.equal(entries.size, 1, 'preview and authenticated responses must not be stored')
   } finally {
     if (previousCaches === undefined) delete globalThis.caches
     else globalThis.caches = previousCaches
