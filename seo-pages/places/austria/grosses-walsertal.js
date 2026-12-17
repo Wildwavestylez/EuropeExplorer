@@ -7,6 +7,7 @@ const CENTER = { lat: '47.2350', lon: '9.9250', zoom: '10' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/vorarlberg'
+// Verified Wikimedia panorama from Alpe Steris; credit and CC BY-SA 4.0 attribution are rendered on-page.
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gro%C3%9Fes_Walsertal.jpg?width=1280',
   filePage: 'https://commons.wikimedia.org/wiki/File:Gro%C3%9Fes_Walsertal.jpg',
