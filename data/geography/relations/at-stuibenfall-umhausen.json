@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz a Piburger See – historická obec a horské jezero",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 9
+      },
+      {
         "id": "at-soelden",
         "name": "Sölden",
         "route": "/places/austria/soelden",
@@ -17,6 +25,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 20
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "at-pitztal-pitztaler-gletscher",
@@ -27,47 +43,39 @@
         "distance_km": 23
       },
       {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "at-innsbruck",
-        "name": "Innsbruck",
-        "route": "/places/austria/innsbruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-schwaz",
-        "name": "Schwaz",
-        "route": "/places/austria/schwaz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
-      },
-      {
-        "id": "at-krimmler-wasserfaelle",
-        "name": "Krimmelské vodopády a Krimmler Achental",
-        "route": "/places/austria/krimmler-wasserfaelle",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 93
       }
     ],
     "de": [
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz und Piburger See – historischer Ort und Bergsee",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 9
+      },
       {
         "id": "at-soelden",
         "name": "Sölden",
@@ -83,6 +91,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 20
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "at-pitztal-pitztaler-gletscher",
@@ -93,47 +109,39 @@
         "distance_km": 23
       },
       {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "at-innsbruck",
-        "name": "Innsbruck",
-        "route": "/places/austria/innsbruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-schwaz",
-        "name": "Schwaz",
-        "route": "/places/austria/schwaz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
-      },
-      {
-        "id": "at-krimmler-wasserfaelle",
-        "name": "Krimmler Wasserfälle und Krimmler Achental",
-        "route": "/places/austria/krimmler-wasserfaelle",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 93
       }
     ],
     "en": [
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz and Lake Piburger See – historic village and mountain lake",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 9
+      },
       {
         "id": "at-soelden",
         "name": "Sölden",
@@ -149,6 +157,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 20
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "at-pitztal-pitztaler-gletscher",
@@ -159,47 +175,39 @@
         "distance_km": 23
       },
       {
+        "id": "at-stubaital",
+        "name": "Stubai Valley",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "at-innsbruck",
-        "name": "Innsbruck",
-        "route": "/places/austria/innsbruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-schwaz",
-        "name": "Schwaz",
-        "route": "/places/austria/schwaz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
-      },
-      {
-        "id": "at-krimmler-wasserfaelle",
-        "name": "Krimml Waterfalls and Krimmler Achental",
-        "route": "/places/austria/krimmler-wasserfaelle",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 93
       }
     ],
     "es": [
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz y Piburger See – pueblo histórico y lago alpino",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 9
+      },
       {
         "id": "at-soelden",
         "name": "Sölden",
@@ -215,6 +223,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 20
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "at-pitztal-pitztaler-gletscher",
@@ -225,47 +241,39 @@
         "distance_km": 23
       },
       {
+        "id": "at-stubaital",
+        "name": "Valle de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "at-innsbruck",
-        "name": "Innsbruck",
-        "route": "/places/austria/innsbruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-schwaz",
-        "name": "Schwaz",
-        "route": "/places/austria/schwaz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
-      },
-      {
-        "id": "at-krimmler-wasserfaelle",
-        "name": "Cascadas de Krimml y Krimmler Achental",
-        "route": "/places/austria/krimmler-wasserfaelle",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 93
       }
     ],
     "fr": [
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz et Piburger See – village historique et lac alpin",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 9
+      },
       {
         "id": "at-soelden",
         "name": "Sölden",
@@ -281,6 +289,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 20
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "at-pitztal-pitztaler-gletscher",
@@ -291,47 +307,39 @@
         "distance_km": 23
       },
       {
+        "id": "at-stubaital",
+        "name": "Vallée de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "at-innsbruck",
-        "name": "Innsbruck",
-        "route": "/places/austria/innsbruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-schwaz",
-        "name": "Schwaz",
-        "route": "/places/austria/schwaz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
-      },
-      {
-        "id": "at-krimmler-wasserfaelle",
-        "name": "Cascades de Krimml et Krimmler Achental",
-        "route": "/places/austria/krimmler-wasserfaelle",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 93
       }
     ],
     "it": [
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz e Piburger See – borgo storico e lago alpino",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 9
+      },
       {
         "id": "at-soelden",
         "name": "Sölden",
@@ -347,6 +355,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 20
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "at-pitztal-pitztaler-gletscher",
@@ -357,47 +373,39 @@
         "distance_km": 23
       },
       {
+        "id": "at-stubaital",
+        "name": "Valle dello Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "at-innsbruck",
-        "name": "Innsbruck",
-        "route": "/places/austria/innsbruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-schwaz",
-        "name": "Schwaz",
-        "route": "/places/austria/schwaz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
-      },
-      {
-        "id": "at-krimmler-wasserfaelle",
-        "name": "Cascate di Krimml e Krimmler Achental",
-        "route": "/places/austria/krimmler-wasserfaelle",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 93
       }
     ],
     "nl": [
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz en Piburger See – historisch dorp en bergmeer",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 9
+      },
       {
         "id": "at-soelden",
         "name": "Sölden",
@@ -415,6 +423,14 @@
         "distance_km": 20
       },
       {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "at-pitztal-pitztaler-gletscher",
         "name": "Pitztal en de Pitztalgletsjer",
         "route": "/places/austria/pitztal-pitztaler-gletscher",
@@ -423,44 +439,28 @@
         "distance_km": 23
       },
       {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "at-innsbruck",
-        "name": "Innsbruck",
-        "route": "/places/austria/innsbruck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-schwaz",
-        "name": "Schwaz",
-        "route": "/places/austria/schwaz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
-      },
-      {
-        "id": "at-krimmler-wasserfaelle",
-        "name": "Krimmler Wasserfälle en Krimmler Achental",
-        "route": "/places/austria/krimmler-wasserfaelle",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 93
       }
     ]
   }

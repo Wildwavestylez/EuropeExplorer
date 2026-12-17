@@ -62,6 +62,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-nassereith",
+      "name": "Nassereith",
+      "route": "/places/austria/nassereith",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.30793,
+        "lon": 10.85148
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nassereith",
+        "de": "Nassereith",
+        "en": "Nassereith",
+        "es": "Nassereith",
+        "fr": "Nassereith",
+        "it": "Nassereith",
+        "nl": "Nassereith"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-oetz-piburger-see",
+      "name": "Oetz a Piburger See – historická obec a horské jezero",
+      "route": "/places/austria/oetz-piburger-see",
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.195,
+        "lon": 10.894
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oetz a Piburger See – historická obec a horské jezero",
+        "de": "Oetz und Piburger See – historischer Ort und Bergsee",
+        "en": "Oetz and Lake Piburger See – historic village and mountain lake",
+        "es": "Oetz y Piburger See – pueblo histórico y lago alpino",
+        "fr": "Oetz et Piburger See – village historique et lac alpin",
+        "it": "Oetz e Piburger See – borgo storico e lago alpino",
+        "nl": "Oetz en Piburger See – historisch dorp en bergmeer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-reutte",
       "name": "Reutte",
       "route": "/places/austria/reutte",
