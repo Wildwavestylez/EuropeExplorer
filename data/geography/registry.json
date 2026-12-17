@@ -1,7 +1,7 @@
 {
-  "registry_version": 1118,
+  "registry_version": 1119,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T17:30:00Z",
+  "updated_at": "2026-12-17",
   "supported_languages": [
     "cs",
     "de",
@@ -10988,6 +10988,56 @@
       "parent_id": "at-koetschach-mauthen",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-mayrhofen",
+      "name": "Mayrhofen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mayrhofen",
+      "source_file": "seo-pages/places/austria/mayrhofen.js",
+      "coordinates": {
+        "lat": 47.1677,
+        "lon": 11.8653
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mayrhofen",
+        "de": "Mayrhofen",
+        "en": "Mayrhofen",
+        "es": "Mayrhofen",
+        "fr": "Mayrhofen",
+        "it": "Mayrhofen",
+        "nl": "Mayrhofen"
+      },
+      "aliases": [
+        "Mayrhofen im Zillertal",
+        "Mayrhofen-Hippach",
+        "Mayrhofen, Tirol, Austria"
+      ],
+      "sources": [
+        "https://www.mayrhofen.gv.at/Unser_Mayrhofen/Wissenswertes/Kurzbeschreibung",
+        "https://www.mayrhofen.at/en/region/villages/mayrhofen",
+        "https://www.mayrhofen.at/en/pages/historic-buildings",
+        "https://www.zillertal.at/en/the-zillertal/zillertal-at-a-glance/mayrhofen-hippach",
+        "https://commons.wikimedia.org/wiki/File:Mayrhofen_im_Zillertal01.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page Mayrhofen, horské město v horním Zillertalu (Tyrolsko, okres Schwaz), přibližně 630 m n. m. Význam jako turistický výchozí bod do čtyř bočních údolí Zillergrund, Stilluptal, Zemmgrund a Tuxertal, panorama Zillertalských a Tuxských Alp, lanovky Penkenbahn a Ahornbahn. Místní historie a historické stavby: Gemeindehaus, alter Friedhof, Fischnallerhaus, Marienbrunnen, Musikpavillon, Penkenbahn; obecní projekt QR historických míst. Reprezentativní mapový bod 47.1677,11.8653, zoom 16. Hero fotografie Mayrhofen im Zillertal01.jpg, Nikater, Wikimedia Commons, public domain; pohled na Mayrhofen a hotel Alte Post u Marienbrunnen. Zdroje: obec Mayrhofen, Mayrhofen-Hippach Tourism, Zillertal Tourism, Wikimedia Commons."
     },
     {
       "id": "at-melk",
