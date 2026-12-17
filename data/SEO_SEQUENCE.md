@@ -602,7 +602,7 @@ První společně potvrzené destinace v pořadí výroby:
 585. Salcbursko – regionální rozcestník — HOTOVO
 586. Salzburg – hlavní město Salcburska; hlavní stránka se samostatnými podstránkami významných památek — HOTOVO
 587. Festung Hohensalzburg – samostatná podstránka Salzburgu — HOTOVO
-588. Schloss Hellbrunn – samostatná podstránka Salzburgu
+588. Schloss Hellbrunn – samostatná podstránka Salzburgu — HOTOVO
 589. Schloss Mirabell a Mirabellgarten – samostatná podstránka Salzburgu
 590. Salzburger Dom – samostatná podstránka Salzburgu
 591. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung
