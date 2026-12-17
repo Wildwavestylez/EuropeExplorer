@@ -1707,4 +1707,7 @@ První společně potvrzené destinace v pořadí výroby:
 1693. Heidenheim an der Brenz – Kreisstadt Landkreis Heidenheim, největší město okresu a významné průmyslové, kulturní i správní centrum na východním okraji Švábské Alby
 1694. Giengen an der Brenz – druhé největší město Landkreis Heidenheim, historické centrum na řece Brenz a tradiční regionální sídlo s významnou průmyslovou historií
 1695. Herbrechtingen – třetí největší město Landkreis Heidenheim, regionální centrum v údolí Brenz s historickými kořeny a blízkostí krajiny Švábské Alby
+1696. Ulm – samostatné statutární město a sídlo správy Alb-Donau-Kreis, významné historické a kulturní centrum na Dunaji s gotickým dómem a dochovaným starým městem
+1697. Ehingen (Donau) – největší město Alb-Donau-Kreis, historické centrum na Dunaji a významné správní, hospodářské i kulturní středisko jižní části okresu
+1698. Blaustein – druhé největší město Alb-Donau-Kreis, významné regionální sídlo v bezprostředním zázemí Ulmu s historickými kořeny a polohou na Dunaji
 <!-- SEQUENCE_END -->
