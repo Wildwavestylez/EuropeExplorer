@@ -1,7 +1,7 @@
 {
-  "registry_version": 1065,
+  "registry_version": 1066,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T03:49:21.623Z",
+  "updated_at": "2026-12-17T04:30:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -38582,6 +38582,59 @@
         "https://www.stadt-salzburg.at/fileadmin/imports/presseaussendungen/folder_mirabellgarten_aussen_00290216.pdf",
         "https://commons.wikimedia.org/wiki/File:Schloss_Mirabell_in_Salzburg.jpg",
         "https://whc.unesco.org/en/list/784/"
+      ]
+    },
+    {
+      "id": "at-salzburger-dom",
+      "name": "Salzburger Dom",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/salzburger-dom",
+      "source_file": "functions/[lang]/places/austria/salzburger-dom.js",
+      "coordinates": {
+        "lat": 47.797863,
+        "lon": 13.046908
+      },
+      "parent_id": "at-salzburg",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salcburský dóm",
+        "de": "Salzburger Dom",
+        "en": "Salzburg Cathedral",
+        "es": "Catedral de Salzburgo",
+        "fr": "Cathédrale de Salzbourg",
+        "it": "Duomo di Salisburgo",
+        "nl": "Salzburger Dom"
+      },
+      "aliases": [
+        "Salzburger Dom",
+        "Salzburg Cathedral",
+        "Salcburský dóm",
+        "Duomo di Salisburgo"
+      ],
+      "editorial_notes": "Samostatná stránka salcburské katedrály sv. Ruperta a Virgila, historicky navazující na chrám vysvěcený roku 774. Dnešní raně barokní dóm navrhl Santino Solari; základní kámen položil Markus Sittikus roku 1614 a Paris Lodron jej vysvětil roku 1628. Kupole byla poškozena bombardováním v roce 1944, obnovený chrám byl znovu vysvěcen 1959. Součást historického centra Salcburku zapsaného na UNESCO. Reprezentativní bod: 47.797863,13.046908, Domplatz. Fotografie: 20230610 Salzburger Dom.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "sources": [
+        "https://www.salzburg-dom.com/informationen/geschichte",
+        "https://www.salzburg.info/en/sights/churches-cemeteries/salzburger-cathedral",
+        "https://www.stadt-salzburg.at/index.php?id=47763",
+        "https://whc.unesco.org/en/list/784/",
+        "https://commons.wikimedia.org/wiki/File:20230610_Salzburger_Dom.jpg"
       ]
     }
   ],
