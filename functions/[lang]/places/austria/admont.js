@@ -10,7 +10,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Admont town and Benedictine abbey: seven localized SSR variants and map deep link.
 const PHOTO = {
   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Admont_-_Benediktinerstift.JPG?width=960",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Admont_-_Burgtor.JPG",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Admont_-_Benediktinerstift.JPG",
   "author": "C.Stadler/Bwag",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
