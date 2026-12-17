@@ -6,7 +6,6 @@ const COUNTRY_PATH = "/places/austria";
 const DESTINATION_ID = "at-fuschlsee";
 const CENTER = { lat: "47.8002", lon: "13.2997", zoom: "13" };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const COUNTRY_PATH = "/places/austria";
 const PHOTO = {
   src: "https://commons.wikimedia.org/wiki/Special:FilePath/Fuschl_am_See_%28DFdB%29.JPG?width=1600",
   filePage: "https://commons.wikimedia.org/wiki/File:Fuschl_am_See_%28DFdB%29.JPG",
