@@ -3,7 +3,7 @@ import { setRelationAssets } from './_lib/relations-loader.js'
 const UMAMI_ID = 'a2b9d8bc-8432-479e-9c6c-e7537194aa51'
 const UMAMI_SCRIPT = `<script defer src="https://cloud.umami.is/script.js" data-website-id="${UMAMI_ID}"></script>`
 const CONTROL_SCRIPT = '<script defer src="/umami-control.js"></script>'
-const SEO_HTML_CACHE_TTL = 900
+const SEO_HTML_CACHE_CONTROL = 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800'
 const SEO_HTML_PATH = /^\/(?:cs|de|en|es|fr|it|nl)\/places\/.+/
 
 function withPreviewNoIndex(response) {
@@ -16,7 +16,7 @@ function withPreviewNoIndex(response) {
   })
 }
 
-function withHtmlBody(body, response, cacheStatus) {
+function withHtmlBody(body, response, cacheStatus, isPublicSeoResponse = false) {
   const headers = new Headers(response.headers)
   // Keep the existing browser revalidation policy for every HTML response.
   headers.set('cache-control', 'no-store, no-cache, must-revalidate, max-age=0')
@@ -35,7 +35,7 @@ function withHtmlBody(body, response, cacheStatus) {
 
 function cacheableCopy(response) {
   const headers = new Headers(response.headers)
-  headers.set('cache-control', `public, max-age=0, s-maxage=${SEO_HTML_CACHE_TTL}`)
+  headers.set('cache-control', SEO_HTML_CACHE_CONTROL)
   headers.delete('pragma')
   headers.delete('expires')
   headers.delete('set-cookie')
@@ -95,7 +95,7 @@ export async function onRequest(context) {
   let html = await response.text()
   const headEnd = html.search(/<\/head\s*>/i)
   if (headEnd < 0) {
-    const output = withHtmlBody(html, response, cacheStatus)
+    const isPublicSeoResponse = isPublicSeoGet && !response.headers.has('set-cookie')\n    const output = withHtmlBody(html, response, cacheStatus, isPublicSeoResponse)
     return isPagesPreview ? withPreviewNoIndex(output) : output
   }
 
@@ -108,7 +108,7 @@ export async function onRequest(context) {
   if (!hasUmami) additions += UMAMI_SCRIPT
 
   if (additions) html = html.slice(0, headEnd) + additions + html.slice(headEnd)
-  const output = withHtmlBody(html, response, cacheStatus)
+  const isPublicSeoResponse = isPublicSeoGet && !response.headers.has('set-cookie')\n  const output = withHtmlBody(html, response, cacheStatus, isPublicSeoResponse)
 
   if (cache && cacheKey && typeof cache.put === 'function' && !response.headers.has('set-cookie')) {
     try {
