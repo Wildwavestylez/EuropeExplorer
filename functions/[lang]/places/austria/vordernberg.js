@@ -3,9 +3,9 @@ import destinationPhotoIndex from '../../../../data/geography/destination-photos
 import { getDestinationRelations } from '../../../_lib/relations-loader.js'
 
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/austria/trofaiach'
-const DESTINATION_ID = 'at-trofaiach'
-const CENTER = { lat: '47.424843', lon: '15.009808', zoom: '16' }
+const SLUG = '/places/austria/vordernberg'
+const DESTINATION_ID = 'at-vordernberg'
+const CENTER = { lat: '47.4869', lon: '14.9946', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Vordernberg historic town on the Styrian Iron Road: seven localized SSR variants and map deep link.
 const PHOTO = {
