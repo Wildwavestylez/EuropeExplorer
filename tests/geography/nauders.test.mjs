@@ -17,6 +17,7 @@ function extractStory(html) {
   return match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 }
 test('Nauders renders the seven-language destination contract, castle photograph and map focus', async () => {
+  // The main-branch geography workflow creates the destination relation shard before this focused test runs.
   assert.ok(destination)
   assert.equal(destination.country_code, 'AT')
   assert.equal(destination.type, 'city')
