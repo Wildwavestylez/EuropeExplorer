@@ -8,11 +8,11 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/salzburg'
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Burg_Kaprun.jpg/960px-Burg_Kaprun.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Burg_Kaprun.jpg',
-  author: 'Friedrich Fr√∂bel',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/3.0/',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Burg_Kaprun_001.jpg/960px-Burg_Kaprun_001.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Burg_Kaprun_001.jpg',
+  author: 'Edelmauswaldgeist',
+  license: 'CC0 1.0',
+  licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.en',
   width: 960,
   height: 720
 }
@@ -32,7 +32,7 @@ nl:{locale:'nl_AT',country:'Oostenrijk',region:'Salzburgerland',title:'Kaprun ‚Ä
 }
 
 function mapUrl(lang) {
-  return '/' + lang + '/?' + new URLSearchParams({ view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang }).toString()
+  return '/?' + new URLSearchParams({ view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang }).toString()
 }
 
 export async function onRequestGet({ params }) {
