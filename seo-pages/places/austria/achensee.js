@@ -26,3 +26,5 @@ export function renderAchensee(lang='en'){
  return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
 }
 export default {fetch(request){const url=new URL(request.url);const match=url.pathname.match(/^\/(cs|de|en|es|fr|it|nl)\/places\/austria\/achensee\/?$/);if(!match)return new Response('Not found',{status:404});return renderAchensee(match[1])}}
+
+export async function onRequest({request}){const url=new URL(request.url);const match=url.pathname.match(/^\/(cs|de|en|es|fr|it|nl)\/places\/austria\/achensee\/?$/);if(!match)return new Response('Not found',{status:404});return renderAchensee(match[1])}
