@@ -1,7 +1,7 @@
 {
-  "registry_version": 1083,
+  "registry_version": 1084,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T08:25:00Z",
+  "updated_at": "2026-12-17T08:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -519,6 +519,59 @@
       ],
       "editorial_notes": "Samostatná městská destinace Marktgemeinde Andorf v údolí řeky Pram v okrese Schärding, Horní Rakousko; parent_id=null, discovery_scope=global. Reprezentativní bod města: farní kostel sv. Štěpána, 48.371525, 13.577788; mapový výřez 48.371525, 13.577788, zoom 16. První doložená písemná zmínka o Andorfu a podobě názvu Ammandorf pochází z roku 1126. Obec byla povýšena na tržní městečko roku 1951. Farní kostel sv. Štěpána má gotický chór a spodní část věže; barokní loď postavil Georg Türk ze Schärdingu v letech 1760–1762. Innviertler Freilichtmuseum Brunnbauerhof se nachází v části Großpichl, na adrese Großpichl 4. Jde o typický čtyřstranný statek Innviertelu, jehož nejstarší část je starší než 200 let a zachovala se téměř v nezměněném stavebním stavu. V roce 1994 se stal prvním skanzenem Innviertelu a je součástí Pramtaler Museumsstraße. Hero fotografie: Andorf - Pfarrkirche.JPG, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 3.0 AT, 1280×905. Zdroje: Marktgemeinde Andorf – Geschichte, https://www.andorf.ooe.gv.at/Andorfer_Vielfalt/Wissenswert/Geschichte ; Marktgemeinde Andorf – Zeittafel, https://www.andorf.ooe.gv.at/Zeittafel ; Marktgemeinde Andorf – Innviertler Freilichtmuseum Brunnbauerhof, https://www.andorf.ooe.gv.at/Kultur_Tourismus/Sehenswert_bestaunen/Brunnbauerhof ; Tourismusverein Andorf, https://tourismus-andorf.at/ ; Land Oberösterreich – Andorf, https://www2.land-oberoesterreich.gv.at/internetgeschichte/InternetGeschichteTortsgemeindedetailSuchenListe.jsp?gemcan=20602 ; Bundesdenkmalamt – Denkmalliste Oberösterreich 2025, https://www.bda.gv.at/dam/jcr:620622dd-6804-4974-bd0e-d9769d180e33/_Ober%C3%B6sterreich_DML_2025.pdf ; Wikimedia Commons – Andorf - Pfarrkirche.JPG, https://commons.wikimedia.org/wiki/File:Andorf_-_Pfarrkirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 544; seven-language city landing page"
+    },
+    {
+      "id": "at-anif",
+      "name": "Schloss Anif",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/anif",
+      "source_file": "functions/[lang]/places/austria/anif.js",
+      "coordinates": {
+        "lat": 47.745,
+        "lon": 13.070278
+      },
+      "parent_id": "at-salzburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Anif",
+        "de": "Wasserschloss Anif",
+        "en": "Anif Water Castle",
+        "es": "Castillo de Anif",
+        "fr": "Château d’Anif",
+        "it": "Castello di Anif",
+        "nl": "Waterburcht Anif"
+      },
+      "aliases": [
+        "Schloss Anif",
+        "Wasserschloss Anif",
+        "Anif Water Castle",
+        "Anif Palace",
+        "Zámek Anif"
+      ],
+      "sources": [
+        "https://www.anif.info/en/activities/all-activities/activity-detail/anif-water-castle/",
+        "https://www.euregio-salzburg.info/objekt/wasserschloss-anif/",
+        "https://commons.wikimedia.org/wiki/File:Anif-04-Schloss_bei_Salzburg-1987-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page v salcburském lokálním landmark clusteru. Vodní zámek v umělém jezírku; historický správní dvůr doložen od 14. století, zámek v 16. století, kolem 1530 udělován jako arcibiskupské léno; 1689 akvizice Johannem Ernstem von Thunem; 1693–1807/1811 letní sídlo biskupů Chiemsee; 1837 koupě Aloisem von Arco-Stepperg; novogotická přestavba 1838–1848 dle anglických vzorů; tři křídla, nádvoří, někdejší lodní přístav a sloupová galerie k vodě. Soukromé vlastnictví, interiéry nejsou veřejně přístupné; park se mimořádně otevírá na Corpus Christi a 8. prosince. Souřadnice: 47.745, 13.070278. Hero photo: Anif-04-Schloss bei Salzburg-1987-gje.jpg, Gerd Eichmann, CC BY-SA 4.0. Zdroje: obec Anif, Euregio Salzburg/Bundesdenkmalamt, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 605; seven-language landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "at-annaberg",
@@ -2124,6 +2177,50 @@
       "editorial_notes": "Samostatná městská destinace (Marktgemeinde) ve východním Štýrsku, hospodářské středisko horního údolí Feistritz; není mateřskou stránkou pro okolní obce ani pro místní památky. Trh je písemně doložen roku 1265, privilegium získal roku 1330. Obchodní centrum s týdenními, obilnými a dobytčími trhy; kolem roku 1750 zde bylo 51 řemeslných provozů včetně 16 tkalcoven, místní Weberzunft tradici uchovává. Farní kostel sv. Petra a Pavla je doložen roku 1295 a přestavěn 1709–1715. Schloss Birkenstein vznikl v polovině 16. století z několika měšťanských domů. Feistritztalbahn z Weizu byla otevřena 14. 12. 1911. Reprezentativní mapový bod: Hauptplatz, 47.35457,15.69367, zoom 16. Hero fotografie: Birkfeld with church from gallow.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 3.0 AT, 4928×3264. Zdroje: https://birkfeld.at/sites/birkfeld ; https://birkfeld.at/sites/pfarrkirche-birkfeld ; https://birkfeld.at/wirtschaft-und-tourismus/ausflugsziele/schloesser/schloss-birkenstein ; https://oststeiermark.at/gemeinde/birkfeld/ ; https://www.umwelt.steiermark.at/cms/beitrag/10025605/686638/ ; https://www.dokumentationszentrum-eisenbahnforschung.org/feistritztalbahn ; https://commons.wikimedia.org/wiki/File:Birkfeld_with_church_from_gallow.jpg",
       "created_from": "SEO_SEQUENCE.md item 424; seven-language city landing page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-bischofshofen",
+      "name": "Bischofshofen",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bischofshofen",
+      "source_file": "functions/[lang]/places/austria/bischofshofen.js",
+      "coordinates": {
+        "lat": 47.4167,
+        "lon": 13.2167
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bischofshofen",
+        "de": "Bischofshofen",
+        "en": "Bischofshofen",
+        "es": "Bischofshofen",
+        "fr": "Bischofshofen",
+        "it": "Bischofshofen",
+        "nl": "Bischofshofen"
+      },
+      "aliases": [
+        "Bischofshofen",
+        "Stadt Bischofshofen",
+        "Bischofshofen, Salzburg",
+        "Bischofshofen, Austria"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Pongau, Salcbursko, globální discovery scope. Archeologické osídlení Götschenbergu a počátky zpracování mědi přibližně před 5000 lety; keltské a římské stopy včetně nálezů v centru. Cella Maximiliana, první klášter Pongau, založena sv. Rupertem kolem 711/712. Historické jádro kolem farního kostela sv. Maxmiliána, Frauenkirche, Georgikirche, Kastenturm a Kastenhof. Železniční rozvoj od 1875; městský status 24. 9. 2000; Four Hills Tournament a skokanský areál. Mapový bod 47.4167,13.2167, zoom 16. Hero fotografie: Pfarrkirche Bischofshofen - Kirche und Kastenturm.jpg, Luckyprof, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bischofshofen.at/Die_Geschichte_von_Bischofshofen ; https://www.visit-bischofshofen.at/en/region/our-city/ ; https://www.euregio-salzburg.info/objekt/bischofshofen/ ; https://commons.wikimedia.org/wiki/File:Pfarrkirche_Bischofshofen_-_Kirche_und_Kastenturm.jpg"
     },
     {
       "id": "at-bleiburg",
@@ -9403,6 +9500,52 @@
       "created_from": "SEO_SEQUENCE.md item 499; seven-language city landing page"
     },
     {
+      "id": "at-mattsee-obertrumer-see",
+      "name": "Mattsee a Obertrumer See",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mattsee-obertrumer-see",
+      "source_file": "functions/[lang]/places/austria/mattsee-obertrumer-see.js",
+      "coordinates": {
+        "lat": 47.9678,
+        "lon": 13.1052
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mattsee a Obertrumer See",
+        "de": "Mattsee und Obertrumer See",
+        "en": "Lake Mattsee and Obertrumer See",
+        "es": "Mattsee y Obertrumer See",
+        "fr": "Mattsee et Obertrumer See",
+        "it": "Mattsee e Obertrumer See",
+        "nl": "Mattsee en Obertrumer See"
+      },
+      "aliases": [
+        "Mattsee",
+        "Obertrumer See",
+        "Trumer Seen",
+        "Mattsee Obertrumer See",
+        "Salzburg Seenland lakes"
+      ],
+      "editorial_notes": "Samostatná společná přírodní destinace pro jezerní krajinu Mattsee a Obertrumer See v Salzburg Seenland, nikoli duplicitní městská stránka Mattsee. Mattsee má rozlohu cca 3,58 km² a max. hloubku 42,3 m, Obertrumer See cca 4,74–4,8 km² a max. hloubku 36,3 m; obě jezera leží přibližně v 502,8 m n. m. a jsou pozůstatky ledovcového jezera formovaného ústupem Salzachského ledovce. Mattsee je historické městečko s kolegiátním kostelem sv. Michaela, klášterní institucí založenou kolem roku 770 Tassilem III. a Schlossbergem se zámkem, jehož počátky jsou kolem 1100. Zámek byl prodán salcburskému arcibiskupství roku 1398; obec jej získala roku 1949 a renovace začala 1996. Výletní loď spojuje Mattsee a Obertrumer See; motorové čluny jsou na Trumer Seen zakázány. Břehy zahrnují koupací místa, rákosiny, louky a mokřady s přírodní hodnotou. Reprezentativní bod 47.9678,13.1052 je v oblasti Mattsee a mapový zoom 12 pokrývá dvojici jezer. Hero fotografie: Aerial image of the Trumer Seen (view from the southwest).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, originální rozměr 4400×3400. Zdroje: Land Salzburg – Obertrumer See geografie https://www.salzburg.gv.at/themen/wasser/see/obertrumersee3d ; Land Salzburg – publikace Die großen Seen Salzburgs https://salzburg.gv.at/umweltnaturwasser_/Documents/Publikationen%20Wasser/Pub-Seen/Die_gro%C3%9Fen_Seen_Salzburgs.pdf ; Marktgemeinde Mattsee – historie https://www.mattsee.salzburg.at/Geschichte_Mattsees_1 ; Salzburg Seenland – Mattsee a jezera https://www.salzburger-seenland.at/en/our-lakes/mattsee/ ; Schloss Mattsee https://www.salzburger-seenland.at/en/seenland-highlights/mattsee-castle ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Trumer_Seen_%28view_from_the_southwest%29.jpg",
+      "created_from": "SEO_SEQUENCE.md item 604; seven-language shared lake landscape landing page"
+    },
+    {
       "id": "at-mautern-an-der-donau",
       "name": "Mautern an der Donau",
       "country_code": "AT",
@@ -11819,6 +11962,50 @@
       ],
       "editorial_notes": "Horské údolí pod Lugauerem, mezi Gesäuse a Eisenerzerskými Alpami. Poutní kostel sv. Antonína postavený 1600–1602 za Ferdinanda II., vysvěcen 10. 8. 1602; dvojvěží s cibulovými helmami, hlavní oltář kolem 1727, fresky a kazatelna. Historie mědi od pravěku, důlní tradice, habsburské lovecké území, Schloss Greifenberg a Habsburg-Meile. Mapové souřadnice Radmer an der Stube 47.545898,14.760582; zoom 16. Foto Radmer Kirche.JPG, HermannSchachner, Wikimedia Commons, CC BY-SA 3.0 AT. Sources: https://radmer.at/tourismus/ ; https://www.steiermark.com/en/Erzberg-Leoben/Region/Cities-and-villages-in-the-region/Radmer_c_841667 ; https://www.steiermark.com/en/Erzberg-Leoben/Activities/Excursion-destinations/Wallfahrtskirche-zum-heiligen-Antonius_isd_281774 ; https://www.eisenstrasse.graz-seckau.at/pfarre/93973/pfarren/pfarreradmer ; https://commons.wikimedia.org/wiki/File:Radmer_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 575; seven-language landing page"
+    },
+    {
+      "id": "at-radstadt",
+      "name": "Radstadt",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/radstadt",
+      "source_file": "functions/[lang]/places/austria/radstadt.js",
+      "coordinates": {
+        "lat": 47.3859,
+        "lon": 13.4653
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radstadt",
+        "de": "Radstadt",
+        "en": "Radstadt",
+        "es": "Radstadt",
+        "fr": "Radstadt",
+        "it": "Radstadt",
+        "nl": "Radstadt"
+      },
+      "aliases": [
+        "Radstadt",
+        "Rastat",
+        "Radestat"
+      ],
+      "editorial_notes": "Historické město v horním údolí Enže na skalní terase mezi Dachsteinem a Radstadtskými Taurami. Městská práva získalo 27. 7. 1289 od salcburského arcibiskupa Rudolfa von Hohenegg. Dochované středověké opevnění s hradbami a kruhovými věžemi; odolalo selskému povstání 1525–1526 a roku 1527 získalo privilegia a titul Allzeit Getreu. Historické centrum zahrnuje pozdně románský farní kostel, bývalý kapucínský klášter a gotickou světelnou věž na hřbitově. Reprezentativní bod: 47.3859,13.4653, centrum u městských hradeb. Hero foto: City wall Radstadt, north side 02.jpg, Herzi Pinki, Wikimedia Commons CC BY-SA 4.0. Zdroje: https://www.radstadt.com/en/radstadt/culture-history/ ; https://www.radstadt.com/wp-content/uploads/A-Z-Sommer2025-web-komprimiert.pdf ; https://commons.wikimedia.org/wiki/File:City_wall_Radstadt,_north_side_02.jpg",
+      "created_from": "SEO_SEQUENCE.md item 606; seven-language city landing page"
     },
     {
       "id": "at-raggaschlucht",
@@ -39216,149 +39403,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "at-mattsee-obertrumer-see",
-      "name": "Mattsee a Obertrumer See",
-      "country_code": "AT",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/mattsee-obertrumer-see",
-      "source_file": "functions/[lang]/places/austria/mattsee-obertrumer-see.js",
-      "coordinates": {
-        "lat": 47.9678,
-        "lon": 13.1052
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mattsee a Obertrumer See",
-        "de": "Mattsee und Obertrumer See",
-        "en": "Lake Mattsee and Obertrumer See",
-        "es": "Mattsee y Obertrumer See",
-        "fr": "Mattsee et Obertrumer See",
-        "it": "Mattsee e Obertrumer See",
-        "nl": "Mattsee en Obertrumer See"
-      },
-      "aliases": [
-        "Mattsee",
-        "Obertrumer See",
-        "Trumer Seen",
-        "Mattsee Obertrumer See",
-        "Salzburg Seenland lakes"
-      ],
-      "editorial_notes": "Samostatná společná přírodní destinace pro jezerní krajinu Mattsee a Obertrumer See v Salzburg Seenland, nikoli duplicitní městská stránka Mattsee. Mattsee má rozlohu cca 3,58 km² a max. hloubku 42,3 m, Obertrumer See cca 4,74–4,8 km² a max. hloubku 36,3 m; obě jezera leží přibližně v 502,8 m n. m. a jsou pozůstatky ledovcového jezera formovaného ústupem Salzachského ledovce. Mattsee je historické městečko s kolegiátním kostelem sv. Michaela, klášterní institucí založenou kolem roku 770 Tassilem III. a Schlossbergem se zámkem, jehož počátky jsou kolem 1100. Zámek byl prodán salcburskému arcibiskupství roku 1398; obec jej získala roku 1949 a renovace začala 1996. Výletní loď spojuje Mattsee a Obertrumer See; motorové čluny jsou na Trumer Seen zakázány. Břehy zahrnují koupací místa, rákosiny, louky a mokřady s přírodní hodnotou. Reprezentativní bod 47.9678,13.1052 je v oblasti Mattsee a mapový zoom 12 pokrývá dvojici jezer. Hero fotografie: Aerial image of the Trumer Seen (view from the southwest).jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, originální rozměr 4400×3400. Zdroje: Land Salzburg – Obertrumer See geografie https://www.salzburg.gv.at/themen/wasser/see/obertrumersee3d ; Land Salzburg – publikace Die großen Seen Salzburgs https://salzburg.gv.at/umweltnaturwasser_/Documents/Publikationen%20Wasser/Pub-Seen/Die_gro%C3%9Fen_Seen_Salzburgs.pdf ; Marktgemeinde Mattsee – historie https://www.mattsee.salzburg.at/Geschichte_Mattsees_1 ; Salzburg Seenland – Mattsee a jezera https://www.salzburger-seenland.at/en/our-lakes/mattsee/ ; Schloss Mattsee https://www.salzburger-seenland.at/en/seenland-highlights/mattsee-castle ; Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Trumer_Seen_%28view_from_the_southwest%29.jpg",
-      "created_from": "SEO_SEQUENCE.md item 604; seven-language shared lake landscape landing page"
-    },
-    {
-      "id": "at-anif",
-      "name": "Schloss Anif",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/anif",
-      "source_file": "functions/[lang]/places/austria/anif.js",
-      "coordinates": {
-        "lat": 47.745,
-        "lon": 13.070278
-      },
-      "parent_id": "at-salzburg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zámek Anif",
-        "de": "Wasserschloss Anif",
-        "en": "Anif Water Castle",
-        "es": "Castillo de Anif",
-        "fr": "Château d’Anif",
-        "it": "Castello di Anif",
-        "nl": "Waterburcht Anif"
-      },
-      "aliases": [
-        "Schloss Anif",
-        "Wasserschloss Anif",
-        "Anif Water Castle",
-        "Anif Palace",
-        "Zámek Anif"
-      ],
-      "sources": [
-        "https://www.anif.info/en/activities/all-activities/activity-detail/anif-water-castle/",
-        "https://www.euregio-salzburg.info/objekt/wasserschloss-anif/",
-        "https://commons.wikimedia.org/wiki/File:Anif-04-Schloss_bei_Salzburg-1987-gje.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark landing page v salcburském lokálním landmark clusteru. Vodní zámek v umělém jezírku; historický správní dvůr doložen od 14. století, zámek v 16. století, kolem 1530 udělován jako arcibiskupské léno; 1689 akvizice Johannem Ernstem von Thunem; 1693–1807/1811 letní sídlo biskupů Chiemsee; 1837 koupě Aloisem von Arco-Stepperg; novogotická přestavba 1838–1848 dle anglických vzorů; tři křídla, nádvoří, někdejší lodní přístav a sloupová galerie k vodě. Soukromé vlastnictví, interiéry nejsou veřejně přístupné; park se mimořádně otevírá na Corpus Christi a 8. prosince. Souřadnice: 47.745, 13.070278. Hero photo: Anif-04-Schloss bei Salzburg-1987-gje.jpg, Gerd Eichmann, CC BY-SA 4.0. Zdroje: obec Anif, Euregio Salzburg/Bundesdenkmalamt, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 605; seven-language landmark landing page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "at-radstadt",
-      "name": "Radstadt",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/radstadt",
-      "source_file": "functions/[lang]/places/austria/radstadt.js",
-      "coordinates": {
-        "lat": 47.3859,
-        "lon": 13.4653
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Radstadt",
-        "de": "Radstadt",
-        "en": "Radstadt",
-        "es": "Radstadt",
-        "fr": "Radstadt",
-        "it": "Radstadt",
-        "nl": "Radstadt"
-      },
-      "aliases": [
-        "Radstadt",
-        "Rastat",
-        "Radestat"
-      ],
-      "editorial_notes": "Historické město v horním údolí Enže na skalní terase mezi Dachsteinem a Radstadtskými Taurami. Městská práva získalo 27. 7. 1289 od salcburského arcibiskupa Rudolfa von Hohenegg. Dochované středověké opevnění s hradbami a kruhovými věžemi; odolalo selskému povstání 1525–1526 a roku 1527 získalo privilegia a titul Allzeit Getreu. Historické centrum zahrnuje pozdně románský farní kostel, bývalý kapucínský klášter a gotickou světelnou věž na hřbitově. Reprezentativní bod: 47.3859,13.4653, centrum u městských hradeb. Hero foto: City wall Radstadt, north side 02.jpg, Herzi Pinki, Wikimedia Commons CC BY-SA 4.0. Zdroje: https://www.radstadt.com/en/radstadt/culture-history/ ; https://www.radstadt.com/wp-content/uploads/A-Z-Sommer2025-web-komprimiert.pdf ; https://commons.wikimedia.org/wiki/File:City_wall_Radstadt,_north_side_02.jpg",
-      "created_from": "SEO_SEQUENCE.md item 606; seven-language city landing page"
     }
   ],
   "version": 1083
