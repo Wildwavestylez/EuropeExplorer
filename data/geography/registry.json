@@ -1,7 +1,7 @@
 {
   "registry_version": 1079,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17T06:37:00Z",
+  "updated_at": "2026-12-17T07:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -39082,7 +39082,51 @@
         "Benediktinerkloster Michaelbeuern"
       ],
       "editorial_notes": "Samostatná landmark destinace bez mateřské stránky obce Dorfbeuern; type landmark, parent_id null, discovery_scope global. Benediktinské opatství v Oichtentalu ve Flachgau, asi 30 km severně od Salcburku. Počátky tradičně spojovány s mnišskou celou kolem 736, založení není jisté; obnovu po uherských válkách od 977, románský kostel vysvěcen 18. 7. 1072. Obří Waltherova Bible cca 1140, významné barokní umění 17.–18. století, mniši dnes pastorace, školství a vzdělávání. Souřadnice areálu 48.020300,13.029700, zoom 17. Hlavní foto: Arne Müseler, Dorfbeuern benediktinerabtei michaelbeuern.jpg, Wikimedia Commons, CC BY-SA 3.0 DE. Zdroje: https://www.abtei-michaelbeuern.at/kloster/geschichte/ ; https://www.abtei-michaelbeuern.at/ ; https://www.abtei-michaelbeuern.at/anfahrt/ ; https://commons.wikimedia.org/wiki/File:Dorfbeuern_benediktinerabtei_michaelbeuern.jpg Landing page editorial and map/photo metadata finalized; CI geography generation pending."
+    },
+    {
+      "id": "at-salzburger-freilichtmuseum-grossgmain",
+      "name": "Salzburger Freilichtmuseum – Großgmain",
+      "country_code": "AT",
+      "type": "museum",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+      "source_file": "functions/[lang]/places/austria/salzburger-freilichtmuseum-grossgmain.js",
+      "coordinates": {
+        "lat": 47.7515,
+        "lon": 12.9468
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salcburské muzeum v přírodě",
+        "de": "Salzburger Freilichtmuseum",
+        "en": "Salzburg Open-Air Museum",
+        "es": "Museo al Aire Libre de Salzburgo",
+        "fr": "Musée en plein air de Salzbourg",
+        "it": "Museo all’aperto di Salisburgo",
+        "nl": "Salzburgs openluchtmuseum"
+      },
+      "aliases": [
+        "Salzburger Freilichtmuseum",
+        "Freilichtmuseum Großgmain",
+        "Salzburg Open-Air Museum",
+        "Salzburger Freilichtmuseum Großgmain"
+      ],
+      "editorial_notes": "Samostatná muzeální destinace v Großgmainu, nikoli městská mateřská stránka; muzeum Landes Salzburg u úpatí Untersbergu, přibližně 15 km jihozápadně od Salzburgu. Areál 50 ha, kolem 100 přenesených a rekonstruovaných historických staveb, dokumentace venkovského stavění, bydlení a hospodaření od 15./16. do 20. století; členění do Flachgau, Tennengau, Pongau, Pinzgau a Lungau. Projekt založen 1978, budování od 1979, otevření 29. 9. 1984 s 22 stavbami. Síť pěších cest cca 7 km a muzejní železnice cca 1,7 km. Reprezentativní bod vstupu/areálu 47.751500,12.946800, zoom 16.5. Foto Salzburger Freilichtmuseum - panoramio.jpg, Immanuel Giel, Wikimedia Commons CC BY 3.0. Zdroje: https://www.freilichtmuseum.com/en/the-museum.html ; https://www.freilichtmuseum.com/de/besucherinfo.html ; https://www.freilichtmuseum.com/de/besucherinfo/anreise-lageplan.html ; https://www.salzburg.info/de/sehenswertes/ausflugsziele/salzburger-freilichtmuseum ; https://commons.wikimedia.org/wiki/File:Salzburger_Freilichtmuseum_-_panoramio.jpg"
     }
   ],
-  "version": 1055
+  "version": 1056
 }
