@@ -1734,4 +1734,7 @@ První společně potvrzené destinace v pořadí výroby:
 1720. Freiburg im Breisgau – sídelní město Regierungsbezirk Freiburg a správní sídlo Landkreis Breisgau-Hochschwarzwald, univerzitní a historické centrum s katedrálou Münster, starým městem a charakteristickými městskými potůčky
 1721. Bad Krozingen – největší město Landkreis Breisgau-Hochschwarzwald, významné lázeňské centrum s termálními prameny, Kurparkem a historickým jádrem v oblasti Breisgau
 1722. Müllheim im Markgräflerland – druhé největší město Landkreis Breisgau-Hochschwarzwald, historické a vinařské centrum Markgräflerlandu s regionální kulturou a blízkostí lázeňského Badenweileru
+1723. Emmendingen – Kreisstadt Landkreis Emmendingen a největší město okresu, historické centrum oblasti Breisgau s tržištěm, městským muzeem a regionální správní i kulturní funkcí
+1724. Waldkirch – druhé největší město Landkreis Emmendingen, historické město v údolí Elz s tradicí výroby orchestrionů, starým centrem a přístupem do Černého lesa
+1725. Denzlingen – třetí největší obec Landkreis Emmendingen, významné sídlo mezi Freiburgem a údolím Elz s historickými kořeny, zeleným okolím a regionální dopravní funkcí
 <!-- SEQUENCE_END -->
