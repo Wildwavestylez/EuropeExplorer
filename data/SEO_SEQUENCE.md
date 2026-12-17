@@ -604,7 +604,7 @@ První společně potvrzené destinace v pořadí výroby:
 587. Festung Hohensalzburg – samostatná podstránka Salzburgu — HOTOVO
 588. Schloss Hellbrunn – samostatná podstránka Salzburgu — HOTOVO
 589. Schloss Mirabell a Mirabellgarten – samostatná podstránka Salzburgu — HOTOVO
-590. Salzburger Dom – samostatná podstránka Salzburgu
+590. Salzburger Dom – samostatná podstránka Salzburgu — HOTOVO
 591. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung
 592. Hallein – okresní město Tennengau
 593. St. Johann im Pongau – okresní město Pongau
