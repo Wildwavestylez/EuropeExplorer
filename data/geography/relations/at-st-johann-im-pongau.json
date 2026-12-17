@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-st-johann-im-pongau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße a Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße und Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta High Alpine Road and Kölnbrein Dam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Carretera alpina de Malta y presa de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Route alpine de Malta et barrage de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Strada alpina di Malta e diga di Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße en Kölnbreindam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      }
+    ]
+  }
+}

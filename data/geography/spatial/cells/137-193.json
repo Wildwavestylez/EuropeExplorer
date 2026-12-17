@@ -411,6 +411,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-hallein",
+      "name": "Hallein",
+      "route": "/places/austria/hallein",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6833,
+        "lon": 13.1
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hallein",
+        "de": "Hallein",
+        "en": "Hallein",
+        "es": "Hallein",
+        "fr": "Hallein",
+        "it": "Hallein",
+        "nl": "Hallein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hallstatt",
       "name": "Hallstatt",
       "route": "/places/austria/hallstatt",
@@ -716,6 +747,37 @@
         "fr": "St. Georgen im Attergau",
         "it": "St. Georgen im Attergau",
         "nl": "St. Georgen im Attergau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-st-johann-im-pongau",
+      "name": "St. Johann im Pongau",
+      "route": "/places/austria/st-johann-im-pongau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.349,
+        "lon": 13.2028
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Johann im Pongau",
+        "de": "St. Johann im Pongau",
+        "en": "St. Johann im Pongau",
+        "es": "St. Johann im Pongau",
+        "fr": "St. Johann im Pongau",
+        "it": "St. Johann im Pongau",
+        "nl": "St. Johann im Pongau"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
