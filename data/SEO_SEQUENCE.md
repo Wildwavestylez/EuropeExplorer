@@ -616,7 +616,7 @@ První společně potvrzené destinace v pořadí výroby:
 599. Oberndorf bei Salzburg – místo vzniku koledy Tichá noc — HOTOVO
 600. Benediktinerabtei Michaelbeuern – benediktinský klášter — HOTOVO
 601. Salzburger Freilichtmuseum – Großgmain — HOTOVO
-602. Untersberg – horský masiv a krasová krajina
+602. Untersberg – horský masiv a krasová krajina — HOTOVO
 603. Fuschlsee – jezero a okolní přírodní krajina
 604. Mattsee a Obertrumer See – společná jezerní krajina
 605. Schloss Anif – historický vodní zámek
