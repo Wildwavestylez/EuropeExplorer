@@ -1,5 +1,5 @@
 {
-  "registry_version": 1086,
+  "registry_version": 1087,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17T10:00:00Z",
   "supported_languages": [
@@ -39500,6 +39500,51 @@
         "https://commons.wikimedia.org/wiki/File:Eisriesenwelt_Werfen_-_Innenansicht_mit_Eiss%C3%A4ule.jpg"
       ],
       "editorial_notes": "Samostatná landmark landing page přírodní jeskyně Eisriesenwelt nad Werfenem; parent at-werfen, lokální landmark scope. Reprezentativní bod je u vstupu do jeskyně 47.502939,13.190250, nikoli centrum Werfenu. Vápencový krasový systém vznikal podzemní vodou po miliony let a známá délka přesahuje 40 km; turistická trasa vede první částí. Anton von Posselt-Czorich ji oficiálně objevil roku 1879; intenzivní průzkum Alexander von Mörk a dalšími začal 1913. Přístup: chůze k lanovce, lanovka, další horský pěší úsek; vstupní trasa uvádí 1 641 m n. m., teploty kolem 0 °C a cca 1 400 schodů. Oficiální návštěvnické informace uvádějí sezónní provoz a prohlídku pouze s průvodcem; časově proměnlivé provozní údaje neuvádět jako trvalá fakta. Hero photo: In der Eisriesenwelt Werfen / Eisriesenwelt Werfen - Innenansicht mit Eissäule.jpg, Boehmt99, Wikimedia Commons, CC BY-SA 4.0. Sources: official Eisriesenwelt history and visit info; Wikimedia Commons image page."
+    },
+    {
+      "id": "at-mauterndorf",
+      "name": "Mauterndorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/mauterndorf",
+      "source_file": "functions/[lang]/places/austria/mauterndorf.js",
+      "coordinates": {
+        "lat": 47.13739,
+        "lon": 13.67834
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mauterndorf",
+        "de": "Mauterndorf",
+        "en": "Mauterndorf",
+        "es": "Mauterndorf",
+        "fr": "Mauterndorf",
+        "it": "Mauterndorf",
+        "nl": "Mauterndorf"
+      },
+      "aliases": [
+        "Mauterndorf",
+        "Marktgemeinde Mauterndorf",
+        "Burg Mauterndorf",
+        "Mauterndorf im Lungau",
+        "Mauterndorf, Salzburg, Austria"
+      ],
+      "editorial_notes": "Historická tržní obec v Lungau, Salcbursko, reprezentativní bod historického centra a Burg Mauterndorf: 47.13739,13.67834. Tržní právo udělil král Fridrich II. roku 1217; město označováno za nejstarší tržní obec Salcburska. Význam jako mýtní stanice na alpské trase přes Radstädter Tauern, název odvozený od mýta. Burg Mauterndorf je hradní komplex z 13. století, rozšířen v 15. století; arcibiskup Leonhard von Keutschach jej využíval jako letní sídlo. Dnes hradní expozice, Lungauer Landschaftsmuseum a 44m Wehrturm přístupný veřejnosti. Hero foto Burg Mauterndorf.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0 de. Zdroje: https://www.burg-mauterndorf.at/en/the-castle/history ; https://www.lungauer-landschaftsmuseum.at/de/burg-mauterndorf-lungau-geschichte-ausstellungen-oeffnungszeiten.html ; https://www.lungau.at/en/region/places/mauterndorf ; https://www.mauterndorf.gv.at/mauterndorf2017 ; https://commons.wikimedia.org/wiki/File:Burg_Mauterndorf.jpg"
     }
   ],
   "version": 1083
