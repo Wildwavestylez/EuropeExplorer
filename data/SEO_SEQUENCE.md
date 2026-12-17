@@ -1848,4 +1848,5 @@ První společně potvrzené destinace v pořadí výroby:
 1834. Eschwege – Kreisstadt Werra-Meißner-Kreis, historické centrum s hrázděnými domy, tržištěm, zámkem Landgrafenschloss a malebnou polohou na řece Werra
 1835. Witzenhausen – druhé největší město Werra-Meißner-Kreis, historické hrázděné centrum, univerzitní a zemědělská tradice, známé také jako město třešní
 1836. Sontra – třetí významné město Werra-Meißner-Kreis, historické centrum s hrázděnými domy a kostelem sv. Jiří, obklopené kopcovitou krajinou východního Hesenska
+1837. Saarland – nejmenší německá spolková země na západě Německa, s hlavním městem Saarbrücken, průmyslovou a francouzsko-německou historií, památkami UNESCO Völklinger Hütte a přírodní krajinou údolí Sáry, Saarschleife a Hunsrücku
 <!-- SEQUENCE_END -->
