@@ -6,8 +6,8 @@ const DESTINATION_ID = "at-radstadt";
 const CENTER = { lat: "47.3859", lon: "13.4653", zoom: "17" };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = { cs:"Rakousko", de:"Österreich", en:"Austria", es:"Austria", fr:"Autriche", it:"Austria", nl:"Oostenrijk" };
-const REGION = { cs:"Salcbursko", de:"Radstadt", en:"Salzburg", es:"Radstadt", fr:"Radstadt", it:"Salisburghese", nl:"Salzburg" };
-const CITY = { cs:"Radstadt", de:"Salzburg", en:"Salzburg", es:"Salzburgo", fr:"Salzbourg", it:"Radstadt", nl:"Salzburg" };
+const REGION = { cs:"Salcbursko", de:"Salzburger Land", en:"Salzburg region", es:"región de Salzburgo", fr:"région de Salzbourg", it:"Salisburghese", nl:"regio Salzburg" };
+const CITY = { cs:"Radstadt", de:"Radstadt", en:"Radstadt", es:"Radstadt", fr:"Radstadt", it:"Radstadt", nl:"Radstadt" };
 const PHOTO = {
   src: "https://commons.wikimedia.org/wiki/Special:FilePath/City_wall_Radstadt%2C_north_side_02.jpg?width=1600",
   filePage: "https://commons.wikimedia.org/wiki/File:City_wall_Radstadt,_north_side_02.jpg",
