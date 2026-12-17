@@ -9,9 +9,9 @@ const COUNTRY = { cs:"Rakousko", de:"Österreich", en:"Austria", es:"Austria", f
 const REGION = { cs:"Salcbursko", de:"Salzburger Land", en:"Salzburg region", es:"región de Salzburgo", fr:"région de Salzbourg", it:"Salisburghese", nl:"regio Salzburg" };
 const CITY = { cs:"Bischofshofen", de:"Bischofshofen", en:"Bischofshofen", es:"Bischofshofen", fr:"Bischofshofen", it:"Bischofshofen", nl:"Bischofshofen" };
 const PHOTO = {
-  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bischofshofen_Pfarrkirche_St_Maximilian.jpg?width=1600",
-  filePage: "https://commons.wikimedia.org/wiki/Category:Bischofshofen",
-  author: "Wikimedia Commons contributors", license: "Wikimedia Commons",
+  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Pfarrkirche_Bischofshofen_-_Kirche_und_Kastenturm.jpg?width=1600",
+  filePage: "https://commons.wikimedia.org/wiki/File:Pfarrkirche_Bischofshofen_-_Kirche_und_Kastenturm.jpg",
+  author: "Luckyprof", license: "CC BY-SA 4.0",
   licenseUrl: "https://commons.wikimedia.org/wiki/Category:Bischofshofen"
 };
 
