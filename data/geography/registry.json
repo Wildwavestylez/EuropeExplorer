@@ -1,5 +1,5 @@
 {
-  "registry_version": 1089,
+  "registry_version": 1090,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-17T12:00:00Z",
   "supported_languages": [
@@ -39808,6 +39808,60 @@
         "https://commons.wikimedia.org/wiki/File:Felberturm-Museum_-_Mittersill_003.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace Oberpinzgau, global discovery scope. Leží na Salzachu na křižovatce západo-východních tras údolím a severojižního průchodu přes Pass Thurn/Felbertauern. Mittersill je doložen jako trh v roce 1308; středověký saumpferd/packhorse trade přivážel sůl, železo a měď na jih, zpět víno a zboží z Friuli/Etsch. Felberturm postaven v první polovině 12. století jako obytná a obranná věž pánů z Velben/Felben, 1415/1423 přechází do salcburského arcibiskupství, později sloužil jako sklad obilí; od 1963 muzeum, nová koncepce a rekonstrukce 2019–2021, znovu otevřeno 2021. Muzejní expozice o soumarském obchodu, historii města, řemeslech a místním životě, sousední historický statek a škola 1609. Po velkém požáru 1746 a častých povodních známé jako „Venedig des Pinzgau“. Městem od 2008. Nationalparkzentrum/Nationalpark Worlds otevřeno 2007; návštěvnická multimediální expozice o přírodě Hohe Tauern a vztazích člověk-příroda. Souřadnice městského historického centra 47.2819,12.4811 zoom 16. Hero photo Felberturm-Museum - Mittersill 003.jpg, WOKRIE, Wikimedia Commons CC BY-SA 4.0. Sources: Stadtgemeinde Mittersill history and chronicle, official Felberturm Museum page, Nationalparkzentrum, Nationalpark holiday region and Wikimedia image file page."
+    },
+    {
+      "id": "at-krimmler-wasserfaelle",
+      "name": "Krimmler Wasserfälle und Krimmler Achental",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/krimmler-wasserfaelle",
+      "source_file": "functions/[lang]/places/austria/krimmler-wasserfaelle.js",
+      "coordinates": {
+        "lat": 47.2053,
+        "lon": 12.1717
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krimmelské vodopády a Krimmler Achental",
+        "de": "Krimmler Wasserfälle und Krimmler Achental",
+        "en": "Krimml Waterfalls and Krimmler Achental",
+        "es": "Cascadas de Krimml y Krimmler Achental",
+        "fr": "Cascades de Krimml et Krimmler Achental",
+        "it": "Cascate di Krimml e Krimmler Achental",
+        "nl": "Krimmler Wasserfälle en Krimmler Achental"
+      },
+      "aliases": [
+        "Krimmler Wasserfälle",
+        "Krimml Waterfalls",
+        "Krimmler Ache",
+        "Krimmler Achental",
+        "Krimml Waterfall Trail",
+        "Krimml waterfalls Austria"
+      ],
+      "sources": [
+        "https://www.wasserfaelle-krimml.at/en/",
+        "https://www.wasserfaelle-krimml.at/en/amazement/die-krimmler-wasserfaelle",
+        "https://www.nationalpark.at/en/nationalpark/valleys-and-peaks/krimmler-achental",
+        "https://www.austria.info/en-us/locations/krimml-waterfalls/",
+        "https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/salzburg/krimmler-wasserfaelle-aussichtweg.html",
+        "https://commons.wikimedia.org/wiki/File:Krimmler_wasserf%C3%A4lle.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní landmark destinace bez mateřské stránky Krimmlu, discovery_scope global a parent_id null; sjednocuje Krimmler Wasserfälle a Krimmler Achental jako jednu geograficky a hydrologicky související destinaci. Krimmler Ache pramení v oblasti Krimmler Kees a protéká asi 20 km širokým vysokohorským Krimmler Achentalem; na výstupu z údolí padá ve třech stupních s celkovou výškou 380 m. Průtok výrazně reaguje na sezónní tání, v červnu/červenci je 30–40× vyšší než únorový průměr; zdrojový web uvádí průměr 5,6 m³/s. Waterfall trail 4 km a více vyhlídek, podél vodopádů; cesta do Krimmler Tauernhaus v údolí cca 3,5 h. Reprezentativní mapový bod 47.2053,12.1717 u hlavních vodopádů, zoom 14 zahrnuje kaskády a vstup do údolí. Hero foto: Krimmler Wasserfälle, Arne Müseler, Wikimedia Commons CC BY-SA 3.0 DE. Sources: official waterfall site, Hohe Tauern National Park, Austrian government trail page, Austria.info, Commons file page."
     }
   ],
   "version": 1084
