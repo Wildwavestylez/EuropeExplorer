@@ -834,7 +834,7 @@ První společně potvrzené destinace v pořadí výroby:
 818. Stopy dinosaurů v Courtedoux – významné paleontologické naleziště — PSČ
 819. Château de Pleujouse – středověký hrad v krajině Ajoie — PSČ
 820. Gorges du Pichoux – vápencová soutěska v pohoří Jura — PSČ
-821. Glarus – hlavní město kantonu, historické centrum, náměstí Landsgemeindeplatz a horská kulisa — SOURCE IMPLEMENTED
+821. Glarus – hlavní město kantonu, historické centrum, náměstí Landsgemeindeplatz a horská kulisa — HOTOVO
 822. Braunwald – bezautomobilové horské středisko s lanovkami a alpskými panoramaty — PSČ
 823. Elm – horská destinace pod Tschingelhörnern v oblasti UNESCO Sardona — PSČ
 824. Näfels – historické městečko spojené s bitvou u Näfels a renesančním palácem Freulerpalast — PSČ
