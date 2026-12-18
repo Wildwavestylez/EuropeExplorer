@@ -1,7 +1,7 @@
 {
   "registry_version": 1160,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T15:25:00Z",
+  "updated_at": "2026-12-18T13:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43729,6 +43729,50 @@
         "Interlaken town"
       ],
       "editorial_notes": "Samostatná městská landing page pro Interlaken v Berner Oberland mezi Thunským a Brienzským jezerem; reprezentativní bod centrum/Höhematte 46.6863, 7.8632, map zoom 15. Charakteristický výhled na masiv Jungfrau z Höhematte, historicky chráněná od 1864; promenáda Höheweg, Aare a sousední středověké Unterseen; město známé jako základna výletů a outdoorových aktivit v Bernských Alpách. Sedm jazyků, globální nearest-eight. Hero photo Interlaken - Jungfrau.jpg, Fkraxn, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Interlaken_-_Jungfrau.jpg. Sources: https://www.interlaken.swiss/en/experiences/poi/grand-tour-of-switzerland-interlaken-photo-spot ; https://www.myswitzerland.com/en-us/destinations/interlaken/ ; https://www.jungfrau.ch/en-gb/interlaken/old-town-and-castle/"
+    },
+    {
+      "id": "ch-grindelwald",
+      "name": "Grindelwald",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/grindelwald",
+      "source_file": "seo-pages/places/switzerland/grindelwald.js",
+      "coordinates": {
+        "lat": 46.6244,
+        "lon": 8.0414
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grindelwald",
+        "de": "Grindelwald",
+        "en": "Grindelwald",
+        "es": "Grindelwald",
+        "fr": "Grindelwald",
+        "it": "Grindelwald",
+        "nl": "Grindelwald"
+      },
+      "aliases": [
+        "Grindelwald",
+        "Grindelwald, Switzerland",
+        "Grindelwald BE",
+        "Eiger village"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Grindelwald v Jungfrau regionu, horská obec v Berner Oberland přímo pod severní stěnou Eigeru. Reprezentativní bod centrum obce 46.6244, 8.0414, map zoom 15. Charakteristická dominanta Eigernordwand, historický rozvoj alpinismu od konce 18. století, první hotel Schwarzer Adler otevřen 1820, silnice do údolí 1860 a zimní turismus od 1888. Výchozí místo k First, Kleine Scheidegg, ledovcům a horským stezkám. Sedm jazyků, globální nearest-eight. Hero photo Grindelwald 01.jpg, Armin Kübelbeck (Kuebi), Wikimedia Commons CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Grindelwald_01.jpg. Sources: https://grindelwald.swiss/en/destination/about-the-region/historical-background-stories.html ; https://www.myswitzerland.com/en-us/destinations/grindelwald/ ; https://www.jungfrau.ch/en-gb/grindelwald/ ; https://commons.wikimedia.org/wiki/File:Grindelwald_01.jpg"
     }
   ],
   "version": 1114
