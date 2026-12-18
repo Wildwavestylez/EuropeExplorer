@@ -1,5 +1,5 @@
 {
-  "registry_version": 1170,
+  "registry_version": 1171,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44529,6 +44529,55 @@
       ],
       "editorial_notes": "UNESCO natural World Heritage Site inscribed in 2008, a 32,850 ha mountain area spanning cantons Glarus, St. Gallen and Graubünden. The Glarus Thrust exposes 250–300 million-year-old rocks over younger 35–50 million-year-old layers. Map focus 46.92, 9.25 zoom 10. Hero photo Martinsloch.jpg, author Sunna, Wikimedia Commons, CC BY-SA 3.0. Editorial research: UNESCO World Heritage Centre and official Sardona site.",
       "created_from": "seo_sequence_landing_page"
+    },
+    {
+      "id": "ch-kloentalersee",
+      "name": "Klöntalersee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kloentalersee",
+      "source_file": "seo-pages/places/switzerland/kloentalersee.js",
+      "coordinates": {
+        "lat": 47.0259,
+        "lon": 8.9889
+      },
+      "parent_id": "ch-glarus",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klöntalersee",
+        "de": "Klöntalersee",
+        "en": "Lake Klöntal",
+        "es": "Lago de Klöntal",
+        "fr": "Lac de Klöntal",
+        "it": "Lago di Klöntal",
+        "nl": "Klöntalersee"
+      },
+      "aliases": [
+        "Klöntalersee",
+        "Lake Klöntal",
+        "Klontalersee"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/destinations/kloentalersee/",
+        "https://glarus.swiss/map/detail/kloentalersee-e000402c-dc85-4126-9376-248794e1e0d2.html",
+        "https://www.gl.ch/verwaltung/sicherheit-und-justiz/justiz/strassenverkehrsamt/schiffsverkehr/schiffbare-gewaesser/kloentalersee.html/431",
+        "https://commons.wikimedia.org/wiki/File:Kl%C3%B6ntalersee_Schweiz.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace v Klöntalu nad Glarusem. Přírodní jezero vzniklé pravěkým sesuvem, později zvýšené hrází a využívané od roku 1908 pro výrobu elektřiny; rozloha asi 3,3 km² a nadmořská výška 848 m. Charakteristické odrazy Glärnischu a Dejenstoggu, chráněné území u ústí Klön, okružní trasa asi 12,65 km / 3,5–4 h, koupání, paddleboard a kempy Vorauen a Güntlenau. Map focus 47.0259,8.9889 zoom 14. Hero foto Klöntalersee Schweiz.jpg, gabriel_20xx, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1119
