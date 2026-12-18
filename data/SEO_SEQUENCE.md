@@ -824,7 +824,7 @@ První společně potvrzené destinace v pořadí výroby:
 808. Mur des Réformateurs – památník reformace, podstránka Ženevy — PSČ
 809. Carouge – historické městečko s výraznou sardinskou architekturou — PSČ
 810. Delémont – hlavní město kantonu Jura, historické centrum, městské brány a kašny — HOTOVO
-811. Porrentruy – historické město s hradem a zachovalým starým centrem
+811. Porrentruy — HOTOVO
 812. Saint-Ursanne – středověké městečko s kamenným mostem přes řeku Doubs
 813. Saignelégier – centrum oblasti Franches-Montagnes a tradice koní Freiberger — PSČ
 814. Château de Porrentruy – středověký hrad nad historickým městem — PSČ
