@@ -1,7 +1,7 @@
 {
-  "registry_version": 1136,
+  "registry_version": 1137,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18T00:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -42460,6 +42460,56 @@
         "https://commons.wikimedia.org/wiki/File:Burg_Balzers.jpg"
       ],
       "editorial_notes": "Distinct medieval landmark above Balzers, a symbol of the municipality, on a roughly 70 m rocky outcrop in the Rhine plain. Hill has Neolithic and Iron Age evidence; castle likely dates to c.1200, first recorded 1263, Frauenberg family from mid-13th century, passed to Austrian dukes in 1314 and remained Habsburg property for over five centuries. Balzers bought the ruin in 1824; sculptor Egon Rheinberger acquired it in 1905 and reconstructed it in a Burgenrenaissance style through 1912. Public tourism says courtyard is accessible and outer bailey year-round; summer rose garden Sundays May–October, seasonal events. Map point 47.0667,9.5010, zoom 17. Hero photo Burg_Balzers.jpg by Adrian Michael (uploaded by Parpan05), CC BY-SA 3.0. Page is a separate landmark, not a parent city page. Official source: Balzers municipality, Liechtenstein tourism, state monument restoration report; photo license checked on Commons."
+    },
+    {
+      "id": "ch-kanton-thurgau",
+      "name": "Kanton Thurgau",
+      "country_code": "CH",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-thurgau",
+      "source_file": "seo-pages/places/switzerland/kanton-thurgau.js",
+      "coordinates": {
+        "lat": 47.555515,
+        "lon": 8.897778
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Thurgau",
+        "de": "Kanton Thurgau",
+        "en": "Canton of Thurgau",
+        "es": "Cantón de Turgovia",
+        "fr": "Canton de Thurgovie",
+        "it": "Cantone di Turgovia",
+        "nl": "Kanton Thurgau"
+      },
+      "aliases": [
+        "Kanton Thurgau",
+        "Canton of Thurgau",
+        "Cantón de Turgovia",
+        "Canton de Thurgovie",
+        "Cantone di Turgovia"
+      ],
+      "sources": [
+        "https://statistik.tg.ch/public/upload/assets/189608/2026_Thurgau_in_Zahlen.pdf",
+        "https://www.myswitzerland.com/en-ie/destinations/thurgau/"
+      ],
+      "editorial_notes": "Samostatný administrativní kanton severovýchodního Švýcarska mezi Bodamským jezerem, Rýnem a předalpskou krajinou. Frauenfeld je kantonálním hlavním městem; významné motivy zahrnují ovocné sady, Bodamské jezero a Untersee, klášter Ittingen a Arenenberg. Oficiální statistika 2026 uvádí 864 km², 80 obcí a 300 097 obyvatel k 31.12.2025. Mapový střed 47.555515, 8.897778, zoom 9. Hero fotografie Kantonsbibliothek Thurgau ve Frauenfeldu, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://statistik.tg.ch/public/upload/assets/189608/2026_Thurgau_in_Zahlen.pdf ; https://www.myswitzerland.com/en-ie/destinations/thurgau/ ; https://commons.wikimedia.org/wiki/File:Frauenfeld_Kantonsbibliothek_Thurgau.jpg",
+      "created_from": "SEO_SEQUENCE item 729; seven-language canton hub",
+      "discovery_scope": "global"
     }
   ],
   "version": 1108
