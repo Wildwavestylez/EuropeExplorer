@@ -8,9 +8,9 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/switzerland'
 const REGION_PATH = '/places/switzerland'
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/St. Moritz_Hof.jpg/1280px-St. Moritz_Hof.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:St. Moritz_Hof.jpg',
-  author: 'Bravuogn', license: 'Public domain', licenseUrl: 'https://commons.wikimedia.org/wiki/File:St. Moritz_Hof.jpg', width: 1280, height: 960
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/99/Sankt_Moritz_Lake.jpg/1280px-Sankt_Moritz_Lake.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Sankt_Moritz_Lake.jpg',
+  author: 'Maria Feofilova', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', width: 1280, height: 851
 }
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
