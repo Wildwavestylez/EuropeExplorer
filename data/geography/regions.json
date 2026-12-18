@@ -1,5 +1,5 @@
 {
-  "registry_version": 966,
+  "registry_version": 967,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2767,6 +2767,62 @@
       "created_from": "SEO_SEQUENCE item 722; seven-language canton hub",
       "route": "/places/switzerland/kanton-basel-landschaft",
       "source_file": "seo-pages/places/switzerland/kanton-basel-landschaft.js"
+    },
+    {
+      "id": "ch-kanton-schaffhausen",
+      "name": "Kanton Schaffhausen",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Schaffhausen",
+        "de": "Kanton Schaffhausen",
+        "en": "Canton of Schaffhausen",
+        "es": "Cantón de Schaffhausen",
+        "fr": "Canton de Schaffhouse",
+        "it": "Cantone di Sciaffusa",
+        "nl": "Kanton Schaffhausen"
+      },
+      "aliases": [
+        "Schaffhausen",
+        "Kanton Schaffhausen",
+        "Schaffhauserland",
+        "Canton of Schaffhausen",
+        "Canton de Schaffhouse",
+        "Cantón de Schaffhausen",
+        "Cantone di Sciaffusa"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.45,
+          47.57,
+          8.9,
+          47.82
+        ]
+      },
+      "editorial_notes": "Nejsevernější švýcarský kanton na horním Rýnu, z větší části obklopený německým Bádensko-Württemberskem; 298 km², 26 politických obcí. Hlavním městem je Schaffhausen s historickým jádrem, 171 arkýři, nástěnnými malbami a pevností Munot (1564–1589). Na jižním okraji regionu leží Neuhausen am Rheinfall s Rýnskými vodopády, dále město Stein am Rhein při horním toku Rýna. Západní a jihozápadní část tvoří Klettgau s vinicemi Blauburgunderland, na severu a východě leží Reiat a rozptýlené vesnice. Kanton má také samostatnou jižní část kolem Rüdlingenu a Buchbergu. Oficiální kantonální statistika uvádí 90 285 obyvatel k 31. 12. 2025. Mapový střed Schaffhausen 47.6965, 8.6363, zoom 9. Hero foto: Schaffhausen - Munot 01.jpg, H. Zell, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Services/Gemeinde-Portal-1668759-DE.html ; https://www.myswitzerland.com/en-ch/destinations/schaffhausen/ ; https://en.schaffhauserland.ch/region/schaffhauserland-im-ueberblick.html ; https://commons.wikimedia.org/wiki/File:Schaffhausen_-_Munot_01.jpg",
+      "created_from": "SEO_SEQUENCE item 723; seven-language canton hub",
+      "route": "/places/switzerland/kanton-schaffhausen",
+      "source_file": "seo-pages/places/switzerland/kanton-schaffhausen.js"
     }
   ]
 }
