@@ -43433,6 +43433,58 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro švýcarské federální město Bern, oddělená od regionálního hubu Kanton Bern. Město založil roku 1191 Berchtold V. ze Zähringenu na poloostrově nad Aare; staré město je UNESCO od 1983, šest kilometrů arkád, Zytglogge, Münster a Bundeshaus. Bern vstoupil do Švýcarské konfederace 1353 a roku 1848 byl zvolen federálním hlavním městem. Reprezentativní mapový bod: historické centrum/Münsterplatz 46.9480,7.4474, zoom 16. Hero fotografie Bern Panorama 01.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bern.ch/en/visiting-bern/portrait/history/ ; https://www.bern.ch/en/visiting-bern/portrait/bern-in-brief ; https://bern.com/en/explore/tourist-attractions/attractions/bern-s-old-city ; https://whc.unesco.org/en/list/267 ; fotografie https://commons.wikimedia.org/wiki/File:Bern_Panorama_01.jpg.",
       "created_from": "SEO_SEQUENCE.md requested city Bern; seven-language city landing page"
+    },
+    {
+      "id": "ch-zytglogge",
+      "name": "Zytglogge",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/zytglogge",
+      "source_file": "seo-pages/places/switzerland/zytglogge.js",
+      "coordinates": {
+        "lat": 46.9486,
+        "lon": 7.4474
+      },
+      "parent_id": "ch-bern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zytglogge",
+        "de": "Zytglogge",
+        "en": "Zytglogge",
+        "es": "Zytglogge",
+        "fr": "Zytglogge",
+        "it": "Zytglogge",
+        "nl": "Zytglogge"
+      },
+      "aliases": [
+        "Zytglogge",
+        "Clock Tower Bern",
+        "Zeitglockenturm Bern",
+        "Zytglogge Bern",
+        "Bern clock tower"
+      ],
+      "sources": [
+        "https://www.bern.com/en/explore/tourist-attractions/attractions/zytglogge",
+        "https://www.bern.ch/en/visiting-bern/portrait/history/",
+        "https://commons.wikimedia.org/wiki/File:Zytglogge_Bern.jpg"
+      ],
+      "editorial_notes": "Bern local landmark page; 13th-century western city gate later transformed into clock tower with astronomical dial and mechanical figures. Center 46.9486, 7.4474 zoom 17. Wikimedia hero photo file Zytglogge_Bern.jpg; verify file author and license before deployment."
     }
   ],
   "version": 1113
