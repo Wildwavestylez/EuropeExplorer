@@ -1,5 +1,5 @@
 {
-  "registry_version": 1174,
+  "registry_version": 1175,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44762,7 +44762,57 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "ch-rhaetian-railway-unesco",
+      "name": "Rhaetian Railway UNESCO",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/rhaetian-railway-unesco",
+      "source_file": "seo-pages/places/switzerland/rhaetian-railway-unesco.js",
+      "coordinates": {
+        "lat": 46.4983,
+        "lon": 9.8464
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rhétská železnice UNESCO",
+        "de": "Rhätische Bahn UNESCO",
+        "en": "Rhaetian Railway UNESCO",
+        "es": "Ferrocarril rético UNESCO",
+        "fr": "Chemin de fer rhétique UNESCO",
+        "it": "Ferrovia Retica UNESCO",
+        "nl": "Rhätische Bahn UNESCO"
+      },
+      "aliases": [
+        "Rhätische Bahn UNESCO",
+        "Rhaetian Railway in the Albula/Bernina Landscapes",
+        "Albula/Bernina Railway",
+        "Rhétská dráha Albula/Bernina"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1276",
+        "https://www.rhb.ch/en/unesco-world-heritage-rhb/",
+        "https://www.rhb.ch/en/unesco-world-heritage-rhb/unesco-railway-lines/",
+        "https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg"
+      ],
+      "editorial_notes": "Destination landing page about the UNESCO World Heritage railway corridor in the Albula/Bernina landscape, linking the Albula line from Thusis to St. Moritz and Bernina line from St. Moritz to Tirano. Representative coordinates use the UNESCO property reference point, not a town centre. Core facts and railway overview are based on UNESCO World Heritage Centre and RhB official material.",
+      "created_from": "UNESCO World Heritage Centre / Rhaetian Railway official information"
     }
   ],
-  "version": 1119
+  "version": 1120
 }
