@@ -33,7 +33,7 @@ test("Fondation Beyeler has complete localized SSR, SEO, map and photo metadata"
   assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:names[lang],lat:"47.5898",lon:"7.6512",entityType:"Museum"}),[],lang+" page contract");
-  const story=html.match(/<section class="story"[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/)?.[1]||"";
+  const story=html.match(/<section class="story"[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1]||"";
   const decoded=story.replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
   assert.ok(decoded.length>=700&&decoded.length<=800,lang+" story length "+decoded.length);
   assert.ok(html.includes("R0014764.jpg"),lang+" verified hero photo");
