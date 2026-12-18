@@ -5,6 +5,7 @@ const SLUG='/places/switzerland/rhaetian-railway-unesco'
 const DESTINATION_ID='ch-rhaetian-railway-unesco'
 const CENTER={lat:'46.4900',lon:'9.8400',zoom:'9'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
+const DESTINATION_NAMES={cs:'Rhétská železnice UNESCO',de:'Rhätische Bahn UNESCO',en:'Rhaetian Railway UNESCO',es:'Ferrocarril rético UNESCO',fr:'Chemin de fer rhétique UNESCO',it:'Ferrovia Retica UNESCO',nl:'Rhätische Bahn UNESCO'}
 const COUNTRY_PATH='/places/switzerland'
 const REGION_PATH='/places/switzerland'
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Landwasser_Viaduct.jpg?width=1280',filePage:'https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg',author:'Luca Gerber',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:1280,height:720}
@@ -25,7 +26,7 @@ export async function onRequestGet({params}){
  const t=LANGS[lang],canonical=SITE+'/'+lang+SLUG
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
- const breadcrumb='<nav aria-label="Breadcrumb" class="eyebrow"><a href="/'+lang+COUNTRY_PATH+'">'+escapeHtml(t.country)+'</a><span aria-hidden="true">›</span><a href="/'+lang+REGION_PATH+'">'+escapeHtml(t.region)+'</a><span aria-hidden="true">›</span><span aria-current="page">'+escapeHtml(t.kicker.split(' · ')[0])+'</span></nav>'
+ const breadcrumb='<nav aria-label="Breadcrumb" class="eyebrow"><a href="/'+lang+COUNTRY_PATH+'">'+escapeHtml(t.country)+'</a><span aria-hidden="true">›</span><a href="/'+lang+REGION_PATH+'">'+escapeHtml(t.region)+'</a><span aria-hidden="true">›</span><span aria-current="page">'+escapeHtml(DESTINATION_NAMES[lang])+'</span></nav>'
  const jsonLd=[{'@context':'https://schema.org','@type':'TouristAttraction',name:'Rhaetian Railway in the Albula/Bernina Landscapes',containedInPlace:{'@type':'AdministrativeArea',name:'Graubünden, Switzerland'},description:t.description,url:canonical,geo:{'@type':'GeoCoordinates',latitude:46.4900,longitude:9.8400}},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:t.country,item:SITE+'/'+lang+COUNTRY_PATH},{'@type':'ListItem',position:2,name:t.region,item:SITE+'/'+lang+REGION_PATH},{'@type':'ListItem',position:3,name:'Rhaetian Railway UNESCO',item:canonical}]}]
  const discovery=await destinationDiscoveryHtml(lang,DESTINATION_ID)
  const html=`<!doctype html><html lang="${lang}"><head>
