@@ -131,6 +131,10 @@ const LANGS = {
   }
 }
 
+function escapeHtml(value = '') {
+  return String(value).replace(/[&<>\"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' })[char])
+}
+
 function mapUrl(lang) {
   return '/?' + new URLSearchParams({ view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang }).toString()
 }
