@@ -1,5 +1,5 @@
 {
-  "registry_version": 970,
+  "registry_version": 971,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -3130,6 +3130,59 @@
       },
       "editorial_notes": "Kanton severovýchodního Švýcarska mezi Bodamským jezerem a předalpskou krajinou. Frauenfeld, Bodamské jezero, Untersee, ovocné sady, Ittingen a Arenenberg. Mapový střed 47.555515, 8.897778, zoom 9. Fotografie Kantonsbibliothek Thurgau ve Frauenfeldu, JoachimKohler-HB, CC BY-SA 3.0. Oficiální kantonální statistika 2026.",
       "created_from": "SEO_SEQUENCE item 729; seven-language canton hub"
+    },
+    {
+      "id": "ch-kanton-ticino",
+      "name": "Kanton Ticino",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-thurgau",
+      "source_file": "seo-pages/places/switzerland/kanton-thurgau.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Ticino",
+        "de": "Kanton Tessin",
+        "en": "Canton of Ticino",
+        "es": "Cantón del Tesino",
+        "fr": "Canton du Tessin",
+        "it": "Cantone Ticino",
+        "nl": "Kanton Ticino"
+      },
+      "aliases": [
+        "Ticino",
+        "Tessin",
+        "Cantone Ticino",
+        "Canton of Ticino"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.4,
+          45.8,
+          10.5,
+          46.6
+        ]
+      },
+      "editorial_notes": "Jižní švýcarský kanton na jižní straně Alp, jediný kanton s italštinou jako jediným úředním jazykem. Bellinzona je hlavním městem a její tři hrady s hradbami jsou na seznamu UNESCO od roku 2000. Regionální motivy zahrnují Lugano a Lago di Lugano, Locarno a Lago Maggiore, horská údolí a vinice Mendrisiotta. Rozloha 2 812 km², populace 359 783 v roce 2025. Mapový střed 46.195, 9.02, zoom 9. Fotografie Castelgrande in Bellinzona TI (2015).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: ticino.ch, Switzerland Tourism, UNESCO, kantonální statistika a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 730; seven-language canton hub"
     }
   ]
 }
