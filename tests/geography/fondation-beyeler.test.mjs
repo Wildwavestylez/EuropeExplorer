@@ -25,9 +25,10 @@ test("Fondation Beyeler is a seven-language Basel local landmark",()=>{
  assert.deepEqual(Object.keys(graph.relations[id]).sort(),[...locales].sort());
  for(const lang of locales)assert.ok(graph.relations[id][lang].every(peer=>peer.id!==id&&peer.route.startsWith("/places/switzerland/")),lang+" Basel-only peers");
  for(const lang of locales){
-  assert.deepEqual(graph.relations[id][lang].map(peer=>peer.id),["ch-basler-muenster"],lang+" nearest Basel landmark");
-  assert.deepEqual(graph.relations["ch-basler-muenster"][lang].map(peer=>peer.id),[id],lang+" reverse local relation");
-  assert.equal(graph.relations[id][lang][0].distance_km,5.41,lang+" verified local distance");
+  assert.deepEqual(graph.relations[id][lang].map(peer=>peer.id),["ch-basler-muenster","ch-kunstmuseum-basel"],lang+" nearest Basel landmarks");
+  assert.deepEqual(graph.relations["ch-basler-muenster"][lang].map(peer=>peer.id),["ch-kunstmuseum-basel",id],lang+" reverse local relation");
+  assert.equal(graph.relations[id][lang][0].distance_km,5.41,lang+" verified local distance to Minster");
+  assert.equal(graph.relations[id][lang][1].distance_km,5.79,lang+" verified local distance to Kunstmuseum");
  }
 });
 
