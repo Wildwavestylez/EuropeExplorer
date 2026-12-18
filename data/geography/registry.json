@@ -1,7 +1,7 @@
 {
   "registry_version": 1162,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T14:00:00Z",
+  "updated_at": "2026-12-18",
   "supported_languages": [
     "cs",
     "de",
@@ -43863,7 +43863,52 @@
         "Jungfrau saddle"
       ],
       "editorial_notes": "Vysokohorské sedlo mezi Jungfrau a Mönchem, návštěvnická železniční stanice ve výšce 3 454 m, nejvýše položená železniční stanice Evropy. Jungfrau Railway otevřena roku 1912; přístup tunelem přes Eiger a Mönch. Vyhlídka Sphinx, ledový palác a výhled na Aletschský ledovec. Součást oblasti Swiss Alps Jungfrau-Aletsch UNESCO. Souřadnice: 46.5475, 7.9827. Foto: Switzerland-03250 - Top of Europe (23678621762).jpg, Dennis G. Jarvis (archer10), Wikimedia Commons, CC BY-SA 2.0."
+    },
+    {
+      "id": "ch-oeschinensee",
+      "name": "Oeschinensee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/oeschinensee",
+      "source_file": "seo-pages/places/switzerland/oeschinensee.js",
+      "coordinates": {
+        "lat": 46.5017,
+        "lon": 7.7169
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oeschinensee",
+        "de": "Oeschinensee",
+        "en": "Oeschinensee",
+        "es": "Oeschinensee",
+        "fr": "Oeschinensee",
+        "it": "Oeschinensee",
+        "nl": "Oeschinensee"
+      },
+      "aliases": [
+        "Oeschinensee",
+        "Oeschinen Lake",
+        "Lake Oeschinen",
+        "Oeschinensee, Kandersteg",
+        "Oeschinensee, Switzerland"
+      ],
+      "editorial_notes": "Samostatná vysokohorská přírodní destinace nad Kanderstegem v Bernských Alpách, globální natural_place. Jezero leží přibližně 1 578 m n. m., v oblasti Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site. Výrazná tyrkysová hladina pod masivem Blüemlisalp, vodopády, alpské louky a panoramatické trasy. Přístup lanovkou z Kanderstegu a pěšky. Reprezentativní mapový bod 46.5017, 7.7169, zoom 15. Hero: Oeschinen Lake.jpg, UCaetano, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.myswitzerland.com/en-us/destinations/lake-oeschinen/ ; https://www.oeschinensee.ch/en/ ; https://whc.unesco.org/en/list/1037 ; https://commons.wikimedia.org/wiki/File:Oeschinen_Lake.jpg"
     }
   ],
-  "version": 1114
+  "version": 1115
 }
