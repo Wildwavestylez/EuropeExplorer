@@ -23,6 +23,7 @@ test('Augusta Raurica landing page satisfies the shared contract in all seven lo
     assert.equal(response.status, 200, 'Augusta Raurica page returns HTTP 200 for ' + locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale + ' destination contract')
+    assert.ok(html.includes('country=CH&amp;lat=47.5320&amp;lon=7.7220&amp;zoom=16&amp;lang=' + locale), locale + ' map CTA must preserve the destination viewport')
     assert.ok(html.includes('Augst_Augusta_Raurica.jpg'), 'representative Roman amphitheatre photo is present for ' + locale)
     assert.ok(html.includes('Uwelino'), 'photo author attribution is present for ' + locale)
     assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
