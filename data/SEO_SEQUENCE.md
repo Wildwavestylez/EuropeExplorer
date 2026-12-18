@@ -397,8 +397,7 @@ První společně potvrzené destinace v pořadí výroby:
 379. Štýrsko – regionální rozcestník — HOTOVO
 380. Bruck an der Mur — HOTOVO
 381. Deutschlandsberg — HOTOVO
-382. Hartberg — HOTOVO
-383. Judenburg — HOTOVO
+382. Hartberg — HOTOVO383. Judenburg — HOTOVO
 384. Leibnitz — HOTOVO
 385. Leoben — HOTOVO
 386. Liezen — HOTOVO
@@ -747,7 +746,7 @@ První společně potvrzené destinace v pořadí výroby:
 729. Kanton Thurgau – kantonální hub — HOTOVO
 730. Kanton Ticino – kantonální hub — HOTOVO
 731. Kanton Vaud – kantonální hub — HOTOVO
-732. Kanton Valais – kantonální hub733. Kanton Neuchâtel – kantonální hub
+732. Kanton Valais – kantonální hub — HOTOVO733. Kanton Neuchâtel – kantonální hub
 734. Kanton Genève – kantonální hub
 735. Kanton Jura – kantonální hub
 736. Aarau – hlavní město kantonu Aargau a historické centrum
@@ -797,8 +796,7 @@ První společně potvrzené destinace v pořadí výroby:
 780. Burgdorf – historické město s dominantním hradem — PSČ
 781. Interlaken – světoznámé turistické centrum mezi jezery Thun a Brienz
 782. Grindelwald – alpská destinace pod severní stěnou Eigeru
-783. Lauterbrunnen – horská obec v ikonickém údolí vodopádů
-784. Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch
+783. Lauterbrunnen – horská obec v ikonickém údolí vodopádů784. Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch
 785. Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch
 786. Lauterbrunnental – ikonické alpské údolí vodopádů — PSČ
 787. Aletschgletscher – Aletschský ledovec, přírodní dědictví UNESCO Jungfrau-Aletsch
@@ -1197,8 +1195,7 @@ První společně potvrzené destinace v pořadí výroby:
 1182. Hochries a Samerberg – panoramatický horský vrchol a okolní krajina tradičních osad s výhledy do Alp — PSČ
 1183. Eggstätt-Hemhofer Seenplatte – přírodní rezervace tvořená soustavou jezer, mokřadů a pozůstatků ledovcové krajiny — PSČ
 1184. Schloss Hohenaschau – významný hradní a zámecký komplex nad údolím Prienu a historická dominanta Aschau — PSČ
-1185. Chiemsee – významné alpské jezero a ostrovní krajina s přírodními a kulturními hodnotami
-1186. Rosenheim – samostatné statutární město s historickým centrem, architekturou regionu Inn-Salzach a kulturní nabídkou
+1185. Chiemsee – významné alpské jezero a ostrovní krajina s přírodními a kulturními hodnotami1186. Rosenheim – samostatné statutární město s historickým centrem, architekturou regionu Inn-Salzach a kulturní nabídkou
 1187. Max-Josefs-Platz a historické centrum Rosenheimu – hlavní městské náměstí s barevnými fasádami, podloubími a historickou zástavbou — PSČ
 1188. Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem — PSČ
 1189. Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami — PSČ
@@ -1597,8 +1594,7 @@ První společně potvrzené destinace v pořadí výroby:
 1583. Zirndorf – okresní město Landkreis Fürth, historické centrum a nejvýznamnější sídlo mimo samostatné město Fürth
 1584. Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti
 1585. Neustadt an der Aisch – okresní město Landkreis Neustadt an der Aisch-Bad Windsheim a historické centrum regionu Aischgrund
-1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem
-1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu
+1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu
 1588. Lauf an der Pegnitz – okresní město Landkreis Nürnberger Land, historické centrum na řece Pegnitz a správní sídlo regionu
 1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem
 1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí
@@ -1902,18 +1898,3 @@ První společně potvrzené destinace v pořadí výroby:
 1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce
 1889. Bruchmühlbach-Miesau – druhá nejlidnatější obec Landkreis Kaiserslautern, regionální sídlo s dopravním napojením a okolní krajinou Westrichu
 1890. Ramstein-Miesenbach – třetí nejlidnatější město/obec Landkreis Kaiserslautern, regionální centrum známé blízkostí letecké základny Ramstein a významnou mezinárodní komunitou
-1891. Kusel – Kreisstadt Landkreis Kusel, historické správní centrum západní Falce s tržištěm, starým městem a regionální funkcí v kopcovité krajině Pfälzer Bergland
-1892. Schönenberg-Kübelberg – nejlidnatější obec Landkreis Kusel, regionální centrum jižní části okresu a sídlo Verbandsgemeinde Oberes Glantal
-1893. Waldmohr – druhé nejlidnatější další město Landkreis Kusel, regionální centrum u hranice Sárska s historickým jádrem a okolní přírodou
-1894. Mainz – samostatné město (kreisfreie Stadt), hlavní město spolkové země Rheinland-Pfalz, významné historické a kulturní centrum na Rýně s románskou katedrálou, Gutenbergovým muzeem a římským dědictvím
-1895. Ingelheim am Rhein – Kreisstadt Landkreis Mainz-Bingen, historické město známé císařským palácem Karla Velikého, vinařstvím a významnou regionální funkcí
-1896. Bingen am Rhein – největší další město Landkreis Mainz-Bingen, historické město na soutoku Rýna a Nahe s památkami UNESCO v údolí Horního středního Rýna a věží Mäuseturm
-1897. Nieder-Olm – třetí největší město Landkreis Mainz-Bingen, regionální centrum Rheinhessenu s historickým jádrem, vinařstvím a dobrou dopravní dostupností
-1898. Koblenz – samostatné město (kreisfreie Stadt) a správní sídlo Landkreis Mayen-Koblenz, významné historické město na soutoku Rýna a Mosely s Deutsches Eck, pevností Ehrenbreitstein a rozsáhlým historickým centrem
-1899. Andernach – největší město Landkreis Mayen-Koblenz, historické město na Rýně s městskými hradbami, kulatou věží a jedním z nejstarších německých městských sídel
-1900. Mayen – druhé největší město Landkreis Mayen-Koblenz, historické centrum s hradem Genovevaburg, tržištěm a tradicí výroby čedičových kamenů
-1901. Bendorf – třetí největší město Landkreis Mayen-Koblenz, historické město na Rýně známé zámkem Sayn, zámeckým parkem a průmyslovou tradicí
-1902. Neuwied – Kreisstadt Landkreis Neuwied, velké město na Rýně známé jako Deichstadt, s historickým centrem, nábřežím a významnou průmyslovou i regionální funkcí
-1903. Asbach – nejlidnatější obec Landkreis Neuwied po Kreisstadt, regionální centrum severního Westerwaldu s historickým jádrem a správní funkcí Verbandsgemeinde
-1904. Neustadt (Wied) – druhá nejlidnatější obec Landkreis Neuwied po Kreisstadt, rozptýlené regionální centrum v údolí Wied s okolní přírodou Westerwaldu
-<!-- SEQUENCE_END -->
