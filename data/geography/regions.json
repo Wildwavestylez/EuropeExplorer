@@ -1,5 +1,5 @@
 {
-  "registry_version": 968,
+  "registry_version": 969,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2930,7 +2930,58 @@
       "source_file": "seo-pages/places/switzerland/kanton-appenzell-innerrhoden.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "ch-kanton-st-gallen",
+      "name": "Kanton St. Gallen",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton St. Gallen",
+        "de": "Kanton St. Gallen",
+        "en": "Canton of St. Gallen",
+        "es": "Cantón de San Galo",
+        "fr": "Canton de Saint-Gall",
+        "it": "Cantone di San Gallo",
+        "nl": "Kanton Sankt Gallen"
+      },
+      "aliases": [
+        "St. Gallen canton",
+        "Kanton Sankt Gallen",
+        "Canton of Saint Gall"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.85,
+          46.85,
+          9.7,
+          47.55
+        ]
+      },
+      "editorial_notes": "Správní kanton ve východním Švýcarsku, ustavený v roce 1803. Zahrnuje odlišné krajiny kolem Bodamského jezera a Rýnského údolí, Toggenburg, Werdenberg, Sarganserland, See-Gaster a Wil. Hlavním městem je St. Gallen. Reprezentativní bod stránky 47.423547, 9.375987 leží u klášterního areálu sv. Havla; mapový deep link používá širší výřez vhodný pro celý kanton. Opatství bylo významným benediktinským centrem od raného středověku do sekularizace v roce 1805; areál je na seznamu UNESCO od roku 1983. Zdroje: UNESCO World Heritage Centre, Switzerland Tourism, kantonální statistika St. Gallen a Wikimedia Commons.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-st-gallen",
+      "source_file": "seo-pages/places/switzerland/kanton-st-gallen.js"
     }
-
   ]
 }
