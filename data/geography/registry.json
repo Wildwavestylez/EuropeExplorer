@@ -1,7 +1,7 @@
 {
-  "registry_version": 1155,
+  "registry_version": 1156,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T12:40:00Z",
+  "updated_at": "2026-12-18T13:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43485,6 +43485,62 @@
         "https://commons.wikimedia.org/wiki/File:Zytglogge_Bern.jpg"
       ],
       "editorial_notes": "Bern local landmark page; 13th-century western city gate later transformed into clock tower with astronomical dial and mechanical figures. Center 46.9486, 7.4474 zoom 17. Wikimedia hero photo file Zytglogge_Bern.jpg; verify file author and license before deployment."
+    },
+    {
+      "id": "ch-berner-muenster",
+      "name": "Berner Münster",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/berner-muenster",
+      "source_file": "seo-pages/places/switzerland/berner-muenster.js",
+      "coordinates": {
+        "lat": 46.9473,
+        "lon": 7.4512
+      },
+      "parent_id": "ch-bern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Berner Münster",
+        "de": "Berner Münster",
+        "en": "Bern Minster",
+        "es": "Catedral de Berna",
+        "fr": "Münster de Berne",
+        "it": "Cattedrale di Berna",
+        "nl": "Berner Münster"
+      },
+      "aliases": [
+        "Berner Münster",
+        "Bern Minster",
+        "Bern Cathedral",
+        "Berner Kathedrale",
+        "Münster Bern",
+        "Catedral de Berna"
+      ],
+      "sources": [
+        "https://www.bernermuenster.ch/bauwerk/geschichte",
+        "https://www.bernermuenster.ch/bauwerk/bauphasen",
+        "https://www.bern.com/en/erleben/attraktionen/sehenswuerdigkeiten/berner-muenster",
+        "https://www.bern.ch/politik-und-verwaltung/stadtverwaltung/informationsdienst/mitarbeitendenzeitschrift/online-maz/archivperlen/berner-muenster",
+        "https://commons.wikimedia.org/wiki/File:Berner-Muenster-TipTom-P1040188.jpg"
+      ],
+      "editorial_notes": "Bern local landmark page under ch-bern, nearest-eight relation shard and group landmarks. Center 46.9473,7.4512 zoom 17. Foundation stone laid 11 March 1421, tower about 55 m in 1588 and completed to 100.6 m in 1893; Swiss tallest church tower, main portal depicts Last Judgment with more than 200 figures. Hero photo Berner-Muenster-TipTom-P1040188.jpg by Thomas Luethi, Wikimedia Commons, CC BY-SA 3.0. Sources: official Berner Münster history and phases pages; Bern Welcome; City of Bern 2023 history article; Wikimedia Commons image page.",
+      "created_from": "SEO_SEQUENCE.md item 775; Bern local landmark seven-language landing page"
     }
   ],
   "version": 1113
