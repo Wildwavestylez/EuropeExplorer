@@ -1,5 +1,5 @@
 {
-  "registry_version": 971,
+  "registry_version": 972,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -3238,6 +3238,38 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-vaud",
       "source_file": "seo-pages/places/switzerland/kanton-vaud.js"
+    }    },
+    {
+      "id": "ch-kanton-valais",
+      "name": "Kanton Valais",
+      "country_codes": ["CH"],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Kanton Valais",
+        "de": "Kanton Wallis",
+        "en": "Canton of Valais",
+        "es": "Cantón del Valais",
+        "fr": "Canton du Valais",
+        "it": "Canton Vallese",
+        "nl": "Kanton Wallis"
+      },
+      "aliases": ["Kanton Valais", "Canton of Valais", "Kanton Wallis", "Cantón del Valais", "Canton du Valais", "Canton Vallese"],
+      "map_scope": {
+        "country_codes": ["CH"],
+        "bbox": [6.0, 45.8, 8.5, 47.6]
+      },
+      "editorial_notes": "Administrativní kanton jihozápadního Švýcarska podél horní Rhôny, s hlavním městem Sion. Krajinu charakterizují Matterhorn, Zermatt, Velký Aletschský ledovec, vysoké alpské štíty, slunné údolí Rhôny s vinicemi a meruňkovými sady, Brig a průsmyk Simplon a boční údolí Goms, Saas, Lötschental a Binn. Kanton je dvojjazyčný, francouzština a němčina; 13 okresů a plocha přibližně 5 225 km². Mapový střed 46.23, 7.36, zoom 8. Hero fotografie Matterhorn Suisse.jpg, Madalinclr, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.valais.ch/en/information/facts-and-figures ; https://www.myswitzerland.com/en-gb/destinations/valais/ ; https://www.valais.ch/en/explore/inspiration/must-see-sights-in-valais ; https://commons.wikimedia.org/wiki/File:Matterhorn_Suisse.jpg",
+      "created_from": "SEO_SEQUENCE item 732; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-valais",
+      "source_file": "seo-pages/places/switzerland/kanton-valais.js"
     }
+  ]
   ]
 }
