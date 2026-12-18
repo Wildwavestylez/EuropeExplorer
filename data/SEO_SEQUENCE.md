@@ -789,7 +789,7 @@ První společně potvrzené destinace v pořadí výroby:
 773. Bern – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma — HOTOVO
 774. Zytglogge – podstránka Bernu — HOTOVO
 775. Berner Münster – podstránka Bernu — HOTOVO
-776. Bundeshaus – podstránka Bernu
+776. Bundeshaus – podstránka Bernu — IMPLEMENTOVÁNO (CI čeká)
 777. Rosengarten Bern – podstránka Bernu — PSČ
 778. Thun – historické město u Thunského jezera
 779. Biel/Bienne – dvojjazyčné město u Bielského jezera
