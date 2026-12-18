@@ -1,5 +1,5 @@
 {
-  "registry_version": 1166,
+  "registry_version": 1167,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44147,6 +44147,52 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro Genève, odlišná od kantonálního hubu. Historická Vieille Ville a katedrála sv. Petra, Jet d’Eau (140 m), květinové hodiny, Parc des Bastions a reformace, mezinárodní diplomacie a CERN. Mapový bod 46.2044, 6.1432, zoom 16. Hero fotografie Jet d’Eau in Geneva.jpg, Oleg.o.lyamin, Wikimedia Commons, CC BY-SA 4.0. Zdroje Geneva Tourism a Switzerland Tourism.",
       "created_from": "SEO_SEQUENCE item 803; seven-language city landing page"
+    },
+    {
+      "id": "ch-jet-deau",
+      "name": "Jet d’Eau",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/jet-deau",
+      "source_file": "seo-pages/places/switzerland/jet-deau.js",
+      "coordinates": {
+        "lat": 46.2075,
+        "lon": 6.1558
+      },
+      "parent_id": "ch-geneve",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jet d’Eau",
+        "de": "Jet d’Eau",
+        "en": "Jet d’Eau",
+        "es": "Jet d’Eau",
+        "fr": "Jet d’Eau",
+        "it": "Jet d’Eau",
+        "nl": "Jet d’Eau"
+      },
+      "aliases": [
+        "Jet d’Eau",
+        "Jet d’Eau Geneva",
+        "Jet d’Eau Genève",
+        "Geneva Water Fountain",
+        "Genfer Wasserfontäne"
+      ],
+      "editorial_notes": "Landmark child destination of Genève, iconic fountain on Lake Geneva. Historic origin as hydraulic pressure-release outlet in late 19th century; moved to lakeside in 1891 and became city symbol. Fountain plume approximately 140 m high. Representative map focus: 46.2075,6.1558 zoom 16, framing fountain, lakefront and nearby promenades. Seven-language page; hero image Wikimedia Commons File:Jet_d’Eau_in_Geneva.jpg, author Oleg.o.lyamin, CC BY-SA 4.0. Editorial source references: https://www.geneve.com/en/ ; https://www.geneve.ch/en/ ; image: https://commons.wikimedia.org/wiki/File:Jet_d%27Eau_in_Geneva.jpg"
     }
   ],
   "version": 1116
