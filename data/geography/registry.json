@@ -1,5 +1,5 @@
 {
-  "registry_version": 1163,
+  "registry_version": 1164,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -43960,6 +43960,51 @@
       ],
       "editorial_notes": "Standalone natural destination page for the Great Aletsch Glacier, largest glacier in the Alps and centrepiece of Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site (inscribed 2001). Approx. 20–23 km length depending on reference/measurement; snow/firn streams from Jungfrau, Jungfraufirn and Ewigschneefeld converge at Konkordiaplatz. Map centre uses verified photo camera position near the glacier 46.413651, 8.079975, zoom 13 to show the broad glacier system. Hero image Aletsch-Gletscher.jpg by MacHonest, Wikimedia Commons, CC BY-SA 3.0. Sources: UNESCO World Heritage Centre, Switzerland Tourism, Jungfrau Region Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 787; Aletschgletscher standalone natural-destination landing page, seven locales; map and UNESCO facts verified."
+    },
+    {
+      "id": "ch-fribourg",
+      "name": "Fribourg",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/fribourg",
+      "source_file": "seo-pages/places/switzerland/fribourg.js",
+      "coordinates": {
+        "lat": 46.8065,
+        "lon": 7.1619
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fribourg",
+        "de": "Freiburg im Üechtland",
+        "en": "Fribourg",
+        "es": "Friburgo",
+        "fr": "Fribourg",
+        "it": "Friburgo",
+        "nl": "Fribourg"
+      },
+      "aliases": [
+        "Fribourg",
+        "Freiburg im Üechtland",
+        "Fribourg/Freiburg",
+        "Fribourg, Switzerland",
+        "Fribourg, Suisse"
+      ],
+      "editorial_notes": "Samostatná městská destinace, nikoli kantonální stránka. Město založil roku 1157 Berchtold IV. ze Zähringenu nad meandrem Sarine; historické centrum se rozkládá od horního města po nižší čtvrti u řeky. Typické jsou více než 200 gotických fasád, mosty, kašny a středověké opevnění; dominantou je katedrála sv. Mikuláše, stavěná v letech 1283–1490, s věží vysokou 74 m a 365 schody. Fribourg leží na jazykovém rozhraní francouzské a německé části Švýcarska, má univerzitu a živou kulturní scénu. Reprezentativní mapový bod starého města/katedrály 46.8065, 7.1619, zoom 16. Sedmijazyčná landing page, globální nearest-eight. Hero image: Panorama Fribourg 092.JPG, Norbert Aepli (Noebu), Wikimedia Commons, CC BY 2.5; https://commons.wikimedia.org/wiki/File:Panorama_Fribourg_092.JPG. Faktické zdroje: Fribourg Tourism https://fribourg.ch/en/fribourg/bienvenue-a-fribourg/ ; Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/fribourg/ ; Cathedral https://fribourg.ch/en/fribourg/visits/st-nicholas-cathedral/ ; fortifications https://fribourg.ch/en/fribourg/tour-of-the-fortifications/."
     }
   ],
   "version": 1116
