@@ -1,4 +1,4 @@
-import destinationDiscoveryHtml from '../../_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
