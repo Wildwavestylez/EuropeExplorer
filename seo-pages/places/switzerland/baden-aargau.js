@@ -8,7 +8,7 @@ const DESTINATION_ID = 'ch-baden-aargau'
 const CENTER = { lat: '47.47345', lon: '8.31069', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Baden_AG02.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Baden_AG02.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Baden_AG02.jpg',
   author: 'Nikater',
   license: 'Public domain',
@@ -334,7 +334,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><div class="crumb">${breadcrumb}</div><div class="hero-grid">
 <div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Baden (Aargau)</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${escapeHtml(mapUrl(lang))}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="4959" height="2367" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="2304" height="1728" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p class="story-text">${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${landmarkSection}
