@@ -1,7 +1,7 @@
 {
   "registry_version": 1181,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T23:40:00Z",
+  "updated_at": "2026-12-19T00:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -45078,6 +45078,58 @@
       ],
       "editorial_notes": "Standalone natural destination / destination cluster Caumasee and Flims in Graubünden, Switzerland; SEO sequence item 851. Caumasee lies in the southern part of the municipality of Flims, about 997 m above sea level, and is fed by an underground karst system with no surface outlet. The water's turquoise colour results from light scattering on fine mineral particles. Forest-surrounded lake with a wooded island; swimming, leisure, hiking. Flims Waldhaus and the forest trails form the access area. Il Spir viewpoint over the Rhine Gorge is a nearby excursion highlight, not the primary map focus. Representative map coordinates from Wikimedia camera location: 46.820521, 9.295508; map zoom 14. Hero image: Caumasee from above.jpg, Sabrina Schreiber (Wikimedia username Sabbulimitless), CC BY-SA 4.0. Sources: Flims municipality Caumasee water level/phenomenon; Flims Laax Tourism Lake Cauma page; Graubünden Tourism circular walk; Wikimedia file page.",
       "created_from": "SEO_SEQUENCE.md item 851; seven-language natural destination landing page"
+    },
+    {
+      "id": "ch-silsersee-silvaplanersee",
+      "name": "Silsersee a Silvaplanersee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/silsersee-silvaplanersee",
+      "source_file": "seo-pages/places/switzerland/silsersee-silvaplanersee.js",
+      "coordinates": {
+        "lat": 46.444,
+        "lon": 9.765
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Silsersee a Silvaplanersee",
+        "de": "Silsersee und Silvaplanersee",
+        "en": "Lake Sils and Lake Silvaplana",
+        "es": "Silsersee y Silvaplanersee",
+        "fr": "Silsersee et Silvaplanersee",
+        "it": "Silsersee e Silvaplanersee",
+        "nl": "Silsersee en Silvaplanersee"
+      },
+      "aliases": [
+        "Lake Sils",
+        "Lake Silvaplana",
+        "Lai da Segl",
+        "Lej da Silvaplauna",
+        "Silsersee",
+        "Silvaplanersee",
+        "Oberengadin lakes"
+      ],
+      "sources": [
+        "https://www.engadin.ch/en/",
+        "https://www.engadintourismus.ch/fileadmin/user_upload/dokumente/publikationen/Engadin_Magazin_Sommer2020_LowRes2.pdf",
+        "https://commons.wikimedia.org/wiki/File:Albula_Alps_and_Sils_im_Engadin.jpg"
+      ],
+      "editorial_notes": "Společná přírodní destinace dvou výrazných jezer Horního Engadinu v kantonu Graubünden. Silsersee (Lai da Segl) leží přibližně 1795 m n. m., má plochu kolem 4,1 km² a je největším z engadinských jezer; charakterizuje jej poloostrov Isola a okolí Sils Maria a Sils Baselgia. Silvaplanersee (Lej da Silvaplauna) leží níže v údolí u Silvaplany a je známý pravidelným malojským větrem, který vytváří podmínky pro windsurfing a kitesurfing. Regionální turistický materiál Engadin Tourism uvádí Nietzscheho pobyty u Silsersee a vyhlídkovou plavbu na vysokohorském jezeře. Reprezentativní bod mezi oběma jezery: 46.444,9.765, zoom 12. Hero fotografie Albula Alps and Sils im Engadin.jpg, Tiia Monto, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Engadin Tourism; Wikimedia Commons."
     }
   ],
   "version": 1120
