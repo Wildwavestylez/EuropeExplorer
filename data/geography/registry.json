@@ -1,7 +1,7 @@
 {
-  "registry_version": 1160,
+  "registry_version": 1161,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T13:30:00Z",
+  "updated_at": "2026-12-18T13:50:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43773,6 +43773,52 @@
         "Eiger village"
       ],
       "editorial_notes": "Samostatná městská landing page pro Grindelwald v Jungfrau regionu, horská obec v Berner Oberland přímo pod severní stěnou Eigeru. Reprezentativní bod centrum obce 46.6244, 8.0414, map zoom 15. Charakteristická dominanta Eigernordwand, historický rozvoj alpinismu od konce 18. století, první hotel Schwarzer Adler otevřen 1820, silnice do údolí 1860 a zimní turismus od 1888. Výchozí místo k First, Kleine Scheidegg, ledovcům a horským stezkám. Sedm jazyků, globální nearest-eight. Hero photo Grindelwald 01.jpg, Armin Kübelbeck (Kuebi), Wikimedia Commons CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Grindelwald_01.jpg. Sources: https://grindelwald.swiss/en/destination/about-the-region/historical-background-stories.html ; https://www.myswitzerland.com/en-us/destinations/grindelwald/ ; https://www.jungfrau.ch/en-gb/grindelwald/ ; https://commons.wikimedia.org/wiki/File:Grindelwald_01.jpg"
+    },
+    {
+      "id": "ch-lauterbrunnen",
+      "name": "Lauterbrunnen",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lauterbrunnen",
+      "source_file": "seo-pages/places/switzerland/lauterbrunnen.js",
+      "coordinates": {
+        "lat": 46.5933,
+        "lon": 7.9094
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lauterbrunnen",
+        "de": "Lauterbrunnen",
+        "en": "Lauterbrunnen",
+        "es": "Lauterbrunnen",
+        "fr": "Lauterbrunnen",
+        "it": "Lauterbrunnen",
+        "nl": "Lauterbrunnen"
+      },
+      "aliases": [
+        "Lauterbrunnen",
+        "Lauterbrunnen Valley",
+        "Valley of 72 Waterfalls",
+        "Lauterbrunnental",
+        "Lauterbrunnen, Bern",
+        "Lauterbrunnen, Switzerland"
+      ],
+      "editorial_notes": "Samostatná horská obec v Bernských Alpách, globální city destination. Údolí je známé 72 vodopády, Staubbachfall (cca 297 m) a Trümmelbachfällen, deseti ledovcovými vodopády uvnitř hory. Lauterbrunnen doloženo písemně roku 1240 jako „in claro fonte“. Leží v oblasti Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site. Reprezentativní mapový bod v centru obce: 46.5933, 7.9094, zoom 15. Hero: Iconic Lauterbrunnen waterfall.jpg, Kenneth Arnold, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://lauterbrunnen.swiss/en/destination/discover-the-lauterbrunnen-valley.html ; https://lauterbrunnen.swiss/en/destination/unesco-world-heritage-site.html ; https://jungfrauregion.swiss/en/destination/holiday-resorts.html ; https://commons.wikimedia.org/wiki/File:Iconic_Lauterbrunnen_waterfall.jpg"
     }
   ],
   "version": 1114
