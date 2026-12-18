@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
-const SITE='https://europe-explorer.org', SLUG='/places/switzerland/kloentalersee', ID='ch-kloentalersee'
+const SITE='https://europe-explorer.org', COUNTRY_PATH='/places/switzerland', SLUG='/places/switzerland/kloentalersee', ID='ch-kloentalersee'
 const CENTER={lat:'47.0259',lon:'8.9889',zoom:'14'}, LANGS=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%B6ntalersee_Schweiz.jpg?width=1600',page:'https://commons.wikimedia.org/wiki/File:Kl%C3%B6ntalersee_Schweiz.jpg',author:'gabriel_20xx',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const T={
