@@ -23,6 +23,7 @@ pageRoutes.add('/places/austria')
 pageRoutes.add('/places/italy')
 pageRoutes.add('/places/slovakia')
 pageRoutes.add('/places/vatican')
+pageRoutes.add('/places/switzerland')
 
 let checked = 0
 for (const destination of targets) {
