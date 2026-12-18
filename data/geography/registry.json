@@ -1,5 +1,5 @@
 {
-  "registry_version": 1143,
+  "registry_version": 1144,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -42985,6 +42985,58 @@
         "https://commons.wikimedia.org/wiki/File:Appenzell-hauptgasse03.jpg"
       ],
       "editorial_notes": "Appenzell, Hauptort des Kantons Appenzell Innerrhoden und kulturelles Zentrum des kleinsten Schweizer Kantons. Charakteristische bemalte Fassaden, kunstvoll geschmiedete Wirtshausschilder und historische Häuser an der Hauptgasse. Landsgemeindeplatz mit kantonaler Volksversammlung und Abstimmung per Handaufheben unter freiem Himmel. Katholische Kirche St. Mauritius, Vorgängerbau am Ort 1071 erwähnt; Museum Appenzell im Rathaus. Übergang vom Ortskern zu Wiesen und Wanderwegen Richtung Alpstein. Repräsentativer Kartenpunkt 47.3310, 9.4085, Zoom 16. Hero-Foto Appenzell-hauptgasse03.jpg, Nikater, Wikimedia Commons, Public domain. Quellen: Appenzellerland Tourismus, Switzerland Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-seealpsee",
+      "name": "Seealpsee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/seealpsee",
+      "source_file": "seo-pages/places/switzerland/seealpsee.js",
+      "coordinates": {
+        "lat": 47.268,
+        "lon": 9.4
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seealpsee",
+        "de": "Seealpsee",
+        "en": "Seealpsee",
+        "es": "Seealpsee",
+        "fr": "Seealpsee",
+        "it": "Seealpsee",
+        "nl": "Seealpsee"
+      },
+      "aliases": [
+        "Seealpsee",
+        "Seealp Lake",
+        "Lago Seealp",
+        "Lac Seealpsee",
+        "Seealpsee Appenzell",
+        "Seealpsee Alpstein"
+      ],
+      "sources": [
+        "https://www.appenzell.ch/en/service/tour-pdf.html?tx_wstourismus_tourismus%5Btour%5D=39",
+        "https://www.appenzell.ch/en/alpstein/hiking/hiking-tour-suggestions.html",
+        "https://www.appenzell.ch/en/summer/hiking.html",
+        "https://commons.wikimedia.org/wiki/File:20200612-seealpsee.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace a horské jezero v Alpsteinu, kanton Appenzell Innerrhoden, nikoli město ani městský landmark cluster; discovery_scope global, parent_id null. Jezero v nadmořské výšce 1 143 m, přibližná reprezentativní poloha 47.2680, 9.4000, mapový zoom 15. Oficiální okružní turistická trasa z Wasserauenu 7,34 km, 377 m převýšení, přibližně 2 h 30 min, lehká T2 podle SAC; vede přes Hüttentobel, horské louky, podél jezera a přes Seealp/Chobel zpět. U jezera dvě horské restaurace, možnost veslování, kaple Bruder Klaus na lesním poloostrově (postavena 1966, vysvěcena 30. 7. 1967). Je prvním jezerem na Dreiseenwanderung. Hero photo: 20200612-seealpsee.jpg, Mc6300, Wikimedia Commons, CC BY-SA 4.0, 5568×3712. Zdroje: Appenzellerland Tourismus (official tour and hiking pages), Wikimedia Commons."
     }
   ],
   "version": 1111
