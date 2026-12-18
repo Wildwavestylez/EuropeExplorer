@@ -854,7 +854,7 @@ První společně potvrzené destinace v pořadí výroby:
 838. Pontresina – významné horské středisko pod masivem Berniny — PSČ
 839. Poschiavo – historické městečko v jižním údolí Val Poschiavo — PSČ
 840. Klosters – tradiční horské a lyžařské středisko v oblasti Davosu — PSČ
-841. Rhétská železnice UNESCO – Albula/Bernina a Bernina Express, souvislé vyprávění o panoramatické trase, železničním dědictví a cestě přes Alpy
+841. Rhétská železnice UNESCO – Albula/Bernina a Bernina Express, souvislé vyprávění o panoramatické trase, železničním dědictví a cestě přes Alpy — HOTOVO
 842. Kloster St. Johann in Müstair – klášterní komplex UNESCO se středověkými freskami
 843. Landwasserviadukt – ikonický železniční viadukt Rhétské železnice
 844. Kloster Disentis – historické benediktinské opatství v alpském údolí Surselva — PSČ
