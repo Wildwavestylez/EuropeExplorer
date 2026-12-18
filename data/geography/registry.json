@@ -1,7 +1,7 @@
 {
-  "registry_version": 1141,
+  "registry_version": 1142,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T08:00:00Z",
+  "updated_at": "2026-12-18T08:03:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -42778,6 +42778,54 @@
       ],
       "editorial_notes": "Aarau, hlavní město kantonu Aargau na řece Aaře. Historické centrum s bohatě malovanými podhledy střech (město krásných štítů), věž Obertor s hodinami, pozdně gotický Stadtkirche, Haldenring a Kettenbrücke. Městská práva kolem roku 1240; v roce 1798 bylo Aarau prvním hlavním městem Helvétské republiky asi pět měsíců. Aargauer Kunsthaus se sbírkou švýcarského umění. Reprezentativní mapový bod starého města 47.3925, 8.0406, zoom 16. Hero fotografie Aarau.jpg, Freaktalius, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Switzerland Tourism; Aargau Tourism; Aarau Info; Swiss National Museum; Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 736; seven-language city landing page"
+    },
+    {
+      "id": "ch-baden-aargau",
+      "name": "Baden (Aargau)",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/baden-aargau",
+      "source_file": "seo-pages/places/switzerland/baden-aargau.js",
+      "coordinates": {
+        "lat": 47.47345,
+        "lon": 8.31069
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden (Aargau)",
+        "de": "Baden (Aargau)",
+        "en": "Baden (Aargau)",
+        "es": "Baden (Argovia)",
+        "fr": "Baden (Argovie)",
+        "it": "Baden (Argovia)",
+        "nl": "Baden (Aargau)"
+      },
+      "aliases": [
+        "Baden",
+        "Baden AG",
+        "Baden im Aargau",
+        "Baden, Switzerland",
+        "Baden, Aargau, Switzerland",
+        "Baden thermal baths",
+        "Aquae Helveticae"
+      ],
+      "editorial_notes": "Historická městská destinace v kantonu Aargau na řece Limmat. Místní horké minerální prameny využívali již Římané v osadě Aquae Helveticae; město se později stalo významným lázeňským a politickým centrem. Staré město s úzkými uličkami, zřícenina hradu Stein, krytý dřevěný most přes Limmat a Landvogteischloss s muzeem tvoří jeho charakteristické dědictví. Po dobytí Aargau roku 1415 hostilo Baden jednání švýcarské konfederace. Reprezentativní mapový bod v historickém centru: 47.47345, 8.31069, zoom 16. Hero fotografie: Nikater, Wikimedia Commons, Baden AG02.jpg, autor uvolnil dílo do public domain. Zdroje: Stadt Baden https://www.baden.ch/kultur-undbaederstadt/105007 ; Kanton Aargau https://www.ag.ch/en/themen/kultur-sport/kultur/archaeologie/sehenswuerdigkeiten-fundorte?dc=7d6f1745-9d4f-4ce3-82c0-662e66737668_de ; Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/baden/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Baden_AG02.jpg. Map deep link: 47.47345,8.31069, zoom 16.",
+      "created_from": "SEO_SEQUENCE.md item 737"
     }
   ],
   "version": 1110
