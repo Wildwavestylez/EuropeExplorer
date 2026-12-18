@@ -1,5 +1,5 @@
 {
-  "registry_version": 973,
+  "registry_version": 974,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -3348,6 +3348,62 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-neuchatel",
       "source_file": "seo-pages/places/switzerland/kanton-neuchatel.js"
+    },
+    {
+      "id": "ch-kanton-geneve",
+      "name": "Kanton Genève",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Genève",
+        "de": "Kanton Genf",
+        "en": "Canton of Geneva",
+        "es": "Cantón de Ginebra",
+        "fr": "Canton de Genève",
+        "it": "Canton Ginevra",
+        "nl": "Kanton Genève"
+      },
+      "aliases": [
+        "Genève",
+        "Geneva",
+        "Genf",
+        "Ginebra",
+        "Ginevra",
+        "Canton of Geneva",
+        "Cantón de Ginebra"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          5.95,
+          46.1,
+          6.35,
+          46.35
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton západního Švýcarska kolem města Genève a Ženevského jezera. Jet d’Eau, Vieille Ville a katedrála sv. Petra, Carouge s arkádami, Palais des Nations a CERN. Mapový bod 46.2044, 6.1432, zoom 12. Hero Jet d’Eau in Geneva.jpg, Oleg.o.lyamin, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.geneve.com/en/see-do/attractions/top-10-things-to-do ; https://www.geneve.com/en/see-do/attractions/the-old-town ; https://commons.wikimedia.org/wiki/File:Jet_d%27Eau_in_Geneva.jpg",
+      "created_from": "SEO_SEQUENCE item 734; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-geneve",
+      "source_file": "seo-pages/places/switzerland/kanton-geneve.js"
     }
   ]
 }
