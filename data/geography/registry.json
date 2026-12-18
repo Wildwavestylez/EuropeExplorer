@@ -1,7 +1,7 @@
 {
   "registry_version": 1150,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T10:09:30Z",
+  "updated_at": "2026-12-18T11:30:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43137,6 +43137,52 @@
       ],
       "editorial_notes": "Samostatná archeologická destinace u Augstu v kantonu Basel-Landschaft, oddělená od městské stránky Augst. Reprezentativní bod 47.5320, 7.7220, zoom 16 zahrnuje římské divadlo, amfiteátr a hlavní archeologickou zónu. Augusta Raurica byla římským městským centrem s fórem, chrámy, lázněmi, obytnými domy a veřejnými stavbami; zachované divadlo patří k nejlépe dochovaným antickým divadlům severně od Alp a amfiteátr byl vybudován kolem roku 170 n. l. Muzeum představuje nálezy každodenního života a římský dům. Hero fotografie: Augst Augusta Raurica.jpg, Uwelino, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Augusta Raurica https://www.augustaraurica.ch/en/visit ; https://www.augustaraurica.ch/en/visit/theater ; https://www.augustaraurica.ch/en/visit/amphitheatre ; https://www.augustaraurica.ch/en/visit/museum ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Augst_Augusta_Raurica.jpg",
       "created_from": "SEO_SEQUENCE item 758; seven-language archaeological destination landing page"
+    },
+    {
+      "id": "ch-basel",
+      "name": "Basel",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/basel",
+      "source_file": "seo-pages/places/switzerland/basel.js",
+      "coordinates": {
+        "lat": 47.5574,
+        "lon": 7.5886
+      },
+      "parent_id": "ch-kanton-basel-stadt",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Basilej",
+        "de": "Basel",
+        "en": "Basel",
+        "es": "Basilea",
+        "fr": "Bâle",
+        "it": "Basilea",
+        "nl": "Basel"
+      },
+      "aliases": [
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basilej",
+        "Basel, Switzerland",
+        "Basel-Stadt"
+      ],
+      "editorial_notes": "Hlavní městská landing page pro Basilej, s navazujícími samostatnými podstránkami podle SEO sekvence (Basler Münster, Fondation Beyeler, Kunstmuseum Basel, Museum Tinguely aj.). Historické město na Rýnu v trojmezí Švýcarska, Francie a Německa; Münster z červeného pískovce, univerzita založená 1460, humanismus, knihtisk a významná muzejní scéna. Mapový bod historického centra/Münster, 47.5574, 7.5886, zoom 15. Hero fotografie Basel_Muenster.jpg, Wladyslaw Sojka, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.basel.com/en ; https://www.bs.ch/en ; https://www.unibas.ch/en/University/About-the-University/History.html ; https://commons.wikimedia.org/wiki/File:Basel_Muenster.jpg"
     }
   ],
   "version": 1113
