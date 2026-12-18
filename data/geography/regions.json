@@ -1,5 +1,5 @@
 {
-  "registry_version": 963,
+  "registry_version": 964,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2555,6 +2555,55 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-zug",
       "source_file": "seo-pages/places/switzerland/kanton-zug.js"
+    },
+    {
+      "id": "ch-kanton-fribourg",
+      "name": "Kanton Fribourg",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-fribourg",
+      "source_file": "seo-pages/places/switzerland/kanton-fribourg.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Fribourg",
+        "de": "Kanton Freiburg",
+        "en": "Canton of Fribourg",
+        "es": "Cantón de Friburgo",
+        "fr": "Canton de Fribourg",
+        "it": "Cantone di Friburgo",
+        "nl": "Kanton Fribourg"
+      },
+      "aliases": [
+        "Kanton Fribourg",
+        "Kanton Freiburg",
+        "Canton of Fribourg",
+        "Canton de Fribourg",
+        "Cantone di Friburgo",
+        "Cantón de Friburgo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ]
+      },
+      "editorial_notes": "Kantonální administrativní hub ve frankofonní a německojazyčné části Švýcarska. Historické město Fribourg/Freiburg založené roku 1157 nad řekou Sarine, gotická katedrála sv. Mikuláše, zachovalé opevnění a mosty; další klíčové oblasti Gruyères s hradem ze 13. století a Gruyère AOP, Murten/Morat s hradbami a jezerem, Romont a Bulle, předalpská krajina Moléson. Dvojjazyčný kanton se sedmi okresy. Mapový bod reprezentuje hlavní město Fribourg: 46.8065,7.1619, mapový výřez kantonu zoom 9. Hero fotografie má být ověřený pohled na staré město Fribourg a katedrálu; ověřit Commons asset/license před publikací.",
+      "created_from": "SEO_SEQUENCE item 719; seven-language canton hub"
     }
   ]
 }
