@@ -62,7 +62,7 @@ test("Basel hub lists Fondation Beyeler separately from the global nearest-eight
   assert.ok(html.includes("Marc David Vardai"),lang+" child-card attribution");
   assert.ok(html.includes("CC BY 4.0"),lang+" child-card licence");
   assert.ok(html.includes("Fondation Beyeler"),lang+" localized landmark card label");
-  assert.ok(html.indexOf('destination-local-landmarks')<html.indexOf('destination-discovery'),lang+" local landmark index precedes global discovery");
+  assert.ok(html.indexOf('<section id="destination-local-landmarks"')<html.indexOf('<section id="destination-discovery"'),lang+" local landmark index precedes global discovery");
  }
 });
 
