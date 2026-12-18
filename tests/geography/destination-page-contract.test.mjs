@@ -609,7 +609,7 @@ if (shouldRunCitySpecific('augusta-raurica')) {
       assert.ok(html.includes('Augst_Augusta_Raurica.jpg'), 'representative Roman amphitheatre photo is present for ' + locale)
       assert.ok(html.includes('Uwelino'), 'photo author attribution is present for ' + locale)
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
-      const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p[^>]*>([\\s\\S]*?)<\\/p>/)
+      const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p[^>]*>([\s\S]*?)<\/p>/)
       assert.ok(match, 'Augusta Raurica story is rendered for ' + locale)
       const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
       assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
