@@ -1,7 +1,7 @@
 {
-  "registry_version": 1175,
+  "registry_version": 1176,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-18T23:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -44814,6 +44814,57 @@
       ],
       "editorial_notes": "Destination landing page about the UNESCO World Heritage railway corridor in the Albula/Bernina landscape, linking the Albula line from Thusis to St. Moritz and Bernina line from St. Moritz to Tirano. Representative coordinates use the UNESCO property reference point, not a town centre. Core facts and railway overview are based on UNESCO World Heritage Centre and RhB official material.",
       "created_from": "UNESCO World Heritage Centre / Rhaetian Railway official information"
+    },
+    {
+      "id": "ch-kloster-st-johann-muestair",
+      "name": "Kloster St. Johann in Müstair",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kloster-st-johann-muestair",
+      "source_file": "seo-pages/places/switzerland/kloster-st-johann-muestair.js",
+      "coordinates": {
+        "lat": 46.6292,
+        "lon": 10.4478
+      },
+      "parent_id": null,
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter sv. Jana v Müstairu",
+        "de": "Kloster St. Johann in Müstair",
+        "en": "St John’s Monastery in Müstair",
+        "es": "Monasterio de San Juan en Müstair",
+        "fr": "Monastère Saint-Jean de Müstair",
+        "it": "Monastero di San Giovanni a Müstair",
+        "nl": "Sint-Johannklooster in Müstair"
+      },
+      "aliases": [
+        "Benedictine Convent of St John at Müstair",
+        "Kloster Müstair",
+        "St. Johann Müstair",
+        "UNESCO World Heritage Monastery St. Johann"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/269/",
+        "https://www.muestair.ch/",
+        "https://www.val-muestair.ch/en/erleben/kultur/unesco-welterbe",
+        "https://www.cdvm.ch/de/natur-kultur/kunst-und-kultur/kloster-st-johann/",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCstair_Kloster_St._Johann_4.JPG"
+      ],
+      "editorial_notes": "Samostatná landmark stránka UNESCO v Müstairu, nikoli městský hub. Benediktinský klášter byl založen kolem roku 775, pravděpodobně z podnětu Karla Velikého; od 12. století ženské benediktinské společenství. Dochovány karolinská klášterní kostel a kaple sv. Kříže, Plantaturm z 10. století a biskupská rezidence. Kostel obsahuje významný karolinský cyklus biblických fresek a románské malby. UNESCO zapsalo areál roku 1983. Souřadnice areálu 46.6292,10.4478, zoom 17. Nemá samostatný městský parent hub; lokální landmark nearest-eight zatím není aktivován. Hero foto Müstair Kloster St. Johann 4.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, oficiální muestair.ch a Val Müstair Tourism."
     }
   ],
   "version": 1120
