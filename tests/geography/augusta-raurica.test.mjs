@@ -24,5 +24,7 @@ test('Augusta Raurica landing page satisfies the shared contract in all seven lo
     assert.ok(html.includes('Augst_Augusta_Raurica.jpg'), 'representative Roman amphitheatre photo is present for ' + locale)
     assert.ok(html.includes('Uwelino'), 'photo author attribution is present for ' + locale)
     assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+    assert.ok(html.includes('class="destination-discovery"'), 'Nearest 8 discovery section is rendered for ' + locale)
+    assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' must render exactly eight nearest destinations')
   }
 })
