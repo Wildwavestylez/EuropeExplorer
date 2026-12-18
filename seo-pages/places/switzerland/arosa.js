@@ -8,7 +8,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/switzerland'
 const REGION_PATH = '/places/switzerland/graubuenden'
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/1_Arosa_-_Obersee.jpg/1280px-1_Arosa_-_Obersee.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1_Arosa_-_Obersee.jpg/1280px-1_Arosa_-_Obersee.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:1_Arosa_-_Obersee.jpg',
   author: 'W. Bulach', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', width: 1280, height: 853
 }
