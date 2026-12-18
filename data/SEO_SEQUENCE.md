@@ -1905,4 +1905,8 @@ První společně potvrzené destinace v pořadí výroby:
 1891. Kusel – Kreisstadt Landkreis Kusel, historické správní centrum západní Falce s tržištěm, starým městem a regionální funkcí v kopcovité krajině Pfälzer Bergland
 1892. Schönenberg-Kübelberg – nejlidnatější obec Landkreis Kusel, regionální centrum jižní části okresu a sídlo Verbandsgemeinde Oberes Glantal
 1893. Waldmohr – druhé nejlidnatější další město Landkreis Kusel, regionální centrum u hranice Sárska s historickým jádrem a okolní přírodou
+1894. Mainz – samostatné město (kreisfreie Stadt), hlavní město spolkové země Rheinland-Pfalz, významné historické a kulturní centrum na Rýně s románskou katedrálou, Gutenbergovým muzeem a římským dědictvím
+1895. Ingelheim am Rhein – Kreisstadt Landkreis Mainz-Bingen, historické město známé císařským palácem Karla Velikého, vinařstvím a významnou regionální funkcí
+1896. Bingen am Rhein – největší další město Landkreis Mainz-Bingen, historické město na soutoku Rýna a Nahe s památkami UNESCO v údolí Horního středního Rýna a věží Mäuseturm
+1897. Nieder-Olm – třetí největší město Landkreis Mainz-Bingen, regionální centrum Rheinhessenu s historickým jádrem, vinařstvím a dobrou dopravní dostupností
 <!-- SEQUENCE_END -->
