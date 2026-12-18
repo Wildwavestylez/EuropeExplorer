@@ -1,7 +1,7 @@
 {
-  "registry_version": 1176,
+  "registry_version": 1177,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T23:00:00Z",
+  "updated_at": "2026-12-18T23:40:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -44865,6 +44865,57 @@
         "https://commons.wikimedia.org/wiki/File:M%C3%BCstair_Kloster_St._Johann_4.JPG"
       ],
       "editorial_notes": "Samostatná landmark stránka UNESCO v Müstairu, nikoli městský hub. Benediktinský klášter byl založen kolem roku 775, pravděpodobně z podnětu Karla Velikého; od 12. století ženské benediktinské společenství. Dochovány karolinská klášterní kostel a kaple sv. Kříže, Plantaturm z 10. století a biskupská rezidence. Kostel obsahuje významný karolinský cyklus biblických fresek a románské malby. UNESCO zapsalo areál roku 1983. Souřadnice areálu 46.6292,10.4478, zoom 17. Nemá samostatný městský parent hub; lokální landmark nearest-eight zatím není aktivován. Hero foto Müstair Kloster St. Johann 4.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, oficiální muestair.ch a Val Müstair Tourism."
+    },
+    {
+      "id": "ch-landwasserviadukt",
+      "name": "Landwasserviadukt",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/landwasserviadukt",
+      "source_file": "seo-pages/places/switzerland/landwasserviadukt.js",
+      "coordinates": {
+        "lat": 46.6809,
+        "lon": 9.6761
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landwasserviadukt",
+        "de": "Landwasserviadukt",
+        "en": "Landwasser Viaduct",
+        "es": "Viaducto de Landwasser",
+        "fr": "Viaduc de Landwasser",
+        "it": "Viadotto di Landwasser",
+        "nl": "Landwasserviaduct"
+      },
+      "aliases": [
+        "Landwasser Viaduct",
+        "Landwasserviadukt",
+        "Landwasser railway viaduct",
+        "Viaducto de Landwasser",
+        "Viaduc de Landwasser",
+        "Viadotto di Landwasser"
+      ],
+      "sources": [
+        "https://www.rhb.ch/en/aktuelles/blog/fakten-landwasserviadukt/",
+        "https://www.graubuenden.ch/en/attractions/buildings/landwasser-viaduct",
+        "https://www.unesco.ch/wp-content/uploads/2024/12/Unesco-Broschuere-WE_A5_DF_2024.pdf",
+        "https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark destinace, nikoli město: ikonický kamenný železniční viadukt Rhétské dráhy na albulské trati mezi Filisurem a Schmittenem v Graubündenu. Postaven 1901–1902 podle návrhu Alexandera Acatose, šest oblouků, výška 65 m, v zatáčce přímo navazuje na Landwasser tunel. Je součástí UNESCO světového dědictví železniční krajiny Albula/Bernina (zápis 2008). Mapový bod 46.6809,9.6761 zoom 16. Hlavní fotografie Landwasser Viaduct.jpg, Luca Gerber, Wikimedia Commons, CC BY-SA 4.0. Zdroje Rhätische Bahn, Graubünden Tourism, UNESCO Schweiz a Wikimedia Commons."
     }
   ],
   "version": 1120
