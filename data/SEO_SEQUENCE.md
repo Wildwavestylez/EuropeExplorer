@@ -800,7 +800,7 @@ První společně potvrzené destinace v pořadí výroby:
 784. Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch — HOTOVO
 785. Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch — HOTOVO
 786. Lauterbrunnental – ikonické alpské údolí vodopádů — PSČ
-787. Aletschgletscher – Aletschský ledovec, přírodní dědictví UNESCO Jungfrau-Aletsch
+787. Aletschgletscher – Aletschský ledovec, přírodní dědictví UNESCO Jungfrau-Aletsch — HOTOVO
 788. Schloss Thun – středověký hrad nad městem Thun — PSČ
 789. Schloss Oberhofen – romantický zámek na břehu Thunského jezera — PSČ
 790. Schloss Spiez – historický hrad a kostel na poloostrově Thunského jezera — PSČ
