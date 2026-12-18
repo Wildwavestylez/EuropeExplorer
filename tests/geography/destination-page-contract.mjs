@@ -708,6 +708,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
     if (!pattern.test(html)) failures.push(label)
   }
   const count = (pattern) => (html.match(pattern) || [  { file: 'switzerland/gruyeres.js', slug: '/places/switzerland/gruyeres', name: 'Gruyères', lat: '46.5778', lon: '7.0821', mapLat: '46.5778', mapLon: '7.0821', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'switzerland/davos.js', slug: '/places/switzerland/davos', name: 'Davos', lat: '46.8000', lon: '9.8330', mapLat: '46.8000', mapLon: '9.8330', entityType: 'City', storyMinLength: 700, storyMaxLength: 1200 },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
