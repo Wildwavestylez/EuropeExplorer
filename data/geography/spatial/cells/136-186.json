@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-186",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "ch-kanton-geneve",
+      "name": "Kanton Genève",
+      "route": "/places/switzerland/kanton-geneve",
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 46.2044,
+        "lon": 6.1432
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Genève",
+        "de": "Kanton Genf",
+        "en": "Canton of Geneva",
+        "es": "Cantón de Ginebra",
+        "fr": "Canton de Genève",
+        "it": "Canton Ginevra",
+        "nl": "Kanton Genève"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
