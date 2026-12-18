@@ -1,5 +1,5 @@
 {
-  "registry_version": 1147,
+  "registry_version": 1148,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -43041,6 +43041,50 @@
         "https://commons.wikimedia.org/wiki/File:20200612-seealpsee.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace a horské jezero v Alpsteinu, kanton Appenzell Innerrhoden, nikoli město ani městský landmark cluster; discovery_scope global, parent_id null. Jezero v nadmořské výšce 1 143 m, přibližná reprezentativní poloha 47.2680, 9.4000, mapový zoom 15. Oficiální okružní turistická trasa z Wasserauenu 7,34 km, 377 m převýšení, přibližně 2 h 30 min, lehká T2 podle SAC; vede přes Hüttentobel, horské louky, podél jezera a přes Seealp/Chobel zpět. U jezera dvě horské restaurace, možnost veslování, kaple Bruder Klaus na lesním poloostrově (postavena 1966, vysvěcena 30. 7. 1967). Je prvním jezerem na Dreiseenwanderung. Hero photo: 20200612-seealpsee.jpg, Mc6300, Wikimedia Commons, CC BY-SA 4.0, 5568×3712. Zdroje: Appenzellerland Tourismus (official tour and hiking pages), Wikimedia Commons."
+    },
+    {
+      "id": "ch-liestal",
+      "name": "Liestal",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/liestal",
+      "source_file": "seo-pages/places/switzerland/liestal.js",
+      "coordinates": {
+        "lat": 47.4845,
+        "lon": 7.7342
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liestal",
+        "de": "Liestal",
+        "en": "Liestal",
+        "es": "Liestal",
+        "fr": "Liestal",
+        "it": "Liestal",
+        "nl": "Liestal"
+      },
+      "aliases": [
+        "Liestal",
+        "Liestal, Basel-Landschaft",
+        "Liestal, Switzerland",
+        "Liestal, Schweiz"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro hlavní město kantonu Basel-Landschaft. Historické centrum Stedtli má středověké uspořádání; výraznou dominantou je Horní brána Törli, jejíž spodní část pochází z první poloviny 13. století a dnešní podoba z roku 1554. Místní tradicí je každoroční ohnivý průvod Chienbäse. Reprezentativní mapový bod: historické centrum a Törli, 47.4845,7.7342, zoom 16. Hero fotografie Liestal.jpg, autor Freaktalius, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.liestal.li/entdecken/altstadt/ ; https://www.myswitzerland.com/de-ch/reiseziele/liestal/ ; https://www.baselland-tourismus.ch/en/poi/toerli-liestal ; https://commons.wikimedia.org/wiki/File:Liestal.jpg"
     }
   ],
   "version": 1111
