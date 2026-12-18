@@ -1,5 +1,5 @@
 {
-  "registry_version": 1167,
+  "registry_version": 1168,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44292,6 +44292,50 @@
         "https://commons.wikimedia.org/wiki/File:UN_Gen%C3%A8ve.jpg"
       ],
       "editorial_notes": "Landmark page for Geneva: Palais des Nations, built 1929–1938 as League of Nations headquarters and transferred to UN in 1946, plus Daniel Berset’s 12 m Broken Chair sculpture installed in 1997 as anti-landmine advocacy. Coordinates at Broken Chair/Place des Nations 46.222431, 6.138675. Official sources: UN Geneva Palais des Nations and visit pages; Geneva Tourism Broken Chair; Handicap International history. Hero photo UN Genève.jpg, Ninad Chitnis, CC BY-SA 4.0, Wikimedia Commons."
+    },
+    {
+      "id": "ch-delemont",
+      "name": "Delémont",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/delemont",
+      "source_file": "seo-pages/places/switzerland/delemont.js",
+      "coordinates": {
+        "lat": 47.3647,
+        "lon": 7.3445
+      },
+      "parent_id": "ch-kanton-jura",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delémont",
+        "de": "Delémont",
+        "en": "Delémont",
+        "es": "Delémont",
+        "fr": "Delémont",
+        "it": "Delémont",
+        "nl": "Delémont"
+      },
+      "aliases": [
+        "Delémont",
+        "Delsberg",
+        "Delémont, Jura, Switzerland",
+        "Delémont, Schweiz"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro hlavní město kantonu Jura ve francouzsky mluvící severozápadní části Švýcarska. Městská privilegia udělena roku 1289; historické centrum se dvěma branami Porte de Porrentruy a Porte-au-Loup, figurálními kašnami, kostelem Saint-Marcel a bývalým zámkem knížecích biskupů. V bývalém soudu a vězení dnes sídlí juraský parlament. Vorbourgská kaple nabízí výhled na město a údolí Birs. Reprezentativní mapový bod: historické centrum, 47.3647,7.3445, zoom 16. Hero fotografie: B-Delemont-Porte-de-Porrentruy.jpg, Roland Zumbuehl, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.delemont.ch/fr/Tourisme-culture-et-loisirs/Visiter/Vieille-Ville/Vieille-Ville.html ; https://www.myswitzerland.com/en-gb/destinations/delemont/ ; https://www.j3l.ch/en/Z10777/ ; https://commons.wikimedia.org/wiki/File:B-Delemont-Porte-de-Porrentruy.jpg"
     }
   ],
   "version": 1116
