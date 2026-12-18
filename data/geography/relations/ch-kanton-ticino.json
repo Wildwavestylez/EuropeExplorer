@@ -3,12 +3,52 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
         "id": "li-burg-gutenberg",
         "name": "Hrad Gutenberg",
         "route": "/places/liechtenstein/burg-gutenberg",
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 104
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 106
       },
       {
         "id": "at-luenersee-raetikon",
@@ -25,49 +65,33 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 112
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta a Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 115
-      },
-      {
-        "id": "at-montafon",
-        "name": "Montafon",
-        "route": "/places/austria/montafon",
-        "country_code": "AT",
-        "type": "region",
-        "distance_km": 121
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 123
-      },
-      {
-        "id": "at-bludenz",
-        "name": "Bludenz",
-        "route": "/places/austria/bludenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 123
-      },
-      {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 124
       }
     ],
     "de": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 96
+      },
       {
         "id": "li-burg-gutenberg",
         "name": "Burg Gutenberg",
@@ -75,6 +99,22 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 104
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 106
       },
       {
         "id": "at-luenersee-raetikon",
@@ -91,49 +131,33 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 112
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta und Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 115
-      },
-      {
-        "id": "at-montafon",
-        "name": "Montafon",
-        "route": "/places/austria/montafon",
-        "country_code": "AT",
-        "type": "region",
-        "distance_km": 121
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 123
-      },
-      {
-        "id": "at-bludenz",
-        "name": "Bludenz",
-        "route": "/places/austria/bludenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 123
-      },
-      {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 124
       }
     ],
     "en": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 96
+      },
       {
         "id": "li-burg-gutenberg",
         "name": "Gutenberg Castle",
@@ -141,6 +165,22 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 104
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 106
       },
       {
         "id": "at-luenersee-raetikon",
@@ -157,49 +197,33 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 112
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta and Silvretta Reservoir",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 115
-      },
-      {
-        "id": "at-montafon",
-        "name": "Montafon",
-        "route": "/places/austria/montafon",
-        "country_code": "AT",
-        "type": "region",
-        "distance_km": 121
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 123
-      },
-      {
-        "id": "at-bludenz",
-        "name": "Bludenz",
-        "route": "/places/austria/bludenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 123
-      },
-      {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 124
       }
     ],
     "es": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 96
+      },
       {
         "id": "li-burg-gutenberg",
         "name": "Castillo de Gutenberg",
@@ -207,6 +231,22 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 104
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 106
       },
       {
         "id": "at-luenersee-raetikon",
@@ -223,49 +263,33 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 112
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta y Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 115
-      },
-      {
-        "id": "at-montafon",
-        "name": "Montafon",
-        "route": "/places/austria/montafon",
-        "country_code": "AT",
-        "type": "region",
-        "distance_km": 121
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 123
-      },
-      {
-        "id": "at-bludenz",
-        "name": "Bludenz",
-        "route": "/places/austria/bludenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 123
-      },
-      {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 124
       }
     ],
     "fr": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 96
+      },
       {
         "id": "li-burg-gutenberg",
         "name": "Château de Gutenberg",
@@ -273,6 +297,22 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 104
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 106
       },
       {
         "id": "at-luenersee-raetikon",
@@ -289,49 +329,33 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 112
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta et Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 115
-      },
-      {
-        "id": "at-montafon",
-        "name": "Montafon",
-        "route": "/places/austria/montafon",
-        "country_code": "AT",
-        "type": "region",
-        "distance_km": 121
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 123
-      },
-      {
-        "id": "at-bludenz",
-        "name": "Bludenz",
-        "route": "/places/austria/bludenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 123
-      },
-      {
-        "id": "ch-thun",
-        "name": "Thoune",
-        "route": "/places/switzerland/thun",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 124
       }
     ],
     "it": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 96
+      },
       {
         "id": "li-burg-gutenberg",
         "name": "Castello di Gutenberg",
@@ -339,6 +363,22 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 104
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 106
       },
       {
         "id": "at-luenersee-raetikon",
@@ -355,49 +395,33 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 112
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta e Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 115
-      },
-      {
-        "id": "at-montafon",
-        "name": "Montafon",
-        "route": "/places/austria/montafon",
-        "country_code": "AT",
-        "type": "region",
-        "distance_km": 121
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 123
-      },
-      {
-        "id": "at-bludenz",
-        "name": "Bludenz",
-        "route": "/places/austria/bludenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 123
-      },
-      {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 124
       }
     ],
     "nl": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 96
+      },
       {
         "id": "li-burg-gutenberg",
         "name": "Burcht Gutenberg",
@@ -405,6 +429,22 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 104
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 106
       },
       {
         "id": "at-luenersee-raetikon",
@@ -421,46 +461,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 112
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta en Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 115
-      },
-      {
-        "id": "at-montafon",
-        "name": "Montafon",
-        "route": "/places/austria/montafon",
-        "country_code": "AT",
-        "type": "region",
-        "distance_km": 121
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 123
-      },
-      {
-        "id": "at-bludenz",
-        "name": "Bludenz",
-        "route": "/places/austria/bludenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 123
-      },
-      {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 124
       }
     ]
   }
