@@ -809,7 +809,7 @@ První společně potvrzené destinace v pořadí výroby:
 793. Fortifications de Fribourg – středověké hradby a věže, podstránka Fribourgu — PSČ
 794. Vieille Ville de Fribourg – historické centrum, podstránka Fribourgu — PSČ
 795. Gruyères – středověké městečko s opevněným historickým centrem — HOTOVO
-796. Murten / Morat – středověké město s dochovanými hradbami u jezera Murtensee
+796. Murten / Morat – středověké město s dochovanými hradbami u jezera Murtensee — HOTOVO
 797. Estavayer-le-Lac – historické město u Neuchâtelského jezera — PSČ
 798. Romont – historické město s hradem a tradicí vitrážového umění — PSČ
 799. Bulle – významné město regionu Gruyère s historickým centrem — PSČ
