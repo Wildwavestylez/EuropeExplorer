@@ -1,5 +1,5 @@
 {
-  "registry_version": 959,
+  "registry_version": 960,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2175,6 +2175,60 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-bern",
       "source_file": "seo-pages/places/switzerland/kanton-bern.js"
+    },
+    {
+      "id": "ch-kanton-luzern",
+      "name": "Kanton Luzern",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Luzern",
+        "de": "Kanton Luzern",
+        "en": "Canton of Lucerne",
+        "es": "Cantón de Lucerna",
+        "fr": "Canton de Lucerne",
+        "it": "Canton Lucerna",
+        "nl": "Kanton Luzern"
+      },
+      "aliases": [
+        "Kanton Luzern",
+        "Canton of Lucerne",
+        "Canton de Lucerne",
+        "Cantón de Lucerna",
+        "Canton Lucerna"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.85,
+          46.55,
+          8.65,
+          47.25
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton ve středním Švýcarsku. Stránka představuje Luzern s Kapellbrücke, vodárenskou věží, starým městem a Museggmauer, Vierwaldstättersee, Rigi, Pilatus, Sempachersee a biosféru UNESCO Entlebuch. Reprezentativní mapový střed města Luzern 47.0523, 8.3089; zoom 15. Hero fotografie Kapellbrücke, CulturedWatermelons, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-luzern",
+      "source_file": "seo-pages/places/switzerland/kanton-luzern.js"
     }
   ]
 }
