@@ -694,3 +694,54 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/montafon.js', slug: '/places/austria/montafon', name: 'Montafon', lat: '47.09', lon: '9.92', mapLat: '47.09', mapLon: '9.92', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/luenersee-raetikon.js', slug: '/places/austria/luenersee-raetikon', name: 'Lünersee a pohoří Rätikon', lat: '47.0594', lon: '9.7544', mapLat: '47.0594', mapLon: '9.7544', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
 ])
+
+export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
+  const failures = []
+  const requireMatch = (pattern, label) => {
+    if (!pattern.test(html)) failures.push(label)
+  }
+  const count = (pattern) => (html.match(pattern) || []).length
+
+  if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
+  requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
+  requireMatch(/<meta name=["']description["'] content=["'][^"']+["']/, 'non-empty meta description')
+  if (!html.includes('https://europe-explorer.org/' + locale + slug)) failures.push('localized canonical URL')
+  if (!html.includes('hreflang="x-default"')) failures.push('x-default alternate')
+  requireMatch(/<meta property=["']og:title["']/, 'Open Graph title')
+  requireMatch(/<meta property=["']og:description["']/, 'Open Graph description')
+  if (count(/<h1(?:\s|>)/g) !== 1) failures.push('exactly one H1')
+  requireMatch(/<section class=["']hero["']/, 'shared hero section')
+  requireMatch(/class=["'][^"']*map-support[^"']*["']/, 'map support sentence')
+  requireMatch(/<a class=["']cta["'][^>]+href=["'][^"']*view=map[^"']*["']/, 'one primary map CTA with existing deep link')
+  if (count(/<a class=["']cta["']/g) !== 1) failures.push('exactly one primary CTA')
+  if (photoPolicy === 'omitted_unlicensed') {
+    if (/class=["'][^"']*hero-photo/.test(html)) failures.push('unverified hero photo must be omitted')
+    if (/class=["'][^"']*photo-credit/.test(html)) failures.push('photo attribution must not be fabricated')
+  } else {
+    requireMatch(/<img[^>]+class=["'][^"']*hero-photo[^"']*["'][^>]+alt=["'][^"']+["']/, 'representative hero photo with alt text')
+    requireMatch(/class=["'][^"']*photo-credit[^"']*["']/, 'photo attribution and license')
+  }
+  requireMatch(/<section class=["']story["']/, 'editorial story section')
+  if (storyMinLength != null || storyMaxLength != null) {
+    const storyMatch = html.match(/<section class=["']story["'][\s\S]*?<p[^>]*>([\s\S]*?)<\/p>/)
+    if (!storyMatch) failures.push('editorial story text')
+    else {
+      const story = storyMatch[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      if (storyMinLength != null && story.length < storyMinLength) failures.push('editorial story below minimum length')
+      if (storyMaxLength != null && story.length > storyMaxLength) failures.push('editorial story above maximum length')
+    }
+  }
+  requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
+  requireMatch(new RegExp('"@type":"' + entityType + '"'), 'destination structured data')
+  if (!html.includes('lat=' + mapLat + '&')) failures.push('destination-specific map latitude')
+  if (!html.includes('lon=' + mapLon + '&')) failures.push('destination-specific map longitude')
+
+  const supportIndex = html.indexOf('map-support')
+  const ctaIndex = html.indexOf('class="cta"')
+  if (supportIndex < 0 || ctaIndex < 0 || supportIndex > ctaIndex) failures.push('map support appears before the CTA')
+  const heroEnd = html.indexOf('</section>', html.indexOf('<section class="hero"'))
+  const storyStart = html.indexOf('<section class="story"')
+  if (heroEnd < 0 || storyStart < 0 || heroEnd > storyStart) failures.push('editorial story follows the hero')
+
+  return failures
+}
