@@ -155,6 +155,13 @@ test('a regional landing-page change selects only that region page test', () => 
   assert.equal(plan.runBuild, true)
 })
 
+test('a legacy Czech regional landing-page change selects only its focused region test', () => {
+  const plan = selectTestPlan(['seo-pages/places/czechia/central-bohemia.js'])
+  assert.deepEqual(plan.tests, ['central-bohemia-region-page.test.mjs'])
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
+
 test('a Slovak regional landing-page change selects only its focused region test', () => {
   const plan = selectTestPlan(['seo-pages/places/slovakia/banska-bystrica-region.js'])
   assert.deepEqual(plan.tests, ['banska-bystrica-region-page.test.mjs'])
