@@ -8,6 +8,99 @@
   },
   "destinations": [
     {
+      "id": "ch-arosa",
+      "name": "Arosa",
+      "route": "/places/switzerland/arosa",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.7839,
+        "lon": 9.6796
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Arosa",
+        "de": "Arosa",
+        "en": "Arosa",
+        "es": "Arosa",
+        "fr": "Arosa",
+        "it": "Arosa",
+        "nl": "Arosa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-chur",
+      "name": "Chur",
+      "route": "/places/switzerland/chur",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8499,
+        "lon": 9.5329
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chur",
+        "de": "Chur",
+        "en": "Chur",
+        "es": "Chur",
+        "fr": "Chur",
+        "it": "Chur",
+        "nl": "Chur"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-davos",
+      "name": "Davos",
+      "route": "/places/switzerland/davos",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8,
+        "lon": 9.833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Davos",
+        "de": "Davos",
+        "en": "Davos",
+        "es": "Davos",
+        "fr": "Davos",
+        "it": "Davos",
+        "nl": "Davos"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-kanton-ticino",
       "name": "Kanton Ticino",
       "route": "/places/switzerland/kanton-ticino",
@@ -34,6 +127,99 @@
         "fr": "Canton du Tessin",
         "it": "Cantone Ticino",
         "nl": "Kanton Ticino"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-rhaetian-railway-unesco",
+      "name": "Rhaetian Railway UNESCO",
+      "route": "/places/switzerland/rhaetian-railway-unesco",
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.4983,
+        "lon": 9.8464
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rhétská železnice UNESCO",
+        "de": "Rhätische Bahn UNESCO",
+        "en": "Rhaetian Railway UNESCO",
+        "es": "Ferrocarril rético UNESCO",
+        "fr": "Chemin de fer rhétique UNESCO",
+        "it": "Ferrovia Retica UNESCO",
+        "nl": "Rhätische Bahn UNESCO"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-st-moritz",
+      "name": "St. Moritz",
+      "route": "/places/switzerland/st-moritz",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.49,
+        "lon": 9.84
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Moritz",
+        "de": "St. Moritz",
+        "en": "St. Moritz",
+        "es": "St. Moritz",
+        "fr": "St. Moritz",
+        "it": "St. Moritz",
+        "nl": "St. Moritz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-tektonikarena-sardona",
+      "name": "Tektonikarena Sardona",
+      "route": "/places/switzerland/tektonikarena-sardona",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.92,
+        "lon": 9.25
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tektonikarena Sardona",
+        "de": "Tektonikarena Sardona",
+        "en": "Sardona Tectonic Arena",
+        "es": "Arena tectónica de Sardona",
+        "fr": "Arène tectonique de Sardona",
+        "it": "Arena tettonica Sardona",
+        "nl": "Tektonikarena Sardona"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

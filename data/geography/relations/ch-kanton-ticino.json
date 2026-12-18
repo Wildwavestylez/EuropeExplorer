@@ -3,12 +3,52 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhétská železnice UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
         "id": "ch-aletschgletscher",
         "name": "Aletschgletscher",
         "route": "/places/switzerland/aletschgletscher",
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 76
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
       },
       {
         "id": "ch-jungfraujoch",
@@ -25,56 +65,56 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 96
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Hrad Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-oeschinensee",
-        "name": "Oeschinensee",
-        "route": "/places/switzerland/oeschinensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 106
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee a pohoří Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 111
       }
     ],
     "de": [
       {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
         "id": "ch-aletschgletscher",
         "name": "Aletschgletscher",
         "route": "/places/switzerland/aletschgletscher",
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 76
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
       },
       {
         "id": "ch-jungfraujoch",
@@ -91,49 +131,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 96
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Burg Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-oeschinensee",
-        "name": "Oeschinensee",
-        "route": "/places/switzerland/oeschinensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 106
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee und Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 111
       }
     ],
     "en": [
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhaetian Railway UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
       {
         "id": "ch-aletschgletscher",
         "name": "Aletsch Glacier",
@@ -143,6 +159,30 @@
         "distance_km": 76
       },
       {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Sardona Tectonic Arena",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
         "id": "ch-jungfraujoch",
         "name": "Jungfraujoch",
         "route": "/places/switzerland/jungfraujoch",
@@ -157,49 +197,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 96
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Gutenberg Castle",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-oeschinensee",
-        "name": "Oeschinensee",
-        "route": "/places/switzerland/oeschinensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 106
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee and the Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 111
       }
     ],
     "es": [
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrocarril rético UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
       {
         "id": "ch-aletschgletscher",
         "name": "Glaciar Aletsch",
@@ -209,6 +225,30 @@
         "distance_km": 76
       },
       {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tectónica de Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
         "id": "ch-jungfraujoch",
         "name": "Jungfraujoch",
         "route": "/places/switzerland/jungfraujoch",
@@ -223,49 +263,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 96
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Castillo de Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-oeschinensee",
-        "name": "Oeschinensee",
-        "route": "/places/switzerland/oeschinensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 106
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee y el Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 111
       }
     ],
     "fr": [
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Chemin de fer rhétique UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
       {
         "id": "ch-aletschgletscher",
         "name": "Glacier d’Aletsch",
@@ -275,6 +291,30 @@
         "distance_km": 76
       },
       {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arène tectonique de Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
         "id": "ch-jungfraujoch",
         "name": "Jungfraujoch",
         "route": "/places/switzerland/jungfraujoch",
@@ -289,49 +329,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 96
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Château de Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-oeschinensee",
-        "name": "Oeschinensee",
-        "route": "/places/switzerland/oeschinensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 106
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee et le Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 111
       }
     ],
     "it": [
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrovia Retica UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
       {
         "id": "ch-aletschgletscher",
         "name": "Ghiacciaio dell’Aletsch",
@@ -341,6 +357,30 @@
         "distance_km": 76
       },
       {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tettonica Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
         "id": "ch-jungfraujoch",
         "name": "Jungfraujoch",
         "route": "/places/switzerland/jungfraujoch",
@@ -355,49 +395,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 96
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Castello di Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-oeschinensee",
-        "name": "Oeschinensee",
-        "route": "/places/switzerland/oeschinensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 106
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee e Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 111
       }
     ],
     "nl": [
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
       {
         "id": "ch-aletschgletscher",
         "name": "Aletschgletsjer",
@@ -407,6 +423,30 @@
         "distance_km": 76
       },
       {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
         "id": "ch-jungfraujoch",
         "name": "Jungfraujoch",
         "route": "/places/switzerland/jungfraujoch",
@@ -421,46 +461,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 96
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Burcht Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-oeschinensee",
-        "name": "Oeschinensee",
-        "route": "/places/switzerland/oeschinensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 106
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee en het Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 111
       }
     ]
   }

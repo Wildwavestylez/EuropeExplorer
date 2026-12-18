@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-kloentalersee",
+      "name": "Klöntalersee",
+      "route": "/places/switzerland/kloentalersee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.0259,
+        "lon": 8.9889
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klöntalersee",
+        "de": "Klöntalersee",
+        "en": "Lake Klöntal",
+        "es": "Lago de Klöntal",
+        "fr": "Lac de Klöntal",
+        "it": "Lago di Klöntal",
+        "nl": "Klöntalersee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-lenzburg",
       "name": "Lenzburg",
       "route": "/places/switzerland/lenzburg",

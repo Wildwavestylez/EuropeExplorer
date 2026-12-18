@@ -3,12 +3,28 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-saint-ursanne",
+        "name": "Saint-Ursanne",
+        "route": "/places/switzerland/saint-ursanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "ch-kanton-jura",
         "name": "Kanton Jura",
         "route": "/places/switzerland/kanton-jura",
         "country_code": "CH",
         "type": "region",
         "distance_km": 15
+      },
+      {
+        "id": "ch-porrentruy",
+        "name": "Porrentruy",
+        "route": "/places/switzerland/porrentruy",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "ch-biel-bienne",
@@ -27,30 +43,6 @@
         "distance_km": 28
       },
       {
-        "id": "ch-kunstmuseum-basel",
-        "name": "Kunstmuseum Basel",
-        "route": "/places/switzerland/kunstmuseum-basel",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 28
-      },
-      {
-        "id": "ch-basler-muenster",
-        "name": "Basilejský Münster",
-        "route": "/places/switzerland/basler-muenster",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-museum-tinguely",
-        "name": "Museum Tinguely",
-        "route": "/places/switzerland/museum-tinguely",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 29
-      },
-      {
         "id": "ch-liestal",
         "name": "Liestal",
         "route": "/places/switzerland/liestal",
@@ -65,9 +57,25 @@
         "country_code": "CH",
         "type": "archaeological_site",
         "distance_km": 34
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "de": [
+      {
+        "id": "ch-saint-ursanne",
+        "name": "Saint-Ursanne",
+        "route": "/places/switzerland/saint-ursanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Kanton Jura",
@@ -77,6 +85,14 @@
         "distance_km": 15
       },
       {
+        "id": "ch-porrentruy",
+        "name": "Porrentruy (Pruntrut)",
+        "route": "/places/switzerland/porrentruy",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "ch-biel-bienne",
         "name": "Biel/Bienne",
         "route": "/places/switzerland/biel-bienne",
@@ -93,30 +109,6 @@
         "distance_km": 28
       },
       {
-        "id": "ch-kunstmuseum-basel",
-        "name": "Kunstmuseum Basel",
-        "route": "/places/switzerland/kunstmuseum-basel",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 28
-      },
-      {
-        "id": "ch-basler-muenster",
-        "name": "Basler Münster",
-        "route": "/places/switzerland/basler-muenster",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-museum-tinguely",
-        "name": "Museum Tinguely",
-        "route": "/places/switzerland/museum-tinguely",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 29
-      },
-      {
         "id": "ch-liestal",
         "name": "Liestal",
         "route": "/places/switzerland/liestal",
@@ -131,9 +123,25 @@
         "country_code": "CH",
         "type": "archaeological_site",
         "distance_km": 34
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "en": [
+      {
+        "id": "ch-saint-ursanne",
+        "name": "Saint-Ursanne",
+        "route": "/places/switzerland/saint-ursanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Canton of Jura",
@@ -143,6 +151,14 @@
         "distance_km": 15
       },
       {
+        "id": "ch-porrentruy",
+        "name": "Porrentruy",
+        "route": "/places/switzerland/porrentruy",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "ch-biel-bienne",
         "name": "Biel/Bienne",
         "route": "/places/switzerland/biel-bienne",
@@ -159,30 +175,6 @@
         "distance_km": 28
       },
       {
-        "id": "ch-kunstmuseum-basel",
-        "name": "Kunstmuseum Basel",
-        "route": "/places/switzerland/kunstmuseum-basel",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 28
-      },
-      {
-        "id": "ch-basler-muenster",
-        "name": "Basel Minster",
-        "route": "/places/switzerland/basler-muenster",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-museum-tinguely",
-        "name": "Museum Tinguely",
-        "route": "/places/switzerland/museum-tinguely",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 29
-      },
-      {
         "id": "ch-liestal",
         "name": "Liestal",
         "route": "/places/switzerland/liestal",
@@ -197,9 +189,25 @@
         "country_code": "CH",
         "type": "archaeological_site",
         "distance_km": 34
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "es": [
+      {
+        "id": "ch-saint-ursanne",
+        "name": "Saint-Ursanne",
+        "route": "/places/switzerland/saint-ursanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Cantón del Jura",
@@ -207,6 +215,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 15
+      },
+      {
+        "id": "ch-porrentruy",
+        "name": "Porrentruy",
+        "route": "/places/switzerland/porrentruy",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "ch-biel-bienne",
@@ -225,30 +241,6 @@
         "distance_km": 28
       },
       {
-        "id": "ch-kunstmuseum-basel",
-        "name": "Kunstmuseum Basel",
-        "route": "/places/switzerland/kunstmuseum-basel",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 28
-      },
-      {
-        "id": "ch-basler-muenster",
-        "name": "Catedral de Basilea",
-        "route": "/places/switzerland/basler-muenster",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-museum-tinguely",
-        "name": "Museum Tinguely",
-        "route": "/places/switzerland/museum-tinguely",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 29
-      },
-      {
         "id": "ch-liestal",
         "name": "Liestal",
         "route": "/places/switzerland/liestal",
@@ -263,9 +255,25 @@
         "country_code": "CH",
         "type": "archaeological_site",
         "distance_km": 34
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "fr": [
+      {
+        "id": "ch-saint-ursanne",
+        "name": "Saint-Ursanne",
+        "route": "/places/switzerland/saint-ursanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Canton du Jura",
@@ -273,6 +281,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 15
+      },
+      {
+        "id": "ch-porrentruy",
+        "name": "Porrentruy",
+        "route": "/places/switzerland/porrentruy",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "ch-biel-bienne",
@@ -291,30 +307,6 @@
         "distance_km": 28
       },
       {
-        "id": "ch-kunstmuseum-basel",
-        "name": "Kunstmuseum Basel",
-        "route": "/places/switzerland/kunstmuseum-basel",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 28
-      },
-      {
-        "id": "ch-basler-muenster",
-        "name": "Cathédrale de Bâle",
-        "route": "/places/switzerland/basler-muenster",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-museum-tinguely",
-        "name": "Museum Tinguely",
-        "route": "/places/switzerland/museum-tinguely",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 29
-      },
-      {
         "id": "ch-liestal",
         "name": "Liestal",
         "route": "/places/switzerland/liestal",
@@ -329,9 +321,25 @@
         "country_code": "CH",
         "type": "archaeological_site",
         "distance_km": 34
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berne",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "it": [
+      {
+        "id": "ch-saint-ursanne",
+        "name": "Saint-Ursanne",
+        "route": "/places/switzerland/saint-ursanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Canton Giura",
@@ -339,6 +347,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 15
+      },
+      {
+        "id": "ch-porrentruy",
+        "name": "Porrentruy",
+        "route": "/places/switzerland/porrentruy",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "ch-biel-bienne",
@@ -357,30 +373,6 @@
         "distance_km": 28
       },
       {
-        "id": "ch-kunstmuseum-basel",
-        "name": "Kunstmuseum Basel",
-        "route": "/places/switzerland/kunstmuseum-basel",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 28
-      },
-      {
-        "id": "ch-basler-muenster",
-        "name": "Cattedrale di Basilea",
-        "route": "/places/switzerland/basler-muenster",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-museum-tinguely",
-        "name": "Museum Tinguely",
-        "route": "/places/switzerland/museum-tinguely",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 29
-      },
-      {
         "id": "ch-liestal",
         "name": "Liestal",
         "route": "/places/switzerland/liestal",
@@ -395,9 +387,25 @@
         "country_code": "CH",
         "type": "archaeological_site",
         "distance_km": 34
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "nl": [
+      {
+        "id": "ch-saint-ursanne",
+        "name": "Saint-Ursanne",
+        "route": "/places/switzerland/saint-ursanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Kanton Jura",
@@ -405,6 +413,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 15
+      },
+      {
+        "id": "ch-porrentruy",
+        "name": "Porrentruy",
+        "route": "/places/switzerland/porrentruy",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
       },
       {
         "id": "ch-biel-bienne",
@@ -423,30 +439,6 @@
         "distance_km": 28
       },
       {
-        "id": "ch-kunstmuseum-basel",
-        "name": "Kunstmuseum Basel",
-        "route": "/places/switzerland/kunstmuseum-basel",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 28
-      },
-      {
-        "id": "ch-basler-muenster",
-        "name": "Basler Münster",
-        "route": "/places/switzerland/basler-muenster",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-museum-tinguely",
-        "name": "Museum Tinguely",
-        "route": "/places/switzerland/museum-tinguely",
-        "country_code": "CH",
-        "type": "museum",
-        "distance_km": 29
-      },
-      {
         "id": "ch-liestal",
         "name": "Liestal",
         "route": "/places/switzerland/liestal",
@@ -461,6 +453,14 @@
         "country_code": "CH",
         "type": "archaeological_site",
         "distance_km": 34
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
       }
     ]
   }

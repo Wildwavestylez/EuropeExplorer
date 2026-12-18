@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-tektonikarena-sardona",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee a pohoří Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee und Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lake Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee and the Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee y el Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-glarus",
+        "name": "Glaris",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lac de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee et le Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-glarus",
+        "name": "Glarona",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago di Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee e Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      }
+    ]
+  }
+}

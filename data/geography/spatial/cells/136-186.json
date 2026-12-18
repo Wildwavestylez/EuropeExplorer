@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "ch-geneve",
+      "name": "Genève",
+      "route": "/places/switzerland/geneve",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.2044,
+        "lon": 6.1432
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Genève",
+        "de": "Genf",
+        "en": "Geneva",
+        "es": "Ginebra",
+        "fr": "Genève",
+        "it": "Ginevra",
+        "nl": "Genève"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-kanton-geneve",
       "name": "Kanton Genève",
       "route": "/places/switzerland/kanton-geneve",

@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-delemont",
+      "name": "Delémont",
+      "route": "/places/switzerland/delemont",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3647,
+        "lon": 7.3445
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delémont",
+        "de": "Delémont",
+        "en": "Delémont",
+        "es": "Delémont",
+        "fr": "Delémont",
+        "it": "Delémont",
+        "nl": "Delémont"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-kanton-jura",
       "name": "Kanton Jura",
       "route": "/places/switzerland/kanton-jura",
@@ -158,6 +189,68 @@
         "fr": "Liestal",
         "it": "Liestal",
         "nl": "Liestal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-porrentruy",
+      "name": "Porrentruy",
+      "route": "/places/switzerland/porrentruy",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4197,
+        "lon": 7.0741
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Porrentruy",
+        "de": "Porrentruy (Pruntrut)",
+        "en": "Porrentruy",
+        "es": "Porrentruy",
+        "fr": "Porrentruy",
+        "it": "Porrentruy",
+        "nl": "Porrentruy"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-saint-ursanne",
+      "name": "Saint-Ursanne",
+      "route": "/places/switzerland/saint-ursanne",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3637,
+        "lon": 7.1546
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Ursanne",
+        "de": "Saint-Ursanne",
+        "en": "Saint-Ursanne",
+        "es": "Saint-Ursanne",
+        "fr": "Saint-Ursanne",
+        "it": "Saint-Ursanne",
+        "nl": "Saint-Ursanne"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

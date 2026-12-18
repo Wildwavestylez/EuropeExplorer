@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-glarus",
+      "name": "Glarus",
+      "route": "/places/switzerland/glarus",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.04,
+        "lon": 9.065
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Glarus",
+        "de": "Glarus",
+        "en": "Glarus",
+        "es": "Glarus",
+        "fr": "Glaris",
+        "it": "Glarona",
+        "nl": "Glarus"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-herisau",
       "name": "Herisau",
       "route": "/places/switzerland/herisau",
