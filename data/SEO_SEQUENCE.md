@@ -846,7 +846,7 @@ První společně potvrzené destinace v pořadí výroby:
 830. Mettmen a Freiberg Kärpf – horská oblast s jezerem Garichti a přírodní rezervací — PSČ
 831. Freulerpalast – renesanční palác a muzeum historie kantonu v Näfels — PSČ
 832. Landesplattenberg Engi – historický břidlicový důl a průmyslové dědictví regionu — PSČ
-833. Chur – hlavní město kantonu Graubünden a nejstarší město Švýcarska
+833. Chur – hlavní město kantonu Graubünden a nejstarší město Švýcarska — HOTOVO
 834. St. Moritz – světoznámé luxusní horské středisko u jezera
 835. Davos – mezinárodně známé horské a kongresové středisko
 836. Arosa – horské středisko s jezerem, lanovkami a alpskými panoramaty
