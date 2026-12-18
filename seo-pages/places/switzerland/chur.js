@@ -6,7 +6,7 @@ const DESTINATION_ID = 'ch-chur'
 const CENTER = { lat: '46.8499', lon: '9.5329', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/switzerland'
-const REGION_PATH = '/places/switzerland/kanton-graubunden'
+const REGION_PATH = '/places/switzerland'
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Chur_Hof.jpg/1280px-Chur_Hof.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Chur_Hof.jpg',
