@@ -1,5 +1,5 @@
 {
-  "registry_version": 1142,
+  "registry_version": 1143,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -42933,6 +42933,58 @@
       ],
       "editorial_notes": "Herisau, Hauptort und grösste Gemeinde des Kantons Appenzell Ausserrhoden mit 16'150 Einwohnern (Gemeindeangabe zum 31.12.2025), in der hügeligen Appenzellerland-Landschaft. Historisches Zentrum mit Gassen und Kaufmannshäusern rund um Platz und reformierte Kirche St. Laurentius; Textilindustrie prägte den Ort im 18. und 19. Jahrhundert. Museum Herisau im Alten Rathaus, Kulturpfad mit historischen Fassaden und Gärten, ältester Siedlungsort Schwänberg; Aussichtspfade bei Lutzenland und Egg mit Blick auf die Hügel und Richtung Säntis. Repräsentativer Kartenpunkt 47.3858, 9.2794, Zoom 16. Hero-Foto Reformierte Kirche St. Laurentius, ZivilschutzKGSAR, Wikimedia Commons, CC BY-SA 4.0. Quellen: Gemeinde Herisau; Museum Herisau; Switzerland Tourism; Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 751; seven-language city landing page"
+    },
+    {
+      "id": "ch-appenzell",
+      "name": "Appenzell",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/appenzell",
+      "source_file": "seo-pages/places/switzerland/appenzell.js",
+      "coordinates": {
+        "lat": 47.331,
+        "lon": 9.4085
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Appenzell",
+        "de": "Appenzell",
+        "en": "Appenzell",
+        "es": "Appenzell",
+        "fr": "Appenzell",
+        "it": "Appenzell",
+        "nl": "Appenzell"
+      },
+      "aliases": [
+        "Appenzell",
+        "Appenzell Switzerland",
+        "Appenzell Schweiz",
+        "Appenzell Suiza",
+        "Appenzell Suisse",
+        "Appenzell Svizzera"
+      ],
+      "sources": [
+        "https://www.appenzell.ch/en/appenzell/tour-of-the-village/tour-of-the-village.html",
+        "https://www.myswitzerland.com/en-ch/destinations/appenzell/",
+        "https://www.appenzell.ch/de/dorf-appenzell/sehens-wuerdigkeiten/dorfrundgang.html",
+        "https://commons.wikimedia.org/wiki/File:Appenzell-hauptgasse03.jpg"
+      ],
+      "editorial_notes": "Appenzell, Hauptort des Kantons Appenzell Innerrhoden und kulturelles Zentrum des kleinsten Schweizer Kantons. Charakteristische bemalte Fassaden, kunstvoll geschmiedete Wirtshausschilder und historische Häuser an der Hauptgasse. Landsgemeindeplatz mit kantonaler Volksversammlung und Abstimmung per Handaufheben unter freiem Himmel. Katholische Kirche St. Mauritius, Vorgängerbau am Ort 1071 erwähnt; Museum Appenzell im Rathaus. Übergang vom Ortskern zu Wiesen und Wanderwegen Richtung Alpstein. Repräsentativer Kartenpunkt 47.3310, 9.4085, Zoom 16. Hero-Foto Appenzell-hauptgasse03.jpg, Nikater, Wikimedia Commons, Public domain. Quellen: Appenzellerland Tourismus, Switzerland Tourism, Wikimedia Commons."
     }
   ],
   "version": 1111
