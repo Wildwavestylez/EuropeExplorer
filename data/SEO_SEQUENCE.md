@@ -788,7 +788,7 @@ První společně potvrzené destinace v pořadí výroby:
 772. Dreiländereck Basel – trojmezí Švýcarska, Německa a Francie, podstránka Basileje — PSČ
 773. Bern – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma — HOTOVO
 774. Zytglogge – podstránka Bernu — HOTOVO
-775. Berner Münster – podstránka Bernu
+775. Berner Münster – podstránka Bernu — HOTOVO
 776. Bundeshaus – podstránka Bernu
 777. Rosengarten Bern – podstránka Bernu — PSČ
 778. Thun – historické město u Thunského jezera
