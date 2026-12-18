@@ -161,6 +161,130 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-luenersee-raetikon",
+      "name": "Lünersee und Rätikon",
+      "route": "/places/austria/luenersee-raetikon",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.0594,
+        "lon": 9.7544
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lünersee a pohoří Rätikon",
+        "de": "Lünersee und Rätikon",
+        "en": "Lünersee and the Rätikon",
+        "es": "Lünersee y el Rätikon",
+        "fr": "Lünersee et le Rätikon",
+        "it": "Lünersee e Rätikon",
+        "nl": "Lünersee en het Rätikon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-montafon",
+      "name": "Montafon",
+      "route": "/places/austria/montafon",
+      "country_code": "AT",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.09,
+        "lon": 9.92
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montafon",
+        "de": "Montafon",
+        "en": "Montafon",
+        "es": "Montafon",
+        "fr": "Montafon",
+        "it": "Montafon",
+        "nl": "Montafon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "li-burg-gutenberg",
+      "name": "Burg Gutenberg",
+      "route": "/places/liechtenstein/burg-gutenberg",
+      "country_code": "LI",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.0667,
+        "lon": 9.501
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Gutenberg",
+        "de": "Burg Gutenberg",
+        "en": "Gutenberg Castle",
+        "es": "Castillo de Gutenberg",
+        "fr": "Château de Gutenberg",
+        "it": "Castello di Gutenberg",
+        "nl": "Burcht Gutenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "li-vaduz",
+      "name": "Vaduz",
+      "route": "/places/liechtenstein/vaduz",
+      "country_code": "LI",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.141,
+        "lon": 9.5209
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vaduz",
+        "de": "Vaduz",
+        "en": "Vaduz",
+        "es": "Vaduz",
+        "fr": "Vaduz",
+        "it": "Vaduz",
+        "nl": "Vaduz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

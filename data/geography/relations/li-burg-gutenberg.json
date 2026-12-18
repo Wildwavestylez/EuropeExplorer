@@ -8,15 +8,7 @@
         "route": "/places/liechtenstein/vaduz",
         "country_code": "LI",
         "type": "city",
-        "distance_km": 5
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
+        "distance_km": 8
       },
       {
         "id": "at-luenersee-raetikon",
@@ -24,7 +16,15 @@
         "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 21
+        "distance_km": 19
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
       },
       {
         "id": "at-bludenz",
@@ -32,7 +32,7 @@
         "route": "/places/austria/bludenz",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 24
+        "distance_km": 26
       },
       {
         "id": "at-montafon",
@@ -48,7 +48,7 @@
         "route": "/places/austria/grosses-walsertal",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 33
+        "distance_km": 37
       },
       {
         "id": "at-dornbirn",
@@ -56,15 +56,15 @@
         "route": "/places/austria/dornbirn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 43
       },
       {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 51
       }
     ],
     "de": [
@@ -74,15 +74,7 @@
         "route": "/places/liechtenstein/vaduz",
         "country_code": "LI",
         "type": "city",
-        "distance_km": 5
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
+        "distance_km": 8
       },
       {
         "id": "at-luenersee-raetikon",
@@ -90,7 +82,15 @@
         "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 21
+        "distance_km": 19
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
       },
       {
         "id": "at-bludenz",
@@ -98,7 +98,7 @@
         "route": "/places/austria/bludenz",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 24
+        "distance_km": 26
       },
       {
         "id": "at-montafon",
@@ -114,7 +114,7 @@
         "route": "/places/austria/grosses-walsertal",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 33
+        "distance_km": 37
       },
       {
         "id": "at-dornbirn",
@@ -122,15 +122,15 @@
         "route": "/places/austria/dornbirn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 43
       },
       {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 51
       }
     ],
     "en": [
@@ -140,15 +140,7 @@
         "route": "/places/liechtenstein/vaduz",
         "country_code": "LI",
         "type": "city",
-        "distance_km": 5
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
+        "distance_km": 8
       },
       {
         "id": "at-luenersee-raetikon",
@@ -156,7 +148,15 @@
         "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 21
+        "distance_km": 19
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
       },
       {
         "id": "at-bludenz",
@@ -164,7 +164,7 @@
         "route": "/places/austria/bludenz",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 24
+        "distance_km": 26
       },
       {
         "id": "at-montafon",
@@ -180,7 +180,7 @@
         "route": "/places/austria/grosses-walsertal",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 33
+        "distance_km": 37
       },
       {
         "id": "at-dornbirn",
@@ -188,15 +188,15 @@
         "route": "/places/austria/dornbirn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 43
       },
       {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 51
       }
     ],
     "es": [
@@ -206,15 +206,7 @@
         "route": "/places/liechtenstein/vaduz",
         "country_code": "LI",
         "type": "city",
-        "distance_km": 5
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
+        "distance_km": 8
       },
       {
         "id": "at-luenersee-raetikon",
@@ -222,7 +214,15 @@
         "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 21
+        "distance_km": 19
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
       },
       {
         "id": "at-bludenz",
@@ -230,7 +230,7 @@
         "route": "/places/austria/bludenz",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 24
+        "distance_km": 26
       },
       {
         "id": "at-montafon",
@@ -246,7 +246,7 @@
         "route": "/places/austria/grosses-walsertal",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 33
+        "distance_km": 37
       },
       {
         "id": "at-dornbirn",
@@ -254,15 +254,15 @@
         "route": "/places/austria/dornbirn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 43
       },
       {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 51
       }
     ],
     "fr": [
@@ -272,15 +272,7 @@
         "route": "/places/liechtenstein/vaduz",
         "country_code": "LI",
         "type": "city",
-        "distance_km": 5
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
+        "distance_km": 8
       },
       {
         "id": "at-luenersee-raetikon",
@@ -288,7 +280,15 @@
         "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 21
+        "distance_km": 19
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
       },
       {
         "id": "at-bludenz",
@@ -296,7 +296,7 @@
         "route": "/places/austria/bludenz",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 24
+        "distance_km": 26
       },
       {
         "id": "at-montafon",
@@ -312,7 +312,7 @@
         "route": "/places/austria/grosses-walsertal",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 33
+        "distance_km": 37
       },
       {
         "id": "at-dornbirn",
@@ -320,15 +320,15 @@
         "route": "/places/austria/dornbirn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 43
       },
       {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 51
       }
     ],
     "it": [
@@ -338,15 +338,7 @@
         "route": "/places/liechtenstein/vaduz",
         "country_code": "LI",
         "type": "city",
-        "distance_km": 5
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
+        "distance_km": 8
       },
       {
         "id": "at-luenersee-raetikon",
@@ -354,7 +346,15 @@
         "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 21
+        "distance_km": 19
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
       },
       {
         "id": "at-bludenz",
@@ -362,7 +362,7 @@
         "route": "/places/austria/bludenz",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 24
+        "distance_km": 26
       },
       {
         "id": "at-montafon",
@@ -378,7 +378,7 @@
         "route": "/places/austria/grosses-walsertal",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 33
+        "distance_km": 37
       },
       {
         "id": "at-dornbirn",
@@ -386,15 +386,15 @@
         "route": "/places/austria/dornbirn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 43
       },
       {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 51
       }
     ],
     "nl": [
@@ -404,7 +404,15 @@
         "route": "/places/liechtenstein/vaduz",
         "country_code": "LI",
         "type": "city",
-        "distance_km": 5
+        "distance_km": 8
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
       },
       {
         "id": "at-feldkirch",
@@ -412,15 +420,7 @@
         "route": "/places/austria/feldkirch",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee en de Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 21
+        "distance_km": 20
       },
       {
         "id": "at-bludenz",
@@ -428,7 +428,7 @@
         "route": "/places/austria/bludenz",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 24
+        "distance_km": 26
       },
       {
         "id": "at-montafon",
@@ -444,7 +444,7 @@
         "route": "/places/austria/grosses-walsertal",
         "country_code": "AT",
         "type": "natural_place",
-        "distance_km": 33
+        "distance_km": 37
       },
       {
         "id": "at-dornbirn",
@@ -452,15 +452,15 @@
         "route": "/places/austria/dornbirn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 43
       },
       {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 51
       }
     ]
   }

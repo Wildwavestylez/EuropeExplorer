@@ -35,6 +35,14 @@
         "distance_km": 39
       },
       {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "at-lech-am-arlberg",
         "name": "Lech am Arlberg",
         "route": "/places/austria/lech-am-arlberg",
@@ -43,28 +51,20 @@
         "distance_km": 44
       },
       {
-        "id": "at-st-anton-am-arlberg",
-        "name": "St. Anton am Arlberg",
-        "route": "/places/austria/st-anton-am-arlberg",
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
+        "type": "region",
+        "distance_km": 48
       },
       {
-        "id": "at-paznauntal-ischgl",
-        "name": "Paznauntal a Ischgl",
-        "route": "/places/austria/paznauntal-ischgl",
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee a pohoří Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 68
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 73
+        "type": "natural_place",
+        "distance_km": 49
       }
     ],
     "de": [
@@ -101,6 +101,14 @@
         "distance_km": 39
       },
       {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "at-lech-am-arlberg",
         "name": "Lech am Arlberg",
         "route": "/places/austria/lech-am-arlberg",
@@ -109,28 +117,20 @@
         "distance_km": 44
       },
       {
-        "id": "at-st-anton-am-arlberg",
-        "name": "St. Anton am Arlberg",
-        "route": "/places/austria/st-anton-am-arlberg",
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
+        "type": "region",
+        "distance_km": 48
       },
       {
-        "id": "at-paznauntal-ischgl",
-        "name": "Paznauntal und Ischgl",
-        "route": "/places/austria/paznauntal-ischgl",
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee und Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 68
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 73
+        "type": "natural_place",
+        "distance_km": 49
       }
     ],
     "en": [
@@ -167,6 +167,14 @@
         "distance_km": 39
       },
       {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "at-lech-am-arlberg",
         "name": "Lech am Arlberg",
         "route": "/places/austria/lech-am-arlberg",
@@ -175,28 +183,20 @@
         "distance_km": 44
       },
       {
-        "id": "at-st-anton-am-arlberg",
-        "name": "St. Anton am Arlberg",
-        "route": "/places/austria/st-anton-am-arlberg",
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
+        "type": "region",
+        "distance_km": 48
       },
       {
-        "id": "at-paznauntal-ischgl",
-        "name": "Paznaun Valley and Ischgl",
-        "route": "/places/austria/paznauntal-ischgl",
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee and the Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 68
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 73
+        "type": "natural_place",
+        "distance_km": 49
       }
     ],
     "es": [
@@ -233,6 +233,14 @@
         "distance_km": 39
       },
       {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "at-lech-am-arlberg",
         "name": "Lech am Arlberg",
         "route": "/places/austria/lech-am-arlberg",
@@ -241,28 +249,20 @@
         "distance_km": 44
       },
       {
-        "id": "at-st-anton-am-arlberg",
-        "name": "St. Anton am Arlberg",
-        "route": "/places/austria/st-anton-am-arlberg",
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
+        "type": "region",
+        "distance_km": 48
       },
       {
-        "id": "at-paznauntal-ischgl",
-        "name": "Valle de Paznaun e Ischgl",
-        "route": "/places/austria/paznauntal-ischgl",
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee y el Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 68
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 73
+        "type": "natural_place",
+        "distance_km": 49
       }
     ],
     "fr": [
@@ -299,6 +299,14 @@
         "distance_km": 39
       },
       {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "at-lech-am-arlberg",
         "name": "Lech am Arlberg",
         "route": "/places/austria/lech-am-arlberg",
@@ -307,28 +315,20 @@
         "distance_km": 44
       },
       {
-        "id": "at-st-anton-am-arlberg",
-        "name": "St. Anton am Arlberg",
-        "route": "/places/austria/st-anton-am-arlberg",
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
+        "type": "region",
+        "distance_km": 48
       },
       {
-        "id": "at-paznauntal-ischgl",
-        "name": "Vallée de Paznaun et Ischgl",
-        "route": "/places/austria/paznauntal-ischgl",
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee et le Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 68
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 73
+        "type": "natural_place",
+        "distance_km": 49
       }
     ],
     "it": [
@@ -365,6 +365,14 @@
         "distance_km": 39
       },
       {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "at-lech-am-arlberg",
         "name": "Lech am Arlberg",
         "route": "/places/austria/lech-am-arlberg",
@@ -373,28 +381,20 @@
         "distance_km": 44
       },
       {
-        "id": "at-st-anton-am-arlberg",
-        "name": "St. Anton am Arlberg",
-        "route": "/places/austria/st-anton-am-arlberg",
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
+        "type": "region",
+        "distance_km": 48
       },
       {
-        "id": "at-paznauntal-ischgl",
-        "name": "Valle del Paznaun e Ischgl",
-        "route": "/places/austria/paznauntal-ischgl",
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee e Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 68
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 73
+        "type": "natural_place",
+        "distance_km": 49
       }
     ],
     "nl": [
@@ -431,6 +431,14 @@
         "distance_km": 39
       },
       {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "at-lech-am-arlberg",
         "name": "Lech am Arlberg",
         "route": "/places/austria/lech-am-arlberg",
@@ -439,28 +447,20 @@
         "distance_km": 44
       },
       {
-        "id": "at-st-anton-am-arlberg",
-        "name": "St. Anton am Arlberg",
-        "route": "/places/austria/st-anton-am-arlberg",
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
+        "type": "region",
+        "distance_km": 48
       },
       {
-        "id": "at-paznauntal-ischgl",
-        "name": "Paznauntal en Ischgl",
-        "route": "/places/austria/paznauntal-ischgl",
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
         "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 68
-      },
-      {
-        "id": "at-reutte",
-        "name": "Reutte",
-        "route": "/places/austria/reutte",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 73
+        "type": "natural_place",
+        "distance_km": 49
       }
     ]
   }
