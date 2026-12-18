@@ -1,5 +1,5 @@
 {
-  "registry_version": 964,
+  "registry_version": 965,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2656,6 +2656,61 @@
       "created_from": "SEO_SEQUENCE item 720; seven-language canton hub",
       "route": "/places/switzerland/kanton-solothurn",
       "source_file": "seo-pages/places/switzerland/kanton-solothurn.js"
+    },
+    {
+      "id": "ch-kanton-basel-stadt",
+      "name": "Kanton Basel-Stadt",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Basel-Stadt",
+        "de": "Kanton Basel-Stadt",
+        "en": "Canton of Basel-Stadt",
+        "es": "Cantón de Basilea-Ciudad",
+        "fr": "Canton de Bâle-Ville",
+        "it": "Cantone di Basilea Città",
+        "nl": "Kanton Basel-Stadt"
+      },
+      "aliases": [
+        "Kanton Basel-Stadt",
+        "Basel-Stadt",
+        "Canton of Basel-Stadt",
+        "Cantón de Basilea-Ciudad",
+        "Canton de Bâle-Ville",
+        "Cantone di Basilea Città"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.55,
+          47.52,
+          7.72,
+          47.6
+        ]
+      },
+      "editorial_notes": "Kantonální hub severozápadního Švýcarska na trojmezí CH-FR-DE, založený při rozdělení kantonu Basel roku 1833. Rozloha přibližně 37 km², tři obce Basel, Riehen a Bettingen; nejmenší švýcarský kanton. Basilej na Rýnu: Münster vysvěcený 1019, historické centrum, Münsterplatz, radnice, Mittlere Brücke s tradicí od 13. století, Grossbasel a Kleinbasel, univerzita založená 1460 (nejstarší ve Švýcarsku), humanismus, knihtisk, Kunstmuseum a Fondation Beyeler v Riehenu. Mapový střed Basel 47.5574, 7.5886, zoom 12. Hero foto Basler Münster; Wikimedia Commons file Basel Muenster.jpg, Wladyslaw Sojka, CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 721; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-basel-stadt",
+      "source_file": "seo-pages/places/switzerland/kanton-basel-stadt.js"
     }
   ]
 }
