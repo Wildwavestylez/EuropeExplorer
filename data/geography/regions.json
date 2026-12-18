@@ -2445,6 +2445,61 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-nidwalden",
       "source_file": "seo-pages/places/switzerland/kanton-nidwalden.js"
+    },
+    {
+      "id": "ch-kanton-glarus",
+      "name": "Kanton Glarus",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Glarus",
+        "de": "Kanton Glarus",
+        "en": "Canton of Glarus",
+        "es": "Cantón de Glaris",
+        "fr": "Canton de Glaris",
+        "it": "Cantone di Glarona",
+        "nl": "Kanton Glarus"
+      },
+      "aliases": [
+        "Kanton Glarus",
+        "Canton of Glarus",
+        "Canton de Glaris",
+        "Cantón de Glaris",
+        "Cantone di Glarona",
+        "Glarnerland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.85,
+          46.75,
+          9.25,
+          47.15
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton východního Švýcarska v povodí řeky Linth. Přibližně 685 km², přes 40 tisíc obyvatel a od roku 2011 tři obce: Glarus Nord, Glarus a Glarus Süd. Hlavní město Glarus, nejvyšší vrchol Tödi (3 612 m). Krajinu charakterizují Klöntalersee, Walensee, horské údolí Sernftal s Elm, bezautové Braunwald a UNESCO Tektonikarena Sardona s geologickou lokalitou Lochsite. Tradice Landsgemeinde na Zaunplatz a vítězství u Näfels roku 1388 jsou důležitými prvky regionální historie. Mapový střed 47.02, 9.07, zoom 9. Hero fotografie Stadt Glarus mit Glärnisch, Samuel Trümpy Photography, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.gl.ch/portrait.html/208 ; https://www.gl.ch/portrait/geschichte.html/202 ; https://www.gl.ch/portrait/bevoelkerung.html/201 ; https://www.myswitzerland.com/en-se/destinations/glarus/ ; https://commons.wikimedia.org/wiki/File:Stadt_Glarus_mit_Gl%C3%A4rnisch,_Kanton_Glarus.jpg",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-glarus",
+      "source_file": "seo-pages/places/switzerland/kanton-glarus.js"
     }
   ]
 }
