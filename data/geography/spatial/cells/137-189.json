@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-appenzell",
+      "name": "Appenzell",
+      "route": "/places/switzerland/appenzell",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.331,
+        "lon": 9.4085
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Appenzell",
+        "de": "Appenzell",
+        "en": "Appenzell",
+        "es": "Appenzell",
+        "fr": "Appenzell",
+        "it": "Appenzell",
+        "nl": "Appenzell"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-herisau",
       "name": "Herisau",
       "route": "/places/switzerland/herisau",
@@ -251,6 +282,37 @@
         "fr": "Herisau",
         "it": "Herisau",
         "nl": "Herisau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-seealpsee",
+      "name": "Seealpsee",
+      "route": "/places/switzerland/seealpsee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.268,
+        "lon": 9.4
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seealpsee",
+        "de": "Seealpsee",
+        "en": "Seealpsee",
+        "es": "Seealpsee",
+        "fr": "Seealpsee",
+        "it": "Seealpsee",
+        "nl": "Seealpsee"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
