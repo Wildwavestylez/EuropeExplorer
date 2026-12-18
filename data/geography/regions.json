@@ -2283,6 +2283,60 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-uri",
       "source_file": "seo-pages/places/switzerland/kanton-uri.js"
+    },
+    {
+      "id": "ch-kanton-schwyz",
+      "name": "Kanton Schwyz",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Schwyz",
+        "de": "Kanton Schwyz",
+        "en": "Canton of Schwyz",
+        "es": "Cantón de Schwyz",
+        "fr": "Canton de Schwytz",
+        "it": "Cantone di Svitto",
+        "nl": "Kanton Schwyz"
+      },
+      "aliases": [
+        "Kanton Schwyz",
+        "Canton of Schwyz",
+        "Canton de Schwytz",
+        "Cantón de Schwyz",
+        "Cantone di Svitto"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          46.75,
+          9.05,
+          47.25
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton středního Švýcarska, který dal zemi své jméno. Hlavní město Schwyz s Bundesbriefmuseum a listinou z roku 1291, historické spojení s počátky konfederace a bitvou u Morgartenu 1315. Oblasti: Mythen, Einsiedeln a benediktinské opatství, Zürichsee, Vierwaldstättersee, Brunnen, Gersau, Rothenthurm a Muotathal. 30 obcí. Reprezentativní mapový střed 47.02, 8.72, zoom 9. Hero image Mythen Schwyz, Commons asset metadata to be validated; source content researched using Switzerland Tourism, Canton Schwyz official information and highlights-schwyz.ch.",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-schwyz",
+      "source_file": "seo-pages/places/switzerland/kanton-schwyz.js"
     }
   ]
 }
