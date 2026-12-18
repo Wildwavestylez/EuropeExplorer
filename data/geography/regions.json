@@ -2229,6 +2229,60 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-luzern",
       "source_file": "seo-pages/places/switzerland/kanton-luzern.js"
+    },
+    {
+      "id": "ch-kanton-uri",
+      "name": "Kanton Uri",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Uri",
+        "de": "Kanton Uri",
+        "en": "Canton of Uri",
+        "es": "Cantón de Uri",
+        "fr": "Canton d’Uri",
+        "it": "Canton Uri",
+        "nl": "Kanton Uri"
+      },
+      "aliases": [
+        "Kanton Uri",
+        "Canton of Uri",
+        "Canton d’Uri",
+        "Cantón de Uri",
+        "Chantun Uri"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          46.55,
+          9.65,
+          47.05
+        ]
+      },
+      "editorial_notes": "Kanton ve středním Švýcarsku v údolí Reussu mezi Urnersee a Gotthardským průsmykem. Přibližně 1 077 km², 19 obcí, hlavní město Altdorf, vstup do konfederace roku 1291, nejvyšší bod Dammastock 3 630 m. Reprezentativní mapový střed 46.88, 8.64 zoom 9. Hero photo Wikimedia Commons, landscape view from Äsch towards Unterschächen; attribution and license require verification.",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-uri",
+      "source_file": "seo-pages/places/switzerland/kanton-uri.js"
     }
   ]
 }
