@@ -6,7 +6,7 @@ const DESTINATION_ID='ch-ruinaulta-rheinschlucht'
 const CENTER={lat:'46.8333',lon:'9.3333',zoom:'12'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY_PATH='/places/switzerland'
-const REGION_PATH='/places/switzerland/graubunden'
+const REGION_PATH=null
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ruinaulta.jpg?width=960',filePage:'https://commons.wikimedia.org/wiki/File:Ruinaulta.jpg',author:'Thomas Krucker',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:960,height:720}
 function escapeHtml(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[char])}
 const LANGS={
@@ -19,8 +19,8 @@ it:{locale:'it_CH',country:'Svizzera',region:'Grigioni',title:'Ruinaulta – gol
 nl:{locale:'nl_CH',country:'Zwitserland',region:'Graubünden',title:'Ruinaulta – de Rijnkloof, de Zwitserse Grand Canyon | Europe Explorer',description:'Ontdek Ruinaulta in Graubünden: lichte kalkrotsen, de kronkelende Rijn, uitzichtpunt Il Spir en de Rhätische Bahn.',kicker:'Een kloof gevormd door een oeroude bergverschuiving',lead:'Lichte kalkrotsen, dennenbossen en de turquoise Rijn vormen in het dal van de Voor-Rijn een indrukwekkend landschap: de Zwitserse Grand Canyon.',support:'Ontdek uitzichtpunten, wandelpaden, spoorwegstations en plekken rond de kloof op de Europe Explorer-kaart.',cta:'Ontdek op de kaart',storyTitle:'Een landschap ontstaan door een enorme aardverschuiving',imageAlt:'De jonge Rijn slingert door de Ruinaulta-kloof tussen lichte rotswanden in Graubünden',back:'Terug naar de Zwitserlandgids',story:'Ruinaulta is geen gewone rivierdal. Ongeveer tienduizend jaar geleden stortte een enorm deel van de berg boven Flims in en bedekte het dal van de Voor-Rijn met miljarden kubieke meters gesteente. Eerst werd de Rijn achter deze natuurlijke dam opgestuwd; later baande de rivier zich langzaam een weg door de puinmassa. Zo ontstond een kloof van ongeveer dertien kilometer, met lichte kalkrotsen, grindbanken, bossen en scherpe bochten in de rivier. De Reto-Romaanse naam verwijst naar een hoge puinhoop en herinnert aan de geologische oorsprong. Boven de kloof liggen verschillende uitzichtpunten; het bekendste, Il Spir, lijkt op een vogel in vlucht. Beneden volgt de Rhätische Bahn de rivier en verbinden wandelpaden kleine stations, dorpen en oevers. Ruinaulta is ook een waardevol natuurgebied met ooibossen, zeldzame planten en vogels.'}
 }
 function mapUrl(lang){return '/?'+new URLSearchParams({view:'map',country:'CH',lat:CENTER.lat,lon:CENTER.lon,zoom:CENTER.zoom,lang}).toString()}
-export async function onRequestGet({request}){
- const url=new URL(request.url);const lang=SUPPORTED.includes(url.searchParams.get('lang'))?url.searchParams.get('lang'):'en';const t=LANGS[lang];const canonical=SITE+'/'+lang+SLUG
+export async function onRequestGet(ctx){
+ const url=new URL(ctx.request.url);const requestedLang=ctx?.params?.lang||url.searchParams.get('lang');const lang=SUPPORTED.includes(requestedLang)?requestedLang:'en';const t=LANGS[lang];const canonical=SITE+'/'+lang+SLUG
  const alternates=SUPPORTED.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+'/'+l+SLUG+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+SITE+'/en'+SLUG+'">'
  const languageLinks=SUPPORTED.map(l=>'<a href="'+SITE+'/'+l+SLUG+'"'+(l===lang?' class="active" aria-current="page"':'')+'>'+l.toUpperCase()+'</a>').join('')
  const breadcrumb='<nav class="eyebrow" aria-label="Breadcrumb"><a href="/'+lang+'/places">'+(lang==='cs'?'Evropa':lang==='de'?'Europa':lang==='en'?'Europe':lang==='es'?'Europa':lang==='fr'?'Europe':lang==='it'?'Europa':'Europa')+'</a><span> / </span><a href="/'+lang+COUNTRY_PATH+'">'+t.country+'</a><span> / </span><a href="/'+lang+REGION_PATH+'">'+t.region+'</a><span> / </span><span aria-current="page">Ruinaulta</span></nav>'
