@@ -1,5 +1,5 @@
 {
-  "registry_version": 1164,
+  "registry_version": 1165,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44005,6 +44005,51 @@
         "Fribourg, Suisse"
       ],
       "editorial_notes": "Samostatná městská destinace, nikoli kantonální stránka. Město založil roku 1157 Berchtold IV. ze Zähringenu nad meandrem Sarine; historické centrum se rozkládá od horního města po nižší čtvrti u řeky. Typické jsou více než 200 gotických fasád, mosty, kašny a středověké opevnění; dominantou je katedrála sv. Mikuláše, stavěná v letech 1283–1490, s věží vysokou 74 m a 365 schody. Fribourg leží na jazykovém rozhraní francouzské a německé části Švýcarska, má univerzitu a živou kulturní scénu. Reprezentativní mapový bod starého města/katedrály 46.8065, 7.1619, zoom 16. Sedmijazyčná landing page, globální nearest-eight. Hero image: Panorama Fribourg 092.JPG, Norbert Aepli (Noebu), Wikimedia Commons, CC BY 2.5; https://commons.wikimedia.org/wiki/File:Panorama_Fribourg_092.JPG. Faktické zdroje: Fribourg Tourism https://fribourg.ch/en/fribourg/bienvenue-a-fribourg/ ; Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/fribourg/ ; Cathedral https://fribourg.ch/en/fribourg/visits/st-nicholas-cathedral/ ; fortifications https://fribourg.ch/en/fribourg/tour-of-the-fortifications/."
+    },
+    {
+      "id": "ch-gruyeres",
+      "name": "Gruyères",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/gruyeres",
+      "source_file": "seo-pages/places/switzerland/gruyeres.js",
+      "coordinates": {
+        "lat": 46.5778,
+        "lon": 7.0821
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gruyères",
+        "de": "Gruyères / Greyerz",
+        "en": "Gruyères",
+        "es": "Gruyères",
+        "fr": "Gruyères",
+        "it": "Gruyères",
+        "nl": "Gruyères"
+      },
+      "aliases": [
+        "Gruyères",
+        "Greyerz",
+        "Gruyères, Switzerland",
+        "Gruyères, Suisse",
+        "Gruyères, Fribourg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v kantonu Fribourg; opevněné středověké jádro, pěší zóna, kamenné domy a kašna. Hrad Gruyères, sídlo hrabat, je v archivních pramenech poprvé zmíněn roku 1244; hlavní stavební fáze je ze 13. století. Dnes hradní muzeum představuje osm století dějin, umění a architektury. Městečko dalo jméno regionu La Gruyère i sýru Gruyère AOP. Další kulturní místa zahrnují H.R. Giger Museum, Tibet Museum a La Maison du Gruyère. Poloha 46.5778, 7.0821; map center historického jádra a hradu zoom 16. Sedmijazyčná landing page. Hero foto: Cité médiévale de Gruyères.jpg, Christian David, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cité_médiévale_de_Gruyères.jpg. Zdroje: Fribourg Tourism https://fribourg.ch/en/la-gruyere/gruyeres/ a https://fribourg.ch/en/la-gruyere/architecture-and-monuments/medieval-town-of-gruyeres/; Château de Gruyères https://www.chateau-gruyeres.ch/en/history/; Switzerland Tourism https://www.myswitzerland.com/en-us/destinations/gruyeres/."
     }
   ],
   "version": 1116
