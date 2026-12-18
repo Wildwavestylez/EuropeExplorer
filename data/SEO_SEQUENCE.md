@@ -782,7 +782,7 @@ První společně potvrzené destinace v pořadí výroby:
 766. Mittlere Brücke – podstránka Basileje — PSČ
 767. Fondation Beyeler – podstránka Basileje — HOTOVO
 768. Kunstmuseum Basel – podstránka Basileje — HOTOVO
-769. Museum Tinguely – podstránka Basileje
+769. Museum Tinguely – podstránka Basileje — HOTOVO
 770. Basler Papiermühle – podstránka Basileje — PSČ
 771. St. Alban – historická čtvrť, podstránka Basileje — PSČ
 772. Dreiländereck Basel – trojmezí Švýcarska, Německa a Francie, podstránka Basileje — PSČ
