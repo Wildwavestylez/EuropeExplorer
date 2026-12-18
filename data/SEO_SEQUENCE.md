@@ -825,7 +825,7 @@ První společně potvrzené destinace v pořadí výroby:
 809. Carouge – historické městečko s výraznou sardinskou architekturou — PSČ
 810. Delémont – hlavní město kantonu Jura, historické centrum, městské brány a kašny — HOTOVO
 811. Porrentruy — HOTOVO
-812. Saint-Ursanne – středověké městečko s kamenným mostem přes řeku Doubs
+812. Saint-Ursanne – středověké městečko s kamenným mostem přes řeku Doubs — HOTOVO
 813. Saignelégier – centrum oblasti Franches-Montagnes a tradice koní Freiberger — PSČ
 814. Château de Porrentruy – středověký hrad nad historickým městem — PSČ
 815. Étang de la Gruère – rašelinné jezero a přírodní rezervace — PSČ
