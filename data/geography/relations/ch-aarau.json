@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-aarau",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-jura",
+        "name": "Kanton Jura",
+        "route": "/places/switzerland/kanton-jura",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 95
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 116
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 128
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 129
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-jura",
+        "name": "Kanton Jura",
+        "route": "/places/switzerland/kanton-jura",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuenburg",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 95
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 116
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 128
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 129
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-jura",
+        "name": "Canton of Jura",
+        "route": "/places/switzerland/kanton-jura",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton of Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 95
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 116
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 128
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 129
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-jura",
+        "name": "Cantón del Jura",
+        "route": "/places/switzerland/kanton-jura",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantón de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 95
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 116
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 128
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 129
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-jura",
+        "name": "Canton du Jura",
+        "route": "/places/switzerland/kanton-jura",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 95
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 116
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 128
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 129
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-jura",
+        "name": "Canton Giura",
+        "route": "/places/switzerland/kanton-jura",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantone di Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 95
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 116
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 128
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 129
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-jura",
+        "name": "Kanton Jura",
+        "route": "/places/switzerland/kanton-jura",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 95
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 116
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 128
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 129
+      }
+    ]
+  }
+}

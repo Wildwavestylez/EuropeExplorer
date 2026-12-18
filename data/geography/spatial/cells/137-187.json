@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-187",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "ch-kanton-jura",
+      "name": "Kanton Jura",
+      "route": "/places/switzerland/kanton-jura",
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.35,
+        "lon": 7.15
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Jura",
+        "de": "Kanton Jura",
+        "en": "Canton of Jura",
+        "es": "Cantón del Jura",
+        "fr": "Canton du Jura",
+        "it": "Canton Giura",
+        "nl": "Kanton Jura"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

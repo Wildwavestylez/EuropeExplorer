@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-kanton-jura",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 133
+      },
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Kanton Genève",
+        "route": "/places/switzerland/kanton-geneve",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 149
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 180
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 180
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 185
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 192
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuenburg",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 133
+      },
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Kanton Genf",
+        "route": "/places/switzerland/kanton-geneve",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 149
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 180
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 180
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 185
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 192
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton of Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 133
+      },
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Canton of Geneva",
+        "route": "/places/switzerland/kanton-geneve",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 149
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 180
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 180
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 185
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton of Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 192
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantón de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 133
+      },
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Cantón de Ginebra",
+        "route": "/places/switzerland/kanton-geneve",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 149
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 180
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 180
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 185
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantón del Tesino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 192
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 133
+      },
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Canton de Genève",
+        "route": "/places/switzerland/kanton-geneve",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 149
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 180
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 180
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 185
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton du Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 192
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantone di Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 133
+      },
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Canton Ginevra",
+        "route": "/places/switzerland/kanton-geneve",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 149
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 180
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 180
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 185
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantone Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 192
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 133
+      },
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Kanton Genève",
+        "route": "/places/switzerland/kanton-geneve",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 149
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 180
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 180
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 185
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 192
+      }
+    ]
+  }
+}

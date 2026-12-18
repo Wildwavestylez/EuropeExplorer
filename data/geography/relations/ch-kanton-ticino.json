@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-kanton-ticino",
+  "locales": {
+    "cs": [
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 104
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee a pohoří Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 111
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 121
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 124
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal a Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 133
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "de": [
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 104
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee und Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 111
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 121
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 124
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal und Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 133
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "en": [
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 104
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee and the Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 111
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 121
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 124
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznaun Valley and Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 133
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "es": [
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 104
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee y el Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 111
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 121
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 124
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle de Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 133
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "fr": [
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 104
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee et le Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 111
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 121
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 124
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Vallée de Paznaun et Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 133
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "it": [
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 104
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee e Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 111
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 121
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 124
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle del Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 133
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "nl": [
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 104
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 111
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 121
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 124
+      },
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal en Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 133
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ]
+  }
+}

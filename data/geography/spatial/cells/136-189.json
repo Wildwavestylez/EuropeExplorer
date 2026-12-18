@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-189",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "ch-kanton-ticino",
+      "name": "Kanton Ticino",
+      "route": "/places/switzerland/kanton-ticino",
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 46.195,
+        "lon": 9.02
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Ticino",
+        "de": "Kanton Tessin",
+        "en": "Canton of Ticino",
+        "es": "Cantón del Tesino",
+        "fr": "Canton du Tessin",
+        "it": "Cantone Ticino",
+        "nl": "Kanton Ticino"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

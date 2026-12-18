@@ -1,0 +1,73 @@
+{
+  "cell_id": "137-188",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "ch-aarau",
+      "name": "Aarau",
+      "route": "/places/switzerland/aarau",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3925,
+        "lon": 8.0406
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aarau",
+        "de": "Aarau",
+        "en": "Aarau",
+        "es": "Aarau",
+        "fr": "Aarau",
+        "it": "Aarau",
+        "nl": "Aarau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-kanton-thurgau",
+      "name": "Kanton Thurgau",
+      "route": "/places/switzerland/kanton-thurgau",
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.555515,
+        "lon": 8.897778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Thurgau",
+        "de": "Kanton Thurgau",
+        "en": "Canton of Thurgau",
+        "es": "Cantón de Turgovia",
+        "fr": "Canton de Thurgovie",
+        "it": "Cantone di Turgovia",
+        "nl": "Kanton Thurgau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
