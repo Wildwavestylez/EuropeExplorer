@@ -43386,6 +43386,53 @@
         "https://commons.wikimedia.org/wiki/File:Tinguely_Museum_Basel.jpg"
       ],
       "editorial_notes": "Samostatná sedmijazyčná památková landing page pro Museum Tinguely v Basileji. Muzeum u Rýna otevřelo 3. 10. 1996, navrhl je Mario Botta; představuje největší sbírku děl Jeana Tinguelyho a soubor zahrnuje 218 kinetických soch. Lokální cluster landmarks pod ch-basel, discovery mode nearest_eight. Souřadnice 47.5597, 7.6096; zoom 17. Hero fotografie Tinguely Museum Basel.jpg, Wladyslaw Sojka, Wikimedia Commons, CC BY 3.0. Zdroje: oficiální Museum Tinguely, architektonický factsheet a sbírkový web; Wikimedia Commons."
+    },
+    {
+      "id": "ch-bern",
+      "name": "Bern",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/bern",
+      "source_file": "seo-pages/places/switzerland/bern.js",
+      "coordinates": {
+        "lat": 46.948,
+        "lon": 7.4474
+      },
+      "parent_id": "ch-kanton-bern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bern",
+        "de": "Bern",
+        "en": "Bern",
+        "es": "Berna",
+        "fr": "Berne",
+        "it": "Berna",
+        "nl": "Bern"
+      },
+      "aliases": [
+        "Bern",
+        "Berne",
+        "Berna",
+        "Bundesstadt Bern",
+        "Bern Switzerland",
+        "Bern Schweiz"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro švýcarské federální město Bern, oddělená od regionálního hubu Kanton Bern. Město založil roku 1191 Berchtold V. ze Zähringenu na poloostrově nad Aare; staré město je UNESCO od 1983, šest kilometrů arkád, Zytglogge, Münster a Bundeshaus. Bern vstoupil do Švýcarské konfederace 1353 a roku 1848 byl zvolen federálním hlavním městem. Reprezentativní mapový bod: historické centrum/Münsterplatz 46.9480,7.4474, zoom 16. Hero fotografie Bern Panorama 01.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bern.ch/en/visiting-bern/portrait/history/ ; https://www.bern.ch/en/visiting-bern/portrait/bern-in-brief ; https://bern.com/en/explore/tourist-attractions/attractions/bern-s-old-city ; https://whc.unesco.org/en/list/267 ; fotografie https://commons.wikimedia.org/wiki/File:Bern_Panorama_01.jpg.",
+      "created_from": "SEO_SEQUENCE.md requested city Bern; seven-language city landing page"
     }
   ],
   "version": 1113
