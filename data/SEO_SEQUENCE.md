@@ -745,7 +745,7 @@ První společně potvrzené destinace v pořadí výroby:
 727. Kanton Graubünden – kantonální hub — HOTOVO
 728. Kanton Aargau – kantonální hub — HOTOVO
 729. Kanton Thurgau – kantonální hub — HOTOVO
-730. Kanton Ticino – kantonální hub
+730. Kanton Ticino – kantonální hub — HOTOVO
 731. Kanton Vaud – kantonální hub
 732. Kanton Valais – kantonální hub733. Kanton Neuchâtel – kantonální hub
 734. Kanton Genève – kantonální hub
