@@ -47,7 +47,7 @@ function isReusablePhoto(photo){
 }
 
 for(const destination of registry.destinations||[]){
- if(destination.record_status!=="active"||!["source_implemented","published"].includes(destination.publication_status)||!destination.source_file||destination.discovery_scope==="local_cluster")continue;
+ if(destination.record_status!=="active"||!["source_implemented","published"].includes(destination.publication_status)||!destination.source_file)continue;
  const sourcePath=path.resolve(ROOT,destination.source_file);
  if(!sourcePath.startsWith(ROOT+path.sep)||!fs.existsSync(sourcePath))continue;
  const photo=photoObject(fs.readFileSync(sourcePath,"utf8"));
