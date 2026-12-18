@@ -862,7 +862,7 @@ První společně potvrzené destinace v pořadí výroby:
 846. Morteratschgletscher – významný ledovec v oblasti Berniny — PSČ
 847. Berninapass a Lago Bianco – vysokohorský průsmyk, jezero a panoramatická železniční krajina — PSČ
 848. Ruinaulta – Rheinschlucht – velkolepá soutěska Rýna, švýcarský Grand Canyon — HOTOVO
-849. Schweizerischer Nationalpark – jediný švýcarský národní park
+849. Schweizerischer Nationalpark – jediný švýcarský národní park — HOTOVO
 850. Stazersee (Lai da Staz) – lesní jezero v oblasti St. Moritz a Pontresiny — PSČ
 851. Caumasee a Flims – tyrkysové jezero a okolní turistická oblast
 852. Crestasee – malebné horské jezero nedaleko Flims — PSČ
