@@ -43908,7 +43908,59 @@
         "Oeschinensee, Switzerland"
       ],
       "editorial_notes": "Samostatná vysokohorská přírodní destinace nad Kanderstegem v Bernských Alpách, globální natural_place. Jezero leží přibližně 1 578 m n. m., v oblasti Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site. Výrazná tyrkysová hladina pod masivem Blüemlisalp, vodopády, alpské louky a panoramatické trasy. Přístup lanovkou z Kanderstegu a pěšky. Reprezentativní mapový bod 46.5017, 7.7169, zoom 15. Hero: Oeschinen Lake.jpg, UCaetano, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.myswitzerland.com/en-us/destinations/lake-oeschinen/ ; https://www.oeschinensee.ch/en/ ; https://whc.unesco.org/en/list/1037 ; https://commons.wikimedia.org/wiki/File:Oeschinen_Lake.jpg"
+    },
+    {
+      "id": "ch-aletschgletscher",
+      "name": "Aletschgletscher",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/aletschgletscher",
+      "source_file": "seo-pages/places/switzerland/aletschgletscher.js",
+      "coordinates": {
+        "lat": 46.413651,
+        "lon": 8.079975
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aletschgletscher",
+        "de": "Aletschgletscher",
+        "en": "Aletsch Glacier",
+        "es": "Glaciar Aletsch",
+        "fr": "Glacier d’Aletsch",
+        "it": "Ghiacciaio dell’Aletsch",
+        "nl": "Aletschgletsjer"
+      },
+      "aliases": [
+        "Aletschgletscher",
+        "Great Aletsch Glacier",
+        "Grosser Aletschgletscher",
+        "Aletsch Glacier",
+        "Glacier d’Aletsch",
+        "Ghiacciaio dell’Aletsch"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1037",
+        "https://www.myswitzerland.com/en-ch/destinations/aletsch-glacier/",
+        "https://jungfrauregion.swiss/en/stories/detail-stories/glaciers-in-the-jungfrau-region-5cabc433-6cfe-4343-8a13-1b35af2f4749",
+        "https://commons.wikimedia.org/wiki/File:Aletsch-Gletscher.jpg"
+      ],
+      "editorial_notes": "Standalone natural destination page for the Great Aletsch Glacier, largest glacier in the Alps and centrepiece of Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site (inscribed 2001). Approx. 20–23 km length depending on reference/measurement; snow/firn streams from Jungfrau, Jungfraufirn and Ewigschneefeld converge at Konkordiaplatz. Map centre uses verified photo camera position near the glacier 46.413651, 8.079975, zoom 13 to show the broad glacier system. Hero image Aletsch-Gletscher.jpg by MacHonest, Wikimedia Commons, CC BY-SA 3.0. Sources: UNESCO World Heritage Centre, Switzerland Tourism, Jungfrau Region Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 787; seven-language Aletsch Glacier landing page"
     }
   ],
-  "version": 1115
+  "version": 1116
 }
