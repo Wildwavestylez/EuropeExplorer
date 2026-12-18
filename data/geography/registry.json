@@ -1,5 +1,5 @@
 {
-  "registry_version": 1138,
+  "registry_version": 1139,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18T00:00:00Z",
   "supported_languages": [
@@ -16,7 +16,8 @@
     "CZ",
     "IT",
     "SK",
-    "VA"
+    "VA",
+    "CH"
   ],
   "destination_types": [
     "archaeological_site",
@@ -42562,6 +42563,60 @@
       "editorial_notes": "Jižní švýcarský kanton na jižní straně Alp, jediný kanton s italštinou jako jediným úředním jazykem. Bellinzona je hlavním městem a její tři hrady s hradbami jsou na seznamu UNESCO od roku 2000. Regionální motivy zahrnují Lugano a Lago di Lugano, Locarno a Lago Maggiore, horská údolí a vinice Mendrisiotta. Rozloha 2 812 km², populace 359 783 v roce 2025. Mapový střed 46.195, 9.02, zoom 9. Fotografie Castelgrande in Bellinzona TI (2015).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: ticino.ch, Switzerland Tourism, UNESCO, kantonální statistika a Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 730; seven-language canton hub",
       "discovery_scope": "global"
+    },
+    {
+      "id": "ch-kanton-neuchatel",
+      "name": "Kanton Neuchâtel",
+      "country_code": "CH",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-neuchatel",
+      "source_file": "seo-pages/places/switzerland/kanton-neuchatel.js",
+      "coordinates": {
+        "lat": 46.99,
+        "lon": 6.93
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Neuchâtel",
+        "de": "Kanton Neuenburg",
+        "en": "Canton of Neuchâtel",
+        "es": "Cantón de Neuchâtel",
+        "fr": "Canton de Neuchâtel",
+        "it": "Cantone di Neuchâtel",
+        "nl": "Kanton Neuchâtel"
+      },
+      "aliases": [
+        "Neuchâtel",
+        "Neuenburg",
+        "Canton of Neuchâtel",
+        "Cantón de Neuchâtel",
+        "Canton de Neuchâtel",
+        "Cantone di Neuchâtel"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ie/destinations/neuchatel/",
+        "https://www.myswitzerland.com/en-gb/destinations/lake-neuchatel",
+        "https://www.j3l.ch/en/Z10735/destinations/cities/la-chaux-de-fonds",
+        "https://whc.unesco.org/en/list/1302",
+        "https://commons.wikimedia.org/wiki/File:Lake_Neuch%C3%A2tel.jpg"
+      ],
+      "editorial_notes": "Kantonální hub západního Švýcarska mezi jezerem Neuchâtel a horami Jury; metropole Neuchâtel, hodinářská města La Chaux-de-Fonds a Le Locle (UNESCO), vinice, soutěska Areuse a Creux du Van. Mapa: 46.99, 6.93, zoom 8. Hero Lake Neuchâtel.jpg, Zacharie Grossen, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 733; seven-language canton hub"
     }
   ],
   "version": 1108
