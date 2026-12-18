@@ -861,7 +861,7 @@ První společně potvrzené destinace v pořadí výroby:
 845. Lai da Palpuogna – slavné horské jezero u Predy — PSČ
 846. Morteratschgletscher – významný ledovec v oblasti Berniny — PSČ
 847. Berninapass a Lago Bianco – vysokohorský průsmyk, jezero a panoramatická železniční krajina — PSČ
-848. Ruinaulta – Rheinschlucht – velkolepá soutěska Rýna, švýcarský Grand Canyon
+848. Ruinaulta – Rheinschlucht – velkolepá soutěska Rýna, švýcarský Grand Canyon — HOTOVO
 849. Schweizerischer Nationalpark – jediný švýcarský národní park
 850. Stazersee (Lai da Staz) – lesní jezero v oblasti St. Moritz a Pontresiny — PSČ
 851. Caumasee a Flims – tyrkysové jezero a okolní turistická oblast
