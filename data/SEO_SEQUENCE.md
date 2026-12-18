@@ -840,7 +840,7 @@ První společně potvrzené destinace v pořadí výroby:
 824. Näfels – historické městečko spojené s bitvou u Näfels a renesančním palácem Freulerpalast — PSČ
 825. Tektonikarena Sardona – přírodní dědictví UNESCO a jedinečná geologická krajina Alp — HOTOVO
 826. Martinsloch a Tschingelhörner – slavné skalní okno a výrazná horská formace nad Elmem — PSČ
-827. Klöntalersee – ikonické horské jezero v kantonu Glarus
+827. Klöntalersee – ikonické horské jezero v kantonu Glarus — HOTOVO
 828. Oberblegisee – vysokohorské jezero s výhledy na masiv Glärnisch — PSČ
 829. Berglistüber – impozantní vodopád u Linthalu — PSČ
 830. Mettmen a Freiberg Kärpf – horská oblast s jezerem Garichti a přírodní rezervací — PSČ
