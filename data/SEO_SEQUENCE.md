@@ -791,7 +791,7 @@ První společně potvrzené destinace v pořadí výroby:
 775. Berner Münster – podstránka Bernu — HOTOVO
 776. Bundeshaus – podstránka Bernu — HOTOVO
 777. Rosengarten Bern – podstránka Bernu — PSČ
-778. Thun – historické město u Thunského jezera
+778. Thun – historické město u Thunského jezera — HOTOVO
 779. Biel/Bienne – dvojjazyčné město u Bielského jezera
 780. Burgdorf – historické město s dominantním hradem — PSČ
 781. Interlaken – světoznámé turistické centrum mezi jezery Thun a Brienz
