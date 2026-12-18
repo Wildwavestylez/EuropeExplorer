@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-interlaken",
+      "name": "Interlaken",
+      "route": "/places/switzerland/interlaken",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6863,
+        "lon": 7.8632
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Interlaken",
+        "de": "Interlaken",
+        "en": "Interlaken",
+        "es": "Interlaken",
+        "fr": "Interlaken",
+        "it": "Interlaken",
+        "nl": "Interlaken"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-jungfraujoch",
       "name": "Jungfraujoch",
       "route": "/places/switzerland/jungfraujoch",
@@ -96,6 +127,37 @@
         "fr": "Lauterbrunnen",
         "it": "Lauterbrunnen",
         "nl": "Lauterbrunnen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-oeschinensee",
+      "name": "Oeschinensee",
+      "route": "/places/switzerland/oeschinensee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.5017,
+        "lon": 7.7169
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oeschinensee",
+        "de": "Oeschinensee",
+        "en": "Oeschinensee",
+        "es": "Oeschinensee",
+        "fr": "Oeschinensee",
+        "it": "Oeschinensee",
+        "nl": "Oeschinensee"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

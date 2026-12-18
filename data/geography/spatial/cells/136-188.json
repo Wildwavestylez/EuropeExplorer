@@ -1,0 +1,73 @@
+{
+  "cell_id": "136-188",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "ch-aletschgletscher",
+      "name": "Aletschgletscher",
+      "route": "/places/switzerland/aletschgletscher",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.413651,
+        "lon": 8.079975
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aletschgletscher",
+        "de": "Aletschgletscher",
+        "en": "Aletsch Glacier",
+        "es": "Glaciar Aletsch",
+        "fr": "Glacier d’Aletsch",
+        "it": "Ghiacciaio dell’Aletsch",
+        "nl": "Aletschgletsjer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-grindelwald",
+      "name": "Grindelwald",
+      "route": "/places/switzerland/grindelwald",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6244,
+        "lon": 8.0414
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grindelwald",
+        "de": "Grindelwald",
+        "en": "Grindelwald",
+        "es": "Grindelwald",
+        "fr": "Grindelwald",
+        "it": "Grindelwald",
+        "nl": "Grindelwald"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
