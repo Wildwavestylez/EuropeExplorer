@@ -849,7 +849,7 @@ První společně potvrzené destinace v pořadí výroby:
 833. Chur – hlavní město kantonu Graubünden a nejstarší město Švýcarska — HOTOVO
 834. St. Moritz – světoznámé luxusní horské středisko u jezera — HOTOVO
 835. Davos – mezinárodně známé horské a kongresové středisko — HOTOVO
-836. Arosa – horské středisko s jezerem, lanovkami a alpskými panoramaty
+836. Arosa – horské středisko s jezerem, lanovkami a alpskými panoramaty — HOTOVO
 837. Scuol – lázeňské město v Dolním Engadinu s minerálními prameny — PSČ
 838. Pontresina – významné horské středisko pod masivem Berniny — PSČ
 839. Poschiavo – historické městečko v jižním údolí Val Poschiavo — PSČ
