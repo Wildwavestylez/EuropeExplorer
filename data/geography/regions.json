@@ -1,5 +1,5 @@
 {
-  "registry_version": 960,
+  "registry_version": 961,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2337,6 +2337,60 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-schwyz",
       "source_file": "seo-pages/places/switzerland/kanton-schwyz.js"
+    },
+    {
+      "id": "ch-kanton-obwalden",
+      "name": "Kanton Obwalden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Obwalden",
+        "de": "Kanton Obwalden",
+        "en": "Canton of Obwalden",
+        "es": "Cantón de Obwalden",
+        "fr": "Canton d’Obwald",
+        "it": "Canton Obvaldo",
+        "nl": "Kanton Obwalden"
+      },
+      "aliases": [
+        "Kanton Obwalden",
+        "Canton of Obwalden",
+        "Canton d’Obwald",
+        "Cantón de Obwalden",
+        "Canton Obvaldo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.85,
+          46.7,
+          8.65,
+          47.15
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton středního Švýcarska. Má přibližně 490 km², sedm obcí a asi 39 tisíc obyvatel; hlavním městem je Sarnen. Sarneraatal spojuje Sarnersee a další jezera s Alpnach, Sachseln, Giswil, Kerns a Lungern. Melchsee-Frutt je vysokohorská plošina, Flüeli-Ranft připomíná Niklause von Flüe a Älggialp v Sachselnu je geografickým středem Švýcarska. Engelberg je kantonální enkláva obklopená Nidwaldenem a sousedními kantony, s benediktinským opatstvím a horskou oblastí Titlis (3 230 m). Langis-Glaubenberg chrání rozsáhlou mokřadní krajinu. Mapový střed Sarnen 46.896, 8.243, zoom 9. Hero fotografie Sarnersee OW.jpg, Beneaththeroses, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ow.ch/willkommen/4463 ; https://www.ow.ch/gemeindenmain ; https://www.obwalden-tourismus.ch/en/excursion-destinations/ ; https://www.integration.ow.ch/en/schweiz/kanton-obwalden/ ; https://commons.wikimedia.org/wiki/File:Sarnersee_OW.jpg",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-obwalden",
+      "source_file": "seo-pages/places/switzerland/kanton-obwalden.js"
     }
   ]
 }
