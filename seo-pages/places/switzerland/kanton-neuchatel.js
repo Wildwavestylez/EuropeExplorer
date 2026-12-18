@@ -1,3 +1,6 @@
+import regionRegistry from '../../../data/geography/regions.json' with { type: 'json' }
+import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
+
 const SITE='https://europe-explorer.org', SLUG='/places/switzerland/kanton-neuchatel', REGION_ID='ch-kanton-neuchatel'
 const CENTER={lat:46.99,lon:6.93,zoom:8}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION=regionRegistry.regions.find(r=>r.id===REGION_ID)
