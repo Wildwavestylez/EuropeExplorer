@@ -1,7 +1,7 @@
 {
-  "registry_version": 1177,
+  "registry_version": 1178,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T23:40:00Z",
+  "updated_at": "2026-12-18T23:48:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -44916,6 +44916,59 @@
         "https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg"
       ],
       "editorial_notes": "Samostatná landmark destinace, nikoli město: ikonický kamenný železniční viadukt Rhétské dráhy na albulské trati mezi Filisurem a Schmittenem v Graubündenu. Postaven 1901–1902 podle návrhu Alexandera Acatose, šest oblouků, výška 65 m, v zatáčce přímo navazuje na Landwasser tunel. Je součástí UNESCO světového dědictví železniční krajiny Albula/Bernina (zápis 2008). Mapový bod 46.6809,9.6761 zoom 16. Hlavní fotografie Landwasser Viaduct.jpg, Luca Gerber, Wikimedia Commons, CC BY-SA 4.0. Zdroje Rhätische Bahn, Graubünden Tourism, UNESCO Schweiz a Wikimedia Commons."
+    },
+    {
+      "id": "ch-ruinaulta-rheinschlucht",
+      "name": "Ruinaulta – Rheinschlucht",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/ruinaulta-rheinschlucht",
+      "source_file": "seo-pages/places/switzerland/ruinaulta-rheinschlucht.js",
+      "coordinates": {
+        "lat": 46.8333,
+        "lon": 9.3333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ruinaulta – Rheinschlucht",
+        "de": "Ruinaulta – Rheinschlucht",
+        "en": "Ruinaulta – Rhine Gorge",
+        "es": "Ruinaulta – garganta del Rin",
+        "fr": "Ruinaulta – gorges du Rhin",
+        "it": "Ruinaulta – gola del Reno",
+        "nl": "Ruinaulta – Rijnkloof"
+      },
+      "aliases": [
+        "Ruinaulta",
+        "Rheinschlucht",
+        "Rhine Gorge",
+        "Swiss Grand Canyon",
+        "Gorges du Rhin",
+        "Gola del Reno"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/experiences/ruinaulta-switzerlands-grand-canyon/",
+        "https://www.rheinschlucht.ch/en/experience/",
+        "https://www.graubuenden.ch/en/attractions/rhine-gorge-ruinaulta",
+        "https://www.flimslaax.com/en/outdoor-activities/natural-phenomena/rhine-gorge",
+        "https://commons.wikimedia.org/wiki/File:Ruinaulta.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – soutěska Předního Rýna mezi Ilanzem a Reichenau/Tamins v kantonu Graubünden, přibližně 13 km dlouhá. Krajinu vytvořil Flimský sesuv před asi 10 000 lety; mohutná masa hornin zahradila údolí a Rýn si následně prorazil cestu skrz sutiny. Rétorománské Ruinaulta znamená vysokou hromadu trosek. Reprezentativní mapový bod 46.8333,9.3333, zoom 12. Il Spir je výrazná vyhlídka nad Flims, Rhätische Bahn vede soutěskou a stezky i říční výlety umožňují poznat krajinu z různých úrovní. Přírodní památka chrání vápencové stěny, štěrkové břehy, lužní lesy, vzácné rostliny a ptactvo. Hero foto Ruinaulta.jpg, Thomas Krucker, Wikimedia Commons, CC BY-SA 4.0, 3648×2736. Zdroje: Switzerland Tourism; Verein Rheinschlucht; Graubünden Tourism; Flims Laax; Wikimedia Commons."
     }
   ],
   "version": 1120
