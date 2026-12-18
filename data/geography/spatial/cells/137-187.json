@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "ch-augusta-raurica",
+      "name": "Augusta Raurica",
+      "route": "/places/switzerland/augusta-raurica",
+      "country_code": "CH",
+      "type": "archaeological_site",
+      "coordinates": {
+        "lat": 47.532,
+        "lon": 7.722
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Augusta Raurica",
+        "de": "Augusta Raurica",
+        "en": "Augusta Raurica",
+        "es": "Augusta Raurica",
+        "fr": "Augusta Raurica",
+        "it": "Augusta Raurica",
+        "nl": "Augusta Raurica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-kanton-jura",
       "name": "Kanton Jura",
       "route": "/places/switzerland/kanton-jura",
