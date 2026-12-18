@@ -1,7 +1,7 @@
 {
-  "registry_version": 1150,
+  "registry_version": 1151,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T11:38:00Z",
+  "updated_at": "2026-12-18T11:59:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43230,6 +43230,59 @@
         "Catedral de Basilea"
       ],
       "editorial_notes": "Samostatná památková landing page pro Basler Münster, hlavní historickou dominantu Basileje. Poloha samotné katedrály 47.5636, 7.5904; mapový výřez zoom 17. Hero fotografie Basel_Muenster.jpg, Wladyslaw Sojka, Wikimedia Commons, CC BY-SA 3.0. Obsah vychází z Basel Tourism, oficiálního webu baslermuenster.ch a Switzerland Tourism."
+    },
+    {
+      "id": "ch-fondation-beyeler",
+      "name": "Fondation Beyeler",
+      "country_code": "CH",
+      "type": "museum",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/fondation-beyeler",
+      "source_file": "seo-pages/places/switzerland/fondation-beyeler.js",
+      "coordinates": {
+        "lat": 47.5898,
+        "lon": 7.6512
+      },
+      "parent_id": "ch-basel",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fondation Beyeler",
+        "de": "Fondation Beyeler",
+        "en": "Fondation Beyeler",
+        "es": "Fondation Beyeler",
+        "fr": "Fondation Beyeler",
+        "it": "Fondation Beyeler",
+        "nl": "Fondation Beyeler"
+      },
+      "aliases": [
+        "Fondation Beyeler",
+        "Beyeler Foundation Museum",
+        "Fondation Beyeler Riehen",
+        "Fondation Beyeler Basel"
+      ],
+      "sources": [
+        "https://www.fondationbeyeler.ch/en/about-us",
+        "https://www.fondationbeyeler.ch/en/history",
+        "https://www.fondationbeyeler.ch/en/visit",
+        "https://www.fondationrenzopiano.org/en/project/beyeler-foundation-museum/",
+        "https://commons.wikimedia.org/wiki/File:R0014764.jpg"
+      ],
+      "editorial_notes": "Samostatná sedmijazyčná památková landing page pro Fondation Beyeler, muzeum moderního a současného umění v Riehenu u Basileje; patří do lokálního clusteru landmarks pod ch-basel, nikoli do globální evropské nearest-eight sítě. Souřadnice muzea 47.5898, 7.6512; mapový výřez zoom 16. Muzeum založili Ernst a Hildy Beyelerovi, otevřelo 18. 10. 1997 v budově Renza Piana; kolekce přes 400 děl impresionismu, klasické moderny a současného umění. Hero foto R0014764.jpg, Marc David Vardai, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální Fondation Beyeler, Renzo Piano Foundation a Wikimedia Commons."
     }
   ],
   "version": 1113
