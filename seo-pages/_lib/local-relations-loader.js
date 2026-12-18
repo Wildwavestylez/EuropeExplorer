@@ -38,7 +38,12 @@ const loaders = {
   "at-vienna-rathaus": () => import("../../data/geography/local-relations/at-vienna-rathaus.json", { with: { type: "json" } }),
   "at-vienna-state-opera": () => import("../../data/geography/local-relations/at-vienna-state-opera.json", { with: { type: "json" } }),
   "ch-basler-muenster": () => import("../../data/geography/local-relations/ch-basler-muenster.json", { with: { type: "json" } }),
+  "ch-berner-muenster": () => import("../../data/geography/local-relations/ch-berner-muenster.json", { with: { type: "json" } }),
+  "ch-bundeshaus": () => import("../../data/geography/local-relations/ch-bundeshaus.json", { with: { type: "json" } }),
   "ch-fondation-beyeler": () => import("../../data/geography/local-relations/ch-fondation-beyeler.json", { with: { type: "json" } }),
+  "ch-kunstmuseum-basel": () => import("../../data/geography/local-relations/ch-kunstmuseum-basel.json", { with: { type: "json" } }),
+  "ch-museum-tinguely": () => import("../../data/geography/local-relations/ch-museum-tinguely.json", { with: { type: "json" } }),
+  "ch-zytglogge": () => import("../../data/geography/local-relations/ch-zytglogge.json", { with: { type: "json" } }),
   "cz-jaromerice-zamek": () => import("../../data/geography/local-relations/cz-jaromerice-zamek.json", { with: { type: "json" } }),
   "cz-lipnice": () => import("../../data/geography/local-relations/cz-lipnice.json", { with: { type: "json" } }),
   "cz-prague-castle": () => import("../../data/geography/local-relations/cz-prague-castle.json", { with: { type: "json" } }),
@@ -97,7 +102,6 @@ const loaders = {
   "sk-premonstratsky-klaster-jasov": () => import("../../data/geography/local-relations/sk-premonstratsky-klaster-jasov.json", { with: { type: "json" } }),
   "sk-turniansky-hrad": () => import("../../data/geography/local-relations/sk-turniansky-hrad.json", { with: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { with: { type: "json" } }),
-  "ch-kunstmuseum-basel": () => import("../../data/geography/local-relations/ch-kunstmuseum-basel.json", { with: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {

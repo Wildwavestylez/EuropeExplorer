@@ -3,12 +3,36 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-biel-bienne",
+        "name": "Biel/Bienne",
+        "route": "/places/switzerland/biel-bienne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
         "id": "ch-kanton-jura",
         "name": "Kanton Jura",
         "route": "/places/switzerland/kanton-jura",
         "country_code": "CH",
         "type": "region",
         "distance_km": 43
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
       },
       {
         "id": "ch-basel",
@@ -41,33 +65,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 95
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Kanton Genève",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 106
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 117
       }
     ],
     "de": [
+      {
+        "id": "ch-biel-bienne",
+        "name": "Biel/Bienne",
+        "route": "/places/switzerland/biel-bienne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Kanton Jura",
@@ -77,6 +93,14 @@
         "distance_km": 43
       },
       {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
         "id": "ch-basel",
         "name": "Basel",
         "route": "/places/switzerland/basel",
@@ -107,33 +131,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 95
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Kanton Genf",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 106
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 117
       }
     ],
     "en": [
+      {
+        "id": "ch-biel-bienne",
+        "name": "Biel/Bienne",
+        "route": "/places/switzerland/biel-bienne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Canton of Jura",
@@ -143,6 +159,14 @@
         "distance_km": 43
       },
       {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
         "id": "ch-basel",
         "name": "Basel",
         "route": "/places/switzerland/basel",
@@ -173,33 +197,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 95
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Canton of Geneva",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 106
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 117
       }
     ],
     "es": [
+      {
+        "id": "ch-biel-bienne",
+        "name": "Biel/Bienne",
+        "route": "/places/switzerland/biel-bienne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Cantón del Jura",
@@ -207,6 +223,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 43
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
       },
       {
         "id": "ch-basel",
@@ -239,33 +263,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 95
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Cantón de Ginebra",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 106
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 117
       }
     ],
     "fr": [
+      {
+        "id": "ch-biel-bienne",
+        "name": "Biel/Bienne",
+        "route": "/places/switzerland/biel-bienne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berne",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Canton du Jura",
@@ -273,6 +289,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 43
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thoune",
+        "route": "/places/switzerland/thun",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
       },
       {
         "id": "ch-basel",
@@ -305,33 +329,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 95
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Canton de Genève",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 106
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovie)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 117
       }
     ],
     "it": [
+      {
+        "id": "ch-biel-bienne",
+        "name": "Biel/Bienne",
+        "route": "/places/switzerland/biel-bienne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Canton Giura",
@@ -339,6 +355,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 43
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
       },
       {
         "id": "ch-basel",
@@ -371,33 +395,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 95
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Canton Ginevra",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 106
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 117
       }
     ],
     "nl": [
+      {
+        "id": "ch-biel-bienne",
+        "name": "Biel/Bienne",
+        "route": "/places/switzerland/biel-bienne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
       {
         "id": "ch-kanton-jura",
         "name": "Kanton Jura",
@@ -405,6 +421,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 43
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
       },
       {
         "id": "ch-basel",
@@ -437,30 +461,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 95
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 104
-      },
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Kanton Genève",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 106
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 117
       }
     ]
   }

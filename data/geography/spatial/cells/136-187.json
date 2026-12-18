@@ -1,0 +1,73 @@
+{
+  "cell_id": "136-187",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "ch-bern",
+      "name": "Bern",
+      "route": "/places/switzerland/bern",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.948,
+        "lon": 7.4474
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bern",
+        "de": "Bern",
+        "en": "Bern",
+        "es": "Berna",
+        "fr": "Berne",
+        "it": "Berna",
+        "nl": "Bern"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-thun",
+      "name": "Thun",
+      "route": "/places/switzerland/thun",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.7512,
+        "lon": 7.6217
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Thun",
+        "de": "Thun",
+        "en": "Thun",
+        "es": "Thun",
+        "fr": "Thoune",
+        "it": "Thun",
+        "nl": "Thun"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
