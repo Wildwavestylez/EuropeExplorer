@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
     (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>'
   ).join("");
   const jsonLd = [
-    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Schloss Mirabell","Mirabell Palace","Mirabell Gardens","Mirabellgarten"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:47.805528,longitude:13.042019},address:{"@type":"PostalAddress",streetAddress:"Mirabellplatz 3-4",postalCode:"5020",addressLocality:"Salzburg",addressCountry:"AT"}},
+    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Schloss Mirabell","Mirabell Palace","Mirabell Gardens","Mirabellgarten"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:46.222431,longitude:6.138675},address:{"@type":"PostalAddress",streetAddress:"Mirabellplatz 3-4",postalCode:"5020",addressLocality:"Salzburg",addressCountry:"AT"}},
     {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
       {"@type":"ListItem",position:1,name:COUNTRY[lang],item:SITE+"/"+lang+"/places/switzerland"},
       {"@type":"ListItem",position:2,name:PARENT_CITY[lang],item:SITE+"/"+lang+"/places/switzerland/geneve"},
