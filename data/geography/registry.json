@@ -1,7 +1,7 @@
 {
   "registry_version": 1142,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T08:03:00Z",
+  "updated_at": "2026-12-18",
   "supported_languages": [
     "cs",
     "de",
@@ -42826,7 +42826,60 @@
       ],
       "editorial_notes": "Historická městská destinace v kantonu Aargau na řece Limmat. Místní horké minerální prameny využívali již Římané v osadě Aquae Helveticae; město se později stalo významným lázeňským a politickým centrem. Staré město s úzkými uličkami, zřícenina hradu Stein, krytý dřevěný most přes Limmat a Landvogteischloss s muzeem tvoří jeho charakteristické dědictví. Po dobytí Aargau roku 1415 hostilo Baden jednání švýcarské konfederace. Reprezentativní mapový bod v historickém centru: 47.47345, 8.31069, zoom 16. Hero fotografie: Nikater, Wikimedia Commons, Baden AG02.jpg, autor uvolnil dílo do public domain. Zdroje: Stadt Baden https://www.baden.ch/kultur-undbaederstadt/105007 ; Kanton Aargau https://www.ag.ch/en/themen/kultur-sport/kultur/archaeologie/sehenswuerdigkeiten-fundorte?dc=7d6f1745-9d4f-4ce3-82c0-662e66737668_de ; Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/baden/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Baden_AG02.jpg. Map deep link: 47.47345,8.31069, zoom 16.",
       "created_from": "SEO_SEQUENCE.md item 737"
+    },
+    {
+      "id": "ch-lenzburg",
+      "name": "Lenzburg",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lenzburg",
+      "source_file": "seo-pages/places/switzerland/lenzburg.js",
+      "coordinates": {
+        "lat": 47.3886,
+        "lon": 8.1764
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lenzburg",
+        "de": "Lenzburg",
+        "en": "Lenzburg",
+        "es": "Lenzburg",
+        "fr": "Lenzburg",
+        "it": "Lenzburg",
+        "nl": "Lenzburg"
+      },
+      "aliases": [
+        "Lenzburg",
+        "Lenzburg Switzerland",
+        "Lenzburg Schweiz",
+        "Lenzburg Suiza",
+        "Lenzburg Suisse",
+        "Lenzburg Svizzera"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-us/destinations/lenzburg/",
+        "https://www.schloss-lenzburg.ch/en/history/",
+        "https://www.museumaargau.ch/en/lenzburg-castle/history",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Lenzburg.jpg"
+      ],
+      "editorial_notes": "Historické město v kantonu Aargau pod hradem Lenzburg, jehož počátky sahají do 11. století. Hradní areál je dnes muzeem dějin rytířů, šlechtického života a regionu. Staré město má historické uličky a městská práva získalo roku 1306. Reprezentativní mapový bod starého města a hradního úpatí 47.3886, 8.1764, zoom 16. Hero fotografie Schloss Lenzburg.jpg, Adrian Michael, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Switzerland Tourism, Schloss Lenzburg, Museum Aargau, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 739; seven-language city landing page"
     }
   ],
-  "version": 1110
+  "version": 1111
 }
