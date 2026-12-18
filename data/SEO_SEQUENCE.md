@@ -752,7 +752,7 @@ První společně potvrzené destinace v pořadí výroby:
 736. Aarau – hlavní město kantonu Aargau a historické centrum — HOTOVO
 737. Baden (Aargau) – historické lázeňské město na řece Limmat — HOTOVO
 738. Bremgarten – středověké město v meandru řeky Reuss — PSČ
-739. Lenzburg – historické město pod hradem Lenzburg
+739. Lenzburg – historické město pod hradem Lenzburg — HOTOVO
 740. Rheinfelden (Aargau) – historické město na Rýnu — PSČ
 741. Zofingen – zachovalé historické město s kašnami a městskými hradbami — PSČ
 742. Brugg – historické město na řece Aare s římským a habsburským dědictvím — PSČ
