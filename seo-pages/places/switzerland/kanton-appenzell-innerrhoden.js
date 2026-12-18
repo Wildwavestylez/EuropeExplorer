@@ -50,7 +50,7 @@ const LANGS = {
     "placesIntro": "Samostatné průvodce destinacemi kantonu budeme doplňovat postupně. Zobrazí se zde pouze stránky Europe Exploreru, které jsou skutečně implementované.",
     "emptyPlaces": "Další průvodci pro Appenzell Innerrhoden přibudou po dokončení vlastních lokalizovaných landing pages.",
     "back": "Zpět na průvodce Švýcarskem",
-    "tag": "REGIONÁLNÍ PRŮVODCE",
+    "tag": "KANTONÁLNÍ PRŮVODCE",
     "breadcrumbHome": "Švýcarsko",
     "imageAlt": "Zelené pastviny a tradiční usedlosti v okolí Gontenu s masivem Säntis v pozadí"
   },
@@ -89,7 +89,7 @@ const LANGS = {
     "placesIntro": "Eigenständige Destinationsführer für den Kanton ergänzen wir nach und nach. Hier erscheinen nur tatsächlich implementierte Europe-Explorer-Seiten.",
     "emptyPlaces": "Weitere Reiseführer für Appenzell Innerrhoden folgen, sobald ihre eigenen lokalisierten Landingpages fertig sind.",
     "back": "Zurück zum Schweiz-Guide",
-    "tag": "REGIONALER GUIDE",
+    "tag": "KANTONALER GUIDE",
     "breadcrumbHome": "Schweiz",
     "imageAlt": "Die farbig bemalte Häuserzeile der Hauptgasse in Appenzell"
   },
@@ -128,7 +128,7 @@ const LANGS = {
     "placesIntro": "Dedicated guides to destinations across the canton will be added over time. Only Europe Explorer pages that have actually been implemented appear here.",
     "emptyPlaces": "More Appenzell Innerrhoden guides will appear as their own localized landing pages are completed.",
     "back": "Back to the Switzerland guide",
-    "tag": "REGIONAL GUIDE",
+    "tag": "CANTONAL GUIDE",
     "breadcrumbHome": "Switzerland",
     "imageAlt": "The colourful historic façades along Hauptgasse in Appenzell"
   },
@@ -139,7 +139,7 @@ const LANGS = {
     "description": "Descubra Appenzell Innerrhoden: el centro histórico y colorido de Appenzell, la tradición de la Landsgemeinde, los pueblos rurales y los paisajes alpinos del Alpstein.",
     "kicker": "Un pequeño cantón suizo de democracia directa, tradiciones y paisajes alpinos",
     "hook": "Appenzell Innerrhoden ocupa las colinas verdes del este de Suiza, que ascienden hacia el macizo del Alpstein. Prados, granjas dispersas y pueblos tradicionales forman un paisaje de fuerte carácter rural. Appenzell conserva un casco histórico de fachadas pintadas y es la sede de las autoridades cantonales. La ganadería, la producción láctea y las costumbres locales siguen siendo parte esencial de la identidad regional. El distrito de Schwende-Rüte conduce hacia valles alpinos y rutas de montaña, mientras el Säntis domina el horizonte como punto más elevado del cantón. Aquí la naturaleza alpina convive con una larga tradición de participación cívica y vida comunitaria.",
-    "scope": "El cantón ocupa unos 172,5 km² y está formado por seis distritos. A finales de 2025 tenía 16.795 habitantes y Appenzell era su centro administrativo.",
+    "scope": "El cantón ocupa unos 172,5 km² y está formado por seis distritos. Las estadísticas cantonales 2025/26 indican 16.795 habitantes (a 31 de diciembre de 2024); Appenzell es la capital cantonal.",
     "cta": "Explorar el cantón en el mapa",
     "areasHeading": "Cuatro caras de Appenzell Innerrhoden",
     "areasIntro": "Del centro administrativo a los pueblos históricos, los balnearios y los pastos al pie del Alpstein.",
@@ -167,7 +167,7 @@ const LANGS = {
     "placesIntro": "Los guías específicos de los destinos del cantón se incorporarán progresivamente. Aquí solo aparecen las páginas de Europe Explorer que ya están implementadas.",
     "emptyPlaces": "Se añadirán más guías de Appenzell Innerrhoden cuando estén listas sus propias páginas localizadas.",
     "back": "Volver a la guía de Suiza",
-    "tag": "GUÍA REGIONAL",
+    "tag": "GUÍA CANTONAL",
     "breadcrumbHome": "Suiza",
     "imageAlt": "Fachadas históricas de colores en la Hauptgasse de Appenzell"
   },
@@ -206,18 +206,18 @@ const LANGS = {
     "placesIntro": "Des guides dédiés aux destinations du canton seront ajoutés progressivement. Seules les pages Europe Explorer réellement mises en œuvre apparaissent ici.",
     "emptyPlaces": "D’autres guides d’Appenzell Rhodes-Extérieures seront publiés lorsque leurs pages localisées seront prêtes.",
     "back": "Retour au guide de la Suisse",
-    "tag": "GUIDE RÉGIONAL",
+    "tag": "GUIDE CANTONAL",
     "breadcrumbHome": "Suisse",
     "imageAlt": "Prairies verdoyantes et fermes traditionnelles près de Gonten avec le massif du Säntis en arrière-plan"
   },
   "it": {
     "locale": "it_CH",
     "name": "Canton Appenzello Interno",
-    "title": "Appenzello Interno – la Landsgemeinde e i paesaggi dell’Alpstein | Europe Explorer",
+    "title": "Appenzello Interno – Landsgemeinde e paesaggi dell’Alpstein | Europe Explorer",
     "description": "Scoprite Appenzello Interno: il centro storico e colorato di Appenzello, la tradizione della Landsgemeinde, i villaggi rurali e i paesaggi alpini dell’Alpstein.",
     "kicker": "Le Prealpi svizzere tra villaggi, pascoli verdi e vette alpine",
     "hook": "Appenzello Interno è un piccolo cantone della Svizzera orientale, dove prati verdi, fattorie isolate e i pendii dell’Alpstein circondano il borgo storico di Appenzello. L’allevamento, la produzione casearia e le usanze rurali sono parte centrale della sua identità. Il centro di Appenzello conserva facciate dipinte e un carattere tradizionale, mentre il distretto di Schwende-Rüte conduce verso le valli e i sentieri alpini. Il Säntis, punto più alto del cantone, domina il panorama. La regione unisce paesaggi alpini e una cultura civica particolare, legata alla partecipazione diretta alle decisioni pubbliche.",
-    "scope": "Il cantone si estende per circa 172,5 km² e comprende sei distretti. Le statistiche 2025/26 indicano 16.795 abitanti (al 31 dicembre 2024); Appenzell è il capoluogo.",
+    "scope": "Il cantone si estende per circa 172,5 km² e comprende sei distretti. Le statistiche cantonali 2025/26 indicano 16.795 abitanti (al 31 dicembre 2024); Appenzello è il capoluogo.",
     "cta": "Esplorare il cantone sulla mappa",
     "areasHeading": "Quattro volti dell’Appenzello Esterno",
     "areasIntro": "Dal centro amministrativo ai borghi storici, alle località termali e ai pascoli ai piedi dell’Alpstein.",
@@ -245,7 +245,7 @@ const LANGS = {
     "placesIntro": "Le guide dedicate alle destinazioni del cantone saranno aggiunte progressivamente. Qui compaiono solo le pagine Europe Explorer effettivamente implementate.",
     "emptyPlaces": "Altre guide dell’Appenzello Esterno saranno pubblicate quando saranno pronte le rispettive pagine localizzate.",
     "back": "Torna alla guida della Svizzera",
-    "tag": "GUIDA REGIONALE",
+    "tag": "GUIDA CANTONALE",
     "breadcrumbHome": "Svizzera",
     "imageAlt": "Les façades colorées des maisons historiques de la Hauptgasse à Appenzell"
   },
@@ -284,7 +284,7 @@ const LANGS = {
     "placesIntro": "Eigen gidsen voor bestemmingen in het kanton worden stap voor stap toegevoegd. Hier verschijnen uitsluitend Europe Explorer-pagina’s die daadwerkelijk zijn geïmplementeerd.",
     "emptyPlaces": "Meer gidsen voor Appenzell Innerrhoden verschijnen zodra hun eigen gelokaliseerde landingspagina’s klaar zijn.",
     "back": "Terug naar de Zwitserland-gids",
-    "tag": "REGIONALE GIDS",
+    "tag": "KANTONALE GIDS",
     "breadcrumbHome": "Zwitserland",
     "imageAlt": "De kleurrijke historische gevels langs de Hauptgasse in Appenzell"
   }
