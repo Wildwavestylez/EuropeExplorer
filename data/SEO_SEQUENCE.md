@@ -750,7 +750,7 @@ První společně potvrzené destinace v pořadí výroby:
 734. Kanton Genève – kantonální hub — HOTOVO
 735. Kanton Jura – kantonální hub — HOTOVO
 736. Aarau – hlavní město kantonu Aargau a historické centrum — HOTOVO
-737. Baden (Aargau) – historické lázeňské město na řece Limmat
+737. Baden (Aargau) – historické lázeňské město na řece Limmat — HOTOVO
 738. Bremgarten – středověké město v meandru řeky Reuss — PSČ
 739. Lenzburg – historické město pod hradem Lenzburg
 740. Rheinfelden (Aargau) – historické město na Rýnu — PSČ
