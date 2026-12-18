@@ -732,7 +732,7 @@ První společně potvrzené destinace v pořadí výroby:
 714. Kanton Schwyz — HOTOVO
 715. Kanton Obwalden – kantonální hub — HOTOVO
 716. Kanton Nidwalden – kantonální hub — HOTOVO
-717. Kanton Glarus – kantonální hub
+717. Kanton Glarus – kantonální hub — HOTOVO
 718. Kanton Zug – kantonální hub
 719. Kanton Fribourg – kantonální hub
 720. Kanton Solothurn – kantonální hub
