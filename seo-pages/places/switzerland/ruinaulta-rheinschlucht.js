@@ -20,7 +20,7 @@ nl:{locale:'nl_CH',country:'Zwitserland',region:'GraubÃ¼nden',title:'Ruinaulta â
 }
 function mapUrl(lang){return '/?'+new URLSearchParams({view:'map',country:'CH',lat:CENTER.lat,lon:CENTER.lon,zoom:CENTER.zoom,lang}).toString()}
 export async function onRequestGet(ctx){
- const url=new URL(ctx.request.url);const requestedLang=ctx?.params?.lang||url.searchParams.get('lang');const lang=SUPPORTED.includes(requestedLang)?requestedLang:'en';const t=LANGS[lang];const canonical=SITE+'/'+lang+SLUG
+ const url=new URL(ctx?.request?.url||('https://europe-explorer.org/'+(ctx?.params?.lang||'en')+SLUG));const requestedLang=ctx?.params?.lang||url.searchParams.get('lang');const lang=SUPPORTED.includes(requestedLang)?requestedLang:'en';const t=LANGS[lang];const canonical=SITE+'/'+lang+SLUG
  const alternates=SUPPORTED.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+'/'+l+SLUG+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+SITE+'/en'+SLUG+'">'
  const languageLinks=SUPPORTED.map(l=>'<a href="'+SITE+'/'+l+SLUG+'"'+(l===lang?' class="active" aria-current="page"':'')+'>'+l.toUpperCase()+'</a>').join('')
  const breadcrumb='<nav class="eyebrow" aria-label="Breadcrumb"><a href="/'+lang+'/places">Europe</a><span> / </span><a href="/'+lang+COUNTRY_PATH+'">'+t.country+'</a><span> / </span><span aria-current="page">Ruinaulta</span></nav>'
