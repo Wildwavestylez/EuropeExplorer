@@ -1,5 +1,5 @@
 {
-  "registry_version": 969,
+  "registry_version": 970,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -3076,6 +3076,60 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-aargau",
       "source_file": "seo-pages/places/switzerland/kanton-aargau.js"
+    },
+    {
+      "id": "ch-kanton-thurgau",
+      "name": "Kanton Thurgau",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-thurgau",
+      "source_file": "seo-pages/places/switzerland/kanton-thurgau.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Thurgau",
+        "de": "Kanton Thurgau",
+        "en": "Canton of Thurgau",
+        "es": "Cantón de Turgovia",
+        "fr": "Canton de Thurgovie",
+        "it": "Cantone di Turgovia",
+        "nl": "Kanton Thurgau"
+      },
+      "aliases": [
+        "Kanton Thurgau",
+        "Canton of Thurgau",
+        "Cantón de Turgovia",
+        "Canton de Thurgovie",
+        "Cantone di Turgovia"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.55,
+          47.35,
+          9.45,
+          47.7
+        ]
+      },
+      "editorial_notes": "Kanton severovýchodního Švýcarska mezi Bodamským jezerem a předalpskou krajinou. Frauenfeld, Bodamské jezero, Untersee, ovocné sady, Ittingen a Arenenberg. Mapový střed 47.555515, 8.897778, zoom 9. Fotografie Kantonsbibliothek Thurgau ve Frauenfeldu, JoachimKohler-HB, CC BY-SA 3.0. Oficiální kantonální statistika 2026.",
+      "created_from": "SEO_SEQUENCE item 729; seven-language canton hub"
     }
   ]
 }
