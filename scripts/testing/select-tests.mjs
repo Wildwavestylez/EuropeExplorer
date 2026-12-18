@@ -406,6 +406,32 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
+    if (file.startsWith('seo-pages/places/') && file.endsWith('.js')) {
+      const route = file.match(/^seo-pages\/places\/([^/]+)\/(.+)\.js$/)
+      if (route) {
+        const [, country, routeSlug] = route
+        const candidates = [
+          routeSlug.replaceAll('/', '-') + '.test.mjs',
+          routeSlug.split('/').at(-1) + '.test.mjs',
+          routeSlug.replaceAll('/', '/') + '-page.test.mjs',
+          routeSlug.replaceAll('/', '-') + '-release-contract.test.mjs',
+        ]
+        candidates.forEach(add)
+        const hasSharedContract = CONTRACT_PAGE_FILES.has(country + '/' + routeSlug + '.js')
+          || CONTRACT_PAGE_FILES.has(routeSlug + '.js')
+        if (hasSharedContract) {
+          contractSlugs.add('/places/' + country + '/' + routeSlug)
+          add('destination-page-contract.test.mjs')
+        }
+        runBuild = true
+        hasApplicationChange = true
+        reasons.push(hasSharedContract || candidates.some(existsTest)
+          ? 'legacy SEO landing page changed; run only its focused test/page contract and production build'
+          : 'legacy SEO landing page has no focused test or shared contract; production build only, without unrelated global relation smoke tests')
+        continue
+      }
+    }
+
     // Unknown paths still get a production build; a full geography audit is reserved
     // for explicit full-audit runs and changes to shared geography test fixtures.
     add('pages-functions-relations.test.mjs')
