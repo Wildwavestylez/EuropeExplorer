@@ -798,7 +798,7 @@ První společně potvrzené destinace v pořadí výroby:
 782. Grindelwald – alpská destinace pod severní stěnou Eigeru — HOTOVO
 783. Lauterbrunnen – horská obec v ikonickém údolí vodopádů — HOTOVO
 784. Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch — HOTOVO
-785. Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch
+785. Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch — HOTOVO
 786. Lauterbrunnental – ikonické alpské údolí vodopádů — PSČ
 787. Aletschgletscher – Aletschský ledovec, přírodní dědictví UNESCO Jungfrau-Aletsch
 788. Schloss Thun – středověký hrad nad městem Thun — PSČ
