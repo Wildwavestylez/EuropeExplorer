@@ -3022,6 +3022,60 @@
           "CH"
         ]
       }
+    },
+    {
+      "id": "ch-kanton-aargau",
+      "name": "Kanton Aargau",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Aargau",
+        "de": "Kanton Aargau",
+        "en": "Canton of Aargau",
+        "es": "Cantón de Argovia",
+        "fr": "Canton d’Argovie",
+        "it": "Cantone di Argovia",
+        "nl": "Kanton Aargau"
+      },
+      "aliases": [
+        "Kanton Aargau",
+        "Canton of Aargau",
+        "Cantón de Argovia",
+        "Canton d’Argovie",
+        "Cantone di Argovia"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.7,
+          47.15,
+          8.5,
+          47.65
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton severního Švýcarska. Stránka představuje Aarau s historickým starým městem, římské Vindonissa ve Windischu, hrady Lenzburg a Habsburg, termální Baden, Rheinfelden a krajinu řek Aary, Reussu a Limmatu. Kanton vznikl roku 1803; oficiální přehled pro 2026 uvádí 196 politických obcí, 11 okresů a rozlohu přibližně 1 404 km². Mapový střed 47.3925, 8.0442, zoom 8. Hero fotografie Aarau Altstadt 2015-03-12 02.jpg, Lutz Fischer, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ag.ch/en/ueber-uns/ueber-den-kanton/our-canton-of-aargau/history ; https://www.ag.ch/media/kanton-aargau/portal/leporello-kanton-aargau-kurz-erklaert/leporello-2026.pdf ; https://commons.wikimedia.org/wiki/File:Aarau_Altstadt_2015-03-12_02.jpg",
+      "created_from": "SEO_SEQUENCE item 728; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-aargau",
+      "source_file": "seo-pages/places/switzerland/kanton-aargau.js"
     }
   ]
 }
