@@ -1,5 +1,5 @@
 {
-  "registry_version": 1171,
+  "registry_version": 1172,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44580,6 +44580,51 @@
         "https://commons.wikimedia.org/wiki/File:Kl%C3%B6ntalersee_Schweiz.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace v Klöntalu nad Glarusem. Přírodní jezero vzniklé pravěkým sesuvem, později zvýšené hrází a využívané od roku 1908 pro výrobu elektřiny; rozloha asi 3,3 km² a nadmořská výška 848 m. Charakteristické odrazy Glärnischu a Dejenstoggu, chráněné území u ústí Klön, okružní trasa asi 12,65 km / 3,5–4 h, koupání, paddleboard a kempy Vorauen a Güntlenau. Map focus 47.0259,8.9889 zoom 14. Hero foto Klöntalersee Schweiz.jpg, gabriel_20xx, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "ch-chur",
+      "name": "Chur",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/chur",
+      "source_file": "seo-pages/places/switzerland/chur.js",
+      "coordinates": {
+        "lat": 46.8499,
+        "lon": 9.5329
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chur",
+        "de": "Chur",
+        "en": "Chur",
+        "es": "Chur",
+        "fr": "Chur",
+        "it": "Chur",
+        "nl": "Chur"
+      },
+      "aliases": [
+        "Chur",
+        "Coire",
+        "Cuira",
+        "Chur, Graubünden",
+        "Chur, Switzerland"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace a hlavní město kantonu Graubünden. Historické centrum kolem Hofu, katedrály Nanebevzetí Panny Marie a Martinskirche; římské Curia a biskupství doložené od 5. století. Reprezentativní bod starého města: 46.8499, 9.5329. Hero fotografie Chur Hof.jpg, Bravuogn, public domain. Zdroje: https://commons.wikimedia.org/wiki/File:Chur_Hof.jpg ; https://commons.wikimedia.org/wiki/File:Kathedrale_Maria_Himmelfahrt_Chur_20240325_0551.jpg ; https://geschichte-bistum-chur.ch/index_htm_files/Kathedrale%20Chur.pdf."
     }
   ],
   "version": 1119
