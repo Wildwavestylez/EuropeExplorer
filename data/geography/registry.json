@@ -43541,7 +43541,46 @@
       ],
       "editorial_notes": "Bern local landmark page under ch-bern, nearest-eight relation shard and group landmarks. Center 46.9473,7.4512 zoom 17. Foundation stone laid 11 March 1421, tower about 55 m in 1588 and completed to 100.6 m in 1893; Swiss tallest church tower, main portal depicts Last Judgment with more than 200 figures. Hero photo Berner-Muenster-TipTom-P1040188.jpg by Thomas Luethi, Wikimedia Commons, CC BY-SA 3.0. Sources: official Berner Münster history and phases pages; Bern Welcome; City of Bern 2023 history article; Wikimedia Commons image page.",
       "created_from": "SEO_SEQUENCE.md item 775; Bern local landmark seven-language landing page"
+    },
+    {
+      "id": "ch-bundeshaus",
+      "name": "Bundeshaus",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/bundeshaus",
+      "source_file": "seo-pages/places/switzerland/bundeshaus.js",
+      "coordinates": {
+        "lat": 46.9472,
+        "lon": 7.4442
+      },
+      "parent_id": "ch-bern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Bundeshaus",
+        "de": "Bundeshaus",
+        "en": "Bundeshaus",
+        "es": "Bundeshaus",
+        "fr": "Bundeshaus",
+        "it": "Bundeshaus",
+        "nl": "Bundeshaus"
+      },
+      "aliases": ["Bundeshaus", "Federal Palace", "Parliament Building Bern", "Swiss Parliament Building"],
+      "sources": [
+        "https://www.parlament.ch/en/%C3%BCber-das-parlament/parliament-building",
+        "https://www.myswitzerland.com/en-gb/experiences/bundeshaus/",
+        "https://commons.wikimedia.org/wiki/File:Swiss_Federal_Palace.jpg"
+      ],
+      "editorial_notes": "Bern local landmark under ch-bern, nearest-eight relation shard and group landmarks. Center 46.9472,7.4442 zoom 17. Parliament Building designed by Hans Wilhelm Auer, built 1894–1902 and inaugurated 1 April 1902; about 95% construction materials sourced from Switzerland. Federal Palace complex includes west wing (1852–1857), east wing (1888–1892) and central Parliament Building. Hero photo Swiss Federal Palace.jpg by Dghosal, Wikimedia Commons, CC BY 2.0. Sources: Swiss Parliament official building page, Switzerland Tourism, Wikimedia Commons file page.",
+      "created_from": "SEO_SEQUENCE.md item 776; Bern local landmark seven-language landing page"
     }
   ],
-  "version": 1113
+  "version": 1114
 }
