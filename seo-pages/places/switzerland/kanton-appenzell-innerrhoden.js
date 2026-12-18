@@ -180,7 +180,7 @@ const LANGS = {
     "hook": "Appenzell Rhodes-Intérieures est un petit canton de l’est de la Suisse, où les prairies et les fermes dispersées montent vers les pentes de l’Alpstein. Le village d’Appenzell conserve un centre historique aux façades peintes et reste le siège des autorités cantonales. L’élevage, la production laitière et les coutumes rurales façonnent la vie locale, tandis que la tradition de la Landsgemeinde témoigne d’une culture politique singulière. Le district de Schwende-Rüte ouvre l’accès aux vallées et aux sentiers de montagne. Au-dessus des pâturages se dresse le Säntis, point culminant du canton.",
     "scope": "Le canton couvre environ 172,5 km² et compte six districts. Les statistiques 2025/26 recensent 16 795 habitants (au 31 décembre 2024) ; Appenzell en est le chef-lieu.",
     "cta": "Explorer le canton sur la carte",
-    "areasHeading": "Quatre facettes d’Appenzell Rhodes-Extérieures",
+    "areasHeading": "Quatre facettes d’Appenzell Rhodes-Intérieures",
     "areasIntro": "Du centre administratif aux villages historiques, aux stations thermales et aux pâturages sous l’Alpstein.",
     "areas": [
       [
@@ -200,11 +200,11 @@ const LANGS = {
         "Les villages et fermes dispersées du Hinterland perpétuent la culture rurale appenzelloise. Gonten est lié à la place historique de la Landsgemeinde, tandis qu’Oberegg est connu pour ses coutumes saisonnières et le Silvesterchlausen. Les prairies et alpages conduisent vers l’Alpstein et le Säntis."
       ]
     ],
-    "mapHeading": "Découvrir Appenzell Rhodes-Extérieures sur la carte",
+    "mapHeading": "Découvrir Appenzell Rhodes-Intérieures sur la carte",
     "mapText": "La carte Europe Explorer s’ouvre sur le nord-est de la Suisse, autour de Appenzell et de l’Appenzellerland. Explorez les villages historiques, les belvédères, les pâturages et les chemins vers l’Alpstein.",
     "placesHeading": "Villes et lieux à découvrir",
     "placesIntro": "Des guides dédiés aux destinations du canton seront ajoutés progressivement. Seules les pages Europe Explorer réellement mises en œuvre apparaissent ici.",
-    "emptyPlaces": "D’autres guides d’Appenzell Rhodes-Extérieures seront publiés lorsque leurs pages localisées seront prêtes.",
+    "emptyPlaces": "D’autres guides d’Appenzell Rhodes-Intérieures seront publiés lorsque leurs pages localisées seront prêtes.",
     "back": "Retour au guide de la Suisse",
     "tag": "GUIDE CANTONAL",
     "breadcrumbHome": "Suisse",
@@ -219,7 +219,7 @@ const LANGS = {
     "hook": "Appenzello Interno è un piccolo cantone della Svizzera orientale, dove prati verdi, fattorie isolate e i pendii dell’Alpstein circondano il borgo storico di Appenzello. L’allevamento, la produzione casearia e le usanze rurali sono parte centrale della sua identità. Il centro di Appenzello conserva facciate dipinte e un carattere tradizionale, mentre il distretto di Schwende-Rüte conduce verso le valli e i sentieri alpini. Il Säntis, punto più alto del cantone, domina il panorama. La regione unisce paesaggi alpini e una cultura civica particolare, legata alla partecipazione diretta alle decisioni pubbliche.",
     "scope": "Il cantone si estende per circa 172,5 km² e comprende sei distretti. Le statistiche cantonali 2025/26 indicano 16.795 abitanti (al 31 dicembre 2024); Appenzello è il capoluogo.",
     "cta": "Esplorare il cantone sulla mappa",
-    "areasHeading": "Quattro volti dell’Appenzello Esterno",
+    "areasHeading": "Quattro volti dell’Appenzello Interno",
     "areasIntro": "Dal centro amministrativo ai borghi storici, alle località termali e ai pascoli ai piedi dell’Alpstein.",
     "areas": [
       [
@@ -239,11 +239,11 @@ const LANGS = {
         "I villaggi e le fattorie sparse dell’Hinterland custodiscono la cultura rurale appenzellese. Gonten è legata alla storica piazza della Landsgemeinde, mentre Oberegg è nota per le usanze stagionali e il Silvesterchlausen. Prati e pascoli alpini conducono verso l’Alpstein e il Säntis."
       ]
     ],
-    "mapHeading": "Scoprire Appenzello Esterno sulla mappa",
+    "mapHeading": "Scoprire Appenzello Interno sulla mappa",
     "mapText": "La mappa di Europe Explorer si apre nella Svizzera nord-orientale, intorno a Appenzell e all’Appenzellerland. Esplorate borghi storici, punti panoramici, pascoli e sentieri verso l’Alpstein.",
     "placesHeading": "Città e luoghi da scoprire",
     "placesIntro": "Le guide dedicate alle destinazioni del cantone saranno aggiunte progressivamente. Qui compaiono solo le pagine Europe Explorer effettivamente implementate.",
-    "emptyPlaces": "Altre guide dell’Appenzello Esterno saranno pubblicate quando saranno pronte le rispettive pagine localizzate.",
+    "emptyPlaces": "Altre guide dell’Appenzello Interno saranno pubblicate quando saranno pronte le rispettive pagine localizzate.",
     "back": "Torna alla guida della Svizzera",
     "tag": "GUIDA CANTONALE",
     "breadcrumbHome": "Svizzera",
