@@ -117,7 +117,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       const name = path.basename(file)
       if (name === 'destination-page-contract.test.mjs' || name === 'destination-page-contract.mjs') {
         add('destination-page-contract.test.mjs')
-        const hasDestinationRouteChange = changedFiles.some(changed => /^functions\/\[lang\]\/places\/[^/]+\/.+\.js$/.test(changed))
+        const hasDestinationRouteChange = changedFiles.some(changed => /^(?:functions\/\[lang\]\/places\/[^/]+|seo-pages\/places\/[^/]+)\/.+\.js$/.test(changed))
         if (name !== 'destination-page-contract.mjs' || !hasDestinationRouteChange) contractSlugs.add('*')
       } else if (name === 'selector.test.mjs') {
         add(name)
@@ -288,6 +288,14 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     }
 
     if (file === 'seo-pages/places/italy/rome.js' || file.startsWith('seo-pages/places/italy/rome/')) {
+      const legacyRomeRoute = file.match(/^seo-pages\/places\/italy\/(rome(?:\/.+)?)\.js$/)
+      if (legacyRomeRoute) {
+        const routeSlug = legacyRomeRoute[1]
+        if (CONTRACT_PAGE_FILES.has('italy/' + routeSlug + '.js') || CONTRACT_PAGE_FILES.has(routeSlug + '.js')) {
+          contractSlugs.add('/places/italy/' + routeSlug)
+          add('destination-page-contract.test.mjs')
+        }
+      }
       if (file === 'seo-pages/places/italy/rome/pantheon.js') add('pantheon.test.mjs')
       if (file === 'seo-pages/places/italy/rome/trevi-fountain.js') add('trevi-fountain.test.mjs')
       if (file === 'seo-pages/places/italy/rome/roman-forum.js') add('roman-forum.test.mjs')
