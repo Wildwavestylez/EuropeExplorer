@@ -693,6 +693,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/grosses-walsertal.js', slug: '/places/austria/grosses-walsertal', name: 'Großes Walsertal', lat: '47.2350', lon: '9.9250', mapLat: '47.2350', mapLon: '9.9250', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/montafon.js', slug: '/places/austria/montafon', name: 'Montafon', lat: '47.09', lon: '9.92', mapLat: '47.09', mapLon: '9.92', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 1100 },
   { file: 'austria/luenersee-raetikon.js', slug: '/places/austria/luenersee-raetikon', name: 'Lünersee a pohoří Rätikon', lat: '47.0594', lon: '9.7544', mapLat: '47.0594', mapLon: '9.7544', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 1100 },
+  { file: 'switzerland/aarau.js', slug: '/places/switzerland/aarau', name: 'Aarau', lat: '47.3925', lon: '8.0406', mapLat: '47.3925', mapLon: '8.0406', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'switzerland/herisau.js', slug: '/places/switzerland/herisau', name: 'Herisau', lat: '47.3858', lon: '9.2794', mapLat: '47.3858', mapLon: '9.2794', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
@@ -745,5 +746,4 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   if (heroEnd < 0 || storyStart < 0 || heroEnd > storyStart) failures.push('editorial story follows the hero')
 
   return failures
-}  { file: 'switzerland/aarau.js', slug: '/places/switzerland/aarau', name: 'Aarau', lat: '47.3925', lon: '8.0406', mapLat: '47.3925', mapLon: '8.0406', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
-
+}
