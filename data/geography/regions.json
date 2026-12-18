@@ -2982,6 +2982,46 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-st-gallen",
       "source_file": "seo-pages/places/switzerland/kanton-st-gallen.js"
+    },
+    {
+      "id": "ch-kanton-graubunden",
+      "name": "Kanton Graubünden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Graubünden",
+        "de": "Kanton Graubünden",
+        "en": "Canton of Graubünden",
+        "es": "Cantón de los Grisones",
+        "fr": "Canton des Grisons",
+        "it": "Cantone dei Grigioni",
+        "nl": "Kanton Graubünden"
+      },
+      "aliases": [
+        "Graubünden",
+        "Grisons",
+        "Grigioni"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ]
+      }
     }
   ]
 }
