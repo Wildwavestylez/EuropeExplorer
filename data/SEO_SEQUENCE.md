@@ -820,7 +820,7 @@ První společně potvrzené destinace v pořadí výroby:
 804. Jet d’Eau – ikonická ženevská vodní fontána, podstránka Ženevy — HOTOVO
 805. Cathédrale Saint-Pierre a Vieille Ville de Genève – katedrála a historické centrum, podstránka Ženevy — HOTOVO
 806. Jardin Anglais a Horloge fleurie – anglická zahrada a květinové hodiny, podstránka Ženevy — PSČ
-807. Palais des Nations a Broken Chair – sídlo OSN a ikonická socha, podstránka Ženevy
+807. Palais des Nations a Broken Chair – sídlo OSN a ikonická socha, podstránka Ženevy — HOTOVO
 808. Mur des Réformateurs – památník reformace, podstránka Ženevy — PSČ
 809. Carouge – historické městečko s výraznou sardinskou architekturou — PSČ
 810. Delémont – hlavní město kantonu Jura, historické centrum, městské brány a kašny
