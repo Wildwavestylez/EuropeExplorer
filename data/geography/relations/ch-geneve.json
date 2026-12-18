@@ -1,0 +1,411 @@
+{
+  "destination_id": "ch-geneve",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Kanton Genève",
+        "route": "/places/switzerland/kanton-geneve",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "type": "city",
+        "distance_km": 83.12
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "type": "city",
+        "distance_km": 102.76
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "type": "region",
+        "distance_km": 106.04
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "type": "city",
+        "distance_km": 109.67
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "type": "natural_place",
+        "distance_km": 125.22
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "type": "city",
+        "distance_km": 128.5
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "type": "city",
+        "distance_km": 129.51
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Kanton Genf",
+        "route": "/places/switzerland/kanton-geneve",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères / Greyerz",
+        "route": "/places/switzerland/gruyeres",
+        "type": "city",
+        "distance_km": 83.12
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Freiburg im Üechtland",
+        "route": "/places/switzerland/fribourg",
+        "type": "city",
+        "distance_km": 102.76
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuenburg",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "type": "region",
+        "distance_km": 106.04
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "type": "city",
+        "distance_km": 109.67
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "type": "natural_place",
+        "distance_km": 125.22
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "type": "city",
+        "distance_km": 128.5
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "type": "city",
+        "distance_km": 129.51
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Canton of Geneva",
+        "route": "/places/switzerland/kanton-geneve",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "type": "city",
+        "distance_km": 83.12
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "type": "city",
+        "distance_km": 102.76
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton of Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "type": "region",
+        "distance_km": 106.04
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "type": "city",
+        "distance_km": 109.67
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "type": "natural_place",
+        "distance_km": 125.22
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "type": "city",
+        "distance_km": 128.5
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "type": "city",
+        "distance_km": 129.51
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Cantón de Ginebra",
+        "route": "/places/switzerland/kanton-geneve",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "type": "city",
+        "distance_km": 83.12
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "type": "city",
+        "distance_km": 102.76
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantón de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "type": "region",
+        "distance_km": 106.04
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "type": "city",
+        "distance_km": 109.67
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "type": "natural_place",
+        "distance_km": 125.22
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "type": "city",
+        "distance_km": 128.5
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "type": "city",
+        "distance_km": 129.51
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Canton de Genève",
+        "route": "/places/switzerland/kanton-geneve",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "type": "city",
+        "distance_km": 83.12
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "type": "city",
+        "distance_km": 102.76
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "type": "region",
+        "distance_km": 106.04
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Morat / Murten",
+        "route": "/places/switzerland/murten-morat",
+        "type": "city",
+        "distance_km": 109.67
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "type": "natural_place",
+        "distance_km": 125.22
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thoune",
+        "route": "/places/switzerland/thun",
+        "type": "city",
+        "distance_km": 128.5
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berne",
+        "route": "/places/switzerland/bern",
+        "type": "city",
+        "distance_km": 129.51
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Canton Ginevra",
+        "route": "/places/switzerland/kanton-geneve",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "type": "city",
+        "distance_km": 83.12
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "type": "city",
+        "distance_km": 102.76
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantone di Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "type": "region",
+        "distance_km": 106.04
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "type": "city",
+        "distance_km": 109.67
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "type": "natural_place",
+        "distance_km": 125.22
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "type": "city",
+        "distance_km": 128.5
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "type": "city",
+        "distance_km": 129.51
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-geneve",
+        "name": "Kanton Genève",
+        "route": "/places/switzerland/kanton-geneve",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "type": "city",
+        "distance_km": 83.12
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "type": "city",
+        "distance_km": 102.76
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "type": "region",
+        "distance_km": 106.04
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "type": "city",
+        "distance_km": 109.67
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "type": "natural_place",
+        "distance_km": 125.22
+      },
+      {
+        "id": "ch-thun",
+        "name": "Thun",
+        "route": "/places/switzerland/thun",
+        "type": "city",
+        "distance_km": 128.5
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "type": "city",
+        "distance_km": 129.51
+      }
+    ]
+  }
+}
