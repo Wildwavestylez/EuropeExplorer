@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-arosa",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/cs/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11.81
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/cs/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 13.36
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee a pohoří Rätikon",
+        "route": "/cs/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 31.16
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/cs/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 34.25
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta a Silvretta-Stausee",
+        "route": "/cs/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34.71
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/cs/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34.9
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/cs/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/cs/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 38.62
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/de/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11.81
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/de/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 13.36
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee und Rätikon",
+        "route": "/de/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 31.16
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/de/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 34.25
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta und Silvretta-Stausee",
+        "route": "/de/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34.71
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/de/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34.9
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/de/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/de/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 38.62
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/en/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11.81
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/en/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 13.36
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee and the Rätikon",
+        "route": "/en/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 31.16
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/en/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 34.25
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta and Silvretta Reservoir",
+        "route": "/en/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34.71
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/en/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34.9
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Sardona Tectonic Arena",
+        "route": "/en/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/en/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 38.62
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/es/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11.81
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/es/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 13.36
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee y el Rätikon",
+        "route": "/es/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 31.16
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/es/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 34.25
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta y Silvretta-Stausee",
+        "route": "/es/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34.71
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/es/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34.9
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tectónica de Sardona",
+        "route": "/es/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/es/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 38.62
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/fr/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11.81
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/fr/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 13.36
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee et le Rätikon",
+        "route": "/fr/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 31.16
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/fr/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 34.25
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta et Silvretta-Stausee",
+        "route": "/fr/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34.71
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/fr/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34.9
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arène tectonique de Sardona",
+        "route": "/fr/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/fr/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 38.62
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/it/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11.81
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/it/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 13.36
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee e Rätikon",
+        "route": "/it/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 31.16
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/it/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 34.25
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta e Silvretta-Stausee",
+        "route": "/it/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34.71
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/it/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34.9
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tettonica Sardona",
+        "route": "/it/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/it/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 38.62
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/nl/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11.81
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/nl/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 13.36
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/nl/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 31.16
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/nl/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 34.25
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta en Silvretta-Stausee",
+        "route": "/nl/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34.71
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/nl/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34.9
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/nl/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/nl/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 38.62
+      }
+    ]
+  }
+}
