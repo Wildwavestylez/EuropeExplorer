@@ -1,7 +1,7 @@
 {
-  "registry_version": 1156,
+  "registry_version": 1157,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T13:00:00Z",
+  "updated_at": "2026-12-18T14:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43562,7 +43562,15 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
         "cs": "Bundeshaus",
         "de": "Bundeshaus",
@@ -43572,7 +43580,12 @@
         "it": "Bundeshaus",
         "nl": "Bundeshaus"
       },
-      "aliases": ["Bundeshaus", "Federal Palace", "Parliament Building Bern", "Swiss Parliament Building"],
+      "aliases": [
+        "Bundeshaus",
+        "Federal Palace",
+        "Parliament Building Bern",
+        "Swiss Parliament Building"
+      ],
       "sources": [
         "https://www.parlament.ch/en/%C3%BCber-das-parlament/parliament-building",
         "https://www.myswitzerland.com/en-gb/experiences/bundeshaus/",
@@ -43580,6 +43593,50 @@
       ],
       "editorial_notes": "Bern local landmark under ch-bern, nearest-eight relation shard and group landmarks. Center 46.9472,7.4442 zoom 17. Parliament Building designed by Hans Wilhelm Auer, built 1894–1902 and inaugurated 1 April 1902; about 95% construction materials sourced from Switzerland. Federal Palace complex includes west wing (1852–1857), east wing (1888–1892) and central Parliament Building. Hero photo Swiss Federal Palace.jpg by Dghosal, Wikimedia Commons, CC BY 2.0. Sources: Swiss Parliament official building page, Switzerland Tourism, Wikimedia Commons file page.",
       "created_from": "SEO_SEQUENCE.md item 776; Bern local landmark seven-language landing page"
+    },
+    {
+      "id": "ch-thun",
+      "name": "Thun",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/thun",
+      "source_file": "seo-pages/places/switzerland/thun.js",
+      "coordinates": {
+        "lat": 46.7512,
+        "lon": 7.6217
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Thun",
+        "de": "Thun",
+        "en": "Thun",
+        "es": "Thun",
+        "fr": "Thoune",
+        "it": "Thun",
+        "nl": "Thun"
+      },
+      "aliases": [
+        "Thun",
+        "Thoune",
+        "Thunersee",
+        "Thun, Switzerland"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro historické město Thun na západním konci Thunského jezera, kde Aare odtéká směrem k Bernu; reprezentativní bod starého města/Rathausplatz 46.7512, 7.6217, map zoom 16. Hlavní dominantou je Schloss Thun, mohutná věž vybudovaná kolem 1200 za Zähringů; historické centrum je známé vyvýšenými chodníky v Obere Hauptgasse, mosty přes Aare a Schadauparkem s Thun-Panorama. Texty ve všech sedmi jazycích, samostatná city route, globální nearest-eight. Hero image: Rathausplatz (Thun).jpg, Einaz80, Wikimedia Commons, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Rathausplatz_(Thun).jpg. Faktické zdroje: Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/thun/ ; Thun Tourism https://www.thunersee.ch/en/destinations/lake-thun/city-of-thun ; Switzerland Tourism castle info https://www.myswitzerland.com/en-ch/experiences/thun-castle/."
     }
   ],
   "version": 1114
