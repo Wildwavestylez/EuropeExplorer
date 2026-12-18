@@ -770,7 +770,7 @@ První společně potvrzené destinace v pořadí výroby:
 754. Gais – historická lázeňská obec s tradiční appenzellskou architekturou — PSČ
 755. Appenzell – hlavní sídlo kantonu, historické centrum a kulturní srdce regionu — HOTOVO
 756. Seealpsee – ikonické horské jezero v oblasti Alpsteinu — HOTOVO
-757. Liestal – hlavní město kantonu Basel-Landschaft a historické centrum
+757. Liestal – hlavní město kantonu Basel-Landschaft a historické centrum — HOTOVO
 758. Laufen – středověké město s dochovanými hradbami a městskými branami — PSČ
 759. Waldenburg – historické městečko pod zříceninou hradu Waldenburg — PSČ
 760. Sissach – regionální centrum s historickým jádrem v oblasti Baselbietu — PSČ
