@@ -741,7 +741,7 @@ První společně potvrzené destinace v pořadí výroby:
 723. Kanton Schaffhausen – kantonální hub — HOTOVO
 724. Kanton Appenzell Ausserrhoden – kantonální hub — HOTOVO
 725. Kanton Appenzell Innerrhoden – kantonální hub — HOTOVO
-726. Kanton St. Gallen – kantonální hub
+726. Kanton St. Gallen – kantonální hub — HOTOVO
 727. Kanton Graubünden – kantonální hub
 728. Kanton Aargau – kantonální hub
 729. Kanton Thurgau – kantonální hub
