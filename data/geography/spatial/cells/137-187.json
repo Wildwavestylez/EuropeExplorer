@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-liestal",
+      "name": "Liestal",
+      "route": "/places/switzerland/liestal",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4845,
+        "lon": 7.7342
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liestal",
+        "de": "Liestal",
+        "en": "Liestal",
+        "es": "Liestal",
+        "fr": "Liestal",
+        "it": "Liestal",
+        "nl": "Liestal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
