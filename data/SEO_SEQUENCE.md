@@ -1899,3 +1899,4 @@ První společně potvrzené destinace v pořadí výroby:
 1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce
 1889. Bruchmühlbach-Miesau – druhá nejlidnatější obec Landkreis Kaiserslautern, regionální sídlo s dopravním napojením a okolní krajinou Westrichu
 1890. Ramstein-Miesenbach – třetí nejlidnatější město/obec Landkreis Kaiserslautern, regionální centrum známé blízkostí letecké základny Ramstein a významnou mezinárodní komunitou
+956. Klöntalersee – alpské jezero v Klöntalu s horskými odrazy, okružní trasou a hydroenergetickou historií
