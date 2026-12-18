@@ -43,6 +43,7 @@ test('Schaffhausen server-renders localized SEO, map CTA, photo and structured d
     assert.ok(html.includes('country=CH&amp;lat=47.6965&amp;lon=8.6363&amp;zoom=9&amp;lang=' + lang), lang + ': map deep link')
     assert.ok(html.includes('href="/' + lang + '/places/switzerland"'), lang + ': country guide link')
     assert.ok(html.includes('schema.org'), lang + ': structured data')
+    assert.ok(html.includes('hreflang="x-default"'), lang + ': x-default hreflang')
     const jsonLd = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
     assert.ok(jsonLd, lang + ': JSON-LD script exists')
     const structured = JSON.parse(jsonLd[1])
