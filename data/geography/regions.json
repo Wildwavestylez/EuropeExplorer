@@ -1,5 +1,5 @@
 {
-  "registry_version": 965,
+  "registry_version": 966,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2711,6 +2711,62 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-basel-stadt",
       "source_file": "seo-pages/places/switzerland/kanton-basel-stadt.js"
+    },
+    {
+      "id": "ch-kanton-basel-landschaft",
+      "name": "Kanton Basel-Landschaft",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Basel-Landschaft",
+        "de": "Kanton Basel-Landschaft",
+        "en": "Canton of Basel-Landschaft",
+        "es": "Cantón de Basilea-Campiña",
+        "fr": "Canton de Bâle-Campagne",
+        "it": "Cantone di Basilea Campagna",
+        "nl": "Kanton Basel-Landschaft"
+      },
+      "aliases": [
+        "Basel-Landschaft",
+        "Baselland",
+        "Baselbiet",
+        "Canton of Basel-Landschaft",
+        "Cantón de Basilea-Campiña",
+        "Canton de Bâle-Campagne",
+        "Cantone di Basilea Campagna"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.35,
+          47.35,
+          7.98,
+          47.56
+        ]
+      },
+      "editorial_notes": "Administrativní kanton severozápadního Švýcarska, 518 km², pět okresů a 86 obcí; hlavním městem je Liestal. Kanton vznikl při oddělení města a venkova roku 1832; po konfliktu u Hülftenschanz v roce 1833 následovalo předběžné úplné rozdělení od Basel-Stadt. Území sousedí s kantony Basel-Stadt, Aargau, Solothurn a Jura a s Německem a Francií. Augusta Raurica u Augstu: římský opěrný bod založený roku 44 př. n. l. Luciem Munatiem Plancem, později regionální centrum s divadly, lázněmi a chrámy; ve vrcholném období přes 10 000 obyvatel. Liestal s historickým centrem a branou Törli; Laufen; Arlesheim s katedrálou a krajinářskou zahradou Ermitage; hrady a zříceniny včetně Wildensteinu, Jura a Wasserfallen. Reprezentativní mapový střed 47.45, 7.72, zoom 9. Hero foto: Augst Augusta Raurica.jpg, Uwelino, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.baselland.ch/politik-und-behorden/besondere-behorden/landeskanzlei/kanton-in-kuerze/unser-kanton-ein-uberblick/ ; https://www.baselland-tourismus.ch/en/ ; https://commons.wikimedia.org/wiki/File:Augst_Augusta_Raurica.jpg",
+      "created_from": "SEO_SEQUENCE item 722; seven-language canton hub",
+      "route": "/places/switzerland/kanton-basel-landschaft",
+      "source_file": "seo-pages/places/switzerland/kanton-basel-landschaft.js"
     }
   ]
 }
