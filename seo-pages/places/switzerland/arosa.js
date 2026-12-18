@@ -6,7 +6,6 @@ const DESTINATION_ID = 'ch-arosa'
 const CENTER = { lat: '46.7839', lon: '9.6796', zoom: '15' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/switzerland'
-const REGION_PATH = '/places/switzerland/graubuenden'
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1_Arosa_-_Obersee.jpg/1280px-1_Arosa_-_Obersee.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:1_Arosa_-_Obersee.jpg',
@@ -143,8 +142,8 @@ export async function onRequestGet({params}){
  const t=LANGS[lang],canonical=SITE+'/'+lang+SLUG
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
- const breadcrumb='<nav aria-label="Breadcrumb" class="eyebrow"><a href="/'+lang+COUNTRY_PATH+'">'+escapeHtml(t.country)+'</a><span aria-hidden="true">›</span><a href="/'+lang+REGION_PATH+'">'+escapeHtml(t.region)+'</a><span aria-hidden="true">›</span><span aria-current="page">Chur</span></nav>'
- const jsonLd=[{'@context':'https://schema.org','@type':'City',name:'Arosa',containedInPlace:{'@type':'AdministrativeArea',name:'Graubünden, Switzerland'},description:t.description,url:canonical,geo:{'@type':'GeoCoordinates',latitude:46.7839,longitude:9.6796}},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:t.country,item:SITE+'/'+lang+COUNTRY_PATH},{'@type':'ListItem',position:2,name:t.region,item:SITE+'/'+lang+REGION_PATH},{'@type':'ListItem',position:3,name:'Arosa',item:canonical}]}]
+ const breadcrumb='<nav aria-label="Breadcrumb" class="eyebrow"><a href="/'+lang+COUNTRY_PATH+'">'+escapeHtml(t.country)+'</a><span aria-hidden="true">›</span><span>'+escapeHtml(t.region)+'</span><span aria-hidden="true">›</span><span aria-current="page">Arosa</span></nav>'
+ const jsonLd=[{'@context':'https://schema.org','@type':'City',name:'Arosa',containedInPlace:{'@type':'AdministrativeArea',name:'Graubünden, Switzerland'},description:t.description,url:canonical,geo:{'@type':'GeoCoordinates',latitude:46.7839,longitude:9.6796}},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:t.country,item:SITE+'/'+lang+COUNTRY_PATH},{'@type':'ListItem',position:2,name:t.region},{'@type':'ListItem',position:3,name:'Arosa',item:canonical}]}]
  const discovery=await destinationDiscoveryHtml(lang,DESTINATION_ID)
  const html=`<!doctype html><html lang="${lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
