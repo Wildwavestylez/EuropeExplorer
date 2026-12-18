@@ -1,5 +1,5 @@
 {
-  "registry_version": 962,
+  "registry_version": 963,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2500,6 +2500,61 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-glarus",
       "source_file": "seo-pages/places/switzerland/kanton-glarus.js"
+    },
+    {
+      "id": "ch-kanton-zug",
+      "name": "Kanton Zug",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Zug",
+        "de": "Kanton Zug",
+        "en": "Canton of Zug",
+        "es": "Cantón de Zug",
+        "fr": "Canton de Zoug",
+        "it": "Cantone di Zugo",
+        "nl": "Kanton Zug"
+      },
+      "aliases": [
+        "Kanton Zug",
+        "Canton of Zug",
+        "Cantón de Zug",
+        "Canton de Zoug",
+        "Cantone di Zugo",
+        "Zugerland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          47.08,
+          8.75,
+          47.28
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton středního Švýcarska, 239 km² a 11 obcí; hlavním městem je Zug. Krajinu charakterizuje jezero Zug, Zugerberg a předalpské kopce. Historické město má Zytturm (52 m), Landsgemeindeplatz, staré uličky a hrad Zug. Kanton je známý jako Chriesiland: třešňová tradice přes 600 let, Chriesimärt poprvé doložen 1627, Chriesisturm, Zuger Kirsch a Zuger Kirschtorte. Höllgrotten u Baaru jsou přírodní vápencové jeskyně. Mapový střed 47.1667, 8.5167, zoom 9. Hero fotografie Zug Altstadt 8.JPG, Zairon, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://zg.ch/en/migration-integration/neu-in-zug/kanton-zug ; https://www.myswitzerland.com/en-ch/destinations/zug/ ; https://www.zug-tourismus.ch/en/sights-old-town/ ; https://commons.wikimedia.org/wiki/File:Zug_Altstadt_8.JPG",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-zug",
+      "source_file": "seo-pages/places/switzerland/kanton-zug.js"
     }
   ]
 }
