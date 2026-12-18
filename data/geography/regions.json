@@ -1,7 +1,7 @@
 {
   "registry_version": 958,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "supported_languages": [
     "cs",
     "de",
@@ -2069,6 +2069,58 @@
       },
       "editorial_notes": "Regionální rozcestník nejzápadnější rakouské spolkové země: Bodensee-Vorarlberg, Bregenzerwald, Kleinwalsertal, Lech Zürs/Arlberg, Alpenregion Bludenz a Montafon. Stránka uvádí 7 lokalizací, mapový deep link, ověřenou fotografii Bregenzu a licenční atribuci; destination_ids se doplní až po vytvoření konkrétních destinací Vorarlberska.",
       "created_from": "regional_hub_landing_page"
+    },
+    {
+      "id": "ch-kanton-zurich",
+      "name": "Kanton Zürich",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Zürich",
+        "de": "Kanton Zürich",
+        "en": "Canton of Zurich",
+        "es": "Cantón de Zúrich",
+        "fr": "Canton de Zurich",
+        "it": "Cantone di Zurigo",
+        "nl": "Kanton Zürich"
+      },
+      "aliases": [
+        "Canton of Zurich",
+        "Kanton Zürich",
+        "Zurich Canton"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          47.15,
+          8.98,
+          47.7
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton severního Švýcarska. Stránka představuje město Zürich, Winterthur, Zürichsee, Limmattal a Zürcher Oberland; samostatné destination_ids se doplní až po vytvoření a registraci vlastních landing pages. Mapa je záměrně zaměřena na celý kanton.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-zurich",
+      "source_file": "seo-pages/places/switzerland/kanton-zurich.js"
     }
   ]
 }
