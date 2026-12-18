@@ -1,5 +1,5 @@
 {
-  "registry_version": 1169,
+  "registry_version": 1170,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44481,7 +44481,55 @@
         "https://commons.wikimedia.org/wiki/File:Glarus_Zentrum_(18949676713).jpg"
       ],
       "editorial_notes": "Kantonální hlavní město v údolí Linthu pod masivem Glärnisch. Zaunplatz/Landsgemeindeplatz je dějištěm tradičního kantonálního shromáždění a přímého veřejného hlasování. Město rostlo díky textilnímu průmyslu; požár v noci 10.–11. května 1861 zničil přibližně polovinu tehdejší zástavby a následná obnova vytvořila pravidelnou geometrickou síť ulic. Mapové centrum 47.0400, 9.0650, zoom 16. Sedmijazyčná landing page. Hero foto Glarus Zentrum (18949676713).jpg, autor Glarus / Hans Bühler, Wikimedia Commons, CC BY 2.0."
+    },
+    {
+      "id": "ch-tektonikarena-sardona",
+      "name": "Tektonikarena Sardona",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/tektonikarena-sardona",
+      "source_file": "seo-pages/places/switzerland/tektonikarena-sardona.js",
+      "coordinates": {
+        "lat": 46.92,
+        "lon": 9.25
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tektonikarena Sardona",
+        "de": "Tektonikarena Sardona",
+        "en": "Sardona Tectonic Arena",
+        "es": "Arena tectónica de Sardona",
+        "fr": "Arène tectonique de Sardona",
+        "it": "Arena tettonica Sardona",
+        "nl": "Tektonikarena Sardona"
+      },
+      "aliases": [
+        "Swiss Tectonic Arena Sardona",
+        "Sardona Tectonic Arena"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1179",
+        "https://unesco-sardona.ch/en/be-amazed",
+        "https://unesco-sardona.ch/en/erlebnis/lochsite-2"
+      ],
+      "editorial_notes": "UNESCO natural World Heritage Site inscribed in 2008, a 32,850 ha mountain area spanning cantons Glarus, St. Gallen and Graubünden. The Glarus Thrust exposes 250–300 million-year-old rocks over younger 35–50 million-year-old layers. Map focus 46.92, 9.25 zoom 10. Hero photo Martinsloch.jpg, author Sunna, Wikimedia Commons, CC BY-SA 3.0. Editorial research: UNESCO World Heritage Centre and official Sardona site.",
+      "created_from": "seo_sequence_landing_page"
     }
   ],
-  "version": 1118
+  "version": 1119
 }
