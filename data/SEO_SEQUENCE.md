@@ -804,7 +804,7 @@ První společně potvrzené destinace v pořadí výroby:
 788. Schloss Thun – středověký hrad nad městem Thun — PSČ
 789. Schloss Oberhofen – romantický zámek na břehu Thunského jezera — PSČ
 790. Schloss Spiez – historický hrad a kostel na poloostrově Thunského jezera — PSČ
-791. Fribourg – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
+791. Fribourg – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma — HOTOVO
 792. Cathédrale Saint-Nicolas – podstránka Fribourgu — PSČ
 793. Fortifications de Fribourg – středověké hradby a věže, podstránka Fribourgu — PSČ
 794. Vieille Ville de Fribourg – historické centrum, podstránka Fribourgu — PSČ
