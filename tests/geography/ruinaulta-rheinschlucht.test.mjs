@@ -14,7 +14,8 @@ test('Ruinaulta satisfies the destination-page contract in all seven locales', a
       name: 'Ruinaulta – Rheinschlucht',
       locale,
       lat: '46.8333',
-      lon: '9.3333'
+      lon: '9.3333',
+      entityType: 'TouristDestination'
     })
     assert.deepEqual(failures, [], 'Ruinaulta (' + locale + ') violates the shared contract: ' + failures.join(', '))
     assert.ok(html.includes('Ruinaulta.jpg'), 'representative gorge photograph is present for ' + locale)
