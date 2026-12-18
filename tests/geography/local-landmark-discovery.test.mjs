@@ -36,6 +36,9 @@ test("geography JSON Schema accepts valid local landmarks and rejects inconsiste
  const ajv=new Ajv2020({allErrors:true});
  addFormats(ajv);
  const validate=ajv.compile(geographySchema);
+ const legacySilvretta=realRegistry.destinations.find(d=>d.id==="at-silvretta-stausee");
+ assert.equal(legacySilvretta.record_status,"active");
+ assert.equal("lifecycle_state" in legacySilvretta,false);
  assert.equal(validate(realRegistry),true,JSON.stringify(validate.errors));
  const localRecord={
   id:"it-rome-schema-test",name:"Schema test landmark",country_code:"IT",type:"landmark",
