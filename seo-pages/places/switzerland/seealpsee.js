@@ -132,11 +132,11 @@ const LANGS = {
 }
 
 function escapeHtml(value = '') {
-  return String(value).replace(/[&<>\"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' })[char])
+  return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
 
 function mapUrl(lang) {
-  return '/?' + new URLSearchParams({ view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang }).toString()
+  return '/?' + new URLSearchParams({ view: 'map', country: 'CH', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang }).toString()
 }
 
 function breadcrumbHtml(lang) {
