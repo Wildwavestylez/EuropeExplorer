@@ -7,7 +7,7 @@ const CENTER = { lat: '46.820521', lon: '9.295508', zoom: '14' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/switzerland'
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Caumasee_from_above.jpg/1280px-Caumasee_from_above.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caumasee_from_above.jpg?width=1280',
   filePage: 'https://commons.wikimedia.org/wiki/File:Caumasee_from_above.jpg',
   author: 'Sabrina Schreiber',
   license: 'CC BY-SA 4.0',
