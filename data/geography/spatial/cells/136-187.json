@@ -39,6 +39,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-fribourg",
+      "name": "Fribourg",
+      "route": "/places/switzerland/fribourg",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8065,
+        "lon": 7.1619
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fribourg",
+        "de": "Freiburg im Üechtland",
+        "en": "Fribourg",
+        "es": "Friburgo",
+        "fr": "Fribourg",
+        "it": "Friburgo",
+        "nl": "Fribourg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-gruyeres",
+      "name": "Gruyères",
+      "route": "/places/switzerland/gruyeres",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.5778,
+        "lon": 7.0821
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gruyères",
+        "de": "Gruyères / Greyerz",
+        "en": "Gruyères",
+        "es": "Gruyères",
+        "fr": "Gruyères",
+        "it": "Gruyères",
+        "nl": "Gruyères"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-interlaken",
       "name": "Interlaken",
       "route": "/places/switzerland/interlaken",
