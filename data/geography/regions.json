@@ -3404,6 +3404,61 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-geneve",
       "source_file": "seo-pages/places/switzerland/kanton-geneve.js"
+    },
+    {
+      "id": "ch-kanton-jura",
+      "name": "Kanton Jura",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Jura",
+        "de": "Kanton Jura",
+        "en": "Canton of Jura",
+        "es": "Cantón del Jura",
+        "fr": "Canton du Jura",
+        "it": "Canton Giura",
+        "nl": "Kanton Jura"
+      },
+      "aliases": [
+        "Kanton Jura",
+        "Canton of Jura",
+        "Canton du Jura",
+        "Cantón del Jura",
+        "Canton Giura",
+        "Jura Switzerland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          6.5,
+          46.8,
+          7.7,
+          47.6
+        ]
+      },
+      "editorial_notes": "Francouzsky mluvící kanton severozápadního Švýcarska při hranici s Francií, samostatný od roku 1979. Delémont je hlavním městem; charakteristická jsou středověká Saint-Ursanne nad řekou Doubs, Porrentruy s hradem a věží Réfous, plošina Franches-Montagnes s chovem koní Freiberger a chráněné rašeliniště Étang de la Gruère. Mapový střed 47.35, 7.15, zoom 8. Hero fotografie Étang de la Gruère 6.jpg, Roland Zumbühl, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 735; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-jura",
+      "source_file": "seo-pages/places/switzerland/kanton-jura.js"
     }
   ]
 }
