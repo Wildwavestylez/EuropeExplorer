@@ -1,5 +1,5 @@
 {
-  "registry_version": 1139,
+  "registry_version": 1140,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18T00:00:00Z",
   "supported_languages": [
@@ -42617,6 +42617,59 @@
       ],
       "editorial_notes": "Kantonální hub západního Švýcarska mezi jezerem Neuchâtel a horami Jury; metropole Neuchâtel, hodinářská města La Chaux-de-Fonds a Le Locle (UNESCO), vinice, soutěska Areuse a Creux du Van. Mapa: 46.99, 6.93, zoom 8. Hero Lake Neuchâtel.jpg, Zacharie Grossen, Wikimedia Commons, CC BY-SA 3.0.",
       "created_from": "SEO_SEQUENCE item 733; seven-language canton hub"
+    },
+    {
+      "id": "ch-kanton-geneve",
+      "name": "Kanton Genève",
+      "country_code": "CH",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-geneve",
+      "source_file": "seo-pages/places/switzerland/kanton-geneve.js",
+      "coordinates": {
+        "lat": 46.2044,
+        "lon": 6.1432
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Genève",
+        "de": "Kanton Genf",
+        "en": "Canton of Geneva",
+        "es": "Cantón de Ginebra",
+        "fr": "Canton de Genève",
+        "it": "Canton Ginevra",
+        "nl": "Kanton Genève"
+      },
+      "aliases": [
+        "Genève",
+        "Geneva",
+        "Genf",
+        "Ginebra",
+        "Ginevra",
+        "Canton of Geneva",
+        "Cantón de Ginebra"
+      ],
+      "sources": [
+        "https://www.geneve.com/en/see-do/attractions/top-10-things-to-do",
+        "https://www.geneve.com/en/see-do/attractions/the-old-town",
+        "https://commons.wikimedia.org/wiki/File:Jet_d%27Eau_in_Geneva.jpg"
+      ],
+      "editorial_notes": "Kantonální hub západního Švýcarska kolem města Genève a Ženevského jezera. Jet d’Eau, Vieille Ville a katedrála sv. Petra, Carouge s arkádami, Palais des Nations a CERN. Mapový bod 46.2044, 6.1432, zoom 12. Hero Jet d’Eau in Geneva.jpg, Oleg.o.lyamin, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Geneva Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 734; seven-language canton hub"
     }
   ],
   "version": 1108
