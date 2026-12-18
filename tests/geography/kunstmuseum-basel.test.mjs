@@ -15,6 +15,8 @@ const destination=registry.destinations.find(d=>d.id===id);
 test("Kunstmuseum Basel is a seven-language local landmark in Basel",()=>{
  assert.ok(destination);
  assert.equal(destination.type,"museum");
+ assert.equal(destination.route,route);
+ assert.equal(destination.source_file,"seo-pages/places/switzerland/kunstmuseum-basel.js");
  assert.equal(destination.parent_id,"ch-basel");
  assert.equal(destination.discovery_scope,"local_cluster");
  assert.equal(destination.local_discovery_mode,"nearest_eight");
