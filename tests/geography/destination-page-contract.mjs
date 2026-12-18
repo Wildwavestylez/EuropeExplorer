@@ -746,6 +746,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   if (heroEnd < 0 || storyStart < 0 || heroEnd > storyStart) failures.push('editorial story follows the hero')
 
   return failures
-}  { file: 'austria/montafon.js', slug: '/places/austria/montafon', name: 'Montafon', lat: '47.09', lon: '9.92', mapLat: '47.09', mapLon: '9.92', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/montafon.js', slug: '/places/austria/montafon', name: 'Montafon', lat: '47.09', lon: '9.92', mapLat: '47.09', mapLon: '9.92', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/luenersee-raetikon.js', slug: '/places/austria/luenersee-raetikon', name: 'Lünersee a pohoří Rätikon', lat: '47.0594', lon: '9.7544', mapLat: '47.0594', mapLon: '9.7544', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
 
