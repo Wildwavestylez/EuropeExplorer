@@ -1,7 +1,7 @@
 {
-  "registry_version": 1161,
+  "registry_version": 1162,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T13:50:00Z",
+  "updated_at": "2026-12-18T14:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43819,6 +43819,50 @@
         "Lauterbrunnen, Switzerland"
       ],
       "editorial_notes": "Samostatná horská obec v Bernských Alpách, globální city destination. Údolí je známé 72 vodopády, Staubbachfall (cca 297 m) a Trümmelbachfällen, deseti ledovcovými vodopády uvnitř hory. Lauterbrunnen doloženo písemně roku 1240 jako „in claro fonte“. Leží v oblasti Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site. Reprezentativní mapový bod v centru obce: 46.5933, 7.9094, zoom 15. Hero: Iconic Lauterbrunnen waterfall.jpg, Kenneth Arnold, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://lauterbrunnen.swiss/en/destination/discover-the-lauterbrunnen-valley.html ; https://lauterbrunnen.swiss/en/destination/unesco-world-heritage-site.html ; https://jungfrauregion.swiss/en/destination/holiday-resorts.html ; https://commons.wikimedia.org/wiki/File:Iconic_Lauterbrunnen_waterfall.jpg"
+    },
+    {
+      "id": "ch-jungfraujoch",
+      "name": "Jungfraujoch",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/jungfraujoch",
+      "source_file": "seo-pages/places/switzerland/jungfraujoch.js",
+      "coordinates": {
+        "lat": 46.5475,
+        "lon": 7.9827
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jungfraujoch",
+        "de": "Jungfraujoch",
+        "en": "Jungfraujoch",
+        "es": "Jungfraujoch",
+        "fr": "Jungfraujoch",
+        "it": "Jungfraujoch",
+        "nl": "Jungfraujoch"
+      },
+      "aliases": [
+        "Jungfraujoch",
+        "Top of Europe",
+        "Jungfraujoch railway station",
+        "Jungfrau saddle"
+      ],
+      "editorial_notes": "Vysokohorské sedlo mezi Jungfrau a Mönchem, návštěvnická železniční stanice ve výšce 3 454 m, nejvýše položená železniční stanice Evropy. Jungfrau Railway otevřena roku 1912; přístup tunelem přes Eiger a Mönch. Vyhlídka Sphinx, ledový palác a výhled na Aletschský ledovec. Součást oblasti Swiss Alps Jungfrau-Aletsch UNESCO. Souřadnice: 46.5475, 7.9827. Foto: Switzerland-03250 - Top of Europe (23678621762).jpg, Dennis G. Jarvis (archer10), Wikimedia Commons, CC BY-SA 2.0."
     }
   ],
   "version": 1114
