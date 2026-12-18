@@ -1,7 +1,7 @@
 {
-  "registry_version": 1157,
+  "registry_version": 1158,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T14:00:00Z",
+  "updated_at": "2026-12-18T15:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43637,6 +43637,55 @@
         "Thun, Switzerland"
       ],
       "editorial_notes": "Samostatná městská landing page pro historické město Thun na západním konci Thunského jezera, kde Aare odtéká směrem k Bernu; reprezentativní bod starého města/Rathausplatz 46.7512, 7.6217, map zoom 16. Hlavní dominantou je Schloss Thun, mohutná věž vybudovaná kolem 1200 za Zähringů; historické centrum je známé vyvýšenými chodníky v Obere Hauptgasse, mosty přes Aare a Schadauparkem s Thun-Panorama. Texty ve všech sedmi jazycích, samostatná city route, globální nearest-eight. Hero image: Rathausplatz (Thun).jpg, Einaz80, Wikimedia Commons, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Rathausplatz_(Thun).jpg. Faktické zdroje: Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/thun/ ; Thun Tourism https://www.thunersee.ch/en/destinations/lake-thun/city-of-thun ; Switzerland Tourism castle info https://www.myswitzerland.com/en-ch/experiences/thun-castle/."
+    },
+    {
+      "id": "ch-biel-bienne",
+      "name": "Biel/Bienne",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/biel-bienne",
+      "source_file": "seo-pages/places/switzerland/biel-bienne.js",
+      "coordinates": {
+        "lat": 47.1368,
+        "lon": 7.2467
+      },
+      "parent_id": "ch-kanton-bern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Biel/Bienne",
+        "de": "Biel/Bienne",
+        "en": "Biel/Bienne",
+        "es": "Biel/Bienne",
+        "fr": "Biel/Bienne",
+        "it": "Biel/Bienne",
+        "nl": "Biel/Bienne"
+      },
+      "aliases": [
+        "Biel/Bienne",
+        "Biel",
+        "Bienne",
+        "Biel-Bienne",
+        "Biel/Bienne, Switzerland",
+        "Biel, Bern",
+        "Bienne, Berne",
+        "Bielersee city"
+      ],
+      "editorial_notes": "Samostatná městská destinace na severovýchodním břehu Bielského jezera v kantonu Bern, největší oficiálně dvojjazyčné město Švýcarska (němčina/francouzština). Zachované středověké jádro s uličkami, cechovními domy a kašnami kontrastuje s moderním centrem; od 19. století významné hodinářské město, Cité du Temps s muzei Omega a Swatch, Kunsthaus Pasquart a jezerní promenáda Strandboden. Mapový bod historického centra: 47.1368,7.2467, zoom 16. Hero fotografie Biel-Bienne.jpg, Scientia90, Wikimedia Commons, CC0 1.0; pohled z věže městského kostela na historické centrum a jezero. Zdroje: https://www.biel-bienne.ch/en/tourism.html/625 ; https://www.myswitzerland.com/en-us/destinations/biel/ ; https://www.bielersee.ch/en/day-trips/biel ; https://commons.wikimedia.org/wiki/File:Biel-Bienne.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 779; seven-language city landing page"
     }
   ],
   "version": 1114
