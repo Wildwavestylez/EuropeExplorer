@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-herisau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee a pohoří Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      }
+    ],
+    "de": [
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee und Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      }
+    ],
+    "en": [
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee and the Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      }
+    ],
+    "es": [
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee y el Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee et le Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      }
+    ],
+    "it": [
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee e Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 51
+      }
+    ]
+  }
+}

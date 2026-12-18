@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-herisau",
+      "name": "Herisau",
+      "route": "/places/switzerland/herisau",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3858,
+        "lon": 9.2794
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herisau",
+        "de": "Herisau",
+        "en": "Herisau",
+        "es": "Herisau",
+        "fr": "Herisau",
+        "it": "Herisau",
+        "nl": "Herisau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "li-burg-gutenberg",
       "name": "Burg Gutenberg",
       "route": "/places/liechtenstein/burg-gutenberg",

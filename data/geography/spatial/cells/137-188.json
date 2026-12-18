@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-baden-aargau",
+      "name": "Baden (Aargau)",
+      "route": "/places/switzerland/baden-aargau",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.47345,
+        "lon": 8.31069
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden (Aargau)",
+        "de": "Baden (Aargau)",
+        "en": "Baden (Aargau)",
+        "es": "Baden (Argovia)",
+        "fr": "Baden (Argovie)",
+        "it": "Baden (Argovia)",
+        "nl": "Baden (Aargau)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-kanton-thurgau",
       "name": "Kanton Thurgau",
       "route": "/places/switzerland/kanton-thurgau",
@@ -65,6 +96,37 @@
         "fr": "Canton de Thurgovie",
         "it": "Cantone di Turgovia",
         "nl": "Kanton Thurgau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-lenzburg",
+      "name": "Lenzburg",
+      "route": "/places/switzerland/lenzburg",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3886,
+        "lon": 8.1764
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lenzburg",
+        "de": "Lenzburg",
+        "en": "Lenzburg",
+        "es": "Lenzburg",
+        "fr": "Lenzburg",
+        "it": "Lenzburg",
+        "nl": "Lenzburg"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

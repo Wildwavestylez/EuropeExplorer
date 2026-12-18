@@ -3,6 +3,22 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
         "id": "ch-kanton-thurgau",
         "name": "Kanton Thurgau",
         "route": "/places/switzerland/kanton-thurgau",
@@ -17,6 +33,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 67
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
       },
       {
         "id": "ch-kanton-neuchatel",
@@ -41,33 +65,25 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 116
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 119
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 128
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 129
       }
     ],
     "de": [
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
       {
         "id": "ch-kanton-thurgau",
         "name": "Kanton Thurgau",
@@ -83,6 +99,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 67
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
       },
       {
         "id": "ch-kanton-neuchatel",
@@ -107,33 +131,25 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 116
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 119
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 128
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 129
       }
     ],
     "en": [
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
       {
         "id": "ch-kanton-thurgau",
         "name": "Canton of Thurgau",
@@ -149,6 +165,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 67
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
       },
       {
         "id": "ch-kanton-neuchatel",
@@ -173,33 +197,25 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 116
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 119
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 128
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 129
       }
     ],
     "es": [
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
       {
         "id": "ch-kanton-thurgau",
         "name": "Cantón de Turgovia",
@@ -215,6 +231,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 67
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
       },
       {
         "id": "ch-kanton-neuchatel",
@@ -239,33 +263,25 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 116
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 119
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 128
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 129
       }
     ],
     "fr": [
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovie)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
       {
         "id": "ch-kanton-thurgau",
         "name": "Canton de Thurgovie",
@@ -281,6 +297,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 67
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
       },
       {
         "id": "ch-kanton-neuchatel",
@@ -305,33 +329,25 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 116
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 119
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 128
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 129
       }
     ],
     "it": [
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
       {
         "id": "ch-kanton-thurgau",
         "name": "Cantone di Turgovia",
@@ -347,6 +363,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 67
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
       },
       {
         "id": "ch-kanton-neuchatel",
@@ -371,33 +395,25 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 116
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 119
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 128
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 129
       }
     ],
     "nl": [
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
       {
         "id": "ch-kanton-thurgau",
         "name": "Kanton Thurgau",
@@ -413,6 +429,14 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 67
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
       },
       {
         "id": "ch-kanton-neuchatel",
@@ -437,30 +461,6 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 116
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 119
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 128
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 129
       }
     ]
   }
