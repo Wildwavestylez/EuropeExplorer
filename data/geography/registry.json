@@ -1,7 +1,7 @@
 {
-  "registry_version": 1179,
+  "registry_version": 1180,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T23:48:00Z",
+  "updated_at": "2026-12-19T00:36:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -45020,6 +45020,60 @@
         "https://commons.wikimedia.org/wiki/File:ValTrupchun.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace – Schweizerischer Nationalpark v Engadinu a Val Müstair v kantonu Graubünden, jediný národní park Švýcarska a nejstarší národní park Alp, založený 1. 8. 1914. Chrání přibližně 170,3 km² alpské divočiny v režimu přísné ochrany IUCN Ia; návštěvníci se smějí pohybovat pouze po značených trasách, které dohromady měří asi 100 km. V území jsou kozorožci, kamzíci, svišti, orli a orlosupi; park slouží také výzkumu přirozených procesů. Je součástí UNESCO biosférické rezervace Engiadina Val Müstair. Reprezentativní bod 46.6600,10.1800 v oblasti Val Trupchun, mapový výřez zoom 12. Hero foto ValTrupchun.jpg, Poschi, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Schweizerischer Nationalpark, Switzerland Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-caumasee-flims",
+      "name": "Caumasee and Flims",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/caumasee-flims",
+      "source_file": "seo-pages/places/switzerland/caumasee-flims.js",
+      "coordinates": {
+        "lat": 46.820521,
+        "lon": 9.295508
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Caumasee a Flims",
+        "de": "Caumasee und Flims",
+        "en": "Caumasee and Flims",
+        "es": "Caumasee y Flims",
+        "fr": "Caumasee et Flims",
+        "it": "Caumasee e Flims",
+        "nl": "Caumasee en Flims"
+      },
+      "aliases": [
+        "Caumasee",
+        "Lag la Cauma",
+        "Lake Cauma",
+        "Cauma Lake",
+        "Flims",
+        "Caumasee Flims",
+        "Caumasee, Graubünden",
+        "Caumasee, Switzerland"
+      ],
+      "sources": [
+        "https://www.gemeindeflims.ch/publikationen/228011",
+        "https://www.flimslaax.com/en/outdoor-activities/mountain-lakes/lake-cauma",
+        "https://www.graubuenden.ch/en/tours/caumasee-circular-hike-flims-caumasee-conn-flims",
+        "https://commons.wikimedia.org/wiki/File:Caumasee_from_above.jpg"
+      ],
+      "editorial_notes": "Standalone natural destination / destination cluster Caumasee and Flims in Graubünden, Switzerland; SEO sequence item 851. Caumasee lies in the southern part of the municipality of Flims, about 997 m above sea level, and is fed by an underground karst system with no surface outlet. The water's turquoise colour results from light scattering on fine mineral particles. Forest-surrounded lake with a wooded island; swimming, leisure, hiking. Flims Waldhaus and the forest trails form the access area. Il Spir viewpoint over the Rhine Gorge is a nearby excursion highlight, not the primary map focus. Representative map coordinates from Wikimedia camera location: 46.820521, 9.295508; map zoom 14. Hero image: Caumasee from above.jpg, Sabrina Schreiber (Wikimedia username Sabbulimitless), CC BY-SA 4.0. Sources: Flims municipality Caumasee water level/phenomenon; Flims Laax Tourism Lake Cauma page; Graubünden Tourism circular walk; Wikimedia file page.",
+      "created_from": "SEO_SEQUENCE.md item 851; seven-language natural destination landing page"
     }
   ],
   "version": 1120
