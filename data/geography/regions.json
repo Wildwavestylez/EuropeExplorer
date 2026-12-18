@@ -2604,6 +2604,58 @@
       },
       "editorial_notes": "Kantonální administrativní hub ve frankofonní a německojazyčné části Švýcarska. Historické město Fribourg/Freiburg založené roku 1157 nad řekou Sarine, gotická katedrála sv. Mikuláše, zachovalé opevnění a mosty; další klíčové oblasti Gruyères s hradem ze 13. století a Gruyère AOP, Murten/Morat s hradbami a jezerem, Romont a Bulle, předalpská krajina Moléson. Dvojjazyčný kanton se sedmi okresy. Mapový bod reprezentuje hlavní město Fribourg: 46.8065,7.1619, mapový výřez kantonu zoom 9. Hero fotografie má být ověřený pohled na staré město Fribourg a katedrálu; ověřit Commons asset/license před publikací.",
       "created_from": "SEO_SEQUENCE item 719; seven-language canton hub"
+    },
+    {
+      "id": "ch-kanton-solothurn",
+      "name": "Kanton Solothurn",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Solothurn",
+        "de": "Kanton Solothurn",
+        "en": "Canton of Solothurn",
+        "es": "Cantón de Soleura",
+        "fr": "Canton de Soleure",
+        "it": "Cantone di Soletta",
+        "nl": "Kanton Solothurn"
+      },
+      "aliases": [
+        "Kanton Solothurn",
+        "Canton of Solothurn",
+        "Cantón de Soleura",
+        "Canton de Soleure",
+        "Cantone di Soletta"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          5.8,
+          47.1,
+          8.1,
+          47.6
+        ]
+      },
+      "editorial_notes": "Kantonální hub severozápadního Švýcarska, 790 km², hlavní město Solothurn, největší město Olten, vstup do konfederace 1481. Rozmanitý region na obou stranách Jury: řeka Aare a její údolí, kopcovitý Bucheggberg, pět jurských hřebenů, Schwarzbubenland, přírodní park Thal, Solothurnská barokní metropole s katedrálou sv. Ursena a tradicí čísla 11, Weissenstein (1 291 m), Verenaschlucht a Olten. Mapový střed Solothurn 47.2088, 7.5370, zoom 9. Hero foto historické Solothurn/Aare; ověřený Wikimedia Commons asset/license.",
+      "created_from": "SEO_SEQUENCE item 720; seven-language canton hub",
+      "route": "/places/switzerland/kanton-solothurn",
+      "source_file": "seo-pages/places/switzerland/kanton-solothurn.js"
     }
   ]
 }
