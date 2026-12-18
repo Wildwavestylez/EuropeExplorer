@@ -1,8 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
+import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
 
 test('Augusta Raurica landing page satisfies the shared contract in all seven locales', async () => {
+  installRelationAssetFetch()
   const route = await import(new URL('../../seo-pages/places/switzerland/augusta-raurica.js', import.meta.url))
   const page = {
     slug: '/places/switzerland/augusta-raurica',
