@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import regionRegistry from '../../data/geography/regions.json' with { type: 'json' }
 import { onRequestGet } from '../../seo-pages/places/switzerland/kanton-basel-landschaft.js'
 
@@ -61,4 +62,12 @@ test('Basel-Landschaft server-renders localized SEO, map CTA, photo and structur
 test('Basel-Landschaft rejects unsupported locales', async () => {
   const response = await onRequestGet({ params: { lang: 'pt' } })
   assert.equal(response.status, 404)
+})
+
+test('Basel-Landschaft has canonical sitemap URLs in every supported locale', () => {
+  const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+  for (const lang of LANGUAGES) {
+    const url = SITE + '/' + lang + SLUG
+    assert.ok(sitemap.includes('<loc>' + url + '</loc>'), lang + ': sitemap URL')
+  }
 })
