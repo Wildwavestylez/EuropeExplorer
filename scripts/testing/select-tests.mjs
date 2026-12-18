@@ -414,7 +414,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    const legacyRegionRoute = file.match(/^seo-pages\\/places\\/(?:czechia\\/(central-bohemia|east-bohemia|north-bohemia|south-bohemia|west-bohemia|lipensko|vysocina)|slovakia\\/(nitra|zilina|bratislava|trnava|trencin|banska-bystrica)-region)\\.js$/)
+    const legacyRegionRoute = file.match(/^seo-pages\/places\/(?:czechia\/(central-bohemia|east-bohemia|north-bohemia|south-bohemia|west-bohemia|lipensko|vysocina)|slovakia\/(nitra|zilina|bratislava|trnava|trencin|banska-bystrica)-region)\.js$/)
     if (legacyRegionRoute) {
       add((legacyRegionRoute[1] || legacyRegionRoute[2]) + '-region-page.test.mjs')
       runBuild = true
