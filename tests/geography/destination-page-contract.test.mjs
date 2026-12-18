@@ -598,3 +598,19 @@ if (!requested || requested.includes('*') || requested.includes('/places/austria
     }
   })
 }
+
+if (shouldRunCitySpecific('augusta-raurica')) {
+  test('Augusta Raurica localized stories and Roman amphitheatre photo attribution satisfy the destination contract', async () => {
+    const route = await import(new URL('../../seo-pages/places/switzerland/augusta-raurica.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Augusta Raurica page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Augst_Augusta_Raurica.jpg'), 'representative Roman amphitheatre photo is present for ' + locale)
+      assert.ok(html.includes('Uwelino'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Augusta Raurica', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+}
