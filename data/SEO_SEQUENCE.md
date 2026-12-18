@@ -808,7 +808,7 @@ První společně potvrzené destinace v pořadí výroby:
 792. Cathédrale Saint-Nicolas – podstránka Fribourgu — PSČ
 793. Fortifications de Fribourg – středověké hradby a věže, podstránka Fribourgu — PSČ
 794. Vieille Ville de Fribourg – historické centrum, podstránka Fribourgu — PSČ
-795. Gruyères – středověké městečko s opevněným historickým centrem
+795. Gruyères – středověké městečko s opevněným historickým centrem — HOTOVO
 796. Murten / Morat – středověké město s dochovanými hradbami u jezera Murtensee
 797. Estavayer-le-Lac – historické město u Neuchâtelského jezera — PSČ
 798. Romont – historické město s hradem a tradicí vitrážového umění — PSČ
