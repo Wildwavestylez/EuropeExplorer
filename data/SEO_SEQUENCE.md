@@ -727,7 +727,7 @@ První společně potvrzené destinace v pořadí výroby:
 709. Švýcarsko – samostatná hlavní stránka státu — HOTOVO
 710. Kanton Zürich – kantonální hub — HOTOVO
 711. Kanton Bern – kantonální hub — HOTOVO
-712. Kanton Luzern – kantonální hub
+712. Kanton Luzern – kantonální hub — HOTOVO
 713. Kanton Uri – kantonální hub
 714. Kanton Schwyz – kantonální hub
 715. Kanton Obwalden – kantonální hub
