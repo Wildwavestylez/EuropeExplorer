@@ -1,5 +1,5 @@
 {
-  "registry_version": 961,
+  "registry_version": 962,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2391,6 +2391,60 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-obwalden",
       "source_file": "seo-pages/places/switzerland/kanton-obwalden.js"
+    },
+    {
+      "id": "ch-kanton-nidwalden",
+      "name": "Kanton Nidwalden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Nidwalden",
+        "de": "Kanton Nidwalden",
+        "en": "Canton of Nidwalden",
+        "es": "Cantón de Nidwalden",
+        "fr": "Canton de Nidwald",
+        "it": "Canton Nidvaldo",
+        "nl": "Kanton Nidwalden"
+      },
+      "aliases": [
+        "Kanton Nidwalden",
+        "Canton of Nidwalden",
+        "Canton de Nidwald",
+        "Cantón de Nidwalden",
+        "Canton Nidvaldo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.25,
+          46.8,
+          8.55,
+          47.05
+        ]
+      },
+      "editorial_notes": "Samostatný kanton ve středním Švýcarsku u Vierwaldstättersee. Přibližně 276 km², 11 obcí a 43 tisíc obyvatel; hlavním městem je Stans. Krajinu tvoří jezerní pobřeží, Buochs, Beckenried, Ennetbürgen, údolí Engelberg a horský hřeben Stanserhorn. Sousedí s Obwaldenem, Uri, Schwyzem a Luzernem. Mapový střed Stans 46.958, 8.366 zoom 10. Hero fotografie Vierwaldstättersee; zdroje: https://www.nw.ch/ ; https://www.nidwalden-tourismus.ch/",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-nidwalden",
+      "source_file": "seo-pages/places/switzerland/kanton-nidwalden.js"
     }
   ]
 }
