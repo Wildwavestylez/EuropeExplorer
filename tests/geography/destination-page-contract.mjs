@@ -697,6 +697,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'switzerland/herisau.js', slug: '/places/switzerland/herisau', name: 'Herisau', lat: '47.3858', lon: '9.2794', mapLat: '47.3858', mapLon: '9.2794', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'switzerland/appenzell.js', slug: '/places/switzerland/appenzell', name: 'Appenzell', lat: '47.3310', lon: '9.4085', mapLat: '47.3310', mapLon: '9.4085', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'switzerland/seealpsee.js', slug: '/places/switzerland/seealpsee', name: 'Seealpsee', lat: '47.2680', lon: '9.4000', mapLat: '47.2680', mapLon: '9.4000', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'switzerland/liestal.js', slug: '/places/switzerland/liestal', name: 'Liestal', lat: '47.4845', lon: '7.7342', mapLat: '47.4845', mapLon: '7.7342', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
