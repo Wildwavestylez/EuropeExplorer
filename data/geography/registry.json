@@ -1,7 +1,7 @@
 {
   "registry_version": 1150,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T11:30:00Z",
+  "updated_at": "2026-12-18T11:38:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43183,6 +43183,53 @@
         "Basel-Stadt"
       ],
       "editorial_notes": "Hlavní městská landing page pro Basilej, s navazujícími samostatnými podstránkami podle SEO sekvence (Basler Münster, Fondation Beyeler, Kunstmuseum Basel, Museum Tinguely aj.). Historické město na Rýnu v trojmezí Švýcarska, Francie a Německa; Münster z červeného pískovce, univerzita založená 1460, humanismus, knihtisk a významná muzejní scéna. Mapový bod historického centra/Münster, 47.5574, 7.5886, zoom 15. Hero fotografie Basel_Muenster.jpg, Wladyslaw Sojka, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.basel.com/en ; https://www.bs.ch/en ; https://www.unibas.ch/en/University/About-the-University/History.html ; https://commons.wikimedia.org/wiki/File:Basel_Muenster.jpg"
+    },
+    {
+      "id": "ch-basler-muenster",
+      "name": "Basler Münster",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/basler-muenster",
+      "source_file": "seo-pages/places/switzerland/basler-muenster.js",
+      "coordinates": {
+        "lat": 47.5636,
+        "lon": 7.5904
+      },
+      "parent_id": "ch-basel",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Basilejský Münster",
+        "de": "Basler Münster",
+        "en": "Basel Minster",
+        "es": "Catedral de Basilea",
+        "fr": "Cathédrale de Bâle",
+        "it": "Cattedrale di Basilea",
+        "nl": "Basler Münster"
+      },
+      "aliases": [
+        "Basler Münster",
+        "Basel Minster",
+        "Basel Cathedral",
+        "Basilejský Münster",
+        "Catedral de Basilea"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Basler Münster, hlavní historickou dominantu Basileje. Poloha samotné katedrály 47.5636, 7.5904; mapový výřez zoom 17. Hero fotografie Basel_Muenster.jpg, Wladyslaw Sojka, Wikimedia Commons, CC BY-SA 3.0. Obsah vychází z Basel Tourism, oficiálního webu baslermuenster.ch a Switzerland Tourism."
     }
   ],
   "version": 1113
