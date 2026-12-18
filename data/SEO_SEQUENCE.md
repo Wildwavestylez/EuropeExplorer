@@ -726,7 +726,7 @@ První společně potvrzené destinace v pořadí výroby:
 708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska — PSČ
 709. Švýcarsko – samostatná hlavní stránka státu — HOTOVO
 710. Kanton Zürich – kantonální hub — HOTOVO
-711. Kanton Bern – kantonální hub
+711. Kanton Bern – kantonální hub — HOTOVO
 712. Kanton Luzern – kantonální hub
 713. Kanton Uri – kantonální hub
 714. Kanton Schwyz – kantonální hub
