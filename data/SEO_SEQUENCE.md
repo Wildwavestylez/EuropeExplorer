@@ -736,7 +736,7 @@ První společně potvrzené destinace v pořadí výroby:
 718. Kanton Zug – kantonální hub — HOTOVO
 719. Kanton Fribourg — HOTOVO
 720. Kanton Solothurn – kantonální hub — HOTOVO
-721. Kanton Basel-Stadt – kantonální hub
+721. Kanton Basel-Stadt – kantonální hub — HOTOVO
 722. Kanton Basel-Landschaft – kantonální hub
 723. Kanton Schaffhausen – kantonální hub
 724. Kanton Appenzell Ausserrhoden – kantonální hub
