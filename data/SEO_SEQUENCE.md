@@ -786,7 +786,7 @@ První společně potvrzené destinace v pořadí výroby:
 770. Basler Papiermühle – podstránka Basileje — PSČ
 771. St. Alban – historická čtvrť, podstránka Basileje — PSČ
 772. Dreiländereck Basel – trojmezí Švýcarska, Německa a Francie, podstránka Basileje — PSČ
-773. Bern – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
+773. Bern – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma — HOTOVO
 774. Zytglogge – podstránka Bernu
 775. Berner Münster – podstránka Bernu
 776. Bundeshaus – podstránka Bernu
