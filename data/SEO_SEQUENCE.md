@@ -725,7 +725,7 @@ První společně potvrzené destinace v pořadí výroby:
 707. Burg Gutenberg – středověký hrad nad obcí Balzers — HOTOVO
 708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska — PSČ
 709. Švýcarsko – samostatná hlavní stránka státu — HOTOVO
-710. Kanton Zürich – kantonální hub
+710. Kanton Zürich – kantonální hub — HOTOVO
 711. Kanton Bern – kantonální hub
 712. Kanton Luzern – kantonální hub
 713. Kanton Uri – kantonální hub
