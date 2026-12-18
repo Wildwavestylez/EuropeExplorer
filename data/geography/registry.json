@@ -1,7 +1,7 @@
 {
-  "registry_version": 1140,
+  "registry_version": 1141,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T00:00:00Z",
+  "updated_at": "2026-12-18T08:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -42724,7 +42724,61 @@
       ],
       "editorial_notes": "Francouzsky mluvící kanton severozápadního Švýcarska při hranici s Francií, samostatný od roku 1979. Delémont je hlavním městem; charakteristická jsou středověká Saint-Ursanne nad řekou Doubs, Porrentruy s hradem a věží Réfous, plošina Franches-Montagnes s chovem koní Freiberger a chráněné rašeliniště Étang de la Gruère. Mapový střed 47.35, 7.15, zoom 8. Hero fotografie Étang de la Gruère 6.jpg, Roland Zumbühl, Wikimedia Commons, CC BY-SA 3.0.",
       "created_from": "SEO_SEQUENCE item 735; seven-language canton hub"
+    },
+    {
+      "id": "ch-aarau",
+      "name": "Aarau",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/aarau",
+      "source_file": "seo-pages/places/switzerland/aarau.js",
+      "coordinates": {
+        "lat": 47.3925,
+        "lon": 8.0406
+      },
+      "parent_id": "ch-kanton-aargau",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aarau",
+        "de": "Aarau",
+        "en": "Aarau",
+        "es": "Aarau",
+        "fr": "Aarau",
+        "it": "Aarau",
+        "nl": "Aarau"
+      },
+      "aliases": [
+        "Aarau",
+        "Aarau Switzerland",
+        "Aarau Schweiz",
+        "Aarau Suiza",
+        "Aarau Suisse",
+        "Aarau Svizzera"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-gb/destinations/aarau/",
+        "https://www.aargautourismus.ch/de/erleben/kultur/altstaedte/altstadt-aarau.html",
+        "https://www.aarauinfo.ch/ausflug/aarau-auf-eigene-faust-entdecken",
+        "https://www.myswitzerland.com/en-us/experiences/following-in-revolutionary-footsteps-in-aarau/",
+        "https://commons.wikimedia.org/wiki/File:Aarau.jpg"
+      ],
+      "editorial_notes": "Aarau, hlavní město kantonu Aargau na řece Aaře. Historické centrum s bohatě malovanými podhledy střech (město krásných štítů), věž Obertor s hodinami, pozdně gotický Stadtkirche, Haldenring a Kettenbrücke. Městská práva kolem roku 1240; v roce 1798 bylo Aarau prvním hlavním městem Helvétské republiky asi pět měsíců. Aargauer Kunsthaus se sbírkou švýcarského umění. Reprezentativní mapový bod starého města 47.3925, 8.0406, zoom 16. Hero fotografie Aarau.jpg, Freaktalius, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Switzerland Tourism; Aargau Tourism; Aarau Info; Swiss National Museum; Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 736; seven-language city landing page"
     }
   ],
-  "version": 1109
+  "version": 1110
 }

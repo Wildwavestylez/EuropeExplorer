@@ -744,4 +744,5 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   if (heroEnd < 0 || storyStart < 0 || heroEnd > storyStart) failures.push('editorial story follows the hero')
 
   return failures
-}
+}  { file: 'switzerland/aarau.js', slug: '/places/switzerland/aarau', name: 'Aarau', lat: '47.3925', lon: '8.0406', mapLat: '47.3925', mapLon: '8.0406', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
