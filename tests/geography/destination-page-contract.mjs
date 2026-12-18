@@ -707,7 +707,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || []).length
+  const count = (pattern) => (html.match(pattern) || [  { file: 'switzerland/gruyeres.js', slug: '/places/switzerland/gruyeres', name: 'Gruyères', lat: '46.5778', lon: '7.0821', mapLat: '46.5778', mapLon: '7.0821', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
+]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
