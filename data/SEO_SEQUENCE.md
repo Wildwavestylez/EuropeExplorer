@@ -775,7 +775,7 @@ První společně potvrzené destinace v pořadí výroby:
 759. Waldenburg – historické městečko pod zříceninou hradu Waldenburg — PSČ
 760. Sissach – regionální centrum s historickým jádrem v oblasti Baselbietu — PSČ
 761. Augusta Raurica – významné římské archeologické město s amfiteátrem a muzeem — HOTOVO
-762. Basel – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
+762. Basel – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma — HOTOVO
 763. Basler Münster – podstránka Basileje
 764. Basler Rathaus – podstránka Basileje — PSČ
 765. Spalentor – podstránka Basileje — PSČ
