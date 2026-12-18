@@ -1,5 +1,5 @@
 {
-  "registry_version": 1172,
+  "registry_version": 1173,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44625,6 +44625,51 @@
         "Chur, Switzerland"
       ],
       "editorial_notes": "Samostatná historická městská destinace a hlavní město kantonu Graubünden. Historické centrum kolem Hofu, katedrály Nanebevzetí Panny Marie a Martinskirche; římské Curia a biskupství doložené od 5. století. Reprezentativní bod starého města: 46.8499, 9.5329. Hero fotografie Chur Hof.jpg, Bravuogn, public domain. Zdroje: https://commons.wikimedia.org/wiki/File:Chur_Hof.jpg ; https://commons.wikimedia.org/wiki/File:Kathedrale_Maria_Himmelfahrt_Chur_20240325_0551.jpg ; https://geschichte-bistum-chur.ch/index_htm_files/Kathedrale%20Chur.pdf."
+    },
+    {
+      "id": "ch-st-moritz",
+      "name": "St. Moritz",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/st-moritz",
+      "source_file": "seo-pages/places/switzerland/st-moritz.js",
+      "coordinates": {
+        "lat": 46.49,
+        "lon": 9.84
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Moritz",
+        "de": "St. Moritz",
+        "en": "St. Moritz",
+        "es": "St. Moritz",
+        "fr": "St. Moritz",
+        "it": "St. Moritz",
+        "nl": "St. Moritz"
+      },
+      "aliases": [
+        "Sankt Moritz",
+        "San Murezzan",
+        "St. Moritz, Graubünden",
+        "St. Moritz, Switzerland"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve švýcarském Horním Engadinu, kanton Graubünden. Historie minerálních pramenů sahá do doby bronzové; lázeňská tradice předcházela zimnímu turismu, jehož rozvoj se spojuje s rokem 1864 a hoteliérem Johannesem Badruttem. St. Moritz hostil zimní olympijské hry 1928 a 1948. Reprezentativní bod a mapový střed: St. Moritzersee a město, 46.4900, 9.8400, zoom 16. Hero fotografie: Sankt Moritz Lake.jpg, Maria Feofilova, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gemeinde-stmoritz.ch/ueber-st-moritz/portrait ; https://www.myswitzerland.com/en-us/destinations/st-moritz/ ; https://commons.wikimedia.org/wiki/File:Sankt_Moritz_Lake.jpg",
+      "created_from": "SEO_SEQUENCE.md item 834; seven-language city landing page"
     }
   ],
   "version": 1119
