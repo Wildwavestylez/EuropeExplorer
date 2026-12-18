@@ -1,5 +1,5 @@
 {
-  "registry_version": 1165,
+  "registry_version": 1166,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44050,6 +44050,51 @@
         "Gruyères, Fribourg"
       ],
       "editorial_notes": "Samostatná historická městská destinace v kantonu Fribourg; opevněné středověké jádro, pěší zóna, kamenné domy a kašna. Hrad Gruyères, sídlo hrabat, je v archivních pramenech poprvé zmíněn roku 1244; hlavní stavební fáze je ze 13. století. Dnes hradní muzeum představuje osm století dějin, umění a architektury. Městečko dalo jméno regionu La Gruyère i sýru Gruyère AOP. Další kulturní místa zahrnují H.R. Giger Museum, Tibet Museum a La Maison du Gruyère. Poloha 46.5778, 7.0821; map center historického jádra a hradu zoom 16. Sedmijazyčná landing page. Hero foto: Cité médiévale de Gruyères.jpg, Christian David, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cité_médiévale_de_Gruyères.jpg. Zdroje: Fribourg Tourism https://fribourg.ch/en/la-gruyere/gruyeres/ a https://fribourg.ch/en/la-gruyere/architecture-and-monuments/medieval-town-of-gruyeres/; Château de Gruyères https://www.chateau-gruyeres.ch/en/history/; Switzerland Tourism https://www.myswitzerland.com/en-us/destinations/gruyeres/. Editorial page includes seven localized versions (cs/de/en/es/fr/it/nl), map CTA, photo attribution and researched story; registry record added with route and map centre."
+    },
+    {
+      "id": "ch-murten-morat",
+      "name": "Murten / Morat",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/murten-morat",
+      "source_file": "seo-pages/places/switzerland/murten-morat.js",
+      "coordinates": {
+        "lat": 46.9285,
+        "lon": 7.1172
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Murten / Morat",
+        "de": "Murten / Morat",
+        "en": "Murten / Morat",
+        "es": "Murten / Morat",
+        "fr": "Morat / Murten",
+        "it": "Murten / Morat",
+        "nl": "Murten / Morat"
+      },
+      "aliases": [
+        "Murten",
+        "Morat",
+        "Murten, Switzerland",
+        "Morat, Suisse",
+        "Murtensee"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v kantonu Fribourg u jezera Murtensee. Zachované středověké okružní hradby s věžemi a ochozem, arkádové ulice, kašny, zámek a brána Berntor. Město má dvojjazyčný německo-francouzský charakter. Opevnění vznikalo po etapách od 12. století; nejnižší vrstvy hradeb předcházejí založení města. Významná bitva u Murtenu roku 1476, vítězství švýcarských konfederátů nad burgundským vojskem Karla Smělého. Jezero, promenáda, lodní výlety a vinice Vully na protějším břehu. Reprezentativní mapový bod historického centra 46.9285, 7.1172, zoom 16. Sedmijazyčná landing page. Hero foto Murten die Stadtmauer.jpg, Hofec, Wikimedia Commons, public domain; https://commons.wikimedia.org/wiki/File:Murten_die_Stadtmauer.jpg. Faktické zdroje: Switzerland Tourism https://www.myswitzerland.com/en-us/destinations/murtenmorat/ ; Region Murtensee history https://fribourg.ch/en/regionmurtensee/heritage/history-of-murten/ ; Town walls https://fribourg.ch/en/regionmurtensee/architecture-and-monuments/town-walls-of-murten/."
     }
   ],
   "version": 1116
