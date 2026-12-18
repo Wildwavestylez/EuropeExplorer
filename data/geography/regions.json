@@ -1,5 +1,5 @@
 {
-  "registry_version": 958,
+  "registry_version": 959,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2121,6 +2121,60 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-zurich",
       "source_file": "seo-pages/places/switzerland/kanton-zurich.js"
+    },
+    {
+      "id": "ch-kanton-bern",
+      "name": "Kanton Bern",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Bern",
+        "de": "Kanton Bern",
+        "en": "Canton of Bern",
+        "es": "Cantón de Berna",
+        "fr": "Canton de Berne",
+        "it": "Cantone di Berna",
+        "nl": "Kanton Bern"
+      },
+      "aliases": [
+        "Kanton Bern",
+        "Canton of Bern",
+        "Canton de Berne",
+        "Cantón de Berna",
+        "Cantone di Berna"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          5,
+          46.1,
+          8.5,
+          47.6
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton západního a středního Švýcarska. K 1. 1. 2026 má 334 obcí, na konci 2024 přibližně 1 053 963 obyvatel; nejvyšším bodem je Finsteraarhorn (4 274 m). Stránka představuje Bern a Bern-Mittelland, Berner Oberland s jezery Thun a Brienz, oblast Jungfrau s Grindelwaldem a Lauterbrunnen, Emmental, Oberaargau, Seeland a Biel/Bienne. Mapový střed 46.75, 7.65, zoom 8 zobrazuje široký kantonální kontext. Hero fotografie: Bern Panorama 01.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: kantonální statistika a obecní struktura https://www.gemeinden.dij.be.ch/content/dam/gemeinden_dij/dokumente/fr/gemeindedaten--infos/gemeindedaten/gemeindedaten%20karte%20verwaltungskreise-fr.pdf ; kantonální přehledy https://www.fin.be.ch/content/dam/fin/dokumente/de/finanzverwaltung/statistik/kennzahlen-und-portr%C3%A4t/Kennzahlen_BE_gesamt_2014-2024_de.pdf ; fotografie https://commons.wikimedia.org/wiki/File:Bern_Panorama_01.jpg.",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-bern",
+      "source_file": "seo-pages/places/switzerland/kanton-bern.js"
     }
   ]
 }
