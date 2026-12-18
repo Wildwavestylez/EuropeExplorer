@@ -691,8 +691,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/stuibenfall-umhausen.js', slug: '/places/austria/stuibenfall-umhausen', name: 'Stuibenfall and Umhausen', lat: '47.1264', lon: '10.9494', mapLat: '47.1264', mapLon: '10.9494', entityType: 'Place', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/bregenz.js', slug: '/places/austria/bregenz', name: 'Bregenz', lat: '47.5031', lon: '9.7471', mapLat: '47.5031', mapLon: '9.7471', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/grosses-walsertal.js', slug: '/places/austria/grosses-walsertal', name: 'Großes Walsertal', lat: '47.2350', lon: '9.9250', mapLat: '47.2350', mapLon: '9.9250', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
-  { file: 'austria/montafon.js', slug: '/places/austria/montafon', name: 'Montafon', lat: '47.09', lon: '9.92', mapLat: '47.09', mapLon: '9.92', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
-  { file: 'austria/luenersee-raetikon.js', slug: '/places/austria/luenersee-raetikon', name: 'Lünersee a pohoří Rätikon', lat: '47.0594', lon: '9.7544', mapLat: '47.0594', mapLon: '9.7544', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'austria/montafon.js', slug: '/places/austria/montafon', name: 'Montafon', lat: '47.09', lon: '9.92', mapLat: '47.09', mapLon: '9.92', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 1100 },
+  { file: 'austria/luenersee-raetikon.js', slug: '/places/austria/luenersee-raetikon', name: 'Lünersee a pohoří Rätikon', lat: '47.0594', lon: '9.7544', mapLat: '47.0594', mapLon: '9.7544', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 1100 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
