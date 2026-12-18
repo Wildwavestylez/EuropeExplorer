@@ -781,7 +781,7 @@ První společně potvrzené destinace v pořadí výroby:
 765. Spalentor – podstránka Basileje — PSČ
 766. Mittlere Brücke – podstránka Basileje — PSČ
 767. Fondation Beyeler – podstránka Basileje — HOTOVO
-768. Kunstmuseum Basel – podstránka Basileje
+768. Kunstmuseum Basel – podstránka Basileje — HOTOVO
 769. Museum Tinguely – podstránka Basileje
 770. Basler Papiermühle – podstránka Basileje — PSČ
 771. St. Alban – historická čtvrť, podstránka Basileje — PSČ
