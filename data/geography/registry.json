@@ -1,5 +1,5 @@
 {
-  "registry_version": 1168,
+  "registry_version": 1169,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -44336,6 +44336,50 @@
         "Delémont, Schweiz"
       ],
       "editorial_notes": "Samostatná městská landing page pro hlavní město kantonu Jura ve francouzsky mluvící severozápadní části Švýcarska. Městská privilegia udělena roku 1289; historické centrum se dvěma branami Porte de Porrentruy a Porte-au-Loup, figurálními kašnami, kostelem Saint-Marcel a bývalým zámkem knížecích biskupů. V bývalém soudu a vězení dnes sídlí juraský parlament. Vorbourgská kaple nabízí výhled na město a údolí Birs. Reprezentativní mapový bod: historické centrum, 47.3647,7.3445, zoom 16. Hero fotografie: B-Delemont-Porte-de-Porrentruy.jpg, Roland Zumbuehl, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.delemont.ch/fr/Tourisme-culture-et-loisirs/Visiter/Vieille-Ville/Vieille-Ville.html ; https://www.myswitzerland.com/en-gb/destinations/delemont/ ; https://www.j3l.ch/en/Z10777/ ; https://commons.wikimedia.org/wiki/File:B-Delemont-Porte-de-Porrentruy.jpg"
+    },
+    {
+      "id": "ch-porrentruy",
+      "name": "Porrentruy",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/porrentruy",
+      "source_file": "seo-pages/places/switzerland/porrentruy.js",
+      "coordinates": {
+        "lat": 47.4197,
+        "lon": 7.0741
+      },
+      "parent_id": "ch-kanton-jura",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Porrentruy",
+        "de": "Porrentruy (Pruntrut)",
+        "en": "Porrentruy",
+        "es": "Porrentruy",
+        "fr": "Porrentruy",
+        "it": "Porrentruy",
+        "nl": "Porrentruy"
+      },
+      "aliases": [
+        "Porrentruy",
+        "Pruntrut",
+        "Porrentruy, Jura",
+        "Porrentruy, Switzerland"
+      ],
+      "editorial_notes": "Historické město v oblasti Ajoie na severu kantonu Jura, blízko francouzské hranice. Hrad nad starým městem byl rezidencí basilejských knížecích biskupů 1524–1792; věž Réfous, nejstarší část areálu, pochází z roku 1271, je vysoká 32 m a nabízí výhled na staré město. Barokní měšťanské domy, Hôtel-Dieu, jezuitský kostel a jedna z nejstarších botanických zahrad ve Švýcarsku. Reprezentativní mapový bod: hrad a historické centrum 47.4197,7.0741, zoom 16. Hero fotografie Château de Porrentruy 01.jpg, Polo7, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.porrentruy.ch/chateau/68167 ; https://www.myswitzerland.com/en-ch/destinations/porrentruy/ ; https://www.j3l.ch/en/Z10794/destinations/cities/porrentruy ; https://commons.wikimedia.org/wiki/File:Château_de_Porrentruy_01.jpg"
     }
   ],
   "version": 1116
