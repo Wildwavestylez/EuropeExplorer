@@ -816,7 +816,7 @@ První společně potvrzené destinace v pořadí výroby:
 800. Château de Gruyères – monumentální středověký hrad nad městečkem Gruyères — PSČ
 801. Château de Chenaux – středověký hrad v Estavayer-le-Lac — PSČ
 802. Château de Romont – historický hrad s muzeem vitráží Vitromusée — PSČ
-803. Genève – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
+803. Genève – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami — HOTOVO
 804. Jet d’Eau – ikonická ženevská vodní fontána, podstránka Ženevy
 805. Cathédrale Saint-Pierre a Vieille Ville de Genève – katedrála a historické centrum, podstránka Ženevy
 806. Jardin Anglais a Horloge fleurie – anglická zahrada a květinové hodiny, podstránka Ženevy — PSČ
