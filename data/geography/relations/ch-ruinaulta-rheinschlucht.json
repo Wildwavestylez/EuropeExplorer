@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-ruinaulta-rheinschlucht",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee a Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 3
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee und Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 3
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee and Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 3
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Sardona Tectonic Arena",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasser Viaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lake Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee y Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 3
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tectónica de Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaducto de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee et Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 3
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arène tectonique de Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glaris",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaduc de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lac de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee e Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 3
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tettonica Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarona",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viadotto di Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago di Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee en Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 3
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ]
+  }
+}

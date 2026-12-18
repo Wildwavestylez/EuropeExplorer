@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
         "id": "ch-davos",
         "name": "Davos",
         "route": "/places/switzerland/davos",
@@ -17,6 +25,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 13
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rheinschlucht",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee a Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "at-luenersee-raetikon",
@@ -41,33 +65,17 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 34
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta a Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-st-moritz",
-        "name": "St. Moritz",
-        "route": "/places/switzerland/st-moritz",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-tektonikarena-sardona",
-        "name": "Tektonikarena Sardona",
-        "route": "/places/switzerland/tektonikarena-sardona",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 36
       }
     ],
     "de": [
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 11
+      },
       {
         "id": "ch-davos",
         "name": "Davos",
@@ -83,6 +91,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 13
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rheinschlucht",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee und Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "at-luenersee-raetikon",
@@ -107,33 +131,17 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 34
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta und Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-st-moritz",
-        "name": "St. Moritz",
-        "route": "/places/switzerland/st-moritz",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-tektonikarena-sardona",
-        "name": "Tektonikarena Sardona",
-        "route": "/places/switzerland/tektonikarena-sardona",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 36
       }
     ],
     "en": [
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasser Viaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 11
+      },
       {
         "id": "ch-davos",
         "name": "Davos",
@@ -149,6 +157,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 13
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rhine Gorge",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee and Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "at-luenersee-raetikon",
@@ -173,33 +197,17 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 34
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta and Silvretta Reservoir",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-st-moritz",
-        "name": "St. Moritz",
-        "route": "/places/switzerland/st-moritz",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-tektonikarena-sardona",
-        "name": "Sardona Tectonic Arena",
-        "route": "/places/switzerland/tektonikarena-sardona",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 36
       }
     ],
     "es": [
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaducto de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 11
+      },
       {
         "id": "ch-davos",
         "name": "Davos",
@@ -215,6 +223,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 13
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – garganta del Rin",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee y Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "at-luenersee-raetikon",
@@ -239,33 +263,17 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 34
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta y Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-st-moritz",
-        "name": "St. Moritz",
-        "route": "/places/switzerland/st-moritz",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-tektonikarena-sardona",
-        "name": "Arena tectónica de Sardona",
-        "route": "/places/switzerland/tektonikarena-sardona",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 36
       }
     ],
     "fr": [
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaduc de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 11
+      },
       {
         "id": "ch-davos",
         "name": "Davos",
@@ -281,6 +289,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 13
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – gorges du Rhin",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee et Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "at-luenersee-raetikon",
@@ -305,33 +329,17 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 34
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta et Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-st-moritz",
-        "name": "St. Moritz",
-        "route": "/places/switzerland/st-moritz",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-tektonikarena-sardona",
-        "name": "Arène tectonique de Sardona",
-        "route": "/places/switzerland/tektonikarena-sardona",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 36
       }
     ],
     "it": [
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viadotto di Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 11
+      },
       {
         "id": "ch-davos",
         "name": "Davos",
@@ -347,6 +355,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 13
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – gola del Reno",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee e Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "at-luenersee-raetikon",
@@ -371,33 +395,17 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 34
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta e Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-st-moritz",
-        "name": "St. Moritz",
-        "route": "/places/switzerland/st-moritz",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-tektonikarena-sardona",
-        "name": "Arena tettonica Sardona",
-        "route": "/places/switzerland/tektonikarena-sardona",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 36
       }
     ],
     "nl": [
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 11
+      },
       {
         "id": "ch-davos",
         "name": "Davos",
@@ -413,6 +421,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 13
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rijnkloof",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee en Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "at-luenersee-raetikon",
@@ -437,30 +461,6 @@
         "country_code": "LI",
         "type": "landmark",
         "distance_km": 34
-      },
-      {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta en Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-st-moritz",
-        "name": "St. Moritz",
-        "route": "/places/switzerland/st-moritz",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "ch-tektonikarena-sardona",
-        "name": "Tektonikarena Sardona",
-        "route": "/places/switzerland/tektonikarena-sardona",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 36
       }
     ]
   }

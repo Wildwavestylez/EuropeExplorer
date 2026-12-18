@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-schweizerischer-nationalpark",
+      "name": "Schweizerischer Nationalpark",
+      "route": "/places/switzerland/schweizerischer-nationalpark",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.66,
+        "lon": 10.18
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Švýcarský národní park",
+        "de": "Schweizerischer Nationalpark",
+        "en": "Swiss National Park",
+        "es": "Parque Nacional Suizo",
+        "fr": "Parc national suisse",
+        "it": "Parco Nazionale Svizzero",
+        "nl": "Zwitsers Nationaal Park"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
