@@ -3,12 +3,52 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "ch-bern",
         "name": "Bern",
         "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
       },
       {
         "id": "ch-biel-bienne",
@@ -25,49 +65,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 59
-      },
-      {
-        "id": "ch-kanton-jura",
-        "name": "Kanton Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 76
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 87
       }
     ],
     "de": [
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "ch-bern",
         "name": "Bern",
@@ -75,6 +83,38 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
       },
       {
         "id": "ch-biel-bienne",
@@ -91,49 +131,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 59
-      },
-      {
-        "id": "ch-kanton-jura",
-        "name": "Kanton Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 76
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 87
       }
     ],
     "en": [
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "ch-bern",
         "name": "Bern",
@@ -141,6 +149,38 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
       },
       {
         "id": "ch-biel-bienne",
@@ -157,49 +197,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 59
-      },
-      {
-        "id": "ch-kanton-jura",
-        "name": "Canton of Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 76
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 87
       }
     ],
     "es": [
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "ch-bern",
         "name": "Berna",
@@ -207,6 +215,38 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
       },
       {
         "id": "ch-biel-bienne",
@@ -223,49 +263,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 59
-      },
-      {
-        "id": "ch-kanton-jura",
-        "name": "Cantón del Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 76
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 87
       }
     ],
     "fr": [
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "ch-bern",
         "name": "Berne",
@@ -273,6 +281,38 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
       },
       {
         "id": "ch-biel-bienne",
@@ -289,49 +329,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 59
-      },
-      {
-        "id": "ch-kanton-jura",
-        "name": "Canton du Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 76
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 87
       }
     ],
     "it": [
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "ch-bern",
         "name": "Berna",
@@ -339,6 +347,38 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
       },
       {
         "id": "ch-biel-bienne",
@@ -355,49 +395,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 59
-      },
-      {
-        "id": "ch-kanton-jura",
-        "name": "Canton Giura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 76
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 87
       }
     ],
     "nl": [
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "ch-bern",
         "name": "Bern",
@@ -405,6 +413,38 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 36
       },
       {
         "id": "ch-biel-bienne",
@@ -421,46 +461,6 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 59
-      },
-      {
-        "id": "ch-kanton-jura",
-        "name": "Kanton Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 76
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 82
-      },
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 87
       }
     ]
   }
