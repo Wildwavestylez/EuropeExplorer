@@ -44095,6 +44095,58 @@
         "Murtensee"
       ],
       "editorial_notes": "Samostatná historická městská destinace v kantonu Fribourg u jezera Murtensee. Zachované středověké okružní hradby s věžemi a ochozem, arkádové ulice, kašny, zámek a brána Berntor. Město má dvojjazyčný německo-francouzský charakter. Opevnění vznikalo po etapách od 12. století; nejnižší vrstvy hradeb předcházejí založení města. Významná bitva u Murtenu roku 1476, vítězství švýcarských konfederátů nad burgundským vojskem Karla Smělého. Jezero, promenáda, lodní výlety a vinice Vully na protějším břehu. Reprezentativní mapový bod historického centra 46.9285, 7.1172, zoom 16. Sedmijazyčná landing page. Hero foto Murten die Stadtmauer.jpg, Hofec, Wikimedia Commons, public domain; https://commons.wikimedia.org/wiki/File:Murten_die_Stadtmauer.jpg. Faktické zdroje: Switzerland Tourism https://www.myswitzerland.com/en-us/destinations/murtenmorat/ ; Region Murtensee history https://fribourg.ch/en/regionmurtensee/heritage/history-of-murten/ ; Town walls https://fribourg.ch/en/regionmurtensee/architecture-and-monuments/town-walls-of-murten/."
+    },
+    {
+      "id": "ch-geneve",
+      "name": "Genève",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/geneve",
+      "source_file": "seo-pages/places/switzerland/geneve.js",
+      "coordinates": {
+        "lat": 46.2044,
+        "lon": 6.1432
+      },
+      "parent_id": "ch-kanton-geneve",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Genève",
+        "de": "Genf",
+        "en": "Geneva",
+        "es": "Ginebra",
+        "fr": "Genève",
+        "it": "Ginevra",
+        "nl": "Genève"
+      },
+      "aliases": [
+        "Genève",
+        "Geneva",
+        "Genf",
+        "Ginebra",
+        "Ginevra"
+      ],
+      "sources": [
+        "https://www.geneve.com/en/see-do/attractions/top-10-things-to-do",
+        "https://www.geneve.com/en/see-do/attractions/the-old-town",
+        "https://www.myswitzerland.com/en-us/destinations/geneva/",
+        "https://commons.wikimedia.org/wiki/File:Jet_d%27Eau_in_Geneva.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Genève, odlišná od kantonálního hubu. Historická Vieille Ville a katedrála sv. Petra, Jet d’Eau (140 m), květinové hodiny, Parc des Bastions a reformace, mezinárodní diplomacie a CERN. Mapový bod 46.2044, 6.1432, zoom 16. Hero fotografie Jet d’Eau in Geneva.jpg, Oleg.o.lyamin, Wikimedia Commons, CC BY-SA 4.0. Zdroje Geneva Tourism a Switzerland Tourism.",
+      "created_from": "SEO_SEQUENCE item 803; seven-language city landing page"
     }
   ],
   "version": 1116
