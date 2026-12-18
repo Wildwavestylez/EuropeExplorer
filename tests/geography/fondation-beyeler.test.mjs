@@ -27,6 +27,7 @@ test("Fondation Beyeler is a seven-language Basel local landmark",()=>{
  for(const lang of locales){
   assert.deepEqual(graph.relations[id][lang].map(peer=>peer.id),["ch-basler-muenster"],lang+" nearest Basel landmark");
   assert.deepEqual(graph.relations["ch-basler-muenster"][lang].map(peer=>peer.id),[id],lang+" reverse local relation");
+  assert.equal(graph.relations[id][lang][0].distance_km,5.41,lang+" verified local distance");
  }
 });
 
