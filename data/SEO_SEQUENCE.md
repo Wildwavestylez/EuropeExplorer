@@ -838,7 +838,7 @@ První společně potvrzené destinace v pořadí výroby:
 822. Braunwald – bezautomobilové horské středisko s lanovkami a alpskými panoramaty — PSČ
 823. Elm – horská destinace pod Tschingelhörnern v oblasti UNESCO Sardona — PSČ
 824. Näfels – historické městečko spojené s bitvou u Näfels a renesančním palácem Freulerpalast — PSČ
-825. Tektonikarena Sardona – přírodní dědictví UNESCO a jedinečná geologická krajina Alp
+825. Tektonikarena Sardona – přírodní dědictví UNESCO a jedinečná geologická krajina Alp — HOTOVO
 826. Martinsloch a Tschingelhörner – slavné skalní okno a výrazná horská formace nad Elmem — PSČ
 827. Klöntalersee – ikonické horské jezero v kantonu Glarus
 828. Oberblegisee – vysokohorské jezero s výhledy na masiv Glärnisch — PSČ
