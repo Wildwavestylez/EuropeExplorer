@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-lauterbrunnen",
+      "name": "Lauterbrunnen",
+      "route": "/places/switzerland/lauterbrunnen",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.5933,
+        "lon": 7.9094
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lauterbrunnen",
+        "de": "Lauterbrunnen",
+        "en": "Lauterbrunnen",
+        "es": "Lauterbrunnen",
+        "fr": "Lauterbrunnen",
+        "it": "Lauterbrunnen",
+        "nl": "Lauterbrunnen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-thun",
       "name": "Thun",
       "route": "/places/switzerland/thun",
