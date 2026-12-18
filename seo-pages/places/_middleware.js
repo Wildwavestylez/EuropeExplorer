@@ -5,7 +5,7 @@ import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../_lib/loca
 // Normalize legacy landing-page colors to the Czech reference palette centrally.
 function normalizeLandingPalette(html){
  const palette={ '#101d2a':'#101c2b','#101d2b':'#101c2b','#101c2a':'#101c2b','#132333':'#142334','#132334':'#142334','#182a39':'#172b3e','#182a3a':'#172b3e','#e8c69f':'#f2a65a','#e8c69e':'#f2a65a','#e3ad72':'#f2a65a','#d8b080':'#f2a65a','#d4b080':'#f2a65a','#d4a875':'#f2a65a','#d4a66f':'#f2a65a','#d2a36f':'#f2a65a','#e8c69f':'#f2a65a','#f0c99e':'#f2a65a','#f0c69a':'#f2a65a','#e9c79d':'#f2a65a','#e4bd8e':'#f2a65a','#e2b783':'#f2a65a','#e0b27b':'#f2a65a' };
- return html.replace(/<style>([\\s\\S]*?)<\\/style>/gi,(_,css)=>'<style>'+css.replace(/#[0-9a-f]{6}\\b/gi,color=>palette[color.toLowerCase()]||color)+'</style>');
+ return html.replace(/<style>([\s\S]*?)<\/style>/gi,(_,css)=>'<style>'+css.replace(/#[0-9a-f]{6}\b/gi,color=>palette[color.toLowerCase()]||color)+'</style>');
 }
 function htmlResponse(body,response){const headers=new Headers(response.headers);headers.delete("content-length");headers.delete("content-encoding");headers.delete("etag");return new Response(body,{status:response.status,statusText:response.statusText,headers});}
 export async function onRequest(context){
