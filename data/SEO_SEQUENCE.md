@@ -847,7 +847,7 @@ První společně potvrzené destinace v pořadí výroby:
 831. Freulerpalast – renesanční palác a muzeum historie kantonu v Näfels — PSČ
 832. Landesplattenberg Engi – historický břidlicový důl a průmyslové dědictví regionu — PSČ
 833. Chur – hlavní město kantonu Graubünden a nejstarší město Švýcarska — HOTOVO
-834. St. Moritz – světoznámé luxusní horské středisko u jezera
+834. St. Moritz – světoznámé luxusní horské středisko u jezera — HOTOVO
 835. Davos – mezinárodně známé horské a kongresové středisko
 836. Arosa – horské středisko s jezerem, lanovkami a alpskými panoramaty
 837. Scuol – lázeňské město v Dolním Engadinu s minerálními prameny — PSČ
@@ -1898,5 +1898,3 @@ První společně potvrzené destinace v pořadí výroby:
 1887. Kaiserslautern – samostatné město (kreisfreie Stadt) a správní centrum regionu Westpfalz, významné historické a univerzitní město s průmyslovou tradicí, stadionem Fritz-Walter a blízkostí Pfälzerwaldu
 1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce
 1889. Bruchmühlbach-Miesau – druhá nejlidnatější obec Landkreis Kaiserslautern, regionální sídlo s dopravním napojením a okolní krajinou Westrichu
-1890. Ramstein-Miesenbach – třetí nejlidnatější město/obec Landkreis Kaiserslautern, regionální centrum známé blízkostí letecké základny Ramstein a významnou mezinárodní komunitou
-956. Klöntalersee – alpské jezero v Klöntalu s horskými odrazy, okružní trasou a hydroenergetickou historií
