@@ -1,5 +1,5 @@
 {
-  "registry_version": 967,
+  "registry_version": 968,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-18",
   "supported_languages": [
@@ -2823,6 +2823,58 @@
       "created_from": "SEO_SEQUENCE item 723; seven-language canton hub",
       "route": "/places/switzerland/kanton-schaffhausen",
       "source_file": "seo-pages/places/switzerland/kanton-schaffhausen.js"
+    },
+    {
+      "id": "ch-kanton-appenzell-ausserrhoden",
+      "name": "Kanton Appenzell Ausserrhoden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Appenzell Ausserrhoden",
+        "de": "Kanton Appenzell Ausserrhoden",
+        "en": "Canton of Appenzell Ausserrhoden",
+        "es": "Cantón de Appenzell Ausserrhoden",
+        "fr": "Canton d’Appenzell Rhodes-Extérieures",
+        "it": "Canton Appenzello Esterno",
+        "nl": "Kanton Appenzell Ausserrhoden"
+      },
+      "aliases": [
+        "Appenzell Ausserrhoden",
+        "Kanton Appenzell Ausserrhoden",
+        "Appenzellerland",
+        "Appenzell Outer Rhodes"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          9.12,
+          47.23,
+          9.58,
+          47.52
+        ]
+      },
+      "editorial_notes": "Northeastern Swiss canton, historically the Reformed outer part of Appenzell; 242.9 km² and 20 municipalities. Herisau is the seat of government and largest municipality; Trogen preserves the representative Zellweger merchant-house ensemble around Landsgemeindeplatz; Heiden is a historic spa resort overlooking Lake Constance; Hundwil preserves the Landsgemeinde tradition and Urnäsch is known for Silvesterchlausen. Rolling hills, scattered farmsteads and pastures rise toward the Alpstein and Säntis. Population 57,221 at 31 December 2025 according to the cantonal government. Map center 47.37, 9.35, zoom 10.",
+      "created_from": "SEO_SEQUENCE item 724; seven-language canton hub",
+      "route_locale_pattern": "/{lang}/places/switzerland/kanton-appenzell-ausserrhoden",
+      "route": "/places/switzerland/kanton-appenzell-ausserrhoden",
+      "source_file": "seo-pages/places/switzerland/kanton-appenzell-ausserrhoden.js"
     }
   ]
 }
