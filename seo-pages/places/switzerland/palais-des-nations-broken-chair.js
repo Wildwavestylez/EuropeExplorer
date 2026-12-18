@@ -2,9 +2,9 @@ const SITE = "https://europe-explorer.org";
 const SLUG = "/places/switzerland/palais-des-nations-broken-chair";
 const CENTER = { lat: "46.222431", lon: "6.138675", zoom: "17" };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
-const COUNTRY = {"cs":"Rakousko","de":"Österreich","en":"Austria","es":"Austria","fr":"Autriche","it":"Austria","nl":"Oostenrijk"};
-const CITY = {"cs":"Zámek Mirabell a Mirabellgarten","de":"Schloss Mirabell und Mirabellgarten","en":"Mirabell Palace and Gardens","es":"Palacio y jardines de Mirabell","fr":"Palais et jardins de Mirabell","it":"Palazzo e giardini Mirabell","nl":"Schloss Mirabell en Mirabellgarten"};
-const PARENT_CITY = {"cs":"Salcburk","de":"Salzburg","en":"Salzburg","es":"Salzburgo","fr":"Salzbourg","it":"Salisburgo","nl":"Salzburg"};
+const COUNTRY = {"cs":"Švýcarsko","de":"Schweiz","en":"Switzerland","es":"Suiza","fr":"Suisse","it":"Svizzera","nl":"Zwitserland"};
+const CITY = {"cs":"Palais des Nations a Broken Chair","de":"Palais des Nations und Broken Chair","en":"Palais des Nations and Broken Chair","es":"Palais des Nations y Broken Chair","fr":"Palais des Nations et Broken Chair","it":"Palais des Nations e Broken Chair","nl":"Palais des Nations en Broken Chair"};
+const PARENT_CITY = {"cs":"Ženeva","de":"Genf","en":"Geneva","es":"Ginebra","fr":"Genève","it":"Ginevra","nl":"Genève"};
 const PHOTO = {
   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/UN_Gen%C3%A8ve.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:UN_Gen%C3%A8ve.jpg",
@@ -155,7 +155,7 @@ function escapeHtml(value = "") {
 
 function mapUrl(lang) {
   const params = new URLSearchParams({
-    view: "map", country: "AT", lat: CENTER.lat, lon: CENTER.lon,
+    view: "map", country: "CH", lat: CENTER.lat, lon: CENTER.lon,
     zoom: CENTER.zoom, lang
   });
   return "/?" + params.toString();
@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
     (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>'
   ).join("");
   const jsonLd = [
-    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Schloss Mirabell","Mirabell Palace","Mirabell Gardens","Mirabellgarten"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:46.222431,longitude:6.138675},address:{"@type":"PostalAddress",streetAddress:"Mirabellplatz 3-4",postalCode:"5020",addressLocality:"Salzburg",addressCountry:"AT"}},
+    {"@context":"https://schema.org","@type":"TouristAttraction",name:CITY[lang],alternateName:["Palais des Nations","Palace of Nations","United Nations Office at Geneva","Broken Chair","Place des Nations"],containedInPlace:{"@type":"City",name:PARENT_CITY[lang]},description:t.description,url:canonical,image:PHOTO.src,geo:{"@type":"GeoCoordinates",latitude:46.222431,longitude:6.138675},address:{"@type":"PostalAddress",streetAddress:"Place des Nations","addressLocality":"Geneva",addressCountry:"CH"}},
     {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
       {"@type":"ListItem",position:1,name:COUNTRY[lang],item:SITE+"/"+lang+"/places/switzerland"},
       {"@type":"ListItem",position:2,name:PARENT_CITY[lang],item:SITE+"/"+lang+"/places/switzerland/geneve"},
