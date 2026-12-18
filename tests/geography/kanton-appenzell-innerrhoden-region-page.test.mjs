@@ -59,7 +59,7 @@ test('Appenzell Innerrhoden server-renders localized SEO, map CTA, photo and str
     assert.equal(structured[0].name, names[lang], lang + ': localized region name')
     assert.equal(structured[1]['@type'], 'BreadcrumbList', lang + ': breadcrumb schema')
     assert.equal(structured[1].itemListElement[1].item, canonical, lang + ': breadcrumb canonical')
-    assert.equal((html.match(/<h1\\b/g) || []).length, 1, lang + ': one H1')
+    assert.equal((html.match(/<h1\b/g) || []).length, 1, lang + ': one H1')
     assert.equal((html.match(/class="cta"/g) || []).length, 1, lang + ': one primary map CTA')
     assert.ok(html.indexOf('class="hero-action"') < html.indexOf('<figure class="hero-photo">'), lang + ': CTA before hero image')
   }
