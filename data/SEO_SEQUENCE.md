@@ -795,7 +795,7 @@ První společně potvrzené destinace v pořadí výroby:
 779. Biel/Bienne – dvojjazyčné město u Bielského jezera — HOTOVO
 780. Burgdorf – historické město s dominantním hradem — PSČ
 781. Interlaken – světoznámé turistické centrum mezi jezery Thun a Brienz — HOTOVO
-782. Grindelwald – alpská destinace pod severní stěnou Eigeru
+782. Grindelwald – alpská destinace pod severní stěnou Eigeru — HOTOVO
 783. Lauterbrunnen – horská obec v ikonickém údolí vodopádů784. Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch
 785. Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch
 786. Lauterbrunnental – ikonické alpské údolí vodopádů — PSČ
