@@ -1,7 +1,7 @@
 {
-  "registry_version": 1154,
+  "registry_version": 1155,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-18T12:15:00Z",
+  "updated_at": "2026-12-18T12:40:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -43283,6 +43283,58 @@
         "https://commons.wikimedia.org/wiki/File:R0014764.jpg"
       ],
       "editorial_notes": "Samostatná sedmijazyčná památková landing page pro Fondation Beyeler, muzeum moderního a současného umění v Riehenu u Basileje; patří do lokálního clusteru landmarks pod ch-basel, nikoli do globální evropské nearest-eight sítě. Souřadnice muzea 47.5898, 7.6512; mapový výřez zoom 16. Muzeum založili Ernst a Hildy Beyelerovi, otevřelo 18. 10. 1997 v budově Renza Piana; kolekce přes 400 děl impresionismu, klasické moderny a současného umění. Hero foto R0014764.jpg, Marc David Vardai, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální Fondation Beyeler, Renzo Piano Foundation a Wikimedia Commons."
+    },
+    {
+      "id": "ch-kunstmuseum-basel",
+      "name": "Kunstmuseum Basel",
+      "country_code": "CH",
+      "type": "museum",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kunstmuseum-basel",
+      "source_file": "seo-pages/places/switzerland/kunstmuseum-basel.js",
+      "coordinates": {
+        "lat": 47.5548,
+        "lon": 7.594
+      },
+      "parent_id": "ch-basel",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kunstmuseum Basel",
+        "de": "Kunstmuseum Basel",
+        "en": "Kunstmuseum Basel",
+        "es": "Kunstmuseum Basel",
+        "fr": "Kunstmuseum Basel",
+        "it": "Kunstmuseum Basel",
+        "nl": "Kunstmuseum Basel"
+      },
+      "aliases": [
+        "Kunstmuseum Basel",
+        "Basel Art Museum",
+        "Kunstmuseum Basel Hauptbau",
+        "Kunstmuseum Basel Neubau"
+      ],
+      "sources": [
+        "https://kunstmuseumbasel.ch/en/collection/history",
+        "https://kunstmuseumbasel.ch/en/museum/our-three-venues",
+        "https://kunstmuseumbasel.ch/en/visit/plan-your-visit",
+        "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Basel_mit_Neubau.jpg"
+      ],
+      "editorial_notes": "Samostatná sedmijazyčná památková landing page pro Kunstmuseum Basel, významnou veřejnou uměleckou sbírku v centru Basileje. Historický Amerbachův kabinet koupilo město roku 1661, veřejnosti se otevřel 1671; dnešní muzeum tvoří Hauptbau (1936), Gegenwart (1980) a Neubau (2016). Patří do lokálního clusteru landmarks pod ch-basel, discovery mode nearest_eight. Souřadnice 47.5548, 7.5940; mapový výřez zoom 17. Hero fotografie Kunstmuseum Basel mit Neubau.jpg, Andreas Schwarzkopf, Wikimedia Commons, CC BY-SA 3.0. Obsah vychází z oficiální historie Kunstmuseum Basel, informací o třech budovách a návštěvnického portálu."
     }
   ],
   "version": 1113
