@@ -823,7 +823,7 @@ První společně potvrzené destinace v pořadí výroby:
 807. Palais des Nations a Broken Chair – sídlo OSN a ikonická socha, podstránka Ženevy — HOTOVO
 808. Mur des Réformateurs – památník reformace, podstránka Ženevy — PSČ
 809. Carouge – historické městečko s výraznou sardinskou architekturou — PSČ
-810. Delémont – hlavní město kantonu Jura, historické centrum, městské brány a kašny
+810. Delémont – hlavní město kantonu Jura, historické centrum, městské brány a kašny — HOTOVO
 811. Porrentruy – historické město s hradem a zachovalým starým centrem
 812. Saint-Ursanne – středověké městečko s kamenným mostem přes řeku Doubs
 813. Saignelégier – centrum oblasti Franches-Montagnes a tradice koní Freiberger — PSČ
