@@ -957,7 +957,7 @@ První společně potvrzené destinace v pořadí výroby:
 942. Rheinfall – Rýnské vodopády, jeden z nejvýraznějších přírodních turistických cílů Švýcarska — HOTOVO
 943. Schwyz – hlavní město kantonu a historické centrum spojené se vznikem Švýcarské konfederace — HOTOVO
 944. Einsiedeln – významné poutní město s historickým centrem a dlouhou náboženskou tradicí — HOTOVO
-945. Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou
+945. Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou — HOTOVO
 946. Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou
 947. Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska
 948. Hölloch a Muotathal – rozsáhlý jeskynní systém a mimořádná krasová krajina — PSČ
