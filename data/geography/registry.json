@@ -1,5 +1,5 @@
 {
-  "registry_version": 1212,
+  "registry_version": 1213,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -13,11 +13,11 @@
   ],
   "countries_included": [
     "AT",
+    "CH",
     "CZ",
     "IT",
     "SK",
-    "VA",
-    "CH"
+    "VA"
   ],
   "destination_types": [
     "archaeological_site",
@@ -47437,65 +47437,117 @@
       ],
       "editorial_notes": "Samostatná landmark landing page Fortezza di Bellinzona v lokálním landmark clusteru města Bellinzona; nikoli globální městská destinace. Soubor UNESCO tvoří Castelgrande na skalním výběžku nad městem, Montebello na vyšším svahu, Sasso Corbaro na samostatném skalním ostrohu, obranná zeď Murata a městské hradby. UNESCO zápis 2000; jediný viditelný příklad v alpském oblouku středověké vojenské architektury několika hradů propojených obrannou zdí, která blokovala údolí Ticino. Výrazné stavební fáze za milánských vládců 13.–15. století; dnešní pevnostní soubor má mimořádně zachovalou podobu. Reprezentativní bod areálu 46.1928, 9.0238; mapa zoom 16. Hero fotografie Three castles of Bellinzona.jpg, Ealgiuas, Wikimedia Commons, CC BY-SA 4.0, letecký pohled ze Sasso Corbaro ukazuje celý soubor. Zdroje: UNESCO WHC, oficiální Fortezza Bellinzona, Switzerland Tourism a Wikimedia Commons."
     },
-{
-        "id": "ch-valle-verzasca",
-        "name": "Valle Verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "significance_tier": "tier_1",
-        "record_status": "active",
-        "publication_status": "source_implemented",
-        "deployment_verified": false,
-        "indexing_status": "unknown",
-        "route": "/places/switzerland/valle-verzasca",
-        "source_file": "seo-pages/places/switzerland/valle-verzasca.js",
-        "coordinates": {
-          "lat": 46.265,
-          "lon": 8.82
-        },
-        "parent_id": null,
-        "discovery_scope": "global",
-        "supported_languages": [
-          "cs",
-          "de",
-          "en",
-          "es",
-          "fr",
-          "it",
-          "nl"
-        ],
-        "localized_names": {
-          "cs": "Valle Verzasca",
-          "de": "Verzascatal",
-          "en": "Verzasca Valley",
-          "es": "Valle Verzasca",
-          "fr": "Vallée de la Verzasca",
-          "it": "Valle Verzasca",
-          "nl": "Verzasca-dal"
-        },
-        "aliases": [
-          "Valle Verzasca",
-          "Verzasca Valley",
-          "Verzascatal",
-          "Vallée de la Verzasca",
-          "Valle del Verzasca",
-          "Verzasca river",
-          "Ponte dei Salti",
-          "Lavertezzo",
-          "Sonogno",
-          "Verzasca Dam",
-          "Diga Verzasca"
-        ],
-        "sources": [
-          "https://www.ticino.ch/en/destinazioni/valli/valle-verzasca",
-          "https://www.verzasca.ch/en/discover-the-valle-verzasca/",
-          "https://www.myswitzerland.com/en-ch/experiences/verzasca-valley-cool-green-water/",
-          "https://www.postauto.ch/en/leisure-offers/excursion-tips/valle-verzasca",
-          "https://www.ascona-locarno.com/en/explore/valle-verzasca","https://www.ascona-locarno.com/en/what-to-do/family-holidays/verzasca",
-          "https://commons.wikimedia.org/wiki/File:Ponte_dei_Salti_DSC_0328_(4622162182).jpg"
-        ],
-        "editorial_notes": "Samostatná přírodní destinace Valle Verzasca v kantonu Ticino, údolí dlouhé přibližně 25 km severně od Lago Maggiore, od hráze Lago di Vogorno po Sonogno. Charakter tvoří smaragdově/türkisová řeka Verzasca, skalní soutěsky a kamenné vesnice Lavertezzo, Brione, Frasco a Sonogno. Ponte dei Salti v Lavertezzo je dvojobloukový středověký kamenný most; původem ze 17. století, po částečném zřícení roku 1868 obnoven 1960. Přehrada Verzasca/Vogorno je 220 m vysoká a známá scénou bungee jumpingu ve filmu GoldenEye. Sentierone/Verzasca Valley Trail sleduje starou mulí cestu kolem kaplí, mostů, vodopádů, historických staveb a luk až do Sonogno; muzeum Val Verzasca a Casa della Lana uchovávají místní tradice. Map center 46.265,8.82 zoom 12. Hero photo Ponte dei Salti DSC 0328 (4622162182).jpg, Diriye Amey, Wikimedia Commons CC BY 2.0, 4288×2848. Sources Ticino Tourism, Verzasca Tourism, Switzerland Tourism, PostBus, Ascona-Locarno Tourism, Wikimedia Commons."
-      }
+    {
+      "id": "ch-valle-verzasca",
+      "name": "Valle Verzasca",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/valle-verzasca",
+      "source_file": "seo-pages/places/switzerland/valle-verzasca.js",
+      "coordinates": {
+        "lat": 46.265,
+        "lon": 8.82
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valle Verzasca",
+        "de": "Verzascatal",
+        "en": "Verzasca Valley",
+        "es": "Valle Verzasca",
+        "fr": "Vallée de la Verzasca",
+        "it": "Valle Verzasca",
+        "nl": "Verzasca-dal"
+      },
+      "aliases": [
+        "Valle Verzasca",
+        "Verzasca Valley",
+        "Verzascatal",
+        "Vallée de la Verzasca",
+        "Valle del Verzasca",
+        "Verzasca river",
+        "Ponte dei Salti",
+        "Lavertezzo",
+        "Sonogno",
+        "Verzasca Dam",
+        "Diga Verzasca"
+      ],
+      "sources": [
+        "https://www.ticino.ch/en/destinazioni/valli/valle-verzasca",
+        "https://www.verzasca.ch/en/discover-the-valle-verzasca/",
+        "https://www.myswitzerland.com/en-ch/experiences/verzasca-valley-cool-green-water/",
+        "https://www.postauto.ch/en/leisure-offers/excursion-tips/valle-verzasca",
+        "https://www.ascona-locarno.com/en/explore/valle-verzasca",
+        "https://www.ascona-locarno.com/en/what-to-do/family-holidays/verzasca",
+        "https://commons.wikimedia.org/wiki/File:Ponte_dei_Salti_DSC_0328_(4622162182).jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace Valle Verzasca v kantonu Ticino, údolí dlouhé přibližně 25 km severně od Lago Maggiore, od hráze Lago di Vogorno po Sonogno. Charakter tvoří smaragdově/türkisová řeka Verzasca, skalní soutěsky a kamenné vesnice Lavertezzo, Brione, Frasco a Sonogno. Ponte dei Salti v Lavertezzo je dvojobloukový středověký kamenný most; původem ze 17. století, po částečném zřícení roku 1868 obnoven 1960. Přehrada Verzasca/Vogorno je 220 m vysoká a známá scénou bungee jumpingu ve filmu GoldenEye. Sentierone/Verzasca Valley Trail sleduje starou mulí cestu kolem kaplí, mostů, vodopádů, historických staveb a luk až do Sonogno; muzeum Val Verzasca a Casa della Lana uchovávají místní tradice. Map center 46.265,8.82 zoom 12. Hero photo Ponte dei Salti DSC 0328 (4622162182).jpg, Diriye Amey, Wikimedia Commons CC BY 2.0, 4288×2848. Sources Ticino Tourism, Verzasca Tourism, Switzerland Tourism, PostBus, Ascona-Locarno Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-altdorf",
+      "name": "Altdorf",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/altdorf",
+      "source_file": "seo-pages/places/switzerland/altdorf.js",
+      "coordinates": {
+        "lat": 46.8808,
+        "lon": 8.6441
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altdorf",
+        "de": "Altdorf",
+        "en": "Altdorf",
+        "es": "Altdorf",
+        "fr": "Altdorf",
+        "it": "Altdorf",
+        "nl": "Altdorf"
+      },
+      "aliases": [
+        "Altdorf Uri",
+        "Altdorf Switzerland",
+        "Altdorf canton Uri",
+        "Wilhelm Tell monument",
+        "William Tell monument"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/destinations/altdorf/",
+        "https://www.luzern.com/en/highlights/hopping/small-town/altdorf",
+        "https://www.ur.ch/publikationen/15157",
+        "https://commons.wikimedia.org/wiki/File:Telldenkmal_Altdorf_02_11.jpg"
+      ],
+      "editorial_notes": "Altdorf, hlavní město kantonu Uri, leží v dolním údolí Reuss jižně od Vierwaldstättersee. Rathausplatz je spojen s legendou Viléma Tella; dnešní monument vytvořil Richard Kissling, doprovodná nástěnná malba je od Hanse Sandreutera. Mýtus Tell vznikal v 16. století; historické centrum, Tellovo divadlo, festival Alpentöne a výletní oblast Eggberge charakterizují město a jeho kulturní i alpský kontext. Souřadnice města 46.8808, 8.6441, mapový výřez zoom 16. Hero fotografie Telldenkmal Altdorf 02 11.jpg, autor Хрюша, Wikimedia Commons CC BY-SA 3.0. Zdroje: Switzerland Tourism, Luzern Tourism, kanton Uri, Wikimedia Commons."
+    }
   ],
   "version": 1125
 }
