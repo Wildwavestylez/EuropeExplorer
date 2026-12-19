@@ -1020,7 +1020,7 @@ První společně potvrzené destinace v pořadí výroby:
 1005. Oberfranken – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1006. Mittelfranken – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1007. Unterfranken – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
-1008. Schwaben – regionální rozcestník (vládní okrsek Bavorska)
+1008. Schwaben – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1009. Altötting – významné evropské poutní město s historickým centrem a Kapellplatz
 1010. Neuötting – historické obchodní město s charakteristickým náměstím a architekturou regionu Inn-Salzach — PSČ
 1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu
