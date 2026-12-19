@@ -3573,6 +3573,63 @@
       "indexing_status": "unknown",
       "route": "/places/germany/oberbayern",
       "source_file": "seo-pages/places/germany/oberbayern.js"
+    },
+    {
+      "id": "de-niederbayern",
+      "name": "Regierungsbezirk Niederbayern",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Bavorsko",
+        "de": "Niederbayern",
+        "en": "Lower Bavaria",
+        "es": "Baja Baviera",
+        "fr": "Basse-Bavière",
+        "it": "Bassa Baviera",
+        "nl": "Neder-Beieren"
+      },
+      "aliases": [
+        "Niederbayern",
+        "Lower Bavaria",
+        "Dolní Bavorsko",
+        "Baja Baviera",
+        "Basse-Bavière",
+        "Bassa Baviera",
+        "Neder-Beieren",
+        "Regierungsbezirk Niederbayern"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          11.3,
+          48.4,
+          14,
+          49.2
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek jihovýchodního Bavorska; 10 325,96 km² a přibližně 1,25 milionu obyvatel. Zahrnuje devět okresů a tři samostatná města Landshut, Passau a Straubing. Krajinu tvoří Dunajské údolí, Weltenburger Enge u Kelheimu, úrodný Gäuboden, zvlněná krajina mezi Isarem a Innem a Bavorský les s národním parkem. Passau leží na soutoku Dunaje, Innu a Ilzu; Landshut je sídlem vlády okrsku. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 48.57, 13.46, zoom 8. Hero fotografie Passau - three rivers.jpg, Pudelek (Marcin Szala), Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.regierung.niederbayern.bayern.de/regierungsbezirk/portraet/index.html ; https://regierung.niederbayern.bayern.de/mam/regierungsbezirkportraet/strukturdaten2025_2026.pdf ; https://www.regierung.niederbayern.bayern.de/regierungsbezirk/erleben/index.html ; https://commons.wikimedia.org/wiki/File:Passau_-_three_rivers.jpg",
+      "created_from": "SEO_SEQUENCE item 1003; seven-language Lower Bavaria regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/niederbayern",
+      "source_file": "seo-pages/places/germany/niederbayern.js"
     }
   ]
 }
