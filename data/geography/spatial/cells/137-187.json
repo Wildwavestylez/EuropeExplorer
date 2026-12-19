@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-chasseral",
+      "name": "Chasseral",
+      "route": "/places/switzerland/chasseral",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.1328,
+        "lon": 7.0588
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chasseral",
+        "de": "Chasseral",
+        "en": "Chasseral",
+        "es": "Chasseral",
+        "fr": "Chasseral",
+        "it": "Chasseral",
+        "nl": "Chasseral"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-delemont",
       "name": "Delémont",
       "route": "/places/switzerland/delemont",

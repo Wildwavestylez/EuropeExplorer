@@ -1,0 +1,73 @@
+{
+  "cell_id": "137-186",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "ch-la-chaux-de-fonds",
+      "name": "La Chaux-de-Fonds",
+      "route": "/places/switzerland/la-chaux-de-fonds",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1023,
+        "lon": 6.8288
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Chaux-de-Fonds",
+        "de": "La Chaux-de-Fonds",
+        "en": "La Chaux-de-Fonds",
+        "es": "La Chaux-de-Fonds",
+        "fr": "La Chaux-de-Fonds",
+        "it": "La Chaux-de-Fonds",
+        "nl": "La Chaux-de-Fonds"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-le-locle",
+      "name": "Le Locle",
+      "route": "/places/switzerland/le-locle",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0533,
+        "lon": 6.7442
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Le Locle",
+        "de": "Le Locle",
+        "en": "Le Locle",
+        "es": "Le Locle",
+        "fr": "Le Locle",
+        "it": "Le Locle",
+        "nl": "Le Locle"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

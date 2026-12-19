@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-lac-neuchatel-vineyards",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-le-locle",
+        "name": "Le Locle",
+        "route": "/places/switzerland/le-locle",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-la-chaux-de-fonds",
+        "name": "La Chaux-de-Fonds",
+        "route": "/places/switzerland/la-chaux-de-fonds",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Areuse-Schlucht",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuenburg",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuenburg",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-le-locle",
+        "name": "Le Locle",
+        "route": "/places/switzerland/le-locle",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Freiburg im Üechtland",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-la-chaux-de-fonds",
+        "name": "La Chaux-de-Fonds",
+        "route": "/places/switzerland/la-chaux-de-fonds",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton of Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-le-locle",
+        "name": "Le Locle",
+        "route": "/places/switzerland/le-locle",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-la-chaux-de-fonds",
+        "name": "La Chaux-de-Fonds",
+        "route": "/places/switzerland/la-chaux-de-fonds",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gargantas del Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantón de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-le-locle",
+        "name": "Le Locle",
+        "route": "/places/switzerland/le-locle",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-la-chaux-de-fonds",
+        "name": "La Chaux-de-Fonds",
+        "route": "/places/switzerland/la-chaux-de-fonds",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Canton de Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-le-locle",
+        "name": "Le Locle",
+        "route": "/places/switzerland/le-locle",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Morat / Murten",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-la-chaux-de-fonds",
+        "name": "La Chaux-de-Fonds",
+        "route": "/places/switzerland/la-chaux-de-fonds",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Cantone di Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-le-locle",
+        "name": "Le Locle",
+        "route": "/places/switzerland/le-locle",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-la-chaux-de-fonds",
+        "name": "La Chaux-de-Fonds",
+        "route": "/places/switzerland/la-chaux-de-fonds",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-kanton-neuchatel",
+        "name": "Kanton Neuchâtel",
+        "route": "/places/switzerland/kanton-neuchatel",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-le-locle",
+        "name": "Le Locle",
+        "route": "/places/switzerland/le-locle",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-la-chaux-de-fonds",
+        "name": "La Chaux-de-Fonds",
+        "route": "/places/switzerland/la-chaux-de-fonds",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      }
+    ]
+  }
+}
