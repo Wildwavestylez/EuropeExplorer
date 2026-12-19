@@ -1014,7 +1014,7 @@ První společně potvrzené destinace v pořadí výroby:
 999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu — PSČ
 1000. Bundesrepublik Deutschland – hlavní stránka Německa jako evropské země a rozcestník pro německé regiony, města a turistické destinace — HOTOVO
 1001. Freistaat Bayern – spolková země Německa s Mnichovem, Alpami, historickými městy, hrady a jezerní krajinou — HOTOVO
-1002. Oberbayern – regionální rozcestník (vládní okrsek Bavorska)
+1002. Oberbayern – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1003. Niederbayern – regionální rozcestník (vládní okrsek Bavorska)
 1004. Oberpfalz – regionální rozcestník (vládní okrsek Bavorska)
 1005. Oberfranken – regionální rozcestník (vládní okrsek Bavorska)
