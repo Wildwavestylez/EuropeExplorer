@@ -1,5 +1,5 @@
 {
-  "registry_version": 1197,
+  "registry_version": 1198,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46694,6 +46694,60 @@
         "https://commons.wikimedia.org/wiki/File:Stein_am_Rhein01.jpg"
       ],
       "editorial_notes": "Historische Stadt im Kanton Schaffhausen am Ausfluss des Rheins aus dem Bodensee. Bekannt für die gut erhaltene Altstadt mit Fachwerkhäusern, Erkern und kunstvoll bemalten Fassaden rund um Rathausplatz; teils aus dem 15. und 16. Jahrhundert. Ehemaliges Benediktinerkloster St. Georgen mit Ursprüngen im 11. Jahrhundert, heute Museum; Burg Hohenklingen über der Stadt, mit Blick Richtung Hegau und Bodensee. Rheinpromenade und Schifffahrt als charakteristische Erlebnisangebote. 1972 erster Wakkerpreis für Ortsbildschutz. Map centre 47.6594,8.8595 zoom 16. Hero image Stein am Rhein01.jpg by Nikater, released into public domain. Sources Switzerland Tourism, Schaffhauserland Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-rheinfall",
+      "name": "Rheinfall",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/rheinfall",
+      "source_file": "seo-pages/places/switzerland/rheinfall.js",
+      "coordinates": {
+        "lat": 47.677,
+        "lon": 8.6151
+      },
+      "parent_id": "ch-schaffhausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rheinfall",
+        "de": "Rheinfall",
+        "en": "Rhine Falls",
+        "es": "Rheinfall",
+        "fr": "Rheinfall",
+        "it": "Cascate del Reno (Rheinfall)",
+        "nl": "Rheinfall"
+      },
+      "aliases": [
+        "Rhine Falls",
+        "Rýnské vodopády",
+        "Rheinfall bei Schaffhausen",
+        "Cascate del Reno"
+      ],
+      "sources": [
+        "https://en.schaffhauserland.ch/region/rheinfall.html",
+        "https://www.myswitzerland.com/en-ch/experiences/the-rhine-falls/",
+        "https://www.rheinfall.ch/en/",
+        "https://data.geo.admin.ch/ch.bafu.bundesinventare-bln/objectsheets/2017revision/nr1412.pdf",
+        "https://commons.wikimedia.org/wiki/File:Rheinfall_-_Rhine_Falls.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní/památková landing page pro Rheinfall u Neuhausenu am Rheinfall a Dachsen, na území kantonů Schaffhausen a Zürich. Rýn zde padá přes vápencový skalní stupeň široký asi 150 m a vysoký 23 m; nejmohutnější vodopád Evropy podle množství vody. Výrazná skála uprostřed, vyhlídky u Schloss Laufen a Schlössli Wörth, lodní přístup. Reprezentativní bod 47.6770, 8.6151, zoom 16. Hero fotografie Rheinfall - Rhine Falls.jpg, Stéphane Olivier Vuille, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Schaffhauserland Tourism, Switzerland Tourism, oficiální Rheinfall, Swiss federal BLN inventory, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 942; seven-locale natural landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1123
