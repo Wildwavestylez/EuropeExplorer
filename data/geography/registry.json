@@ -46801,6 +46801,37 @@
       ],
       "editorial_notes": "Samostatná městská destinace, hlavní město kantonu Schwyz, pod vrcholy Kleiner a Grosser Mythen mezi Vierwaldstättersee a Lauerzersee. Město propůjčilo jméno Švýcarsku a jeho tradičnímu znaku. Aliance Uri, Schwyz a Unterwalden z roku 1291 a vítězství u Morgartenu roku 1315 patří k počátkům konfederace; Bundesbriefmuseum uchovává listinu z roku 1291 a Forum der Schweizer Geschichte prezentuje historii každodenního života. Historické centrum kolem Hauptplatz s pozdně barokním kostelem St. Martin a radnicí, patricijské domy; obecní zdroje uvádějí kompaktní jádro a významné hofstätten. Reprezentativní mapový bod Hauptplatz 47.0209, 8.6532, zoom 16. Hero fotografie Hauptplatz-SZ.jpg, Friedrich-Karl Mohr, CC BY-SA 3.0 Germany, ověřená Commons stránka. Zdroje Switzerland Tourism, Gemeinde Schwyz, Kirchgemeinde Schwyz, Luzern Tourismus, Wikimedia Commons."
     }
+    ,{
+      "id": "ch-einsiedeln",
+      "name": "Einsiedeln",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/einsiedeln",
+      "source_file": "seo-pages/places/switzerland/einsiedeln.js",
+      "coordinates": { "lat": 47.1269, "lon": 8.7513 },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Einsiedeln", "de": "Einsiedeln", "en": "Einsiedeln",
+        "es": "Einsiedeln", "fr": "Einsiedeln", "it": "Einsiedeln", "nl": "Einsiedeln"
+      },
+      "aliases": ["Einsiedeln", "Einsiedeln Abbey town", "Einsiedeln Switzerland", "Wallfahrtsort Einsiedeln"],
+      "sources": [
+        "https://www.myswitzerland.com/en-us/destinations/einsiedeln/",
+        "https://www.myswitzerland.com/en-ch/experiences/photo-spot-einsiedeln-abbey/",
+        "https://www.kloster-einsiedeln.ch/wallfahrt/allgemein/schwarze-madonna",
+        "https://pfadihus-einsiedeln.ch/wordpress/wp-content/uploads/2024/01/Infoguide.pdf",
+        "https://commons.wikimedia.org/wiki/File:Einsiedeln_Abbey.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Einsiedeln v kantonu Schwyz na náhorní plošině nad Sihlsee, významné švýcarské mariánské poutní místo. Klášterní komunita vznikla roku 934; svatý Meinrad zde žil jako poustevník a podle tradice zemřel roku 861. Benediktinské opatství je monumentální barokní komplex, dnešní kostel byl vysvěcen roku 1735 a jeho výzdoba souvisí s bratry Asamovými. Černá Madona je pozdně gotická socha, do kaple Milosti přinesená roku 1466. Klášterní náměstí s Mariánskou fontánou tvoří charakteristické historické centrum. Okolní plošina, Sihlsee (největší švýcarská přehradní nádrž), turistika, cyklistika a zimní sporty doplňují destinaci. Reprezentativní mapový bod klášterního náměstí 47.1269, 8.7513, zoom 16. Hero fotografie Einsiedeln Abbey.jpg, Mark from Edinburgh, Wikimedia Commons, CC BY-SA 2.0; zdrojová stránka ověřena. Zdroje Switzerland Tourism, Kloster Einsiedeln, regionální infoguide a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 944; seven-language city landing page"
+    }
   ],
   "version": 1123
 }
