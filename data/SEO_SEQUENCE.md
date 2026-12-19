@@ -878,7 +878,7 @@ První společně potvrzené destinace v pořadí výroby:
 863. Sursee – historické město na břehu Sempacherského jezera — PSČ
 864. Sempach – středověké město spojené se slavnou švýcarskou bitvou — PSČ
 865. Beromünster – historické městečko s významnou kolegiátní kapitulou a kostelem sv. Michala — PSČ
-866. Kapellbrücke a Wasserturm – ikonický krytý dřevěný most a vodárenská věž, podstránka Luzernu
+866. Kapellbrücke a Wasserturm – ikonický krytý dřevěný most a vodárenská věž, podstránka Luzernu — HOTOVO
 867. Löwendenkmal – slavný Lví památník, podstránka Luzernu
 868. Museggmauer – středověké městské hradby a věže, podstránka Luzernu — PSČ
 869. Altstadt Luzern – historické centrum a malované domy, podstránka Luzernu — PSČ
