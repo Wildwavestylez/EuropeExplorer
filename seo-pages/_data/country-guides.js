@@ -481,7 +481,8 @@ export const COUNTRY_GUIDES = {
     }
   },
 
-  germany:   "code": "DE",
+  germany: {
+    "code": "DE",
     "slug": "/places/germany",
     "schemaName": "Germany",
     "alternateNames": [
@@ -937,5 +938,6 @@ export const COUNTRY_GUIDES = {
         "back": "Terug naar Europe Explorer",
         "tag": "LANDENGIDS DUITSLAND"
       }
-    }
+     }
+  }
 }
