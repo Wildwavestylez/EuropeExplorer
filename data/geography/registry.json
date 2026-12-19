@@ -1,7 +1,7 @@
 {
   "registry_version": 1182,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-19T02:55:00Z",
+  "updated_at": "2026-12-19T03:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -45331,8 +45331,7 @@
         "https://commons.wikimedia.org/wiki/File:Whole_Lion_Monument,_Lucerne,_Switzerland_2024.jpg"
       ],
       "editorial_notes": "Samostatná landmark landing page pod Luzernem. Monument v lokalitě Wey, Luzern; reprezentativní souřadnice 47.0584, 8.31111, map zoom 18. Vznik z iniciativy Karla Pfyffera von Altishofen, návrh Bertela Thorvaldsena, kamenická realizace Lukase Ahorna, dokončeno 1821; připomíná švýcarské gardisty padlé při útoku na Tuilerijský palác 10. srpna 1792. Hero fotografie Whole Lion Monument, Lucerne, Switzerland 2024.jpg od Marco Del Torchio 95, CC0 1.0. Lokální cluster Luzern / landmarks nearest-eight, bez zapojení do globální sítě."
-    }
-    ,
+    },
     {
       "id": "ch-verkehrshaus",
       "name": "Verkehrshaus der Schweiz",
@@ -45345,12 +45344,23 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/verkehrshaus-der-schweiz",
       "source_file": "seo-pages/places/switzerland/verkehrshaus-der-schweiz.js",
-      "coordinates": { "lat": 47.0521, "lon": 8.3359 },
+      "coordinates": {
+        "lat": 47.0521,
+        "lon": 8.3359
+      },
       "parent_id": "ch-luzern",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
         "cs": "Verkehrshaus der Schweiz",
         "de": "Verkehrshaus der Schweiz",
@@ -45360,8 +45370,65 @@
         "it": "Museo svizzero dei trasporti",
         "nl": "Zwitserse Verkehrshaus"
       },
-      "aliases": ["Swiss Museum of Transport", "Verkehrshaus Luzern", "Swiss Transport Museum"],
+      "aliases": [
+        "Swiss Museum of Transport",
+        "Verkehrshaus Luzern",
+        "Swiss Transport Museum"
+      ],
       "editorial_notes": "Landmark child page of Luzern, dedicated to the Swiss Museum of Transport opened in 1959. Located at 47.0521, 8.3359; map zoom 17. Editorial covers rail, road transport, aviation, navigation, communications, planetarium and interactive exhibits. Hero photo: 20240906.Luzern.Verkehrshaus der Schweiz.-022.jpg, Bybbisch94, Wikimedia Commons, CC BY 4.0. Sources: https://www.verkehrshaus.ch/ ; https://commons.wikimedia.org/wiki/File:20240906.Luzern.Verkehrshaus_der_Schweiz.-022.jpg. Local cluster Luzern / landmarks nearest-eight, excluded from global discovery."
+    },
+    {
+      "id": "ch-pilatus",
+      "name": "Pilatus",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/pilatus",
+      "source_file": "seo-pages/places/switzerland/pilatus.js",
+      "coordinates": {
+        "lat": 46.9794,
+        "lon": 8.2536
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pilatus",
+        "de": "Pilatus",
+        "en": "Mount Pilatus",
+        "es": "Monte Pilatus",
+        "fr": "Mont Pilate",
+        "it": "Monte Pilatus",
+        "nl": "Pilatus"
+      },
+      "aliases": [
+        "Pilatus",
+        "Mount Pilatus",
+        "Monte Pilatus",
+        "Mont Pilate",
+        "Pilatus massif",
+        "Pilatus mountain"
+      ],
+      "sources": [
+        "https://www.pilatus.ch/en",
+        "https://www.myswitzerland.com/en-ch/destinations/pilatus/",
+        "https://commons.wikimedia.org/wiki/File:2017-05-04_View_from_Mount_Pilatus.jpg"
+      ],
+      "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Pilatus je horský masiv nad Vierwaldstättersee; nejvyšší bod Tomlishorn dosahuje 2 128 m. Významná vyhlídková oblast s historickou ozubnicovou železnicí Alpnachstad–Pilatus Kulm (otevřena 1889, max. sklon kolem 48 %) a lanovkami z Kriens přes Fräkmüntegg. Místní legendy spojovaly horu s draky a Pontiem Pilátem. Reprezentativní mapový bod vrcholové oblasti 46.9794, 8.2536, zoom 15. Hero foto: 2017-05-04 View from Mount Pilatus.jpg, Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Pilatus Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globálního nearest-eight a zapojit do lokálního landmarks graph."
     }
   ],
   "version": 1120
