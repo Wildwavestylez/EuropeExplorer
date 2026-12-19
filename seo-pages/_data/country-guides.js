@@ -481,4 +481,461 @@ export const COUNTRY_GUIDES = {
     }
   },
 
+  germany:   "code": "DE",
+    "slug": "/places/germany",
+    "schemaName": "Germany",
+    "alternateNames": [
+      "Federal Republic of Germany",
+      "Bundesrepublik Deutschland",
+      "Deutschland"
+    ],
+    "center": {
+      "lat": 51.1657,
+      "lon": 10.4515,
+      "zoom": 6
+    },
+    "regions": [
+      {
+        "names": {
+          "cs": "Baden-Württemberg",
+          "de": "Bádensko-Württembersko",
+          "en": "Baden-Württemberg",
+          "es": "Baden-Württemberg",
+          "fr": "Bade-Wurtemberg",
+          "it": "Baden-Württemberg",
+          "nl": "Baden-Württemberg"
+        },
+        "descriptions": {
+          "cs": "Černý les, Bodamské jezero, Heidelberg a průmyslová města.",
+          "de": "Černý les, Bodamské jezero, Heidelberg a průmyslová města.",
+          "en": "Černý les, Bodamské jezero, Heidelberg a průmyslová města.",
+          "es": "Černý les, Bodamské jezero, Heidelberg a průmyslová města.",
+          "fr": "Černý les, Bodamské jezero, Heidelberg a průmyslová města.",
+          "it": "Černý les, Bodamské jezero, Heidelberg a průmyslová města.",
+          "nl": "Černý les, Bodamské jezero, Heidelberg a průmyslová města."
+        }
+      },
+      {
+        "names": {
+          "cs": "Bayern",
+          "de": "Bavorsko",
+          "en": "Bavaria",
+          "es": "Baviera",
+          "fr": "Bavière",
+          "it": "Baviera",
+          "nl": "Beieren"
+        },
+        "descriptions": {
+          "cs": "Alpy, Mnichov, Franky, jezera a podhůří.",
+          "de": "Alpy, Mnichov, Franky, jezera a podhůří.",
+          "en": "Alpy, Mnichov, Franky, jezera a podhůří.",
+          "es": "Alpy, Mnichov, Franky, jezera a podhůří.",
+          "fr": "Alpy, Mnichov, Franky, jezera a podhůří.",
+          "it": "Alpy, Mnichov, Franky, jezera a podhůří.",
+          "nl": "Alpy, Mnichov, Franky, jezera a podhůří."
+        }
+      },
+      {
+        "names": {
+          "cs": "Berlin",
+          "de": "Berlín",
+          "en": "Berlin",
+          "es": "Berlín",
+          "fr": "Berlin",
+          "it": "Berlino",
+          "nl": "Berlijn"
+        },
+        "descriptions": {
+          "cs": "Hlavní město, městský stát a kulturní metropole.",
+          "de": "Hlavní město, městský stát a kulturní metropole.",
+          "en": "Hlavní město, městský stát a kulturní metropole.",
+          "es": "Hlavní město, městský stát a kulturní metropole.",
+          "fr": "Hlavní město, městský stát a kulturní metropole.",
+          "it": "Hlavní město, městský stát a kulturní metropole.",
+          "nl": "Hlavní město, městský stát a kulturní metropole."
+        }
+      },
+      {
+        "names": {
+          "cs": "Brandenburg",
+          "de": "Braniborsko",
+          "en": "Brandenburg",
+          "es": "Brandeburgo",
+          "fr": "Brandebourg",
+          "it": "Brandeburgo",
+          "nl": "Brandenburg"
+        },
+        "descriptions": {
+          "cs": "Potsdam, lesy, jezera a krajina kolem Berlína.",
+          "de": "Potsdam, lesy, jezera a krajina kolem Berlína.",
+          "en": "Potsdam, lesy, jezera a krajina kolem Berlína.",
+          "es": "Potsdam, lesy, jezera a krajina kolem Berlína.",
+          "fr": "Potsdam, lesy, jezera a krajina kolem Berlína.",
+          "it": "Potsdam, lesy, jezera a krajina kolem Berlína.",
+          "nl": "Potsdam, lesy, jezera a krajina kolem Berlína."
+        }
+      },
+      {
+        "names": {
+          "cs": "Bremen",
+          "de": "Brémy",
+          "en": "Bremen",
+          "es": "Bremen",
+          "fr": "Brême",
+          "it": "Brema",
+          "nl": "Bremen"
+        },
+        "descriptions": {
+          "cs": "Hanzovní město a městský stát s Bremerhavenem.",
+          "de": "Hanzovní město a městský stát s Bremerhavenem.",
+          "en": "Hanzovní město a městský stát s Bremerhavenem.",
+          "es": "Hanzovní město a městský stát s Bremerhavenem.",
+          "fr": "Hanzovní město a městský stát s Bremerhavenem.",
+          "it": "Hanzovní město a městský stát s Bremerhavenem.",
+          "nl": "Hanzovní město a městský stát s Bremerhavenem."
+        }
+      },
+      {
+        "names": {
+          "cs": "Hamburg",
+          "de": "Hamburk",
+          "en": "Hamburg",
+          "es": "Hamburgo",
+          "fr": "Hambourg",
+          "it": "Amburgo",
+          "nl": "Hamburg"
+        },
+        "descriptions": {
+          "cs": "Hanzovní přístav, Labe a městský stát.",
+          "de": "Hanzovní přístav, Labe a městský stát.",
+          "en": "Hanzovní přístav, Labe a městský stát.",
+          "es": "Hanzovní přístav, Labe a městský stát.",
+          "fr": "Hanzovní přístav, Labe a městský stát.",
+          "it": "Hanzovní přístav, Labe a městský stát.",
+          "nl": "Hanzovní přístav, Labe a městský stát."
+        }
+      },
+      {
+        "names": {
+          "cs": "Hessen",
+          "de": "Hesensko",
+          "en": "Hesse",
+          "es": "Hesse",
+          "fr": "Hesse",
+          "it": "Assia",
+          "nl": "Hessen"
+        },
+        "descriptions": {
+          "cs": "Frankfurt, finanční centrum, Taunus a historická města.",
+          "de": "Frankfurt, finanční centrum, Taunus a historická města.",
+          "en": "Frankfurt, finanční centrum, Taunus a historická města.",
+          "es": "Frankfurt, finanční centrum, Taunus a historická města.",
+          "fr": "Frankfurt, finanční centrum, Taunus a historická města.",
+          "it": "Frankfurt, finanční centrum, Taunus a historická města.",
+          "nl": "Frankfurt, finanční centrum, Taunus a historická města."
+        }
+      },
+      {
+        "names": {
+          "cs": "Mecklenburg-Vorpommern",
+          "de": "Meklenbursko-Přední Pomořansko",
+          "en": "Mecklenburg-Western Pomerania",
+          "es": "Mecklemburgo-Pomerania Occidental",
+          "fr": "Mecklembourg-Poméranie-Occidentale",
+          "it": "Meclemburgo-Pomerania Anteriore",
+          "nl": "Mecklenburg-Voor-Pommeren"
+        },
+        "descriptions": {
+          "cs": "Baltské pobřeží, ostrovy, jezera a hanzovní města.",
+          "de": "Baltské pobřeží, ostrovy, jezera a hanzovní města.",
+          "en": "Baltské pobřeží, ostrovy, jezera a hanzovní města.",
+          "es": "Baltské pobřeží, ostrovy, jezera a hanzovní města.",
+          "fr": "Baltské pobřeží, ostrovy, jezera a hanzovní města.",
+          "it": "Baltské pobřeží, ostrovy, jezera a hanzovní města.",
+          "nl": "Baltské pobřeží, ostrovy, jezera a hanzovní města."
+        }
+      },
+      {
+        "names": {
+          "cs": "Niedersachsen",
+          "de": "Dolní Sasko",
+          "en": "Lower Saxony",
+          "es": "Baja Sajonia",
+          "fr": "Basse-Saxe",
+          "it": "Bassa Sassonia",
+          "nl": "Nedersaksen"
+        },
+        "descriptions": {
+          "cs": "Severomořské pobřeží, Lüneburské vřesoviště a Hannover.",
+          "de": "Severomořské pobřeží, Lüneburské vřesoviště a Hannover.",
+          "en": "Severomořské pobřeží, Lüneburské vřesoviště a Hannover.",
+          "es": "Severomořské pobřeží, Lüneburské vřesoviště a Hannover.",
+          "fr": "Severomořské pobřeží, Lüneburské vřesoviště a Hannover.",
+          "it": "Severomořské pobřeží, Lüneburské vřesoviště a Hannover.",
+          "nl": "Severomořské pobřeží, Lüneburské vřesoviště a Hannover."
+        }
+      },
+      {
+        "names": {
+          "cs": "Nordrhein-Westfalen",
+          "de": "Severní Porýní-Vestfálsko",
+          "en": "North Rhine-Westphalia",
+          "es": "Renania del Norte-Westfalia",
+          "fr": "Rhénanie-du-Nord-Westphalie",
+          "it": "Renania Settentrionale-Vestfalia",
+          "nl": "Noordrijn-Westfalen"
+        },
+        "descriptions": {
+          "cs": "Porýní, průmyslové dědictví Porúří a Kolín nad Rýnem.",
+          "de": "Porýní, průmyslové dědictví Porúří a Kolín nad Rýnem.",
+          "en": "Porýní, průmyslové dědictví Porúří a Kolín nad Rýnem.",
+          "es": "Porýní, průmyslové dědictví Porúří a Kolín nad Rýnem.",
+          "fr": "Porýní, průmyslové dědictví Porúří a Kolín nad Rýnem.",
+          "it": "Porýní, průmyslové dědictví Porúří a Kolín nad Rýnem.",
+          "nl": "Porýní, průmyslové dědictví Porúří a Kolín nad Rýnem."
+        }
+      },
+      {
+        "names": {
+          "cs": "Rheinland-Pfalz",
+          "de": "Porýní-Falc",
+          "en": "Rhineland-Palatinate",
+          "es": "Renania-Palatinado",
+          "fr": "Rhénanie-Palatinat",
+          "it": "Renania-Palatinato",
+          "nl": "Rijnland-Palts"
+        },
+        "descriptions": {
+          "cs": "Rýnské a moselské údolí, hrady a vinařská krajina.",
+          "de": "Rýnské a moselské údolí, hrady a vinařská krajina.",
+          "en": "Rýnské a moselské údolí, hrady a vinařská krajina.",
+          "es": "Rýnské a moselské údolí, hrady a vinařská krajina.",
+          "fr": "Rýnské a moselské údolí, hrady a vinařská krajina.",
+          "it": "Rýnské a moselské údolí, hrady a vinařská krajina.",
+          "nl": "Rýnské a moselské údolí, hrady a vinařská krajina."
+        }
+      },
+      {
+        "names": {
+          "cs": "Saarland",
+          "de": "Sársko",
+          "en": "Saarland",
+          "es": "Sarre",
+          "fr": "Sarre",
+          "it": "Saarland",
+          "nl": "Saarland"
+        },
+        "descriptions": {
+          "cs": "Saarské údolí a francouzsko-německé pohraničí.",
+          "de": "Saarské údolí a francouzsko-německé pohraničí.",
+          "en": "Saarské údolí a francouzsko-německé pohraničí.",
+          "es": "Saarské údolí a francouzsko-německé pohraničí.",
+          "fr": "Saarské údolí a francouzsko-německé pohraničí.",
+          "it": "Saarské údolí a francouzsko-německé pohraničí.",
+          "nl": "Saarské údolí a francouzsko-německé pohraničí."
+        }
+      },
+      {
+        "names": {
+          "cs": "Sachsen",
+          "de": "Sasko",
+          "en": "Saxony",
+          "es": "Sajonia",
+          "fr": "Saxe",
+          "it": "Sassonia",
+          "nl": "Saksen"
+        },
+        "descriptions": {
+          "cs": "Drážďany, Lipsko, Krušné hory a Labské pískovce.",
+          "de": "Drážďany, Lipsko, Krušné hory a Labské pískovce.",
+          "en": "Drážďany, Lipsko, Krušné hory a Labské pískovce.",
+          "es": "Drážďany, Lipsko, Krušné hory a Labské pískovce.",
+          "fr": "Drážďany, Lipsko, Krušné hory a Labské pískovce.",
+          "it": "Drážďany, Lipsko, Krušné hory a Labské pískovce.",
+          "nl": "Drážďany, Lipsko, Krušné hory a Labské pískovce."
+        }
+      },
+      {
+        "names": {
+          "cs": "Sachsen-Anhalt",
+          "de": "Sasko-Anhaltsko",
+          "en": "Saxony-Anhalt",
+          "es": "Sajonia-Anhalt",
+          "fr": "Saxe-Anhalt",
+          "it": "Sassonia-Anhalt",
+          "nl": "Saksen-Anhalt"
+        },
+        "descriptions": {
+          "cs": "Magdeburg, Lutherova města a románské památky.",
+          "de": "Magdeburg, Lutherova města a románské památky.",
+          "en": "Magdeburg, Lutherova města a románské památky.",
+          "es": "Magdeburg, Lutherova města a románské památky.",
+          "fr": "Magdeburg, Lutherova města a románské památky.",
+          "it": "Magdeburg, Lutherova města a románské památky.",
+          "nl": "Magdeburg, Lutherova města a románské památky."
+        }
+      },
+      {
+        "names": {
+          "cs": "Schleswig-Holstein",
+          "de": "Šlesvicko-Holštýnsko",
+          "en": "Schleswig-Holstein",
+          "es": "Schleswig-Holstein",
+          "fr": "Schleswig-Holstein",
+          "it": "Schleswig-Holstein",
+          "nl": "Sleeswijk-Holstein"
+        },
+        "descriptions": {
+          "cs": "Mezi Severním a Baltským mořem, ostrovy a Kiel.",
+          "de": "Mezi Severním a Baltským mořem, ostrovy a Kiel.",
+          "en": "Mezi Severním a Baltským mořem, ostrovy a Kiel.",
+          "es": "Mezi Severním a Baltským mořem, ostrovy a Kiel.",
+          "fr": "Mezi Severním a Baltským mořem, ostrovy a Kiel.",
+          "it": "Mezi Severním a Baltským mořem, ostrovy a Kiel.",
+          "nl": "Mezi Severním a Baltským mořem, ostrovy a Kiel."
+        }
+      },
+      {
+        "names": {
+          "cs": "Thüringen",
+          "de": "Durynsko",
+          "en": "Thuringia",
+          "es": "Turingia",
+          "fr": "Thuringe",
+          "it": "Turingia",
+          "nl": "Thüringen"
+        },
+        "descriptions": {
+          "cs": "Erfurt, Výmar, Durynský les a kulturní dědictví.",
+          "de": "Erfurt, Výmar, Durynský les a kulturní dědictví.",
+          "en": "Erfurt, Výmar, Durynský les a kulturní dědictví.",
+          "es": "Erfurt, Výmar, Durynský les a kulturní dědictví.",
+          "fr": "Erfurt, Výmar, Durynský les a kulturní dědictví.",
+          "it": "Erfurt, Výmar, Durynský les a kulturní dědictví.",
+          "nl": "Erfurt, Výmar, Durynský les a kulturní dědictví."
+        }
+      }
+    ],
+    "places": [],
+    "locales": {
+      "cs": {
+        "locale": "cs_DE",
+        "name": "Německo",
+        "breadcrumb": "Německo",
+        "title": "Německo – od Severního a Baltského moře po Alpy | Europe Explorer",
+        "description": "Objevujte Německo: 16 spolkových zemí, hanzovní přístavy, historická města, říční údolí, lesy i alpské vrcholy.",
+        "kicker": "Země mnoha krajin a regionálních příběhů",
+        "hook": "Německo se nedá poznat z jediného města ani jedné krajiny. Na severu se otevírá pobřeží Severního a Baltského moře, středem země procházejí zalesněná pohoří, řeky a historická města a na jihu vystupují Alpy. Berlín připomíná proměny evropských dějin, Hamburk a Brémy hanzovní obchod, Drážďany a Výmar kulturní tradice a údolí Rýna a Mosely hrady, vinice i stará sídla. Federální republika se skládá ze 16 spolkových zemí, které mají vlastní správu i výraznou regionální identitu. Po sjednocení roku 1990 se v jedné zemi znovu spojily různé historické zkušenosti a krajiny od pobřeží až k horám.",
+        "support": "Mapa Europe Exploreru propojuje velká města s historickými sídly, přírodními oblastmi, řekami a dalšími místy napříč Německem.",
+        "cta": "Prozkoumat Německo na mapě",
+        "regionHeading": "Šestnáct spolkových zemí",
+        "regionIntro": "Německo je federální stát tvořený 16 spolkovými zeměmi. Tři z nich — Berlín, Hamburk a Brémy — jsou městské státy; ostatní propojují vlastní regionální centra, přírodní krajinu a historické tradice.",
+        "placesHeading": "Města a krajiny pro první objevování",
+        "placesIntro": "Výběr představuje známé kulturní a přírodní cíle. U míst bez samostatné stránky Europe Exploreru jde o informační tipy, nikoli o odkazy.",
+        "back": "Zpět na Europe Explorer",
+        "tag": "PRŮVODCE NĚMECKEM"
+      },
+      "de": {
+        "locale": "de_DE",
+        "name": "Deutschland",
+        "breadcrumb": "Deutschland",
+        "title": "Deutschland – von Nord- und Ostsee bis zu den Alpen | Europe Explorer",
+        "description": "Entdecken Sie Deutschland: 16 Bundesländer, Hansestädte, historische Orte, Flusstäler, Wälder und alpine Gipfel.",
+        "kicker": "Ein Land voller Landschaften und regionaler Geschichten",
+        "hook": "Deutschland lässt sich weder durch eine einzige Stadt noch durch eine einzige Landschaft beschreiben. Im Norden liegen die Küsten von Nord- und Ostsee, im Landesinneren ziehen sich bewaldete Mittelgebirge, Flüsse und historische Städte durch das Land, und im Süden steigen die Alpen auf. Berlin erzählt von den Wendungen europäischer Geschichte, Hamburg und Bremen von der Hanse, Dresden und Weimar von kulturellen Traditionen und die Täler von Rhein und Mosel von Burgen, Weinbergen und alten Siedlungen. Die Bundesrepublik besteht aus 16 Ländern mit eigenen Verwaltungen und ausgeprägten regionalen Identitäten. Seit der Wiedervereinigung 1990 vereint das Land unterschiedliche historische Erfahrungen und Landschaften vom Meer bis zu den Bergen.",
+        "support": "Die Europe-Explorer-Karte verbindet große Städte mit historischen Orten, Naturlandschaften, Flüssen und weiteren Zielen in ganz Deutschland.",
+        "cta": "Deutschland auf der Karte entdecken",
+        "regionHeading": "Die 16 Bundesländer",
+        "regionIntro": "Deutschland ist ein Bundesstaat mit 16 Ländern. Berlin, Hamburg und Bremen sind Stadtstaaten; die übrigen Länder verbinden eigene regionale Zentren, Landschaften und historische Traditionen.",
+        "placesHeading": "Städte und Landschaften für den Einstieg",
+        "placesIntro": "Die Auswahl stellt bekannte Kultur- und Naturziele vor. Orte ohne eigene Europe-Explorer-Seite sind informative Tipps, keine Links.",
+        "back": "Zurück zu Europe Explorer",
+        "tag": "DEUTSCHLAND-GUIDE"
+      },
+      "en": {
+        "locale": "en_DE",
+        "name": "Germany",
+        "breadcrumb": "Germany",
+        "title": "Germany – from the North and Baltic Seas to the Alps | Europe Explorer",
+        "description": "Discover Germany’s 16 federal states, Hanseatic ports, historic cities, river valleys, forests and Alpine peaks.",
+        "kicker": "A country of varied landscapes and regional stories",
+        "hook": "Germany cannot be understood through a single city or landscape. In the north, the North Sea and Baltic coasts open out; across the centre, wooded uplands, rivers and historic towns shape the country; and in the south, the Alps rise toward the borderlands. Berlin reflects the changing course of European history, Hamburg and Bremen recall Hanseatic trade, Dresden and Weimar carry cultural traditions, while the Rhine and Moselle valleys are lined with castles, vineyards and old settlements. The Federal Republic is made up of 16 states, each with its own administration and distinctive regional identity. Reunification in 1990 brought different historical experiences and landscapes together again, from the coast to the mountains.",
+        "support": "The Europe Explorer map links major cities with historic towns, natural landscapes, rivers and other places across Germany.",
+        "cta": "Explore Germany on the map",
+        "regionHeading": "Germany’s 16 federal states",
+        "regionIntro": "Germany is a federal republic of 16 states. Berlin, Hamburg and Bremen are city-states; the others bring together their own regional centres, landscapes and traditions.",
+        "placesHeading": "Cities and landscapes to begin exploring",
+        "placesIntro": "This selection introduces well-known cultural and natural destinations. Places without their own Europe Explorer page are informative suggestions, not links.",
+        "back": "Back to Europe Explorer",
+        "tag": "GERMANY COUNTRY GUIDE"
+      },
+      "es": {
+        "locale": "es_DE",
+        "name": "Alemania",
+        "breadcrumb": "Alemania",
+        "title": "Alemania – del mar del Norte y Báltico a los Alpes | Europe Explorer",
+        "description": "Descubre Alemania: 16 estados federados, puertos hanseáticos, ciudades históricas, valles fluviales, bosques y cumbres alpinas.",
+        "kicker": "Un país de paisajes diversos e historias regionales",
+        "hook": "Alemania no se entiende a través de una sola ciudad ni de un único paisaje. Al norte se abren las costas del mar del Norte y del Báltico; en el centro se suceden montañas boscosas, ríos y ciudades históricas; y al sur se elevan los Alpes. Berlín refleja los cambios de la historia europea, Hamburgo y Bremen recuerdan el comercio hanseático, Dresde y Weimar las tradiciones culturales, y los valles del Rin y del Mosela reúnen castillos, viñedos y antiguos asentamientos. La República Federal está formada por 16 estados federados, cada uno con administración e identidad regional propias. La reunificación de 1990 volvió a unir experiencias históricas y paisajes diversos, desde la costa hasta las montañas.",
+        "support": "El mapa de Europe Explorer conecta grandes ciudades con localidades históricas, espacios naturales, ríos y otros destinos de Alemania.",
+        "cta": "Explorar Alemania en el mapa",
+        "regionHeading": "Los 16 estados federados",
+        "regionIntro": "Alemania es una república federal de 16 estados. Berlín, Hamburgo y Bremen son ciudades-estado; los demás reúnen centros regionales, paisajes y tradiciones propias.",
+        "placesHeading": "Ciudades y paisajes para empezar",
+        "placesIntro": "Esta selección presenta destinos culturales y naturales conocidos. Los lugares sin página propia de Europe Explorer son sugerencias informativas, no enlaces.",
+        "back": "Volver a Europe Explorer",
+        "tag": "GUÍA DE ALEMANIA"
+      },
+      "fr": {
+        "locale": "fr_DE",
+        "name": "Allemagne",
+        "breadcrumb": "Allemagne",
+        "title": "Allemagne – de la mer du Nord et Baltique aux Alpes | Europe Explorer",
+        "description": "Découvrez l’Allemagne : 16 Länder, ports hanséatiques, villes historiques, vallées fluviales, forêts et sommets alpins.",
+        "kicker": "Un pays aux paysages variés et aux identités régionales",
+        "hook": "L’Allemagne ne se résume ni à une seule ville ni à un paysage unique. Au nord s’étendent les côtes de la mer du Nord et de la Baltique ; au centre, des massifs boisés, des fleuves et des villes historiques traversent le territoire ; au sud, les Alpes s’élèvent vers les frontières. Berlin évoque les tournants de l’histoire européenne, Hambourg et Brême le commerce hanséatique, Dresde et Weimar les traditions culturelles, tandis que les vallées du Rhin et de la Moselle mêlent châteaux, vignobles et anciennes cités. La République fédérale compte 16 Länder, chacun doté de son administration et d’une identité régionale marquée. La réunification de 1990 a rassemblé à nouveau des expériences historiques et des paysages différents, du littoral aux montagnes.",
+        "support": "La carte Europe Explorer relie les grandes villes aux sites historiques, espaces naturels, fleuves et autres destinations d’Allemagne.",
+        "cta": "Explorer l’Allemagne sur la carte",
+        "regionHeading": "Les 16 Länder allemands",
+        "regionIntro": "L’Allemagne est une république fédérale composée de 16 Länder. Berlin, Hambourg et Brême sont des villes-États ; les autres réunissent leurs propres centres régionaux, paysages et traditions.",
+        "placesHeading": "Villes et paysages pour commencer",
+        "placesIntro": "Cette sélection présente des destinations culturelles et naturelles connues. Les lieux sans page Europe Explorer propre sont des suggestions informatives, pas des liens.",
+        "back": "Retour à Europe Explorer",
+        "tag": "GUIDE DE L’ALLEMAGNE"
+      },
+      "it": {
+        "locale": "it_DE",
+        "name": "Germania",
+        "breadcrumb": "Germania",
+        "title": "Germania – dal Mare del Nord e Baltico alle Alpi | Europe Explorer",
+        "description": "Scopri la Germania: 16 Länder, porti anseatici, città storiche, valli fluviali, foreste e cime alpine.",
+        "kicker": "Un paese di paesaggi diversi e storie regionali",
+        "hook": "La Germania non si racconta attraverso una sola città o un unico paesaggio. A nord si aprono le coste del Mare del Nord e del Baltico; al centro si alternano rilievi boscosi, fiumi e città storiche; a sud si innalzano le Alpi. Berlino riflette le svolte della storia europea, Amburgo e Brema ricordano il commercio anseatico, Dresda e Weimar le tradizioni culturali, mentre le valli del Reno e della Mosella raccolgono castelli, vigneti e antichi centri. La Repubblica federale è composta da 16 Länder, ciascuno con amministrazione e identità regionale proprie. La riunificazione del 1990 ha riunito nuovamente esperienze storiche e paesaggi diversi, dalla costa alle montagne.",
+        "support": "La mappa Europe Explorer collega le grandi città a centri storici, paesaggi naturali, fiumi e altre destinazioni in Germania.",
+        "cta": "Esplora la Germania sulla mappa",
+        "regionHeading": "I 16 Länder tedeschi",
+        "regionIntro": "La Germania è una repubblica federale composta da 16 Länder. Berlino, Amburgo e Brema sono città-stato; gli altri riuniscono centri regionali, paesaggi e tradizioni proprie.",
+        "placesHeading": "Città e paesaggi da cui iniziare",
+        "placesIntro": "Questa selezione presenta destinazioni culturali e naturali note. I luoghi senza una pagina Europe Explorer propria sono suggerimenti informativi, non link.",
+        "back": "Torna a Europe Explorer",
+        "tag": "GUIDA DELLA GERMANIA"
+      },
+      "nl": {
+        "locale": "nl_DE",
+        "name": "Duitsland",
+        "breadcrumb": "Duitsland",
+        "title": "Duitsland – van Noord- en Oostzee tot de Alpen | Europe Explorer",
+        "description": "Ontdek Duitsland: 16 deelstaten, Hanzesteden, historische plaatsen, rivierdalen, bossen en Alpentoppen.",
+        "kicker": "Een land van uiteenlopende landschappen en regionale verhalen",
+        "hook": "Duitsland laat zich niet door één stad of één landschap beschrijven. In het noorden liggen de kusten van de Noordzee en Oostzee; in het midden lopen beboste middelgebergten, rivieren en historische steden door het land; in het zuiden rijzen de Alpen op. Berlijn weerspiegelt de wendingen van de Europese geschiedenis, Hamburg en Bremen herinneren aan de Hanzehandel, Dresden en Weimar aan culturele tradities en de dalen van Rijn en Moezel aan kastelen, wijngaarden en oude nederzettingen. De Bondsrepubliek bestaat uit 16 deelstaten, elk met een eigen bestuur en sterke regionale identiteit. Door de hereniging in 1990 kwamen verschillende historische ervaringen en landschappen opnieuw samen, van kust tot bergen.",
+        "support": "De Europe Explorer-kaart verbindt grote steden met historische plaatsen, natuurgebieden, rivieren en andere bestemmingen in heel Duitsland.",
+        "cta": "Ontdek Duitsland op de kaart",
+        "regionHeading": "De 16 Duitse deelstaten",
+        "regionIntro": "Duitsland is een federale republiek met 16 deelstaten. Berlijn, Hamburg en Bremen zijn stadsstaten; de overige hebben eigen regionale centra, landschappen en tradities.",
+        "placesHeading": "Steden en landschappen om mee te beginnen",
+        "placesIntro": "Deze selectie introduceert bekende culturele en natuurlijke bestemmingen. Plaatsen zonder eigen Europe Explorer-pagina zijn informatieve tips, geen links.",
+        "back": "Terug naar Europe Explorer",
+        "tag": "LANDENGIDS DUITSLAND"
+      }
+    }
 }
