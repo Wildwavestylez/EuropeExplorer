@@ -1,5 +1,5 @@
 {
-  "registry_version": 1225,
+  "registry_version": 1226,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48577,6 +48577,59 @@
       ],
       "editorial_notes": "Významný románský kostel Zürichu s charakteristickým dvojvěžím; místo spojené s působením Ulricha Zwingliho a švýcarskou reformací. Krypta, chórová vitráž Augusta Giacomettiho, moderní okna Sigmara Polkeho a věž Karlsturm s vyhlídkou. Samostatná památková stránka v lokálním landmark clusteru města Zürich, ne globální síť.",
       "created_from": "SEO_SEQUENCE.md item 993; localized landmark landing page"
+    },
+    {
+      "id": "ch-schweizerisches-nationalmuseum",
+      "name": "Schweizerisches Nationalmuseum",
+      "country_code": "CH",
+      "type": "museum",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/schweizerisches-nationalmuseum",
+      "source_file": "seo-pages/places/switzerland/schweizerisches-nationalmuseum.js",
+      "coordinates": {
+        "lat": 47.3792,
+        "lon": 8.54
+      },
+      "parent_id": "ch-zurich",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Švýcarské národní muzeum",
+        "de": "Schweizerisches Nationalmuseum",
+        "en": "Swiss National Museum",
+        "es": "Museo Nacional Suizo",
+        "fr": "Musée national suisse",
+        "it": "Museo nazionale svizzero",
+        "nl": "Zwitsers Nationaal Museum"
+      },
+      "aliases": [
+        "Schweizerisches Nationalmuseum",
+        "Landesmuseum Zürich",
+        "Swiss National Museum Zurich",
+        "National Museum Zurich",
+        "Museo Nacional Suizo"
+      ],
+      "sources": [
+        "https://www.landesmuseum.ch/en/about-us/history",
+        "https://www.landesmuseum.ch/en/your-visit",
+        "https://www.nationalmuseum.ch/en",
+        "https://commons.wikimedia.org/wiki/File:Landesmuseum_Z%C3%BCrich_aus_der_Luft.jpg"
+      ],
+      "editorial_notes": "Samostatná sedmijazyčná museum landing page v lokálním landmark clusteru Zürichu. Landesmuseum Zürich otevřelo roku 1898 po rozhodnutí, že Zürich bude sídlem národního muzea (1891); architekt Gustav Gull spojil historické formy do hradní siluety. Přístavba Christ & Gantenbein byla otevřena roku 2016. Muzeum představuje historii Švýcarska od archeologie po současnost, šest stálých expozic a přibližně osm dočasných výstav ročně; kolekce přesahuje 870 000 předmětů ve 14 skupinách. Mapa: Museumstrasse 2 / Platzspitz, 47.3792, 8.5400, zoom 17. Hero photo Landesmuseum Zürich aus der Luft.jpg, Swissnationalmuseum, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Swiss National Museum, Landesmuseum Zürich, Wikimedia Commons."
     }
   ],
   "version": 1220
