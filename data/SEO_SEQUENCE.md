@@ -896,7 +896,7 @@ První společně potvrzené destinace v pořadí výroby:
 881. Schloss Meggenhorn – romantický zámek a park na břehu Lucernského jezera — PSČ
 882. Schloss Wyher – vodní zámek s historickým areálem u Ettiswilu — PSČ
 883. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou — PSČ
-884. Neuchâtel – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
+884. Neuchâtel – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami — HOTOVO
 885. La Chaux-de-Fonds – hodinářské město UNESCO a rodiště Le Corbusiera
 886. Le Locle – historické hodinářské město UNESCO
 887. Le Landeron – zachovalé středověké městečko s historickým centrem — PSČ
