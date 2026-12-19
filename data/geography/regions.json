@@ -3857,6 +3857,63 @@
       "indexing_status": "unknown",
       "route": "/places/germany/unterfranken",
       "source_file": "seo-pages/places/germany/unterfranken.js"
+    },
+    {
+      "id": "de-schwaben",
+      "name": "Regierungsbezirk Schwaben",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Švábsko",
+        "de": "Schwaben",
+        "en": "Swabia",
+        "es": "Suabia",
+        "fr": "Souabe",
+        "it": "Svevia",
+        "nl": "Zwaben"
+      },
+      "aliases": [
+        "Schwaben",
+        "Swabia",
+        "Suabia",
+        "Souabe",
+        "Svevia",
+        "Zwaben",
+        "Regierungsbezirk Schwaben",
+        "Bayerisch-Schwaben"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          9.5,
+          47.25,
+          12.2,
+          49.8
+        ]
+      },
+      "editorial_notes": "Bayerischer Regierungsbezirk im Südwesten mit rund 9.992 km² und etwa 1,93 Millionen Einwohnern (2024); zehn Landkreise und vier kreisfreie Städte Augsburg, Kaufbeuren, Kempten und Memmingen. Augsburg ist das urbane Zentrum und besitzt ein seit 2019 UNESCO-gelistetes historisches Wassermanagement-System aus Kanälen, Wassertürmen, Brunnen und technischen Anlagen. Im Norden liegt das Ries mit seiner Meteoriteneinschlagstruktur und Nördlingens begehbarer mittelalterlicher Stadtmauer; die Donau durchzieht die nördlichen Landschaften. Südlich prägen Lech und Iller, Voralpenland, Seen und Allgäu den Bezirk. Füssen, Kempten, Oberstdorf, Lindau am Bodensee und weitere Orte zeigen die Vielfalt zwischen Stadtgeschichte und Alpenlandschaft. Regionale Übersichtsseite, keine Behauptung vollständiger POI-Abdeckung. Kartenmittelpunkt 48.37, 10.90, Zoom 8. Hero-Foto Wassertürme am Roten Tor in Augsburg, Regio Augsburg Tourismus GmbH, Fotograf Christine Pemsl, VRT Wikimedia freier Nutzung. Quellen: Regierung von Schwaben https://www.regierung.schwaben.bayern.de/regierungsbezirk/ ; https://www.bezirk-schwaben.de/bezirk/bezirk-schwaben-was-ist-das/gebiet-und-behoerde ; https://www.bayerisch-schwaben.de/region-highlights/region-naturraeume ; https://erlebe.bayern/guide/allgaeu-bayerisch-schwaben ; https://commons.wikimedia.org/wiki/File:Wassert%C3%BCrme3,_Foto_Christine_Pemsl.jpg",
+      "created_from": "SEO_SEQUENCE item 1008; seven-language Swabia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwaben",
+      "source_file": "seo-pages/places/germany/schwaben.js"
     }
   ]
 }
