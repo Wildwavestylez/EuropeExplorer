@@ -3517,6 +3517,62 @@
       "indexing_status": "unknown",
       "route": "/places/germany/bayern",
       "source_file": "seo-pages/places/germany/bayern.js"
+    },
+    {
+      "id": "de-oberbayern",
+      "name": "Regierungsbezirk Oberbayern",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Bavorsko",
+        "de": "Oberbayern",
+        "en": "Upper Bavaria",
+        "es": "Alta Baviera",
+        "fr": "Haute-Bavière",
+        "it": "Alta Baviera",
+        "nl": "Opper-Beieren"
+      },
+      "aliases": [
+        "Oberbayern",
+        "Upper Bavaria",
+        "Alta Baviera",
+        "Haute-Bavière",
+        "Alta Baviera",
+        "Opper-Beieren",
+        "Regierungsbezirk Oberbayern"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          10.85,
+          47.25,
+          12.95,
+          49.25
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek Bavorska; 17 529 km² a 4 767 226 obyvatel k 31.12.2025. Zahrnuje 20 okresů a tři samostatná města Mnichov, Ingolstadt a Rosenheim. Krajinné oblasti: Mnichov a jeho zázemí, jezerní předhůří, alpský jih, Dunaj a severní krajina. Zugspitze 2 962 m je nejvyšší horou Německa; Chiemsee největším bavorským jezerem. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 48.12,11.55 zoom 8. Zdroje: Regierung von Oberbayern Zahlenspiegel https://www.regierung.oberbayern.bayern.de/regierungsbezirk/zahlenspiegel/index.html ; https://www.regierung.oberbayern.bayern.de/regierungsbezirk/ ; https://www.bezirk-oberbayern.de/Der-Bezirk-Oberbayern/Aktuelles-Presse/Terminhinweise-f%C3%BCr-die-Presse/Oberbayern-Wissenswertes-Bezirk.php ; https://bavaria.travel/guide/",
+      "created_from": "SEO_SEQUENCE item 1002; seven-language Upper Bavaria regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberbayern",
+      "source_file": "seo-pages/places/germany/oberbayern.js"
     }
   ]
 }
