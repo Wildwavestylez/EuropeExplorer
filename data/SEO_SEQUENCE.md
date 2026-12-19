@@ -873,7 +873,7 @@ První společně potvrzené destinace v pořadí výroby:
 857. 7132 Therme Vals – světoznámé termální lázně s architekturou Petera Zumthora — HOTOVO
 858. Il Spir – ikonická vyhlídková plošina nad Rýnskou soutěskou — PSČ
 859. Kreisviadukt Brusio – kruhový železniční viadukt na trase Bernina Express — PSČ
-861. Luzern – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
+861. Luzern – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami — HOTOVO
 862. Willisau – historické město s dochovaným centrem a městskými věžemi — PSČ
 863. Sursee – historické město na břehu Sempacherského jezera — PSČ
 864. Sempach – středověké město spojené se slavnou švýcarskou bitvou — PSČ
