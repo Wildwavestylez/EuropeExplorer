@@ -1,5 +1,5 @@
 {
-  "registry_version": 1218,
+  "registry_version": 1219,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47956,7 +47956,58 @@
         "https://www.britannica.com/place/Matterhorn"
       ],
       "editorial_notes": "Samostatná přírodní dominanta na švýcarsko-italské hranici nad Zermattem a Valtournenche, výška 4 478 m. První úspěšný výstup 14. července 1865 přes Hörnli vedl Edward Whymper; při sestupu zahynuli čtyři členové expedice. Charakteristická téměř pyramidová silueta, složitá geologie alpinského vrásnění a výhledy z okolí Zermattu. Souřadnice reprezentují vrchol 45.9763, 7.6586; mapový zoom 13. Hlavní fotografie Matterhorn from Domhütte, Andrew Bossi, Wikimedia Commons, CC BY-SA 2.5. Jde o samostatnou landmark stránku lokálního clusteru Zermatt, nikoli globální městskou destinaci."
+    },
+    {
+      "id": "ch-crans-montana",
+      "name": "Crans-Montana",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/crans-montana",
+      "source_file": "seo-pages/places/switzerland/crans-montana.js",
+      "coordinates": {
+        "lat": 46.3075,
+        "lon": 7.4675
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crans-Montana",
+        "de": "Crans-Montana",
+        "en": "Crans-Montana",
+        "es": "Crans-Montana",
+        "fr": "Crans-Montana",
+        "it": "Crans-Montana",
+        "nl": "Crans-Montana"
+      },
+      "aliases": [
+        "Crans-Montana",
+        "Crans Montana",
+        "Crans-Montana Valais",
+        "Crans-Montana Switzerland"
+      ],
+      "sources": [
+        "https://www.crans-montana.ch/en/cmt/history",
+        "https://www.myswitzerland.com/en-us/destinations/crans-montana/",
+        "https://www.valais.ch/en/destinations/crans-montana-region",
+        "https://www.crans-montana.ch/en/glacier_plaine_morte",
+        "https://commons.wikimedia.org/wiki/File:Crans-Montana.jpg"
+      ],
+      "editorial_notes": "Samostatná horská destinace ve švýcarském kantonu Valais na slunné plošině nad údolím Rhôny, s panoramaty alpských čtyřtisícovek, jezery, golfem, lyžováním a ledovcem Plaine Morte. První hotel Hôtel du Parc otevřel v Montaně roku 1893; golf se rozvíjel od 1906 a roku 1911 se oblast zapsala do rané historie alpského lyžování závodem Kandahar pořádaným Arnoldem Lunnem. Crans-Montana hostila mistrovství světa v alpském lyžování 1987. Hero foto Crans-Montana.jpg, Reustli, Wikimedia Commons, CC BY-SA 4.0, 4000×2250; ověřený 960px thumbnail. Zdroje: Crans-Montana Tourism, Switzerland Tourism, Valais Tourism, Wikimedia Commons."
     }
   ],
-  "version": 1128
+  "version": 1219
 }
