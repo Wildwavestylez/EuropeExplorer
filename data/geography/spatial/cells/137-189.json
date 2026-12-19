@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-saentis",
+      "name": "Säntis",
+      "route": "/places/switzerland/saentis",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.2496,
+        "lon": 9.3437
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Säntis",
+        "de": "Säntis",
+        "en": "Säntis",
+        "es": "Säntis",
+        "fr": "Säntis",
+        "it": "Säntis",
+        "nl": "Säntis"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-seealpsee",
       "name": "Seealpsee",
       "route": "/places/switzerland/seealpsee",
@@ -344,6 +375,68 @@
         "fr": "Seealpsee",
         "it": "Seealpsee",
         "nl": "Seealpsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-st-gallen",
+      "name": "St. Gallen",
+      "route": "/places/switzerland/st-gallen",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4235,
+        "lon": 9.376
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Gallen",
+        "de": "St. Gallen",
+        "en": "St. Gallen",
+        "es": "St. Gallen",
+        "fr": "Saint-Gall",
+        "it": "San Gallo",
+        "nl": "St. Gallen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-walensee",
+      "name": "Walensee",
+      "route": "/places/switzerland/walensee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.12,
+        "lon": 9.23
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Walensee",
+        "de": "Walensee",
+        "en": "Walensee",
+        "es": "Walensee",
+        "fr": "Walensee",
+        "it": "Walensee",
+        "nl": "Walensee"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

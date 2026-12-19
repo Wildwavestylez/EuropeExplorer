@@ -3,12 +3,28 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
         "id": "ch-appenzell",
         "name": "Appenzell",
         "route": "/places/switzerland/appenzell",
         "country_code": "CH",
         "type": "city",
         "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
       },
       {
         "id": "ch-seealpsee",
@@ -27,6 +43,14 @@
         "distance_km": 29
       },
       {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
         "id": "li-vaduz",
         "name": "Vaduz",
         "route": "/places/liechtenstein/vaduz",
@@ -41,40 +65,32 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 34
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Hrad Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 39
       }
     ],
     "de": [
       {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
         "id": "ch-appenzell",
         "name": "Appenzell",
         "route": "/places/switzerland/appenzell",
         "country_code": "CH",
         "type": "city",
         "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
       },
       {
         "id": "ch-seealpsee",
@@ -91,6 +107,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "li-vaduz",
@@ -107,33 +131,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 34
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Burg Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 39
       }
     ],
     "en": [
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
+      },
       {
         "id": "ch-appenzell",
         "name": "Appenzell",
@@ -141,6 +149,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
       },
       {
         "id": "ch-seealpsee",
@@ -157,6 +173,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "li-vaduz",
@@ -173,33 +197,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 34
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Gutenberg Castle",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 39
       }
     ],
     "es": [
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
+      },
       {
         "id": "ch-appenzell",
         "name": "Appenzell",
@@ -207,6 +215,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
       },
       {
         "id": "ch-seealpsee",
@@ -223,6 +239,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "li-vaduz",
@@ -239,33 +263,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 34
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Castillo de Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 39
       }
     ],
     "fr": [
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
+      },
       {
         "id": "ch-appenzell",
         "name": "Appenzell",
@@ -273,6 +281,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
       },
       {
         "id": "ch-seealpsee",
@@ -289,6 +305,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "li-vaduz",
@@ -305,33 +329,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 34
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Château de Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 39
       }
     ],
     "it": [
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
+      },
       {
         "id": "ch-appenzell",
         "name": "Appenzell",
@@ -339,6 +347,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
       },
       {
         "id": "ch-seealpsee",
@@ -355,6 +371,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
       },
       {
         "id": "li-vaduz",
@@ -371,33 +395,17 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 34
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Castello di Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 39
       }
     ],
     "nl": [
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
+      },
       {
         "id": "ch-appenzell",
         "name": "Appenzell",
@@ -405,6 +413,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
       },
       {
         "id": "ch-seealpsee",
@@ -423,6 +439,14 @@
         "distance_km": 29
       },
       {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
         "id": "li-vaduz",
         "name": "Vaduz",
         "route": "/places/liechtenstein/vaduz",
@@ -437,30 +461,6 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 34
-      },
-      {
-        "id": "at-dornbirn",
-        "name": "Dornbirn",
-        "route": "/places/austria/dornbirn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "at-bregenz",
-        "name": "Bregenz",
-        "route": "/places/austria/bregenz",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "li-burg-gutenberg",
-        "name": "Burcht Gutenberg",
-        "route": "/places/liechtenstein/burg-gutenberg",
-        "country_code": "LI",
-        "type": "landmark",
-        "distance_km": 39
       }
     ]
   }

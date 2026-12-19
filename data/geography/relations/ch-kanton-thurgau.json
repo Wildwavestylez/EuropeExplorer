@@ -3,12 +3,44 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
         "id": "ch-herisau",
         "name": "Herisau",
         "route": "/places/switzerland/herisau",
         "country_code": "CH",
         "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       },
       {
         "id": "ch-baden-aargau",
@@ -27,54 +59,54 @@
         "distance_km": 46
       },
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 50
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "ch-glarus",
-        "name": "Glarus",
-        "route": "/places/switzerland/glarus",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "ch-kloentalersee",
-        "name": "Klöntalersee",
-        "route": "/places/switzerland/kloentalersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 59
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
+        "distance_km": 48
       }
     ],
     "de": [
       {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
         "id": "ch-herisau",
         "name": "Herisau",
         "route": "/places/switzerland/herisau",
         "country_code": "CH",
         "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       },
       {
         "id": "ch-baden-aargau",
@@ -93,54 +125,54 @@
         "distance_km": 46
       },
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 50
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "ch-glarus",
-        "name": "Glarus",
-        "route": "/places/switzerland/glarus",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "ch-kloentalersee",
-        "name": "Klöntalersee",
-        "route": "/places/switzerland/kloentalersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 59
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
+        "distance_km": 48
       }
     ],
     "en": [
       {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
         "id": "ch-herisau",
         "name": "Herisau",
         "route": "/places/switzerland/herisau",
         "country_code": "CH",
         "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       },
       {
         "id": "ch-baden-aargau",
@@ -159,47 +191,31 @@
         "distance_km": 46
       },
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 50
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "ch-glarus",
-        "name": "Glarus",
-        "route": "/places/switzerland/glarus",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "ch-kloentalersee",
-        "name": "Lake Klöntal",
-        "route": "/places/switzerland/kloentalersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 59
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
+        "distance_km": 48
       }
     ],
     "es": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
       {
         "id": "ch-herisau",
         "name": "Herisau",
@@ -207,6 +223,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       },
       {
         "id": "ch-baden-aargau",
@@ -225,47 +257,31 @@
         "distance_km": 46
       },
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 50
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "ch-glarus",
-        "name": "Glarus",
-        "route": "/places/switzerland/glarus",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "ch-kloentalersee",
-        "name": "Lago de Klöntal",
-        "route": "/places/switzerland/kloentalersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 59
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
+        "distance_km": 48
       }
     ],
     "fr": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhouse",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
       {
         "id": "ch-herisau",
         "name": "Herisau",
@@ -273,6 +289,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       },
       {
         "id": "ch-baden-aargau",
@@ -291,47 +323,31 @@
         "distance_km": 46
       },
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 50
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "ch-glarus",
-        "name": "Glaris",
-        "route": "/places/switzerland/glarus",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "ch-kloentalersee",
-        "name": "Lac de Klöntal",
-        "route": "/places/switzerland/kloentalersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 59
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
+        "distance_km": 48
       }
     ],
     "it": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Sciaffusa",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
       {
         "id": "ch-herisau",
         "name": "Herisau",
@@ -339,6 +355,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       },
       {
         "id": "ch-baden-aargau",
@@ -357,47 +389,31 @@
         "distance_km": 46
       },
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 50
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "ch-glarus",
-        "name": "Glarona",
-        "route": "/places/switzerland/glarus",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "ch-kloentalersee",
-        "name": "Lago di Klöntal",
-        "route": "/places/switzerland/kloentalersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 59
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
+        "distance_km": 48
       }
     ],
     "nl": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
       {
         "id": "ch-herisau",
         "name": "Herisau",
@@ -405,6 +421,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       },
       {
         "id": "ch-baden-aargau",
@@ -423,44 +455,12 @@
         "distance_km": 46
       },
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 50
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "ch-glarus",
-        "name": "Glarus",
-        "route": "/places/switzerland/glarus",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "ch-kloentalersee",
-        "name": "Klöntalersee",
-        "route": "/places/switzerland/kloentalersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 59
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 63
+        "distance_km": 48
       }
     ]
   }

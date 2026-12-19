@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-engelberg",
+      "name": "Engelberg",
+      "route": "/places/switzerland/engelberg",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8198,
+        "lon": 8.4074
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Engelberg",
+        "de": "Engelberg",
+        "en": "Engelberg",
+        "es": "Engelberg",
+        "fr": "Engelberg",
+        "it": "Engelberg",
+        "nl": "Engelberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-grindelwald",
       "name": "Grindelwald",
       "route": "/places/switzerland/grindelwald",
@@ -65,6 +96,37 @@
         "fr": "Grindelwald",
         "it": "Grindelwald",
         "nl": "Grindelwald"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-lungernsee",
+      "name": "Lungernsee",
+      "route": "/places/switzerland/lungernsee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.8025,
+        "lon": 8.1633
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lungernsee",
+        "de": "Lungernsee",
+        "en": "Lake Lungern",
+        "es": "Lago Lungern",
+        "fr": "Lac de Lungern",
+        "it": "Lago di Lungern",
+        "nl": "Lungernsee"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
@@ -158,6 +220,37 @@
         "fr": "Stanserhorn",
         "it": "Stanserhorn",
         "nl": "Stanserhorn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-titlis",
+      "name": "Titlis",
+      "route": "/places/switzerland/titlis",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.7721,
+        "lon": 8.4253
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Titlis",
+        "de": "Titlis",
+        "en": "Titlis",
+        "es": "Titlis",
+        "fr": "Titlis",
+        "it": "Titlis",
+        "nl": "Titlis"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

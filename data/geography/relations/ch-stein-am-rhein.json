@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-stein-am-rhein",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhouse",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovie)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Sciaffusa",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 58
+      }
+    ]
+  }
+}

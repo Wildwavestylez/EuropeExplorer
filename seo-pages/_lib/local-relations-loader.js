@@ -50,6 +50,7 @@ const loaders = {
   "ch-museum-tinguely": () => import("../../data/geography/local-relations/ch-museum-tinguely.json", { with: { type: "json" } }),
   "ch-palais-des-nations-broken-chair": () => import("../../data/geography/local-relations/ch-palais-des-nations-broken-chair.json", { with: { type: "json" } }),
   "ch-pilatus": () => import("../../data/geography/local-relations/ch-pilatus.json", { with: { type: "json" } }),
+  "ch-rheinfall": () => import("../../data/geography/local-relations/ch-rheinfall.json", { with: { type: "json" } }),
   "ch-rigi": () => import("../../data/geography/local-relations/ch-rigi.json", { with: { type: "json" } }),
   "ch-unesco-biosphaere-entlebuch": () => import("../../data/geography/local-relations/ch-unesco-biosphaere-entlebuch.json", { with: { type: "json" } }),
   "ch-verkehrshaus": () => import("../../data/geography/local-relations/ch-verkehrshaus.json", { with: { type: "json" } }),
