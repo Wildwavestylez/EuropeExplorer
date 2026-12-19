@@ -1,5 +1,5 @@
 {
-  "registry_version": 1229,
+  "registry_version": 1230,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -48781,6 +48781,57 @@
         "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Burghausen_Castle.jpg"
       ],
       "editorial_notes": "Historické město na Salzachu přímo na rakouské hranici v okrese Altötting, Horní Bavorsko. Hlavní dominanta Burg zu Burghausen má 1 051 m délky a šest nádvoří; často uváděna jako nejdelší hradní komplex světa, Guinness Book of Records ji označil za nejdelší hrad. Raný kamenný hrad vznikl od 11. století, 1180 přešel k Wittelsbachům; v letech 1255–1503 druhá rezidence dolnobavorských vévodů. Městská práva získala Burghausen roku 1235. Historické město se Salzach, Inn-Salzach architekturou, Stadtplatz, Wöhrsee pod hradem; řeka tvoří hranici s Rakouskem. Reprezentativní mapový bod 48.1561, 12.8289, zoom 15, centrum města/Salzach a hradní areál. Hero fotografie Aerial image of Burghausen Castle.jpg, Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Burghausen, Bavarian Palace Administration, Visit Burghausen, Wikimedia Commons."
+    },
+    {
+      "id": "de-burg-zu-burghausen",
+      "name": "Burg zu Burghausen",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/burg-zu-burghausen",
+      "source_file": "seo-pages/places/germany/burg-zu-burghausen.js",
+      "coordinates": {
+        "lat": 48.155762,
+        "lon": 12.824301
+      },
+      "parent_id": "de-burghausen",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burg zu Burghausen",
+        "de": "Burg zu Burghausen",
+        "en": "Burghausen Castle",
+        "es": "Castillo de Burghausen",
+        "fr": "Château de Burghausen",
+        "it": "Castello di Burghausen",
+        "nl": "Burcht Burghausen"
+      },
+      "aliases": [
+        "Burg Burghausen",
+        "Burghausen Castle",
+        "Burg zu Burghausen",
+        "Burganlage Burghausen"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/Schloss/objekte/burghaus.htm",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/burghaus.htm",
+        "https://commons.wikimedia.org/wiki/File:Burg_zu_Burghausen_01.jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro hradní komplex nad Burghausenem, ne městská stránka. Délka areálu přibližně 1 051 m; šest uzavřených nádvoří; na úzkém hřebeni mezi Salzachem a Wöhrsee. Hrad patřil Wittelsbachům od 1180; od 1255 do 1503 sloužil jako druhá rezidence dolnobavorských vévodů; od 1479 jej vévoda Georg der Reiche budoval jako mimořádně silnou pevnost; Georgstor z roku 1494. Mapový bod 48.155762,12.824301 zoom 16. Hero fotografie Burg zu Burghausen 01.jpg, SimonWaldherr, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, Film Commission Bayern, Wikimedia Commons."
     }
   ],
   "version": 1220
