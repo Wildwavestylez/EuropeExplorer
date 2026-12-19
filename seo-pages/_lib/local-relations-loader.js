@@ -54,6 +54,7 @@ const loaders = {
   "ch-lowendenkmal": () => import("../../data/geography/local-relations/ch-lowendenkmal.json", { with: { type: "json" } }),
   "ch-matterhorn": () => import("../../data/geography/local-relations/ch-matterhorn.json", { with: { type: "json" } }),
   "ch-munot": () => import("../../data/geography/local-relations/ch-munot.json", { with: { type: "json" } }),
+  "ch-schweizerisches-nationalmuseum": () => import("../../data/geography/local-relations/ch-schweizerisches-nationalmuseum.json", { with: { type: "json" } }),
   "ch-museum-tinguely": () => import("../../data/geography/local-relations/ch-museum-tinguely.json", { with: { type: "json" } }),
   "ch-palais-des-nations-broken-chair": () => import("../../data/geography/local-relations/ch-palais-des-nations-broken-chair.json", { with: { type: "json" } }),
   "ch-pilatus": () => import("../../data/geography/local-relations/ch-pilatus.json", { with: { type: "json" } }),
