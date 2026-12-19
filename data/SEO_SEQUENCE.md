@@ -964,7 +964,7 @@ První společně potvrzené destinace v pořadí výroby:
 949. Solothurn – hlavní město kantonu, barokní historické centrum a katedrála sv. Ursena — HOTOVO
 950. Olten – významné město na řece Aare s historickým centrem a krytým dřevěným mostem — HOTOVO
 951. Weissenstein – ikonická horská vyhlídka nad Solothurnem s panoramaty Jury a Alp — PSČ
-952. Verenaschlucht a Einsiedelei St. Verena – romantická skalní soutěska s historickou poustevnou a kaplemi — PSČ
+952. Verenaschlucht a Einsiedelei St. Verena – romantická skalní soutěska s historickou poustevnou a kaplemi — PSČ — HOTOVO
 953. Bettlachstock – přírodní lokalita UNESCO se starými bukovými lesy — PSČ
 954. Bellinzona – hlavní město kantonu Ticino s historickým centrem a třemi středověkými hrady
 955. Lugano – největší město kantonu u jezera Ceresio s historickým centrem a horskými vyhlídkami
