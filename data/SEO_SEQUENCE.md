@@ -1017,7 +1017,7 @@ První společně potvrzené destinace v pořadí výroby:
 1002. Oberbayern – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1003. Niederbayern – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1004. Oberpfalz – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
-1005. Oberfranken – regionální rozcestník (vládní okrsek Bavorska)
+1005. Oberfranken – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1006. Mittelfranken – regionální rozcestník (vládní okrsek Bavorska)
 1007. Unterfranken – regionální rozcestník (vládní okrsek Bavorska)
 1008. Schwaben – regionální rozcestník (vládní okrsek Bavorska)
