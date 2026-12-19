@@ -920,7 +920,7 @@ První společně potvrzené destinace v pořadí výroby:
 905. Château de Boudry – historický hrad s muzeem vína a vinařství — PSČ
 906. Château de Valangin – středověký hrad s věžemi a historickým muzeem — PSČ
 907. Château de Colombier – historický hradní areál u Neuchâtelského jezera — PSČ
-908. Stans – přepracovat na hlavní městskou stránku kantonu s turisticky významnými podstránkami
+908. Stans – přepracovat na hlavní městskou stránku kantonu s turisticky významnými podstránkami — HOTOVO
 909. Hergiswil – historické sídlo na břehu Lucernského jezera se sklářskou tradicí — PSČ
 910. Stansstad – historické jezerní sídlo s věží Schnitzturm a pozůstatky opevnění — PSČ
 911. Beckenried – malebné sídlo u jezera pod horským masivem Klewenalp — PSČ
@@ -931,7 +931,7 @@ První společně potvrzené destinace v pořadí výroby:
 916. Pfarrkirche St. Peter und Paul – historický kostel na náměstí, podstránka Stansu — PSČ
 917. Winkelrieddenkmal – monumentální památník Arnolda von Winkelrieda, podstránka Stansu — PSČ
 918. Winkelriedhaus – významný historický dům s renesanční architekturou, podstránka Stansu — PSČ
-919. Stanserhorn – ikonická hora nad Stansem s otevřenou lanovkou CabriO
+919. Stanserhorn – ikonická hora nad Stansem s otevřenou lanovkou CabriO — HOTOVO
 920. Bürgenstock, Felsenweg a Hammetschwand-Lift – skalní stezka, vyhlídky a historický venkovní výtah — HOTOVO
 921. Klewenalp–Stockhütte – horská oblast s lanovkami, horskými loukami a panoramaty jezera — PSČ
 922. Bannalpsee a Bannalp – horské jezero obklopené výraznými alpskými štíty — PSČ
