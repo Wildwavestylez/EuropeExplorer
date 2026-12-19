@@ -991,7 +991,7 @@ První společně potvrzené destinace v pořadí výroby:
 976. Grande Dixence – monumentální vysokohorská přehrada a technická památka vodního stavitelství ve Val des Dix — HOTOVO
 977. Abbaye de Saint-Maurice – významné opatství založené roku 515 a jedno z nejstarších stále fungujících klášterních center západní Evropy — PSČ
 978. Lausanne – hlavní město kantonu Vaud, olympijské město s katedrálou, historickým centrem a jezerní čtvrtí Ouchy — HOTOVO
-979. Montreux – slavné město na břehu Ženevského jezera, proslulé jazzovým festivalem a jezerní promenádou
+979. Montreux – slavné město na břehu Ženevského jezera, proslulé jazzovým festivalem a jezerní promenádou — HOTOVO
 980. Vevey – historické město na Ženevském jezeře spojené s Charliem Chaplinem a vinařskou krajinou
 981. Nyon – historické město s římskými kořeny, hradem a výhledy na Ženevské jezero — PSČ
 982. Avenches – římské město Aventicum s mimořádně zachovaným amfiteátrem a archeologickým dědictvím — PSČ
