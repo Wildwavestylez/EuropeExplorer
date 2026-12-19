@@ -1,5 +1,5 @@
 {
-  "registry_version": 1220,
+  "registry_version": 1221,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48104,6 +48104,59 @@
         "https://commons.wikimedia.org/wiki/File:Cathedrale_Lausanne.jpg"
       ],
       "editorial_notes": "Městská destinace, hlavní město kantonu Vaud, na svazích nad Ženevským jezerem. Římská Lousonna ležela u Vidy/Ouchy; středověké město se přesunulo na pahorek La Cité, kde vznikla katedrála Notre-Dame (stavba od 12. století). Place de la Palud, Escaliers du Marché, pahorky a údolí řek Flon a Louve charakterizují staré město. Lausanne je od roku 1915 sídlem IOC a Olympijskou metropolí; Olympic Museum, Olympic Park, Plateforme 10 (MCBA, mudac, Photo Elysée), Ouchy promenáda a přístav, Sauvabelin. Mapový bod 46.5225, 6.6349 historické centrum/katedrála, zoom 16. Hero foto Cathedrale Lausanne.jpg, Likasia, Wikimedia Commons, CC BY-SA 3.0, 4000×3000. Zdroje Lausanne Tourisme, Switzerland Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-montreux",
+      "name": "Montreux",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/montreux",
+      "source_file": "seo-pages/places/switzerland/montreux.js",
+      "coordinates": {
+        "lat": 46.433,
+        "lon": 6.911
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montreux",
+        "de": "Montreux",
+        "en": "Montreux",
+        "es": "Montreux",
+        "fr": "Montreux",
+        "it": "Montreux",
+        "nl": "Montreux"
+      },
+      "aliases": [
+        "Montreux Switzerland",
+        "Montreux Vaud",
+        "Montreux Riviera",
+        "Montreux Jazz Festival",
+        "Freddie Mercury Statue",
+        "Quai des Fleurs"
+      ],
+      "sources": [
+        "https://www.montreuxriviera.com/en/PA481/montreux",
+        "https://www.montreuxriviera.com/en/P4876/montreux-lakeside",
+        "https://www.myswitzerland.com/en-us/destinations/montreux-riviera/",
+        "https://commons.wikimedia.org/wiki/File:Montreux_-_Lake_Geneva.jpg"
+      ],
+      "editorial_notes": "Městská destinace na severním břehu Ženevského jezera ve Vaudské riviéře. Charakteristické jsou Quai des Fleurs s květinami a palmami, fasády Belle Époque, Montreux Jazz Festival založený 1967 Claudem Nobsem, bronzová socha Freddieho Mercuryho u kryté tržnice a hudební stopa Queen/Mountain Studio. Historické centrum s kostelem Saint-Vincent, nedaleký Château de Chillon, výhled na jezero a Alpy. Mapový bod 46.4330, 6.9110, zoom 16. Hero fotografie Montreux - Lake Geneva.jpg, Nserrano, Wikimedia Commons, CC BY-SA 4.0, 4608×3072. Zdroje Montreux Riviera, Switzerland Tourism a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 979; seven-language destination landing page"
     }
   ],
   "version": 1219
