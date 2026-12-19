@@ -1,5 +1,5 @@
 {
-  "registry_version": 1215,
+  "registry_version": 1216,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47700,6 +47700,59 @@
         "https://www.ur.ch/newsarchiv/127762"
       ],
       "editorial_notes": "Samostatná přírodní a kulturní destinace kolem Urnersee a Weg der Schweiz. Urnersee je jižní fjordovitá část Vierwaldstättersee; cca 35 km tematická trasa Rütli–Brunnen otevřená v roce 1991 k 700. výročí konfederace. Zahrnuje Tellskapelle, Tellsplatte, Schillerstein, Reussdelta, Bauen, Isleten a Flüelen. Map center 46.923, 8.620, zoom 12. Sources Switzerland Tourism, SchweizMobil, Uri Tourism, kanton Uri."
+    },
+    {
+      "id": "ch-sion",
+      "name": "Sion (Sitten)",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/sion-sitten",
+      "source_file": "seo-pages/places/switzerland/sion-sitten.js",
+      "coordinates": {
+        "lat": 46.2339,
+        "lon": 7.3639
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sion (Sitten)",
+        "de": "Sitten",
+        "en": "Sion",
+        "es": "Sion",
+        "fr": "Sion",
+        "it": "Sion",
+        "nl": "Sion"
+      },
+      "aliases": [
+        "Sion",
+        "Sitten",
+        "Sion Valais",
+        "Sion Switzerland",
+        "Valère Basilica",
+        "Tourbillon Castle"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/destinations/sion/",
+        "https://www.myswitzerland.com/en-gb/experiences/sion-valere-tourbillon-old-town/",
+        "https://siontourisme.ch/en/the-castles",
+        "https://www.valais.ch/en/explore/activities/culture-customs/castles-buildings/the-castles-of-valere-and-tourbillon",
+        "https://commons.wikimedia.org/wiki/File:Sion_panorama.jpg"
+      ],
+      "editorial_notes": "Sion (německy Sitten), hlavní město kantonu Valais, v údolí Rhôny pod dvojicí návrší Valère a Tourbillon. Oblast osídlena od doby kamenné; menhiry a keltská pohřebiště. Valère: opevněné sídlo katedrální kapituly, bazilika budovaná od 12. století, varhany cca 1390, jedny z nejstarších stále hratelných. Tourbillon: biskupský hrad z konce 13. století, zničen požárem 1788, dnes ruiny. Historické centrum s Notre-Dame-du-Glarier, Tour des Sorciers a vinicemi; tradiční zavlažovací kanály bisses. Mapový bod 46.2339, 7.3639, zoom 16. Hero fotografie Sion panorama.jpg, Tiia Monto, Wikimedia Commons CC BY-SA 3.0. Zdroje: Switzerland Tourism, Sion Tourisme, Valais Tourism, Wikimedia Commons."
     }
   ],
   "version": 1126
