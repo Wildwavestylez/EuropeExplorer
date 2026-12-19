@@ -68,6 +68,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-stans",
+      "name": "Stans",
+      "route": "/places/switzerland/stans",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9574,
+        "lon": 8.3661
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stans",
+        "de": "Stans",
+        "en": "Stans",
+        "es": "Stans",
+        "fr": "Stans",
+        "it": "Stans",
+        "nl": "Stans"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-stanserhorn",
+      "name": "Stanserhorn",
+      "route": "/places/switzerland/stanserhorn",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.92,
+        "lon": 8.34
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stanserhorn",
+        "de": "Stanserhorn",
+        "en": "Stanserhorn",
+        "es": "Stanserhorn",
+        "fr": "Stanserhorn",
+        "it": "Stanserhorn",
+        "nl": "Stanserhorn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

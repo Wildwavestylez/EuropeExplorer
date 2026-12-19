@@ -11,36 +11,12 @@
         "distance_km": 5
       },
       {
-        "id": "ch-pilatus",
-        "name": "Pilatus",
-        "route": "/places/switzerland/pilatus",
+        "id": "ch-buergenstock-felsenweg-hammetschwand",
+        "name": "Bürgenstock, Felsenweg a Hammetschwand-Lift",
+        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 9
-      },
-      {
-        "id": "ch-vierwaldstaettersee",
-        "name": "Lucernské jezero",
-        "route": "/places/switzerland/vierwaldstaettersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-verkehrshaus",
-        "name": "Verkehrshaus der Schweiz",
-        "route": "/places/switzerland/verkehrshaus-der-schweiz",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-kapellbruecke-wasserturm",
-        "name": "Kapellbrücke a Wasserturm",
-        "route": "/places/switzerland/kapellbruecke-wasserturm",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
+        "distance_km": 10
       },
       {
         "id": "ch-luzern",
@@ -51,20 +27,44 @@
         "distance_km": 15
       },
       {
-        "id": "ch-lowendenkmal",
-        "name": "Löwendenkmal",
-        "route": "/places/switzerland/lowendenkmal",
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
         "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 16
+        "type": "city",
+        "distance_km": 40
       },
       {
-        "id": "ch-rigi",
-        "name": "Rigi",
-        "route": "/places/switzerland/rigi",
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 19
+        "distance_km": 50
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
       }
     ],
     "de": [
@@ -77,36 +77,12 @@
         "distance_km": 5
       },
       {
-        "id": "ch-pilatus",
-        "name": "Pilatus",
-        "route": "/places/switzerland/pilatus",
+        "id": "ch-buergenstock-felsenweg-hammetschwand",
+        "name": "Bürgenstock, Felsenweg und Hammetschwand-Lift",
+        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 9
-      },
-      {
-        "id": "ch-vierwaldstaettersee",
-        "name": "Vierwaldstättersee",
-        "route": "/places/switzerland/vierwaldstaettersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-verkehrshaus",
-        "name": "Verkehrshaus der Schweiz",
-        "route": "/places/switzerland/verkehrshaus-der-schweiz",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-kapellbruecke-wasserturm",
-        "name": "Kapellbrücke und Wasserturm",
-        "route": "/places/switzerland/kapellbruecke-wasserturm",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
+        "distance_km": 10
       },
       {
         "id": "ch-luzern",
@@ -117,20 +93,44 @@
         "distance_km": 15
       },
       {
-        "id": "ch-lowendenkmal",
-        "name": "Löwendenkmal",
-        "route": "/places/switzerland/lowendenkmal",
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
         "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 16
+        "type": "city",
+        "distance_km": 40
       },
       {
-        "id": "ch-rigi",
-        "name": "Rigi",
-        "route": "/places/switzerland/rigi",
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 19
+        "distance_km": 50
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
       }
     ],
     "en": [
@@ -143,36 +143,12 @@
         "distance_km": 5
       },
       {
-        "id": "ch-pilatus",
-        "name": "Mount Pilatus",
-        "route": "/places/switzerland/pilatus",
+        "id": "ch-buergenstock-felsenweg-hammetschwand",
+        "name": "Bürgenstock, Felsenweg and Hammetschwand Lift",
+        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 9
-      },
-      {
-        "id": "ch-vierwaldstaettersee",
-        "name": "Lake Lucerne",
-        "route": "/places/switzerland/vierwaldstaettersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-verkehrshaus",
-        "name": "Swiss Museum of Transport",
-        "route": "/places/switzerland/verkehrshaus-der-schweiz",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-kapellbruecke-wasserturm",
-        "name": "Chapel Bridge and Water Tower",
-        "route": "/places/switzerland/kapellbruecke-wasserturm",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
+        "distance_km": 10
       },
       {
         "id": "ch-luzern",
@@ -183,20 +159,44 @@
         "distance_km": 15
       },
       {
-        "id": "ch-lowendenkmal",
-        "name": "Lion Monument",
-        "route": "/places/switzerland/lowendenkmal",
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
         "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 16
+        "type": "city",
+        "distance_km": 40
       },
       {
-        "id": "ch-rigi",
-        "name": "Mount Rigi",
-        "route": "/places/switzerland/rigi",
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 19
+        "distance_km": 50
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lake Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
       }
     ],
     "es": [
@@ -209,36 +209,12 @@
         "distance_km": 5
       },
       {
-        "id": "ch-pilatus",
-        "name": "Monte Pilatus",
-        "route": "/places/switzerland/pilatus",
+        "id": "ch-buergenstock-felsenweg-hammetschwand",
+        "name": "Bürgenstock, Felsenweg y ascensor Hammetschwand",
+        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 9
-      },
-      {
-        "id": "ch-vierwaldstaettersee",
-        "name": "Lago de Lucerna",
-        "route": "/places/switzerland/vierwaldstaettersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-verkehrshaus",
-        "name": "Museo Suizo del Transporte",
-        "route": "/places/switzerland/verkehrshaus-der-schweiz",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-kapellbruecke-wasserturm",
-        "name": "Puente de la Capilla y Torre del Agua",
-        "route": "/places/switzerland/kapellbruecke-wasserturm",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
+        "distance_km": 10
       },
       {
         "id": "ch-luzern",
@@ -249,20 +225,44 @@
         "distance_km": 15
       },
       {
-        "id": "ch-lowendenkmal",
-        "name": "Monumento al León",
-        "route": "/places/switzerland/lowendenkmal",
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
         "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 16
+        "type": "city",
+        "distance_km": 40
       },
       {
-        "id": "ch-rigi",
-        "name": "Monte Rigi",
-        "route": "/places/switzerland/rigi",
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 19
+        "distance_km": 50
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
       }
     ],
     "fr": [
@@ -275,36 +275,12 @@
         "distance_km": 5
       },
       {
-        "id": "ch-pilatus",
-        "name": "Mont Pilate",
-        "route": "/places/switzerland/pilatus",
+        "id": "ch-buergenstock-felsenweg-hammetschwand",
+        "name": "Bürgenstock, Felsenweg et ascenseur du Hammetschwand",
+        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 9
-      },
-      {
-        "id": "ch-vierwaldstaettersee",
-        "name": "Lac des Quatre-Cantons",
-        "route": "/places/switzerland/vierwaldstaettersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-verkehrshaus",
-        "name": "Musée suisse des transports",
-        "route": "/places/switzerland/verkehrshaus-der-schweiz",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-kapellbruecke-wasserturm",
-        "name": "Pont de la Chapelle et Tour d’Eau",
-        "route": "/places/switzerland/kapellbruecke-wasserturm",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
+        "distance_km": 10
       },
       {
         "id": "ch-luzern",
@@ -315,20 +291,44 @@
         "distance_km": 15
       },
       {
-        "id": "ch-lowendenkmal",
-        "name": "Monument du Lion",
-        "route": "/places/switzerland/lowendenkmal",
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
         "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 16
+        "type": "city",
+        "distance_km": 40
       },
       {
-        "id": "ch-rigi",
-        "name": "Mont Rigi",
-        "route": "/places/switzerland/rigi",
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 19
+        "distance_km": 50
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lac de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
       }
     ],
     "it": [
@@ -341,36 +341,12 @@
         "distance_km": 5
       },
       {
-        "id": "ch-pilatus",
-        "name": "Monte Pilatus",
-        "route": "/places/switzerland/pilatus",
+        "id": "ch-buergenstock-felsenweg-hammetschwand",
+        "name": "Bürgenstock, Felsenweg e ascensore Hammetschwand",
+        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 9
-      },
-      {
-        "id": "ch-vierwaldstaettersee",
-        "name": "Lago dei Quattro Cantoni",
-        "route": "/places/switzerland/vierwaldstaettersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-verkehrshaus",
-        "name": "Museo svizzero dei trasporti",
-        "route": "/places/switzerland/verkehrshaus-der-schweiz",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-kapellbruecke-wasserturm",
-        "name": "Ponte della Cappella e Torre dell’Acqua",
-        "route": "/places/switzerland/kapellbruecke-wasserturm",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
+        "distance_km": 10
       },
       {
         "id": "ch-luzern",
@@ -381,20 +357,44 @@
         "distance_km": 15
       },
       {
-        "id": "ch-lowendenkmal",
-        "name": "Monumento del Leone",
-        "route": "/places/switzerland/lowendenkmal",
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
         "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 16
+        "type": "city",
+        "distance_km": 40
       },
       {
-        "id": "ch-rigi",
-        "name": "Monte Rigi",
-        "route": "/places/switzerland/rigi",
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 19
+        "distance_km": 50
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago di Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
       }
     ],
     "nl": [
@@ -407,36 +407,12 @@
         "distance_km": 5
       },
       {
-        "id": "ch-pilatus",
-        "name": "Pilatus",
-        "route": "/places/switzerland/pilatus",
+        "id": "ch-buergenstock-felsenweg-hammetschwand",
+        "name": "Bürgenstock, Felsenweg en Hammetschwand-lift",
+        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 9
-      },
-      {
-        "id": "ch-vierwaldstaettersee",
-        "name": "Vierwoudstrekenmeer",
-        "route": "/places/switzerland/vierwaldstaettersee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-verkehrshaus",
-        "name": "Zwitserse Verkehrshaus",
-        "route": "/places/switzerland/verkehrshaus-der-schweiz",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-kapellbruecke-wasserturm",
-        "name": "Kapelbrug en Watertoren",
-        "route": "/places/switzerland/kapellbruecke-wasserturm",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 15
+        "distance_km": 10
       },
       {
         "id": "ch-luzern",
@@ -447,20 +423,44 @@
         "distance_km": 15
       },
       {
-        "id": "ch-lowendenkmal",
-        "name": "Löwendenkmal",
-        "route": "/places/switzerland/lowendenkmal",
+        "id": "ch-grindelwald",
+        "name": "Grindelwald",
+        "route": "/places/switzerland/grindelwald",
         "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 16
+        "type": "city",
+        "distance_km": 40
       },
       {
-        "id": "ch-rigi",
-        "name": "Rigi",
-        "route": "/places/switzerland/rigi",
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 19
+        "distance_km": 50
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
       }
     ]
   }
