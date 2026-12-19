@@ -1,3 +1,4 @@
+import { test } from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import shard from "../../data/geography/local-relations/ch-rheinfall.json" with { type: "json" };
