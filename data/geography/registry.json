@@ -1,5 +1,5 @@
 {
-  "registry_version": 1198,
+  "registry_version": 1199,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46749,6 +46749,57 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "ch-schwyz",
+      "name": "Schwyz",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/schwyz",
+      "source_file": "seo-pages/places/switzerland/schwyz.js",
+      "coordinates": {
+        "lat": 47.0209,
+        "lon": 8.6532
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwyz",
+        "de": "Schwyz",
+        "en": "Schwyz",
+        "es": "Schwyz",
+        "fr": "Schwyz",
+        "it": "Schwyz",
+        "nl": "Schwyz"
+      },
+      "aliases": [
+        "Schwyz",
+        "Town of Schwyz",
+        "Schwyz town",
+        "Schwyz Switzerland"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-us/destinations/schwyz/",
+        "https://www.gemeindeschwyz.ch/sehenswuerdigkeiten",
+        "https://www.kirchgemeinde-schwyz.ch/dok/2137",
+        "https://www.luzern.com/en/highlights/hopping/small-town/schwyz",
+        "https://commons.wikimedia.org/wiki/File:Hauptplatz-SZ.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, hlavní město kantonu Schwyz, pod vrcholy Kleiner a Grosser Mythen mezi Vierwaldstättersee a Lauerzersee. Město propůjčilo jméno Švýcarsku a jeho tradičnímu znaku. Aliance Uri, Schwyz a Unterwalden z roku 1291 a vítězství u Morgartenu roku 1315 patří k počátkům konfederace; Bundesbriefmuseum uchovává listinu z roku 1291 a Forum der Schweizer Geschichte prezentuje historii každodenního života. Historické centrum kolem Hauptplatz s pozdně barokním kostelem St. Martin a radnicí, patricijské domy; obecní zdroje uvádějí kompaktní jádro a významné hofstätten. Reprezentativní mapový bod Hauptplatz 47.0209, 8.6532, zoom 16. Hero fotografie Hauptplatz-SZ.jpg, Friedrich-Karl Mohr, CC BY-SA 3.0 Germany, ověřená Commons stránka. Zdroje Switzerland Tourism, Gemeinde Schwyz, Kirchgemeinde Schwyz, Luzern Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1123
