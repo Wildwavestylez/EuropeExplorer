@@ -1,5 +1,5 @@
 {
-  "registry_version": 1190,
+  "registry_version": 1191,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -20731,6 +20731,59 @@
       "created_from": "SEO_SEQUENCE.md item 779; seven-language city landing page"
     },
     {
+      "id": "ch-buergenstock-felsenweg-hammetschwand",
+      "name": "Bürgenstock, Felsenweg and Hammetschwand Lift",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
+      "source_file": "seo-pages/places/switzerland/buergenstock-felsenweg-hammetschwand.js",
+      "coordinates": {
+        "lat": 47.001,
+        "lon": 8.3961
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bürgenstock, Felsenweg a Hammetschwand-Lift",
+        "de": "Bürgenstock, Felsenweg und Hammetschwand-Lift",
+        "en": "Bürgenstock, Felsenweg and Hammetschwand Lift",
+        "es": "Bürgenstock, Felsenweg y ascensor Hammetschwand",
+        "fr": "Bürgenstock, Felsenweg et ascenseur du Hammetschwand",
+        "it": "Bürgenstock, Felsenweg e ascensore Hammetschwand",
+        "nl": "Bürgenstock, Felsenweg en Hammetschwand-lift"
+      },
+      "aliases": [
+        "Bürgenstock",
+        "Bürgenstock Felsenweg",
+        "Hammetschwand Lift",
+        "Hammetschwand elevator",
+        "Felsenweg Bürgenstock",
+        "Hammetschwand Panorama Elevator"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-gb/experiences/route/felsenweg-buergenstock/",
+        "https://www.nidwalden.com/en/erleben/excursions/hiking/felsenweg-buergenstock-hammetschwand-lift",
+        "https://www.nidwalden.com/en/poi/hammetschwand-lift",
+        "https://www.myswitzerland.com/en-gb/experiences/hammetschwand-lift-and-felsenweg-path/",
+        "https://commons.wikimedia.org/wiki/File:Luzern-Hammetschwandlift-upper_station-03ASD.jpg"
+      ],
+      "editorial_notes": "Samostatná turistická destinace Bürgenstock nad Lucernským jezerem v kantonu Nidwalden. Felsenweg byl postaven v letech 1900–1905, vede po strmé skalní stěně, částečně tunely, vysoko nad Vierwaldstättersee a na vyhlídku Känzeli. Oficiální Nidwalden Tourism uvádí 2,2 km úsek a přibližně hodinovou chůzi; Schweiz Tourismus popisuje 5km okruh s cca 1 h 25 min a převýšením 190 m. Hammetschwand-Lift byl otevřen 1905, výškový rozdíl 152,8 m překonává za zhruba jednu minutu; vrcholová vyhlídka leží přibližně 1 132 m n. m. Panoramata na Lucernské jezero, Luzern, Rigi a Pilatus. Sezónní stezka i výtah mohou být v zimě a při nepříznivém počasí uzavřené. Mapový bod lift upper station 47.0010, 8.3961, zoom 14. Hero foto Luzern-Hammetschwandlift-upper station-03ASD.jpg, Asurnipal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Switzerland Tourism, Nidwalden Tourism, SchweizMobil, Wikimedia Commons."
+    },
+    {
       "id": "ch-bundeshaus",
       "name": "Bundeshaus",
       "country_code": "CH",
@@ -20888,6 +20941,57 @@
       "created_from": "SEO_SEQUENCE.md item 851; seven-language natural destination landing page"
     },
     {
+      "id": "ch-chasseral",
+      "name": "Chasseral",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/chasseral",
+      "source_file": "seo-pages/places/switzerland/chasseral.js",
+      "coordinates": {
+        "lat": 47.1328,
+        "lon": 7.0588
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chasseral",
+        "de": "Chasseral",
+        "en": "Chasseral",
+        "es": "Chasseral",
+        "fr": "Chasseral",
+        "it": "Chasseral",
+        "nl": "Chasseral"
+      },
+      "aliases": [
+        "Chasseral summit",
+        "Mont Chasseral",
+        "Chasseral, Switzerland",
+        "Chasseral, Schweiz"
+      ],
+      "sources": [
+        "https://www.j3l.ch/en/Z42457/destinations/nature-sites/chasseral",
+        "https://www.myswitzerland.com/en-us/destinations/chasseral-1/",
+        "https://www.parks.swiss/en/visit-the-parks/all-offers/offer-detail/panorama-from-chasseral",
+        "https://www.myswitzerland.com/en-ch/experiences/route/chemin-de-chasseral/",
+        "https://commons.wikimedia.org/wiki/File:Cr%C3%AAte_du_Chasseral.jpg"
+      ],
+      "editorial_notes": "Chasseral, ikonický vrchol Bernské Jury ve výšce 1 606 m, s 360° panoramatem přes tři jezera Biel, Neuchâtel a Murten, Švýcarskou plošinu a Alpy až k Mont Blancu; na severu za dobré viditelnosti Vogézy a Černý les. Charakteristická telekomunikační anténa je viditelná zdaleka; věž byla uvedena do provozu roku 1983. Vrchol leží v Parc régional Chasseral, regionálním přírodním parku o rozloze zhruba 549 km². Krajina kombinuje vápencový hřeben, skalní výchozy, lesní pastviny, suché kamenné zídky, louky a horské farmy/métairies. Trasy různé náročnosti, od krátkého panoramatického okruhu po cca 13km túru Chemin de Chasseral s 540 m převýšení. Počasí a přístupová silnice mohou být sezónně omezené. Mapový bod summit antenna 47.1328, 7.0588, zoom 15. Hero foto Crête du Chasseral.jpg, Arkelin, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Jura & Three-Lakes Tourism, Switzerland Tourism, Swiss Parks, hiking route, Wikimedia Commons."
+    },
+    {
       "id": "ch-chur",
       "name": "Chur",
       "country_code": "CH",
@@ -20931,6 +21035,60 @@
         "Chur, Switzerland"
       ],
       "editorial_notes": "Samostatná historická městská destinace a hlavní město kantonu Graubünden. Historické centrum kolem Hofu, katedrály Nanebevzetí Panny Marie a Martinskirche; římské Curia a biskupství doložené od 5. století. Reprezentativní bod starého města: 46.8499, 9.5329. Hero fotografie Chur Hof.jpg, Bravuogn, public domain. Zdroje: https://commons.wikimedia.org/wiki/File:Chur_Hof.jpg ; https://commons.wikimedia.org/wiki/File:Kathedrale_Maria_Himmelfahrt_Chur_20240325_0551.jpg ; https://geschichte-bistum-chur.ch/index_htm_files/Kathedrale%20Chur.pdf."
+    },
+    {
+      "id": "ch-creux-du-van",
+      "name": "Creux du Van",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/creux-du-van",
+      "source_file": "seo-pages/places/switzerland/creux-du-van.js",
+      "coordinates": {
+        "lat": 46.9306,
+        "lon": 6.7269
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Creux du Van",
+        "de": "Creux du Van",
+        "en": "Creux du Van",
+        "es": "Creux du Van",
+        "fr": "Creux du Van",
+        "it": "Creux du Van",
+        "nl": "Creux du Van"
+      },
+      "aliases": [
+        "Creux du Van",
+        "Creux-du-Van",
+        "Creux du Van Switzerland",
+        "Creux du Van Schweiz",
+        "Creux du Van Suiza",
+        "Creux du Van Suisse",
+        "Creux du Van Svizzera"
+      ],
+      "sources": [
+        "https://www.j3l.ch/en/Z10813/destinations/nature-sites/creux-du-van",
+        "https://www.myswitzerland.com/en-ca/experiences/creux-du-van-natural-spectacle/",
+        "https://www.swisstopo.admin.ch/dam/en/sd-web/nSSotkpmuqmx/12-CreuxduVan_cms-opt.pdf",
+        "https://www.creuxduvan.com/",
+        "https://commons.wikimedia.org/wiki/File:Creux_du_Van_photo.jpg"
+      ],
+      "editorial_notes": "Creux du Van, monumentální přírodní skalní amfiteátr v neuchâtelské Juře na pomezí kantonů Neuchâtel a Vaud. Přibližně 1,4 km široký cirkus vznikal erozí vody, mrazem a ledem v masivu Soliat; vápencové stěny dosahují kolem 160–200 m. Panoramatické výhledy na Neuchâtelské jezero, Švýcarskou plošinu a Alpy. Přírodní rezervace Creux du Van a Gorges de l’Areuse chrání přibližně 15 km²; fauna zahrnuje kozorožce, kamzíky a sviště. Známá okružní trasa z Noiraigue přes Sentier des 14 Contours je cca 14 km a náročná; hrana skalního kotle nemá souvislé zábradlí. Mapový bod 46.9306, 6.7269, zoom 14. Hero foto Creux du Van photo.jpg, AleksaRohr, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Neuchâtel Tourism, Switzerland Tourism, swisstopo, Creuxduvan.com, Wikimedia Commons."
     },
     {
       "id": "ch-davos",
@@ -21224,6 +21382,56 @@
         "https://commons.wikimedia.org/wiki/File:Glarus_Zentrum_(18949676713).jpg"
       ],
       "editorial_notes": "Kantonální hlavní město v údolí Linthu pod masivem Glärnisch. Zaunplatz/Landsgemeindeplatz je dějištěm tradičního kantonálního shromáždění a přímého veřejného hlasování. Město rostlo díky textilnímu průmyslu; požár v noci 10.–11. května 1861 zničil přibližně polovinu tehdejší zástavby a následná obnova vytvořila pravidelnou geometrickou síť ulic. Mapové centrum 47.0400, 9.0650, zoom 16. Sedmijazyčná landing page. Hero foto Glarus Zentrum (18949676713).jpg, autor Glarus / Hans Bühler, Wikimedia Commons, CC BY 2.0."
+    },
+    {
+      "id": "ch-gorges-de-l-areuse",
+      "name": "Gorges de l’Areuse",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/gorges-de-l-areuse",
+      "source_file": "seo-pages/places/switzerland/gorges-de-l-areuse.js",
+      "coordinates": {
+        "lat": 46.9515,
+        "lon": 6.7882
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gorges de l’Areuse",
+        "de": "Areuse-Schlucht",
+        "en": "Gorges de l’Areuse",
+        "es": "Gargantas del Areuse",
+        "fr": "Gorges de l’Areuse",
+        "it": "Gorges de l’Areuse",
+        "nl": "Gorges de l’Areuse"
+      },
+      "aliases": [
+        "Gorges de l’Areuse",
+        "Gorges de l'Areuse",
+        "Areuse Gorge",
+        "Areuse-Schlucht",
+        "Areusekløften"
+      ],
+      "sources": [
+        "https://www.j3l.ch/en/Z10806/destinations/nature-sites/areuse-gorges",
+        "https://www.myswitzerland.com/en/experiences/areuse-gorges/",
+        "https://commons.wikimedia.org/wiki/File:Gorges_de_l%27Areuse.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace: vápencová soutěska řeky Areuse mezi Noiraigue a Boudry v kantonu Neuchâtel. Pěší trasa vede lesními úseky, skalními průchody, kolem peřejí a vodopádů, přes historické mosty a tunely. Mapový bod v centrální části soutěsky 46.9515, 6.7882, zoom 15. Hero foto Gorges de l'Areuse.jpg, Wintsif, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Jura & Three-Lakes Tourism, Switzerland Tourism, Wikimedia Commons."
     },
     {
       "id": "ch-grindelwald",
@@ -21970,6 +22178,98 @@
       "editorial_notes": "Samostatná sedmijazyčná památková landing page pro Kunstmuseum Basel, významnou veřejnou uměleckou sbírku v centru Basileje. Historický Amerbachův kabinet koupilo město roku 1661, veřejnosti se otevřel 1671; dnešní muzeum tvoří Hauptbau (1936), Gegenwart (1980) a Neubau (2016). Patří do lokálního clusteru landmarks pod ch-basel, discovery mode nearest_eight. Souřadnice 47.5548, 7.5940; mapový výřez zoom 17. Hero fotografie Kunstmuseum Basel mit Neubau.jpg, Andreas Schwarzkopf, Wikimedia Commons, CC BY-SA 3.0. Obsah vychází z oficiální historie Kunstmuseum Basel, informací o třech budovách a návštěvnického portálu."
     },
     {
+      "id": "ch-la-chaux-de-fonds",
+      "name": "La Chaux-de-Fonds",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/la-chaux-de-fonds",
+      "source_file": "seo-pages/places/switzerland/la-chaux-de-fonds.js",
+      "coordinates": {
+        "lat": 47.1023,
+        "lon": 6.8288
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Chaux-de-Fonds",
+        "de": "La Chaux-de-Fonds",
+        "en": "La Chaux-de-Fonds",
+        "es": "La Chaux-de-Fonds",
+        "fr": "La Chaux-de-Fonds",
+        "it": "La Chaux-de-Fonds",
+        "nl": "La Chaux-de-Fonds"
+      },
+      "aliases": [
+        "La Chaux-de-Fonds",
+        "La Chaux de Fonds",
+        "La Tchaux",
+        "La Chaux-de-Fonds, Switzerland"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro La Chaux-de-Fonds, horské hodinářské město v kantonu Neuchâtel ve výšce přibližně 1 000 m. Po požáru roku 1794 bylo obnoveno podle pravoúhlého plánu; rovné ulice, světlé domy a dílny propojené s obytnými budovami odrážejí potřeby hodinářského průmyslu. Spolu s Le Locle zapsáno na UNESCO v roce 2009 za hodinářský urbanismus. Musée international d’horlogerie a Espace de l’urbanisme horloger vysvětlují tradici; Maison blanche z roku 1912 byla prvním samostatným architektonickým projektem Le Corbusiera. Tour Espacité nabízí pohled na pravidelnou uliční síť. Mapový bod míří na centrální oblast a vhodný výřez městského urbanismu: 47.1023,6.8288, zoom 16. Hero fotografie Chaux-de-Fonds3.jpg, Zacharie Grossen, Wikimedia Commons, CC BY-SA 3.0, pohled z věže Espacité na městskou síť. Zdroje: UNESCO World Heritage Centre (https://whc.unesco.org/en/list/1302/); Switzerland Tourism (https://www.myswitzerland.com/en-ch/destinations/la-chaux-de-fonds/); Neuchâtel Tourism (https://www.j3l.ch/en/Z10735/destinations/cities/la-chaux-de-fonds); Maison blanche (https://sites-le-corbusier.org/en/oeuvres/villa-jeanneret-perret-dite-maison-blanche-la-chaux-de-fonds/); city tourism (https://www.chaux-de-fonds.ch/tourisme/visites-et-balades/visites-de-la-ville).",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "ch-lac-neuchatel-vineyards",
+      "name": "Lake Neuchâtel and wine country",
+      "country_code": "CH",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lac-neuchatel-vineyards",
+      "source_file": "seo-pages/places/switzerland/lac-neuchatel-vineyards.js",
+      "coordinates": {
+        "lat": 46.85,
+        "lon": 6.8
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jezero Neuchâtel a vinařská krajina",
+        "de": "Neuenburgersee und Weinlandschaft",
+        "en": "Lake Neuchâtel and wine country",
+        "es": "Lago de Neuchâtel y paisaje vitícola",
+        "fr": "Lac de Neuchâtel et paysage viticole",
+        "it": "Lago di Neuchâtel e paesaggio viticolo",
+        "nl": "Meer van Neuchâtel en wijnlandschap"
+      },
+      "aliases": [
+        "Neuchâtel",
+        "Neuenburg",
+        "Neuchatel",
+        "Neuchâtel, Switzerland",
+        "Neuchâtel, Suisse",
+        "Neuenburg am See"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Neuchâtel, hlavní město frankofonního kantonu na severním břehu jezera Neuchâtel. Historické centrum z charakteristického žlutého vápence Hauterive, hrad doložený od konce 10. století a kolegiátní kostel z 12. století na skalním návrší, renesanční Maison des Halles, pěší uličky a malované kašny. Jeunes-Rives a přístav propojují město s jezerem; městské Musée d’Art et d’Histoire je známé automaty Jaquet-Droz z 18. století. Mapový bod v historickém centru pod hradem: 46.9920,6.9290, zoom 16. Hero fotografie Château de Neuchatel et de la collégiale.jpg, BootRoot, Wikimedia Commons, CC BY 4.0, pohled na hrad a kolegiátní kostel s jezerem a Alpami. Zdroje: https://www.j3l.ch/en/Z10771/destinations/cities/city-of-neuchatel ; https://www.myswitzerland.com/en-ch/experiences/neuchatel-old-town/ ; https://www.myswitzerland.com/en-gb/destinations/neuchatel/ ; https://www.j3l.ch/en/P96503/things-to-do/culture-museums/cultural-heritage/neuchatel-castle ; https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Neuchatel_et_de_la_coll%C3%A9giale.jpg",
+      "created_from": "SEO_SEQUENCE.md item 884; seven-language city landing page"
+    },
+    {
       "id": "ch-landwasserviadukt",
       "name": "Landwasserviadukt",
       "country_code": "CH",
@@ -22065,6 +22365,59 @@
         "Lauterbrunnen, Switzerland"
       ],
       "editorial_notes": "Samostatná horská obec v Bernských Alpách, globální city destination. Údolí je známé 72 vodopády, Staubbachfall (cca 297 m) a Trümmelbachfällen, deseti ledovcovými vodopády uvnitř hory. Lauterbrunnen doloženo písemně roku 1240 jako „in claro fonte“. Leží v oblasti Swiss Alps Jungfrau-Aletsch UNESCO World Heritage Site. Reprezentativní mapový bod v centru obce: 46.5933, 7.9094, zoom 15. Hero: Iconic Lauterbrunnen waterfall.jpg, Kenneth Arnold, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://lauterbrunnen.swiss/en/destination/discover-the-lauterbrunnen-valley.html ; https://lauterbrunnen.swiss/en/destination/unesco-world-heritage-site.html ; https://jungfrauregion.swiss/en/destination/holiday-resorts.html ; https://commons.wikimedia.org/wiki/File:Iconic_Lauterbrunnen_waterfall.jpg"
+    },
+    {
+      "id": "ch-le-locle",
+      "name": "Le Locle",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/le-locle",
+      "source_file": "seo-pages/places/switzerland/le-locle.js",
+      "coordinates": {
+        "lat": 47.0533,
+        "lon": 6.7442
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Le Locle",
+        "de": "Le Locle",
+        "en": "Le Locle",
+        "es": "Le Locle",
+        "fr": "Le Locle",
+        "it": "Le Locle",
+        "nl": "Le Locle"
+      },
+      "aliases": [
+        "Le Locle",
+        "Le Locle Switzerland",
+        "Le Locle Schweiz",
+        "Le Locle Suiza",
+        "Le Locle Suisse",
+        "Le Locle Svizzera"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1302/",
+        "https://www.myswitzerland.com/en-us/destinations/le-locle/",
+        "https://www.lelocle.ch/loisirs-manifestations/patrimoine/unesco/",
+        "https://www.j3l.ch/en/Z10784/destinations/cities/le-locle",
+        "https://commons.wikimedia.org/wiki/File:Le_Locle_Unesco.JPG"
+      ],
+      "editorial_notes": "Le Locle, hodinářské město v neuchâtelské Juře a společně s La Chaux-de-Fonds součást UNESCO World Heritage „Watchmaking Town Planning“ zapsaného roku 2009. Od 18. století zde hodinářství rostlo z domácích dílen do průmyslu; po požárech a obnově počátku 19. století vznikl racionální městský plán propojující obytné domy a dílny. Hôtel de ville v centru s freskou Ernesta Biélera, Château des Monts s muzeem historických hodin a automatů, hodinářská manufaktura Zenith a veřejné fresky/umění. Reprezentativní mapový bod centra 47.0533, 6.7442, zoom 16. Hero fotografie Le Locle Unesco.JPG, Paebi, Wikimedia Commons, CC BY-SA 3.0. Zdroje: UNESCO World Heritage Centre, Switzerland Tourism, Ville du Locle, Neuchâtel Tourism, Wikimedia Commons."
     },
     {
       "id": "ch-lenzburg",
@@ -22357,6 +22710,53 @@
         "https://commons.wikimedia.org/wiki/File:Tinguely_Museum_Basel.jpg"
       ],
       "editorial_notes": "Samostatná sedmijazyčná památková landing page pro Museum Tinguely v Basileji. Muzeum u Rýna otevřelo 3. 10. 1996, navrhl je Mario Botta; představuje největší sbírku děl Jeana Tinguelyho a soubor zahrnuje 218 kinetických soch. Lokální cluster landmarks pod ch-basel, discovery mode nearest_eight. Souřadnice 47.5597, 7.6096; zoom 17. Hero fotografie Tinguely Museum Basel.jpg, Wladyslaw Sojka, Wikimedia Commons, CC BY 3.0. Zdroje: oficiální Museum Tinguely, architektonický factsheet a sbírkový web; Wikimedia Commons."
+    },
+    {
+      "id": "ch-neuchatel",
+      "name": "Neuchâtel",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/neuchatel",
+      "source_file": "seo-pages/places/switzerland/neuchatel.js",
+      "coordinates": {
+        "lat": 46.992,
+        "lon": 6.929
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuchâtel",
+        "de": "Neuenburg",
+        "en": "Neuchâtel",
+        "es": "Neuchâtel",
+        "fr": "Neuchâtel",
+        "it": "Neuchâtel",
+        "nl": "Neuchâtel"
+      },
+      "aliases": [
+        "Neuchâtel",
+        "Neuenburg",
+        "Neuchatel",
+        "Neuchâtel, Switzerland",
+        "Neuchâtel, Suisse",
+        "Neuenburg am See"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Neuchâtel, hlavní město frankofonního kantonu na severním břehu jezera Neuchâtel. Historické centrum z charakteristického žlutého vápence Hauterive, hrad doložený od konce 10. století a kolegiátní kostel z 12. století na skalním návrší, renesanční Maison des Halles, pěší uličky a malované kašny. Jeunes-Rives a přístav propojují město s jezerem; městské Musée d’Art et d’Histoire je známé automaty Jaquet-Droz z 18. století. Mapový bod v historickém centru pod hradem: 46.9920,6.9290, zoom 16. Hero fotografie Château de Neuchatel et de la collégiale.jpg, BootRoot, Wikimedia Commons, CC BY 4.0, pohled na hrad a kolegiátní kostel s jezerem a Alpami. Zdroje: https://www.j3l.ch/en/Z10771/destinations/cities/city-of-neuchatel ; https://www.myswitzerland.com/en-ch/experiences/neuchatel-old-town/ ; https://www.myswitzerland.com/en-gb/destinations/neuchatel/ ; https://www.j3l.ch/en/P96503/things-to-do/culture-museums/cultural-heritage/neuchatel-castle ; https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Neuchatel_et_de_la_coll%C3%A9giale.jpg",
+      "created_from": "SEO_SEQUENCE.md item 884; seven-language city landing page"
     },
     {
       "id": "ch-oeschinensee",
@@ -22761,6 +23161,56 @@
       "editorial_notes": "Historické městečko v Clos du Doubs v kantonu Jura, v meandru řeky Doubs. Zachované středověké jádro, tři historické brány, kolegiátní kostel a křížová chodba z 12.–13. století. Kamenný most Saint-Jean Népomucène se čtyřmi oblouky pochází z roku 1728. Tradice spojuje původ názvu s irským poustevníkem Ursicinusem; kaple a jeskyně nad městem připomínají legendu. Mapa: historické centrum a most, 47.3637, 7.1546, zoom 16. Sedmijazyčná landing page. Hero foto St. Ursanne mit der Brücke über den Doubs.jpg, Fenek55, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Switzerland Tourism, Jura Tourism / J3L, Switzerland Tourism Trans Swiss Trail a Wikimedia Commons."
     },
     {
+      "id": "ch-sarnen",
+      "name": "Sarnen",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/sarnen",
+      "source_file": "seo-pages/places/switzerland/sarnen.js",
+      "coordinates": {
+        "lat": 46.8965,
+        "lon": 8.2454
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sarnen",
+        "de": "Sarnen",
+        "en": "Sarnen",
+        "es": "Sarnen",
+        "fr": "Sarnen",
+        "it": "Sarnen",
+        "nl": "Sarnen"
+      },
+      "aliases": [
+        "Sarnen Obwalden",
+        "Sarnen Switzerland",
+        "Lake Sarnen town"
+      ],
+      "sources": [
+        "https://www.sarnen.ch/portraitwillkommen",
+        "https://www.sarnen.ch/sehenswuerdigkeiten/2145",
+        "https://www.sarnen.ch/sehenswuerdigkeiten",
+        "https://www.myswitzerland.com/en-gb/destinations/sarnen/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Sarnen.jpg"
+      ],
+      "editorial_notes": "Sarnen is the capital of canton Obwalden, at Lake Sarnen (Sarnersee), municipality/cantonal centre at about 473 m above sea level. The village centre's Rathausplatz and historic buildings, Hexenturm (medieval residential tower now associated with the state archive), Landenberg hill (former castle site, one of the larger medieval castle complexes in central Switzerland, inhabited from 11th to early 13th c. and abandoned by late 13th c.), baroque parish church St Peter and Paul (built 1739–1742), and lakeside promenade are the distinctive points. First town hall documented 1418; burnt in 1468, present building erected 1729–1731. Coordinates map focus Dorfplatz/town hall 46.8965,8.2454, zoom 16. Hero image Rathaus Sarnen.jpg by Alpöhi, public domain. Sources: official municipality Sarnen, Switzerland Tourism, Luzern tourism, Wikimedia Commons."
+    },
+    {
       "id": "ch-schloss-tarasp",
       "name": "Schloss Tarasp",
       "country_code": "CH",
@@ -23014,6 +23464,110 @@
       ],
       "editorial_notes": "Samostatná městská destinace ve švýcarském Horním Engadinu, kanton Graubünden. Historie minerálních pramenů sahá do doby bronzové; lázeňská tradice předcházela zimnímu turismu, jehož rozvoj se spojuje s rokem 1864 a hoteliérem Johannesem Badruttem. St. Moritz hostil zimní olympijské hry 1928 a 1948. Reprezentativní bod a mapový střed: St. Moritzersee a město, 46.4900, 9.8400, zoom 16. Hero fotografie: Sankt Moritz Lake.jpg, Maria Feofilova, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gemeinde-stmoritz.ch/ueber-st-moritz/portrait ; https://www.myswitzerland.com/en-us/destinations/st-moritz/ ; https://commons.wikimedia.org/wiki/File:Sankt_Moritz_Lake.jpg",
       "created_from": "SEO_SEQUENCE.md item 834; seven-language city landing page"
+    },
+    {
+      "id": "ch-stans",
+      "name": "Stans",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/stans",
+      "source_file": "seo-pages/places/switzerland/stans.js",
+      "coordinates": {
+        "lat": 46.9574,
+        "lon": 8.3661
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stans",
+        "de": "Stans",
+        "en": "Stans",
+        "es": "Stans",
+        "fr": "Stans",
+        "it": "Stans",
+        "nl": "Stans"
+      },
+      "aliases": [
+        "Stans",
+        "Stans Nidwalden",
+        "Stans Switzerland",
+        "Stans Schweiz",
+        "Stans Suiza",
+        "Stans Suisse",
+        "Stans Svizzera"
+      ],
+      "sources": [
+        "https://www.stans.ch/geschichte/4034",
+        "https://www.tourismusstans.ch/entdecken",
+        "https://www.myswitzerland.com/en-us/destinations/stans-1/",
+        "https://www.nidwalden.com/en/poi/winkelried-monument",
+        "https://commons.wikimedia.org/wiki/File:Stans_Dorfplatz.JPG"
+      ],
+      "editorial_notes": "Stans, hlavní město kantonu Nidwalden pod Stanserhornem. Historický Dorfplatz byl po požáru 1713 obnoven podle jednotného návrhu v roce 1715; dominantou je farní kostel St. Peter und Paul s románskou věží a raně barokní stavbou z let 1641–1647. Winkelriedův pomník od Ferdinanda Schlötha (1865) odkazuje na švýcarskou historickou tradici bitvy u Sempachu, rozlišovat legendární narativ a historická fakta. Winkelriedhaus z 15. století dnes hostí část Nidwaldenského muzea; bývalý klášter St. Klara je spojován s Heinrichem Pestalozzim. Stanserhorn dostupný historickou lanovkou a CabriO. Reprezentativní mapový bod Dorfplatz 46.9574, 8.3661 zoom 16. Hero fotografie Stans_Dorfplatz.JPG, Tilman-AB, Wikimedia Commons, public domain. Zdroje: https://www.stans.ch/geschichte/4034 ; https://www.tourismusstans.ch/entdecken ; https://www.myswitzerland.com/en-us/destinations/stans-1/ ; https://www.nidwalden.com/en/poi/winkelried-monument ; https://commons.wikimedia.org/wiki/File:Stans_Dorfplatz.JPG",
+      "created_from": "SEO_SEQUENCE item 908; seven-language city landing page"
+    },
+    {
+      "id": "ch-stanserhorn",
+      "name": "Stanserhorn",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/stanserhorn",
+      "source_file": "seo-pages/places/switzerland/stanserhorn.js",
+      "coordinates": {
+        "lat": 46.92,
+        "lon": 8.34
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stanserhorn",
+        "de": "Stanserhorn",
+        "en": "Stanserhorn",
+        "es": "Stanserhorn",
+        "fr": "Stanserhorn",
+        "it": "Stanserhorn",
+        "nl": "Stanserhorn"
+      },
+      "aliases": [
+        "Stanserhorn",
+        "Mount Stanserhorn",
+        "Stanserhorn Nidwalden"
+      ],
+      "sources": [
+        "https://www.stanserhorn.ch/en/",
+        "https://www.stanserhorn.ch/en/stanserhorn-en/history",
+        "https://www.myswitzerland.com/en-us/experiences/stanserhorn/",
+        "https://commons.wikimedia.org/wiki/File:Stanserhorn.jpg"
+      ],
+      "editorial_notes": "Samostatná horská přírodní destinace nad Stansem, hlavním městem Nidwaldenu. Vrchol dosahuje 1 898 m n. m. Výstupní trasa kombinuje historickou pozemní lanovku z roku 1893 do Kälti a unikátní CabriO kabinovou lanovku s otevřeným horním patrem, uvedenou do provozu roku 2012. Oficiální turistické zdroje uvádějí panoramatický výhled na deset švýcarských jezer a přibližně 100 km alpského řetězce. Reprezentativní mapový bod vrchol: 46.9200, 8.3400; zoom 13. Hlavní foto: Stanserhorn.jpg, Fly01, public domain, Wikimedia Commons. Zdroje: oficiální Stanserhorn-Bahn, Switzerland Tourism, Wikimedia Commons."
     },
     {
       "id": "ch-tektonikarena-sardona",
@@ -35274,6 +35828,57 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "fr-chaumont",
+      "name": "Chaumont",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/chaumont",
+      "source_file": "seo-pages/places/france/chaumont.js",
+      "coordinates": {
+        "lat": 48.111,
+        "lon": 5.133
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chaumont",
+        "de": "Chaumont",
+        "en": "Chaumont",
+        "es": "Chaumont",
+        "fr": "Chaumont",
+        "it": "Chaumont",
+        "nl": "Chaumont"
+      },
+      "aliases": [
+        "Chaumont",
+        "Chaumont, Haute-Marne",
+        "Chaumont, Grand Est",
+        "Chaumont France"
+      ],
+      "sources": [
+        "https://www.ville-chaumont.fr/decouvrir-chaumont/chaumont-en-quelques-mots/",
+        "https://www.ville-chaumont.fr/un-patrimoine-a-decouvrir/",
+        "https://www.ville-chaumont.fr/le-viaduc/",
+        "https://www.bienvenue-hautemarne.fr/villes-cites-caractere/chaumont/",
+        "https://commons.wikimedia.org/wiki/File:Chaumont_Viaduc_de_Chaumont_1.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Chaumont v departementu Haute-Marne, region Grand Est, Francie; globální discovery scope. Historické město vzniklo v 10. století na skalním ostrohu nad údolími Marne a Suize, bývalé sídlo hrabat ze Champagne. Donjon je jediným pozůstatkem hradu, bazilika Saint-Jean-Baptiste uchovává loď ze 13. století a části přestavěné 1517–1543. Viadukt Eugèna Decombleho dokončen 1856: 600 m, 50 oblouků, výška 52 m. Dnešní identitu doplňuje mezinárodní bienále grafického designu a Le Signe. Mapový bod historického centra: 48.1110,5.1330, zoom 16. Hero photo: Chaumont Viaduc de Chaumont 1.jpg, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Chaumont, Haute-Marne Attractivité a Wikimedia Commons."
+    },
+    {
       "id": "it-albano-laziale",
       "name": "Albano Laziale",
       "country_code": "IT",
@@ -45591,561 +46196,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "ch-neuchatel",
-      "name": "Neuchâtel",
-      "country_code": "CH",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/neuchatel",
-      "source_file": "seo-pages/places/switzerland/neuchatel.js",
-      "coordinates": {
-        "lat": 46.992,
-        "lon": 6.929
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neuchâtel",
-        "de": "Neuenburg",
-        "en": "Neuchâtel",
-        "es": "Neuchâtel",
-        "fr": "Neuchâtel",
-        "it": "Neuchâtel",
-        "nl": "Neuchâtel"
-      },
-      "aliases": [
-        "Neuchâtel",
-        "Neuenburg",
-        "Neuchatel",
-        "Neuchâtel, Switzerland",
-        "Neuchâtel, Suisse",
-        "Neuenburg am See"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Neuchâtel, hlavní město frankofonního kantonu na severním břehu jezera Neuchâtel. Historické centrum z charakteristického žlutého vápence Hauterive, hrad doložený od konce 10. století a kolegiátní kostel z 12. století na skalním návrší, renesanční Maison des Halles, pěší uličky a malované kašny. Jeunes-Rives a přístav propojují město s jezerem; městské Musée d’Art et d’Histoire je známé automaty Jaquet-Droz z 18. století. Mapový bod v historickém centru pod hradem: 46.9920,6.9290, zoom 16. Hero fotografie Château de Neuchatel et de la collégiale.jpg, BootRoot, Wikimedia Commons, CC BY 4.0, pohled na hrad a kolegiátní kostel s jezerem a Alpami. Zdroje: https://www.j3l.ch/en/Z10771/destinations/cities/city-of-neuchatel ; https://www.myswitzerland.com/en-ch/experiences/neuchatel-old-town/ ; https://www.myswitzerland.com/en-gb/destinations/neuchatel/ ; https://www.j3l.ch/en/P96503/things-to-do/culture-museums/cultural-heritage/neuchatel-castle ; https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Neuchatel_et_de_la_coll%C3%A9giale.jpg",
-      "created_from": "SEO_SEQUENCE.md item 884; seven-language city landing page"
-    },
-    {
-      "id": "ch-la-chaux-de-fonds",
-      "name": "La Chaux-de-Fonds",
-      "country_code": "CH",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/la-chaux-de-fonds",
-      "source_file": "seo-pages/places/switzerland/la-chaux-de-fonds.js",
-      "coordinates": {
-        "lat": 47.1023,
-        "lon": 6.8288
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "La Chaux-de-Fonds",
-        "de": "La Chaux-de-Fonds",
-        "en": "La Chaux-de-Fonds",
-        "es": "La Chaux-de-Fonds",
-        "fr": "La Chaux-de-Fonds",
-        "it": "La Chaux-de-Fonds",
-        "nl": "La Chaux-de-Fonds"
-      },
-      "aliases": [
-        "La Chaux-de-Fonds",
-        "La Chaux de Fonds",
-        "La Tchaux",
-        "La Chaux-de-Fonds, Switzerland"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro La Chaux-de-Fonds, horské hodinářské město v kantonu Neuchâtel ve výšce přibližně 1 000 m. Po požáru roku 1794 bylo obnoveno podle pravoúhlého plánu; rovné ulice, světlé domy a dílny propojené s obytnými budovami odrážejí potřeby hodinářského průmyslu. Spolu s Le Locle zapsáno na UNESCO v roce 2009 za hodinářský urbanismus. Musée international d’horlogerie a Espace de l’urbanisme horloger vysvětlují tradici; Maison blanche z roku 1912 byla prvním samostatným architektonickým projektem Le Corbusiera. Tour Espacité nabízí pohled na pravidelnou uliční síť. Mapový bod míří na centrální oblast a vhodný výřez městského urbanismu: 47.1023,6.8288, zoom 16. Hero fotografie Chaux-de-Fonds3.jpg, Zacharie Grossen, Wikimedia Commons, CC BY-SA 3.0, pohled z věže Espacité na městskou síť. Zdroje: UNESCO World Heritage Centre (https://whc.unesco.org/en/list/1302/); Switzerland Tourism (https://www.myswitzerland.com/en-ch/destinations/la-chaux-de-fonds/); Neuchâtel Tourism (https://www.j3l.ch/en/Z10735/destinations/cities/la-chaux-de-fonds); Maison blanche (https://sites-le-corbusier.org/en/oeuvres/villa-jeanneret-perret-dite-maison-blanche-la-chaux-de-fonds/); city tourism (https://www.chaux-de-fonds.ch/tourisme/visites-et-balades/visites-de-la-ville).",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "ch-le-locle",
-      "name": "Le Locle",
-      "country_code": "CH",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/le-locle",
-      "source_file": "seo-pages/places/switzerland/le-locle.js",
-      "coordinates": {
-        "lat": 47.0533,
-        "lon": 6.7442
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Le Locle",
-        "de": "Le Locle",
-        "en": "Le Locle",
-        "es": "Le Locle",
-        "fr": "Le Locle",
-        "it": "Le Locle",
-        "nl": "Le Locle"
-      },
-      "aliases": [
-        "Le Locle",
-        "Le Locle Switzerland",
-        "Le Locle Schweiz",
-        "Le Locle Suiza",
-        "Le Locle Suisse",
-        "Le Locle Svizzera"
-      ],
-      "sources": [
-        "https://whc.unesco.org/en/list/1302/",
-        "https://www.myswitzerland.com/en-us/destinations/le-locle/",
-        "https://www.lelocle.ch/loisirs-manifestations/patrimoine/unesco/",
-        "https://www.j3l.ch/en/Z10784/destinations/cities/le-locle",
-        "https://commons.wikimedia.org/wiki/File:Le_Locle_Unesco.JPG"
-      ],
-      "editorial_notes": "Le Locle, hodinářské město v neuchâtelské Juře a společně s La Chaux-de-Fonds součást UNESCO World Heritage „Watchmaking Town Planning“ zapsaného roku 2009. Od 18. století zde hodinářství rostlo z domácích dílen do průmyslu; po požárech a obnově počátku 19. století vznikl racionální městský plán propojující obytné domy a dílny. Hôtel de ville v centru s freskou Ernesta Biélera, Château des Monts s muzeem historických hodin a automatů, hodinářská manufaktura Zenith a veřejné fresky/umění. Reprezentativní mapový bod centra 47.0533, 6.7442, zoom 16. Hero fotografie Le Locle Unesco.JPG, Paebi, Wikimedia Commons, CC BY-SA 3.0. Zdroje: UNESCO World Heritage Centre, Switzerland Tourism, Ville du Locle, Neuchâtel Tourism, Wikimedia Commons."
-    },
-    {
-      "id": "ch-creux-du-van",
-      "name": "Creux du Van",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/creux-du-van",
-      "source_file": "seo-pages/places/switzerland/creux-du-van.js",
-      "coordinates": {
-        "lat": 46.9306,
-        "lon": 6.7269
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Creux du Van",
-        "de": "Creux du Van",
-        "en": "Creux du Van",
-        "es": "Creux du Van",
-        "fr": "Creux du Van",
-        "it": "Creux du Van",
-        "nl": "Creux du Van"
-      },
-      "aliases": [
-        "Creux du Van",
-        "Creux-du-Van",
-        "Creux du Van Switzerland",
-        "Creux du Van Schweiz",
-        "Creux du Van Suiza",
-        "Creux du Van Suisse",
-        "Creux du Van Svizzera"
-      ],
-      "sources": [
-        "https://www.j3l.ch/en/Z10813/destinations/nature-sites/creux-du-van",
-        "https://www.myswitzerland.com/en-ca/experiences/creux-du-van-natural-spectacle/",
-        "https://www.swisstopo.admin.ch/dam/en/sd-web/nSSotkpmuqmx/12-CreuxduVan_cms-opt.pdf",
-        "https://www.creuxduvan.com/",
-        "https://commons.wikimedia.org/wiki/File:Creux_du_Van_photo.jpg"
-      ],
-      "editorial_notes": "Creux du Van, monumentální přírodní skalní amfiteátr v neuchâtelské Juře na pomezí kantonů Neuchâtel a Vaud. Přibližně 1,4 km široký cirkus vznikal erozí vody, mrazem a ledem v masivu Soliat; vápencové stěny dosahují kolem 160–200 m. Panoramatické výhledy na Neuchâtelské jezero, Švýcarskou plošinu a Alpy. Přírodní rezervace Creux du Van a Gorges de l’Areuse chrání přibližně 15 km²; fauna zahrnuje kozorožce, kamzíky a sviště. Známá okružní trasa z Noiraigue přes Sentier des 14 Contours je cca 14 km a náročná; hrana skalního kotle nemá souvislé zábradlí. Mapový bod 46.9306, 6.7269, zoom 14. Hero foto Creux du Van photo.jpg, AleksaRohr, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Neuchâtel Tourism, Switzerland Tourism, swisstopo, Creuxduvan.com, Wikimedia Commons."
-    },
-    {
-      "id": "ch-gorges-de-l-areuse",
-      "name": "Gorges de l’Areuse",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/gorges-de-l-areuse",
-      "source_file": "seo-pages/places/switzerland/gorges-de-l-areuse.js",
-      "coordinates": {
-        "lat": 46.9515,
-        "lon": 6.7882
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gorges de l’Areuse",
-        "de": "Areuse-Schlucht",
-        "en": "Gorges de l’Areuse",
-        "es": "Gargantas del Areuse",
-        "fr": "Gorges de l’Areuse",
-        "it": "Gorges de l’Areuse",
-        "nl": "Gorges de l’Areuse"
-      },
-      "aliases": [
-        "Gorges de l’Areuse",
-        "Gorges de l'Areuse",
-        "Areuse Gorge",
-        "Areuse-Schlucht",
-        "Areusekløften"
-      ],
-      "sources": [
-        "https://www.j3l.ch/en/Z10806/destinations/nature-sites/areuse-gorges",
-        "https://www.myswitzerland.com/en/experiences/areuse-gorges/",
-        "https://commons.wikimedia.org/wiki/File:Gorges_de_l%27Areuse.jpg"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace: vápencová soutěska řeky Areuse mezi Noiraigue a Boudry v kantonu Neuchâtel. Pěší trasa vede lesními úseky, skalními průchody, kolem peřejí a vodopádů, přes historické mosty a tunely. Mapový bod v centrální části soutěsky 46.9515, 6.7882, zoom 15. Hero foto Gorges de l'Areuse.jpg, Wintsif, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Jura & Three-Lakes Tourism, Switzerland Tourism, Wikimedia Commons."
-    },
-    {
-      "id": "ch-lac-neuchatel-vineyards",
-      "name": "Lake Neuchâtel and wine country",
-      "country_code": "CH",
-      "type": "region",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/lac-neuchatel-vineyards",
-      "source_file": "seo-pages/places/switzerland/lac-neuchatel-vineyards.js",
-      "coordinates": {
-        "lat": 46.85,
-        "lon": 6.8
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jezero Neuchâtel a vinařská krajina",
-        "de": "Neuenburgersee und Weinlandschaft",
-        "en": "Lake Neuchâtel and wine country",
-        "es": "Lago de Neuchâtel y paisaje vitícola",
-        "fr": "Lac de Neuchâtel et paysage viticole",
-        "it": "Lago di Neuchâtel e paesaggio viticolo",
-        "nl": "Meer van Neuchâtel en wijnlandschap"
-      },
-      "aliases": [
-        "Neuchâtel",
-        "Neuenburg",
-        "Neuchatel",
-        "Neuchâtel, Switzerland",
-        "Neuchâtel, Suisse",
-        "Neuenburg am See"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Neuchâtel, hlavní město frankofonního kantonu na severním břehu jezera Neuchâtel. Historické centrum z charakteristického žlutého vápence Hauterive, hrad doložený od konce 10. století a kolegiátní kostel z 12. století na skalním návrší, renesanční Maison des Halles, pěší uličky a malované kašny. Jeunes-Rives a přístav propojují město s jezerem; městské Musée d’Art et d’Histoire je známé automaty Jaquet-Droz z 18. století. Mapový bod v historickém centru pod hradem: 46.9920,6.9290, zoom 16. Hero fotografie Château de Neuchatel et de la collégiale.jpg, BootRoot, Wikimedia Commons, CC BY 4.0, pohled na hrad a kolegiátní kostel s jezerem a Alpami. Zdroje: https://www.j3l.ch/en/Z10771/destinations/cities/city-of-neuchatel ; https://www.myswitzerland.com/en-ch/experiences/neuchatel-old-town/ ; https://www.myswitzerland.com/en-gb/destinations/neuchatel/ ; https://www.j3l.ch/en/P96503/things-to-do/culture-museums/cultural-heritage/neuchatel-castle ; https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Neuchatel_et_de_la_coll%C3%A9giale.jpg",
-      "created_from": "SEO_SEQUENCE.md item 884; seven-language city landing page"
-    },
-    {
-      "id": "ch-chasseral",
-      "name": "Chasseral",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/chasseral",
-      "source_file": "seo-pages/places/switzerland/chasseral.js",
-      "coordinates": {
-        "lat": 47.1328,
-        "lon": 7.0588
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Chasseral",
-        "de": "Chasseral",
-        "en": "Chasseral",
-        "es": "Chasseral",
-        "fr": "Chasseral",
-        "it": "Chasseral",
-        "nl": "Chasseral"
-      },
-      "aliases": [
-        "Chasseral summit",
-        "Mont Chasseral",
-        "Chasseral, Switzerland",
-        "Chasseral, Schweiz"
-      ],
-      "sources": [
-        "https://www.j3l.ch/en/Z42457/destinations/nature-sites/chasseral",
-        "https://www.myswitzerland.com/en-us/destinations/chasseral-1/",
-        "https://www.parks.swiss/en/visit-the-parks/all-offers/offer-detail/panorama-from-chasseral",
-        "https://www.myswitzerland.com/en-ch/experiences/route/chemin-de-chasseral/",
-        "https://commons.wikimedia.org/wiki/File:Cr%C3%AAte_du_Chasseral.jpg"
-      ],
-      "editorial_notes": "Chasseral, ikonický vrchol Bernské Jury ve výšce 1 606 m, s 360° panoramatem přes tři jezera Biel, Neuchâtel a Murten, Švýcarskou plošinu a Alpy až k Mont Blancu; na severu za dobré viditelnosti Vogézy a Černý les. Charakteristická telekomunikační anténa je viditelná zdaleka; věž byla uvedena do provozu roku 1983. Vrchol leží v Parc régional Chasseral, regionálním přírodním parku o rozloze zhruba 549 km². Krajina kombinuje vápencový hřeben, skalní výchozy, lesní pastviny, suché kamenné zídky, louky a horské farmy/métairies. Trasy různé náročnosti, od krátkého panoramatického okruhu po cca 13km túru Chemin de Chasseral s 540 m převýšení. Počasí a přístupová silnice mohou být sezónně omezené. Mapový bod summit antenna 47.1328, 7.0588, zoom 15. Hero foto Crête du Chasseral.jpg, Arkelin, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Jura & Three-Lakes Tourism, Switzerland Tourism, Swiss Parks, hiking route, Wikimedia Commons."
-    },
-    {
-      "id": "fr-chaumont",
-      "name": "Chaumont",
-      "country_code": "FR",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/france/chaumont",
-      "source_file": "seo-pages/places/france/chaumont.js",
-      "coordinates": {
-        "lat": 48.111,
-        "lon": 5.133
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Chaumont",
-        "de": "Chaumont",
-        "en": "Chaumont",
-        "es": "Chaumont",
-        "fr": "Chaumont",
-        "it": "Chaumont",
-        "nl": "Chaumont"
-      },
-      "aliases": [
-        "Chaumont",
-        "Chaumont, Haute-Marne",
-        "Chaumont, Grand Est",
-        "Chaumont France"
-      ],
-      "sources": [
-        "https://www.ville-chaumont.fr/decouvrir-chaumont/chaumont-en-quelques-mots/",
-        "https://www.ville-chaumont.fr/un-patrimoine-a-decouvrir/",
-        "https://www.ville-chaumont.fr/le-viaduc/",
-        "https://www.bienvenue-hautemarne.fr/villes-cites-caractere/chaumont/",
-        "https://commons.wikimedia.org/wiki/File:Chaumont_Viaduc_de_Chaumont_1.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Chaumont v departementu Haute-Marne, region Grand Est, Francie; globální discovery scope. Historické město vzniklo v 10. století na skalním ostrohu nad údolími Marne a Suize, bývalé sídlo hrabat ze Champagne. Donjon je jediným pozůstatkem hradu, bazilika Saint-Jean-Baptiste uchovává loď ze 13. století a části přestavěné 1517–1543. Viadukt Eugèna Decombleho dokončen 1856: 600 m, 50 oblouků, výška 52 m. Dnešní identitu doplňuje mezinárodní bienále grafického designu a Le Signe. Mapový bod historického centra: 48.1110,5.1330, zoom 16. Hero photo: Chaumont Viaduc de Chaumont 1.jpg, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Chaumont, Haute-Marne Attractivité a Wikimedia Commons."
-    },
-    {
-      "id": "ch-stans",
-      "name": "Stans",
-      "country_code": "CH",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/stans",
-      "source_file": "seo-pages/places/switzerland/stans.js",
-      "coordinates": {
-        "lat": 46.9574,
-        "lon": 8.3661
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stans",
-        "de": "Stans",
-        "en": "Stans",
-        "es": "Stans",
-        "fr": "Stans",
-        "it": "Stans",
-        "nl": "Stans"
-      },
-      "aliases": [
-        "Stans",
-        "Stans Nidwalden",
-        "Stans Switzerland",
-        "Stans Schweiz",
-        "Stans Suiza",
-        "Stans Suisse",
-        "Stans Svizzera"
-      ],
-      "sources": [
-        "https://www.stans.ch/geschichte/4034",
-        "https://www.tourismusstans.ch/entdecken",
-        "https://www.myswitzerland.com/en-us/destinations/stans-1/",
-        "https://www.nidwalden.com/en/poi/winkelried-monument",
-        "https://commons.wikimedia.org/wiki/File:Stans_Dorfplatz.JPG"
-      ],
-      "editorial_notes": "Stans, hlavní město kantonu Nidwalden pod Stanserhornem. Historický Dorfplatz byl po požáru 1713 obnoven podle jednotného návrhu v roce 1715; dominantou je farní kostel St. Peter und Paul s románskou věží a raně barokní stavbou z let 1641–1647. Winkelriedův pomník od Ferdinanda Schlötha (1865) odkazuje na švýcarskou historickou tradici bitvy u Sempachu, rozlišovat legendární narativ a historická fakta. Winkelriedhaus z 15. století dnes hostí část Nidwaldenského muzea; bývalý klášter St. Klara je spojován s Heinrichem Pestalozzim. Stanserhorn dostupný historickou lanovkou a CabriO. Reprezentativní mapový bod Dorfplatz 46.9574, 8.3661 zoom 16. Hero fotografie Stans_Dorfplatz.JPG, Tilman-AB, Wikimedia Commons, public domain. Zdroje: https://www.stans.ch/geschichte/4034 ; https://www.tourismusstans.ch/entdecken ; https://www.myswitzerland.com/en-us/destinations/stans-1/ ; https://www.nidwalden.com/en/poi/winkelried-monument ; https://commons.wikimedia.org/wiki/File:Stans_Dorfplatz.JPG",
-      "created_from": "SEO_SEQUENCE item 908; seven-language city landing page"
-    },
-    {
-      "id": "ch-stanserhorn",
-      "name": "Stanserhorn",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/stanserhorn",
-      "source_file": "seo-pages/places/switzerland/stanserhorn.js",
-      "coordinates": {
-        "lat": 46.92,
-        "lon": 8.34
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stanserhorn",
-        "de": "Stanserhorn",
-        "en": "Stanserhorn",
-        "es": "Stanserhorn",
-        "fr": "Stanserhorn",
-        "it": "Stanserhorn",
-        "nl": "Stanserhorn"
-      },
-      "aliases": [
-        "Stanserhorn",
-        "Mount Stanserhorn",
-        "Stanserhorn Nidwalden"
-      ],
-      "sources": [
-        "https://www.stanserhorn.ch/en/",
-        "https://www.stanserhorn.ch/en/stanserhorn-en/history",
-        "https://www.myswitzerland.com/en-us/experiences/stanserhorn/",
-        "https://commons.wikimedia.org/wiki/File:Stanserhorn.jpg"
-      ],
-      "editorial_notes": "Samostatná horská přírodní destinace nad Stansem, hlavním městem Nidwaldenu. Vrchol dosahuje 1 898 m n. m. Výstupní trasa kombinuje historickou pozemní lanovku z roku 1893 do Kälti a unikátní CabriO kabinovou lanovku s otevřeným horním patrem, uvedenou do provozu roku 2012. Oficiální turistické zdroje uvádějí panoramatický výhled na deset švýcarských jezer a přibližně 100 km alpského řetězce. Reprezentativní mapový bod vrchol: 46.9200, 8.3400; zoom 13. Hlavní foto: Stanserhorn.jpg, Fly01, public domain, Wikimedia Commons. Zdroje: oficiální Stanserhorn-Bahn, Switzerland Tourism, Wikimedia Commons."
-    },
-    {
-      "id": "ch-buergenstock-felsenweg-hammetschwand",
-      "name": "Bürgenstock, Felsenweg and Hammetschwand Lift",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-      "source_file": "seo-pages/places/switzerland/buergenstock-felsenweg-hammetschwand.js",
-      "coordinates": {
-        "lat": 47.001,
-        "lon": 8.3961
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bürgenstock, Felsenweg a Hammetschwand-Lift",
-        "de": "Bürgenstock, Felsenweg und Hammetschwand-Lift",
-        "en": "Bürgenstock, Felsenweg and Hammetschwand Lift",
-        "es": "Bürgenstock, Felsenweg y ascensor Hammetschwand",
-        "fr": "Bürgenstock, Felsenweg et ascenseur du Hammetschwand",
-        "it": "Bürgenstock, Felsenweg e ascensore Hammetschwand",
-        "nl": "Bürgenstock, Felsenweg en Hammetschwand-lift"
-      },
-      "aliases": [
-        "Bürgenstock",
-        "Bürgenstock Felsenweg",
-        "Hammetschwand Lift",
-        "Hammetschwand elevator",
-        "Felsenweg Bürgenstock",
-        "Hammetschwand Panorama Elevator"
-      ],
-      "sources": [
-        "https://www.myswitzerland.com/en-gb/experiences/route/felsenweg-buergenstock/",
-        "https://www.nidwalden.com/en/erleben/excursions/hiking/felsenweg-buergenstock-hammetschwand-lift",
-        "https://www.nidwalden.com/en/poi/hammetschwand-lift",
-        "https://www.myswitzerland.com/en-gb/experiences/hammetschwand-lift-and-felsenweg-path/",
-        "https://commons.wikimedia.org/wiki/File:Luzern-Hammetschwandlift-upper_station-03ASD.jpg"
-      ],
-      "editorial_notes": "Samostatná turistická destinace Bürgenstock nad Lucernským jezerem v kantonu Nidwalden. Felsenweg byl postaven v letech 1900–1905, vede po strmé skalní stěně, částečně tunely, vysoko nad Vierwaldstättersee a na vyhlídku Känzeli. Oficiální Nidwalden Tourism uvádí 2,2 km úsek a přibližně hodinovou chůzi; Schweiz Tourismus popisuje 5km okruh s cca 1 h 25 min a převýšením 190 m. Hammetschwand-Lift byl otevřen 1905, výškový rozdíl 152,8 m překonává za zhruba jednu minutu; vrcholová vyhlídka leží přibližně 1 132 m n. m. Panoramata na Lucernské jezero, Luzern, Rigi a Pilatus. Sezónní stezka i výtah mohou být v zimě a při nepříznivém počasí uzavřené. Mapový bod lift upper station 47.0010, 8.3961, zoom 14. Hero foto Luzern-Hammetschwandlift-upper station-03ASD.jpg, Asurnipal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Switzerland Tourism, Nidwalden Tourism, SchweizMobil, Wikimedia Commons."
     }
   ],
   "version": 1121
