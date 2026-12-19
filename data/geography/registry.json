@@ -46644,7 +46644,57 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "ch-stein-am-rhein",
+      "name": "Stein am Rhein",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/stein-am-rhein",
+      "source_file": "seo-pages/places/switzerland/stein-am-rhein.js",
+      "coordinates": {
+        "lat": 47.6594,
+        "lon": 8.8595
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stein am Rhein",
+        "de": "Stein am Rhein",
+        "en": "Stein am Rhein",
+        "es": "Stein am Rhein",
+        "fr": "Stein am Rhein",
+        "it": "Stein am Rhein",
+        "nl": "Stein am Rhein"
+      },
+      "aliases": [
+        "Stein am Rhein",
+        "Stein am Rhein, Switzerland",
+        "Stein am Rhein, Schweiz"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/destinations/stein-am-rhein/",
+        "https://www.myswitzerland.com/de-de/reiseziele/stein-am-rhein/",
+        "https://en.schaffhauserland.ch/region/stein-am-rhein.html",
+        "https://www.myswitzerland.com/en-us/experiences/historic-buildings-stein-am-rhein/",
+        "https://commons.wikimedia.org/wiki/File:Stein_am_Rhein01.jpg"
+      ],
+      "editorial_notes": "Historische Stadt im Kanton Schaffhausen am Ausfluss des Rheins aus dem Bodensee. Bekannt für die gut erhaltene Altstadt mit Fachwerkhäusern, Erkern und kunstvoll bemalten Fassaden rund um Rathausplatz; teils aus dem 15. und 16. Jahrhundert. Ehemaliges Benediktinerkloster St. Georgen mit Ursprüngen im 11. Jahrhundert, heute Museum; Burg Hohenklingen über der Stadt, mit Blick Richtung Hegau und Bodensee. Rheinpromenade und Schifffahrt als charakteristische Erlebnisangebote. 1972 erster Wakkerpreis für Ortsbildschutz. Map centre 47.6594,8.8595 zoom 16. Hero image Stein am Rhein01.jpg by Nikater, released into public domain. Sources Switzerland Tourism, Schaffhauserland Tourism, Wikimedia Commons."
     }
   ],
-  "version": 1122
+  "version": 1123
 }
