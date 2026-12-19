@@ -1,5 +1,5 @@
 {
-  "registry_version": 1201,
+  "registry_version": 1202,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46955,6 +46955,56 @@
         "https://commons.wikimedia.org/wiki/File:Stoos_(Sz).jpg"
       ],
       "editorial_notes": "Destination cluster Stoos and Fronalpstock in canton Schwyz, Central Switzerland. Stoos is a car-free mountain village at about 1,300 m, served by the Stoosbahn funicular (opened 2017) with 110% maximum gradient, 1,740 m route and 744 m elevation gain; cabin platforms stay level. Fronalpstock summit is 1,922 m and overlooks ten lakes and many Central Swiss Alpine peaks. Chairlift from village; panoramic summit platform and short panorama circuit. Famous ridge hike Klingenstock–Fronalpstock is exposed, partly chain-secured, requires sure-footedness and no fear of heights; route best in Klingenstock to Fronalpstock direction. Summer hiking and alpine pastures, winter ski, snowshoe and winter trails. Representative map centre Stoos village 46.9825, 8.6650, zoom 13. Hero photo Stoos (Sz).jpg, Chris.urs-o, Wikimedia Commons, CC BY-SA 3.0. Sources Switzerland Tourism, Stoos official tourism, Luzern Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-grosser-mythen",
+      "name": "Grosser Mythen",
+      "country_code": "CH",
+      "type": "mountain",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/grosser-mythen",
+      "source_file": "seo-pages/places/switzerland/grosser-mythen.js",
+      "coordinates": {
+        "lat": 47.018,
+        "lon": 8.675
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grosser Mythen",
+        "de": "Grosser Mythen",
+        "en": "Grosser Mythen",
+        "es": "Grosser Mythen",
+        "fr": "Grosser Mythen",
+        "it": "Grosser Mythen",
+        "nl": "Grosser Mythen"
+      },
+      "aliases": [
+        "Gross Mythen",
+        "Grosser Mythen",
+        "Grosser Mythen summit",
+        "Mythenweg"
+      ],
+      "sources": [
+        "https://www.mythenregion.ch/sommer/wandern/mythenweg/",
+        "https://www.myswitzerland.com/en-ch/destinations/grosser-mythen/",
+        "https://www.grosser-mythen.ch/anreise.html",
+        "https://commons.wikimedia.org/wiki/File:Gipfel_Grosser_Mythen.jpg"
+      ],
+      "notes": "Ikonický skalnatý vrchol nad Schwyzem; hlavní vrchol 1 899 m, výstup od Holzegg po 47 serpentinách."
     }
   ],
   "version": 1124
