@@ -1,3 +1,11 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
+const REGION_REGISTRY = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8'))
+const REGION_IDS = new Set((REGION_REGISTRY.regions || []).map(region => region.id))
+
 export function validateRegistry(registry) {
   if (!Array.isArray(registry.destinations)) throw Error("registry.destinations must be an array.");
   const ids = new Set(), routes = new Set();
@@ -16,7 +24,7 @@ export function validateRegistry(registry) {
     if (destination.local_discovery_mode === "nearest_eight" && !destination.local_discovery_group) throw Error("nearest_eight requires local_discovery_group: " + destination.id);
   }
   for (const destination of registry.destinations) {
-    if (destination.parent_id && !ids.has(destination.parent_id)) throw Error("Unknown parent_id for " + destination.id + ": " + destination.parent_id);
+    if (destination.parent_id && !ids.has(destination.parent_id) && !REGION_IDS.has(destination.parent_id)) throw Error("Unknown parent_id for " + destination.id + ": " + destination.parent_id);
     if (destination.discovery_scope === "local_cluster") {
       // A standalone landmark may temporarily have no city hub. Keep it out of the global network;
       // it must not join local nearest-eight until a real global parent is available.
