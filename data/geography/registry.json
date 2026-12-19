@@ -48106,6 +48106,59 @@
       "editorial_notes": "Městská destinace, hlavní město kantonu Vaud, na svazích nad Ženevským jezerem. Římská Lousonna ležela u Vidy/Ouchy; středověké město se přesunulo na pahorek La Cité, kde vznikla katedrála Notre-Dame (stavba od 12. století). Place de la Palud, Escaliers du Marché, pahorky a údolí řek Flon a Louve charakterizují staré město. Lausanne je od roku 1915 sídlem IOC a Olympijskou metropolí; Olympic Museum, Olympic Park, Plateforme 10 (MCBA, mudac, Photo Elysée), Ouchy promenáda a přístav, Sauvabelin. Mapový bod 46.5225, 6.6349 historické centrum/katedrála, zoom 16. Hero foto Cathedrale Lausanne.jpg, Likasia, Wikimedia Commons, CC BY-SA 3.0, 4000×3000. Zdroje Lausanne Tourisme, Switzerland Tourism, Wikimedia Commons."
     },
     {
+      "id": "ch-vevey",
+      "name": "Vevey",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/vevey",
+      "source_file": "seo-pages/places/switzerland/vevey.js",
+      "coordinates": {
+        "lat": 46.46,
+        "lon": 6.841
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vevey",
+        "de": "Vevey",
+        "en": "Vevey",
+        "es": "Vevey",
+        "fr": "Vevey",
+        "it": "Vevey",
+        "nl": "Vevey"
+      },
+      "aliases": [
+        "Vevey Switzerland",
+        "Vevey Vaud",
+        "Charlie Chaplin statue",
+        "Alimentarium",
+        "Fête des Vignerons",
+        "Lavaux vineyards"
+      ],
+      "sources": [
+        "https://www.vevey.ch/vivre-vevey/histoire/notes-historiques",
+        "https://www.myswitzerland.com/en-us/destinations/vevey",
+        "https://www.myswitzerland.com/en-us/experiences/flower-lined-promenade/",
+        "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_statue_in_Vevey_(9173943520).jpg"
+      ],
+      "editorial_notes": "Historické město na severním břehu Ženevského jezera v kantonu Vaud, původně jezerní osada a římská křižovatka; ve středověku opevněné, 1257 pod ochranou Savojských. Grande Place a obilní hala La Grenette dokládají obchodní tradici; Chaplinova socha od Johna Doubledaye byla instalována 1982, Chaplin strávil posledních 25 let v Corsier-sur-Vevey. Alimentarium, muzeum výživy založené Nestlé, otevřelo 1985. Vevey je domovem Fête des Vignerons a blízko terasovitých vinic Lavaux (UNESCO). Mapový bod historického centra/nábřeží 46.4600, 6.8410, zoom 16. Hero fotografie Charlie Chaplin statue in Vevey (9173943520).jpg, Henk Bekker, Wikimedia Commons, CC BY-SA 2.0, 3344×2229. Zdroje: Ville de Vevey, Switzerland Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 980; seven-language destination landing page"
+    },
+    {
       "id": "ch-montreux",
       "name": "Montreux",
       "country_code": "CH",
