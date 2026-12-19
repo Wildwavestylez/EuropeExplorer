@@ -883,7 +883,7 @@ První společně potvrzené destinace v pořadí výroby:
 868. Museggmauer – středověké městské hradby a věže, podstránka Luzernu — PSČ
 869. Altstadt Luzern – historické centrum a malované domy, podstránka Luzernu — PSČ
 870. Jesuitenkirche Luzern – barokní jezuitský kostel, podstránka Luzernu — PSČ
-871. Verkehrshaus der Schweiz – Švýcarské muzeum dopravy, podstránka Luzernu
+871. Verkehrshaus der Schweiz – Švýcarské muzeum dopravy, podstránka Luzernu — HOTOVO
 872. Pilatus – ikonický horský masiv a vyhlídková oblast nad Luzernem
 873. Rigi – slavná panoramatická hora nad Lucernským jezerem
 874. Vierwaldstättersee – Lucernské jezero a jeho ikonická jezerní krajina
