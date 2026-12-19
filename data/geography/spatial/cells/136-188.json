@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-stoos-fronalpstock",
+      "name": "Stoos and Fronalpstock",
+      "route": "/places/switzerland/stoos-fronalpstock",
+      "country_code": "CH",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 46.9825,
+        "lon": 8.665
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stoos a Fronalpstock",
+        "de": "Stoos und Fronalpstock",
+        "en": "Stoos and Fronalpstock",
+        "es": "Stoos y Fronalpstock",
+        "fr": "Stoos et Fronalpstock",
+        "it": "Stoos e Fronalpstock",
+        "nl": "Stoos en Fronalpstock"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-titlis",
       "name": "Titlis",
       "route": "/places/switzerland/titlis",

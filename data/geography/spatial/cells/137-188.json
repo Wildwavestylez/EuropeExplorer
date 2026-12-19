@@ -101,6 +101,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-einsiedeln",
+      "name": "Einsiedeln",
+      "route": "/places/switzerland/einsiedeln",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1269,
+        "lon": 8.7513
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Einsiedeln",
+        "de": "Einsiedeln",
+        "en": "Einsiedeln",
+        "es": "Einsiedeln",
+        "fr": "Einsiedeln",
+        "it": "Einsiedeln",
+        "nl": "Einsiedeln"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-grosser-mythen",
+      "name": "Grosser Mythen",
+      "route": "/places/switzerland/grosser-mythen",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.018,
+        "lon": 8.675
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grosser Mythen",
+        "de": "Grosser Mythen",
+        "en": "Grosser Mythen",
+        "es": "Grosser Mythen",
+        "fr": "Grosser Mythen",
+        "it": "Grosser Mythen",
+        "nl": "Grosser Mythen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-kanton-thurgau",
       "name": "Kanton Thurgau",
       "route": "/places/switzerland/kanton-thurgau",
@@ -282,6 +344,37 @@
         "fr": "Schaffhouse",
         "it": "Sciaffusa",
         "nl": "Schaffhausen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-schwyz",
+      "name": "Schwyz",
+      "route": "/places/switzerland/schwyz",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0209,
+        "lon": 8.6532
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwyz",
+        "de": "Schwyz",
+        "en": "Schwyz",
+        "es": "Schwyz",
+        "fr": "Schwyz",
+        "it": "Schwyz",
+        "nl": "Schwyz"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

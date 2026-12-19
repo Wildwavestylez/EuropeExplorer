@@ -285,6 +285,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-solothurn",
+      "name": "Solothurn",
+      "route": "/places/switzerland/solothurn",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2088,
+        "lon": 7.537
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Solothurn",
+        "de": "Solothurn",
+        "en": "Solothurn",
+        "es": "Solothurn",
+        "fr": "Soleure",
+        "it": "Soletta",
+        "nl": "Solothurn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

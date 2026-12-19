@@ -3,11 +3,35 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
         "id": "ch-kloentalersee",
         "name": "Klöntalersee",
         "route": "/places/switzerland/kloentalersee",
         "country_code": "CH",
         "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
         "distance_km": 26
       },
       {
@@ -17,6 +41,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos a Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 30
       },
       {
         "id": "ch-walensee",
@@ -33,47 +65,39 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 37
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 40
-      },
-      {
-        "id": "ch-buergenstock-felsenweg-hammetschwand",
-        "name": "Bürgenstock, Felsenweg a Hammetschwand-Lift",
-        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 41
-      },
-      {
-        "id": "ch-luzern",
-        "name": "Luzern",
-        "route": "/places/switzerland/luzern",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "de": [
       {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
         "id": "ch-kloentalersee",
         "name": "Klöntalersee",
         "route": "/places/switzerland/kloentalersee",
         "country_code": "CH",
         "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
         "distance_km": 26
       },
       {
@@ -83,6 +107,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos und Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 30
       },
       {
         "id": "ch-walensee",
@@ -99,41 +131,25 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 37
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 40
-      },
-      {
-        "id": "ch-buergenstock-felsenweg-hammetschwand",
-        "name": "Bürgenstock, Felsenweg und Hammetschwand-Lift",
-        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 41
-      },
-      {
-        "id": "ch-luzern",
-        "name": "Luzern",
-        "route": "/places/switzerland/luzern",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "en": [
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 26
+      },
       {
         "id": "ch-kloentalersee",
         "name": "Lake Klöntal",
@@ -143,12 +159,28 @@
         "distance_km": 26
       },
       {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "ch-glarus",
         "name": "Glarus",
         "route": "/places/switzerland/glarus",
         "country_code": "CH",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos and Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 30
       },
       {
         "id": "ch-walensee",
@@ -165,41 +197,25 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 37
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 40
-      },
-      {
-        "id": "ch-buergenstock-felsenweg-hammetschwand",
-        "name": "Bürgenstock, Felsenweg and Hammetschwand Lift",
-        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 41
-      },
-      {
-        "id": "ch-luzern",
-        "name": "Lucerne",
-        "route": "/places/switzerland/luzern",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "es": [
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 26
+      },
       {
         "id": "ch-kloentalersee",
         "name": "Lago de Klöntal",
@@ -209,12 +225,28 @@
         "distance_km": 26
       },
       {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "ch-glarus",
         "name": "Glarus",
         "route": "/places/switzerland/glarus",
         "country_code": "CH",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos y Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 30
       },
       {
         "id": "ch-walensee",
@@ -231,41 +263,25 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 37
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 40
-      },
-      {
-        "id": "ch-buergenstock-felsenweg-hammetschwand",
-        "name": "Bürgenstock, Felsenweg y ascensor Hammetschwand",
-        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 41
-      },
-      {
-        "id": "ch-luzern",
-        "name": "Lucerna",
-        "route": "/places/switzerland/luzern",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "fr": [
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 26
+      },
       {
         "id": "ch-kloentalersee",
         "name": "Lac de Klöntal",
@@ -275,12 +291,28 @@
         "distance_km": 26
       },
       {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "ch-glarus",
         "name": "Glaris",
         "route": "/places/switzerland/glarus",
         "country_code": "CH",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos et Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 30
       },
       {
         "id": "ch-walensee",
@@ -297,41 +329,25 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 37
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 40
-      },
-      {
-        "id": "ch-buergenstock-felsenweg-hammetschwand",
-        "name": "Bürgenstock, Felsenweg et ascenseur du Hammetschwand",
-        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 41
-      },
-      {
-        "id": "ch-luzern",
-        "name": "Lucerne",
-        "route": "/places/switzerland/luzern",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "it": [
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 26
+      },
       {
         "id": "ch-kloentalersee",
         "name": "Lago di Klöntal",
@@ -341,12 +357,28 @@
         "distance_km": 26
       },
       {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "ch-glarus",
         "name": "Glarona",
         "route": "/places/switzerland/glarus",
         "country_code": "CH",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos e Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 30
       },
       {
         "id": "ch-walensee",
@@ -363,41 +395,25 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 37
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 40
-      },
-      {
-        "id": "ch-buergenstock-felsenweg-hammetschwand",
-        "name": "Bürgenstock, Felsenweg e ascensore Hammetschwand",
-        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 41
-      },
-      {
-        "id": "ch-luzern",
-        "name": "Lucerna",
-        "route": "/places/switzerland/luzern",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "nl": [
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 26
+      },
       {
         "id": "ch-kloentalersee",
         "name": "Klöntalersee",
@@ -407,12 +423,28 @@
         "distance_km": 26
       },
       {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "ch-glarus",
         "name": "Glarus",
         "route": "/places/switzerland/glarus",
         "country_code": "CH",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos en Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 30
       },
       {
         "id": "ch-walensee",
@@ -429,38 +461,6 @@
         "country_code": "CH",
         "type": "region",
         "distance_km": 37
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 40
-      },
-      {
-        "id": "ch-buergenstock-felsenweg-hammetschwand",
-        "name": "Bürgenstock, Felsenweg en Hammetschwand-lift",
-        "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 41
-      },
-      {
-        "id": "ch-luzern",
-        "name": "Luzern",
-        "route": "/places/switzerland/luzern",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 43
       }
     ]
   }
