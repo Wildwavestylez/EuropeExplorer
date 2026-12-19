@@ -13,7 +13,7 @@ const LANGS={
     "locale": "cs_CH",
     "country": "Švýcarsko",
     "title": "Valle Verzasca – tyrkysové alpské údolí a Ponte dei Salti | Europe Explorer",
-    "description": "Objevte Valle Verzasca v Ticinu: smaragdovou řeku, kamenný most Ponte dei Salti, horské vesnice a slavnou přehradu z bondovky GoldenEye.",
+    "description": "Objevte Valle Verzasca v kantonu Ticino: smaragdovou řeku, kamenný most Ponte dei Salti, horské vesnice a slavnou přehradu z bondovky GoldenEye.",
     "kicker": "Alpské údolí, kde řeka září tyrkysově",
     "lead": "Valle Verzasca vede od přehrady Lago di Vogorno k horským vesnicím nad Locarnem. Tyrkysová řeka, kamenné domy a ikonický dvojobloukový most Ponte dei Salti vytvářejí nezaměnitelnou krajinu Ticina.",
     "support": "Prozkoumejte Lavertezzo, Ponte dei Salti, Sonogno i přehradu Verzasca na mapě Europe Exploreru.",
