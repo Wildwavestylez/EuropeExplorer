@@ -866,7 +866,7 @@ První společně potvrzené destinace v pořadí výroby:
 850. Stazersee (Lai da Staz) – lesní jezero v oblasti St. Moritz a Pontresiny — PSČ
 851. Caumasee a Flims – tyrkysové jezero a okolní turistická oblast — HOTOVO
 852. Crestasee – malebné horské jezero nedaleko Flims — PSČ
-853. Silsersee a Silvaplanersee – dvě ikonická jezera Horního Engadinu
+853. Silsersee a Silvaplanersee – dvě ikonická jezera Horního Engadinu — HOTOVO
 854. Diavolezza – vysokohorská vyhlídka na ledovce a masiv Berniny — PSČ
 855. Viamala-Schlucht – monumentální skalní soutěska na historické alpské trase — PSČ
 856. Schloss Tarasp – monumentální hrad nad Dolním Engadinem
