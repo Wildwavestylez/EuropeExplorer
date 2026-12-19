@@ -1,5 +1,5 @@
 {
-  "registry_version": 1222,
+  "registry_version": 1223,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48259,7 +48259,59 @@
         "https://commons.wikimedia.org/wiki/File:Lavaux_in_summer.jpg"
       ],
       "editorial_notes": "Výjimečná vinařská kulturní krajina kantonu Vaud na severním břehu Ženevského jezera, nikoli samostatné město. Terasové vinice se táhnou přibližně 30 km od okolí Château de Chillon k východnímu okraji Lausanne; současná struktura teras sahá do 11. století, kdy oblast spravovaly benediktinské a cisterciácké kláštery. Kamenné zídky, úzké parcely a vinařské vesnice dokládají dlouhodobé soužití člověka s prostředím. Typická odrůda Chasselas; UNESCO zapsalo Lavaux roku 2007 podle kritérií iii, iv a v. Reprezentativní mapový bod 46.493273, 6.717007 (výhled na vinice a Ženevské jezero), zoom 13. Hero foto Lavaux in summer.jpg, P. Vensaus / Wikimedia user Wolframiia, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, Swiss UNESCO brochure a Wikimedia Commons."
+    },
+    {
+      "id": "ch-chillon",
+      "name": "Château de Chillon",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/chateau-de-chillon",
+      "source_file": "seo-pages/places/switzerland/chateau-de-chillon.js",
+      "coordinates": {
+        "lat": 46.4142,
+        "lon": 6.927
+      },
+      "parent_id": "ch-montreux",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Château de Chillon",
+        "de": "Château de Chillon",
+        "en": "Château de Chillon",
+        "es": "Château de Chillon",
+        "fr": "Château de Chillon",
+        "it": "Château de Chillon",
+        "nl": "Château de Chillon"
+      },
+      "aliases": [
+        "Chillon Castle",
+        "Schloss Chillon",
+        "Château de Chillon Switzerland",
+        "Chillon Castle Lake Geneva"
+      ],
+      "sources": [
+        "https://www.chillon.ch/en/history-and-collections/",
+        "https://www.chillon.ch/en/castle/",
+        "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chillon.jpg"
+      ],
+      "editorial_notes": "Významná středověká vodní pevnost na skalnatém ostrůvku u Veytaux mezi Montreux a Villeneuve. První písemná zmínka 1150; poloha kontrolovala cestu k průsmyku Great St Bernard a Via Francigena. Savojské období do 1536, poté bernská správa, od 1798 kanton Vaud. François Bonivard byl vězněn šest let; Lord Byron napsal The Prisoner of Chillon roku 1816. Souřadnice 46.4142, 6.9270, zoom 16. Hero photo Château de Chillon.jpg, PZim, Wikimedia Commons, CC BY-SA 3.0. Zdroje Château de Chillon official history, castle page, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 984; seven-language landmark landing page"
     }
   ],
-  "version": 1219
+  "version": 1220
 }
