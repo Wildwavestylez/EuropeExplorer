@@ -995,7 +995,8 @@ První společně potvrzené destinace v pořadí výroby:
 980. Vevey – historické město na Ženevském jezeře spojené s Charliem Chaplinem a vinařskou krajinou — HOTOVO
 981. Nyon – historické město s římskými kořeny, hradem a výhledy na Ženevské jezero — PSČ
 982. Avenches – římské město Aventicum s mimořádně zachovaným amfiteátrem a archeologickým dědictvím — PSČ
-983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
+983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO — HOTOVO
+984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
 985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp — PSČ
 986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda
 987. Höllgrotten Baar – pozoruhodný jeskynní systém s krápníkovou výzdobou v údolí Lorze — PSČ
