@@ -1,5 +1,5 @@
 // Morské oko is a global natural-place page, not a local city-landmark child.
-// Krásna Hôrka landmark and the Nassfeld natural-place destination are included in the seven-locale shared page contract.
+// Krásna Hôrka, Verenaschlucht and the Nassfeld destination are covered by the seven-locale shared page contract.
 export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
 
 /**
