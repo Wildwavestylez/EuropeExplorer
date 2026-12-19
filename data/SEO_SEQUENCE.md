@@ -898,7 +898,7 @@ První společně potvrzené destinace v pořadí výroby:
 883. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou — PSČ
 884. Neuchâtel – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami — HOTOVO
 885. La Chaux-de-Fonds – hodinářské město UNESCO a rodiště Le Corbusiera — HOTOVO
-886. Le Locle – historické hodinářské město UNESCO
+886. Le Locle – historické hodinářské město UNESCO — HOTOVO
 887. Le Landeron – zachovalé středověké městečko s historickým centrem — PSČ
 888. Boudry – historické město s hradem a vinařskou tradicí — PSČ
 889. Valangin – historické městečko s výrazným středověkým hradem — PSČ
@@ -908,13 +908,13 @@ První společně potvrzené destinace v pořadí výroby:
 893. Hôtel DuPeyrou – reprezentativní historický palác, podstránka Neuchâtelu — PSČ
 894. La Chaux-de-Fonds a Le Locle – urbanisme horloger UNESCO, společné světové dědictví hodinářského urbanismu — PSČ
 895. Centre Dürrenmatt – muzeum a kulturní centrum věnované Friedrichu Dürrenmattovi — PSČ
-896. Creux du Van – monumentální skalní amfiteátr a ikonická přírodní scenérie pohoří Jura
-897. Gorges de l’Areuse – vápencová soutěska s řekou, vodopády a historickými mosty
+896. Creux du Van – monumentální skalní amfiteátr a ikonická přírodní scenérie pohoří Jura — HOTOVO
+897. Gorges de l’Areuse – vápencová soutěska s řekou, vodopády a historickými mosty — HOTOVO
 898. Gorges de la Poëta-Raisse – divoká soutěska s vodopády a lesními stezkami — PSČ
 899. Mines d’asphalte de Travers – historické asfaltové doly s podzemními štolami — PSČ
 900. Moulins souterrains du Col-des-Roches – unikátní podzemní vodní mlýny — PSČ
-901. Lac de Neuchâtel a vinařská krajina – jezero, vinice a historická sídla na jeho březích
-902. Chaumont – vyhlídková hora nad Neuchâtelem — PSČ
+901. Lac de Neuchâtel a vinařská krajina – jezero, vinice a historická sídla na jeho březích — HOTOVO
+902. Chaumont – vyhlídková hora nad Neuchâtelem — HOTOVO
 903. Grande Cariçaie – rozsáhlá mokřadní a jezerní přírodní oblast — PSČ
 904. Chasseral – výrazný jurský horský masiv s panoramatickými výhledy — PSČ
 905. Château de Boudry – historický hrad s muzeem vína a vinařství — PSČ
