@@ -1,5 +1,5 @@
 {
-  "registry_version": 1221,
+  "registry_version": 1222,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48210,6 +48210,55 @@
       ],
       "editorial_notes": "Městská destinace na severním břehu Ženevského jezera ve Vaudské riviéře. Charakteristické jsou Quai des Fleurs s květinami a palmami, fasády Belle Époque, Montreux Jazz Festival založený 1967 Claudem Nobsem, bronzová socha Freddieho Mercuryho u kryté tržnice a hudební stopa Queen/Mountain Studio. Historické centrum s kostelem Saint-Vincent, nedaleký Château de Chillon, výhled na jezero a Alpy. Mapový bod 46.4330, 6.9110, zoom 16. Hero fotografie Montreux - Lake Geneva.jpg, Nserrano, Wikimedia Commons, CC BY-SA 4.0, 4608×3072. Zdroje Montreux Riviera, Switzerland Tourism a Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 979; seven-language destination landing page"
+    },
+    {
+      "id": "ch-lavaux",
+      "name": "Lavaux",
+      "country_code": "CH",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lavaux",
+      "source_file": "seo-pages/places/switzerland/lavaux.js",
+      "coordinates": {
+        "lat": 46.493273,
+        "lon": 6.717007
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lavaux",
+        "de": "Lavaux",
+        "en": "Lavaux",
+        "es": "Lavaux",
+        "fr": "Lavaux",
+        "it": "Lavaux",
+        "nl": "Lavaux"
+      },
+      "aliases": [
+        "Lavaux",
+        "Lavaux Vineyard Terraces",
+        "Lavaux, Vaud",
+        "Lavaux, Switzerland"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1243",
+        "https://www.unesco.ch/wp-content/uploads/2024/12/Unesco-Broschuere-WE_A5_EI_2024.pdf",
+        "https://commons.wikimedia.org/wiki/File:Lavaux_in_summer.jpg"
+      ],
+      "editorial_notes": "Výjimečná vinařská kulturní krajina kantonu Vaud na severním břehu Ženevského jezera, nikoli samostatné město. Terasové vinice se táhnou přibližně 30 km od okolí Château de Chillon k východnímu okraji Lausanne; současná struktura teras sahá do 11. století, kdy oblast spravovaly benediktinské a cisterciácké kláštery. Kamenné zídky, úzké parcely a vinařské vesnice dokládají dlouhodobé soužití člověka s prostředím. Typická odrůda Chasselas; UNESCO zapsalo Lavaux roku 2007 podle kritérií iii, iv a v. Reprezentativní mapový bod 46.493273, 6.717007 (výhled na vinice a Ženevské jezero), zoom 13. Hero foto Lavaux in summer.jpg, P. Vensaus / Wikimedia user Wolframiia, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, Swiss UNESCO brochure a Wikimedia Commons."
     }
   ],
   "version": 1219
