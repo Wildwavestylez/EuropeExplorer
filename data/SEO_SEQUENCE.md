@@ -958,7 +958,7 @@ První společně potvrzené destinace v pořadí výroby:
 943. Schwyz – hlavní město kantonu a historické centrum spojené se vznikem Švýcarské konfederace — HOTOVO
 944. Einsiedeln – významné poutní město s historickým centrem a dlouhou náboženskou tradicí — HOTOVO
 945. Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou — HOTOVO
-946. Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou
+946. Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou — HOTOVO
 947. Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska
 948. Hölloch a Muotathal – rozsáhlý jeskynní systém a mimořádná krasová krajina — PSČ
 949. Solothurn – hlavní město kantonu, barokní historické centrum a katedrála sv. Ursena
