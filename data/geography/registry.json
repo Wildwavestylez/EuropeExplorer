@@ -1,5 +1,5 @@
 {
-  "registry_version": 1219,
+  "registry_version": 1220,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48052,6 +48052,58 @@
       ],
       "editorial_notes": "Monumentální vodní dílo ve Val des Dix ve Valais, hráz 285 m, dokončena 1961; nádrž Lac des Dix kapacita přibližně 400 milionů m³. Hydroelektrický systém sbírá vodu z ledovců, tunelů a čerpacích stanic, voda pohání elektrárny Fionnay a Nendaz. Mapový bod u hráze 46.0803, 7.4077, zoom 14. Hero panorama: Grand Dixence Panorama.jpg, AndiP66, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Grande Dixence SA, Switzerland Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 976; seven-language destination landing page"
+    },
+    {
+      "id": "ch-lausanne",
+      "name": "Lausanne",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lausanne",
+      "source_file": "seo-pages/places/switzerland/lausanne.js",
+      "coordinates": {
+        "lat": 46.5225,
+        "lon": 6.6349
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lausanne",
+        "de": "Lausanne",
+        "en": "Lausanne",
+        "es": "Lausana",
+        "fr": "Lausanne",
+        "it": "Losanna",
+        "nl": "Lausanne"
+      },
+      "aliases": [
+        "Lausanne Switzerland",
+        "Lausanne Vaud",
+        "Olympic Capital",
+        "Lousonna",
+        "Lausanne Cathedral",
+        "Ouchy"
+      ],
+      "sources": [
+        "https://www.lausanne-tourisme.ch/en/the-lausanner/articles/lausanne-history-architecture-and-design/",
+        "https://www.lausanne-tourisme.ch/en/visit/old-town/old-town/",
+        "https://www.lausanne-tourisme.ch/en/visit/olympic-walk/",
+        "https://www.myswitzerland.com/en-us/destinations/lausanne/",
+        "https://commons.wikimedia.org/wiki/File:Cathedrale_Lausanne.jpg"
+      ],
+      "editorial_notes": "Městská destinace, hlavní město kantonu Vaud, na svazích nad Ženevským jezerem. Římská Lousonna ležela u Vidy/Ouchy; středověké město se přesunulo na pahorek La Cité, kde vznikla katedrála Notre-Dame (stavba od 12. století). Place de la Palud, Escaliers du Marché, pahorky a údolí řek Flon a Louve charakterizují staré město. Lausanne je od roku 1915 sídlem IOC a Olympijskou metropolí; Olympic Museum, Olympic Park, Plateforme 10 (MCBA, mudac, Photo Elysée), Ouchy promenáda a přístav, Sauvabelin. Mapový bod 46.5225, 6.6349 historické centrum/katedrála, zoom 16. Hero foto Cathedrale Lausanne.jpg, Likasia, Wikimedia Commons, CC BY-SA 3.0, 4000×3000. Zdroje Lausanne Tourisme, Switzerland Tourism, Wikimedia Commons."
     }
   ],
   "version": 1219
