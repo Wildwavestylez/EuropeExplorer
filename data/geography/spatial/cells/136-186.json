@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-neuchatel",
+      "name": "Neuchâtel",
+      "route": "/places/switzerland/neuchatel",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.992,
+        "lon": 6.929
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuchâtel",
+        "de": "Neuenburg",
+        "en": "Neuchâtel",
+        "es": "Neuchâtel",
+        "fr": "Neuchâtel",
+        "it": "Neuchâtel",
+        "nl": "Neuchâtel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

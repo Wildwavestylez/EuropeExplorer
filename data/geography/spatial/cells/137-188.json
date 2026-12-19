@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-luzern",
+      "name": "Luzern",
+      "route": "/places/switzerland/luzern",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0523,
+        "lon": 8.3089
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luzern",
+        "de": "Luzern",
+        "en": "Lucerne",
+        "es": "Lucerna",
+        "fr": "Lucerne",
+        "it": "Lucerna",
+        "nl": "Luzern"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
