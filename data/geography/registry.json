@@ -46804,6 +46804,59 @@
       "editorial_notes": "Samostatná městská destinace, hlavní město kantonu Solothurn na řece Aare, u jižního úpatí Jury. Historie navazuje na římské Salodurum založené kolem roku 20 n. l.; kolem 330 se sídlo proměnilo v castrum. Barokní a raně klasicistní historické centrum je spojeno s působením vyslanců francouzské královské rodiny (Ambassadorenstadt). Katedrála sv. Ursena byla postavena 1762–1773 podle Gaetana Mattea Pisoniho a Paola Antonia Pisoniho; 66m věž, 11 zvonů a schodiště se třemi skupinami 11 stupňů reflektují místní symbol čísla 11. Historická hodinová věž je nejstarší stavbou města, pochází z počátku 13. století; astronomické hodiny postavili Lorenz Liechti a Joachim Habrecht v 1545. Mapový bod starého města/katedrály 47.2088, 7.5370, zoom 16. Hero fotografie St. Ursus Cathedral, Solothurn cathedral.jpg, Markus Bernet, Wikimedia Commons CC BY-SA 2.0, 976×743. Zdroje: Solothurn Tourismus, Switzerland Tourism, Wikimedia Commons. Oficiální turistický průvodce městem doplňuje informace o hlavní trase historickým centrem, jezuitském kostele a kašnách."
     },
     {
+      "id": "ch-olten",
+      "name": "Olten",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/olten",
+      "source_file": "seo-pages/places/switzerland/olten.js",
+      "coordinates": {
+        "lat": 47.3519,
+        "lon": 7.9062
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olten",
+        "de": "Olten",
+        "en": "Olten",
+        "es": "Olten",
+        "fr": "Olten",
+        "it": "Olten",
+        "nl": "Olten"
+      },
+      "aliases": [
+        "Olten",
+        "Olten Switzerland",
+        "Olten Altstadt",
+        "Olten Aare wooden bridge"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/destinations/olten/",
+        "https://www.myswitzerland.com/en-us/experiences/old-wooden-bridge-in-olten/",
+        "https://www.myswitzerland.com/en-us/experiences/oltens-historic-old-town-surprisingly-attractive/",
+        "https://www.olten.ch/geschichte/343",
+        "https://www.bls.ch/en/freizeit-und-ferien/ausfluege/stadt-olten",
+        "https://commons.wikimedia.org/wiki/File:2020-Olten-Alstadt.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Olten v kantonu Solothurn na řece Aare, u jižního úpatí Jury; významný švýcarský železniční uzel s vlastním historickým centrem. Krytý dřevěný most je písemně zmiňován od roku 1295, současná konstrukce vznikla roku 1803. Stadtturm byl postaven roku 1521 a je historickou dominantou města. Swiss Writers’ Trail vede podél Aare a nabízí přibližně 70 audio zastavení s texty švýcarských autorů. Hero fotografie 2020-Olten-Alstadt.jpg, Roland Zumbuehl, Wikimedia Commons CC BY-SA 4.0. Zdroje: Switzerland Tourism, město Olten, BLS, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 950; seven-locale city landing page"
+    },
+    {
       "id": "ch-schwyz",
       "name": "Schwyz",
       "country_code": "CH",
@@ -47060,5 +47113,5 @@
       "notes": "Ikonický skalnatý vrchol nad Schwyzem; hlavní vrchol 1 899 m, výstup od Holzegg po 47 serpentinách."
     }
   ],
-  "version": 1124
+  "version": 1125
 }
