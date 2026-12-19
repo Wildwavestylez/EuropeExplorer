@@ -979,7 +979,7 @@ První společně potvrzené destinace v pořadí výroby:
 964. Rütli (Grütli) – legendární louka spojovaná se vznikem Švýcarské konfederace nad Urnersee — PSČ
 965. Schöllenenschlucht a Teufelsbrücke – dramatická soutěska řeky Reuss a slavný Ďáblův most na historické gotthardské cestě — HOTOVO
 966. Gotthardpass a Tremola – historický alpský průsmyk a slavná dlážděná serpentinová silnice — HOTOVO
-967. Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera — PSČ
+967. Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera — HOTOVO
 968. Tellskapelle a Tellsplatte – historická kaple a skalní plošina spojené s legendou o Vilémovi Tellovi — PSČ
 969. Dampfbahn Furka-Bergstrecke – historická horská parní železnice s výchozí stanicí v Realpu a mimořádnou alpskou trasou — PSČ
 970. Sion (Sitten) – hlavní město kantonu Valais, historické centrum a dominantní návrší s bazilikou Valère a hradem Tourbillon
