@@ -1,5 +1,5 @@
 {
-  "registry_version": 1200,
+  "registry_version": 1201,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46903,7 +46903,59 @@
         "https://commons.wikimedia.org/wiki/File:Einsiedeln_abbey_near.jpg"
       ],
       "editorial_notes": "Samostatná památková landing page benediktinského opatství v Einsiedeln, kanton Schwyz. Klášterní komunita vznikla roku 934; svatý Meinrad zde žil jako poustevník a podle tradice zemřel roku 861. Současný monumentální barokní areál vznikal v 18. století podle plánů Caspara Moosbruggera; kostel byl vysvěcen roku 1735. V Gnadenkapelle je uctívána pozdně gotická Černá Madona, do kaple přinesená roku 1466. Klášter je švýcarským kulturním majetkem národního významu a stále fungujícím benediktinským opatstvím. Reprezentativní bod kostela/kláštera 47.126905, 8.751295, zoom 17. Hero photo Einsiedeln abbey near.jpg, Audrius Meskauskas, Wikimedia Commons, CC BY-SA 3.0. Zdroje klášter Einsiedeln, jeho oficiální informace o Černé Madoně a Wikimedia Commons."
+    },
+    {
+      "id": "ch-stoos-fronalpstock",
+      "name": "Stoos and Fronalpstock",
+      "country_code": "CH",
+      "type": "destination_cluster",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/stoos-fronalpstock",
+      "source_file": "seo-pages/places/switzerland/stoos-fronalpstock.js",
+      "coordinates": {
+        "lat": 46.9825,
+        "lon": 8.665
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stoos a Fronalpstock",
+        "de": "Stoos und Fronalpstock",
+        "en": "Stoos and Fronalpstock",
+        "es": "Stoos y Fronalpstock",
+        "fr": "Stoos et Fronalpstock",
+        "it": "Stoos e Fronalpstock",
+        "nl": "Stoos en Fronalpstock"
+      },
+      "aliases": [
+        "Stoos",
+        "Fronalpstock",
+        "Stoos Fronalpstock",
+        "Stoos ridge trail",
+        "Stoosbahn"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-us/experiences/stoosbahnthe-steepest-funicular-railway-in-the-world",
+        "https://www.myswitzerland.com/en-us/experiences/stoos-fronalpstock/",
+        "https://www.stoos.ch/en/stories/wandern",
+        "https://www.luzern.com/en/poi/stoos-fronalpstock",
+        "https://commons.wikimedia.org/wiki/File:Stoos_(Sz).jpg"
+      ],
+      "editorial_notes": "Destination cluster Stoos and Fronalpstock in canton Schwyz, Central Switzerland. Stoos is a car-free mountain village at about 1,300 m, served by the Stoosbahn funicular (opened 2017) with 110% maximum gradient, 1,740 m route and 744 m elevation gain; cabin platforms stay level. Fronalpstock summit is 1,922 m and overlooks ten lakes and many Central Swiss Alpine peaks. Chairlift from village; panoramic summit platform and short panorama circuit. Famous ridge hike Klingenstock–Fronalpstock is exposed, partly chain-secured, requires sure-footedness and no fear of heights; route best in Klingenstock to Fronalpstock direction. Summer hiking and alpine pastures, winter ski, snowshoe and winter trails. Representative map centre Stoos village 46.9825, 8.6650, zoom 13. Hero photo Stoos (Sz).jpg, Chris.urs-o, Wikimedia Commons, CC BY-SA 3.0. Sources Switzerland Tourism, Stoos official tourism, Luzern Tourism, Wikimedia Commons."
     }
   ],
-  "version": 1123
+  "version": 1124
 }
