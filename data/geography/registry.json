@@ -48433,7 +48433,61 @@
         "lat": 47.369742,
         "lon": 8.541237
       },
+
+    {
+      "id": "ch-kunsthaus-zurich",
+      "name": "Kunsthaus Zürich",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kunsthaus-zurich",
+      "source_file": "seo-pages/places/switzerland/kunsthaus-zurich.js",
+      "coordinates": {
+        "lat": 47.3711,
+        "lon": 8.5487
+      },
       "parent_id": "ch-zurich",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kunsthaus Zürich",
+        "de": "Kunsthaus Zürich",
+        "en": "Kunsthaus Zürich",
+        "es": "Kunsthaus de Zúrich",
+        "fr": "Kunsthaus de Zurich",
+        "it": "Kunsthaus di Zurigo",
+        "nl": "Kunsthaus Zürich"
+      },
+      "aliases": [
+        "Kunsthaus Zürich",
+        "Kunsthaus Zurich",
+        "Kunsthaus",
+        "Zurich Art Museum"
+      ],
+      "sources": [
+        "https://www.kunsthaus.ch/en/sammlung/",
+        "https://www.kunsthaus.ch/en/museum/ueber-uns/geschichte/",
+        "https://www.kunsthaus.ch/en/museum/ueber-uns/erweiterung/",
+        "https://davidchipperfield.com/projects/kunsthaus-zurich",
+        "https://commons.wikimedia.org/wiki/File:20220811_Zurich_011.jpg"
+      ],
+      "editorial_notes": "Významné zürichské muzeum s historií uměleckého spolku od roku 1787 a sbírkou pokrývající více než osm století. Silné zastoupení Alberta Giacomettiho, největší sbírka obrazů Edvarda Muncha mimo Norsko a rozsáhlá dadaistická kolekce; moderní přístavba Davida Chipperfielda otevřena roku 2021 a propojena podzemním průchodem se starším muzeem. Reprezentativní mapový bod Heimplatz 47.3711, 8.5487, zoom 17. Hero fotografie: 20220811 Zurich 011.jpg, Jean Housen, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Kunsthaus Zürich, David Chipperfield Architects, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 995; seven-language Zürich landmark landing page"
+    },      "parent_id": "ch-zurich",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
