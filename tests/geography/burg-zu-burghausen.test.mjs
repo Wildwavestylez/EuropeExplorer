@@ -1,3 +1,4 @@
+import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import { onRequestGet } from "../../seo-pages/places/germany/burg-zu-burghausen.js";
