@@ -42,6 +42,7 @@ const loaders = {
   "ch-bundeshaus": () => import("../../data/geography/local-relations/ch-bundeshaus.json", { with: { type: "json" } }),
   "ch-cathedrale-saint-pierre-vieille-ville-geneve": () => import("../../data/geography/local-relations/ch-cathedrale-saint-pierre-vieille-ville-geneve.json", { with: { type: "json" } }),
   "ch-fondation-beyeler": () => import("../../data/geography/local-relations/ch-fondation-beyeler.json", { with: { type: "json" } }),
+  "ch-fortezza-bellinzona": () => import("../../data/geography/local-relations/ch-fortezza-bellinzona.json", { with: { type: "json" } }),
   "ch-jet-deau": () => import("../../data/geography/local-relations/ch-jet-deau.json", { with: { type: "json" } }),
   "ch-kapellbruecke-wasserturm": () => import("../../data/geography/local-relations/ch-kapellbruecke-wasserturm.json", { with: { type: "json" } }),
   "ch-kloster-einsiedeln": () => import("../../data/geography/local-relations/ch-kloster-einsiedeln.json", { with: { type: "json" } }),
@@ -116,7 +117,6 @@ const loaders = {
   "sk-premonstratsky-klaster-jasov": () => import("../../data/geography/local-relations/sk-premonstratsky-klaster-jasov.json", { with: { type: "json" } }),
   "sk-turniansky-hrad": () => import("../../data/geography/local-relations/sk-turniansky-hrad.json", { with: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { with: { type: "json" } }),
-  "ch-fortezza-bellinzona": () => import("../../data/geography/local-relations/ch-fortezza-bellinzona.json", { with: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {

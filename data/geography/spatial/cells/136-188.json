@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-ascona",
+      "name": "Ascona",
+      "route": "/places/switzerland/ascona",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1548,
+        "lon": 8.769
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ascona",
+        "de": "Ascona",
+        "en": "Ascona",
+        "es": "Ascona",
+        "fr": "Ascona",
+        "it": "Ascona",
+        "nl": "Ascona"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-engelberg",
       "name": "Engelberg",
       "route": "/places/switzerland/engelberg",
@@ -96,6 +127,68 @@
         "fr": "Grindelwald",
         "it": "Grindelwald",
         "nl": "Grindelwald"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-locarno",
+      "name": "Locarno",
+      "route": "/places/switzerland/locarno",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1692,
+        "lon": 8.7959
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Locarno",
+        "de": "Locarno",
+        "en": "Locarno",
+        "es": "Locarno",
+        "fr": "Locarno",
+        "it": "Locarno",
+        "nl": "Locarno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-lugano",
+      "name": "Lugano",
+      "route": "/places/switzerland/lugano",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.0037,
+        "lon": 8.9514
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lugano",
+        "de": "Lugano",
+        "en": "Lugano",
+        "es": "Lugano",
+        "fr": "Lugano",
+        "it": "Lugano",
+        "nl": "Lugano"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
@@ -282,6 +375,37 @@
         "fr": "Titlis",
         "it": "Titlis",
         "nl": "Titlis"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-valle-verzasca",
+      "name": "Valle Verzasca",
+      "route": "/places/switzerland/valle-verzasca",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.265,
+        "lon": 8.82
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valle Verzasca",
+        "de": "Verzascatal",
+        "en": "Verzasca Valley",
+        "es": "Valle Verzasca",
+        "fr": "Vallée de la Verzasca",
+        "it": "Valle Verzasca",
+        "nl": "Verzasca-dal"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
