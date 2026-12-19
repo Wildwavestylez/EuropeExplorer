@@ -45227,6 +45227,57 @@
       ],
       "editorial_notes": "Samostatná hlavní městská landing page pro Luzern, nikoli kantonální hub. Reprezentativní bod historického centra u Kapellbrücke a Wasserturm: 47.0523, 8.3089, zoom 16. Hlavní fotografie Kapellbrücke-Lucerne.jpg, autor Yair Haklai, Wikimedia Commons, CC BY-SA 4.0. Editorial pokrývá Kapellbrücke/Wasserturm, Löwendenkmal, Museggmauer, Altstadt a Vierwaldstättersee s Pilatus a Rigi. Připravované landmark child pages jsou samostatné položky SEO_SEQUENCE a nesmějí se zobrazovat jako odkazy, dokud nejsou skutečně implementovány. Zdroje: https://www.myswitzerland.com/en-ch/destinations/lucerne/ ; https://www.luzern.com/en/poi/chapel-bridge ; https://www.luzern.com/en/poi/musegg-wall ; https://www.luzern.com/en/poi/old-town ; https://commons.wikimedia.org/wiki/File:Kapellbr%C3%BCcke-Lucerne.jpg",
       "created_from": "SEO_SEQUENCE.md item 861; seven-language city landing page"
+    },
+    {
+      "id": "ch-kapellbruecke-wasserturm",
+      "name": "Kapellbrücke and Wasserturm",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kapellbruecke-wasserturm",
+      "source_file": "seo-pages/places/switzerland/kapellbruecke-wasserturm.js",
+      "coordinates": {
+        "lat": 47.05167,
+        "lon": 8.3075
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kapellbrücke a Wasserturm",
+        "de": "Kapellbrücke und Wasserturm",
+        "en": "Chapel Bridge and Water Tower",
+        "es": "Puente de la Capilla y Torre del Agua",
+        "fr": "Pont de la Chapelle et Tour d’Eau",
+        "it": "Ponte della Cappella e Torre dell’Acqua",
+        "nl": "Kapelbrug en Watertoren"
+      },
+      "aliases": [
+        "Kapellbrücke",
+        "Chapel Bridge",
+        "Kapellbrücke and Wasserturm",
+        "Kapellbrücke mit Wasserturm",
+        "Wasserturm Luzern"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/Kapellbr%C3%BCcke",
+        "https://www.luzern.com/en/"
+      ],
+      "editorial_notes": "Významná historická památka a pěší most v Luzernu; samostatná lokální landmark landing page pod Luzernem. Kapellbrücke vznikla kolem roku 1360, Wasserturm je osmiboká věž vysoká přibližně 34,5 m. Fotografie a licence ověřeny na Wikimedia Commons."
     }
   ],
   "version": 1120
