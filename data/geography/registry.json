@@ -1,5 +1,5 @@
 {
-  "registry_version": 1214,
+  "registry_version": 1215,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47597,6 +47597,56 @@
         "https://commons.wikimedia.org/wiki/File:000376_Andermatt_im_Kanton_Uri,_Schweiz.jpg"
       ],
       "editorial_notes": "Andermatt, horské městečko v kantonu Uri v údolí Urseren, přibližně 1 440 m n. m., historický dopravní uzel tras Gotthard, Furka a Oberalp. Ve 13. století průchod Schöllenen a první most přes Reuss otevřely alpské spojení; roku 1799 zde bojovala Suvorovova vojska s Napoleonovými, roku 1830 se Gotthard stal sjízdným pro kočáry. Dnes celoroční turistické středisko s Gemsstock, alpskými průsmyky, Ďáblovým mostem a Schöllenenskou soutěskou. Souřadnice 46.6357, 8.5939, zoom 16. Hero photo: 000376 Andermatt im Kanton Uri, Schweiz.jpg, W. Bulach, Wikimedia Commons CC BY-SA 4.0. Zdroje Switzerland Tourism, Andermatt-Sedrun-Disentis, Wikimedia Commons."
+    },
+    {
+      "id": "ch-schoellenenschlucht-teufelsbruecke",
+      "name": "Schöllenenschlucht und Teufelsbrücke",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/schoellenenschlucht-teufelsbruecke",
+      "source_file": "seo-pages/places/switzerland/schoellenenschlucht-teufelsbruecke.js",
+      "coordinates": {
+        "lat": 46.6475,
+        "lon": 8.5892
+      },
+      "parent_id": "ch-andermatt",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schöllenenská soutěska a Ďáblův most",
+        "de": "Schöllenenschlucht und Teufelsbrücke",
+        "en": "Schöllenen Gorge and Devil’s Bridge",
+        "es": "Garganta de Schöllenen y Puente del Diablo",
+        "fr": "Gorge de Schöllenen et pont du Diable",
+        "it": "Gola della Schöllenen e Ponte del Diavolo",
+        "nl": "Schöllenenschlucht en Duivelsbrug"
+      },
+      "aliases": [
+        "Schöllenen Gorge",
+        "Devil's Bridge",
+        "Teufelsbrücke Uri"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/de-de/erlebnisse/schoellenenschlucht-und-teufelsbruecke/",
+        "https://www.vtg.admin.ch/dam/de/sd-web/JoT1JgcudJ41/UR_Inventar_der_Armee_und_Kriegsdenkmaeler_d_2025.pdf",
+        "https://commons.wikimedia.org/wiki/File:Teufelsbruecken_Schoellenen_01_11.jpg"
+      ],
+      "editorial_notes": "Historische Gotthardroute in der Schöllenenschlucht zwischen Göschenen und Andermatt; Reuss, steile Felswände, Teufelsbrücken verschiedener Bauphasen, Steinbrücke 1830. Legende vom Teufel und dem Ziegenbock. Suworow-Denkmal 1898 für die Kämpfe von 1799. Teufelsbild des Urner Malers Heinrich Danioth von 1950. Coordinates 46.6475, 8.5892, map zoom 16. Hero photo Teufelsbruecken Schoellenen 01 11.jpg, author Хрюша, Wikimedia Commons CC BY-SA 3.0. Sources Switzerland Tourism, Swiss Army inventory, Wikimedia Commons."
     }
   ],
   "version": 1125
