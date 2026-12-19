@@ -1931,3 +1931,6 @@ První společně potvrzené destinace v pořadí výroby:
 1920. Rodalben – největší město Landkreis Südwestpfalz, regionální centrum u řeky Rodalb s historickým jádrem a přístupem do přírodního parku Pfälzerwald
 1921. Contwig – největší obec Landkreis Südwestpfalz po Rodalben, regionální sídlo v oblasti Zweibrücken-Land s venkovským charakterem a dobrou dostupností
 1922. Dahn – druhé největší město Landkreis Südwestpfalz, turistické centrum Dahner Felsenland známé pískovcovými skalními útvary, hrady a přírodními stezkami
+1923. Trier – samostatné město (kreisfreie Stadt) a správní centrum Landkreis Trier-Saarburg, nejstarší město Německa s Porta Nigra, římskými památkami UNESCO, císařskými lázněmi a monumentální katedrálou
+1924. Konz – největší město Landkreis Trier-Saarburg, historické centrum na soutoku Mosely a Saaru s říční krajinou, vinařskou tradicí a blízkostí Lucemburska
+1925. Schweich – druhé největší město Landkreis Trier-Saarburg, regionální centrum na Mosele s vinařskou tradicí, římskou historií a polohou na Moselské vinné stezce
