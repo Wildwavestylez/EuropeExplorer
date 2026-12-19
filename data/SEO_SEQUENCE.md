@@ -986,7 +986,7 @@ První společně potvrzené destinace v pořadí výroby:
 971. Zermatt – světoznámé horské městečko pod Matterhornem a výchozí bod k ledovcovým oblastem — HOTOVO
 972. Martigny – historické město s římským dědictvím, amfiteátrem a kulturním centrem Fondation Pierre Gianadda — HOTOVO
 973. Matterhorn – ikonická horská pyramida a jedna z nejznámějších přírodních dominant Alp — HOTOVO
-974. Saas-Fee – bezautomobilová alpská obec obklopená čtyřtisícovkami a ledovci
+974. Saas-Fee – bezautomobilová alpská obec obklopená čtyřtisícovkami a ledovci — HOTOVO
 975. Crans-Montana – významné horské středisko na slunné náhorní plošině s panoramaty Alp a jezery
 976. Grande Dixence – monumentální vysokohorská přehrada a technická památka vodního stavitelství ve Val des Dix
 977. Abbaye de Saint-Maurice – významné opatství založené roku 515 a jedno z nejstarších stále fungujících klášterních center západní Evropy — PSČ
