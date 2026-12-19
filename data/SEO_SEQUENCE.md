@@ -870,7 +870,7 @@ První společně potvrzené destinace v pořadí výroby:
 854. Diavolezza – vysokohorská vyhlídka na ledovce a masiv Berniny — PSČ
 855. Viamala-Schlucht – monumentální skalní soutěska na historické alpské trase — PSČ
 856. Schloss Tarasp – monumentální hrad nad Dolním Engadinem — HOTOVO
-857. 7132 Therme Vals – světoznámé termální lázně s architekturou Petera Zumthora
+857. 7132 Therme Vals – světoznámé termální lázně s architekturou Petera Zumthora — HOTOVO
 858. Il Spir – ikonická vyhlídková plošina nad Rýnskou soutěskou — PSČ
 859. Kreisviadukt Brusio – kruhový železniční viadukt na trase Bernina Express — PSČ
 861. Luzern – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
