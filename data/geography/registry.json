@@ -1,5 +1,5 @@
 {
-  "registry_version": 1230,
+  "registry_version": 1231,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -48832,7 +48832,57 @@
         "https://commons.wikimedia.org/wiki/File:Burg_zu_Burghausen_01.jpg"
       ],
       "editorial_notes": "Samostatná památková landing page pro hradní komplex nad Burghausenem, ne městská stránka. Délka areálu přibližně 1 051 m; šest uzavřených nádvoří; na úzkém hřebeni mezi Salzachem a Wöhrsee. Hrad patřil Wittelsbachům od 1180; od 1255 do 1503 sloužil jako druhá rezidence dolnobavorských vévodů; od 1479 jej vévoda Georg der Reiche budoval jako mimořádně silnou pevnost; Georgstor z roku 1494. Mapový bod 48.155762,12.824301 zoom 16. Hero fotografie Burg zu Burghausen 01.jpg, SimonWaldherr, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, Film Commission Bayern, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-toelz",
+      "name": "Bad Tölz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-toelz",
+      "source_file": "seo-pages/places/germany/bad-toelz.js",
+      "coordinates": {
+        "lat": 47.760878,
+        "lon": 11.558411
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Tölz",
+        "de": "Bad Tölz",
+        "en": "Bad Tölz",
+        "es": "Bad Tölz",
+        "fr": "Bad Tölz",
+        "it": "Bad Tölz",
+        "nl": "Bad Tölz"
+      },
+      "aliases": [
+        "Bad Tölz",
+        "Bad Toelz",
+        "Bad Tölz, Bavaria, Germany",
+        "Bad Toelz, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://stadt.bad-toelz.de/bad-toelz/unsere-stadt/geschichte",
+        "https://www.bad-toelz.de/de/wissen-und-tradition/toelzer-stadtgeschichte.html",
+        "https://www.munich.travel/en/pois/lakes-mountains/bad-toelz",
+        "https://commons.wikimedia.org/wiki/File:Bad_T%C3%B6lz_Marktstra%C3%9Fe_04.jpg"
+      ],
+      "editorial_notes": "Historické město v Horním Bavorsku na řece Isar, správní centrum okresu Bad Tölz-Wolfratshausen. Osada Reginried vznikla kolem roku 1000 na křižovatce říční cesty a Salzstraße; jméno Tölz je doloženo kolem 1180. Rozšířená tržní práva roku 1331 vedla ke vzniku Marktstraße. Tradiční řemesla: voroplavba, truhláři vyrábějící Tölzer Kästen a pivovarnictví. V 19. století město přešlo od řemesel k lázeňství: Caspar Riesch objevil jodový pramen roku 1845; první lázeňská zařízení se rozvíjela od 1850. Architekt Gabriel von Seidl na přelomu století formoval dnešní alpské štítové domy a Lüftlmalerei v Marktstraße. Titul Bad získalo Tölz 22. června 1899, městská práva 14. října 1906; od 1969 heilklimatický lázeňský status a od 2005 Moorheilbad. Kalvarienberg s Heilig-Kreuz-Kirche a Leonhardikapelle z roku 1718; tradiční Leonhardifahrt. Reprezentativní mapový bod 47.760878, 11.558411 v historické Marktstraße, zoom 16. Hero fotografie Bad Tölz Marktstraße 04.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Bad Tölz, Tölzer Stadtgeschichte, Munich Travel, Wikimedia Commons."
     }
   ],
-  "version": 1220
+  "version": 1221
 }
