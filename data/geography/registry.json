@@ -1,5 +1,5 @@
 {
-  "registry_version": 1208,
+  "registry_version": 1209,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47274,6 +47274,59 @@
         "https://commons.wikimedia.org/wiki/File:Lugano_from_Monte_Bre.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, největší město kantonu Ticino na břehu jezera Ceresio (Lago di Lugano). Historické centrum kolem Piazza della Riforma, Parco Ciani, Via Nassa a nábřeží; městský charakter propojuje italsky mluvící kulturu, středomořskou atmosféru a okolní hory Monte Brè a Monte San Salvatore. Staré sídlo se rozvíjelo kolem přístaviště a cest mezi jezerem a vnitrozemím; zásadní městský růst následoval v 19. století po příchodu Gotthardské železnice. Reprezentativní bod Piazza della Riforma 46.0037, 8.9514, zoom 16. Hero fotografie Lugano from Monte Bre.jpg, Mchernyavska, Wikimedia Commons, CC BY-SA 4.0, 4000×2250. Zdroje: Ticino Tourism, Switzerland Tourism, město Lugano a Wikimedia Commons."
+    },
+    {
+      "id": "ch-locarno",
+      "name": "Locarno",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/locarno",
+      "source_file": "seo-pages/places/switzerland/locarno.js",
+      "coordinates": {
+        "lat": 46.1692,
+        "lon": 8.7959
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Locarno",
+        "de": "Locarno",
+        "en": "Locarno",
+        "es": "Locarno",
+        "fr": "Locarno",
+        "it": "Locarno",
+        "nl": "Locarno"
+      },
+      "aliases": [
+        "Locarno",
+        "Locarno Switzerland",
+        "Locarno Ticino",
+        "Locarno Lago Maggiore",
+        "Piazza Grande Locarno",
+        "Locarno Film Festival"
+      ],
+      "sources": [
+        "https://www.ticino.ch/en/destinazioni/citta/locarno",
+        "https://www.ascona-locarno.com/en/explore/locarno",
+        "https://www.ascona-locarno.com/en/what-s-on/piazza-grande-locarno",
+        "https://www.myswitzerland.com/en-us/destinations/locarno/",
+        "https://commons.wikimedia.org/wiki/File:Piazza_Grande,_Locarno.jpg"
+      ],
+      "editorial_notes": "Městská destinace Locarno na severním břehu Lago Maggiore v kantonu Ticino. Charakter města spojuje jezerní promenádu a mírné klima s historickou Città Vecchia, Piazza Grande a kulturními akcemi. Piazza Grande je velké cobblestone náměstí s lombardskými podloubími, obchody a kavárnami, dějiště Locarno Film Festival, koncertů Moon&Stars a čtvrtečního trhu. Staré město tvoří úzké uličky, historické portály, nádvoří a patricijské domy. Významnou dominantou nad městem je poutní svatyně Madonna del Sasso s výhledy na jezero a okolní hory. Locarno je přirozeným výchozím bodem k Cardada-Cimetta, Maggia Valley a Verzasca Valley. Reprezentativní mapový bod Piazza Grande 46.1692, 8.7959, zoom 16. Hero fotografie Piazza Grande, Pimlico27, Wikimedia Commons CC BY-SA 4.0, originální soubor 5472×3648, zdrojová stránka ověřena. Zdroje Ticino Tourism, Ascona-Locarno Tourism, Switzerland Tourism a Wikimedia Commons."
     }
   ],
   "version": 1125
