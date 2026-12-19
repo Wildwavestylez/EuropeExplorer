@@ -8,6 +8,7 @@ import {
   getSpatialCellRadiusKm
 } from "./spatial-shards.mjs";
 
+// Global spatial shards include every active, source-implemented global destination; parent_id may reference a separate regional hub registry.
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = file => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 const eligible = destination =>
