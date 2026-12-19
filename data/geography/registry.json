@@ -1,5 +1,5 @@
 {
-  "registry_version": 1213,
+  "registry_version": 1214,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47547,6 +47547,56 @@
         "https://commons.wikimedia.org/wiki/File:Telldenkmal_Altdorf_02_11.jpg"
       ],
       "editorial_notes": "Altdorf, hlavní město kantonu Uri, leží v dolním údolí Reuss jižně od Vierwaldstättersee. Rathausplatz je spojen s legendou Viléma Tella; dnešní monument vytvořil Richard Kissling, doprovodná nástěnná malba je od Hanse Sandreutera. Mýtus Tell vznikal v 16. století; historické centrum, Tellovo divadlo, festival Alpentöne a výletní oblast Eggberge charakterizují město a jeho kulturní i alpský kontext. Souřadnice města 46.8808, 8.6441, mapový výřez zoom 16. Hero fotografie Telldenkmal Altdorf 02 11.jpg, autor Хрюша, Wikimedia Commons CC BY-SA 3.0. Zdroje: Switzerland Tourism, Luzern Tourism, kanton Uri, Wikimedia Commons."
+    },
+    {
+      "id": "ch-andermatt",
+      "name": "Andermatt",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/andermatt",
+      "source_file": "seo-pages/places/switzerland/andermatt.js",
+      "coordinates": {
+        "lat": 46.6357,
+        "lon": 8.5939
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Andermatt",
+        "de": "Andermatt",
+        "en": "Andermatt",
+        "es": "Andermatt",
+        "fr": "Andermatt",
+        "it": "Andermatt",
+        "nl": "Andermatt"
+      },
+      "aliases": [
+        "Andermatt Uri",
+        "Andermatt Switzerland",
+        "Urseren Valley",
+        "Gotthard crossroads"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/destinations/andermatt/",
+        "https://www.andermatt-sedrun-disentis.ch/en/stories/andermatt-through-the-ages",
+        "https://www.andermatt-sedrun-disentis.ch/en/stories/andemratt",
+        "https://commons.wikimedia.org/wiki/File:000376_Andermatt_im_Kanton_Uri,_Schweiz.jpg"
+      ],
+      "editorial_notes": "Andermatt, horské městečko v kantonu Uri v údolí Urseren, přibližně 1 440 m n. m., historický dopravní uzel tras Gotthard, Furka a Oberalp. Ve 13. století průchod Schöllenen a první most přes Reuss otevřely alpské spojení; roku 1799 zde bojovala Suvorovova vojska s Napoleonovými, roku 1830 se Gotthard stal sjízdným pro kočáry. Dnes celoroční turistické středisko s Gemsstock, alpskými průsmyky, Ďáblovým mostem a Schöllenenskou soutěskou. Souřadnice 46.6357, 8.5939, zoom 16. Hero photo: 000376 Andermatt im Kanton Uri, Schweiz.jpg, W. Bulach, Wikimedia Commons CC BY-SA 4.0. Zdroje Switzerland Tourism, Andermatt-Sedrun-Disentis, Wikimedia Commons."
     }
   ],
   "version": 1125
