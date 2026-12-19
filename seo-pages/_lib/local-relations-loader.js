@@ -1,6 +1,7 @@
 // Generated local landmark relation-shard loader. Do not edit by hand.
 // These imports are separate from the global nearest-eight relation loader.
 const loaders = {
+  "ch-rigi": () => import("../../data/geography/local-relations/ch-rigi.json", { with: { type: "json" } }),
   "at-albertina": () => import("../../data/geography/local-relations/at-albertina.json", { with: { type: "json" } }),
   "at-anif": () => import("../../data/geography/local-relations/at-anif.json", { with: { type: "json" } }),
   "at-belvedere": () => import("../../data/geography/local-relations/at-belvedere.json", { with: { type: "json" } }),
