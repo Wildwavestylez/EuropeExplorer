@@ -1934,3 +1934,5 @@ První společně potvrzené destinace v pořadí výroby:
 1923. Trier – samostatné město (kreisfreie Stadt) a správní centrum Landkreis Trier-Saarburg, nejstarší město Německa s Porta Nigra, římskými památkami UNESCO, císařskými lázněmi a monumentální katedrálou
 1924. Konz – největší město Landkreis Trier-Saarburg, historické centrum na soutoku Mosely a Saaru s říční krajinou, vinařskou tradicí a blízkostí Lucemburska
 1925. Schweich – druhé největší město Landkreis Trier-Saarburg, regionální centrum na Mosele s vinařskou tradicí, římskou historií a polohou na Moselské vinné stezce
+
+941. Stein am Rhein – malované hrázděné domy, historické centrum a hrad Hohenklingen na horním Rýnu — HOTOVO
