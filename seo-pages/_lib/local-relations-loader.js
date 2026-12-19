@@ -47,6 +47,7 @@ const loaders = {
   "ch-kapellbruecke-wasserturm": () => import("../../data/geography/local-relations/ch-kapellbruecke-wasserturm.json", { with: { type: "json" } }),
   "ch-kloster-einsiedeln": () => import("../../data/geography/local-relations/ch-kloster-einsiedeln.json", { with: { type: "json" } }),
   "ch-kunstmuseum-basel": () => import("../../data/geography/local-relations/ch-kunstmuseum-basel.json", { with: { type: "json" } }),
+  "ch-kunsthaus-zurich": () => import("../../data/geography/local-relations/ch-kunsthaus-zurich.json", { with: { type: "json" } }),
   "ch-lowendenkmal": () => import("../../data/geography/local-relations/ch-lowendenkmal.json", { with: { type: "json" } }),
   "ch-munot": () => import("../../data/geography/local-relations/ch-munot.json", { with: { type: "json" } }),
   "ch-museum-tinguely": () => import("../../data/geography/local-relations/ch-museum-tinguely.json", { with: { type: "json" } }),
