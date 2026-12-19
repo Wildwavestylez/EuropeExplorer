@@ -1,5 +1,5 @@
 {
-  "registry_version": 1207,
+  "registry_version": 1208,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47223,6 +47223,57 @@
       ],
       "editorial_notes": "Samostatná městská destinace Bellinzona, hlavní město kantonu Ticino ve švýcarské italofonní oblasti, v místě strategického spojení údolí Ticino a alpských průsmyků. UNESCO lokalita zahrnuje tři hrady Castelgrande, Montebello a Sasso Corbaro, obrannou zeď a městské hradby; zapsána 2000. Hradní soustava je výjimečným pozdně středověkým obranným systémem na alpské trase. Historické centrum zahrnuje Piazza Collegiata, podloubí, uličky a tradiční sobotní trh; místní Rabadan je známý karneval. Mapa: historické centrum 46.1946, 9.0244, zoom 16. Hero fotografie Bellinzona_Castelgrande.JPG, autor Nitrato, Wikimedia Commons CC BY-SA 3.0. Zdroje: Ticino Tourism, Bellinzona e Valli Turismo, UNESCO, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 954; seven-locale city landing page"
+    },
+    {
+      "id": "ch-lugano",
+      "name": "Lugano",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lugano",
+      "source_file": "seo-pages/places/switzerland/lugano.js",
+      "coordinates": {
+        "lat": 46.0037,
+        "lon": 8.9514
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lugano",
+        "de": "Lugano",
+        "en": "Lugano",
+        "es": "Lugano",
+        "fr": "Lugano",
+        "it": "Lugano",
+        "nl": "Lugano"
+      },
+      "aliases": [
+        "Lugano",
+        "Lago di Lugano",
+        "Lake Ceresio",
+        "Lugano, Ticino",
+        "Lugano, Switzerland"
+      ],
+      "sources": [
+        "https://www.ticino.ch/en/destinazioni/citta/lugano",
+        "https://www.myswitzerland.com/en-ch/destinations/lugano/",
+        "https://www.lugano.ch/en/la-mia-citta/identita-e-storia/quartieri/centro/storia.html",
+        "https://commons.wikimedia.org/wiki/File:Lugano_from_Monte_Bre.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, největší město kantonu Ticino na břehu jezera Ceresio (Lago di Lugano). Historické centrum kolem Piazza della Riforma, Parco Ciani, Via Nassa a nábřeží; městský charakter propojuje italsky mluvící kulturu, středomořskou atmosféru a okolní hory Monte Brè a Monte San Salvatore. Staré sídlo se rozvíjelo kolem přístaviště a cest mezi jezerem a vnitrozemím; zásadní městský růst následoval v 19. století po příchodu Gotthardské železnice. Reprezentativní bod Piazza della Riforma 46.0037, 8.9514, zoom 16. Hero fotografie Lugano from Monte Bre.jpg, Mchernyavska, Wikimedia Commons, CC BY-SA 4.0, 4000×2250. Zdroje: Ticino Tourism, Switzerland Tourism, město Lugano a Wikimedia Commons."
     }
   ],
   "version": 1125
