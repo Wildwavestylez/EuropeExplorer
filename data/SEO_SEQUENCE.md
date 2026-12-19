@@ -949,7 +949,7 @@ První společně potvrzené destinace v pořadí výroby:
 934. St. Gallen – hlavní město kantonu, historické centrum a významná kulturní destinace — HOTOVO
 935. Stiftsbezirk St. Gallen – klášterní areál UNESCO s barokní katedrálou a slavnou klášterní knihovnou, podstránka St. Gallenu — HOTOVO
 936. Rapperswil-Jona – historické město na břehu Curyšského jezera s hradem a starým centrem — HOTOVO
-937. Säntis – ikonický alpský vrchol v masivu Alpstein s panoramatickými výhledy
+937. Säntis – ikonický alpský vrchol v masivu Alpstein s panoramatickými výhledy — HOTOVO
 938. Walensee – výrazné alpské jezero pod skalnatým masivem Churfirsten
 939. Schaffhausen – hlavní město kantonu s výjimečně zachovalým historickým centrem a charakteristickými arkýři
 940. Munot – kruhová renesanční pevnost a ikonická dominanta města Schaffhausen
