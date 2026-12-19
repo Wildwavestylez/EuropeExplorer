@@ -1,5 +1,5 @@
 {
-  "registry_version": 1188,
+  "registry_version": 1189,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -45840,6 +45840,53 @@
         "https://commons.wikimedia.org/wiki/File:Gorges_de_l%27Areuse.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace: vápencová soutěska řeky Areuse mezi Noiraigue a Boudry v kantonu Neuchâtel. Pěší trasa vede lesními úseky, skalními průchody, kolem peřejí a vodopádů, přes historické mosty a tunely. Mapový bod v centrální části soutěsky 46.9515, 6.7882, zoom 15. Hero foto Gorges de l'Areuse.jpg, Wintsif, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Jura & Three-Lakes Tourism, Switzerland Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-lac-neuchatel-vineyards",
+      "name": "Lake Neuchâtel and wine country",
+      "country_code": "CH",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lac-neuchatel-vineyards",
+      "source_file": "seo-pages/places/switzerland/lac-neuchatel-vineyards.js",
+      "coordinates": {
+        "lat": 46.85,
+        "lon": 6.8
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jezero Neuchâtel a vinařská krajina",
+        "de": "Neuenburgersee und Weinlandschaft",
+        "en": "Lake Neuchâtel and wine country",
+        "es": "Lago de Neuchâtel y paisaje vitícola",
+        "fr": "Lac de Neuchâtel et paysage viticole",
+        "it": "Lago di Neuchâtel e paesaggio viticolo",
+        "nl": "Meer van Neuchâtel en wijnlandschap"
+      },
+      "aliases": [
+        "Neuchâtel",
+        "Neuenburg",
+        "Neuchatel",
+        "Neuchâtel, Switzerland",
+        "Neuchâtel, Suisse",
+        "Neuenburg am See"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Neuchâtel, hlavní město frankofonního kantonu na severním břehu jezera Neuchâtel. Historické centrum z charakteristického žlutého vápence Hauterive, hrad doložený od konce 10. století a kolegiátní kostel z 12. století na skalním návrší, renesanční Maison des Halles, pěší uličky a malované kašny. Jeunes-Rives a přístav propojují město s jezerem; městské Musée d’Art et d’Histoire je známé automaty Jaquet-Droz z 18. století. Mapový bod v historickém centru pod hradem: 46.9920,6.9290, zoom 16. Hero fotografie Château de Neuchatel et de la collégiale.jpg, BootRoot, Wikimedia Commons, CC BY 4.0, pohled na hrad a kolegiátní kostel s jezerem a Alpami. Zdroje: https://www.j3l.ch/en/Z10771/destinations/cities/city-of-neuchatel ; https://www.myswitzerland.com/en-ch/experiences/neuchatel-old-town/ ; https://www.myswitzerland.com/en-gb/destinations/neuchatel/ ; https://www.j3l.ch/en/P96503/things-to-do/culture-museums/cultural-heritage/neuchatel-castle ; https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Neuchatel_et_de_la_coll%C3%A9giale.jpg",
+      "created_from": "SEO_SEQUENCE.md item 884; seven-language city landing page"
     }
   ],
   "version": 1120
