@@ -1898,3 +1898,18 @@ První společně potvrzené destinace v pořadí výroby:
 1887. Kaiserslautern – samostatné město (kreisfreie Stadt) a správní centrum regionu Westpfalz, významné historické a univerzitní město s průmyslovou tradicí, stadionem Fritz-Walter a blízkostí Pfälzerwaldu
 1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce
 1889. Bruchmühlbach-Miesau – druhá nejlidnatější obec Landkreis Kaiserslautern, regionální sídlo s dopravním napojením a okolní krajinou Westrichu
+1890. Ramstein-Miesenbach – třetí největší město Landkreis Kaiserslautern, regionální centrum u letecké základny Ramstein s historickým jádrem a významným dopravním napojením
+1891. Kusel – Kreisstadt Landkreis Kusel, historické správní centrum západní Falce s tržištěm, muzeem a okolní krajinou
+1892. Schönenberg-Kübelberg – největší další obec Landkreis Kusel, regionální centrum v oblasti Westrichu s historickými místními částmi
+1893. Waldmohr – druhá největší další obec Landkreis Kusel, regionální sídlo poblíž hranice Sárska s okolní venkovskou krajinou
+1894. Mainz – hlavní město Rheinland-Pfalz a samostatné město (kreisfreie Stadt), historické centrum na Rýně s katedrálou, římským dědictvím a významnou kulturní i univerzitní funkcí
+1895. Ingelheim am Rhein – Kreisstadt Landkreis Mainz-Bingen, historické město známé císařským palácem Karla Velikého, vinařstvím a polohou na Rýně
+1896. Bingen am Rhein – největší další město Landkreis Mainz-Bingen, historické město na soutoku Rýna a Nahe s památkami UNESCO v údolí Horního středního Rýna
+1897. Nieder-Olm – druhé největší další město Landkreis Mainz-Bingen, rostoucí regionální centrum v Rheinhessenu s vinařskou tradicí
+1898. Koblenz – samostatné město (kreisfreie Stadt) a správní sídlo Landkreis Mayen-Koblenz, významné historické město na soutoku Rýna a Mosely s Deutsches Eck, pevností Ehrenbreitstein a rozsáhlým historickým centrem
+1899. Andernach – největší město Landkreis Mayen-Koblenz, historické město na Rýně známé městskými hradbami, kulatou věží a římským dědictvím
+1900. Mayen – druhé největší město Landkreis Mayen-Koblenz, historické centrum s hradem Genovevaburg, tržištěm a tradicí výroby čedičových kamenů
+1901. Bendorf – třetí největší město Landkreis Mayen-Koblenz, historické město na Rýně známé zámkem Sayn, zámeckým parkem a průmyslovou tradicí
+1902. Neuwied – Kreisstadt Landkreis Neuwied, velké město na Rýně známé jako Deichstadt, s historickým centrem, nábřežím a významnou průmyslovou i regionální funkcí
+1903. Asbach – nejlidnatější obec Landkreis Neuwied po Kreisstadt, regionální centrum severního Westerwaldu s historickým jádrem a správní funkcí Verbandsgemeinde
+1904. Neustadt (Wied) – druhá nejlidnatější obec Landkreis Neuwied po Kreisstadt, rozptýlené regionální centrum v údolí Wied s okolní přírodou Westerwaldu
