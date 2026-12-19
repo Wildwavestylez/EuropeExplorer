@@ -943,7 +943,7 @@ První společně potvrzené destinace v pořadí výroby:
 928. Kapelle St. Jost – historická poutní kaple nad Ennetbürgenem — PSČ
 929. Herrenhaus Grafenort – historické panské sídlo v údolí Engelbergertal — PSČ
 930. Sarnen – hlavní město kantonu Obwalden, historické centrum a jezerní krajina Sarnersee — HOTOVO
-931. Engelberg – významné alpské turistické středisko s benediktinským klášterem a horskou krajinou
+931. Engelberg – významné alpské turistické středisko s benediktinským klášterem a horskou krajinou — HOTOVO
 932. Titlis – ikonický vysokohorský cíl s ledovcem, vyhlídkami a horskými atrakcemi
 933. Lungernsee – výrazné tyrkysové alpské jezero a jedna z nejfotogeničtějších krajin Obwaldenu
 934. St. Gallen – hlavní město kantonu, historické centrum a významná kulturní destinace
