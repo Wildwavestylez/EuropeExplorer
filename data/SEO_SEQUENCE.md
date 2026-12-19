@@ -982,7 +982,7 @@ První společně potvrzené destinace v pořadí výroby:
 967. Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera — HOTOVO
 968. Tellskapelle a Tellsplatte – historická kaple a skalní plošina spojené s legendou o Vilémovi Tellovi — PSČ
 969. Dampfbahn Furka-Bergstrecke – historická horská parní železnice s výchozí stanicí v Realpu a mimořádnou alpskou trasou — PSČ
-970. Sion (Sitten) – hlavní město kantonu Valais, historické centrum a dominantní návrší s bazilikou Valère a hradem Tourbillon
+970. Sion (Sitten) – hlavní město kantonu Valais, historické centrum a dominantní návrší s bazilikou Valère a hradem Tourbillon — HOTOVO
 971. Zermatt – světoznámé horské městečko pod Matterhornem a výchozí bod k ledovcovým oblastem
 972. Martigny – historické město s římským dědictvím, amfiteátrem a kulturním centrem Fondation Pierre Gianadda
 973. Matterhorn – ikonická horská pyramida a jedna z nejznámějších přírodních dominant Alp
