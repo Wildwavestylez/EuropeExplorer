@@ -247,8 +247,7 @@ První společně potvrzené destinace v pořadí výroby:
 229. Vihorlatský prales – UNESCO — HOTOVO
 230. Dřevěný chrám sv. Mikuláše v Ruské Bystrej – UNESCO — HOTOVO
 231. Hrad Krásna Hôrka — HOTOVO
-232. Kaštieľ Betliar — HOTOVO
-233. Premonstrátský klášter v Jasově — HOTOVO234. Turnianský hrad — HOTOVO
+232. Kaštieľ Betliar — HOTOVO233. Premonstrátský klášter v Jasově — HOTOVO234. Turnianský hrad — HOTOVO
 235. Hrad Slanec — HOTOVO
 236. Slovenský ráj — HOTOVO
 237. Zádielska tiesňava — HOTOVO
@@ -497,8 +496,7 @@ První společně potvrzené destinace v pořadí výroby:
 480. Koralpe — HOTOVO
 481. Klippitztörl — HOTOVO
 482. Saualpe — HOTOVO
-483. Horní Rakousko – regionální rozcestník — HOTOVO
-484. Linz — HOTOVO
+483. Horní Rakousko – regionální rozcestník — HOTOVO484. Linz — HOTOVO
 485. Steyr — HOTOVO
 486. Wels — HOTOVO
 487. Braunau am Inn — HOTOVO
@@ -747,8 +745,7 @@ První společně potvrzené destinace v pořadí výroby:
 730. Kanton Ticino – kantonální hub — HOTOVO
 731. Kanton Vaud – kantonální hub — HOTOVO
 732. Kanton Valais – kantonální hub — HOTOVO733. Kanton Neuchâtel – kantonální hub — HOTOVO
-734. Kanton Genève – kantonální hub — HOTOVO
-735. Kanton Jura – kantonální hub — HOTOVO
+734. Kanton Genève – kantonální hub — HOTOVO735. Kanton Jura – kantonální hub — HOTOVO
 736. Aarau – hlavní město kantonu Aargau a historické centrum — HOTOVO
 737. Baden (Aargau) – historické lázeňské město na řece Limmat — HOTOVO
 738. Bremgarten – středověké město v meandru řeky Reuss — PSČ
@@ -997,8 +994,7 @@ První společně potvrzené destinace v pořadí výroby:
 982. Avenches – římské město Aventicum s mimořádně zachovaným amfiteátrem a archeologickým dědictvím — PSČ
 983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO — HOTOVO
 984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera — HOTOVO
-985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp — PSČ
-986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda — HOTOVO
+985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp — PSČ986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda — HOTOVO
 987. Höllgrotten Baar – pozoruhodný jeskynní systém s krápníkovou výzdobou v údolí Lorze — PSČ
 988. Zugersee – jezero Zug s jezerními městy, promenádami, lodní dopravou a panoramaty Alp — PSČ
 989. Ägerisee a Ägerital – jezerní a údolní krajina s obcemi Unterägeri a Oberägeri a historickým odkazem regionu — PSČ
@@ -1024,7 +1020,7 @@ První společně potvrzené destinace v pořadí výroby:
 1009. Altötting – významné evropské poutní město s historickým centrem a Kapellplatz — HOTOVO
 1010. Neuötting – historické obchodní město s charakteristickým náměstím a architekturou regionu Inn-Salzach — PSČ
 1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu — HOTOVO
-1012. Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě
+1012. Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě — HOTOVO
 1013. Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě — PSČ
 1014. Bad Tölz – hlavní město okresu, historická Marktstraße s malovanými fasádami, staré centrum a poloha na řece Isar
 1015. Wolfratshausen – historické město s tradicí voroplavby, starým centrem a polohou mezi řekami Isar a Loisach — PSČ
@@ -1247,8 +1243,7 @@ První společně potvrzené destinace v pořadí výroby:
 1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou — PSČ
 1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury — PSČ
 1235. Deggendorf – okresní město s historickým centrem, radnicí, městskými hradbami a významnými kostely
-1236. Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí — PSČ
-1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu — PSČ
+1236. Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí — PSČ1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu — PSČ
 1238. Hengersberg – historické tržní městečko s poutními kostely na Frauenbergu a Rohrbergu — PSČ
 1239. Metten – historické sídlo spojené s významným benediktinským klášterem — PSČ
 1240. Niederalteich – historická klášterní obec na Dunaji s výraznou kulturní a duchovní tradicí — PSČ
@@ -1497,8 +1492,7 @@ První společně potvrzené destinace v pořadí výroby:
 1483. Hofgarten Coburg – samostatná SEO podstránka Coburgu; historický park propojující centrum města s pevností Veste — PSČ
 1484. Ketschentor Coburg – samostatná SEO podstránka Coburgu; dochovaná historická městská brána a součást někdejšího opevnění — PSČ
 1485. Münzmeisterhaus Coburg – samostatná SEO podstránka Coburgu; významný historický měšťanský dům s hrázděnou architekturou — PSČ
-1486. Bad Rodach – historické lázeňské město s náměstím, městskými domy a dlouhou tradicí lázeňství — PSČ
-1487. Neustadt bei Coburg – historické město s řemeslnou a hračkářskou tradicí a kostelem Stadtkirche St. Georg — PSČ
+1486. Bad Rodach – historické lázeňské město s náměstím, městskými domy a dlouhou tradicí lázeňství — PSČ1487. Neustadt bei Coburg – historické město s řemeslnou a hračkářskou tradicí a kostelem Stadtkirche St. Georg — PSČ
 1488. Rödental – město s vévodskou historií, zámkem Rosenau a klášterním dědictvím Mönchröden — PSČ
 1489. Seßlach – mimořádně zachovalé středověké město s hradbami a historickými branami — PSČ
 1490. Ahorn – obec s historickými zámeckými areály Hohenstein a Ahorn — PSČ
@@ -1747,8 +1741,7 @@ První společně potvrzené destinace v pořadí výroby:
 1735. Rottweil – Kreisstadt Landkreis Rottweil a největší město okresu, historické centrum s dochovaným středověkým jádrem, římskou minulostí a výraznou vyhlídkovou věží Thyssenkrupp Testturm
 1736. Schramberg – druhé největší město Landkreis Rottweil, město v údolí Černého lesa s průmyslovou historií, muzeem automobilů a hodinářství a malebnou okolní krajinou
 1737. Oberndorf am Neckar – třetí největší město Landkreis Rottweil, historické sídlo na Neckaru s kulturními památkami, přírodním okolím a průmyslovou tradicí
-1738. Villingen-Schwenningen – Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu, dvojměstí s historickým centrem Villingen, městskými hradbami a významnou regionální kulturní i hospodářskou funkcí
-1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí
+1738. Villingen-Schwenningen – Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu, dvojměstí s historickým centrem Villingen, městskými hradbami a významnou regionální kulturní i hospodářskou funkcí1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí
 1740. Bad Dürrheim – třetí největší město Schwarzwald-Baar-Kreis, tradiční solné a klimatické lázně s wellness nabídkou, Kurparkem a polohou na náhorní plošině Baar
 1741. Waldshut-Tiengen – Kreisstadt Landkreis Waldshut a největší město okresu, dvojměstí na Hochrheinu s historickým centrem Waldshutu, starým Tiengenem a výhledy na jižní Černý les
 1742. Bad Säckingen – druhé největší město Landkreis Waldshut, historické lázeňské město na Rýně s krytým dřevěným mostem, barokním Münsterem a malebným starým centrem
