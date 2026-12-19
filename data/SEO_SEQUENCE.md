@@ -952,7 +952,7 @@ První společně potvrzené destinace v pořadí výroby:
 937. Säntis – ikonický alpský vrchol v masivu Alpstein s panoramatickými výhledy — HOTOVO
 938. Walensee – výrazné alpské jezero pod skalnatým masivem Churfirsten — HOTOVO
 939. Schaffhausen – hlavní město kantonu s výjimečně zachovalým historickým centrem a charakteristickými arkýři — HOTOVO
-940. Munot – kruhová renesanční pevnost a ikonická dominanta města Schaffhausen
+940. Munot – kruhová renesanční pevnost a ikonická dominanta města Schaffhausen — HOTOVO
 941. Stein am Rhein – mimořádně zachovalé středověké město s malovanými fasádami a hradem Hohenklingen
 942. Rheinfall – Rýnské vodopády, jeden z nejvýraznějších přírodních turistických cílů Švýcarska
 943. Schwyz – hlavní město kantonu a historické centrum spojené se vznikem Švýcarské konfederace
