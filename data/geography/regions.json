@@ -1,5 +1,5 @@
 {
-  "registry_version": 976,
+  "registry_version": 977,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -3743,6 +3743,63 @@
       "indexing_status": "unknown",
       "route": "/places/germany/oberfranken",
       "source_file": "seo-pages/places/germany/oberfranken.js"
+    },
+    {
+      "id": "de-mittelfranken",
+      "name": "Regierungsbezirk Mittelfranken",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Střední Franky",
+        "de": "Mittelfranken",
+        "en": "Middle Franconia",
+        "es": "Franconia Media",
+        "fr": "Franconie moyenne",
+        "it": "Media Franconia",
+        "nl": "Midden-Franken"
+      },
+      "aliases": [
+        "Mittelfranken",
+        "Middle Franconia",
+        "Střední Franky",
+        "Franconia Media",
+        "Franconie moyenne",
+        "Media Franconia",
+        "Midden-Franken",
+        "Regierungsbezirk Mittelfranken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          9.5,
+          48.8,
+          11.8,
+          50
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek severozápadního Bavorska, jehož hlavním městským centrem je Norimberk. Výrazné destinace: Norimberk s císařským hradem a historickým centrem; Rothenburg ob der Tauber a Dinkelsbühl s dochovanými středověkými ulicemi a hradbami; univerzitní Erlangen; rezidenční Ansbach; Fränkisches Seenland a údolí Altmühlu. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí POI. Mapový střed 49.45, 11.05, zoom 8. Hero fotografie Nuernberg Panorama Nuremberg.jpg, Philipp Guttmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.statistik.bayern.de/ ; https://www.nuernberg.de/internet/tourismus/ ; https://www.rothenburg.de/ ; https://www.fraenkisches-seenland.de/ ; https://commons.wikimedia.org/wiki/File:Nuernberg_Panorama_Nuremberg.jpg",
+      "created_from": "SEO_SEQUENCE item 1006; seven-language Middle Franconia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mittelfranken",
+      "source_file": "seo-pages/places/germany/mittelfranken.js"
     }
   ]
 }
