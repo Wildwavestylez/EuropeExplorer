@@ -100,7 +100,8 @@ test("Austria country guide presents all nine federal provinces in every locale"
         "Niederösterreich": "/places/austria/lower-austria",
         "Oberösterreich": "/places/austria/upper-austria",
         "Salzburg": "/places/austria/salzburg-region",
-        "Steiermark": "/places/austria/steiermark"
+        "Steiermark": "/places/austria/steiermark",
+        "Tirol": "/places/austria/tirol-region"
       })[region.names.de];
       assert.equal(region.route, expectedRegionRoute, "Only implemented regional pages may be linked");
     }
@@ -116,8 +117,8 @@ test("Austria country route links implemented regional guides and leaves remaini
     assert.equal(response.status, 200, `Austria route should render for ${language}`);
     const html = await response.text();
     assert.equal((html.match(/class="region-card"/g) || []).length, 9, `Expected nine province cards in ${language}`);
-    assert.equal((html.match(/<article class="region-card">/g) || []).length, 3, `Only Tirol, Vorarlberg and Vienna remain non-clickable in ${language}`);
-    assert.equal((html.match(/<a class="region-card"/g) || []).length, 6, `Six implemented Austrian regions must link in ${language}`);
+    assert.equal((html.match(/<article class="region-card">/g) || []).length, 2, `Only Vorarlberg and Vienna remain non-clickable in ${language}`);
+    assert.equal((html.match(/<a class="region-card"/g) || []).length, 7, `Seven implemented Austrian regions must link in ${language}`);
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/steiermark">'), language + ": Steiermark region link");
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/salzburg-region">'), language + ": Salzburg region link");
     assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/lower-austria">'), language + ": Lower Austria region link");
