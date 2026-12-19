@@ -9,11 +9,11 @@ const COUNTRY_PATH = '/places/switzerland'
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Schaffhausen_-_Munot_01.jpg?width=1600',
   filePage: 'https://commons.wikimedia.org/wiki/File:Schaffhausen_-_Munot_01.jpg',
-  author: 'Roland Zumbühl',
+  author: 'H. Zell',
   license: 'CC BY-SA 3.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
   width: 1600,
-  height: 1067
+  height: 1171
 }
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
