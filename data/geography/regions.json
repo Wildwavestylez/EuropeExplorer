@@ -1,5 +1,5 @@
 {
-  "registry_version": 975,
+  "registry_version": 976,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -3687,6 +3687,62 @@
       "indexing_status": "unknown",
       "route": "/places/germany/oberpfalz",
       "source_file": "seo-pages/places/germany/oberpfalz.js"
+    },
+    {
+      "id": "de-oberfranken",
+      "name": "Regierungsbezirk Oberfranken",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Franky",
+        "de": "Oberfranken",
+        "en": "Upper Franconia",
+        "es": "Alta Franconia",
+        "fr": "Haute-Franconie",
+        "it": "Alta Franconia",
+        "nl": "Opper-Franken"
+      },
+      "aliases": [
+        "Oberfranken",
+        "Upper Franconia",
+        "Horní Franky",
+        "Alta Franconia",
+        "Haute-Franconie",
+        "Opper-Franken",
+        "Regierungsbezirk Oberfranken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          10.4,
+          49.7,
+          12.3,
+          50.7
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek severního Bavorska; přibližně 7 200 km² a 1,1 milionu obyvatel. Zahrnuje 9 okresů, 4 samostatná města Bamberg, Bayreuth, Coburg a Hof a 210 obcí. Bamberg má historické centrum UNESCO z roku 1993; Bayreuth je známý Markraběcí operou UNESCO a Wagnerovým festivalem; Coburg uchovává vévodské dědictví a pevnost Veste Coburg. Krajinu tvoří Fichtelgebirge, Frankenwald, Fränkische Schweiz, Obermain a říční údolí. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 50.05, 11.35, zoom 8. Hero fotografie Bamberg - Altes Rathaus - Panorama (tone-mapping).jpg, Guido Radig, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.bezirk-oberfranken.de/bezirk/ueber-den-bezirk/einwohner-kommunen-und-geografie/ ; https://www.regierung.oberfranken.bayern.de/regierungsbezirk_oberfranken/landkreise_kreisfreie_staedte/ ; https://regierung.oberfranken.bayern.de/regierungsbezirk_oberfranken/index.html ; https://commons.wikimedia.org/wiki/File:Bamberg_-_Altes_Rathaus_-_Panorama_(tone-mapping).jpg",
+      "created_from": "SEO_SEQUENCE item 1005; seven-language Upper Franconia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberfranken",
+      "source_file": "seo-pages/places/germany/oberfranken.js"
     }
   ]
 }
