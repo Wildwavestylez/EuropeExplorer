@@ -885,7 +885,7 @@ První společně potvrzené destinace v pořadí výroby:
 870. Jesuitenkirche Luzern – barokní jezuitský kostel, podstránka Luzernu — PSČ
 871. Verkehrshaus der Schweiz – Švýcarské muzeum dopravy, podstránka Luzernu — HOTOVO
 872. Pilatus – ikonický horský masiv a vyhlídková oblast nad Luzernem — HOTOVO
-873. Rigi – slavná panoramatická hora nad Lucernským jezerem
+873. Rigi – slavná panoramatická hora nad Lucernským jezerem — HOTOVO
 874. Vierwaldstättersee – Lucernské jezero a jeho ikonická jezerní krajina
 875. UNESCO Biosphäre Entlebuch – biosférická rezervace UNESCO s rašeliništi, krasem a horskou krajinou
 876. Sörenberg a Brienzer Rothorn – horská oblast s panoramatickými výhledy a historickou ozubnicovou železnicí — PSČ
