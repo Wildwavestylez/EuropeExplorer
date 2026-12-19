@@ -25,9 +25,9 @@ test("Kloster Einsiedeln has seven localized SSR pages and belongs to Einsiedeln
   assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:"Kloster Einsiedeln",lat:"47.126905",lon:"8.751295",entityType:"TouristAttraction"}),[],lang);
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
+  const story=html.match(/<section class="story"[^>]*><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" editorial story length "+(story?.length||0));
-  assert.ok(html.includes("Einsiedeln_abbey_near.jpg"),lang+" destination-specific hero photo");
+  assert.ok(html.includes("Einsiedeln_Abbey.jpg"),lang+" destination-specific hero photo");
   assert.ok(html.includes("Audrius Meskauskas"),lang+" verified photo author");
   assert.ok(html.includes("CC BY-SA 3.0"),lang+" photo license");
   assert.ok(html.includes("47.126905")&&html.includes("8.751295")&&html.includes("zoom=17"),lang+" map deep link");
