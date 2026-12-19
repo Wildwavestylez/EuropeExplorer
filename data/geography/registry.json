@@ -1,5 +1,5 @@
 {
-  "registry_version": 1209,
+  "registry_version": 1210,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47327,6 +47327,56 @@
         "https://commons.wikimedia.org/wiki/File:Piazza_Grande,_Locarno.jpg"
       ],
       "editorial_notes": "Městská destinace Locarno na severním břehu Lago Maggiore v kantonu Ticino. Charakter města spojuje jezerní promenádu a mírné klima s historickou Città Vecchia, Piazza Grande a kulturními akcemi. Piazza Grande je velké cobblestone náměstí s lombardskými podloubími, obchody a kavárnami, dějiště Locarno Film Festival, koncertů Moon&Stars a čtvrtečního trhu. Staré město tvoří úzké uličky, historické portály, nádvoří a patricijské domy. Významnou dominantou nad městem je poutní svatyně Madonna del Sasso s výhledy na jezero a okolní hory. Locarno je přirozeným výchozím bodem k Cardada-Cimetta, Maggia Valley a Verzasca Valley. Reprezentativní mapový bod Piazza Grande 46.1692, 8.7959, zoom 16. Hero fotografie Piazza Grande, Pimlico27, Wikimedia Commons CC BY-SA 4.0, originální soubor 5472×3648, zdrojová stránka ověřena. Zdroje Ticino Tourism, Ascona-Locarno Tourism, Switzerland Tourism a Wikimedia Commons."
+    },
+    {
+      "id": "ch-ascona",
+      "name": "Ascona",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/ascona",
+      "source_file": "seo-pages/places/switzerland/ascona.js",
+      "coordinates": {
+        "lat": 46.1548,
+        "lon": 8.769
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ascona",
+        "de": "Ascona",
+        "en": "Ascona",
+        "es": "Ascona",
+        "fr": "Ascona",
+        "it": "Ascona",
+        "nl": "Ascona"
+      },
+      "aliases": [
+        "Ascona",
+        "Ascona Ticino",
+        "Ascona Lago Maggiore",
+        "Ascona Switzerland"
+      ],
+      "sources": [
+        "https://www.ascona-locarno.com/en/explore/ascona",
+        "https://www.myswitzerland.com/en-us/destinations/ascona/",
+        "https://www.myswitzerland.com/en-gb/experiences/open-spirit-on-monte-verita/",
+        "https://commons.wikimedia.org/wiki/File:Ascona,_Promenade.jpg"
+      ],
+      "editorial_notes": "Ascona, Ticino, Switzerland: lakeside town on Lago Maggiore, distinctive colourful waterfront promenade and Piazza G. Motta, historic Borgo lanes, church of Santi Pietro e Paolo, art galleries and Monte Verità. The Monte Verità community of reformers/free thinkers began around 1900; hill offers park, museum and lake/mountain viewpoints. City center coordinates 46.1548, 8.7690, map zoom 16. Hero photo: Ascona, Promenade.jpg by Dede454, Wikimedia Commons, CC BY-SA 4.0, 1024×768. Official sources: Ascona-Locarno Tourism, Switzerland Tourism, Switzerland Tourism Monte Verità, Wikimedia Commons."
     }
   ],
   "version": 1125
