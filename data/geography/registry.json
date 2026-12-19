@@ -1,5 +1,5 @@
 {
-  "registry_version": 1217,
+  "registry_version": 1218,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -51,6 +51,51 @@
     "retired"
   ],
   "destinations": [
+    {
+      "id": "ch-saas-fee",
+      "name": "Saas-Fee",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/saas-fee",
+      "source_file": "seo-pages/places/switzerland/saas-fee.js",
+      "coordinates": {
+        "lat": 46.1011,
+        "lon": 7.927
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saas-Fee",
+        "de": "Saas-Fee",
+        "en": "Saas-Fee",
+        "es": "Saas-Fee",
+        "fr": "Saas-Fee",
+        "it": "Saas-Fee",
+        "nl": "Saas-Fee"
+      },
+      "aliases": [
+        "Saas-Fee",
+        "Saas Fee",
+        "Saas-Fee, Valais",
+        "Saas-Fee, Switzerland"
+      ],
+      "editorial_notes": "Samostatná alpská obec a turistické středisko v horním Saastalu ve Valais, přibližně 1 800 m n. m., obklopené vrcholy Mischabel a ledovci. Autovillage s tradičními valaiskými chalety a starými stadel; letní turistika, svišti a vysokohorské lyžování. Dom (4 545 m) je nejvyšší hora ležící celá ve Švýcarsku. Mapový bod v centru obce 46.1011, 7.9270, zoom 16. Hero fotografie: Saas-Fee Panorama.jpg, Daniel Reust, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Saas-Fee Tourismus, Switzerland Tourism, Valais 4 you, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 974; seven-language city landing page"
+    },
     {
       "id": "ch-saentis",
       "name": "Säntis",
