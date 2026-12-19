@@ -1,5 +1,5 @@
 {
-  "registry_version": 1196,
+  "registry_version": 1197,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46591,6 +46591,59 @@
       ],
       "editorial_notes": "Schaffhausen, hlavní město kantonu Schaffhausen na horním Rýnu. Historické centrum s bohatě zdobenými fasádami, arkýři a věžemi; středověký obchod se soustředil kolem překládání zboží kvůli říčním peřejím a vodopádům. Munot je kruhová pevnost postavená v letech 1564–1589, inspirovaná renesanční vojenskou architekturou. Město je nedaleko Rýnských vodopádů. Reprezentativní mapový bod starého města/Munotu 47.6965,8.6340, zoom 16. Hero fotografie Munot z Wikimedia Commons, autor Roland Zumbühl, CC BY-SA 3.0; ověřit konkrétní obrazová metadata před publikací. Zdroje: Switzerland Tourism, Schaffhauserland Tourism, Munot official, Rheinfall official, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 939; seven-language city landing page"
+    },
+    {
+      "id": "ch-munot",
+      "name": "Munot",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/munot",
+      "source_file": "seo-pages/places/switzerland/munot.js",
+      "coordinates": {
+        "lat": 47.6965,
+        "lon": 8.6395
+      },
+      "parent_id": "ch-schaffhausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Munot",
+        "de": "Munot",
+        "en": "Munot",
+        "es": "Munot",
+        "fr": "Munot",
+        "it": "Munot",
+        "nl": "Munot"
+      },
+      "aliases": [
+        "Festung Munot",
+        "Munot Fortress",
+        "Munot-Festung",
+        "Forteresse du Munot"
+      ],
+      "sources": [
+        "https://www.stadt-schaffhausen.ch/index.php/sehenswert/28802",
+        "https://munot.ch/wehrbau-und-statussymbol/",
+        "https://munot.ch/historie/",
+        "https://www.hls-dhs-dss.ch/"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro kruhovou pevnost Munot nad Schaffhausenem. Současná pevnost vznikala v letech 1564–1589 na místě staršího opevnění; kruhová rondela reagovala na vývoj dělostřelectva a vyjadřovala sebevědomí bohatého říčního města. Městský oficiální turistický web uvádí výstavbu měšťany v robotě a výhled na Rýn, staré město a okolní kopce. Munotverein uvádí každodenní zvonění v 21 hodin. Reprezentativní bod pevnosti 47.6965, 8.6395, zoom 17. Hero fotografie Schaffhausen - Munot 01.jpg, H. Zell, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schaffhausen, Munotverein, Historisches Lexikon der Schweiz, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 940; landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1122
