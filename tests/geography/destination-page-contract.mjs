@@ -9,6 +9,8 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'switzerland/stein-am-rhein.js', slug: '/places/switzerland/stein-am-rhein', name: 'Stein am Rhein', lat: '47.6594', lon: '8.8595', mapLat: '47.6594', mapLon: '8.8595', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
   { file: 'switzerland/ruinaulta-rheinschlucht.js', slug: '/places/switzerland/ruinaulta-rheinschlucht', name: 'Ruinaulta – Rheinschlucht', lat: '46.8333', lon: '9.3333', mapLat: '46.8333', mapLon: '9.3333', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'switzerland/jungfraujoch.js', slug: '/places/switzerland/jungfraujoch', name: 'Jungfraujoch', lat: '46.5475', lon: '7.9827', mapLat: '46.5475', mapLon: '7.9827', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'austria/st-anton-am-arlberg.js', slug: '/places/austria/st-anton-am-arlberg', name: 'St. Anton am Arlberg', lat: '47.1275', lon: '10.2687', mapLat: '47.1275', mapLon: '10.2687', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
