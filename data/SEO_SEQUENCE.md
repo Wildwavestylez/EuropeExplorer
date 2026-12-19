@@ -959,7 +959,7 @@ První společně potvrzené destinace v pořadí výroby:
 944. Einsiedeln – významné poutní město s historickým centrem a dlouhou náboženskou tradicí — HOTOVO
 945. Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou — HOTOVO
 946. Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou — HOTOVO
-947. Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska
+947. Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska — HOTOVO
 948. Hölloch a Muotathal – rozsáhlý jeskynní systém a mimořádná krasová krajina — PSČ
 949. Solothurn – hlavní město kantonu, barokní historické centrum a katedrála sv. Ursena
 950. Olten – významné město na řece Aare s historickým centrem a krytým dřevěným mostem
