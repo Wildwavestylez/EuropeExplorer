@@ -53,5 +53,6 @@ test("Schaffhausen hub and its local landmark navigation link to Rheinfall",asyn
   assert.ok(section.includes("/"+lang+route),lang+" hub link to Rheinfall");
   assert.ok(section.includes("Rheinfall_-_Rhine_Falls.jpg"),lang+" verified Rheinfall card photo");
   assert.ok(section.includes("Stéphane Olivier Vuille"),lang+" image attribution");
+  assert.ok(section.includes("CC BY-SA 4.0"),lang+" image license");
  }
 });
