@@ -1,5 +1,5 @@
 {
-  "registry_version": 1228,
+  "registry_version": 1229,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -48730,6 +48730,57 @@
         "https://commons.wikimedia.org/wiki/File:Alt%C3%B6tting_Gnadenkapelle.jpg"
       ],
       "editorial_notes": "Významné poutní město v Horním Bavorsku; v roce 748 doloženo jako Autingas, karolinské sídlo krále Karlmanna od roku 865. Historické Kapellplatz s osmibokou Gnadenkapelle, gotickou Černou Madonou (přišla kolem 1330), kolegiátním kostelem sv. Filipa a Jakuba a barokními sakrálními stavbami. Poutní centrum od 1489; Schatzkammer uchovává Goldene Rössl z roku 1404; kapucínský kostel sv. Konráda a jeho hrob jako druhé poutní místo. Reprezentativní mapový bod 48.2264, 12.6764, zoom 16. Hero fotografie Altötting Gnadenkapelle.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský turistický portál a Wikimedia Commons."
+    },
+    {
+      "id": "de-burghausen",
+      "name": "Burghausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/burghausen",
+      "source_file": "seo-pages/places/germany/burghausen.js",
+      "coordinates": {
+        "lat": 48.1561,
+        "lon": 12.8289
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burghausen",
+        "de": "Burghausen",
+        "en": "Burghausen",
+        "es": "Burghausen",
+        "fr": "Burghausen",
+        "it": "Burghausen",
+        "nl": "Burghausen"
+      },
+      "aliases": [
+        "Burghausen",
+        "Burghausen, Bavaria, Germany",
+        "Burghausen an der Salzach"
+      ],
+      "sources": [
+        "https://www.burghausen.de/en/stadt-entdecken/burg/",
+        "https://www.burg-burghausen.de/englisch/castle/bedeut.htm",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/burghaus.htm",
+        "https://www.visit-burghausen.com/weltlaengste-burg",
+        "https://www.burghausen.de/en/city/city-%E2%80%8B%E2%80%8Bportrait/districts/",
+        "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Burghausen_Castle.jpg"
+      ],
+      "editorial_notes": "Historické město na Salzachu přímo na rakouské hranici v okrese Altötting, Horní Bavorsko. Hlavní dominanta Burg zu Burghausen má 1 051 m délky a šest nádvoří; často uváděna jako nejdelší hradní komplex světa, Guinness Book of Records ji označil za nejdelší hrad. Raný kamenný hrad vznikl od 11. století, 1180 přešel k Wittelsbachům; v letech 1255–1503 druhá rezidence dolnobavorských vévodů. Městská práva získala Burghausen roku 1235. Historické město se Salzach, Inn-Salzach architekturou, Stadtplatz, Wöhrsee pod hradem; řeka tvoří hranici s Rakouskem. Reprezentativní mapový bod 48.1561, 12.8289, zoom 15, centrum města/Salzach a hradní areál. Hero fotografie Aerial image of Burghausen Castle.jpg, Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Burghausen, Bavarian Palace Administration, Visit Burghausen, Wikimedia Commons."
     }
   ],
   "version": 1220
