@@ -1,7 +1,7 @@
 {
-  "registry_version": 1181,
+  "registry_version": 1182,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-19T00:00:00Z",
+  "updated_at": "2026-12-19T02:55:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -45278,6 +45278,59 @@
         "https://www.luzern.com/en/"
       ],
       "editorial_notes": "Významná historická památka a pěší most v Luzernu; samostatná lokální landmark landing page pod Luzernem. Kapellbrücke vznikla kolem roku 1360, Wasserturm je osmiboká věž vysoká přibližně 34,5 m. Fotografie a licence ověřeny na Wikimedia Commons."
+    },
+    {
+      "id": "ch-lowendenkmal",
+      "name": "Löwendenkmal",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lowendenkmal",
+      "source_file": "seo-pages/places/switzerland/lowendenkmal.js",
+      "coordinates": {
+        "lat": 47.0584,
+        "lon": 8.31111
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Löwendenkmal",
+        "de": "Löwendenkmal",
+        "en": "Lion Monument",
+        "es": "Monumento al León",
+        "fr": "Monument du Lion",
+        "it": "Monumento del Leone",
+        "nl": "Löwendenkmal"
+      },
+      "aliases": [
+        "Lion Monument",
+        "Lion of Lucerne",
+        "Löwendenkmal Luzern",
+        "Monumento al León",
+        "Monument du Lion",
+        "Leone di Lucerna"
+      ],
+      "sources": [
+        "https://www.stadtluzern.ch/_docn/2233913/Loewendenkmal_Restaurierungsmassnahmen_fuer_das_Denkmal_und_den_Park_Notmassnahmen.pdf",
+        "https://www.vtg.admin.ch/dam/de/sd-web/exv7qL4Wnivl/LU_Inventar_der_Armee_und_Kriegsdenkmaeler_d_2025.pdf",
+        "https://commons.wikimedia.org/wiki/File:Whole_Lion_Monument,_Lucerne,_Switzerland_2024.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page pod Luzernem. Monument v lokalitě Wey, Luzern; reprezentativní souřadnice 47.0584, 8.31111, map zoom 18. Vznik z iniciativy Karla Pfyffera von Altishofen, návrh Bertela Thorvaldsena, kamenická realizace Lukase Ahorna, dokončeno 1821; připomíná švýcarské gardisty padlé při útoku na Tuilerijský palác 10. srpna 1792. Hero fotografie Whole Lion Monument, Lucerne, Switzerland 2024.jpg od Marco Del Torchio 95, CC0 1.0. Lokální cluster Luzern / landmarks nearest-eight, bez zapojení do globální sítě."
     }
   ],
   "version": 1120
