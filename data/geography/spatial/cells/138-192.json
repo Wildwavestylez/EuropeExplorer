@@ -37,6 +37,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-altotting",
+      "name": "Altötting",
+      "route": "/places/germany/altotting",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2264,
+        "lon": 12.6764
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altötting",
+        "de": "Altötting",
+        "en": "Altötting",
+        "es": "Altötting",
+        "fr": "Altötting",
+        "it": "Altötting",
+        "nl": "Altötting"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-burghausen",
+      "name": "Burghausen",
+      "route": "/places/germany/burghausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1561,
+        "lon": 12.8289
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burghausen",
+        "de": "Burghausen",
+        "en": "Burghausen",
+        "es": "Burghausen",
+        "fr": "Burghausen",
+        "it": "Burghausen",
+        "nl": "Burghausen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

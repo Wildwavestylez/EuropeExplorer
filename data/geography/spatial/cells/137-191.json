@@ -409,6 +409,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-bad-toelz",
+      "name": "Bad Tölz",
+      "route": "/places/germany/bad-toelz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.760878,
+        "lon": 11.558411
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Tölz",
+        "de": "Bad Tölz",
+        "en": "Bad Tölz",
+        "es": "Bad Tölz",
+        "fr": "Bad Tölz",
+        "it": "Bad Tölz",
+        "nl": "Bad Tölz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

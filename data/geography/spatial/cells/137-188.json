@@ -411,6 +411,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-winterthur",
+      "name": "Winterthur",
+      "route": "/places/switzerland/winterthur",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4992,
+        "lon": 8.729
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Winterthur",
+        "de": "Winterthur",
+        "en": "Winterthur",
+        "es": "Winterthur",
+        "fr": "Winterthour",
+        "it": "Winterthur",
+        "nl": "Winterthur"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-zug",
       "name": "Zug",
       "route": "/places/switzerland/zug",
