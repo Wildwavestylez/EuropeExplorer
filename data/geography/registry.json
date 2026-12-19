@@ -1,5 +1,5 @@
 {
-  "registry_version": 1205,
+  "registry_version": 1206,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47168,6 +47168,60 @@
       ],
       "editorial_notes": "Samostatná landmark stránka v obci Rüttenen na okraji Solothurnu: přibližně 800m lesnatá vápencová soutěska podél Verenabachu, poutní/meditační cesta a poustevna s kaplí sv. Vereny částečně v hornině, Martinskaplí, poustevnickým domkem, Magdalenen- a Ölberggrotte. Poustevna doložena od 1442, kaple v dnešní podobě 1631–1633, okolí romanticky upraveno v 18. století a je součástí ISOS kulturní krajiny Verenaschlucht; oblast je chráněná. Mapové centrum 47.22435,7.533997 zoom 17. Hero image 20170811 Weissenstein-100.jpg, chrisaliv, Wikimedia Commons CC BY-SA 3.0. Zdroje Switzerland Tourism, Solothurn Tourism, Einsiedelei society, Bürgergemeinde Solothurn, Swiss ISOS, Wikimedia Commons. Samostatná lokální landmark destinace s vlastním relation shardem pro discovery cluster Solothurnu; nepřidávat do globální městské sítě.",
       "created_from": "SEO_SEQUENCE.md item 952; seven-locale landmark landing page"
+    },
+    {
+      "id": "ch-bellinzona",
+      "name": "Bellinzona",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/bellinzona",
+      "source_file": "seo-pages/places/switzerland/bellinzona.js",
+      "coordinates": {
+        "lat": 46.1946,
+        "lon": 9.0244
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bellinzona",
+        "de": "Bellinzona",
+        "en": "Bellinzona",
+        "es": "Bellinzona",
+        "fr": "Bellinzone",
+        "it": "Bellinzona",
+        "nl": "Bellinzona"
+      },
+      "aliases": [
+        "Bellinzona",
+        "Bellinzone",
+        "Bellinzona Switzerland",
+        "Bellinzona Ticino",
+        "Bellinzona old town",
+        "Castelgrande"
+      ],
+      "sources": [
+        "https://www.ticino.ch/en/destinations/cities/bellinzona",
+        "https://www.ticino.ch/en/cultura/bellinzona-la-citta-dei-castelli/ad1a3813-0949-49ed-9def-7a459449fc42",
+        "https://whc.unesco.org/en/list/884",
+        "https://www.bellinzonaevalli.ch/en/discover/destinations/bellinzonese/bellinzona-city.html",
+        "https://commons.wikimedia.org/wiki/File:Bellinzona_Castelgrande.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace Bellinzona, hlavní město kantonu Ticino ve švýcarské italofonní oblasti, v místě strategického spojení údolí Ticino a alpských průsmyků. UNESCO lokalita zahrnuje tři hrady Castelgrande, Montebello a Sasso Corbaro, obrannou zeď a městské hradby; zapsána 2000. Hradní soustava je výjimečným pozdně středověkým obranným systémem na alpské trase. Historické centrum zahrnuje Piazza Collegiata, podloubí, uličky a tradiční sobotní trh; místní Rabadan je známý karneval. Mapa: historické centrum 46.1946, 9.0244, zoom 16. Hero fotografie Bellinzona_Castelgrande.JPG, autor Nitrato, Wikimedia Commons CC BY-SA 3.0. Zdroje: Ticino Tourism, Bellinzona e Valli Turismo, UNESCO, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 954; seven-locale city landing page"
     }
   ],
   "version": 1125
