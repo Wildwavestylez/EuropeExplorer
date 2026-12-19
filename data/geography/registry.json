@@ -1,5 +1,5 @@
 {
-  "registry_version": 1186,
+  "registry_version": 1187,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -45683,6 +45683,59 @@
       ],
       "editorial_notes": "Samostatná městská landing page pro La Chaux-de-Fonds, horské hodinářské město v kantonu Neuchâtel ve výšce přibližně 1 000 m. Po požáru roku 1794 bylo obnoveno podle pravoúhlého plánu; rovné ulice, světlé domy a dílny propojené s obytnými budovami odrážejí potřeby hodinářského průmyslu. Spolu s Le Locle zapsáno na UNESCO v roce 2009 za hodinářský urbanismus. Musée international d’horlogerie a Espace de l’urbanisme horloger vysvětlují tradici; Maison blanche z roku 1912 byla prvním samostatným architektonickým projektem Le Corbusiera. Tour Espacité nabízí pohled na pravidelnou uliční síť. Mapový bod míří na centrální oblast a vhodný výřez městského urbanismu: 47.1023,6.8288, zoom 16. Hero fotografie Chaux-de-Fonds3.jpg, Zacharie Grossen, Wikimedia Commons, CC BY-SA 3.0, pohled z věže Espacité na městskou síť. Zdroje: UNESCO World Heritage Centre (https://whc.unesco.org/en/list/1302/); Switzerland Tourism (https://www.myswitzerland.com/en-ch/destinations/la-chaux-de-fonds/); Neuchâtel Tourism (https://www.j3l.ch/en/Z10735/destinations/cities/la-chaux-de-fonds); Maison blanche (https://sites-le-corbusier.org/en/oeuvres/villa-jeanneret-perret-dite-maison-blanche-la-chaux-de-fonds/); city tourism (https://www.chaux-de-fonds.ch/tourisme/visites-et-balades/visites-de-la-ville).",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "ch-le-locle",
+      "name": "Le Locle",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/le-locle",
+      "source_file": "seo-pages/places/switzerland/le-locle.js",
+      "coordinates": {
+        "lat": 47.0533,
+        "lon": 6.7442
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Le Locle",
+        "de": "Le Locle",
+        "en": "Le Locle",
+        "es": "Le Locle",
+        "fr": "Le Locle",
+        "it": "Le Locle",
+        "nl": "Le Locle"
+      },
+      "aliases": [
+        "Le Locle",
+        "Le Locle Switzerland",
+        "Le Locle Schweiz",
+        "Le Locle Suiza",
+        "Le Locle Suisse",
+        "Le Locle Svizzera"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1302/",
+        "https://www.myswitzerland.com/en-us/destinations/le-locle/",
+        "https://www.lelocle.ch/loisirs-manifestations/patrimoine/unesco/",
+        "https://www.j3l.ch/en/Z10784/destinations/cities/le-locle",
+        "https://commons.wikimedia.org/wiki/File:Le_Locle_Unesco.JPG"
+      ],
+      "editorial_notes": "Le Locle, hodinářské město v neuchâtelské Juře a společně s La Chaux-de-Fonds součást UNESCO World Heritage „Watchmaking Town Planning“ zapsaného roku 2009. Od 18. století zde hodinářství rostlo z domácích dílen do průmyslu; po požárech a obnově počátku 19. století vznikl racionální městský plán propojující obytné domy a dílny. Hôtel de ville v centru s freskou Ernesta Biélera, Château des Monts s muzeem historických hodin a automatů, hodinářská manufaktura Zenith a veřejné fresky/umění. Reprezentativní mapový bod centra 47.0533, 6.7442, zoom 16. Hero fotografie Le Locle Unesco.JPG, Paebi, Wikimedia Commons, CC BY-SA 3.0. Zdroje: UNESCO World Heritage Centre, Switzerland Tourism, Ville du Locle, Neuchâtel Tourism, Wikimedia Commons."
     }
   ],
   "version": 1120
