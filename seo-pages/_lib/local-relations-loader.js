@@ -37,6 +37,7 @@ const loaders = {
   "at-stift-lilienfeld": () => import("../../data/geography/local-relations/at-stift-lilienfeld.json", { with: { type: "json" } }),
   "at-vienna-rathaus": () => import("../../data/geography/local-relations/at-vienna-rathaus.json", { with: { type: "json" } }),
   "at-vienna-state-opera": () => import("../../data/geography/local-relations/at-vienna-state-opera.json", { with: { type: "json" } }),
+  "ch-munot": () => import("../../data/geography/local-relations/ch-munot.json", { with: { type: "json" } }),
   "ch-basler-muenster": () => import("../../data/geography/local-relations/ch-basler-muenster.json", { with: { type: "json" } }),
   "ch-berner-muenster": () => import("../../data/geography/local-relations/ch-berner-muenster.json", { with: { type: "json" } }),
   "ch-bundeshaus": () => import("../../data/geography/local-relations/ch-bundeshaus.json", { with: { type: "json" } }),
