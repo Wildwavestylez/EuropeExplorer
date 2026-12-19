@@ -6,7 +6,7 @@ const DESTINATION_ID='ch-bellinzona'
 const CENTER={lat:'46.1946',lon:'9.0244',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY_PATH='/places/switzerland'
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Bellinzona_Castelgrande.JPG?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:2020-Olten-Alstadt.jpg',author:'Nitrato',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',width:2848,height:2136}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Bellinzona_Castelgrande.JPG?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Bellinzona_Castelgrande.JPG',author:'Nitrato',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',width:2848,height:2136}
 function escapeHtml(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))}
 const LANGS={
   "cs": {
