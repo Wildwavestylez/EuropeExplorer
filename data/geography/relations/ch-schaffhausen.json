@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-schaffhausen",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 71
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 71
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 71
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 71
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovie)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 71
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 71
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 71
+      }
+    ]
+  }
+}
