@@ -1026,7 +1026,7 @@ První společně potvrzené destinace v pořadí výroby:
 1015. Wolfratshausen – historické město s tradicí voroplavby, starým centrem a polohou mezi řekami Isar a Loisach — PSČ
 1016. Lenggries a Brauneck – horské středisko v údolí Isaru a výchozí bod k vrcholu Brauneck s horskou lanovkou — PSČ
 1017. Kloster Benediktbeuern – raně středověký klášterní areál s mimořádnou barokní architekturou a bazilikou sv. Benedikta — PSČ
-1018. Walchensee – alpské jezero proslulé průzračnou tyrkysovou vodou a horskou krajinou
+1018. Walchensee – alpské jezero proslulé průzračnou tyrkysovou vodou a horskou krajinou — stránka vytvořena, čeká na CI
 1019. Kochelsee a Loisach-Kochelsee-Moore – alpské jezero a rozsáhlá mokřadní krajina s mimořádnou přírodní hodnotou — PSČ
 1020. Sylvensteinsee – alpská přehradní nádrž s ikonickým mostem a horskou krajinou v oblasti Isarwinkel — PSČ
 1021. Herzogstand – výrazný vyhlídkový vrchol nad Walchensee s panoramaty bavorských jezer a Alp — PSČ
