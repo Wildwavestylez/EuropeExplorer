@@ -932,7 +932,7 @@ První společně potvrzené destinace v pořadí výroby:
 917. Winkelrieddenkmal – monumentální památník Arnolda von Winkelrieda, podstránka Stansu — PSČ
 918. Winkelriedhaus – významný historický dům s renesanční architekturou, podstránka Stansu — PSČ
 919. Stanserhorn – ikonická hora nad Stansem s otevřenou lanovkou CabriO
-920. Bürgenstock, Felsenweg a Hammetschwand-Lift – skalní stezka, vyhlídky a historický venkovní výtah
+920. Bürgenstock, Felsenweg a Hammetschwand-Lift – skalní stezka, vyhlídky a historický venkovní výtah — HOTOVO
 921. Klewenalp–Stockhütte – horská oblast s lanovkami, horskými loukami a panoramaty jezera — PSČ
 922. Bannalpsee a Bannalp – horské jezero obklopené výraznými alpskými štíty — PSČ
 923. Buochserhorn – výrazná horská vyhlídka nad Buochsem a jezerem — PSČ
