@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-sarnen",
+      "name": "Sarnen",
+      "route": "/places/switzerland/sarnen",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8965,
+        "lon": 8.2454
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sarnen",
+        "de": "Sarnen",
+        "en": "Sarnen",
+        "es": "Sarnen",
+        "fr": "Sarnen",
+        "it": "Sarnen",
+        "nl": "Sarnen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-stans",
       "name": "Stans",
       "route": "/places/switzerland/stans",
