@@ -1,5 +1,5 @@
 {
-  "registry_version": 1183,
+  "registry_version": 1184,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -20830,6 +20830,64 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "ch-caumasee-flims",
+      "name": "Caumasee and Flims",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/caumasee-flims",
+      "source_file": "seo-pages/places/switzerland/caumasee-flims.js",
+      "coordinates": {
+        "lat": 46.820521,
+        "lon": 9.295508
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Caumasee a Flims",
+        "de": "Caumasee und Flims",
+        "en": "Caumasee and Flims",
+        "es": "Caumasee y Flims",
+        "fr": "Caumasee et Flims",
+        "it": "Caumasee e Flims",
+        "nl": "Caumasee en Flims"
+      },
+      "aliases": [
+        "Caumasee",
+        "Lag la Cauma",
+        "Lake Cauma",
+        "Cauma Lake",
+        "Flims",
+        "Caumasee Flims",
+        "Caumasee, Graubünden",
+        "Caumasee, Switzerland",
+        "Caumasee bei Flims",
+        "Cauma Lake Flims",
+        "Flims Waldhaus",
+        "Caumasee Graubünden"
+      ],
+      "sources": [
+        "https://www.gemeindeflims.ch/publikationen/228011",
+        "https://www.flimslaax.com/en/outdoor-activities/mountain-lakes/lake-cauma",
+        "https://www.graubuenden.ch/en/tours/caumasee-circular-hike-flims-caumasee-conn-flims",
+        "https://commons.wikimedia.org/wiki/File:Caumasee_from_above.jpg"
+      ],
+      "editorial_notes": "Standalone natural destination / destination cluster Caumasee and Flims in Graubünden, Switzerland; SEO sequence item 851. Caumasee lies in the southern part of the municipality of Flims, about 997 m above sea level, and is fed by an underground karst system with no surface outlet. The water's turquoise colour results from light scattering on fine mineral particles. Forest-surrounded lake with a wooded island; swimming, leisure, hiking. Flims Waldhaus and the forest trails form the access area. Il Spir viewpoint over the Rhine Gorge is a nearby excursion highlight, not the primary map focus. Representative map coordinates from Wikimedia camera location: 46.820521, 9.295508; map zoom 14. Hero image: Caumasee from above.jpg, Sabrina Schreiber (Wikimedia username Sabbulimitless), CC BY-SA 4.0. Sources: Flims municipality Caumasee water level/phenomenon; Flims Laax Tourism Lake Cauma page; Graubünden Tourism circular walk; Wikimedia file page.",
+      "created_from": "SEO_SEQUENCE.md item 851; seven-language natural destination landing page"
+    },
+    {
       "id": "ch-chur",
       "name": "Chur",
       "country_code": "CH",
@@ -21709,6 +21767,57 @@
       "discovery_scope": "global"
     },
     {
+      "id": "ch-kapellbruecke-wasserturm",
+      "name": "Kapellbrücke and Wasserturm",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kapellbruecke-wasserturm",
+      "source_file": "seo-pages/places/switzerland/kapellbruecke-wasserturm.js",
+      "coordinates": {
+        "lat": 47.05167,
+        "lon": 8.3075
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kapellbrücke a Wasserturm",
+        "de": "Kapellbrücke und Wasserturm",
+        "en": "Chapel Bridge and Water Tower",
+        "es": "Puente de la Capilla y Torre del Agua",
+        "fr": "Pont de la Chapelle et Tour d’Eau",
+        "it": "Ponte della Cappella e Torre dell’Acqua",
+        "nl": "Kapelbrug en Watertoren"
+      },
+      "aliases": [
+        "Kapellbrücke",
+        "Chapel Bridge",
+        "Kapellbrücke and Wasserturm",
+        "Kapellbrücke mit Wasserturm",
+        "Wasserturm Luzern"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/Kapellbr%C3%BCcke",
+        "https://www.luzern.com/en/"
+      ],
+      "editorial_notes": "Významná historická památka a pěší most v Luzernu; samostatná lokální landmark landing page pod Luzernem. Kapellbrücke vznikla kolem roku 1360, Wasserturm je osmiboká věž vysoká přibližně 34,5 m. Fotografie a licence ověřeny na Wikimedia Commons."
+    },
+    {
       "id": "ch-kloentalersee",
       "name": "Klöntalersee",
       "country_code": "CH",
@@ -21756,6 +21865,57 @@
         "https://commons.wikimedia.org/wiki/File:Kl%C3%B6ntalersee_Schweiz.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace v Klöntalu nad Glarusem. Přírodní jezero vzniklé pravěkým sesuvem, později zvýšené hrází a využívané od roku 1908 pro výrobu elektřiny; rozloha asi 3,3 km² a nadmořská výška 848 m. Charakteristické odrazy Glärnischu a Dejenstoggu, chráněné území u ústí Klön, okružní trasa asi 12,65 km / 3,5–4 h, koupání, paddleboard a kempy Vorauen a Güntlenau. Map focus 47.0259,8.9889 zoom 14. Hero foto Klöntalersee Schweiz.jpg, gabriel_20xx, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "ch-kloster-st-johann-muestair",
+      "name": "Kloster St. Johann in Müstair",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kloster-st-johann-muestair",
+      "source_file": "seo-pages/places/switzerland/kloster-st-johann-muestair.js",
+      "coordinates": {
+        "lat": 46.6292,
+        "lon": 10.4478
+      },
+      "parent_id": null,
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter sv. Jana v Müstairu",
+        "de": "Kloster St. Johann in Müstair",
+        "en": "St John’s Monastery in Müstair",
+        "es": "Monasterio de San Juan en Müstair",
+        "fr": "Monastère Saint-Jean de Müstair",
+        "it": "Monastero di San Giovanni a Müstair",
+        "nl": "Sint-Johannklooster in Müstair"
+      },
+      "aliases": [
+        "Benedictine Convent of St John at Müstair",
+        "Kloster Müstair",
+        "St. Johann Müstair",
+        "UNESCO World Heritage Monastery St. Johann"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/269/",
+        "https://www.muestair.ch/",
+        "https://www.val-muestair.ch/en/erleben/kultur/unesco-welterbe",
+        "https://www.cdvm.ch/de/natur-kultur/kunst-und-kultur/kloster-st-johann/",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCstair_Kloster_St._Johann_4.JPG"
+      ],
+      "editorial_notes": "Samostatná landmark stránka UNESCO v Müstairu, nikoli městský hub. Benediktinský klášter byl založen kolem roku 775, pravděpodobně z podnětu Karla Velikého; od 12. století ženské benediktinské společenství. Dochovány karolinská klášterní kostel a kaple sv. Kříže, Plantaturm z 10. století a biskupská rezidence. Kostel obsahuje významný karolinský cyklus biblických fresek a románské malby. UNESCO zapsalo areál roku 1983. Souřadnice areálu 46.6292,10.4478, zoom 17. Nemá samostatný městský parent hub; lokální landmark nearest-eight zatím není aktivován. Hero foto Müstair Kloster St. Johann 4.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, oficiální muestair.ch a Val Müstair Tourism."
     },
     {
       "id": "ch-kunstmuseum-basel",
@@ -21808,6 +21968,57 @@
         "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Basel_mit_Neubau.jpg"
       ],
       "editorial_notes": "Samostatná sedmijazyčná památková landing page pro Kunstmuseum Basel, významnou veřejnou uměleckou sbírku v centru Basileje. Historický Amerbachův kabinet koupilo město roku 1661, veřejnosti se otevřel 1671; dnešní muzeum tvoří Hauptbau (1936), Gegenwart (1980) a Neubau (2016). Patří do lokálního clusteru landmarks pod ch-basel, discovery mode nearest_eight. Souřadnice 47.5548, 7.5940; mapový výřez zoom 17. Hero fotografie Kunstmuseum Basel mit Neubau.jpg, Andreas Schwarzkopf, Wikimedia Commons, CC BY-SA 3.0. Obsah vychází z oficiální historie Kunstmuseum Basel, informací o třech budovách a návštěvnického portálu."
+    },
+    {
+      "id": "ch-landwasserviadukt",
+      "name": "Landwasserviadukt",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/landwasserviadukt",
+      "source_file": "seo-pages/places/switzerland/landwasserviadukt.js",
+      "coordinates": {
+        "lat": 46.6809,
+        "lon": 9.6761
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landwasserviadukt",
+        "de": "Landwasserviadukt",
+        "en": "Landwasser Viaduct",
+        "es": "Viaducto de Landwasser",
+        "fr": "Viaduc de Landwasser",
+        "it": "Viadotto di Landwasser",
+        "nl": "Landwasserviaduct"
+      },
+      "aliases": [
+        "Landwasser Viaduct",
+        "Landwasserviadukt",
+        "Landwasser railway viaduct",
+        "Viaducto de Landwasser",
+        "Viaduc de Landwasser",
+        "Viadotto di Landwasser"
+      ],
+      "sources": [
+        "https://www.rhb.ch/en/aktuelles/blog/fakten-landwasserviadukt/",
+        "https://www.graubuenden.ch/en/attractions/buildings/landwasser-viaduct",
+        "https://www.unesco.ch/wp-content/uploads/2024/12/Unesco-Broschuere-WE_A5_DF_2024.pdf",
+        "https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark destinace, nikoli město: ikonický kamenný železniční viadukt Rhétské dráhy na albulské trati mezi Filisurem a Schmittenem v Graubündenu. Postaven 1901–1902 podle návrhu Alexandera Acatose, šest oblouků, výška 65 m, v zatáčce přímo navazuje na Landwasser tunel. Je součástí UNESCO světového dědictví železniční krajiny Albula/Bernina (zápis 2008). Mapový bod 46.6809,9.6761 zoom 16. Hlavní fotografie Landwasser Viaduct.jpg, Luca Gerber, Wikimedia Commons, CC BY-SA 4.0. Zdroje Rhätische Bahn, Graubünden Tourism, UNESCO Schweiz a Wikimedia Commons."
     },
     {
       "id": "ch-lauterbrunnen",
@@ -21951,6 +22162,105 @@
         "Liestal, Schweiz"
       ],
       "editorial_notes": "Samostatná městská landing page pro hlavní město kantonu Basel-Landschaft. Historické centrum Stedtli má středověké uspořádání; výraznou dominantou je Horní brána Törli, jejíž spodní část pochází z první poloviny 13. století a dnešní podoba z roku 1554. Místní tradicí je každoroční ohnivý průvod Chienbäse. Reprezentativní mapový bod: historické centrum a Törli, 47.4845,7.7342, zoom 16. Hero fotografie Liestal.jpg, autor Freaktalius, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.liestal.li/entdecken/altstadt/ ; https://www.myswitzerland.com/de-ch/reiseziele/liestal/ ; https://www.baselland-tourismus.ch/en/poi/toerli-liestal ; https://commons.wikimedia.org/wiki/File:Liestal.jpg"
+    },
+    {
+      "id": "ch-lowendenkmal",
+      "name": "Löwendenkmal",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/lowendenkmal",
+      "source_file": "seo-pages/places/switzerland/lowendenkmal.js",
+      "coordinates": {
+        "lat": 47.0584,
+        "lon": 8.31111
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Löwendenkmal",
+        "de": "Löwendenkmal",
+        "en": "Lion Monument",
+        "es": "Monumento al León",
+        "fr": "Monument du Lion",
+        "it": "Monumento del Leone",
+        "nl": "Löwendenkmal"
+      },
+      "aliases": [
+        "Lion Monument",
+        "Lion of Lucerne",
+        "Löwendenkmal Luzern",
+        "Monumento al León",
+        "Monument du Lion",
+        "Leone di Lucerna"
+      ],
+      "sources": [
+        "https://www.stadtluzern.ch/_docn/2233913/Loewendenkmal_Restaurierungsmassnahmen_fuer_das_Denkmal_und_den_Park_Notmassnahmen.pdf",
+        "https://www.vtg.admin.ch/dam/de/sd-web/exv7qL4Wnivl/LU_Inventar_der_Armee_und_Kriegsdenkmaeler_d_2025.pdf",
+        "https://commons.wikimedia.org/wiki/File:Whole_Lion_Monument,_Lucerne,_Switzerland_2024.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page pod Luzernem. Monument v lokalitě Wey, Luzern; reprezentativní souřadnice 47.0584, 8.31111, map zoom 18. Vznik z iniciativy Karla Pfyffera von Altishofen, návrh Bertela Thorvaldsena, kamenická realizace Lukase Ahorna, dokončeno 1821; připomíná švýcarské gardisty padlé při útoku na Tuilerijský palác 10. srpna 1792. Hero fotografie Whole Lion Monument, Lucerne, Switzerland 2024.jpg od Marco Del Torchio 95, CC0 1.0. Lokální cluster Luzern / landmarks nearest-eight, bez zapojení do globální sítě."
+    },
+    {
+      "id": "ch-luzern",
+      "name": "Luzern",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/luzern",
+      "source_file": "seo-pages/places/switzerland/luzern.js",
+      "coordinates": {
+        "lat": 47.0523,
+        "lon": 8.3089
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luzern",
+        "de": "Luzern",
+        "en": "Lucerne",
+        "es": "Lucerna",
+        "fr": "Lucerne",
+        "it": "Lucerna",
+        "nl": "Luzern"
+      },
+      "aliases": [
+        "Luzern",
+        "Lucerne",
+        "Lucerna",
+        "Luzern Stadt",
+        "Lucerne Switzerland"
+      ],
+      "editorial_notes": "Samostatná hlavní městská landing page pro Luzern, nikoli kantonální hub. Reprezentativní bod historického centra u Kapellbrücke a Wasserturm: 47.0523, 8.3089, zoom 16. Hlavní fotografie Kapellbrücke-Lucerne.jpg, autor Yair Haklai, Wikimedia Commons, CC BY-SA 4.0. Editorial pokrývá Kapellbrücke/Wasserturm, Löwendenkmal, Museggmauer, Altstadt a Vierwaldstättersee s Pilatus a Rigi. Připravované landmark child pages jsou samostatné položky SEO_SEQUENCE a nesmějí se zobrazovat jako odkazy, dokud nejsou skutečně implementovány. Zdroje: https://www.myswitzerland.com/en-ch/destinations/lucerne/ ; https://www.luzern.com/en/poi/chapel-bridge ; https://www.luzern.com/en/poi/musegg-wall ; https://www.luzern.com/en/poi/old-town ; https://commons.wikimedia.org/wiki/File:Kapellbr%C3%BCcke-Lucerne.jpg",
+      "created_from": "SEO_SEQUENCE.md item 861; seven-language city landing page"
     },
     {
       "id": "ch-murten-morat",
@@ -22148,6 +22458,59 @@
       "editorial_notes": "Landmark page for Geneva: Palais des Nations, built 1929–1938 as League of Nations headquarters and transferred to UN in 1946, plus Daniel Berset’s 12 m Broken Chair sculpture installed in 1997 as anti-landmine advocacy. Coordinates at Broken Chair/Place des Nations 46.222431, 6.138675. Official sources: UN Geneva Palais des Nations and visit pages; Geneva Tourism Broken Chair; Handicap International history. Hero photo UN Genève.jpg, Ninad Chitnis, CC BY-SA 4.0, Wikimedia Commons."
     },
     {
+      "id": "ch-pilatus",
+      "name": "Pilatus",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/pilatus",
+      "source_file": "seo-pages/places/switzerland/pilatus.js",
+      "coordinates": {
+        "lat": 46.9794,
+        "lon": 8.2536
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pilatus",
+        "de": "Pilatus",
+        "en": "Mount Pilatus",
+        "es": "Monte Pilatus",
+        "fr": "Mont Pilate",
+        "it": "Monte Pilatus",
+        "nl": "Pilatus"
+      },
+      "aliases": [
+        "Pilatus",
+        "Mount Pilatus",
+        "Monte Pilatus",
+        "Mont Pilate",
+        "Pilatus massif",
+        "Pilatus mountain"
+      ],
+      "sources": [
+        "https://www.pilatus.ch/en",
+        "https://www.myswitzerland.com/en-ch/destinations/pilatus/",
+        "https://commons.wikimedia.org/wiki/File:2017-05-04_View_from_Mount_Pilatus.jpg"
+      ],
+      "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Pilatus je horský masiv nad Vierwaldstättersee; nejvyšší bod Tomlishorn dosahuje 2 128 m. Významná vyhlídková oblast s historickou ozubnicovou železnicí Alpnachstad–Pilatus Kulm (otevřena 1889, max. sklon kolem 48 %) a lanovkami z Kriens přes Fräkmüntegg. Místní legendy spojovaly horu s draky a Pontiem Pilátem. Reprezentativní mapový bod vrcholové oblasti 46.9794, 8.2536, zoom 15. Hero foto: 2017-05-04 View from Mount Pilatus.jpg, Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Pilatus Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globálního nearest-eight a zapojit do lokálního landmarks graph."
+    },
+    {
       "id": "ch-porrentruy",
       "name": "Porrentruy",
       "country_code": "CH",
@@ -22190,6 +22553,162 @@
         "Porrentruy, Switzerland"
       ],
       "editorial_notes": "Historické město v oblasti Ajoie na severu kantonu Jura, blízko francouzské hranice. Hrad nad starým městem byl rezidencí basilejských knížecích biskupů 1524–1792; věž Réfous, nejstarší část areálu, pochází z roku 1271, je vysoká 32 m a nabízí výhled na staré město. Barokní měšťanské domy, Hôtel-Dieu, jezuitský kostel a jedna z nejstarších botanických zahrad ve Švýcarsku. Reprezentativní mapový bod: hrad a historické centrum 47.4197,7.0741, zoom 16. Hero fotografie Château de Porrentruy 01.jpg, Polo7, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.porrentruy.ch/chateau/68167 ; https://www.myswitzerland.com/en-ch/destinations/porrentruy/ ; https://www.j3l.ch/en/Z10794/destinations/cities/porrentruy ; https://commons.wikimedia.org/wiki/File:Château_de_Porrentruy_01.jpg"
+    },
+    {
+      "id": "ch-rhaetian-railway-unesco",
+      "name": "Rhaetian Railway UNESCO",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/rhaetian-railway-unesco",
+      "source_file": "seo-pages/places/switzerland/rhaetian-railway-unesco.js",
+      "coordinates": {
+        "lat": 46.4983,
+        "lon": 9.8464
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rhétská železnice UNESCO",
+        "de": "Rhätische Bahn UNESCO",
+        "en": "Rhaetian Railway UNESCO",
+        "es": "Ferrocarril rético UNESCO",
+        "fr": "Chemin de fer rhétique UNESCO",
+        "it": "Ferrovia Retica UNESCO",
+        "nl": "Rhätische Bahn UNESCO"
+      },
+      "aliases": [
+        "Rhätische Bahn UNESCO",
+        "Rhaetian Railway in the Albula/Bernina Landscapes",
+        "Albula/Bernina Railway",
+        "Rhétská dráha Albula/Bernina",
+        "RhB UNESCO World Heritage"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1276",
+        "https://www.rhb.ch/en/unesco-world-heritage-rhb/",
+        "https://www.rhb.ch/en/unesco-world-heritage-rhb/unesco-railway-lines/",
+        "https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg"
+      ],
+      "editorial_notes": "Destination landing page about the UNESCO World Heritage railway corridor in the Albula/Bernina landscape, linking the Albula line from Thusis to St. Moritz and Bernina line from St. Moritz to Tirano. Representative coordinates use the UNESCO property reference point, not a town centre. Core facts and railway overview are based on UNESCO World Heritage Centre and RhB official material.",
+      "created_from": "UNESCO World Heritage Centre / Rhaetian Railway official information"
+    },
+    {
+      "id": "ch-rigi",
+      "name": "Rigi",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/rigi",
+      "source_file": "seo-pages/places/switzerland/rigi.js",
+      "coordinates": {
+        "lat": 47.0553,
+        "lon": 8.4854
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rigi",
+        "de": "Rigi",
+        "en": "Mount Rigi",
+        "es": "Monte Rigi",
+        "fr": "Mont Rigi",
+        "it": "Monte Rigi",
+        "nl": "Rigi"
+      },
+      "aliases": [
+        "Rigi",
+        "Mount Rigi",
+        "Rigi Kulm",
+        "Queen of the Mountains",
+        "Regina Montium"
+      ],
+      "sources": [
+        "https://www.rigi.ch/en/about-us/history/history-of-the-first-mountain-railway-of-europe",
+        "https://www.myswitzerland.com/en-gb/destinations/rigi/",
+        "https://commons.wikimedia.org/wiki/File:Rigi_-_Queen_of_the_Mountains.jpg"
+      ],
+      "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Rigi leží ve středním Švýcarsku mezi Vierwaldstättersee, Zugersee a Lauerzersee; vrchol Rigi Kulm dosahuje 1 797 m. Historická horská železnice Vitznau–Rigi zahájila provoz 21. května 1871 jako první horská ozubnicová železnice v Evropě; přístup je také z Arth-Goldau a lanovkou z Weggis. Reprezentativní bod vrcholové oblasti 47.0553, 8.4854, zoom 14. Hero foto Rigi - Queen of the Mountains.jpg, Wikimedia Commons; ověřit přesnou autorskou atribuci a licenci na stránce souboru před publikací. Zdroje: Rigi Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globální nearest-eight a zapojit do lokálního landmarks graph."
+    },
+    {
+      "id": "ch-ruinaulta-rheinschlucht",
+      "name": "Ruinaulta – Rheinschlucht",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/ruinaulta-rheinschlucht",
+      "source_file": "seo-pages/places/switzerland/ruinaulta-rheinschlucht.js",
+      "coordinates": {
+        "lat": 46.8333,
+        "lon": 9.3333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ruinaulta – Rheinschlucht",
+        "de": "Ruinaulta – Rheinschlucht",
+        "en": "Ruinaulta – Rhine Gorge",
+        "es": "Ruinaulta – garganta del Rin",
+        "fr": "Ruinaulta – gorges du Rhin",
+        "it": "Ruinaulta – gola del Reno",
+        "nl": "Ruinaulta – Rijnkloof"
+      },
+      "aliases": [
+        "Ruinaulta",
+        "Rheinschlucht",
+        "Rhine Gorge",
+        "Swiss Grand Canyon",
+        "Gorges du Rhin",
+        "Gola del Reno"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/experiences/ruinaulta-switzerlands-grand-canyon/",
+        "https://www.rheinschlucht.ch/en/experience/",
+        "https://www.graubuenden.ch/en/attractions/rhine-gorge-ruinaulta",
+        "https://www.flimslaax.com/en/outdoor-activities/natural-phenomena/rhine-gorge",
+        "https://commons.wikimedia.org/wiki/File:Ruinaulta.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – soutěska Předního Rýna mezi Ilanzem a Reichenau/Tamins v kantonu Graubünden, přibližně 13 km dlouhá. Krajinu vytvořil Flimský sesuv před asi 10 000 lety; mohutná masa hornin zahradila údolí a Rýn si následně prorazil cestu skrz sutiny. Rétorománské Ruinaulta znamená vysokou hromadu trosek. Reprezentativní mapový bod 46.8333,9.3333, zoom 12. Il Spir je výrazná vyhlídka nad Flims, Rhätische Bahn vede soutěskou a stezky i říční výlety umožňují poznat krajinu z různých úrovní. Přírodní památka chrání vápencové stěny, štěrkové břehy, lužní lesy, vzácné rostliny a ptactvo. Hero foto Ruinaulta.jpg, Thomas Krucker, Wikimedia Commons, CC BY-SA 4.0, 3648×2736. Zdroje: Switzerland Tourism; Verein Rheinschlucht; Graubünden Tourism; Flims Laax; Wikimedia Commons."
     },
     {
       "id": "ch-saint-ursanne",
@@ -22240,6 +22759,108 @@
         "https://commons.wikimedia.org/wiki/File:St._Ursanne_mit_der_Br%C3%BCcke_%C3%BCber_den_Doubs.jpg"
       ],
       "editorial_notes": "Historické městečko v Clos du Doubs v kantonu Jura, v meandru řeky Doubs. Zachované středověké jádro, tři historické brány, kolegiátní kostel a křížová chodba z 12.–13. století. Kamenný most Saint-Jean Népomucène se čtyřmi oblouky pochází z roku 1728. Tradice spojuje původ názvu s irským poustevníkem Ursicinusem; kaple a jeskyně nad městem připomínají legendu. Mapa: historické centrum a most, 47.3637, 7.1546, zoom 16. Sedmijazyčná landing page. Hero foto St. Ursanne mit der Brücke über den Doubs.jpg, Fenek55, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Switzerland Tourism, Jura Tourism / J3L, Switzerland Tourism Trans Swiss Trail a Wikimedia Commons."
+    },
+    {
+      "id": "ch-schloss-tarasp",
+      "name": "Schloss Tarasp",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/schloss-tarasp",
+      "source_file": "seo-pages/places/switzerland/schloss-tarasp.js",
+      "coordinates": {
+        "lat": 46.7689,
+        "lon": 10.2572
+      },
+      "parent_id": null,
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Tarasp",
+        "de": "Schloss Tarasp",
+        "en": "Schloss Tarasp",
+        "es": "Schloss Tarasp",
+        "fr": "Schloss Tarasp",
+        "it": "Schloss Tarasp",
+        "nl": "Schloss Tarasp"
+      },
+      "aliases": [
+        "Tarasp Castle",
+        "Schloss Tarasp",
+        "Burg Tarasp",
+        "Château de Tarasp",
+        "Castello di Tarasp"
+      ],
+      "sources": [
+        "https://www.graubuenden.ch/en/attractions/tarasp-castle",
+        "https://www.engadin.com/en/activities-experiences/castle-tarasp",
+        "https://portacultura.gr.ch/records/building-113",
+        "https://commons.wikimedia.org/wiki/File:2025-09-23_Schloss_Tarasp.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark destinace – Schloss Tarasp nad Dolním Engadinem, kanton Graubünden. Hrad založen v 11. století (turistické zdroje uvádějí 1040; památkový záznam jej klade do třetí čtvrtiny 11. století). Strategická poloha nad údolím Innu; historicky Tarasp patřil Rakousku do začátku 19. století. Roku 1900 koupil chátrající hrad Karl August Lingner, v letech 1907–1916 proběhla rozsáhlá obnova. V roce 2016 získal hrad umělec Not Vital; dnes hostí části jeho nadace a sbírku starého, moderního a současného umění. Přístup je při prohlídkách s průvodcem, aktuální termíny a rezervace na oficiálním webu. Reprezentativní mapový bod: 46.7689,10.2572; zoom 16. Hero fotografie: 2025-09-23 Schloss Tarasp.jpg, ThCHeMP, Wikimedia Commons, CC BY-SA 4.0, 5617×3748. Zdroje: Graubünden Tourism; Engadin Tourism; Denkmalpflege Graubünden / Porta Cultura; Wikimedia Commons."
+    },
+    {
+      "id": "ch-schweizerischer-nationalpark",
+      "name": "Schweizerischer Nationalpark",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/schweizerischer-nationalpark",
+      "source_file": "seo-pages/places/switzerland/schweizerischer-nationalpark.js",
+      "coordinates": {
+        "lat": 46.66,
+        "lon": 10.18
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Švýcarský národní park",
+        "de": "Schweizerischer Nationalpark",
+        "en": "Swiss National Park",
+        "es": "Parque Nacional Suizo",
+        "fr": "Parc national suisse",
+        "it": "Parco Nazionale Svizzero",
+        "nl": "Zwitsers Nationaal Park"
+      },
+      "aliases": [
+        "Swiss National Park",
+        "Parc Naziunal Svizzer",
+        "Schweizerischer Nationalpark",
+        "Parco Nazionale Svizzero",
+        "Parc national suisse"
+      ],
+      "sources": [
+        "https://nationalpark.ch/en/about/national-park/",
+        "https://nationalpark.ch/en/visit/",
+        "https://nationalpark.ch/en/protection-regulations/",
+        "https://www.myswitzerland.com/en-gb/destinations/swiss-national-park/",
+        "https://commons.wikimedia.org/wiki/File:ValTrupchun.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – Schweizerischer Nationalpark v Engadinu a Val Müstair v kantonu Graubünden, jediný národní park Švýcarska a nejstarší národní park Alp, založený 1. 8. 1914. Chrání přibližně 170,3 km² alpské divočiny v režimu přísné ochrany IUCN Ia; návštěvníci se smějí pohybovat pouze po značených trasách, které dohromady měří asi 100 km. V území jsou kozorožci, kamzíci, svišti, orli a orlosupi; park slouží také výzkumu přirozených procesů. Je součástí UNESCO biosférické rezervace Engiadina Val Müstair. Reprezentativní bod 46.6600,10.1800 v oblasti Val Trupchun, mapový výřez zoom 12. Hero foto ValTrupchun.jpg, Poschi, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Schweizerischer Nationalpark, Switzerland Tourism, Wikimedia Commons."
     },
     {
       "id": "ch-seealpsee",
@@ -22296,6 +22917,58 @@
         "https://commons.wikimedia.org/wiki/File:20200612-seealpsee.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace a horské jezero v Alpsteinu, kanton Appenzell Innerrhoden, nikoli město ani městský landmark cluster; discovery_scope global, parent_id null. Jezero v nadmořské výšce 1 143 m, přibližná reprezentativní poloha 47.2680, 9.4000, mapový zoom 15. Oficiální okružní turistická trasa z Wasserauenu 7,34 km, 377 m převýšení, přibližně 2 h 30 min, lehká T2 podle SAC; vede přes Hüttentobel, horské louky, podél jezera a přes Seealp/Chobel zpět. U jezera dvě horské restaurace, možnost veslování, kaple Bruder Klaus na lesním poloostrově (postavena 1966, vysvěcena 30. 7. 1967). Je prvním jezerem na Dreiseenwanderung. Hero photo: 20200612-seealpsee.jpg, Mc6300, Wikimedia Commons, CC BY-SA 4.0, 5568×3712. Zdroje: Appenzellerland Tourismus (official tour and hiking pages), Wikimedia Commons."
+    },
+    {
+      "id": "ch-silsersee-silvaplanersee",
+      "name": "Silsersee a Silvaplanersee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/silsersee-silvaplanersee",
+      "source_file": "seo-pages/places/switzerland/silsersee-silvaplanersee.js",
+      "coordinates": {
+        "lat": 46.444,
+        "lon": 9.765
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Silsersee a Silvaplanersee",
+        "de": "Silsersee und Silvaplanersee",
+        "en": "Lake Sils and Lake Silvaplana",
+        "es": "Silsersee y Silvaplanersee",
+        "fr": "Silsersee et Silvaplanersee",
+        "it": "Silsersee e Silvaplanersee",
+        "nl": "Silsersee en Silvaplanersee"
+      },
+      "aliases": [
+        "Lake Sils",
+        "Lake Silvaplana",
+        "Lai da Segl",
+        "Lej da Silvaplauna",
+        "Silsersee",
+        "Silvaplanersee",
+        "Oberengadin lakes"
+      ],
+      "sources": [
+        "https://www.engadin.ch/en/",
+        "https://www.engadintourismus.ch/fileadmin/user_upload/dokumente/publikationen/Engadin_Magazin_Sommer2020_LowRes2.pdf",
+        "https://commons.wikimedia.org/wiki/File:Albula_Alps_and_Sils_im_Engadin.jpg"
+      ],
+      "editorial_notes": "Společná přírodní destinace dvou výrazných jezer Horního Engadinu v kantonu Graubünden. Silsersee (Lai da Segl) leží přibližně 1795 m n. m., má plochu kolem 4,1 km² a je největším z engadinských jezer; charakterizuje jej poloostrov Isola a okolí Sils Maria a Sils Baselgia. Silvaplanersee (Lej da Silvaplauna) leží níže v údolí u Silvaplany a je známý pravidelným malojským větrem, který vytváří podmínky pro windsurfing a kitesurfing. Regionální turistický materiál Engadin Tourism uvádí Nietzscheho pobyty u Silsersee a vyhlídkovou plavbu na vysokohorském jezeře. Reprezentativní bod mezi oběma jezery: 46.444,9.765, zoom 12. Hero fotografie Albula Alps and Sils im Engadin.jpg, Tiia Monto, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Engadin Tourism; Wikimedia Commons."
     },
     {
       "id": "ch-st-moritz",
@@ -22433,6 +23106,161 @@
         "Thun, Switzerland"
       ],
       "editorial_notes": "Samostatná městská landing page pro historické město Thun na západním konci Thunského jezera, kde Aare odtéká směrem k Bernu; reprezentativní bod starého města/Rathausplatz 46.7512, 7.6217, map zoom 16. Hlavní dominantou je Schloss Thun, mohutná věž vybudovaná kolem 1200 za Zähringů; historické centrum je známé vyvýšenými chodníky v Obere Hauptgasse, mosty přes Aare a Schadauparkem s Thun-Panorama. Texty ve všech sedmi jazycích, samostatná city route, globální nearest-eight. Hero image: Rathausplatz (Thun).jpg, Einaz80, Wikimedia Commons, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Rathausplatz_(Thun).jpg. Faktické zdroje: Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/thun/ ; Thun Tourism https://www.thunersee.ch/en/destinations/lake-thun/city-of-thun ; Switzerland Tourism castle info https://www.myswitzerland.com/en-ch/experiences/thun-castle/."
+    },
+    {
+      "id": "ch-unesco-biosphaere-entlebuch",
+      "name": "UNESCO Biosphäre Entlebuch",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/unesco-biosphaere-entlebuch",
+      "source_file": "seo-pages/places/switzerland/unesco-biosphaere-entlebuch.js",
+      "coordinates": {
+        "lat": 46.8216,
+        "lon": 8.0157
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Biosféra UNESCO Entlebuch",
+        "de": "UNESCO Biosphäre Entlebuch",
+        "en": "UNESCO Biosphere Entlebuch",
+        "es": "Biosfera UNESCO de Entlebuch",
+        "fr": "Biosphère UNESCO de l’Entlebuch",
+        "it": "Biosfera UNESCO dell’Entlebuch",
+        "nl": "UNESCO Biosfeer Entlebuch"
+      },
+      "aliases": [
+        "UNESCO Biosphäre Entlebuch",
+        "UNESCO Biosphere Entlebuch",
+        "Biosphere Entlebuch",
+        "Entlebuch Biosphäre",
+        "Entlebuch"
+      ],
+      "sources": [
+        "https://www.biosphaere.ch/en/",
+        "https://www.biosphaere.ch/en/biosphere/portrait",
+        "https://www.biosphaere.ch/en/biosphere/nature-and-landscapes/moors-and-karst/moors",
+        "https://www.parks.swiss/en/the-swiss-parks/overview/unesco-biosphaere-entlebuch",
+        "https://www.unesco.ch/science/wissenschaftliche-programme/lhomme-et-la-biosphere/biosphare-entlebuch/",
+        "https://commons.wikimedia.org/wiki/File:Entlebuch_(35).jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní regionální destinace v kantonu Luzern, lokální cluster pod Luzernem. Biosféra Entlebuch v jihozápadním kantonu Luzern zahrnuje sedm obcí, cca 400 km², rozsáhlá rašeliniště, mokřady, předalpskou krajinu a kras Schrattenfluh. UNESCO ji uznalo jako biosférickou rezervaci v roce 2001; v roce 2008 získala status regionálního přírodního parku. Moors: 46 Hoch-/Übergangsmoore a 67 Flachmoore národního významu, celkem cca 2 600 ha. Ochrana mokřadů posílena Rothenthurm iniciativou 1987; biosféra propojuje ochranu přírody a udržitelný rozvoj regionu. Reprezentativní bod Schüpfheim/Entlebuch biosphere area 46.8216,8.0157, zoom 11. Hero photo Entlebuch (35).jpg, GabrielleMerk, Wikimedia Commons, CC BY-SA 4.0. Zdroje: biosphaere.ch, Schweizer Pärke, Swiss UNESCO Commission, Switzerland Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 875; seven-language biosphere landing page"
+    },
+    {
+      "id": "ch-verkehrshaus",
+      "name": "Verkehrshaus der Schweiz",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/verkehrshaus-der-schweiz",
+      "source_file": "seo-pages/places/switzerland/verkehrshaus-der-schweiz.js",
+      "coordinates": {
+        "lat": 47.0521,
+        "lon": 8.3359
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Verkehrshaus der Schweiz",
+        "de": "Verkehrshaus der Schweiz",
+        "en": "Swiss Museum of Transport",
+        "es": "Museo Suizo del Transporte",
+        "fr": "Musée suisse des transports",
+        "it": "Museo svizzero dei trasporti",
+        "nl": "Zwitserse Verkehrshaus"
+      },
+      "aliases": [
+        "Swiss Museum of Transport",
+        "Verkehrshaus Luzern",
+        "Swiss Transport Museum"
+      ],
+      "editorial_notes": "Landmark child page of Luzern, dedicated to the Swiss Museum of Transport opened in 1959. Located at 47.0521, 8.3359; map zoom 17. Editorial covers rail, road transport, aviation, navigation, communications, planetarium and interactive exhibits. Hero photo: 20240906.Luzern.Verkehrshaus der Schweiz.-022.jpg, Bybbisch94, Wikimedia Commons, CC BY 4.0. Sources: https://www.verkehrshaus.ch/ ; https://commons.wikimedia.org/wiki/File:20240906.Luzern.Verkehrshaus_der_Schweiz.-022.jpg. Local cluster Luzern / landmarks nearest-eight, excluded from global discovery."
+    },
+    {
+      "id": "ch-vierwaldstaettersee",
+      "name": "Vierwaldstättersee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/vierwaldstaettersee",
+      "source_file": "seo-pages/places/switzerland/vierwaldstaettersee.js",
+      "coordinates": {
+        "lat": 46.9794,
+        "lon": 8.4748
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lucernské jezero",
+        "de": "Vierwaldstättersee",
+        "en": "Lake Lucerne",
+        "es": "Lago de Lucerna",
+        "fr": "Lac des Quatre-Cantons",
+        "it": "Lago dei Quattro Cantoni",
+        "nl": "Vierwoudstrekenmeer"
+      },
+      "aliases": [
+        "Vierwaldstättersee",
+        "Lake Lucerne",
+        "Lucerne Lake",
+        "Lac des Quatre-Cantons",
+        "Lago dei Quattro Cantoni",
+        "Vierwoudstrekenmeer"
+      ],
+      "sources": [
+        "https://www.lakelucerne.ch/en/region-lake-lucerne/lake-lucerne/",
+        "https://www.myswitzerland.com/en-gb/destinations/lake-lucerne/",
+        "https://www.myswitzerland.com/en-ch/experiences/boat-cruises-on-lake-lucerne/",
+        "https://commons.wikimedia.org/wiki/File:Vierwaldst%C3%A4ttersee_with_Mountain_Panorama.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní/jezerní landmark destinace pod Luzernem v lokálním clusteru, ne globální městská destinace. Lucernské jezero leží na území kantonů Luzern, Uri, Schwyz, Nidwalden a Obwalden; plocha cca 114 km², hladina 433 m n. m., max. hloubka 214 m. Členitá fjordová krajina vznikla ledovcovou činností na konci poslední doby ledové. Historicky důležitá vodní dopravní osa obchodu přes Gotthard; dnes lodní linky propojují Luzern, Weggis, Vitznau, Beckenried, Brunnen a Flüelen s horskými železnicemi na Rigi a Pilatus. Reprezentativní bod jezero mezi Luzernem a Vitznau 46.9794, 8.4748; mapový zoom 11. Hero fotografie Vierwaldstättersee with Mountain Panorama.jpg, PhilippTillmann99, Wikimedia Commons, CC BY-SA 4.0, originál 2048×1536. Zdroje: Lake Lucerne region, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globální nearest-eight a zapojit do lokálního landmarks graph."
     },
     {
       "id": "ch-zytglogge",
@@ -44763,778 +45591,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "ch-rhaetian-railway-unesco",
-      "name": "Rhaetian Railway UNESCO",
-      "country_code": "CH",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/rhaetian-railway-unesco",
-      "source_file": "seo-pages/places/switzerland/rhaetian-railway-unesco.js",
-      "coordinates": {
-        "lat": 46.4983,
-        "lon": 9.8464
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rhétská železnice UNESCO",
-        "de": "Rhätische Bahn UNESCO",
-        "en": "Rhaetian Railway UNESCO",
-        "es": "Ferrocarril rético UNESCO",
-        "fr": "Chemin de fer rhétique UNESCO",
-        "it": "Ferrovia Retica UNESCO",
-        "nl": "Rhätische Bahn UNESCO"
-      },
-      "aliases": [
-        "Rhätische Bahn UNESCO",
-        "Rhaetian Railway in the Albula/Bernina Landscapes",
-        "Albula/Bernina Railway",
-        "Rhétská dráha Albula/Bernina",
-        "RhB UNESCO World Heritage"
-      ],
-      "sources": [
-        "https://whc.unesco.org/en/list/1276",
-        "https://www.rhb.ch/en/unesco-world-heritage-rhb/",
-        "https://www.rhb.ch/en/unesco-world-heritage-rhb/unesco-railway-lines/",
-        "https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg"
-      ],
-      "editorial_notes": "Destination landing page about the UNESCO World Heritage railway corridor in the Albula/Bernina landscape, linking the Albula line from Thusis to St. Moritz and Bernina line from St. Moritz to Tirano. Representative coordinates use the UNESCO property reference point, not a town centre. Core facts and railway overview are based on UNESCO World Heritage Centre and RhB official material.",
-      "created_from": "UNESCO World Heritage Centre / Rhaetian Railway official information"
-    },
-    {
-      "id": "ch-kloster-st-johann-muestair",
-      "name": "Kloster St. Johann in Müstair",
-      "country_code": "CH",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/kloster-st-johann-muestair",
-      "source_file": "seo-pages/places/switzerland/kloster-st-johann-muestair.js",
-      "coordinates": {
-        "lat": 46.6292,
-        "lon": 10.4478
-      },
-      "parent_id": null,
-      "discovery_scope": "local_cluster",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Klášter sv. Jana v Müstairu",
-        "de": "Kloster St. Johann in Müstair",
-        "en": "St John’s Monastery in Müstair",
-        "es": "Monasterio de San Juan en Müstair",
-        "fr": "Monastère Saint-Jean de Müstair",
-        "it": "Monastero di San Giovanni a Müstair",
-        "nl": "Sint-Johannklooster in Müstair"
-      },
-      "aliases": [
-        "Benedictine Convent of St John at Müstair",
-        "Kloster Müstair",
-        "St. Johann Müstair",
-        "UNESCO World Heritage Monastery St. Johann"
-      ],
-      "sources": [
-        "https://whc.unesco.org/en/list/269/",
-        "https://www.muestair.ch/",
-        "https://www.val-muestair.ch/en/erleben/kultur/unesco-welterbe",
-        "https://www.cdvm.ch/de/natur-kultur/kunst-und-kultur/kloster-st-johann/",
-        "https://commons.wikimedia.org/wiki/File:M%C3%BCstair_Kloster_St._Johann_4.JPG"
-      ],
-      "editorial_notes": "Samostatná landmark stránka UNESCO v Müstairu, nikoli městský hub. Benediktinský klášter byl založen kolem roku 775, pravděpodobně z podnětu Karla Velikého; od 12. století ženské benediktinské společenství. Dochovány karolinská klášterní kostel a kaple sv. Kříže, Plantaturm z 10. století a biskupská rezidence. Kostel obsahuje významný karolinský cyklus biblických fresek a románské malby. UNESCO zapsalo areál roku 1983. Souřadnice areálu 46.6292,10.4478, zoom 17. Nemá samostatný městský parent hub; lokální landmark nearest-eight zatím není aktivován. Hero foto Müstair Kloster St. Johann 4.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, oficiální muestair.ch a Val Müstair Tourism."
-    },
-    {
-      "id": "ch-landwasserviadukt",
-      "name": "Landwasserviadukt",
-      "country_code": "CH",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/landwasserviadukt",
-      "source_file": "seo-pages/places/switzerland/landwasserviadukt.js",
-      "coordinates": {
-        "lat": 46.6809,
-        "lon": 9.6761
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Landwasserviadukt",
-        "de": "Landwasserviadukt",
-        "en": "Landwasser Viaduct",
-        "es": "Viaducto de Landwasser",
-        "fr": "Viaduc de Landwasser",
-        "it": "Viadotto di Landwasser",
-        "nl": "Landwasserviaduct"
-      },
-      "aliases": [
-        "Landwasser Viaduct",
-        "Landwasserviadukt",
-        "Landwasser railway viaduct",
-        "Viaducto de Landwasser",
-        "Viaduc de Landwasser",
-        "Viadotto di Landwasser"
-      ],
-      "sources": [
-        "https://www.rhb.ch/en/aktuelles/blog/fakten-landwasserviadukt/",
-        "https://www.graubuenden.ch/en/attractions/buildings/landwasser-viaduct",
-        "https://www.unesco.ch/wp-content/uploads/2024/12/Unesco-Broschuere-WE_A5_DF_2024.pdf",
-        "https://commons.wikimedia.org/wiki/File:Landwasser_Viaduct.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark destinace, nikoli město: ikonický kamenný železniční viadukt Rhétské dráhy na albulské trati mezi Filisurem a Schmittenem v Graubündenu. Postaven 1901–1902 podle návrhu Alexandera Acatose, šest oblouků, výška 65 m, v zatáčce přímo navazuje na Landwasser tunel. Je součástí UNESCO světového dědictví železniční krajiny Albula/Bernina (zápis 2008). Mapový bod 46.6809,9.6761 zoom 16. Hlavní fotografie Landwasser Viaduct.jpg, Luca Gerber, Wikimedia Commons, CC BY-SA 4.0. Zdroje Rhätische Bahn, Graubünden Tourism, UNESCO Schweiz a Wikimedia Commons."
-    },
-    {
-      "id": "ch-ruinaulta-rheinschlucht",
-      "name": "Ruinaulta – Rheinschlucht",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/ruinaulta-rheinschlucht",
-      "source_file": "seo-pages/places/switzerland/ruinaulta-rheinschlucht.js",
-      "coordinates": {
-        "lat": 46.8333,
-        "lon": 9.3333
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ruinaulta – Rheinschlucht",
-        "de": "Ruinaulta – Rheinschlucht",
-        "en": "Ruinaulta – Rhine Gorge",
-        "es": "Ruinaulta – garganta del Rin",
-        "fr": "Ruinaulta – gorges du Rhin",
-        "it": "Ruinaulta – gola del Reno",
-        "nl": "Ruinaulta – Rijnkloof"
-      },
-      "aliases": [
-        "Ruinaulta",
-        "Rheinschlucht",
-        "Rhine Gorge",
-        "Swiss Grand Canyon",
-        "Gorges du Rhin",
-        "Gola del Reno"
-      ],
-      "sources": [
-        "https://www.myswitzerland.com/en-ch/experiences/ruinaulta-switzerlands-grand-canyon/",
-        "https://www.rheinschlucht.ch/en/experience/",
-        "https://www.graubuenden.ch/en/attractions/rhine-gorge-ruinaulta",
-        "https://www.flimslaax.com/en/outdoor-activities/natural-phenomena/rhine-gorge",
-        "https://commons.wikimedia.org/wiki/File:Ruinaulta.jpg"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace – soutěska Předního Rýna mezi Ilanzem a Reichenau/Tamins v kantonu Graubünden, přibližně 13 km dlouhá. Krajinu vytvořil Flimský sesuv před asi 10 000 lety; mohutná masa hornin zahradila údolí a Rýn si následně prorazil cestu skrz sutiny. Rétorománské Ruinaulta znamená vysokou hromadu trosek. Reprezentativní mapový bod 46.8333,9.3333, zoom 12. Il Spir je výrazná vyhlídka nad Flims, Rhätische Bahn vede soutěskou a stezky i říční výlety umožňují poznat krajinu z různých úrovní. Přírodní památka chrání vápencové stěny, štěrkové břehy, lužní lesy, vzácné rostliny a ptactvo. Hero foto Ruinaulta.jpg, Thomas Krucker, Wikimedia Commons, CC BY-SA 4.0, 3648×2736. Zdroje: Switzerland Tourism; Verein Rheinschlucht; Graubünden Tourism; Flims Laax; Wikimedia Commons."
-    },
-    {
-      "id": "ch-schweizerischer-nationalpark",
-      "name": "Schweizerischer Nationalpark",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/schweizerischer-nationalpark",
-      "source_file": "seo-pages/places/switzerland/schweizerischer-nationalpark.js",
-      "coordinates": {
-        "lat": 46.66,
-        "lon": 10.18
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Švýcarský národní park",
-        "de": "Schweizerischer Nationalpark",
-        "en": "Swiss National Park",
-        "es": "Parque Nacional Suizo",
-        "fr": "Parc national suisse",
-        "it": "Parco Nazionale Svizzero",
-        "nl": "Zwitsers Nationaal Park"
-      },
-      "aliases": [
-        "Swiss National Park",
-        "Parc Naziunal Svizzer",
-        "Schweizerischer Nationalpark",
-        "Parco Nazionale Svizzero",
-        "Parc national suisse"
-      ],
-      "sources": [
-        "https://nationalpark.ch/en/about/national-park/",
-        "https://nationalpark.ch/en/visit/",
-        "https://nationalpark.ch/en/protection-regulations/",
-        "https://www.myswitzerland.com/en-gb/destinations/swiss-national-park/",
-        "https://commons.wikimedia.org/wiki/File:ValTrupchun.jpg"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace – Schweizerischer Nationalpark v Engadinu a Val Müstair v kantonu Graubünden, jediný národní park Švýcarska a nejstarší národní park Alp, založený 1. 8. 1914. Chrání přibližně 170,3 km² alpské divočiny v režimu přísné ochrany IUCN Ia; návštěvníci se smějí pohybovat pouze po značených trasách, které dohromady měří asi 100 km. V území jsou kozorožci, kamzíci, svišti, orli a orlosupi; park slouží také výzkumu přirozených procesů. Je součástí UNESCO biosférické rezervace Engiadina Val Müstair. Reprezentativní bod 46.6600,10.1800 v oblasti Val Trupchun, mapový výřez zoom 12. Hero foto ValTrupchun.jpg, Poschi, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Schweizerischer Nationalpark, Switzerland Tourism, Wikimedia Commons."
-    },
-    {
-      "id": "ch-caumasee-flims",
-      "name": "Caumasee and Flims",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/caumasee-flims",
-      "source_file": "seo-pages/places/switzerland/caumasee-flims.js",
-      "coordinates": {
-        "lat": 46.820521,
-        "lon": 9.295508
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Caumasee a Flims",
-        "de": "Caumasee und Flims",
-        "en": "Caumasee and Flims",
-        "es": "Caumasee y Flims",
-        "fr": "Caumasee et Flims",
-        "it": "Caumasee e Flims",
-        "nl": "Caumasee en Flims"
-      },
-      "aliases": [
-        "Caumasee",
-        "Lag la Cauma",
-        "Lake Cauma",
-        "Cauma Lake",
-        "Flims",
-        "Caumasee Flims",
-        "Caumasee, Graubünden",
-        "Caumasee, Switzerland",
-        "Caumasee bei Flims",
-        "Cauma Lake Flims",
-        "Flims Waldhaus",
-        "Caumasee Graubünden"
-      ],
-      "sources": [
-        "https://www.gemeindeflims.ch/publikationen/228011",
-        "https://www.flimslaax.com/en/outdoor-activities/mountain-lakes/lake-cauma",
-        "https://www.graubuenden.ch/en/tours/caumasee-circular-hike-flims-caumasee-conn-flims",
-        "https://commons.wikimedia.org/wiki/File:Caumasee_from_above.jpg"
-      ],
-      "editorial_notes": "Standalone natural destination / destination cluster Caumasee and Flims in Graubünden, Switzerland; SEO sequence item 851. Caumasee lies in the southern part of the municipality of Flims, about 997 m above sea level, and is fed by an underground karst system with no surface outlet. The water's turquoise colour results from light scattering on fine mineral particles. Forest-surrounded lake with a wooded island; swimming, leisure, hiking. Flims Waldhaus and the forest trails form the access area. Il Spir viewpoint over the Rhine Gorge is a nearby excursion highlight, not the primary map focus. Representative map coordinates from Wikimedia camera location: 46.820521, 9.295508; map zoom 14. Hero image: Caumasee from above.jpg, Sabrina Schreiber (Wikimedia username Sabbulimitless), CC BY-SA 4.0. Sources: Flims municipality Caumasee water level/phenomenon; Flims Laax Tourism Lake Cauma page; Graubünden Tourism circular walk; Wikimedia file page.",
-      "created_from": "SEO_SEQUENCE.md item 851; seven-language natural destination landing page"
-    },
-    {
-      "id": "ch-silsersee-silvaplanersee",
-      "name": "Silsersee a Silvaplanersee",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/silsersee-silvaplanersee",
-      "source_file": "seo-pages/places/switzerland/silsersee-silvaplanersee.js",
-      "coordinates": {
-        "lat": 46.444,
-        "lon": 9.765
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Silsersee a Silvaplanersee",
-        "de": "Silsersee und Silvaplanersee",
-        "en": "Lake Sils and Lake Silvaplana",
-        "es": "Silsersee y Silvaplanersee",
-        "fr": "Silsersee et Silvaplanersee",
-        "it": "Silsersee e Silvaplanersee",
-        "nl": "Silsersee en Silvaplanersee"
-      },
-      "aliases": [
-        "Lake Sils",
-        "Lake Silvaplana",
-        "Lai da Segl",
-        "Lej da Silvaplauna",
-        "Silsersee",
-        "Silvaplanersee",
-        "Oberengadin lakes"
-      ],
-      "sources": [
-        "https://www.engadin.ch/en/",
-        "https://www.engadintourismus.ch/fileadmin/user_upload/dokumente/publikationen/Engadin_Magazin_Sommer2020_LowRes2.pdf",
-        "https://commons.wikimedia.org/wiki/File:Albula_Alps_and_Sils_im_Engadin.jpg"
-      ],
-      "editorial_notes": "Společná přírodní destinace dvou výrazných jezer Horního Engadinu v kantonu Graubünden. Silsersee (Lai da Segl) leží přibližně 1795 m n. m., má plochu kolem 4,1 km² a je největším z engadinských jezer; charakterizuje jej poloostrov Isola a okolí Sils Maria a Sils Baselgia. Silvaplanersee (Lej da Silvaplauna) leží níže v údolí u Silvaplany a je známý pravidelným malojským větrem, který vytváří podmínky pro windsurfing a kitesurfing. Regionální turistický materiál Engadin Tourism uvádí Nietzscheho pobyty u Silsersee a vyhlídkovou plavbu na vysokohorském jezeře. Reprezentativní bod mezi oběma jezery: 46.444,9.765, zoom 12. Hero fotografie Albula Alps and Sils im Engadin.jpg, Tiia Monto, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Engadin Tourism; Wikimedia Commons."
-    },
-    {
-      "id": "ch-schloss-tarasp",
-      "name": "Schloss Tarasp",
-      "country_code": "CH",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/schloss-tarasp",
-      "source_file": "seo-pages/places/switzerland/schloss-tarasp.js",
-      "coordinates": {
-        "lat": 46.7689,
-        "lon": 10.2572
-      },
-      "parent_id": null,
-      "discovery_scope": "local_cluster",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schloss Tarasp",
-        "de": "Schloss Tarasp",
-        "en": "Schloss Tarasp",
-        "es": "Schloss Tarasp",
-        "fr": "Schloss Tarasp",
-        "it": "Schloss Tarasp",
-        "nl": "Schloss Tarasp"
-      },
-      "aliases": [
-        "Tarasp Castle",
-        "Schloss Tarasp",
-        "Burg Tarasp",
-        "Château de Tarasp",
-        "Castello di Tarasp"
-      ],
-      "sources": [
-        "https://www.graubuenden.ch/en/attractions/tarasp-castle",
-        "https://www.engadin.com/en/activities-experiences/castle-tarasp",
-        "https://portacultura.gr.ch/records/building-113",
-        "https://commons.wikimedia.org/wiki/File:2025-09-23_Schloss_Tarasp.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark destinace – Schloss Tarasp nad Dolním Engadinem, kanton Graubünden. Hrad založen v 11. století (turistické zdroje uvádějí 1040; památkový záznam jej klade do třetí čtvrtiny 11. století). Strategická poloha nad údolím Innu; historicky Tarasp patřil Rakousku do začátku 19. století. Roku 1900 koupil chátrající hrad Karl August Lingner, v letech 1907–1916 proběhla rozsáhlá obnova. V roce 2016 získal hrad umělec Not Vital; dnes hostí části jeho nadace a sbírku starého, moderního a současného umění. Přístup je při prohlídkách s průvodcem, aktuální termíny a rezervace na oficiálním webu. Reprezentativní mapový bod: 46.7689,10.2572; zoom 16. Hero fotografie: 2025-09-23 Schloss Tarasp.jpg, ThCHeMP, Wikimedia Commons, CC BY-SA 4.0, 5617×3748. Zdroje: Graubünden Tourism; Engadin Tourism; Denkmalpflege Graubünden / Porta Cultura; Wikimedia Commons."
-    },
-    {
-      "id": "ch-luzern",
-      "name": "Luzern",
-      "country_code": "CH",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/luzern",
-      "source_file": "seo-pages/places/switzerland/luzern.js",
-      "coordinates": {
-        "lat": 47.0523,
-        "lon": 8.3089
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Luzern",
-        "de": "Luzern",
-        "en": "Lucerne",
-        "es": "Lucerna",
-        "fr": "Lucerne",
-        "it": "Lucerna",
-        "nl": "Luzern"
-      },
-      "aliases": [
-        "Luzern",
-        "Lucerne",
-        "Lucerna",
-        "Luzern Stadt",
-        "Lucerne Switzerland"
-      ],
-      "editorial_notes": "Samostatná hlavní městská landing page pro Luzern, nikoli kantonální hub. Reprezentativní bod historického centra u Kapellbrücke a Wasserturm: 47.0523, 8.3089, zoom 16. Hlavní fotografie Kapellbrücke-Lucerne.jpg, autor Yair Haklai, Wikimedia Commons, CC BY-SA 4.0. Editorial pokrývá Kapellbrücke/Wasserturm, Löwendenkmal, Museggmauer, Altstadt a Vierwaldstättersee s Pilatus a Rigi. Připravované landmark child pages jsou samostatné položky SEO_SEQUENCE a nesmějí se zobrazovat jako odkazy, dokud nejsou skutečně implementovány. Zdroje: https://www.myswitzerland.com/en-ch/destinations/lucerne/ ; https://www.luzern.com/en/poi/chapel-bridge ; https://www.luzern.com/en/poi/musegg-wall ; https://www.luzern.com/en/poi/old-town ; https://commons.wikimedia.org/wiki/File:Kapellbr%C3%BCcke-Lucerne.jpg",
-      "created_from": "SEO_SEQUENCE.md item 861; seven-language city landing page"
-    },
-    {
-      "id": "ch-kapellbruecke-wasserturm",
-      "name": "Kapellbrücke and Wasserturm",
-      "country_code": "CH",
-      "type": "landmark",
-      "significance_tier": "tier_4",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/kapellbruecke-wasserturm",
-      "source_file": "seo-pages/places/switzerland/kapellbruecke-wasserturm.js",
-      "coordinates": {
-        "lat": 47.05167,
-        "lon": 8.3075
-      },
-      "parent_id": "ch-luzern",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kapellbrücke a Wasserturm",
-        "de": "Kapellbrücke und Wasserturm",
-        "en": "Chapel Bridge and Water Tower",
-        "es": "Puente de la Capilla y Torre del Agua",
-        "fr": "Pont de la Chapelle et Tour d’Eau",
-        "it": "Ponte della Cappella e Torre dell’Acqua",
-        "nl": "Kapelbrug en Watertoren"
-      },
-      "aliases": [
-        "Kapellbrücke",
-        "Chapel Bridge",
-        "Kapellbrücke and Wasserturm",
-        "Kapellbrücke mit Wasserturm",
-        "Wasserturm Luzern"
-      ],
-      "sources": [
-        "https://commons.wikimedia.org/wiki/Kapellbr%C3%BCcke",
-        "https://www.luzern.com/en/"
-      ],
-      "editorial_notes": "Významná historická památka a pěší most v Luzernu; samostatná lokální landmark landing page pod Luzernem. Kapellbrücke vznikla kolem roku 1360, Wasserturm je osmiboká věž vysoká přibližně 34,5 m. Fotografie a licence ověřeny na Wikimedia Commons."
-    },
-    {
-      "id": "ch-lowendenkmal",
-      "name": "Löwendenkmal",
-      "country_code": "CH",
-      "type": "landmark",
-      "significance_tier": "tier_4",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/lowendenkmal",
-      "source_file": "seo-pages/places/switzerland/lowendenkmal.js",
-      "coordinates": {
-        "lat": 47.0584,
-        "lon": 8.31111
-      },
-      "parent_id": "ch-luzern",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Löwendenkmal",
-        "de": "Löwendenkmal",
-        "en": "Lion Monument",
-        "es": "Monumento al León",
-        "fr": "Monument du Lion",
-        "it": "Monumento del Leone",
-        "nl": "Löwendenkmal"
-      },
-      "aliases": [
-        "Lion Monument",
-        "Lion of Lucerne",
-        "Löwendenkmal Luzern",
-        "Monumento al León",
-        "Monument du Lion",
-        "Leone di Lucerna"
-      ],
-      "sources": [
-        "https://www.stadtluzern.ch/_docn/2233913/Loewendenkmal_Restaurierungsmassnahmen_fuer_das_Denkmal_und_den_Park_Notmassnahmen.pdf",
-        "https://www.vtg.admin.ch/dam/de/sd-web/exv7qL4Wnivl/LU_Inventar_der_Armee_und_Kriegsdenkmaeler_d_2025.pdf",
-        "https://commons.wikimedia.org/wiki/File:Whole_Lion_Monument,_Lucerne,_Switzerland_2024.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark landing page pod Luzernem. Monument v lokalitě Wey, Luzern; reprezentativní souřadnice 47.0584, 8.31111, map zoom 18. Vznik z iniciativy Karla Pfyffera von Altishofen, návrh Bertela Thorvaldsena, kamenická realizace Lukase Ahorna, dokončeno 1821; připomíná švýcarské gardisty padlé při útoku na Tuilerijský palác 10. srpna 1792. Hero fotografie Whole Lion Monument, Lucerne, Switzerland 2024.jpg od Marco Del Torchio 95, CC0 1.0. Lokální cluster Luzern / landmarks nearest-eight, bez zapojení do globální sítě."
-    },
-    {
-      "id": "ch-verkehrshaus",
-      "name": "Verkehrshaus der Schweiz",
-      "country_code": "CH",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/verkehrshaus-der-schweiz",
-      "source_file": "seo-pages/places/switzerland/verkehrshaus-der-schweiz.js",
-      "coordinates": {
-        "lat": 47.0521,
-        "lon": 8.3359
-      },
-      "parent_id": "ch-luzern",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Verkehrshaus der Schweiz",
-        "de": "Verkehrshaus der Schweiz",
-        "en": "Swiss Museum of Transport",
-        "es": "Museo Suizo del Transporte",
-        "fr": "Musée suisse des transports",
-        "it": "Museo svizzero dei trasporti",
-        "nl": "Zwitserse Verkehrshaus"
-      },
-      "aliases": [
-        "Swiss Museum of Transport",
-        "Verkehrshaus Luzern",
-        "Swiss Transport Museum"
-      ],
-      "editorial_notes": "Landmark child page of Luzern, dedicated to the Swiss Museum of Transport opened in 1959. Located at 47.0521, 8.3359; map zoom 17. Editorial covers rail, road transport, aviation, navigation, communications, planetarium and interactive exhibits. Hero photo: 20240906.Luzern.Verkehrshaus der Schweiz.-022.jpg, Bybbisch94, Wikimedia Commons, CC BY 4.0. Sources: https://www.verkehrshaus.ch/ ; https://commons.wikimedia.org/wiki/File:20240906.Luzern.Verkehrshaus_der_Schweiz.-022.jpg. Local cluster Luzern / landmarks nearest-eight, excluded from global discovery."
-    },
-    {
-      "id": "ch-pilatus",
-      "name": "Pilatus",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/pilatus",
-      "source_file": "seo-pages/places/switzerland/pilatus.js",
-      "coordinates": {
-        "lat": 46.9794,
-        "lon": 8.2536
-      },
-      "parent_id": "ch-luzern",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pilatus",
-        "de": "Pilatus",
-        "en": "Mount Pilatus",
-        "es": "Monte Pilatus",
-        "fr": "Mont Pilate",
-        "it": "Monte Pilatus",
-        "nl": "Pilatus"
-      },
-      "aliases": [
-        "Pilatus",
-        "Mount Pilatus",
-        "Monte Pilatus",
-        "Mont Pilate",
-        "Pilatus massif",
-        "Pilatus mountain"
-      ],
-      "sources": [
-        "https://www.pilatus.ch/en",
-        "https://www.myswitzerland.com/en-ch/destinations/pilatus/",
-        "https://commons.wikimedia.org/wiki/File:2017-05-04_View_from_Mount_Pilatus.jpg"
-      ],
-      "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Pilatus je horský masiv nad Vierwaldstättersee; nejvyšší bod Tomlishorn dosahuje 2 128 m. Významná vyhlídková oblast s historickou ozubnicovou železnicí Alpnachstad–Pilatus Kulm (otevřena 1889, max. sklon kolem 48 %) a lanovkami z Kriens přes Fräkmüntegg. Místní legendy spojovaly horu s draky a Pontiem Pilátem. Reprezentativní mapový bod vrcholové oblasti 46.9794, 8.2536, zoom 15. Hero foto: 2017-05-04 View from Mount Pilatus.jpg, Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Pilatus Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globálního nearest-eight a zapojit do lokálního landmarks graph."
-    },
-    {
-      "id": "ch-rigi",
-      "name": "Rigi",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/rigi",
-      "source_file": "seo-pages/places/switzerland/rigi.js",
-      "coordinates": {
-        "lat": 47.0553,
-        "lon": 8.4854
-      },
-      "parent_id": "ch-luzern",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rigi",
-        "de": "Rigi",
-        "en": "Mount Rigi",
-        "es": "Monte Rigi",
-        "fr": "Mont Rigi",
-        "it": "Monte Rigi",
-        "nl": "Rigi"
-      },
-      "aliases": [
-        "Rigi",
-        "Mount Rigi",
-        "Rigi Kulm",
-        "Queen of the Mountains",
-        "Regina Montium"
-      ],
-      "sources": [
-        "https://www.rigi.ch/en/about-us/history/history-of-the-first-mountain-railway-of-europe",
-        "https://www.myswitzerland.com/en-gb/destinations/rigi/",
-        "https://commons.wikimedia.org/wiki/File:Rigi_-_Queen_of_the_Mountains.jpg"
-      ],
-      "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Rigi leží ve středním Švýcarsku mezi Vierwaldstättersee, Zugersee a Lauerzersee; vrchol Rigi Kulm dosahuje 1 797 m. Historická horská železnice Vitznau–Rigi zahájila provoz 21. května 1871 jako první horská ozubnicová železnice v Evropě; přístup je také z Arth-Goldau a lanovkou z Weggis. Reprezentativní bod vrcholové oblasti 47.0553, 8.4854, zoom 14. Hero foto Rigi - Queen of the Mountains.jpg, Wikimedia Commons; ověřit přesnou autorskou atribuci a licenci na stránce souboru před publikací. Zdroje: Rigi Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globální nearest-eight a zapojit do lokálního landmarks graph."
-    },
-    {
-      "id": "ch-vierwaldstaettersee",
-      "name": "Vierwaldstättersee",
-      "country_code": "CH",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/switzerland/vierwaldstaettersee",
-      "source_file": "seo-pages/places/switzerland/vierwaldstaettersee.js",
-      "coordinates": {
-        "lat": 46.9794,
-        "lon": 8.4748
-      },
-      "parent_id": "ch-luzern",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lucernské jezero",
-        "de": "Vierwaldstättersee",
-        "en": "Lake Lucerne",
-        "es": "Lago de Lucerna",
-        "fr": "Lac des Quatre-Cantons",
-        "it": "Lago dei Quattro Cantoni",
-        "nl": "Vierwoudstrekenmeer"
-      },
-      "aliases": [
-        "Vierwaldstättersee",
-        "Lake Lucerne",
-        "Lucerne Lake",
-        "Lac des Quatre-Cantons",
-        "Lago dei Quattro Cantoni",
-        "Vierwoudstrekenmeer"
-      ],
-      "sources": [
-        "https://www.lakelucerne.ch/en/region-lake-lucerne/lake-lucerne/",
-        "https://www.myswitzerland.com/en-gb/destinations/lake-lucerne/",
-        "https://www.myswitzerland.com/en-ch/experiences/boat-cruises-on-lake-lucerne/",
-        "https://commons.wikimedia.org/wiki/File:Vierwaldst%C3%A4ttersee_with_Mountain_Panorama.jpg"
-      ],
-      "editorial_notes": "Samostatná přírodní/jezerní landmark destinace pod Luzernem v lokálním clusteru, ne globální městská destinace. Lucernské jezero leží na území kantonů Luzern, Uri, Schwyz, Nidwalden a Obwalden; plocha cca 114 km², hladina 433 m n. m., max. hloubka 214 m. Členitá fjordová krajina vznikla ledovcovou činností na konci poslední doby ledové. Historicky důležitá vodní dopravní osa obchodu přes Gotthard; dnes lodní linky propojují Luzern, Weggis, Vitznau, Beckenried, Brunnen a Flüelen s horskými železnicemi na Rigi a Pilatus. Reprezentativní bod jezero mezi Luzernem a Vitznau 46.9794, 8.4748; mapový zoom 11. Hero fotografie Vierwaldstättersee with Mountain Panorama.jpg, PhilippTillmann99, Wikimedia Commons, CC BY-SA 4.0, originál 2048×1536. Zdroje: Lake Lucerne region, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globální nearest-eight a zapojit do lokálního landmarks graph."
     }
   ],
   "version": 1120
