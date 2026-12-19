@@ -1,5 +1,5 @@
 {
-  "registry_version": 1226,
+  "registry_version": 1227,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48630,6 +48630,56 @@
         "https://commons.wikimedia.org/wiki/File:Landesmuseum_Z%C3%BCrich_aus_der_Luft.jpg"
       ],
       "editorial_notes": "Samostatná sedmijazyčná museum landing page v lokálním landmark clusteru Zürichu. Landesmuseum Zürich otevřelo roku 1898 po rozhodnutí, že Zürich bude sídlem národního muzea (1891); architekt Gustav Gull spojil historické formy do hradní siluety. Přístavba Christ & Gantenbein byla otevřena roku 2016. Muzeum představuje historii Švýcarska od archeologie po současnost, šest stálých expozic a přibližně osm dočasných výstav ročně; kolekce přesahuje 870 000 předmětů ve 14 skupinách. Mapa: Museumstrasse 2 / Platzspitz, 47.3792, 8.5400, zoom 17. Hero photo Landesmuseum Zürich aus der Luft.jpg, Swissnationalmuseum, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Swiss National Museum, Landesmuseum Zürich, Wikimedia Commons."
+    },
+    {
+      "id": "ch-winterthur",
+      "name": "Winterthur",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/winterthur",
+      "source_file": "seo-pages/places/switzerland/winterthur.js",
+      "coordinates": {
+        "lat": 47.4992,
+        "lon": 8.729
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Winterthur",
+        "de": "Winterthur",
+        "en": "Winterthur",
+        "es": "Winterthur",
+        "fr": "Winterthour",
+        "it": "Winterthur",
+        "nl": "Winterthur"
+      },
+      "aliases": [
+        "Winterthur",
+        "Winterthur, Switzerland",
+        "Vitudurum"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/destinations/winterthur/",
+        "https://www.myswitzerland.com/cs/destinace/winterthur/",
+        "https://www.myswitzerland.com/en-ch/experiences/twin-towered-town-church/",
+        "https://www.myswitzerland.com/en-us/experiences/old-town/",
+        "https://commons.wikimedia.org/wiki/File:Winterthur_-_Stadtkirche_IMG_4264.JPG"
+      ],
+      "editorial_notes": "Významné město kantonu Zürich, známé souvislou pěší zónou historického centra, Stadtkirche (doložena 1180, po požáru 1244 přestavěna), průmyslovým dědictvím, muzei, vilami a zahradami. Technorama je interaktivní vědecké centrum. Římské Vitudurum připomíná starší osídlení. Reprezentativní mapový bod 47.4992, 8.7290, zoom 16. Hero fotografie Stadtkirche Winterthur IMG 4264.JPG, Roland zh, Wikimedia Commons, CC BY-SA 3.0. Zdroje Switzerland Tourism a Wikimedia Commons."
     }
   ],
   "version": 1220
