@@ -974,7 +974,7 @@ První společně potvrzené destinace v pořadí výroby:
 959. Monte San Giorgio – světové přírodní dědictví UNESCO a významné naleziště triasových fosilií — PSČ
 960. Valle Verzasca – ikonické alpské údolí s tyrkysovou řekou, kamennými vesnicemi a mostem Ponte dei Salti — HOTOVO
 961. Isole di Brissago – botanické ostrovy na Lago Maggiore s mimořádnou středomořskou a subtropickou vegetací — PSČ
-962. Altdorf – hlavní město kantonu Uri, historické centrum a slavný pomník Viléma Tella
+962. Altdorf – hlavní město kantonu Uri, historické centrum a slavný pomník Viléma Tella — HOTOVO
 963. Andermatt – významné celoroční horské středisko a výchozí bod k alpským průsmykům
 964. Rütli (Grütli) – legendární louka spojovaná se vznikem Švýcarské konfederace nad Urnersee — PSČ
 965. Schöllenenschlucht a Teufelsbrücke – dramatická soutěska řeky Reuss a slavný Ďáblův most na historické gotthardské cestě
