@@ -972,7 +972,7 @@ První společně potvrzené destinace v pořadí výroby:
 957. Ascona – známé jezerní letovisko s malebnou promenádou a středomořskou atmosférou — HOTOVO
 958. Fortezza di Bellinzona – soustava tří středověkých hradů Castelgrande, Montebello a Sasso Corbaro, světové dědictví UNESCO — HOTOVO
 959. Monte San Giorgio – světové přírodní dědictví UNESCO a významné naleziště triasových fosilií — PSČ
-960. Valle Verzasca – ikonické alpské údolí s tyrkysovou řekou, kamennými vesnicemi a mostem Ponte dei Salti
+960. Valle Verzasca – ikonické alpské údolí s tyrkysovou řekou, kamennými vesnicemi a mostem Ponte dei Salti — HOTOVO
 961. Isole di Brissago – botanické ostrovy na Lago Maggiore s mimořádnou středomořskou a subtropickou vegetací — PSČ
 962. Altdorf – hlavní město kantonu Uri, historické centrum a slavný pomník Viléma Tella
 963. Andermatt – významné celoroční horské středisko a výchozí bod k alpským průsmykům
