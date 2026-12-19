@@ -1023,7 +1023,7 @@ První společně potvrzené destinace v pořadí výroby:
 1008. Schwaben – regionální rozcestník (vládní okrsek Bavorska) — HOTOVO
 1009. Altötting – významné evropské poutní město s historickým centrem a Kapellplatz — HOTOVO
 1010. Neuötting – historické obchodní město s charakteristickým náměstím a architekturou regionu Inn-Salzach — PSČ
-1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu
+1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu — HOTOVO
 1012. Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě
 1013. Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě — PSČ
 1014. Bad Tölz – hlavní město okresu, historická Marktstraße s malovanými fasádami, staré centrum a poloha na řece Isar
