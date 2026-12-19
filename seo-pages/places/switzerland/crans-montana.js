@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/switzerland/crans-montana',DESTINATION_ID='ch-crans-montana',CENTER={lat:'46.3075',lon:'7.4675',zoom:'14'},SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Crans-Montana.jpg/1280px-Crans-Montana.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Crans-Montana.jpg","author":"Reustli","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1280,"height":720}
+const PHOTO={"src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Crans-Montana.jpg/960px-Crans-Montana.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Crans-Montana.jpg","author":"Reustli","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":960,"height":540}
 const COUNTRY={cs:'Švýcarsko',de:'Schweiz',en:'Switzerland',es:'Suiza',fr:'Suisse',it:'Svizzera',nl:'Zwitserland'}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const shared={};
