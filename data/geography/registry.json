@@ -1,5 +1,5 @@
 {
-  "registry_version": 1210,
+  "registry_version": 1211,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47377,6 +47377,65 @@
         "https://commons.wikimedia.org/wiki/File:Ascona,_Promenade.jpg"
       ],
       "editorial_notes": "Ascona, Ticino, Switzerland: lakeside town on Lago Maggiore, distinctive colourful waterfront promenade and Piazza G. Motta, historic Borgo lanes, church of Santi Pietro e Paolo, art galleries and Monte Verità. The Monte Verità community of reformers/free thinkers began around 1900; hill offers park, museum and lake/mountain viewpoints. City center coordinates 46.1548, 8.7690, map zoom 16. Hero photo: Ascona, Promenade.jpg by Dede454, Wikimedia Commons, CC BY-SA 4.0, 1024×768. Official sources: Ascona-Locarno Tourism, Switzerland Tourism, Switzerland Tourism Monte Verità, Wikimedia Commons."
+    },
+    {
+      "id": "ch-fortezza-bellinzona",
+      "name": "Fortezza di Bellinzona",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/fortezza-di-bellinzona",
+      "source_file": "seo-pages/places/switzerland/fortezza-di-bellinzona.js",
+      "coordinates": {
+        "lat": 46.1928,
+        "lon": 9.0238
+      },
+      "parent_id": "ch-bellinzona",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pevnost Bellinzona",
+        "de": "Festung Bellinzona",
+        "en": "Bellinzona Fortress",
+        "es": "Fortaleza de Bellinzona",
+        "fr": "Forteresse de Bellinzone",
+        "it": "Fortezza di Bellinzona",
+        "nl": "Fort van Bellinzona"
+      },
+      "aliases": [
+        "Fortezza di Bellinzona",
+        "Bellinzona Fortress",
+        "Three Castles of Bellinzona",
+        "Castelgrande",
+        "Montebello",
+        "Sasso Corbaro",
+        "Murata",
+        "Fortress of Bellinzona"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/884",
+        "https://fortezzabellinzona.ch/en/",
+        "https://fortezzabellinzona.ch/en/discover-la-fortezza/",
+        "https://fortezzabellinzona.ch/en/discover-castel-grande/",
+        "https://fortezzabellinzona.ch/en/discover-montebello/",
+        "https://www.myswitzerland.com/en-us/experiences/unesco-bellinzona-castles/",
+        "https://commons.wikimedia.org/wiki/File:Three_castles_of_Bellinzona.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page Fortezza di Bellinzona v lokálním landmark clusteru města Bellinzona; nikoli globální městská destinace. Soubor UNESCO tvoří Castelgrande na skalním výběžku nad městem, Montebello na vyšším svahu, Sasso Corbaro na samostatném skalním ostrohu, obranná zeď Murata a městské hradby. UNESCO zápis 2000; jediný viditelný příklad v alpském oblouku středověké vojenské architektury několika hradů propojených obrannou zdí, která blokovala údolí Ticino. Výrazné stavební fáze za milánských vládců 13.–15. století; dnešní pevnostní soubor má mimořádně zachovalou podobu. Reprezentativní bod areálu 46.1928, 9.0238; mapa zoom 16. Hero fotografie Three castles of Bellinzona.jpg, Ealgiuas, Wikimedia Commons, CC BY-SA 4.0, letecký pohled ze Sasso Corbaro ukazuje celý soubor. Zdroje: UNESCO WHC, oficiální Fortezza Bellinzona, Switzerland Tourism a Wikimedia Commons."
     }
   ],
   "version": 1125
