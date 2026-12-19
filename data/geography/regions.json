@@ -3630,6 +3630,63 @@
       "indexing_status": "unknown",
       "route": "/places/germany/niederbayern",
       "source_file": "seo-pages/places/germany/niederbayern.js"
+    },
+    {
+      "id": "de-oberpfalz",
+      "name": "Regierungsbezirk Oberpfalz",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Falc",
+        "de": "Oberpfalz",
+        "en": "Upper Palatinate",
+        "es": "Alto Palatinado",
+        "fr": "Haut-Palatinat",
+        "it": "Alto Palatinato",
+        "nl": "Opper-Palts"
+      },
+      "aliases": [
+        "Oberpfalz",
+        "Upper Palatinate",
+        "Horní Falc",
+        "Alto Palatinado",
+        "Haut-Palatinat",
+        "Alto Palatinato",
+        "Opper-Palts",
+        "Regierungsbezirk Oberpfalz"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          11.5,
+          48.9,
+          13.9,
+          50.7
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek severovýchodního Bavorska; 9 688 km² a přibližně 1,1 milionu obyvatel. Zahrnuje sedm okresů, tři samostatná města Regensburg, Amberg a Weiden i 223 obcí. Regensburg je historické centrum s UNESCO starým městem a římskými kořeny; nad Dunajem u Donaustaufu stojí neoklasicistní Walhalla. Severovýchod charakterizují žulové lesy Oberpfälzer Wald, rybníky kolem Tirschenreuthu („Land der 1000 Teiche“), Zoigl a české pohraničí. Amberg uchovává středověké centrum a hornické dědictví. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 49.02,12.10 zoom 8. Hero fotografie Walhalla Luftaufnahme (2020).jpg, Thomas Wolf (Der Wolf im Wald), Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.regierung.oberpfalz.bayern.de/regierungsbezirk/index.html ; https://www.regierung.oberpfalz.bayern.de/regierungsbezirk/statistische_daten/index.html ; https://www.oberpfalz.de/region/ ; https://www.regierung.oberpfalz.bayern.de/regierungsbezirk/kultur_tourismus_freizeit/r/index.html ; https://commons.wikimedia.org/wiki/File:Walhalla_Luftaufnahme_(2020).jpg",
+      "created_from": "SEO_SEQUENCE item 1004; seven-language Upper Palatinate regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberpfalz",
+      "source_file": "seo-pages/places/germany/oberpfalz.js"
     }
   ]
 }
