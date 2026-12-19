@@ -1,5 +1,5 @@
 {
-  "registry_version": 1194,
+  "registry_version": 1195,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46337,6 +46337,51 @@
         "it": "Lago di Lungern",
         "nl": "Lungernsee"
       }
+    },
+    {
+      "id": "ch-st-gallen",
+      "name": "St. Gallen",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/st-gallen",
+      "source_file": "seo-pages/places/switzerland/st-gallen.js",
+      "coordinates": {
+        "lat": 47.4235,
+        "lon": 9.376
+      },
+      "parent_id": "ch-kanton-st-gallen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Gallen",
+        "de": "St. Gallen",
+        "en": "St. Gallen",
+        "es": "St. Gallen",
+        "fr": "Saint-Gall",
+        "it": "San Gallo",
+        "nl": "St. Gallen"
+      },
+      "aliases": [
+        "St. Gallen",
+        "Sankt Gallen",
+        "Saint-Gall",
+        "San Gallo",
+        "St Gallen, Switzerland"
+      ],
+      "editorial_notes": "Samostatná městská destinace a hlavní město kantonu St. Gallen; historický klášterní areál UNESCO, barokní katedrála a knihovna, barevné arkýře starého města a textilní dědictví. Mapa zaměřena na Stiftsbezirk. Historie poustevny Galluse tradičně datována kolem roku 612; klášterní areál UNESCO od roku 1983. Zdroje: St.Gallen-Bodensee Tourismus https://st.gallen-bodensee.ch/en/region/st-gallen.html ; Switzerland Tourism https://www.myswitzerland.com/en-us/destinations/stgallen/ ; UNESCO details and abbey site https://st.gallen-bodensee.ch/en/discover/history-and-culture/unesco-world-cultural-heritage-site.html. Hero image: Jakub Hałun, Wikimedia Commons, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Abbey_of_Saint_Gall,_St._Gallen_in_Switzerland,_20250502_1512_8632.jpg."
     }
   ],
   "version": 1121
