@@ -954,7 +954,7 @@ První společně potvrzené destinace v pořadí výroby:
 939. Schaffhausen – hlavní město kantonu s výjimečně zachovalým historickým centrem a charakteristickými arkýři — HOTOVO
 940. Munot – kruhová renesanční pevnost a ikonická dominanta města Schaffhausen — HOTOVO
 941. Stein am Rhein – mimořádně zachovalé středověké město s malovanými fasádami a hradem Hohenklingen — HOTOVO
-942. Rheinfall – Rýnské vodopády, jeden z nejvýraznějších přírodních turistických cílů Švýcarska
+942. Rheinfall – Rýnské vodopády, jeden z nejvýraznějších přírodních turistických cílů Švýcarska — HOTOVO
 943. Schwyz – hlavní město kantonu a historické centrum spojené se vznikem Švýcarské konfederace
 944. Einsiedeln – významné poutní město s historickým centrem a dlouhou náboženskou tradicí
 945. Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou
