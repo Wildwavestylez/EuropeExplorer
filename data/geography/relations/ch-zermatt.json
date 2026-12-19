@@ -3,12 +3,52 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
         "id": "ch-sion",
         "name": "Sion (Sitten)",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
       },
       {
         "id": "ch-oeschinensee",
@@ -25,49 +65,25 @@
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 61
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 65
-      },
-      {
-        "id": "ch-grindelwald",
-        "name": "Grindelwald",
-        "route": "/places/switzerland/grindelwald",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "ch-ascona",
-        "name": "Ascona",
-        "route": "/places/switzerland/ascona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
       }
     ],
     "de": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 27
+      },
       {
         "id": "ch-sion",
         "name": "Sitten",
@@ -77,6 +93,30 @@
         "distance_km": 38
       },
       {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
         "id": "ch-oeschinensee",
         "name": "Oeschinensee",
         "route": "/places/switzerland/oeschinensee",
@@ -91,56 +131,56 @@
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 61
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 65
-      },
-      {
-        "id": "ch-grindelwald",
-        "name": "Grindelwald",
-        "route": "/places/switzerland/grindelwald",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "ch-ascona",
-        "name": "Ascona",
-        "route": "/places/switzerland/ascona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères / Greyerz",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
       }
     ],
     "en": [
       {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletsch Glacier",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
       },
       {
         "id": "ch-oeschinensee",
@@ -157,56 +197,56 @@
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 61
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 65
-      },
-      {
-        "id": "ch-grindelwald",
-        "name": "Grindelwald",
-        "route": "/places/switzerland/grindelwald",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "ch-ascona",
-        "name": "Ascona",
-        "route": "/places/switzerland/ascona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
       }
     ],
     "es": [
       {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glaciar Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
       },
       {
         "id": "ch-oeschinensee",
@@ -223,56 +263,56 @@
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 61
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 65
-      },
-      {
-        "id": "ch-grindelwald",
-        "name": "Grindelwald",
-        "route": "/places/switzerland/grindelwald",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "ch-ascona",
-        "name": "Ascona",
-        "route": "/places/switzerland/ascona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
       }
     ],
     "fr": [
       {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glacier d’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
       },
       {
         "id": "ch-oeschinensee",
@@ -289,56 +329,56 @@
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 61
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 65
-      },
-      {
-        "id": "ch-grindelwald",
-        "name": "Grindelwald",
-        "route": "/places/switzerland/grindelwald",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "ch-ascona",
-        "name": "Ascona",
-        "route": "/places/switzerland/ascona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
       }
     ],
     "it": [
       {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Ghiacciaio dell’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
       },
       {
         "id": "ch-oeschinensee",
@@ -355,56 +395,56 @@
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 61
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 65
-      },
-      {
-        "id": "ch-grindelwald",
-        "name": "Grindelwald",
-        "route": "/places/switzerland/grindelwald",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "ch-ascona",
-        "name": "Ascona",
-        "route": "/places/switzerland/ascona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
       }
     ],
     "nl": [
       {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletsjer",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
       },
       {
         "id": "ch-oeschinensee",
@@ -421,46 +461,6 @@
         "country_code": "CH",
         "type": "natural_place",
         "distance_km": 61
-      },
-      {
-        "id": "ch-lauterbrunnen",
-        "name": "Lauterbrunnen",
-        "route": "/places/switzerland/lauterbrunnen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 65
-      },
-      {
-        "id": "ch-grindelwald",
-        "name": "Grindelwald",
-        "route": "/places/switzerland/grindelwald",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "ch-interlaken",
-        "name": "Interlaken",
-        "route": "/places/switzerland/interlaken",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "ch-ascona",
-        "name": "Ascona",
-        "route": "/places/switzerland/ascona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 80
       }
     ]
   }

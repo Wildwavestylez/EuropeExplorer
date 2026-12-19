@@ -3,12 +3,44 @@
   "locales": {
     "cs": [
       {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "ch-fribourg",
         "name": "Fribourg",
         "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
       },
       {
         "id": "ch-lac-neuchatel-vineyards",
@@ -27,47 +59,31 @@
         "distance_km": 39
       },
       {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-kanton-neuchatel",
-        "name": "Kanton Neuchâtel",
-        "route": "/places/switzerland/kanton-neuchatel",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 48
+        "distance_km": 42
       }
     ],
     "de": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
       {
         "id": "ch-fribourg",
         "name": "Freiburg im Üechtland",
@@ -75,6 +91,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
       },
       {
         "id": "ch-lac-neuchatel-vineyards",
@@ -93,47 +125,31 @@
         "distance_km": 39
       },
       {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Areuse-Schlucht",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-kanton-neuchatel",
-        "name": "Kanton Neuenburg",
-        "route": "/places/switzerland/kanton-neuchatel",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuenburg",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 48
+        "distance_km": 42
       }
     ],
     "en": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
       {
         "id": "ch-fribourg",
         "name": "Fribourg",
@@ -141,6 +157,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
       },
       {
         "id": "ch-lac-neuchatel-vineyards",
@@ -159,47 +191,31 @@
         "distance_km": 39
       },
       {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-kanton-neuchatel",
-        "name": "Canton of Neuchâtel",
-        "route": "/places/switzerland/kanton-neuchatel",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 48
+        "distance_km": 42
       }
     ],
     "es": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
       {
         "id": "ch-fribourg",
         "name": "Friburgo",
@@ -207,6 +223,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
       },
       {
         "id": "ch-lac-neuchatel-vineyards",
@@ -225,47 +257,31 @@
         "distance_km": 39
       },
       {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gargantas del Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-kanton-neuchatel",
-        "name": "Cantón de Neuchâtel",
-        "route": "/places/switzerland/kanton-neuchatel",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 48
+        "distance_km": 42
       }
     ],
     "fr": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
       {
         "id": "ch-fribourg",
         "name": "Fribourg",
@@ -273,6 +289,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
       },
       {
         "id": "ch-lac-neuchatel-vineyards",
@@ -291,47 +323,31 @@
         "distance_km": 39
       },
       {
-        "id": "ch-thun",
-        "name": "Thoune",
-        "route": "/places/switzerland/thun",
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-kanton-neuchatel",
-        "name": "Canton de Neuchâtel",
-        "route": "/places/switzerland/kanton-neuchatel",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 48
+        "distance_km": 42
       }
     ],
     "it": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
       {
         "id": "ch-fribourg",
         "name": "Friburgo",
@@ -339,6 +355,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
       },
       {
         "id": "ch-lac-neuchatel-vineyards",
@@ -357,47 +389,31 @@
         "distance_km": 39
       },
       {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-kanton-neuchatel",
-        "name": "Cantone di Neuchâtel",
-        "route": "/places/switzerland/kanton-neuchatel",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 48
+        "distance_km": 42
       }
     ],
     "nl": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
       {
         "id": "ch-fribourg",
         "name": "Fribourg",
@@ -405,6 +421,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
       },
       {
         "id": "ch-lac-neuchatel-vineyards",
@@ -423,44 +455,12 @@
         "distance_km": 39
       },
       {
-        "id": "ch-thun",
-        "name": "Thun",
-        "route": "/places/switzerland/thun",
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-kanton-neuchatel",
-        "name": "Kanton Neuchâtel",
-        "route": "/places/switzerland/kanton-neuchatel",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 47
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 48
+        "distance_km": 42
       }
     ]
   }

@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-crans-montana",
+      "name": "Crans-Montana",
+      "route": "/places/switzerland/crans-montana",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.3075,
+        "lon": 7.4675
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crans-Montana",
+        "de": "Crans-Montana",
+        "en": "Crans-Montana",
+        "es": "Crans-Montana",
+        "fr": "Crans-Montana",
+        "it": "Crans-Montana",
+        "nl": "Crans-Montana"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-fribourg",
       "name": "Fribourg",
       "route": "/places/switzerland/fribourg",
@@ -65,6 +96,37 @@
         "fr": "Fribourg",
         "it": "Friburgo",
         "nl": "Fribourg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-grande-dixence",
+      "name": "Grande Dixence",
+      "route": "/places/switzerland/grande-dixence",
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.0803,
+        "lon": 7.4077
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grande Dixence",
+        "de": "Grande Dixence",
+        "en": "Grande Dixence",
+        "es": "Grande Dixence",
+        "fr": "Grande Dixence",
+        "it": "Grande Dixence",
+        "nl": "Grande Dixence"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
@@ -194,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-martigny",
+      "name": "Martigny",
+      "route": "/places/switzerland/martigny",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1028,
+        "lon": 7.0724
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Martigny",
+        "de": "Martigny",
+        "en": "Martigny",
+        "es": "Martigny",
+        "fr": "Martigny",
+        "it": "Martigny",
+        "nl": "Martigny"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-murten-morat",
       "name": "Murten / Morat",
       "route": "/places/switzerland/murten-morat",
@@ -256,6 +349,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-saas-fee",
+      "name": "Saas-Fee",
+      "route": "/places/switzerland/saas-fee",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1011,
+        "lon": 7.927
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saas-Fee",
+        "de": "Saas-Fee",
+        "en": "Saas-Fee",
+        "es": "Saas-Fee",
+        "fr": "Saas-Fee",
+        "it": "Saas-Fee",
+        "nl": "Saas-Fee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-sion",
+      "name": "Sion (Sitten)",
+      "route": "/places/switzerland/sion-sitten",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.2339,
+        "lon": 7.3639
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sion (Sitten)",
+        "de": "Sitten",
+        "en": "Sion",
+        "es": "Sion",
+        "fr": "Sion",
+        "it": "Sion",
+        "nl": "Sion"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-thun",
       "name": "Thun",
       "route": "/places/switzerland/thun",
@@ -282,6 +437,37 @@
         "fr": "Thoune",
         "it": "Thun",
         "nl": "Thun"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-zermatt",
+      "name": "Zermatt",
+      "route": "/places/switzerland/zermatt",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.0207,
+        "lon": 7.7491
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zermatt",
+        "de": "Zermatt",
+        "en": "Zermatt",
+        "es": "Zermatt",
+        "fr": "Zermatt",
+        "it": "Zermatt",
+        "nl": "Zermatt"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

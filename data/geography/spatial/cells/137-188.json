@@ -409,6 +409,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-zug",
+      "name": "Zug",
+      "route": "/places/switzerland/zug",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1668,
+        "lon": 8.5155
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zug",
+        "de": "Zug",
+        "en": "Zug",
+        "es": "Zug",
+        "fr": "Zoug",
+        "it": "Zugo",
+        "nl": "Zug"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-zurich",
+      "name": "Zürich",
+      "route": "/places/switzerland/zurich",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3769,
+        "lon": 8.5417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zürich",
+        "de": "Zürich",
+        "en": "Zürich",
+        "es": "Zúrich",
+        "fr": "Zurich",
+        "it": "Zurigo",
+        "nl": "Zürich"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

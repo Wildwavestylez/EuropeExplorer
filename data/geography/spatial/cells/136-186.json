@@ -194,6 +194,99 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-lausanne",
+      "name": "Lausanne",
+      "route": "/places/switzerland/lausanne",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.5225,
+        "lon": 6.6349
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lausanne",
+        "de": "Lausanne",
+        "en": "Lausanne",
+        "es": "Lausana",
+        "fr": "Lausanne",
+        "it": "Losanna",
+        "nl": "Lausanne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-lavaux",
+      "name": "Lavaux",
+      "route": "/places/switzerland/lavaux",
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 46.493273,
+        "lon": 6.717007
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lavaux",
+        "de": "Lavaux",
+        "en": "Lavaux",
+        "es": "Lavaux",
+        "fr": "Lavaux",
+        "it": "Lavaux",
+        "nl": "Lavaux"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-montreux",
+      "name": "Montreux",
+      "route": "/places/switzerland/montreux",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.433,
+        "lon": 6.911
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montreux",
+        "de": "Montreux",
+        "en": "Montreux",
+        "es": "Montreux",
+        "fr": "Montreux",
+        "it": "Montreux",
+        "nl": "Montreux"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-neuchatel",
       "name": "Neuchâtel",
       "route": "/places/switzerland/neuchatel",
@@ -220,6 +313,37 @@
         "fr": "Neuchâtel",
         "it": "Neuchâtel",
         "nl": "Neuchâtel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-vevey",
+      "name": "Vevey",
+      "route": "/places/switzerland/vevey",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.46,
+        "lon": 6.841
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vevey",
+        "de": "Vevey",
+        "en": "Vevey",
+        "es": "Vevey",
+        "fr": "Vevey",
+        "it": "Vevey",
+        "nl": "Vevey"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

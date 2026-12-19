@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-saas-fee",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion (Sitten)",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sitten",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletsch Glacier",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glaciar Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glacier d’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Ghiacciaio dell’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletsjer",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      }
+    ]
+  }
+}

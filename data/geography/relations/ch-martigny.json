@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-martigny",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion (Sitten)",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sitten",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères / Greyerz",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 53
+      }
+    ]
+  }
+}
