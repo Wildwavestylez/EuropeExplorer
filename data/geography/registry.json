@@ -1,5 +1,5 @@
 {
-  "registry_version": 1224,
+  "registry_version": 1225,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48416,6 +48416,59 @@
       ],
       "editorial_notes": "Největší město Švýcarska a hlavní městské centrum kantonu Zürich. Historické centrum na obou březích řeky Limmat, římské Turicum, Grossmünster spojený s reformací Ulricha Zwingliho, Fraumünster s vitrážemi Marca Chagalla, vyhlídka Lindenhof a Zürichsee. Reprezentativní mapový bod historického centra 47.3769, 8.5417, zoom 16. Hero fotografie: Panorama Stadt Zürich.jpg, Beat Ruest, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Zürich Tourism, Switzerland Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 992; seven-language city landing page"
+    },
+    {
+      "id": "ch-grossmunster",
+      "name": "Grossmünster",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/grossmunster",
+      "source_file": "seo-pages/places/switzerland/grossmunster.js",
+      "coordinates": {
+        "lat": 47.37019,
+        "lon": 8.54388
+      },
+      "parent_id": "ch-zurich",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grossmünster",
+        "de": "Grossmünster",
+        "en": "Grossmünster",
+        "es": "Grossmünster",
+        "fr": "Grossmünster",
+        "it": "Grossmünster",
+        "nl": "Grossmünster"
+      },
+      "aliases": [
+        "Grossmünster Zürich",
+        "Grossmunster",
+        "Great Minster Zürich",
+        "Grossmünster Church"
+      ],
+      "sources": [
+        "https://www.zuerich.com/en/visit/attractions/grossmunster",
+        "https://reformiert-zuerich.ch/en/reformed-parish/churches/grossmuenster/discover/",
+        "https://www.myswitzerland.com/en-my/experiences/grossmuenster/",
+        "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_Z%C3%BCrich.jpg"
+      ],
+      "editorial_notes": "Významný románský kostel Zürichu s charakteristickým dvojvěžím; místo spojené s působením Ulricha Zwingliho a švýcarskou reformací. Krypta, chórová vitráž Augusta Giacomettiho, moderní okna Sigmara Polkeho a věž Karlsturm s vyhlídkou. Samostatná památková stránka v lokálním landmark clusteru města Zürich, ne globální síť.",
+      "created_from": "SEO_SEQUENCE.md item 993; localized landmark landing page"
     }
   ],
   "version": 1220
