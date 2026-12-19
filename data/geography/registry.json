@@ -1,5 +1,5 @@
 {
-  "registry_version": 1202,
+  "registry_version": 1203,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46749,6 +46749,58 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "ch-solothurn",
+      "name": "Solothurn",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/solothurn",
+      "source_file": "seo-pages/places/switzerland/solothurn.js",
+      "coordinates": {
+        "lat": 47.2088,
+        "lon": 7.537
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Solothurn",
+        "de": "Solothurn",
+        "en": "Solothurn",
+        "es": "Solothurn",
+        "fr": "Soleure",
+        "it": "Soletta",
+        "nl": "Solothurn"
+      },
+      "aliases": [
+        "Solothurn",
+        "Soleure",
+        "Soletta",
+        "Solothurn Switzerland",
+        "Solothurn Altstadt"
+      ],
+      "sources": [
+        "https://www.solothurn-city.ch/en/discover-solothurn/why-solothurn/stories-about-solothurn/history-of-solothurn",
+        "https://www.solothurn-city.ch/en/attractions/st.-ursus-cathedral-584e978961",
+        "https://www.solothurn-city.ch/en/attractions/clock-tower-a3f680772c",
+        "https://www.myswitzerland.com/en-us/destinations/solothurn/",
+        "https://commons.wikimedia.org/wiki/File:Solothurn_cathedral.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, hlavní město kantonu Solothurn na řece Aare, u jižního úpatí Jury. Historie navazuje na římské Salodurum založené kolem roku 20 n. l.; kolem 330 se sídlo proměnilo v castrum. Barokní a raně klasicistní historické centrum je spojeno s působením vyslanců francouzské královské rodiny (Ambassadorenstadt). Katedrála sv. Ursena byla postavena 1762–1773 podle Gaetana Mattea Pisoniho a Paola Antonia Pisoniho; 66m věž, 11 zvonů a schodiště se třemi skupinami 11 stupňů reflektují místní symbol čísla 11. Historická hodinová věž je nejstarší stavbou města, pochází z počátku 13. století; astronomické hodiny postavili Lorenz Liechti a Joachim Habrecht v 1545. Mapový bod starého města/katedrály 47.2088, 7.5370, zoom 16. Hero fotografie St. Ursus Cathedral, Solothurn cathedral.jpg, Markus Bernet, Wikimedia Commons CC BY-SA 2.0, 976×743. Zdroje: Solothurn Tourismus, Switzerland Tourism, Wikimedia Commons."
     },
     {
       "id": "ch-schwyz",
