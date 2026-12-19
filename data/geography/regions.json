@@ -3800,6 +3800,63 @@
       "indexing_status": "unknown",
       "route": "/places/germany/mittelfranken",
       "source_file": "seo-pages/places/germany/mittelfranken.js"
+    },
+    {
+      "id": "de-unterfranken",
+      "name": "Regierungsbezirk Unterfranken",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Franky",
+        "de": "Unterfranken",
+        "en": "Lower Franconia",
+        "es": "Franconia Baja",
+        "fr": "Basse-Franconie",
+        "it": "Bassa Franconia",
+        "nl": "Neder-Franken"
+      },
+      "aliases": [
+        "Unterfranken",
+        "Lower Franconia",
+        "Dolní Franky",
+        "Franconia Baja",
+        "Basse-Franconie",
+        "Bassa Franconia",
+        "Neder-Franken",
+        "Regierungsbezirk Unterfranken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          8.9,
+          49.5,
+          10.8,
+          50.7
+        ]
+      },
+      "editorial_notes": "Unterfranken, nordwestlicher bayerischer Regierungsbezirk mit rund 8.530 km² und 1,3 Millionen Einwohnern, neun Landkreisen und den kreisfreien Städten Würzburg, Aschaffenburg und Schweinfurt. Charakter prägen Main und Flusstäler, Weinlagen des Fränkischen Weinlands, Würzburgs Residenz und Hofgarten (UNESCO), Bad Kissingen als Teil der Great Spa Towns of Europe, Aschaffenburg mit Schloss Johannisburg und Pompejanum, das Fachwerkstädtchen Miltenberg sowie Spessart, Rhön, Steigerwald, Odenwald und Haßberge. Regionale Übersichtsseite, keine Behauptung vollständiger POI-Abdeckung. Kartenmittelpunkt 49.75, 9.85, Zoom 8. Foto: Residenz und Hofgarten Würzburg.jpg, Weinig1, Wikimedia Commons, CC BY-SA 4.0. Quellen: Regierung von Unterfranken, Tourismusseite Unterfranken, FrankenTourismus Würzburg, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1007; seven-language Lower Franconia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/unterfranken",
+      "source_file": "seo-pages/places/germany/unterfranken.js"
     }
   ]
 }
