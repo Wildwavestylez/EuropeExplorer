@@ -998,7 +998,7 @@ První společně potvrzené destinace v pořadí výroby:
 983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO — HOTOVO
 984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera — HOTOVO
 985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp — PSČ
-986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda
+986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda — HOTOVO
 987. Höllgrotten Baar – pozoruhodný jeskynní systém s krápníkovou výzdobou v údolí Lorze — PSČ
 988. Zugersee – jezero Zug s jezerními městy, promenádami, lodní dopravou a panoramaty Alp — PSČ
 989. Ägerisee a Ägerital – jezerní a údolní krajina s obcemi Unterägeri a Oberägeri a historickým odkazem regionu — PSČ
