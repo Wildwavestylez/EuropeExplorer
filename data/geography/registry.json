@@ -1,5 +1,5 @@
 {
-  "registry_version": 1184,
+  "registry_version": 1185,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -45591,6 +45591,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "ch-neuchatel",
+      "name": "Neuchâtel",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/neuchatel",
+      "source_file": "seo-pages/places/switzerland/neuchatel.js",
+      "coordinates": {
+        "lat": 46.992,
+        "lon": 6.929
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuchâtel",
+        "de": "Neuenburg",
+        "en": "Neuchâtel",
+        "es": "Neuchâtel",
+        "fr": "Neuchâtel",
+        "it": "Neuchâtel",
+        "nl": "Neuchâtel"
+      },
+      "aliases": [
+        "Neuchâtel",
+        "Neuenburg",
+        "Neuchatel",
+        "Neuchâtel, Switzerland",
+        "Neuchâtel, Suisse",
+        "Neuenburg am See"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Neuchâtel, hlavní město frankofonního kantonu na severním břehu jezera Neuchâtel. Historické centrum z charakteristického žlutého vápence Hauterive, hrad doložený od konce 10. století a kolegiátní kostel z 12. století na skalním návrší, renesanční Maison des Halles, pěší uličky a malované kašny. Jeunes-Rives a přístav propojují město s jezerem; městské Musée d’Art et d’Histoire je známé automaty Jaquet-Droz z 18. století. Mapový bod v historickém centru pod hradem: 46.9920,6.9290, zoom 16. Hero fotografie Château de Neuchatel et de la collégiale.jpg, BootRoot, Wikimedia Commons, CC BY 4.0, pohled na hrad a kolegiátní kostel s jezerem a Alpami. Zdroje: https://www.j3l.ch/en/Z10771/destinations/cities/city-of-neuchatel ; https://www.myswitzerland.com/en-ch/experiences/neuchatel-old-town/ ; https://www.myswitzerland.com/en-gb/destinations/neuchatel/ ; https://www.j3l.ch/en/P96503/things-to-do/culture-museums/cultural-heritage/neuchatel-castle ; https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Neuchatel_et_de_la_coll%C3%A9giale.jpg",
+      "created_from": "SEO_SEQUENCE.md item 884; seven-language city landing page"
     }
   ],
   "version": 1120
