@@ -1,7 +1,6 @@
 // Generated local landmark relation-shard loader. Do not edit by hand.
 // These imports are separate from the global nearest-eight relation loader.
 const loaders = {
-  "ch-rigi": () => import("../../data/geography/local-relations/ch-rigi.json", { with: { type: "json" } }),
   "at-albertina": () => import("../../data/geography/local-relations/at-albertina.json", { with: { type: "json" } }),
   "at-anif": () => import("../../data/geography/local-relations/at-anif.json", { with: { type: "json" } }),
   "at-belvedere": () => import("../../data/geography/local-relations/at-belvedere.json", { with: { type: "json" } }),
@@ -44,9 +43,14 @@ const loaders = {
   "ch-cathedrale-saint-pierre-vieille-ville-geneve": () => import("../../data/geography/local-relations/ch-cathedrale-saint-pierre-vieille-ville-geneve.json", { with: { type: "json" } }),
   "ch-fondation-beyeler": () => import("../../data/geography/local-relations/ch-fondation-beyeler.json", { with: { type: "json" } }),
   "ch-jet-deau": () => import("../../data/geography/local-relations/ch-jet-deau.json", { with: { type: "json" } }),
+  "ch-kapellbruecke-wasserturm": () => import("../../data/geography/local-relations/ch-kapellbruecke-wasserturm.json", { with: { type: "json" } }),
   "ch-kunstmuseum-basel": () => import("../../data/geography/local-relations/ch-kunstmuseum-basel.json", { with: { type: "json" } }),
+  "ch-lowendenkmal": () => import("../../data/geography/local-relations/ch-lowendenkmal.json", { with: { type: "json" } }),
   "ch-museum-tinguely": () => import("../../data/geography/local-relations/ch-museum-tinguely.json", { with: { type: "json" } }),
   "ch-palais-des-nations-broken-chair": () => import("../../data/geography/local-relations/ch-palais-des-nations-broken-chair.json", { with: { type: "json" } }),
+  "ch-pilatus": () => import("../../data/geography/local-relations/ch-pilatus.json", { with: { type: "json" } }),
+  "ch-rigi": () => import("../../data/geography/local-relations/ch-rigi.json", { with: { type: "json" } }),
+  "ch-verkehrshaus": () => import("../../data/geography/local-relations/ch-verkehrshaus.json", { with: { type: "json" } }),
   "ch-zytglogge": () => import("../../data/geography/local-relations/ch-zytglogge.json", { with: { type: "json" } }),
   "cz-jaromerice-zamek": () => import("../../data/geography/local-relations/cz-jaromerice-zamek.json", { with: { type: "json" } }),
   "cz-lipnice": () => import("../../data/geography/local-relations/cz-lipnice.json", { with: { type: "json" } }),
@@ -106,8 +110,6 @@ const loaders = {
   "sk-premonstratsky-klaster-jasov": () => import("../../data/geography/local-relations/sk-premonstratsky-klaster-jasov.json", { with: { type: "json" } }),
   "sk-turniansky-hrad": () => import("../../data/geography/local-relations/sk-turniansky-hrad.json", { with: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { with: { type: "json" } }),
-  "ch-lowendenkmal": () => import("../../data/geography/local-relations/ch-lowendenkmal.json", { with: { type: "json" } }),
-  "ch-kapellbruecke-wasserturm": () => import("../../data/geography/local-relations/ch-kapellbruecke-wasserturm.json", { with: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {
