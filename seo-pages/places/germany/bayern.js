@@ -190,7 +190,7 @@ export async function onRequestGet({ params }) {
   }
   const t = LANGS[lang]
   const canonical = SITE + '/' + lang + SLUG
-  const countryUrl = '/' + lang + '/places/germany'
+  const countryUrl = '/?view=map&country=DE&lang=' + lang
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const destinations = REGION.destination_ids
