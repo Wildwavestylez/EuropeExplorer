@@ -63,17 +63,47 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/saentis",
       "source_file": "seo-pages/places/switzerland/saentis.js",
-      "coordinates": { "lat": 47.2496, "lon": 9.3437 },
+      "coordinates": {
+        "lat": 47.2496,
+        "lon": 9.3437
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": { "cs": "Säntis", "de": "Säntis", "en": "Säntis", "es": "Säntis", "fr": "Säntis", "it": "Säntis", "nl": "Säntis" },
-      "aliases": ["Säntis", "Santis", "Säntis summit", "Säntisgipfel", "Alpstein"],
-      "sources": ["https://www.myswitzerland.com/en-ch/experiences/saentis-cable-car/", "https://www.myswitzerland.com/en-us/destinations/saentis/", "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/saentis-1638/mountain-hiking/", "https://saentis.swiss/en/experience/cablecar/", "https://commons.wikimedia.org/wiki/File:S%C3%A4ntis_Bergstation_und_Gipfel_20210812.jpg"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Säntis",
+        "de": "Säntis",
+        "en": "Säntis",
+        "es": "Säntis",
+        "fr": "Säntis",
+        "it": "Säntis",
+        "nl": "Säntis"
+      },
+      "aliases": [
+        "Säntis",
+        "Santis",
+        "Säntis summit",
+        "Säntisgipfel",
+        "Alpstein"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/experiences/saentis-cable-car/",
+        "https://www.myswitzerland.com/en-us/destinations/saentis/",
+        "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/saentis-1638/mountain-hiking/",
+        "https://saentis.swiss/en/experience/cablecar/",
+        "https://commons.wikimedia.org/wiki/File:S%C3%A4ntis_Bergstation_und_Gipfel_20210812.jpg"
+      ],
       "editorial_notes": "Samostatná globální přírodní destinace: Säntis, nejvyšší vrchol masivu Alpstein ve východním Švýcarsku (2 502 m), na styku kantonů Appenzell Ausserrhoden, Appenzell Innerrhoden a St. Gallen. První meteorologická stanice byla instalována roku 1882; lanovka Schwägalp–Säntis otevřela přístup na vrchol v roce 1935 a za přibližně 10 minut překonává 1 122 m převýšení. Za jasna jsou viditelné Švýcarsko, Německo, Rakousko, Lichtenštejnsko, Francie a Itálie. Mapový bod vrcholu 47.2496, 9.3437; výřez zoom 13. Hero fotografie: Säntis Bergstation und Gipfel 20210812.jpg, Daniel Kraft (Domob), Wikimedia Commons, CC BY-SA 3.0, 1280×836 thumbnail. Zdroje: Switzerland Tourism, Swiss Alpine Club, Säntis Cable Car, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 937; seven-language natural destination landing page"
     },
-
     {
       "id": "at-abtenau",
       "name": "Abtenau",
@@ -46457,7 +46487,58 @@
         "https://commons.wikimedia.org/wiki/File:Rapperswil-SG.jpg"
       ],
       "editorial_notes": "Independent city destination on the rocky peninsula at upper Lake Zurich, canton St. Gallen. Rapperswil and Jona reunited in 2007 after over 200 years as separate municipalities. Counts of Rapperswil founded castle and town in the first half of the 13th century; three-towered castle and historic core define the peninsula. Castle and town were destroyed in 1350 in conflict with Zurich and later came under Habsburg rule. Known as Rosenstadt / Town of Roses, with rose gardens and lakeside promenade; also local town museum and Lake Zurich boat links. Map centre: historic centre, castle and St. John's Church, 47.2273,8.8165 zoom 16. Hero photo Rapperswil-SG.jpg by Roland Zumbuehl, Wikimedia Commons, CC BY 3.0. Sources: city history, Switzerland Tourism, Schweizer Schlösser, regional tourism portal and Wikimedia Commons."
+    },
+    {
+      "id": "ch-walensee",
+      "name": "Walensee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/walensee",
+      "source_file": "seo-pages/places/switzerland/walensee.js",
+      "coordinates": {
+        "lat": 47.12,
+        "lon": 9.23
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Walensee",
+        "de": "Walensee",
+        "en": "Walensee",
+        "es": "Walensee",
+        "fr": "Walensee",
+        "it": "Walensee",
+        "nl": "Walensee"
+      },
+      "aliases": [
+        "Lake Walen",
+        "Walensee",
+        "Walen Lake",
+        "Walensee, Switzerland"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/cs/destinace/walensee/",
+        "https://www.myswitzerland.com/en-us/destinations/walensee/",
+        "https://en.heidiland.com/map/poi/walensee-56f7aaf2-41a5-4821-ab3d-7394651f2d50.html",
+        "https://www.myswitzerland.com/en-ch/experiences/route/walensee-tour/",
+        "https://www.bafu.admin.ch/dam/fr/sd-web/x8dYz-atz6XM/Wasserqualit%C3%A4t_Seen_Walensee.pdf"
+      ],
+      "editorial_notes": "Independent natural destination: Walensee (Lake Walen), eastern Switzerland, between cantons St. Gallen and Glarus, route Zurich–Chur. Deep lake about 150 m, fjord-like scenery with steep Churfirsten cliffs on north shore and Glarus Alps south. Highlights: boat connections, car-free Quinten with sheltered mild microclimate and vines/figs/kiwi, Betlis and Seerenbach Falls, swimming and watersports, hiking and Flumserberg. Historic Linth correction (1807–1822) diverted Linth into lake in 1811; avoid overloading page with technical detail. Map centre 47.12,9.23 zoom 12. Sources: Switzerland Tourism, Heidiland tourism, Glarnerland, Swiss federal water report."
     }
   ],
-  "version": 1121
+  "version": 1122
 }
