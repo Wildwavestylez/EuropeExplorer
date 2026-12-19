@@ -287,6 +287,7 @@ export async function onRequestGet({ params }) {
   const relations = await getDestinationRelations(DESTINATION_ID)
   const related = relations?.[lang] || []
   const relatedCards = renderRelatedCards(related, lang, t)
+  const relatedSection = related.length ? '<section class="related" aria-labelledby="related-title"><p class="footer">' + escapeHtml(t.tag) + '</p><h2 id="related-title">' + escapeHtml(t.relatedHeading) + '</h2><p>' + escapeHtml(t.relatedIntro) + '</p><div class="related-grid">' + relatedCards + '</div><a class="region-back" href="/' + lang + REGION_PATH + '">' + escapeHtml(t.back) + ' ↗</a></section>' : ''
   const landmarks = destinationRegistry.destinations.filter(item => item.parent_id === DESTINATION_ID && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status) && item.route && item.supported_languages?.includes(lang))
   const landmarkCards = landmarks.map(item => {
     const photo = destinationPhotoIndex.photos?.[item.id]
@@ -331,7 +332,7 @@ export async function onRequestGet({ params }) {
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p class="story-text">${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${landmarkSection}
-<section class="related" aria-labelledby="related-title"><p class="footer">${escapeHtml(t.tag)}</p><h2 id="related-title">${escapeHtml(t.relatedHeading)}</h2><p>${escapeHtml(t.relatedIntro)}</p><div class="related-grid">${relatedCards}</div><a class="region-back" href="/${lang}${REGION_PATH}">${escapeHtml(t.back)} ↗</a></section>
+${relatedSection}
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(lang === 'cs' ? 'Zpět na Europe Explorer' : lang === 'de' ? 'Zurück zu Europe Explorer' : lang === 'en' ? 'Back to Europe Explorer' : lang === 'es' ? 'Volver a Europe Explorer' : lang === 'fr' ? 'Retour à Europe Explorer' : lang === 'it' ? 'Torna a Europe Explorer' : 'Terug naar Europe Explorer')} ↗</a></footer>
 </div></body></html>`
