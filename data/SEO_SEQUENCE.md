@@ -1012,7 +1012,7 @@ První společně potvrzené destinace v pořadí výroby:
 997. Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím — HOTOVO
 998. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem — PSČ
 999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu — PSČ
-1000. Bundesrepublik Deutschland – hlavní stránka Německa jako evropské země a rozcestník pro německé regiony, města a turistické destinace
+1000. Bundesrepublik Deutschland – hlavní stránka Německa jako evropské země a rozcestník pro německé regiony, města a turistické destinace — HOTOVO
 1001. Freistaat Bayern – spolková země Německa s Mnichovem, Alpami, historickými městy, hrady a jezerní krajinou
 1002. Oberbayern – regionální rozcestník (vládní okrsek Bavorska)
 1003. Niederbayern – regionální rozcestník (vládní okrsek Bavorska)
