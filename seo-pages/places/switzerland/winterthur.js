@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
-const SITE='https://europe-explorer.org', SLUG='/places/switzerland/winterthur', DESTINATION_ID='ch-zurich', CENTER={lat:'47.3769',lon:'8.5417',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl'], COUNTRY_PATH='/places/switzerland'
+const SITE='https://europe-explorer.org', SLUG='/places/switzerland/winterthur', DESTINATION_ID='ch-winterthur', CENTER={lat:'47.4992',lon:'8.7290',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl'], COUNTRY_PATH='/places/switzerland'
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Winterthur%20-%20Stadtkirche%20IMG%204264.JPG?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Winterthur_-_Stadtkirche_IMG_4264.JPG',author:'Roland zh',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',width:3888,height:2592}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const COUNTRY={cs:'Švýcarsko',de:'Schweiz',en:'Switzerland',es:'Suiza',fr:'Suisse',it:'Svizzera',nl:'Zwitserland'}
