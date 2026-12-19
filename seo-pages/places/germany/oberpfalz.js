@@ -1,6 +1,6 @@
 import regionRegistry from '../../../data/geography/regions.json' with { type: 'json' }
 const SITE='https://europe-explorer.org',SLUG='/places/germany/oberpfalz',ID='de-oberpfalz',LANGS=['cs','de','en','es','fr','it','nl'],CENTER={lat:49.02,lon:12.10,zoom:8},REGION=regionRegistry.regions.find(x=>x.id===ID)
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Walhalla%20Luftaufnahme%20%282020%29.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Walhalla_Luftaufnahme_(2020).jpg',author:'Thomas Wolf (Der Wolf im Wald)',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Walhalla%20Luftaufnahme%20%282020%29.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Walhalla_Luftaufnahme_(2020).jpg',author:'HaSe',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const T={
   "cs": {
     "n": "Horní Falc (Regierungsbezirk Oberpfalz)",
