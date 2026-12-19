@@ -48418,6 +48418,60 @@
       "created_from": "SEO_SEQUENCE.md item 992; seven-language city landing page"
     },
     {
+      "id": "ch-fraumuenster",
+      "name": "Fraumünster",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/fraumuenster",
+      "source_file": "seo-pages/places/switzerland/fraumuenster.js",
+      "coordinates": {
+        "lat": 47.369742,
+        "lon": 8.541237
+      },
+      "parent_id": "ch-zurich",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fraumünster",
+        "de": "Fraumünster",
+        "en": "Fraumünster",
+        "es": "Fraumünster de Zúrich",
+        "fr": "Fraumünster de Zurich",
+        "it": "Fraumünster di Zurigo",
+        "nl": "Fraumünster Zürich"
+      },
+      "aliases": [
+        "Fraumünster Zürich",
+        "Fraumunster",
+        "Fraumünster Church",
+        "Fraumünster Abbey"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/experiences/fraumuenster-church/",
+        "https://www.zuerich.com/en/visit/attractions/fraumunster-art-history-and-divine-stained-glass-windows",
+        "https://reformiert-zuerich.ch/en/reformed-parish/churches/fraumuenster-en/discover/chagall/",
+        "https://reformiert-zuerich.ch/en/kirchgemeinde/kirchen/fraumuenster-en/discover/giacometti/",
+        "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Fraum%C3%BCnster_%2848722292847%29.jpg"
+      ],
+      "editorial_notes": "Samostatná památková stránka v lokálním landmark clusteru Zürichu. Fraumünster byl založen roku 853 králem Ludvíkem Němcem jako ženský klášter; abatyše měla dlouho právo razit městské mince. Kostel je znám pěti chórovými vitrážemi Marca Chagalla dokončenými 1970, jeho rozetou z roku 1978, oknem Augusta Giacomettiho z roku 1945, freskami Paula Bodmera v ambitu a kryptou s archeologickými pozůstatky a expozicí více než 1200 let dějin. Mapový bod 47.369742, 8.541237; zoom 17. Hero photo: Zürich - Fraumünster (48722292847).jpg, Fred Romero, Wikimedia Commons, CC BY 2.0. Zdroje: Switzerland Tourism, Zürich Tourism, reformiert-zuerich.ch, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 994; localized landmark landing page"
+    },
+    {
       "id": "ch-grossmunster",
       "name": "Grossmünster",
       "country_code": "CH",
