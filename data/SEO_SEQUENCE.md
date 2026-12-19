@@ -977,7 +977,7 @@ První společně potvrzené destinace v pořadí výroby:
 962. Altdorf – hlavní město kantonu Uri, historické centrum a slavný pomník Viléma Tella — HOTOVO
 963. Andermatt – významné celoroční horské středisko a výchozí bod k alpským průsmykům — HOTOVO
 964. Rütli (Grütli) – legendární louka spojovaná se vznikem Švýcarské konfederace nad Urnersee — PSČ
-965. Schöllenenschlucht a Teufelsbrücke – dramatická soutěska řeky Reuss a slavný Ďáblův most na historické gotthardské cestě
+965. Schöllenenschlucht a Teufelsbrücke – dramatická soutěska řeky Reuss a slavný Ďáblův most na historické gotthardské cestě — HOTOVO
 966. Gotthardpass a Tremola – historický alpský průsmyk a slavná dlážděná serpentinová silnice
 967. Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera — PSČ
 968. Tellskapelle a Tellsplatte – historická kaple a skalní plošina spojené s legendou o Vilémovi Tellovi — PSČ
