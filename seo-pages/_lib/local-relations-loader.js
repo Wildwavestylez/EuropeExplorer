@@ -54,6 +54,7 @@ const loaders = {
   "ch-rheinfall": () => import("../../data/geography/local-relations/ch-rheinfall.json", { with: { type: "json" } }),
   "ch-rigi": () => import("../../data/geography/local-relations/ch-rigi.json", { with: { type: "json" } }),
   "ch-unesco-biosphaere-entlebuch": () => import("../../data/geography/local-relations/ch-unesco-biosphaere-entlebuch.json", { with: { type: "json" } }),
+  "ch-verenaschlucht-einsiedelei-st-verena": () => import("../../data/geography/local-relations/ch-verenaschlucht-einsiedelei-st-verena.json", { with: { type: "json" } }),
   "ch-verkehrshaus": () => import("../../data/geography/local-relations/ch-verkehrshaus.json", { with: { type: "json" } }),
   "ch-vierwaldstaettersee": () => import("../../data/geography/local-relations/ch-vierwaldstaettersee.json", { with: { type: "json" } }),
   "ch-zytglogge": () => import("../../data/geography/local-relations/ch-zytglogge.json", { with: { type: "json" } }),

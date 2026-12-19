@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "ch-olten",
+      "name": "Olten",
+      "route": "/places/switzerland/olten",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3519,
+        "lon": 7.9062
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olten",
+        "de": "Olten",
+        "en": "Olten",
+        "es": "Olten",
+        "fr": "Olten",
+        "it": "Olten",
+        "nl": "Olten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-porrentruy",
       "name": "Porrentruy",
       "route": "/places/switzerland/porrentruy",
