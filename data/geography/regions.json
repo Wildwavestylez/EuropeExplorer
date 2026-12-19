@@ -1,7 +1,7 @@
 {
-  "registry_version": 974,
+  "registry_version": 975,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "supported_languages": [
     "cs",
     "de",
@@ -3461,6 +3461,62 @@
       "indexing_status": "unknown",
       "route": "/places/switzerland/kanton-jura",
       "source_file": "seo-pages/places/switzerland/kanton-jura.js"
+    },
+    {
+      "id": "de-bayern",
+      "name": "Freistaat Bayern",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bavorsko",
+        "de": "Bayern",
+        "en": "Bavaria",
+        "es": "Baviera",
+        "fr": "Bavière",
+        "it": "Baviera",
+        "nl": "Beieren"
+      },
+      "aliases": [
+        "Bayern",
+        "Bavaria",
+        "Baviera",
+        "Bavière",
+        "Beieren",
+        "Freistaat Bayern",
+        "Free State of Bavaria"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          8.97,
+          47.27,
+          13.84,
+          50.56
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země Německa, největší podle rozlohy. Mnichov je hlavním městem. Sedm vládních okrsků: Oberbayern, Niederbayern, Oberpfalz, Oberfranken, Mittelfranken, Unterfranken a Schwaben. Hlavní krajinné a kulturní motivy: Franky a jejich historická města, Dunaj, Bavorský les, švábská krajina, Allgäu, jezera pod Alpami a Zugspitze. Mapa je celostátní rozcestník, nikoli tvrzení o úplném pokrytí POI. Mapový střed 48.15, 11.55, zoom 7. Hero fotografie Lake Eibsee and Zugspitze.jpg, Sameed Tehami, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bayern.de/der-freistaat/the-free-state-of-bavaria/ ; https://www.statistik.bayern.de/mam/produkte/jahrbuch/z22011_202600_bayern_kompakt_2026.pdf ; https://bavaria.travel/guide/ ; https://www.schloesser.bayern.de/deutsch/service/tourismus/Besucherinformation2026.pdf ; https://commons.wikimedia.org/wiki/File:Lake_Eibsee_and_Zugspitze.jpg",
+      "created_from": "SEO_SEQUENCE item 1001; seven-language Bavaria regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bayern",
+      "source_file": "seo-pages/places/germany/bayern.js"
     }
   ]
 }
