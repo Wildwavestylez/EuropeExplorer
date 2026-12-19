@@ -52,6 +52,29 @@
   ],
   "destinations": [
     {
+      "id": "ch-saentis",
+      "name": "Säntis",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/saentis",
+      "source_file": "seo-pages/places/switzerland/saentis.js",
+      "coordinates": { "lat": 47.2496, "lon": 9.3437 },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": { "cs": "Säntis", "de": "Säntis", "en": "Säntis", "es": "Säntis", "fr": "Säntis", "it": "Säntis", "nl": "Säntis" },
+      "aliases": ["Säntis", "Santis", "Säntis summit", "Säntisgipfel", "Alpstein"],
+      "sources": ["https://www.myswitzerland.com/en-ch/experiences/saentis-cable-car/", "https://www.myswitzerland.com/en-us/destinations/saentis/", "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/saentis-1638/mountain-hiking/", "https://saentis.swiss/en/experience/cablecar/", "https://commons.wikimedia.org/wiki/File:S%C3%A4ntis_Bergstation_und_Gipfel_20210812.jpg"],
+      "editorial_notes": "Samostatná globální přírodní destinace: Säntis, nejvyšší vrchol masivu Alpstein ve východním Švýcarsku (2 502 m), na styku kantonů Appenzell Ausserrhoden, Appenzell Innerrhoden a St. Gallen. První meteorologická stanice byla instalována roku 1882; lanovka Schwägalp–Säntis otevřela přístup na vrchol v roce 1935 a za přibližně 10 minut překonává 1 122 m převýšení. Za jasna jsou viditelné Švýcarsko, Německo, Rakousko, Lichtenštejnsko, Francie a Itálie. Mapový bod vrcholu 47.2496, 9.3437; výřez zoom 13. Hero fotografie: Säntis Bergstation und Gipfel 20210812.jpg, Daniel Kraft (Domob), Wikimedia Commons, CC BY-SA 3.0, 1280×836 thumbnail. Zdroje: Switzerland Tourism, Swiss Alpine Club, Säntis Cable Car, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 937; seven-language natural destination landing page"
+    },
+
+    {
       "id": "at-abtenau",
       "name": "Abtenau",
       "country_code": "AT",
