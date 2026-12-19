@@ -1,7 +1,7 @@
 {
-  "registry_version": 1182,
+  "registry_version": 1183,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-19T03:00:00Z",
+  "updated_at": "2026-12-19",
   "supported_languages": [
     "cs",
     "de",
@@ -45481,6 +45481,60 @@
         "https://commons.wikimedia.org/wiki/File:Rigi_-_Queen_of_the_Mountains.jpg"
       ],
       "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Rigi leží ve středním Švýcarsku mezi Vierwaldstättersee, Zugersee a Lauerzersee; vrchol Rigi Kulm dosahuje 1 797 m. Historická horská železnice Vitznau–Rigi zahájila provoz 21. května 1871 jako první horská ozubnicová železnice v Evropě; přístup je také z Arth-Goldau a lanovkou z Weggis. Reprezentativní bod vrcholové oblasti 47.0553, 8.4854, zoom 14. Hero foto Rigi - Queen of the Mountains.jpg, Wikimedia Commons; ověřit přesnou autorskou atribuci a licenci na stránce souboru před publikací. Zdroje: Rigi Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globální nearest-eight a zapojit do lokálního landmarks graph."
+    },
+    {
+      "id": "ch-vierwaldstaettersee",
+      "name": "Vierwaldstättersee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/vierwaldstaettersee",
+      "source_file": "seo-pages/places/switzerland/vierwaldstaettersee.js",
+      "coordinates": {
+        "lat": 46.9794,
+        "lon": 8.4748
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lucernské jezero",
+        "de": "Vierwaldstättersee",
+        "en": "Lake Lucerne",
+        "es": "Lago de Lucerna",
+        "fr": "Lac des Quatre-Cantons",
+        "it": "Lago dei Quattro Cantoni",
+        "nl": "Vierwoudstrekenmeer"
+      },
+      "aliases": [
+        "Vierwaldstättersee",
+        "Lake Lucerne",
+        "Lucerne Lake",
+        "Lac des Quatre-Cantons",
+        "Lago dei Quattro Cantoni",
+        "Vierwoudstrekenmeer"
+      ],
+      "sources": [
+        "https://www.lakelucerne.ch/en/region-lake-lucerne/lake-lucerne/",
+        "https://www.myswitzerland.com/en-gb/destinations/lake-lucerne/",
+        "https://www.myswitzerland.com/en-ch/experiences/boat-cruises-on-lake-lucerne/",
+        "https://commons.wikimedia.org/wiki/File:Vierwaldst%C3%A4ttersee_with_Mountain_Panorama.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní/jezerní landmark destinace pod Luzernem v lokálním clusteru, ne globální městská destinace. Lucernské jezero leží na území kantonů Luzern, Uri, Schwyz, Nidwalden a Obwalden; plocha cca 114 km², hladina 433 m n. m., max. hloubka 214 m. Členitá fjordová krajina vznikla ledovcovou činností na konci poslední doby ledové. Historicky důležitá vodní dopravní osa obchodu přes Gotthard; dnes lodní linky propojují Luzern, Weggis, Vitznau, Beckenried, Brunnen a Flüelen s horskými železnicemi na Rigi a Pilatus. Reprezentativní bod jezero mezi Luzernem a Vitznau 46.9794, 8.4748; mapový zoom 11. Hero fotografie Vierwaldstättersee with Mountain Panorama.jpg, PhilippTillmann99, Wikimedia Commons, CC BY-SA 4.0, originál 2048×1536. Zdroje: Lake Lucerne region, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globální nearest-eight a zapojit do lokálního landmarks graph."
     }
   ],
   "version": 1120
