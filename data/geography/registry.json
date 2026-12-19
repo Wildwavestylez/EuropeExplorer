@@ -1,7 +1,7 @@
 {
-  "registry_version": 1227,
+  "registry_version": 1228,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "supported_languages": [
     "cs",
     "de",
@@ -17,7 +17,8 @@
     "CZ",
     "IT",
     "SK",
-    "VA"
+    "VA",
+    "DE"
   ],
   "destination_types": [
     "archaeological_site",
@@ -48680,6 +48681,55 @@
         "https://commons.wikimedia.org/wiki/File:Winterthur_-_Stadtkirche_IMG_4264.JPG"
       ],
       "editorial_notes": "Významné město kantonu Zürich, známé souvislou pěší zónou historického centra, Stadtkirche (doložena 1180, po požáru 1244 přestavěna), průmyslovým dědictvím, muzei, vilami a zahradami. Technorama je interaktivní vědecké centrum. Římské Vitudurum připomíná starší osídlení. Reprezentativní mapový bod 47.4992, 8.7290, zoom 16. Hero fotografie Stadtkirche Winterthur IMG 4264.JPG, Roland zh, Wikimedia Commons, CC BY-SA 3.0. Zdroje Switzerland Tourism a Wikimedia Commons."
+    },
+    {
+      "id": "de-altötting",
+      "name": "Altötting",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/altötting",
+      "source_file": "seo-pages/places/germany/altötting.js",
+      "coordinates": {
+        "lat": 48.2264,
+        "lon": 12.6764
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altötting",
+        "de": "Altötting",
+        "en": "Altötting",
+        "es": "Altötting",
+        "fr": "Altötting",
+        "it": "Altötting",
+        "nl": "Altötting"
+      },
+      "aliases": [
+        "Altötting",
+        "Altoetting",
+        "Altötting, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.altoetting.de/en/tourism-altoetting/explore-and-experience/city-history/",
+        "https://www.altoetting.de/en/tourism-altoetting/pilgrimage/pilgrimage-site/",
+        "https://www.altoetting.de/en/tourism-altoetting/chapel-of-grace-1/",
+        "https://commons.wikimedia.org/wiki/File:Alt%C3%B6tting_Gnadenkapelle.jpg"
+      ],
+      "editorial_notes": "Významné poutní město v Horním Bavorsku; v roce 748 doloženo jako Autingas, karolinské sídlo krále Karlmanna od roku 865. Historické Kapellplatz s osmibokou Gnadenkapelle, gotickou Černou Madonou (přišla kolem 1330), kolegiátním kostelem sv. Filipa a Jakuba a barokními sakrálními stavbami. Poutní centrum od 1489; Schatzkammer uchovává Goldene Rössl z roku 1404; kapucínský kostel sv. Konráda a jeho hrob jako druhé poutní místo. Reprezentativní mapový bod 48.2264, 12.6764, zoom 16. Hero fotografie Altötting Gnadenkapelle.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský turistický portál a Wikimedia Commons."
     }
   ],
   "version": 1220
