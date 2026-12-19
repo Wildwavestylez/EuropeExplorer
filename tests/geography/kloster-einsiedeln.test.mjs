@@ -51,7 +51,7 @@ test("Einsiedeln hub and its local landmark navigation link to Kloster Einsiedel
  for(const lang of locales){
   const section=await (await import("../../seo-pages/_lib/local-cluster-discovery.js")).localLandmarkDiscoveryHtml(lang,"ch-einsiedeln");
   assert.ok(section.includes("/"+lang+route),lang+" hub link to Kloster Einsiedeln");
-  assert.ok(section.includes("Kloster Einsiedeln_-_Rhine_Falls.jpg"),lang+" verified Kloster Einsiedeln card photo");
+  assert.ok(section.includes("Einsiedeln_abbey_near.jpg"),lang+" verified Kloster Einsiedeln card photo");
   assert.ok(section.includes("Audrius Meskauskas"),lang+" image attribution");
   assert.ok(section.includes("CC BY-SA 3.0"),lang+" image license");
  }
