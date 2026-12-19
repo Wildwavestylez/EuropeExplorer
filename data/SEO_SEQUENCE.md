@@ -897,7 +897,7 @@ První společně potvrzené destinace v pořadí výroby:
 882. Schloss Wyher – vodní zámek s historickým areálem u Ettiswilu — PSČ
 883. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou — PSČ
 884. Neuchâtel – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami — HOTOVO
-885. La Chaux-de-Fonds – hodinářské město UNESCO a rodiště Le Corbusiera
+885. La Chaux-de-Fonds – hodinářské město UNESCO a rodiště Le Corbusiera — HOTOVO
 886. Le Locle – historické hodinářské město UNESCO
 887. Le Landeron – zachovalé středověké městečko s historickým centrem — PSČ
 888. Boudry – historické město s hradem a vinařskou tradicí — PSČ
