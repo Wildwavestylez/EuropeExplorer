@@ -105,6 +105,7 @@ const loaders = {
   "sk-premonstratsky-klaster-jasov": () => import("../../data/geography/local-relations/sk-premonstratsky-klaster-jasov.json", { with: { type: "json" } }),
   "sk-turniansky-hrad": () => import("../../data/geography/local-relations/sk-turniansky-hrad.json", { with: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { with: { type: "json" } }),
+  "ch-lowendenkmal": () => import("../../data/geography/local-relations/ch-lowendenkmal.json", { with: { type: "json" } }),
   "ch-kapellbruecke-wasserturm": () => import("../../data/geography/local-relations/ch-kapellbruecke-wasserturm.json", { with: { type: "json" } }),
 };
 
