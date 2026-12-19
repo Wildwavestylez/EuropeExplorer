@@ -1,5 +1,5 @@
 {
-  "registry_version": 1195,
+  "registry_version": 1196,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -46382,6 +46382,58 @@
         "St Gallen, Switzerland"
       ],
       "editorial_notes": "Samostatná městská destinace a hlavní město kantonu St. Gallen; historický klášterní areál UNESCO, barokní katedrála a knihovna, barevné arkýře starého města a textilní dědictví. Mapa zaměřena na Stiftsbezirk. Historie poustevny Galluse tradičně datována kolem roku 612; klášterní areál UNESCO od roku 1983. Zdroje: St.Gallen-Bodensee Tourismus https://st.gallen-bodensee.ch/en/region/st-gallen.html ; Switzerland Tourism https://www.myswitzerland.com/en-us/destinations/stgallen/ ; UNESCO details and abbey site https://st.gallen-bodensee.ch/en/discover/history-and-culture/unesco-world-cultural-heritage-site.html. Hero image: Jakub Hałun, Wikimedia Commons, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Abbey_of_Saint_Gall,_St._Gallen_in_Switzerland,_20250502_1512_8632.jpg."
+    },
+    {
+      "id": "ch-rapperswil-jona",
+      "name": "Rapperswil-Jona",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/rapperswil-jona",
+      "source_file": "seo-pages/places/switzerland/rapperswil-jona.js",
+      "coordinates": {
+        "lat": 47.2273,
+        "lon": 8.8165
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rapperswil-Jona",
+        "de": "Rapperswil-Jona",
+        "en": "Rapperswil-Jona",
+        "es": "Rapperswil-Jona",
+        "fr": "Rapperswil-Jona",
+        "it": "Rapperswil-Jona",
+        "nl": "Rapperswil-Jona"
+      },
+      "aliases": [
+        "Rapperswil",
+        "Jona",
+        "Rosenstadt",
+        "Rose town",
+        "Rapperswil-Jona, St. Gallen, Switzerland"
+      ],
+      "sources": [
+        "https://www.rapperswil-jona.ch/geschichtefs",
+        "https://www.myswitzerland.com/en-ch/destinations/rapperswil-jona/",
+        "https://www.dieschweizerschloesser.ch/en/our-castles/rapperswil-castle",
+        "https://www.rapperswil-zuerichsee.ch/de/rapperswil-jona-entdecken",
+        "https://commons.wikimedia.org/wiki/File:Rapperswil-SG.jpg"
+      ],
+      "editorial_notes": "Independent city destination on the rocky peninsula at upper Lake Zurich, canton St. Gallen. Rapperswil and Jona reunited in 2007 after over 200 years as separate municipalities. Counts of Rapperswil founded castle and town in the first half of the 13th century; three-towered castle and historic core define the peninsula. Castle and town were destroyed in 1350 in conflict with Zurich and later came under Habsburg rule. Known as Rosenstadt / Town of Roses, with rose gardens and lakeside promenade; also local town museum and Lake Zurich boat links. Map centre: historic centre, castle and St. John's Church, 47.2273,8.8165 zoom 16. Hero photo Rapperswil-SG.jpg by Roland Zumbuehl, Wikimedia Commons, CC BY 3.0. Sources: city history, Switzerland Tourism, Schweizer Schlösser, regional tourism portal and Wikimedia Commons."
     }
   ],
   "version": 1121
