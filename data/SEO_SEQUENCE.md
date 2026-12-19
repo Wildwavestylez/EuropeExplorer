@@ -1009,7 +1009,7 @@ První společně potvrzené destinace v pořadí výroby:
 994. Fraumünster – historický kostel v Zürichu proslulý vitrážemi Marca Chagalla a Augusta Giacomettiho; podstránka Zürichu — HOTOVO
 995. Kunsthaus Zürich – významné muzeum umění s rozsáhlými sbírkami od starého po moderní umění; podstránka Zürichu — HOTOVO
 996. Schweizerisches Nationalmuseum – národní muzeum švýcarských dějin a kultury v historické budově u hlavního nádraží; podstránka Zürichu — HOTOVO
-997. Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
+997. Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím — HOTOVO
 998. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem — PSČ
 999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu — PSČ
 1000. Bundesrepublik Deutschland – hlavní stránka Německa jako evropské země a rozcestník pro německé regiony, města a turistické destinace
