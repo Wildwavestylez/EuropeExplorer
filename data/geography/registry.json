@@ -1,5 +1,5 @@
 {
-  "registry_version": 1216,
+  "registry_version": 1217,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47753,6 +47753,57 @@
         "https://commons.wikimedia.org/wiki/File:Sion_panorama.jpg"
       ],
       "editorial_notes": "Sion (německy Sitten), hlavní město kantonu Valais, v údolí Rhôny pod dvojicí návrší Valère a Tourbillon. Oblast osídlena od doby kamenné; menhiry a keltská pohřebiště. Valère: opevněné sídlo katedrální kapituly, bazilika budovaná od 12. století, varhany cca 1390, jedny z nejstarších stále hratelných. Tourbillon: biskupský hrad z konce 13. století, zničen požárem 1788, dnes ruiny. Historické centrum s Notre-Dame-du-Glarier, Tour des Sorciers a vinicemi; tradiční zavlažovací kanály bisses. Mapový bod 46.2339, 7.3639, zoom 16. Hero fotografie Sion panorama.jpg, Tiia Monto, Wikimedia Commons CC BY-SA 3.0. Zdroje: Switzerland Tourism, Sion Tourisme, Valais Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "ch-zermatt",
+      "name": "Zermatt",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/zermatt",
+      "source_file": "seo-pages/places/switzerland/zermatt.js",
+      "coordinates": {
+        "lat": 46.0207,
+        "lon": 7.7491
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zermatt",
+        "de": "Zermatt",
+        "en": "Zermatt",
+        "es": "Zermatt",
+        "fr": "Zermatt",
+        "it": "Zermatt",
+        "nl": "Zermatt"
+      },
+      "aliases": [
+        "Zermatt",
+        "Zermatt Switzerland",
+        "Zermatt Matterhorn",
+        "Zermatt Valais"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-us/destinations/zermatt/",
+        "https://zermatt.swiss/en/plan-book/arrival",
+        "https://www.valais.ch/en/destinations/zermatt-matterhorn/zermatt",
+        "https://www.gornergrat.ch/en/stories/what-is-the-gornergrat",
+        "https://commons.wikimedia.org/wiki/File:Matterhorn,_Zermatt.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve švýcarském kantonu Valais v horním Mattertalu; bezautomobilové alpské letovisko pod Matterhornem. První výstup na Matterhorn se uskutečnil 14. července 1865 a skončil tragédií; výrazně ovlivnil historii alpinismu. Zermatt je výchozím místem Gornergratbahn, 33minutové zubačkové železnice na vyhlídkový hřeben s panoramatem ledovců a čtyřtisícových vrcholů. Běžná auta smějí pouze do Täsch, odkud pokračuje kyvadlový vlak asi 12 minut. Mapový bod historického centra 46.0207, 7.7491, zoom 16. Hero fotografie Matterhorn, Zermatt.jpg, Mikhail Hanief, Wikimedia Commons, CC BY-SA 4.0, thumbnail 1280×854. Zdroje: Switzerland Tourism, Zermatt Tourism, Valais Tourism, Gornergrat Railway, Wikimedia Commons."
     }
   ],
   "version": 1126
