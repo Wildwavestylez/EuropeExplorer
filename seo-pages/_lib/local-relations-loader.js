@@ -50,6 +50,7 @@ const loaders = {
   "ch-palais-des-nations-broken-chair": () => import("../../data/geography/local-relations/ch-palais-des-nations-broken-chair.json", { with: { type: "json" } }),
   "ch-pilatus": () => import("../../data/geography/local-relations/ch-pilatus.json", { with: { type: "json" } }),
   "ch-rigi": () => import("../../data/geography/local-relations/ch-rigi.json", { with: { type: "json" } }),
+  "ch-vierwaldstaettersee": () => import("../../data/geography/local-relations/ch-vierwaldstaettersee.json", { with: { type: "json" } }),
   "ch-verkehrshaus": () => import("../../data/geography/local-relations/ch-verkehrshaus.json", { with: { type: "json" } }),
   "ch-zytglogge": () => import("../../data/geography/local-relations/ch-zytglogge.json", { with: { type: "json" } }),
   "cz-jaromerice-zamek": () => import("../../data/geography/local-relations/cz-jaromerice-zamek.json", { with: { type: "json" } }),
