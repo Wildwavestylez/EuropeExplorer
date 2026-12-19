@@ -1,5 +1,5 @@
 {
-  "registry_version": 1223,
+  "registry_version": 1224,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -48311,6 +48311,60 @@
       ],
       "editorial_notes": "Významná středověká vodní pevnost na skalnatém ostrůvku u Veytaux mezi Montreux a Villeneuve. První písemná zmínka 1150; poloha kontrolovala cestu k průsmyku Great St Bernard a Via Francigena. Savojské období do 1536, poté bernská správa, od 1798 kanton Vaud. François Bonivard byl vězněn šest let; Lord Byron napsal The Prisoner of Chillon roku 1816. Souřadnice 46.4142, 6.9270, zoom 16. Hero photo Château de Chillon.jpg, PZim, Wikimedia Commons, CC BY-SA 3.0. Zdroje Château de Chillon official history, castle page, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 984; seven-language landmark landing page"
+    },
+    {
+      "id": "ch-zug",
+      "name": "Zug",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/zug",
+      "source_file": "seo-pages/places/switzerland/zug.js",
+      "coordinates": {
+        "lat": 47.1668,
+        "lon": 8.5155
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zug",
+        "de": "Zug",
+        "en": "Zug",
+        "es": "Zug",
+        "fr": "Zoug",
+        "it": "Zugo",
+        "nl": "Zug"
+      },
+      "aliases": [
+        "Zug",
+        "Zugo",
+        "Zoug",
+        "Zug Switzerland",
+        "Zug Canton",
+        "Zug Old Town",
+        "Zytturm",
+        "Zug Castle"
+      ],
+      "sources": [
+        "https://www.zug-tourismus.ch/en/sights-old-town/",
+        "https://www.zug-tourismus.ch/en/zytturm/",
+        "https://www.myswitzerland.com/en-us/destinations/zug/",
+        "https://commons.wikimedia.org/wiki/File:City_of_zug_oldtown_zytturm_%E8%80%81%E9%95%87.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a hlavní město kantonu Zug na severovýchodním břehu jezera Zug. Historické staré město s 52 m Zytturm, který býval součástí opevnění a branou; astronomický ciferník ukazuje den, měsíc, fázi Měsíce a přestupný rok. Landsgemeindeplatz, Burg Zug (historické muzeum), pozdně gotický kostel St. Oswald, promenáda a přístav u jezera, třešňová tradice a známé západy slunce. Reprezentativní mapový bod starého města 47.1668, 8.5155, zoom 16. Hero fotografie City of zug oldtown zytturm 老镇.jpg, LohriPR, Wikimedia Commons, CC BY-SA 3.0. Zdroje Zug Tourismus, Switzerland Tourism a Wikimedia Commons."
     }
   ],
   "version": 1220
