@@ -887,7 +887,7 @@ První společně potvrzené destinace v pořadí výroby:
 872. Pilatus – ikonický horský masiv a vyhlídková oblast nad Luzernem — HOTOVO
 873. Rigi – slavná panoramatická hora nad Lucernským jezerem — HOTOVO
 874. Vierwaldstättersee – Lucernské jezero a jeho ikonická jezerní krajina — HOTOVO
-875. UNESCO Biosphäre Entlebuch – biosférická rezervace UNESCO s rašeliništi, krasem a horskou krajinou
+875. UNESCO Biosphäre Entlebuch – biosférická rezervace UNESCO s rašeliništi, krasem a horskou krajinou — HOTOVO
 876. Sörenberg a Brienzer Rothorn – horská oblast s panoramatickými výhledy a historickou ozubnicovou železnicí — PSČ
 877. Sempachersee – jezero s historickými sídly a přírodní krajinou — PSČ
 878. Baldeggersee – chráněná jezerní krajina a významná přírodní oblast — PSČ
