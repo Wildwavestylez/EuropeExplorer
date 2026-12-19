@@ -45429,6 +45429,58 @@
         "https://commons.wikimedia.org/wiki/File:2017-05-04_View_from_Mount_Pilatus.jpg"
       ],
       "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Pilatus je horský masiv nad Vierwaldstättersee; nejvyšší bod Tomlishorn dosahuje 2 128 m. Významná vyhlídková oblast s historickou ozubnicovou železnicí Alpnachstad–Pilatus Kulm (otevřena 1889, max. sklon kolem 48 %) a lanovkami z Kriens přes Fräkmüntegg. Místní legendy spojovaly horu s draky a Pontiem Pilátem. Reprezentativní mapový bod vrcholové oblasti 46.9794, 8.2536, zoom 15. Hero foto: 2017-05-04 View from Mount Pilatus.jpg, Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Pilatus Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globálního nearest-eight a zapojit do lokálního landmarks graph."
+    },
+    {
+      "id": "ch-rigi",
+      "name": "Rigi",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/rigi",
+      "source_file": "seo-pages/places/switzerland/rigi.js",
+      "coordinates": {
+        "lat": 47.0553,
+        "lon": 8.4854
+      },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rigi",
+        "de": "Rigi",
+        "en": "Mount Rigi",
+        "es": "Monte Rigi",
+        "fr": "Mont Rigi",
+        "it": "Monte Rigi",
+        "nl": "Rigi"
+      },
+      "aliases": [
+        "Rigi",
+        "Mount Rigi",
+        "Rigi Kulm",
+        "Queen of the Mountains",
+        "Regina Montium"
+      ],
+      "sources": [
+        "https://www.rigi.ch/en/about-us/history/history-of-the-first-mountain-railway-of-europe",
+        "https://www.myswitzerland.com/en-gb/destinations/rigi/",
+        "https://commons.wikimedia.org/wiki/File:Rigi_-_Queen_of_the_Mountains.jpg"
+      ],
+      "editorial_notes": "Samostatná horská přírodní destinace a landmark cluster Luzernu. Rigi leží ve středním Švýcarsku mezi Vierwaldstättersee, Zugersee a Lauerzersee; vrchol Rigi Kulm dosahuje 1 797 m. Historická horská železnice Vitznau–Rigi zahájila provoz 21. května 1871 jako první horská ozubnicová železnice v Evropě; přístup je také z Arth-Goldau a lanovkou z Weggis. Reprezentativní bod vrcholové oblasti 47.0553, 8.4854, zoom 14. Hero foto Rigi - Queen of the Mountains.jpg, Wikimedia Commons; ověřit přesnou autorskou atribuci a licenci na stránce souboru před publikací. Zdroje: Rigi Bahnen, Switzerland Tourism, Wikimedia Commons. Samostatná lokální landmark page pod ch-luzern; vyřadit z globální nearest-eight a zapojit do lokálního landmarks graph."
     }
   ],
   "version": 1120
