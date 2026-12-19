@@ -1,5 +1,5 @@
 {
-  "registry_version": 1191,
+  "registry_version": 1192,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -21181,6 +21181,56 @@
         "Delémont, Schweiz"
       ],
       "editorial_notes": "Samostatná městská landing page pro hlavní město kantonu Jura ve francouzsky mluvící severozápadní části Švýcarska. Městská privilegia udělena roku 1289; historické centrum se dvěma branami Porte de Porrentruy a Porte-au-Loup, figurálními kašnami, kostelem Saint-Marcel a bývalým zámkem knížecích biskupů. V bývalém soudu a vězení dnes sídlí juraský parlament. Vorbourgská kaple nabízí výhled na město a údolí Birs. Reprezentativní mapový bod: historické centrum, 47.3647,7.3445, zoom 16. Hero fotografie: B-Delemont-Porte-de-Porrentruy.jpg, Roland Zumbuehl, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.delemont.ch/fr/Tourisme-culture-et-loisirs/Visiter/Vieille-Ville/Vieille-Ville.html ; https://www.myswitzerland.com/en-gb/destinations/delemont/ ; https://www.j3l.ch/en/Z10777/ ; https://commons.wikimedia.org/wiki/File:B-Delemont-Porte-de-Porrentruy.jpg"
+    },
+    {
+      "id": "ch-engelberg",
+      "name": "Engelberg",
+      "country_code": "CH",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/engelberg",
+      "source_file": "seo-pages/places/switzerland/engelberg.js",
+      "coordinates": {
+        "lat": 46.8198,
+        "lon": 8.4074
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Engelberg",
+        "de": "Engelberg",
+        "en": "Engelberg",
+        "es": "Engelberg",
+        "fr": "Engelberg",
+        "it": "Engelberg",
+        "nl": "Engelberg"
+      },
+      "aliases": [
+        "Engelberg Obwalden",
+        "Engelberg monastery village",
+        "Engelberg Titlis"
+      ],
+      "sources": [
+        "https://www.engelberg.ch/en/facts-figures/",
+        "https://www.engelberg.ch/en/media-en/texts-about-engelberg/texts-about-engelberg/",
+        "https://www.engelberg.ch/en/all-year-around/culture-traditions/benediktine-monastery/",
+        "https://www.myswitzerland.com/en-nz/destinations/engelberg/",
+        "https://commons.wikimedia.org/wiki/File:A_Kloster_Engelberg.jpg"
+      ],
+      "editorial_notes": "Engelberg municipality and monastery village in canton Obwalden, central Switzerland, about 1,000 m elevation in high Alpine valley. Benedictine monastery founded by Konrad von Sellenbüren in 1120, still active cultural/spiritual center; current Baroque abbey complex after 1729 fire. Titlis (3,020 m resort summit, official tourism) and Hahnen dominate valley; Brunni sunny hiking area, Fürenalp viewpoint. Seasonal winter skiing/cross-country/snow walks, summer hiking. Focus center at abbey/village core 46.8198,8.4074, zoom 15. Sources Engelberg tourism, Switzerland Tourism, Wikimedia Commons photo A Kloster Engelberg by W. Bulach CC BY-SA 4.0."
     },
     {
       "id": "ch-fondation-beyeler",
