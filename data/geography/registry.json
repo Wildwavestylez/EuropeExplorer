@@ -1,5 +1,5 @@
 {
-  "registry_version": 1192,
+  "registry_version": 1193,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -23711,6 +23711,59 @@
         "Thun, Switzerland"
       ],
       "editorial_notes": "Samostatná městská landing page pro historické město Thun na západním konci Thunského jezera, kde Aare odtéká směrem k Bernu; reprezentativní bod starého města/Rathausplatz 46.7512, 7.6217, map zoom 16. Hlavní dominantou je Schloss Thun, mohutná věž vybudovaná kolem 1200 za Zähringů; historické centrum je známé vyvýšenými chodníky v Obere Hauptgasse, mosty přes Aare a Schadauparkem s Thun-Panorama. Texty ve všech sedmi jazycích, samostatná city route, globální nearest-eight. Hero image: Rathausplatz (Thun).jpg, Einaz80, Wikimedia Commons, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Rathausplatz_(Thun).jpg. Faktické zdroje: Switzerland Tourism https://www.myswitzerland.com/en-ch/destinations/thun/ ; Thun Tourism https://www.thunersee.ch/en/destinations/lake-thun/city-of-thun ; Switzerland Tourism castle info https://www.myswitzerland.com/en-ch/experiences/thun-castle/."
+    },
+    {
+      "id": "ch-titlis",
+      "name": "Titlis",
+      "country_code": "CH",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/titlis",
+      "source_file": "seo-pages/places/switzerland/titlis.js",
+      "coordinates": {
+        "lat": 46.7721,
+        "lon": 8.4253
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Titlis",
+        "de": "Titlis",
+        "en": "Titlis",
+        "es": "Titlis",
+        "fr": "Titlis",
+        "it": "Titlis",
+        "nl": "Titlis"
+      },
+      "aliases": [
+        "Mount Titlis",
+        "Titlis mountain",
+        "Titlis glacier",
+        "Titlis summit",
+        "Klein Titlis",
+        "Titlis Engelberg"
+      ],
+      "sources": [
+        "https://www.titlis.ch/en/destinations/titlis",
+        "https://www.titlis.ch/en/activities/titlis-cliff-walk",
+        "https://www.engelberg.ch/en/cable-cars/titlis",
+        "https://www.myswitzerland.com/en-us/experiences/europes-highest-suspension-bridge/",
+        "https://commons.wikimedia.org/wiki/File:Titlis_-_panoramio.jpg"
+      ],
+      "editorial_notes": "Independent high Alpine natural destination in the Uri Alps, Switzerland, summit elevation 3,238 m. Tourist summit and cableway terminus at 3,020 m, reached from Engelberg by TITLIS Xpress via Trübsee and Stand, then rotating TITLIS Rotair (about 30 minutes from valley). Attractions include glacier cave, Ice Flyer, snow/glacier experience and Titlis Cliff Walk suspension bridge at 3,041 m. Cliff Walk is 100 m long, 1 m wide, crosses the south face and is Europe's highest suspension bridge. Access and operation are weather/maintenance dependent. Representative summit coordinates 46.7721,8.4253 zoom 13. Hero photo Titlis - panoramio.jpg, author pj soans, Wikimedia Commons, CC BY-SA 3.0. Sources: official TITLIS, Engelberg Tourism, Switzerland Tourism and Commons."
     },
     {
       "id": "ch-unesco-biosphaere-entlebuch",
