@@ -45332,6 +45332,37 @@
       ],
       "editorial_notes": "Samostatná landmark landing page pod Luzernem. Monument v lokalitě Wey, Luzern; reprezentativní souřadnice 47.0584, 8.31111, map zoom 18. Vznik z iniciativy Karla Pfyffera von Altishofen, návrh Bertela Thorvaldsena, kamenická realizace Lukase Ahorna, dokončeno 1821; připomíná švýcarské gardisty padlé při útoku na Tuilerijský palác 10. srpna 1792. Hero fotografie Whole Lion Monument, Lucerne, Switzerland 2024.jpg od Marco Del Torchio 95, CC0 1.0. Lokální cluster Luzern / landmarks nearest-eight, bez zapojení do globální sítě."
     }
+    ,
+    {
+      "id": "ch-verkehrshaus",
+      "name": "Verkehrshaus der Schweiz",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/verkehrshaus-der-schweiz",
+      "source_file": "seo-pages/places/switzerland/verkehrshaus-der-schweiz.js",
+      "coordinates": { "lat": 47.0521, "lon": 8.3359 },
+      "parent_id": "ch-luzern",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Verkehrshaus der Schweiz",
+        "de": "Verkehrshaus der Schweiz",
+        "en": "Swiss Museum of Transport",
+        "es": "Museo Suizo del Transporte",
+        "fr": "Musée suisse des transports",
+        "it": "Museo svizzero dei trasporti",
+        "nl": "Zwitserse Verkehrshaus"
+      },
+      "aliases": ["Swiss Museum of Transport", "Verkehrshaus Luzern", "Swiss Transport Museum"],
+      "editorial_notes": "Landmark child page of Luzern, dedicated to the Swiss Museum of Transport opened in 1959. Located at 47.0521, 8.3359; map zoom 17. Editorial covers rail, road transport, aviation, navigation, communications, planetarium and interactive exhibits. Hero image source currently points to Wikimedia Commons category; replace with a verified individual image file, author and license before production publication."
+    }
   ],
   "version": 1120
 }
