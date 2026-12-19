@@ -961,7 +961,7 @@ První společně potvrzené destinace v pořadí výroby:
 946. Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou — HOTOVO
 947. Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska — HOTOVO
 948. Hölloch a Muotathal – rozsáhlý jeskynní systém a mimořádná krasová krajina — PSČ
-949. Solothurn – hlavní město kantonu, barokní historické centrum a katedrála sv. Ursena
+949. Solothurn – hlavní město kantonu, barokní historické centrum a katedrála sv. Ursena — HOTOVO
 950. Olten – významné město na řece Aare s historickým centrem a krytým dřevěným mostem
 951. Weissenstein – ikonická horská vyhlídka nad Solothurnem s panoramaty Jury a Alp — PSČ
 952. Verenaschlucht a Einsiedelei St. Verena – romantická skalní soutěska s historickou poustevnou a kaplemi — PSČ
