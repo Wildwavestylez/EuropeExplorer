@@ -968,7 +968,7 @@ První společně potvrzené destinace v pořadí výroby:
 953. Bettlachstock – přírodní lokalita UNESCO se starými bukovými lesy — PSČ
 954. Bellinzona – hlavní město kantonu Ticino s historickým centrem a třemi středověkými hrady — HOTOVO
 955. Lugano – největší město kantonu u jezera Ceresio s historickým centrem a horskými vyhlídkami — HOTOVO
-956. Locarno – historické město na břehu Lago Maggiore se slavnou Piazza Grande a filmovým festivalem
+956. Locarno – historické město na břehu Lago Maggiore se slavnou Piazza Grande a filmovým festivalem — HOTOVO
 957. Ascona – známé jezerní letovisko s malebnou promenádou a středomořskou atmosférou
 958. Fortezza di Bellinzona – soustava tří středověkých hradů Castelgrande, Montebello a Sasso Corbaro, světové dědictví UNESCO
 959. Monte San Giorgio – světové přírodní dědictví UNESCO a významné naleziště triasových fosilií — PSČ
