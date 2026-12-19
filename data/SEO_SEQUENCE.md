@@ -1022,7 +1022,7 @@ První společně potvrzené destinace v pořadí výroby:
 1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu — HOTOVO
 1012. Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě — HOTOVO
 1013. Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě — PSČ
-1014. Bad Tölz – hlavní město okresu, historická Marktstraße s malovanými fasádami, staré centrum a poloha na řece Isar
+1014. Bad Tölz – hlavní město okresu, historická Marktstraße s malovanými fasádami, staré centrum a poloha na řece Isar — HOTOVO
 1015. Wolfratshausen – historické město s tradicí voroplavby, starým centrem a polohou mezi řekami Isar a Loisach — PSČ
 1016. Lenggries a Brauneck – horské středisko v údolí Isaru a výchozí bod k vrcholu Brauneck s horskou lanovkou — PSČ
 1017. Kloster Benediktbeuern – raně středověký klášterní areál s mimořádnou barokní architekturou a bazilikou sv. Benedikta — PSČ
