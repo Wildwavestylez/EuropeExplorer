@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-stanserhorn",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-stans",
+        "name": "Stans",
+        "route": "/places/switzerland/stans",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "ch-pilatus",
+        "name": "Pilatus",
+        "route": "/places/switzerland/pilatus",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "ch-vierwaldstaettersee",
+        "name": "Lucernské jezero",
+        "route": "/places/switzerland/vierwaldstaettersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-verkehrshaus",
+        "name": "Verkehrshaus der Schweiz",
+        "route": "/places/switzerland/verkehrshaus-der-schweiz",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-kapellbruecke-wasserturm",
+        "name": "Kapellbrücke a Wasserturm",
+        "route": "/places/switzerland/kapellbruecke-wasserturm",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-luzern",
+        "name": "Luzern",
+        "route": "/places/switzerland/luzern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lowendenkmal",
+        "name": "Löwendenkmal",
+        "route": "/places/switzerland/lowendenkmal",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-rigi",
+        "name": "Rigi",
+        "route": "/places/switzerland/rigi",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-stans",
+        "name": "Stans",
+        "route": "/places/switzerland/stans",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "ch-pilatus",
+        "name": "Pilatus",
+        "route": "/places/switzerland/pilatus",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "ch-vierwaldstaettersee",
+        "name": "Vierwaldstättersee",
+        "route": "/places/switzerland/vierwaldstaettersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-verkehrshaus",
+        "name": "Verkehrshaus der Schweiz",
+        "route": "/places/switzerland/verkehrshaus-der-schweiz",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-kapellbruecke-wasserturm",
+        "name": "Kapellbrücke und Wasserturm",
+        "route": "/places/switzerland/kapellbruecke-wasserturm",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-luzern",
+        "name": "Luzern",
+        "route": "/places/switzerland/luzern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lowendenkmal",
+        "name": "Löwendenkmal",
+        "route": "/places/switzerland/lowendenkmal",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-rigi",
+        "name": "Rigi",
+        "route": "/places/switzerland/rigi",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-stans",
+        "name": "Stans",
+        "route": "/places/switzerland/stans",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "ch-pilatus",
+        "name": "Mount Pilatus",
+        "route": "/places/switzerland/pilatus",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "ch-vierwaldstaettersee",
+        "name": "Lake Lucerne",
+        "route": "/places/switzerland/vierwaldstaettersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-verkehrshaus",
+        "name": "Swiss Museum of Transport",
+        "route": "/places/switzerland/verkehrshaus-der-schweiz",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-kapellbruecke-wasserturm",
+        "name": "Chapel Bridge and Water Tower",
+        "route": "/places/switzerland/kapellbruecke-wasserturm",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-luzern",
+        "name": "Lucerne",
+        "route": "/places/switzerland/luzern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lowendenkmal",
+        "name": "Lion Monument",
+        "route": "/places/switzerland/lowendenkmal",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-rigi",
+        "name": "Mount Rigi",
+        "route": "/places/switzerland/rigi",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-stans",
+        "name": "Stans",
+        "route": "/places/switzerland/stans",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "ch-pilatus",
+        "name": "Monte Pilatus",
+        "route": "/places/switzerland/pilatus",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "ch-vierwaldstaettersee",
+        "name": "Lago de Lucerna",
+        "route": "/places/switzerland/vierwaldstaettersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-verkehrshaus",
+        "name": "Museo Suizo del Transporte",
+        "route": "/places/switzerland/verkehrshaus-der-schweiz",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-kapellbruecke-wasserturm",
+        "name": "Puente de la Capilla y Torre del Agua",
+        "route": "/places/switzerland/kapellbruecke-wasserturm",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-luzern",
+        "name": "Lucerna",
+        "route": "/places/switzerland/luzern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lowendenkmal",
+        "name": "Monumento al León",
+        "route": "/places/switzerland/lowendenkmal",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-rigi",
+        "name": "Monte Rigi",
+        "route": "/places/switzerland/rigi",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-stans",
+        "name": "Stans",
+        "route": "/places/switzerland/stans",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "ch-pilatus",
+        "name": "Mont Pilate",
+        "route": "/places/switzerland/pilatus",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "ch-vierwaldstaettersee",
+        "name": "Lac des Quatre-Cantons",
+        "route": "/places/switzerland/vierwaldstaettersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-verkehrshaus",
+        "name": "Musée suisse des transports",
+        "route": "/places/switzerland/verkehrshaus-der-schweiz",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-kapellbruecke-wasserturm",
+        "name": "Pont de la Chapelle et Tour d’Eau",
+        "route": "/places/switzerland/kapellbruecke-wasserturm",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-luzern",
+        "name": "Lucerne",
+        "route": "/places/switzerland/luzern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lowendenkmal",
+        "name": "Monument du Lion",
+        "route": "/places/switzerland/lowendenkmal",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-rigi",
+        "name": "Mont Rigi",
+        "route": "/places/switzerland/rigi",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-stans",
+        "name": "Stans",
+        "route": "/places/switzerland/stans",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "ch-pilatus",
+        "name": "Monte Pilatus",
+        "route": "/places/switzerland/pilatus",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "ch-vierwaldstaettersee",
+        "name": "Lago dei Quattro Cantoni",
+        "route": "/places/switzerland/vierwaldstaettersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-verkehrshaus",
+        "name": "Museo svizzero dei trasporti",
+        "route": "/places/switzerland/verkehrshaus-der-schweiz",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-kapellbruecke-wasserturm",
+        "name": "Ponte della Cappella e Torre dell’Acqua",
+        "route": "/places/switzerland/kapellbruecke-wasserturm",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-luzern",
+        "name": "Lucerna",
+        "route": "/places/switzerland/luzern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lowendenkmal",
+        "name": "Monumento del Leone",
+        "route": "/places/switzerland/lowendenkmal",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-rigi",
+        "name": "Monte Rigi",
+        "route": "/places/switzerland/rigi",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-stans",
+        "name": "Stans",
+        "route": "/places/switzerland/stans",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "ch-pilatus",
+        "name": "Pilatus",
+        "route": "/places/switzerland/pilatus",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "ch-vierwaldstaettersee",
+        "name": "Vierwoudstrekenmeer",
+        "route": "/places/switzerland/vierwaldstaettersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-verkehrshaus",
+        "name": "Zwitserse Verkehrshaus",
+        "route": "/places/switzerland/verkehrshaus-der-schweiz",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-kapellbruecke-wasserturm",
+        "name": "Kapelbrug en Watertoren",
+        "route": "/places/switzerland/kapellbruecke-wasserturm",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-luzern",
+        "name": "Luzern",
+        "route": "/places/switzerland/luzern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lowendenkmal",
+        "name": "Löwendenkmal",
+        "route": "/places/switzerland/lowendenkmal",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-rigi",
+        "name": "Rigi",
+        "route": "/places/switzerland/rigi",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      }
+    ]
+  }
+}
