@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-bellinzona",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee a Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhétská železnice UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee a Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rheinschlucht",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 75
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 77
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee und Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee und Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rheinschlucht",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 75
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 77
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton of Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Lake Sils and Lake Silvaplana",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhaetian Railway UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee and Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasser Viaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rhine Gorge",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 75
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletsch Glacier",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 77
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantón del Tesino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee y Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrocarril rético UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee y Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaducto de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – garganta del Rin",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 75
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glaciar Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 77
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton du Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee et Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Chemin de fer rhétique UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee et Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaduc de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – gorges du Rhin",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 75
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glacier d’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 77
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantone Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee e Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrovia Retica UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee e Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viadotto di Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – gola del Reno",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 75
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Ghiacciaio dell’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 77
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee en Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee en Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rijnkloof",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 75
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletsjer",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 77
+      }
+    ]
+  }
+}
