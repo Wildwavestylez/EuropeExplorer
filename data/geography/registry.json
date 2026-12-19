@@ -1,5 +1,5 @@
 {
-  "registry_version": 1203,
+  "registry_version": 1204,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-19",
   "supported_languages": [
@@ -47111,6 +47111,63 @@
         "https://commons.wikimedia.org/wiki/File:Gipfel_Grosser_Mythen.jpg"
       ],
       "notes": "Ikonický skalnatý vrchol nad Schwyzem; hlavní vrchol 1 899 m, výstup od Holzegg po 47 serpentinách."
+    },
+    {
+      "id": "ch-verenaschlucht-einsiedelei-st-verena",
+      "name": "Verenaschlucht and St. Verena Hermitage",
+      "country_code": "CH",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/verenaschlucht-einsiedelei-st-verena",
+      "source_file": "seo-pages/places/switzerland/verenaschlucht-einsiedelei-st-verena.js",
+      "coordinates": {
+        "lat": 47.22435,
+        "lon": 7.533997
+      },
+      "parent_id": "ch-solothurn",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Verenaschlucht a Einsiedelei St. Verena",
+        "de": "Verenaschlucht und Einsiedelei St. Verena",
+        "en": "Verena Gorge and St. Verena Hermitage",
+        "es": "Garganta de Verena y ermita de Santa Verena",
+        "fr": "Gorge de Verena et ermitage Sainte-Verena",
+        "it": "Gola di Verena ed eremo di Santa Verena",
+        "nl": "Verenakloof en kluizenarij St. Verena"
+      },
+      "aliases": [
+        "Verena Gorge",
+        "Verenaschlucht",
+        "St. Verena Hermitage",
+        "Einsiedelei St. Verena",
+        "Gorge de Verena",
+        "Verenakloof"
+      ],
+      "sources": [
+        "https://www.myswitzerland.com/en-ch/experiences/verena-gorge/",
+        "https://www.solothurn-city.ch/en/attractions/verena-gorge-and-hermitage-eb3d601eeb",
+        "https://www.einsiedelei.ch/gesellschaft/einsiedelei/beschreibung",
+        "https://www.bgs-so.ch/einsiedelei-st-verena/informationen-fuer-besuchende",
+        "https://api.isos.bak.admin.ch/ob/6182/doc/ISOS_6182.pdf",
+        "https://commons.wikimedia.org/wiki/File:20170811_Weissenstein-100.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark stránka v obci Rüttenen na okraji Solothurnu: přibližně 800m lesnatá vápencová soutěska podél Verenabachu, poutní/meditační cesta a poustevna s kaplí sv. Vereny částečně v hornině, Martinskaplí, poustevnickým domkem, Magdalenen- a Ölberggrotte. Poustevna doložena od 1442, kaple v dnešní podobě 1631–1633, okolí romanticky upraveno v 18. století a je součástí ISOS kulturní krajiny Verenaschlucht; oblast je chráněná. Mapové centrum 47.22435,7.533997 zoom 17. Hero image 20170811 Weissenstein-100.jpg, chrisaliv, Wikimedia Commons CC BY-SA 3.0. Zdroje Switzerland Tourism, Solothurn Tourism, Einsiedelei society, Bürgergemeinde Solothurn, Swiss ISOS, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 952; seven-locale landmark landing page"
     }
   ],
   "version": 1125
