@@ -2918,3 +2918,11 @@ První společně potvrzené destinace v pořadí výroby:
 2876. Islas Baleares
 2877. Palma
 2878. Manacor
+
+2879. País Vasco
+2880. Bilbao
+2881. Barakaldo
+2882. Vitoria-Gasteiz
+2883. Llodio
+2884. San Sebastián
+2885. Irun
