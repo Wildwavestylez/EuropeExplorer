@@ -53447,7 +53447,45 @@
         "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/unesco-world-heritage"
       ],
       "editorial_notes": "Významná městská destinace Horní Falce; římské Castra Regina založené roku 179 n. l., zachovaná Porta Praetoria, středověké obchodní centrum, kamenný most z let 1135–1146, gotický dóm sv. Petra a dvě UNESCO vrstvy: historické centrum se Stadtamhof (2006) a římský Dunajský limes (2021). Městská stránka; samostatné landmark podstránky se přidávají podle SEO_SEQUENCE."
-    }
+    }    },
+    {
+      "id": "de-regensburg-dom-st-peter",
+      "name": "Regensburg – Dom St. Peter",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "major",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dom-st-peter",
+      "source_file": "seo-pages/places/germany/dom-st-peter.js",
+      "coordinates": {
+        "lat": 49.01963,
+        "lon": 12.09708
+      },
+      "parent_id": "de-regensburg",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Dóm sv. Petra v Řezně",
+        "de": "Dom St. Peter",
+        "en": "St Peter’s Cathedral",
+        "es": "Catedral de San Pedro",
+        "fr": "Cathédrale Saint-Pierre",
+        "it": "Cattedrale di San Pietro",
+        "nl": "Dom van Sint-Pieter"
+      },
+      "aliases": ["Dom St. Peter Regensburg", "Regensburg Cathedral", "St Peter's Cathedral Regensburg", "Řezenský dóm"],
+      "sources": [
+        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/dom-st-peter",
+        "https://bistum-regensburg.de/bistum/dom-st-peter/der-bau",
+        "https://commons.wikimedia.org/wiki/File:Regensburg_Cathedral_and_Stone_Bridge,_Germany,_20250430_1809_8237.jpg"
+      ],
+      "editorial_notes": "Samostatná památková SEO stránka v lokálním landmark clusteru Regensburgu. Gotická katedrála budovaná od 1275/76 po požáru 1273, zachované středověké vitráže, stavební práce přerušené kolem 1520, věže dostavěné 1859–1869. Souřadnice konkrétní katedrály 49.01963,12.09708. Hero image Regensburg_Cathedral_and_Stone_Bridge, Jakub Hałun, Wikimedia Commons, CC BY 4.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+
   ],
   "version": 1266
 }
