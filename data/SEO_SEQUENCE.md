@@ -1106,7 +1106,7 @@ První společně potvrzené destinace v pořadí výroby:
 1095. Wallgau – horská obec s tradiční bavorskou architekturou a výhledy na Karwendel — PSČ
 1096. Ohlstadt – historická obec na úpatí Alp mezi Murnau a údolím Loisach — PSČ
 1097. Oberau – obec v údolí Loisach na historické dopravní trase mezi Garmischem a Ettalem — PSČ
-1098. Schloss Linderhof – královský zámek Ludvíka II. s historickými zahradami, součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského
+1098. Schloss Linderhof – královský zámek Ludvíka II. s historickými zahradami, součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského — HOTOVO
 1099. Königshaus am Schachen – horské královské sídlo Ludvíka II., součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského — PSČ
 1100. Zugspitze – nejvyšší hora Německa a mimořádný vysokohorský turistický cíl v pohoří Wetterstein
 1101. Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou
