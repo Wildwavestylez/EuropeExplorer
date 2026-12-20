@@ -1169,7 +1169,7 @@ První společně potvrzené destinace v pořadí výroby:
 1158. Bayerisches Nationalmuseum – významné muzeum evropského a bavorského umění, řemesel a kulturních dějin — PSČ
 1159. NS-Dokumentationszentrum München – veřejná dokumentační a vzdělávací instituce věnovaná dějinám nacismu a roli Mnichova — PSČ
 1160. Neuburg an der Donau – historické rezidenční město nad Dunajem s mimořádně zachovalým renesančním a barokním centrem — HOTOVO
-1161. Schrobenhausen – historické město s dochovanými městskými hradbami, městským valem a kulturní tradicí spojenou s Franzem von Lenbachem
+1161. Schrobenhausen – historické město s dochovanými městskými hradbami, městským valem a kulturní tradicí spojenou s Franzem von Lenbachem — HOTOVO
 1162. Burgheim – historické tržní městečko na severu okresu Neuburg-Schrobenhausen s tradičním centrem a sakrálními památkami — PSČ
 1163. Hofkirche Zu Unserer Lieben Frau – významný pozdně renesanční a manýristický kostel na Karlsplatzu v Neuburgu an der Donau — PSČ
 1164. Pfaffenhofen an der Ilm – okresní město s historickým Hauptplatzem, radnicí, městskými věžemi a zachovalým centrem
