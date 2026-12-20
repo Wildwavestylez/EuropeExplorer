@@ -19,6 +19,7 @@ const LOCAL_RELATIONS = {
  "at-trofaiach": trofaiachRelations.locales
 };
 import regionRegistry from "../../data/geography/regions.json" with { type: "json" };
+import destinationRegistry from "../../data/geography/registry.json" with { type: "json" };
 import destinationPhotos from "../../data/geography/destination-photos.json" with { type: "json" };
 
 const COPY={
@@ -46,12 +47,14 @@ export async function destinationDiscoveryHtml(lang,id){
  if(!t)return"";
  const relations=await getDestinationRelations(id) ?? LOCAL_RELATIONS[id];
  const links=relations?.[lang]??[];
- if(!Array.isArray(links)||links.length!==8)return "";
+ const activeDestinationIds=new Set((destinationRegistry.destinations||[]).filter(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.source_file&&item.supported_languages?.includes(lang)).map(item=>item.id));
+ const validLinks=Array.isArray(links)?links.filter(item=>activeDestinationIds.has(item.id)&&item.route):[];
+ if(validLinks.length!==8)return "";
  const region=(regionRegistry.regions||[]).find(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.source_file&&item.route&&item.supported_languages?.includes(lang)&&item.destination_ids?.includes(id));
  const regionName=region?.localized_names?.[lang]||region?.name||"";
  const regionContext=region?'<p class="destination-discovery-region">'+esc(regionName)+'</p>':"";
  const regionLink=region?'<a class="destination-discovery-region-link" href="/'+lang+esc(region.route)+'">'+esc(regionName)+' – '+esc(t.current)+' ↗</a>':"";
- const cards=links.map(x=>{
+ const cards=validLinks.map(x=>{
   const photo=destinationPhotos.photos?.[x.id];
   const usablePhoto=photo&&photo.src&&photo.filePage&&photo.author&&photo.license&&photo.licenseUrl&&/^https:\/\/(?:upload|thumb)\.wikimedia\.org|^https:\/\/commons\.wikimedia\.org/.test(photo.src);
   const image=usablePhoto?'<span class="destination-discovery-card-media"><img src="'+esc(photo.src)+'" alt="" loading="lazy" decoding="async"></span>':"";
