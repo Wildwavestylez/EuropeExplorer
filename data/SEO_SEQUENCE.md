@@ -2690,3 +2690,19 @@ První společně potvrzené destinace v pořadí výroby:
 2666. Compiègne
 2667. Laon
 2668. Saint-Quentin
+
+2669. Normandie
+2670. Rouen
+2671. Caen
+2672. Le Havre
+2673. Cherbourg-en-Cotentin
+2674. Évreux
+2675. Dieppe
+2676. Saint-Lô
+2677. Alençon
+2678. Lisieux
+2679. Vernon
+2680. Louviers
+2681. Granville
+2682. Flers
+2683. Argentan
