@@ -2702,3 +2702,25 @@ První společně potvrzené destinace v pořadí výroby:
 2677. Vernon
 2678. Alençon
 2679. Flers
+
+2680. Grand Est
+2681. Charleville-Mézières
+2682. Sedan
+2683. Troyes
+2684. Romilly-sur-Seine
+2685. Châlons-en-Champagne
+2686. Reims
+2687. Chaumont
+2688. Saint-Dizier
+2689. Nancy
+2690. Vandœuvre-lès-Nancy
+2691. Bar-le-Duc
+2692. Verdun
+2693. Metz
+2694. Thionville
+2695. Strasbourg
+2696. Haguenau
+2697. Colmar
+2698. Mulhouse
+2699. Épinal
+2700. Saint-Dié-des-Vosges
