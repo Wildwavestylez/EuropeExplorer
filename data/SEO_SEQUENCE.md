@@ -2910,3 +2910,7 @@ První společně potvrzené destinace v pořadí výroby:
 2870. Alcañiz
 2871. Zaragoza
 2872. Calatayud
+
+2873. Asturias
+2874. Oviedo
+2875. Gijón
