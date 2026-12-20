@@ -91,6 +91,7 @@ const loaders = {
   "de-marienplatz-neues-rathaus": () => import("../../data/geography/local-relations/de-marienplatz-neues-rathaus.json", { with: { type: "json" } }),
   "de-munich-deutsches-museum": () => import("../../data/geography/local-relations/de-munich-deutsches-museum.json", { with: { type: "json" } }),
   "de-munich-odeonsplatz": () => import("../../data/geography/local-relations/de-munich-odeonsplatz.json", { with: { type: "json" } }),
+  "de-kloster-andechs": () => import("../../data/geography/local-relations/de-kloster-andechs.json", { with: { type: "json" } }),
   "de-munich-residenz": () => import("../../data/geography/local-relations/de-munich-residenz.json", { with: { type: "json" } }),
   "de-munich-viktualienmarkt": () => import("../../data/geography/local-relations/de-munich-viktualienmarkt.json", { with: { type: "json" } }),
   "de-olympiapark-olympiastadion": () => import("../../data/geography/local-relations/de-olympiapark-olympiastadion.json", { with: { type: "json" } }),
