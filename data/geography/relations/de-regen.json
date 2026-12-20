@@ -3,9 +3,17 @@
   "locales": {
     "cs": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/cs/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/cs/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -13,7 +21,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/cs/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 20
@@ -21,7 +29,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/cs/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -29,7 +37,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/cs/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 36
@@ -37,7 +45,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/cs/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 37
@@ -45,7 +53,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/cs/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
@@ -53,25 +61,25 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/cs/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-landau-an-der-isar",
-        "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "de": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/de/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/de/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -79,7 +87,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Markt Eisenstein",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/de/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 20
@@ -87,7 +95,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/de/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -95,7 +103,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/de/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 36
@@ -103,7 +111,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Bergreichenstein",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/de/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 37
@@ -111,7 +119,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/de/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
@@ -119,25 +127,25 @@
       {
         "id": "cz-susice",
         "name": "Schüttenhofen",
-        "route": "/places/czechia/susice",
+        "route": "/de/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-landau-an-der-isar",
-        "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "en": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/en/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/en/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -145,7 +153,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/en/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 20
@@ -153,7 +161,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/en/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -161,7 +169,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/en/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 36
@@ -169,7 +177,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/en/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 37
@@ -177,7 +185,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen on the Danube",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/en/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
@@ -185,25 +193,25 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/en/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-landau-an-der-isar",
-        "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "es": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/es/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/es/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -211,7 +219,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/es/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 20
@@ -219,7 +227,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/es/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -227,7 +235,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/es/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 36
@@ -235,7 +243,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/es/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 37
@@ -243,7 +251,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/es/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
@@ -251,25 +259,25 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/es/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-landau-an-der-isar",
-        "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "fr": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/fr/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/fr/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -277,7 +285,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/fr/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 20
@@ -285,7 +293,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/fr/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -293,7 +301,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/fr/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 36
@@ -301,7 +309,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/fr/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 37
@@ -309,7 +317,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen-sur-le-Danube",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/fr/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
@@ -317,25 +325,25 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/fr/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-landau-an-der-isar",
-        "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "it": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/it/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/it/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -343,7 +351,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/it/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 20
@@ -351,7 +359,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/it/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -359,7 +367,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/it/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 36
@@ -367,7 +375,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/it/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 37
@@ -375,7 +383,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen sul Danubio",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/it/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
@@ -383,25 +391,25 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/it/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-landau-an-der-isar",
-        "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "nl": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/nl/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/nl/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -409,7 +417,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/nl/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 20
@@ -417,7 +425,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/nl/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -425,7 +433,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/nl/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 36
@@ -433,7 +441,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/nl/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 37
@@ -441,7 +449,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen aan de Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/nl/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
@@ -449,18 +457,10 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/nl/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-landau-an-der-isar",
-        "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ]
   }
