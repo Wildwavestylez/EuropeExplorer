@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-straubing",
+      "name": "Straubing",
+      "route": "/places/germany/straubing",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8819,
+        "lon": 12.5739
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Straubing",
+        "de": "Straubing",
+        "en": "Straubing",
+        "es": "Straubing",
+        "fr": "Straubing",
+        "it": "Straubing",
+        "nl": "Straubing"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wasserburg-am-inn",
       "name": "Wasserburg am Inn",
       "route": "/places/germany/wasserburg-am-inn",

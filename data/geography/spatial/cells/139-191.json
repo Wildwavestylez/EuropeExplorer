@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-191",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-amberg",
+      "name": "Amberg",
+      "route": "/places/germany/amberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4428,
+        "lon": 11.8572
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Amberg",
+        "de": "Amberg",
+        "en": "Amberg",
+        "es": "Amberg",
+        "fr": "Amberg",
+        "it": "Amberg",
+        "nl": "Amberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
