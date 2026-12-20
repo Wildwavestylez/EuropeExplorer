@@ -19,6 +19,7 @@ if (routes.include.length + routes.exclude.length > 100) throw new Error('_route
 const pageRoutes = new Set(targets.map(destination => destination.route))
 for (const region of regionRegistry.regions || []) if (region.route) pageRoutes.add(region.route)
 pageRoutes.add('/places/czechia')
+pageRoutes.add('/places/germany')
 pageRoutes.add('/places/austria')
 pageRoutes.add('/places/italy')
 pageRoutes.add('/places/slovakia')
