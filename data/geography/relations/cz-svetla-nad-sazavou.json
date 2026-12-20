@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-lipnice-nad-sazavou",
-        "name": "Lipnice nad Sázavou",
-        "route": "/places/czechia/lipnice-nad-sazavou",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-havlickuv-brod",
         "name": "Havlíčkův Brod",
         "route": "/places/czechia/havlickuv-brod",
@@ -65,17 +57,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "de": [
-      {
-        "id": "cz-lipnice-nad-sazavou",
-        "name": "Lipnitz an der Sasau",
-        "route": "/places/czechia/lipnice-nad-sazavou",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "cz-havlickuv-brod",
         "name": "Deutschbrod",
@@ -131,17 +123,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Iglau",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "en": [
-      {
-        "id": "cz-lipnice-nad-sazavou",
-        "name": "Lipnice nad Sázavou",
-        "route": "/places/czechia/lipnice-nad-sazavou",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "cz-havlickuv-brod",
         "name": "Havlíčkův Brod",
@@ -194,6 +186,14 @@
         "id": "cz-kutna-hora",
         "name": "Kutná Hora",
         "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
@@ -201,14 +201,6 @@
     ],
     "es": [
       {
-        "id": "cz-lipnice-nad-sazavou",
-        "name": "Lipnice nad Sázavou",
-        "route": "/places/czechia/lipnice-nad-sazavou",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-havlickuv-brod",
         "name": "Havlíčkův Brod",
         "route": "/places/czechia/havlickuv-brod",
@@ -260,6 +252,14 @@
         "id": "cz-kutna-hora",
         "name": "Kutná Hora",
         "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
@@ -267,14 +267,6 @@
     ],
     "fr": [
       {
-        "id": "cz-lipnice-nad-sazavou",
-        "name": "Lipnice nad Sázavou",
-        "route": "/places/czechia/lipnice-nad-sazavou",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-havlickuv-brod",
         "name": "Havlíčkův Brod",
         "route": "/places/czechia/havlickuv-brod",
@@ -326,6 +318,14 @@
         "id": "cz-kutna-hora",
         "name": "Kutná Hora",
         "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
@@ -333,13 +333,71 @@
     ],
     "it": [
       {
-        "id": "cz-lipnice-nad-sazavou",
-        "name": "Lipnice nad Sázavou",
-        "route": "/places/czechia/lipnice-nad-sazavou",
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 6
+        "distance_km": 14
       },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-zeliv",
+        "name": "Želiv",
+        "route": "/places/czechia/zeliv",
+        "country_code": "CZ",
+        "type": "other",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
       {
         "id": "cz-havlickuv-brod",
         "name": "Havlíčkův Brod",
@@ -395,69 +453,11 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-lipnice-nad-sazavou",
-        "name": "Lipnice nad Sázavou",
-        "route": "/places/czechia/lipnice-nad-sazavou",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 6
       },
       {
-        "id": "cz-havlickuv-brod",
-        "name": "Havlíčkův Brod",
-        "route": "/places/czechia/havlickuv-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "cz-humpolec",
-        "name": "Humpolec",
-        "route": "/places/czechia/humpolec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "cz-chotebor",
-        "name": "Chotěboř",
-        "route": "/places/czechia/chotebor",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "cz-zeliv",
-        "name": "Želiv",
-        "route": "/places/czechia/zeliv",
-        "country_code": "CZ",
-        "type": "other",
-        "distance_km": 20
-      },
-      {
-        "id": "cz-caslav",
-        "name": "Čáslav",
-        "route": "/places/czechia/caslav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-pelhrimov",
-        "name": "Pelhřimov",
-        "route": "/places/czechia/pelhrimov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-kutna-hora",
-        "name": "Kutná Hora",
-        "route": "/places/czechia/kutna-hora",
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
