@@ -1270,7 +1270,7 @@ První společně potvrzené destinace v pořadí výroby:
 1261. Dreisessel a kamenné moře – charakteristický horský masiv s rozsáhlými žulovými skalními útvary a geologickými zvláštnostmi — PSČ
 1262. Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví — HOTOVO
 1263. Bad Abbach – historické lázeňské město na Dunaji s termální tradicí a pozůstatky hradu — PSČ
-1264. Kelheim – okresní město na soutoku Dunaje a Altmühlu s historickým centrem
+1264. Kelheim – okresní město na soutoku Dunaje a Altmühlu s historickým centrem — HOTOVO
 1265. Mainburg – významné město v srdci chmelařské oblasti Hallertau — PSČ
 1266. Neustadt an der Donau – historické město spojené s římským dědictvím a lázeňskou oblastí Bad Gögging — PSČ
 1267. Riedenburg – město tří hradů v malebném údolí Altmühlu — PSČ
