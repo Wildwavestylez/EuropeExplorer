@@ -2310,3 +2310,20 @@ První společně potvrzené destinace v pořadí výroby:
 2296. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím
 2297. Varese – hlavní město provincie Varese, zahradní město s vilami, parky a blízkostí jezer i Alp
 2298. Busto Arsizio – druhé největší město provincie Varese, historické textilní centrum s průmyslovým dědictvím a městskou kulturou
+2299. Piemonte – regionální přehled Piemontu, severozápadní Itálie s Alpami, Turínem, historickými městy, vinicemi Langhe a jezery
+2300. Alessandria – hlavní město provincie Alessandria, historické město s citadelou, náměstími a polohou v srdci Monferrata
+2301. Casale Monferrato – druhé největší město provincie Alessandria, historické centrum s dómem, synagogou a vinařskou tradicí
+2302. Asti – hlavní město provincie Asti, středověké město věží a paláců proslulé vínem Asti Spumante
+2303. Canelli – druhé největší město provincie Asti, vinařské centrum s podzemními katedrálami vína a krajinou Monferrata
+2304. Biella – hlavní město provincie Biella, historické město pod Alpami s textilní tradicí a čtvrtí Piazzo
+2305. Cossato – druhé největší město provincie Biella, městské centrum v oblasti Biellese s průmyslovým a obchodním zázemím
+2306. Cuneo – hlavní město provincie Cuneo, alpské město s podloubími, širokými třídami a výhledy na horské masivy
+2307. Alba – druhé největší město provincie Cuneo, historické centrum proslulé bílými lanýži, vínem a krajinou Langhe UNESCO
+2308. Novara – hlavní město provincie Novara, historické město s bazilikou San Gaudenzio, dómem a elegantním centrem
+2309. Borgomanero – druhé největší město provincie Novara, obchodní a dopravní centrum poblíž jezer Maggiore a Orta
+2310. Torino – hlavní město metropolitní oblasti Torino a regionu Piemonte, někdejší první hlavní město sjednocené Itálie s královskými paláci, muzei a architekturou
+2311. Moncalieri – druhé největší město metropolitní oblasti Torino, historické město s savojským zámkem a polohou jižně od Turína
+2312. Verbania – hlavní město provincie Verbano-Cusio-Ossola, jezerní město na Lago Maggiore se zahradami, vilami a promenádami
+2313. Domodossola – druhé největší město provincie Verbano-Cusio-Ossola, historické alpské centrum a dopravní brána do údolí Ossola
+2314. Vercelli – hlavní město provincie Vercelli, historické město s románskými kostely a tradicí pěstování rýže
+2315. Borgosesia – druhé největší město provincie Vercelli, historické a průmyslové centrum v údolí řeky Sesia
