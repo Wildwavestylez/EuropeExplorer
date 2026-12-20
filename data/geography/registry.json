@@ -1,5 +1,5 @@
 {
-  "registry_version": 1264,
+  "registry_version": 1265,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51255,12 +51255,20 @@
       "route": "/places/germany/fraueninsel-frauenwoerth",
       "source_file": "seo-pages/places/germany/fraueninsel-frauenwoerth.js",
       "coordinates": {
-        "lat": 47.8730,
-        "lon": 12.4210
+        "lat": 47.873,
+        "lon": 12.421
       },
       "parent_id": "de-prien-am-chiemsee",
       "discovery_scope": "local_cluster",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
         "cs": "Fraueninsel a klášter Frauenwörth",
         "de": "Fraueninsel und Kloster Frauenwörth",
@@ -51270,7 +51278,13 @@
         "it": "Fraueninsel e abbazia Frauenwörth",
         "nl": "Fraueninsel en Frauenwörth-abdij"
       },
-      "aliases": ["Fraueninsel", "Frauenchiemsee", "Abtei Frauenwörth", "Kloster Frauenwörth", "Frauenwörth Abbey"],
+      "aliases": [
+        "Fraueninsel",
+        "Frauenchiemsee",
+        "Abtei Frauenwörth",
+        "Kloster Frauenwörth",
+        "Frauenwörth Abbey"
+      ],
       "sources": [
         "https://www.frauenwoerth.de/",
         "https://www.chiemsee-alpenland.de/entdecken/chiemsee/fraueninsel",
@@ -51281,7 +51295,54 @@
       "editorial_notes": "Fraueninsel s benediktinským klášterem Frauenwörth, tradiční založení 782 vévodou Tassilem III.; první známá abatyše Irmengard (†866), patronka Chiemgau. Klášterní münster, karolinská torhalle, samostatný Campanile, rybářská vesnice a umělecká tradice; sekularizace 1803, pozdější obnova a školní tradice. Ostrov bez aut a jízdních kol, přibližně půlhodinový pěší okruh. Mapový bod 47.8730, 12.4210; zoom 16. Hero fotografie Klosteranlage Frauenwörth.jpg, Schreinermeister, Wikimedia Commons; licence ověřit v souborovém popisu. Zdroje: Frauenwörth Abbey, Chiemsee-Alpenland Tourism, Prien Tourism, Chiemsee-Schifffahrt a Wikimedia Commons.",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-wendelstein",
+      "name": "Wendelstein",
+      "country_code": "DE",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wendelstein",
+      "source_file": "seo-pages/places/germany/wendelstein.js",
+      "coordinates": {
+        "lat": 47.7036,
+        "lon": 12.0082
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wendelstein",
+        "de": "Wendelstein",
+        "en": "Wendelstein",
+        "es": "Wendelstein",
+        "fr": "Wendelstein",
+        "it": "Wendelstein",
+        "nl": "Wendelstein"
+      },
+      "aliases": [
+        "Wendelstein",
+        "Wendelstein mountain",
+        "Wendelstein summit",
+        "Wendelstein, Bavaria"
+      ],
+      "editorial_notes": "Výrazný vrchol Bavorských Alp, 1 838 m, mezi údolími Innu a Mangfallu. Horský kostel, astronomická observatoř a meteorologická stanice, návštěvnická Wendelsteinská jeskyně. Přístup ozubnicovou železnicí z Brannenburgu (otevřena 1912) a lanovkou z Bayrischzellu. Mapový bod 47.7036, 12.0082; zoom 14. Hero foto vhodné vybrat a ověřit licenci Wikimedia Commons. Zdroje: Wendelsteinbahn, Wendelstein Observatory, Wendelstein Cave, Bayern tourism.",
+      "created_from": "SEO_SEQUENCE.md item 1180; seven-language alpine destination landing page",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 1258
+  "version": 1259
 }
