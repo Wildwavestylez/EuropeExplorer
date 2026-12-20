@@ -2998,3 +2998,7 @@ První společně potvrzené destinace v pořadí výroby:
 2947. La Rioja
 2948. Logroño
 2949. Calahorra
+
+2950. Comunidad de Madrid
+2951. Madrid
+2952. Alcalá de Henares
