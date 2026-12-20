@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-dalesicka-prehrada",
-        "name": "Dalešická přehrada",
-        "route": "/places/czechia/dalesicka-prehrada",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-namest-nad-oslavou",
         "name": "Náměšť nad Oslavou",
         "route": "/places/czechia/namest-nad-oslavou",
@@ -65,17 +57,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohořelice",
+        "route": "/places/czechia/pohorelice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "de": [
-      {
-        "id": "cz-dalesicka-prehrada",
-        "name": "Dalešice-Stausee",
-        "route": "/places/czechia/dalesicka-prehrada",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
       {
         "id": "cz-namest-nad-oslavou",
         "name": "Namiest an der Oslawa",
@@ -131,18 +123,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohrlitz",
+        "route": "/places/czechia/pohorelice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "en": [
       {
-        "id": "cz-dalesicka-prehrada",
-        "name": "Dalešice Reservoir",
-        "route": "/places/czechia/dalesicka-prehrada",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-namest-nad-oslavou",
         "name": "Náměšť nad Oslavou",
         "route": "/places/czechia/namest-nad-oslavou",
@@ -197,18 +189,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohořelice",
+        "route": "/places/czechia/pohorelice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "es": [
       {
-        "id": "cz-dalesicka-prehrada",
-        "name": "Embalse de Dalešice",
-        "route": "/places/czechia/dalesicka-prehrada",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-namest-nad-oslavou",
         "name": "Náměšť nad Oslavou",
         "route": "/places/czechia/namest-nad-oslavou",
@@ -263,18 +255,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohořelice",
+        "route": "/places/czechia/pohorelice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "fr": [
       {
-        "id": "cz-dalesicka-prehrada",
-        "name": "Réservoir de Dalešice",
-        "route": "/places/czechia/dalesicka-prehrada",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-namest-nad-oslavou",
         "name": "Náměšť nad Oslavou",
         "route": "/places/czechia/namest-nad-oslavou",
@@ -329,18 +321,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohořelice",
+        "route": "/places/czechia/pohorelice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "it": [
       {
-        "id": "cz-dalesicka-prehrada",
-        "name": "Bacino di Dalešice",
-        "route": "/places/czechia/dalesicka-prehrada",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-namest-nad-oslavou",
         "name": "Náměšť nad Oslavou",
         "route": "/places/czechia/namest-nad-oslavou",
@@ -395,18 +387,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohořelice",
+        "route": "/places/czechia/pohorelice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "nl": [
       {
-        "id": "cz-dalesicka-prehrada",
-        "name": "Stuwmeer van Dalešice",
-        "route": "/places/czechia/dalesicka-prehrada",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-namest-nad-oslavou",
         "name": "Náměšť nad Oslavou",
         "route": "/places/czechia/namest-nad-oslavou",
@@ -461,6 +453,14 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohořelice",
+        "route": "/places/czechia/pohorelice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ]
   }
