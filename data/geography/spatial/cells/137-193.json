@@ -1277,6 +1277,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-kehlsteinhaus-obersalzberg",
+      "name": "Kehlsteinhaus und Obersalzberg",
+      "route": "/places/germany/kehlsteinhaus-obersalzberg",
+      "country_code": "DE",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 47.6303,
+        "lon": 13.0411
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kehlsteinhaus a Obersalzberg",
+        "de": "Kehlsteinhaus und Obersalzberg",
+        "en": "Kehlsteinhaus and Obersalzberg",
+        "es": "Kehlsteinhaus y Obersalzberg",
+        "fr": "Kehlsteinhaus et Obersalzberg",
+        "it": "Kehlsteinhaus e Obersalzberg",
+        "nl": "Kehlsteinhaus en Obersalzberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
