@@ -2952,3 +2952,15 @@ První společně potvrzené destinace v pořadí výroby:
 2905. Cantabria
 2906. Santander
 2907. Torrelavega
+
+2908. Castilla-La Mancha
+2909. Albacete
+2910. Hellín
+2911. Ciudad Real
+2912. Puertollano
+2913. Cuenca
+2914. Tarancón
+2915. Guadalajara
+2916. Azuqueca de Henares
+2917. Toledo
+2918. Talavera de la Reina
