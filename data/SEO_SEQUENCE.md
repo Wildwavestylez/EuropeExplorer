@@ -1416,7 +1416,7 @@ První společně potvrzené destinace v pořadí výroby:
 1407. Oberviechtach – historické město spojené s hornickou minulostí a tradicí těžby zlata — PSČ
 1408. Pfreimd – historické město na soutoku řek Pfreimd a Naab s významnými sakrálními památkami — PSČ
 1409. Schönsee – historické pohraniční město v krajině Hornofalckého lesa — PSČ
-1410. Schwandorf – Große Kreisstadt s historickým centrem, Blasturmem a dědictvím hornictví a průmyslu
+1410. Schwandorf – Große Kreisstadt s historickým centrem, Blasturmem a dědictvím hornictví a průmyslu — HOTOVO
 1411. Teublitz – historické město na jihu okresu s tradičním centrem a zámeckým dědictvím — PSČ
 1412. Bruck in der Oberpfalz – historický trh v údolí řeky, s tradičním centrem a regionální historií — PSČ
 1413. Schwarzenfeld – historický trh na řece Naab s významnými sakrálními památkami — PSČ
