@@ -11,7 +11,6 @@ permissions:
 
 jobs:
   apply-patch:
-    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message != 'Mark third-largest district towns as PSC layer only'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout main with full history
@@ -23,7 +22,7 @@ jobs:
       - name: Download and apply patch
         run: |
           set -euo pipefail
-          curl --fail --location --retry 3 'https://muse.ai/files/1000639366466689/1873095384010706/l4tj360kgbesy5zdohbwc6ws/third-town-prune.patch' -o /tmp/third-town-prune.patch
+          curl -fL --retry 3 'https://muse.ai/files/1000639366466689/1873095384010706/l4tj360kgbesy5zdohbwc6ws/third-town-prune.patch' -o /tmp/third-town-prune.patch
           git apply --check /tmp/third-town-prune.patch
           git apply /tmp/third-town-prune.patch
           changed="$(git diff --name-only)"
@@ -46,5 +45,3 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-
-# Triggered by a follow-up main push so the patch job executes.
