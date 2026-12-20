@@ -1,5 +1,5 @@
 {
-  "registry_version": 1294,
+  "registry_version": 1295,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53080,6 +53080,55 @@
       ],
       "editorial_notes": "Samostatná historická městská destinace v Horní Falci na řece Vils, správní centrum Amberg-Sulzbach. První písemná zmínka 1034, roku 1242 doloženo jako civitas a 1269 přechod pod Wittelsbachy. Historické centrum je obepnuto zachovalým oválným opevněním, jehož budování začalo roku 1326; místní mu říkají Amberger Ei. Charakteristická Stadtbrille je vodní brána nad Vils, doložená 1454, upravovaná 1580 a 1698; délka cca 46 m. Další dominanty: gotický kostel St. Martin, stavba od 1421, historická radnice doložená 1348, Neues Schloss od 1417. Reprezentativní mapový bod 49.4428,11.8572 zoom 16, historické centrum a Stadtbrille. Hero fotografie Stadtbrille Amberg 01.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Zdroje: městská časová osa, oficiální Stadtbrille a opevnění, turistický pocket guide a Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 1323; seven-language Amberg city landing page"
+    },
+    {
+      "id": "de-sulzbach-rosenberg",
+      "name": "Sulzbach-Rosenberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sulzbach-rosenberg",
+      "source_file": "seo-pages/places/germany/sulzbach-rosenberg.js",
+      "coordinates": {
+        "lat": 49.5046,
+        "lon": 11.7355
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sulzbach-Rosenberg",
+        "de": "Sulzbach-Rosenberg",
+        "en": "Sulzbach-Rosenberg",
+        "es": "Sulzbach-Rosenberg",
+        "fr": "Sulzbach-Rosenberg",
+        "it": "Sulzbach-Rosenberg",
+        "nl": "Sulzbach-Rosenberg"
+      },
+      "aliases": [
+        "Sulzbach-Rosenberg, Bavaria",
+        "Sulzbach-Rosenberg, Germany"
+      ],
+      "sources": [
+        "https://tourismus.suro.city/sulzbach-selbst-entdecken/",
+        "https://www.ostbayern-tourismus.de/orte/sulzbach-rosenberg-a8e266be8a",
+        "https://www.ostbayern-tourismus.de/attraktionen/schloss-sulzbach-10e09a1d7d",
+        "https://commons.wikimedia.org/wiki/File:Sulzbach-Rosenberg_Stadtpfarrkirche_St.Marien.jpg"
+      ],
+      "editorial_notes": "Historické hornické a správní město Horní Falce. Zámecký kopec s doloženým osídlením kolem roku 800; Sulzbacher Schloss bylo významným raně středověkým centrem Nordgau a později rezidencí hrabat ze Sulzbachu a falckých Wittelsbachů. Staré město: gotická radnice, Stadtpfarrkirche St. Marien, Klosterkirche St. Hedwig, dochované úseky městské zdi, Weißbeckhaus a bývalá synagoga. Regionální prosperita souvisela s těžbou železné rudy a hutnictvím; Maxhütte ovlivňovala místní průmysl přes sto let. Souřadnice 49.5046,11.7355 reprezentují historické centrum a zámek; mapový zoom 16. Hero fotografie Sulzbach-Rosenberg Stadtpfarrkirche St. Marien, Schloss und Krankenhaus, Wikiklaard, Wikimedia Commons, CC0 1.0. Zdroje: oficiální turistická trasa starým městem, Ostbayern Tourism a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1324; seven-language Sulzbach-Rosenberg city landing page"
     }
   ],
   "version": 1266
