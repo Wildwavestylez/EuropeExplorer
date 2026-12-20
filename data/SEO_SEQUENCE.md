@@ -2387,3 +2387,23 @@ První společně potvrzené destinace v pořadí výroby:
 2373. Scandiano – druhé největší město provincie Reggio Emilia, historické město s pevností Rocca dei Boiardo a vinařským zázemím
 2374. Rimini – hlavní město provincie Rimini, známé přímořské letovisko s dlouhými plážemi, římskými památkami a živou promenádou
 2375. Riccione – druhé největší město provincie Rimini, oblíbené letovisko s plážemi, nákupními ulicemi a zábavními atrakcemi
+2376. Toscana – regionální přehled Toskánska, středoitalského regionu s renesanční Florencií, středověkými městy, zvlněnou krajinou, vinicemi, pobřežím a ostrovy toskánského souostroví
+2377. Firenze – hlavní město metropolitní oblasti Firenze a regionu Toscana, kolébka renesance s dómem, galerií Uffizi, paláci a historickým centrem UNESCO
+2378. Empoli – druhé nejlidnatější město metropolitní oblasti Firenze, historické centrum v údolí Arna s muzei, kostely a živou obchodní tradicí
+2379. Arezzo – hlavní město provincie Arezzo, historické toskánské město s Piazza Grande, středověkými kostely, freskami a etruským dědictvím
+2380. Montevarchi – druhé největší město provincie Arezzo, živé centrum Valdarno s historickým jádrem, muzei a obchodní tradicí
+2381. Grosseto – hlavní město provincie Grosseto, opevněné historické centrum v Maremma s dómem, náměstími a blízkostí přírodních parků i pobřeží
+2382. Follonica – druhé největší město provincie Grosseto, přímořské letovisko s plážemi, promenádou a průmyslovou historií železářství
+2383. Livorno – hlavní město provincie Livorno, významný přístav s kanály čtvrti Venezia Nuova, pevnostmi, promenádou a námořní kulturou
+2384. Piombino – druhé největší město provincie Livorno, historický přístav na pobřeží Tyrhénského moře s pevnostmi a výhledy na ostrov Elba
+2385. Lucca – hlavní město provincie Lucca, zachovalé historické město s renesančními hradbami, románskými kostely, věžemi a náměstími
+2386. Viareggio – druhé největší město provincie Lucca, elegantní přímořské letovisko s dlouhými plážemi, secesní architekturou a karnevalovou tradicí
+2387. Massa – hlavní město provincie Massa-Carrara, historické město pod Apuánskými Alpami s vévodským palácem a blízkostí pobřeží
+2388. Carrara – druhé největší město provincie Massa-Carrara, světově proslulé mramorem, kamenolomy, historickým centrem a uměleckou tradicí
+2389. Pisa – hlavní město provincie Pisa, historické univerzitní město s Piazza dei Miracoli, šikmou věží, dómem a kulturním dědictvím
+2390. Cascina – druhé největší město provincie Pisa, historické centrum mezi Pisou a Pontederou s kostely, tradičními trhy a městským zázemím
+2391. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím
+2392. Quarrata – druhé největší město provincie Pistoia, centrum nábytkářství a designu s historickými památkami a vilou La Magia UNESCO
+2393. Montemurlo – druhé největší město provincie Prato, průmyslové a obytné centrum s historickým hradem, textilem a výhledy na toskánskou krajinu
+2394. Siena – hlavní město provincie Siena, středověké město UNESCO s Piazza del Campo, dómem, paláci a tradicí slavného dostihu Palio
+2395. Poggibonsi – druhé největší město provincie Siena, historické a obchodní centrum Val d’Elsa s pevností, archeologickým parkem a vinařským zázemím
