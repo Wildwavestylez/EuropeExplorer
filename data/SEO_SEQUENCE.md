@@ -1304,7 +1304,7 @@ První společně potvrzené destinace v pořadí výroby:
 1295. Hutthurm – historické tržní městečko severně od Pasova s tradičním centrem a významem pro okolní venkovskou oblast — PSČ
 1296. Aldersbach – historické tržní městečko s bývalým cisterciáckým Kloster Aldersbach a mimořádnou barokní Asamkirche — PSČ
 1297. Kößlarn – historické tržní městečko s mimořádně zachovalou opevněnou Kirchenburg Kößlarn a poutní tradicí — PSČ
-1298. Eggenfelden – největší město okresu Rottal-Inn s historickým centrem a výraznou sakrální architekturou
+1298. Eggenfelden – největší město okresu Rottal-Inn s historickým centrem a výraznou sakrální architekturou — HOTOVO
 1299. Pfarrkirchen – okresní město s historickým centrem a poutním areálem Gartlberg
 1300. Simbach am Inn – pohraniční město na Innu s historickým centrem a vazbou na sousední Braunau — PSČ
 1301. Arnstorf – historické tržní městečko s tradičním centrem a zámeckými areály — PSČ
