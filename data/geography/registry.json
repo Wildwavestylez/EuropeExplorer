@@ -1,5 +1,5 @@
 {
-  "registry_version": 1248,
+  "registry_version": 1249,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49861,6 +49861,55 @@
         "https://commons.wikimedia.org/wiki/File:Steinbachergasse_1_bjs120926-02.jpg"
       ],
       "editorial_notes": "Významné alpské městečko v údolí Ammeru pod Kofelem, proslulé pašijovými hrami, Lüftlmalerei a řezbářstvím. Obyvatelé podle tradice v roce 1633 složili slib během morové epidemie; první doložené pašijové hry se konaly roku 1634. Od 16. století měli místní řezbáři cechovní pravidla a jejich sakrální výrobky se rozšířily po Evropě. Malíř Franz Seraph Zwinck (1748–1792) patří k charakteristickým tvůrcům místní Lüftlmalerei. Passionstheater stojí na současném místě od roku 1830. Mapový bod historického centra 47.5981, 11.0664, zoom 16. Hero fotografie Steinbachergasse 1, autor Bjs, Wikimedia Commons, CC0 1.0. Zdroje: Ammergauer Alpen – Ortsgeschichte, wood carving; Passionsspiele Oberammergau – history, theatre; Wikimedia Commons."
+    },
+    {
+      "id": "de-schloss-linderhof",
+      "name": "Schloss Linderhof",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-linderhof",
+      "source_file": "seo-pages/places/germany/schloss-linderhof.js",
+      "coordinates": {
+        "lat": 47.5712,
+        "lon": 10.9559
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Linderhof",
+        "de": "Schloss Linderhof",
+        "en": "Linderhof Palace",
+        "es": "Palacio de Linderhof",
+        "fr": "Château de Linderhof",
+        "it": "Castello di Linderhof",
+        "nl": "Slot Linderhof"
+      },
+      "aliases": [
+        "Linderhof",
+        "Schloss Linderhof",
+        "Linderhof Palace",
+        "Palace of Linderhof"
+      ],
+      "sources": [
+        "https://www.schlosslinderhof.de/",
+        "https://whc.unesco.org/en/list/1700/"
+      ],
+      "editorial_notes": "Zámek Ludvíka II. Bavorského v Ettalu, jediný jeho palác dokončený za života; historizující rezidence, francouzské formální zahrady, Venušina jeskyně a Maurský kiosk. Součást UNESCO serial property Palaces of King Ludwig II of Bavaria. Map center 47.5712, 10.9559 zoom 16. Verify Wikimedia image/license during review.",
+      "created_from": "SEO_SEQUENCE.md item 1098; seven-language landmark landing page"
     }
   ],
   "version": 1248
