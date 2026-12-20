@@ -1452,7 +1452,7 @@ První společně potvrzené destinace v pořadí výroby:
 1443. Alte Hofhaltung Bamberg – samostatná SEO podstránka Bambergu — PSČ
 1444. Kloster St. Michael Bamberg – samostatná SEO podstránka Bambergu — PSČ
 1445. Altenburg Bamberg – samostatná SEO podstránka Bambergu — PSČ
-1446. Klein Venedig Bamberg – samostatná SEO podstránka Bambergu
+1446. Klein Venedig Bamberg – samostatná SEO podstránka Bambergu — HOTOVO
 1447. Gärtnerstadt Bamberg – samostatná SEO podstránka Bambergu — PSČ
 1448. Schloss Seehof – rokoková letní rezidence bamberských knížecích biskupů v Memmelsdorfu s parkem, kaskádami a zahradní architekturou — PSČ
 1449. Schloss Weißenstein Pommersfelden – mimořádný barokní zámecký komplex vybudovaný pro knížete-biskupa Lothara Franze von Schönborn
