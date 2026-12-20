@@ -1,5 +1,5 @@
 {
-  "registry_version": 1257,
+  "registry_version": 1258,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50357,6 +50357,58 @@
       ],
       "editorial_notes": "Bavorské alpské městečko u jezera Schliersee; farní kostel sv. Sixta stojí na místě někdejšího kláštera a barokní stavba vznikla 1712–1715 podle Caspara Cläßla, fresky a štuky vytvořil Johann Baptist Zimmermann. Nedaleká Nikolauskapelle uchovává pozdně gotický křídlový oltář. Ostrov Wörth je veřejně přístupný a od roku 1971 patří Svobodnému státu Bavorsko. Mapový bod města 47.7362,11.8594 zoom 16. Hero fotografie Schliersee WinterAnsichtA.jpg, autor Bbb, Wikimedia Commons, CC BY-SA 3.0; stránka souboru a licence ověřeny.",
       "created_from": "SEO_SEQUENCE.md item 1121; seven-language city landing page"
+    },
+    {
+      "id": "de-tegernsee-lake",
+      "name": "Tegernsee – alpské jezero",
+      "country_code": "DE",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tegernsee-lake",
+      "source_file": "seo-pages/places/germany/tegernsee-lake.js",
+      "coordinates": {
+        "lat": 47.72,
+        "lon": 11.745
+      },
+      "parent_id": "de-tegernsee",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tegernsee – alpské jezero",
+        "de": "Tegernsee",
+        "en": "Lake Tegernsee",
+        "es": "Lago Tegernsee",
+        "fr": "Lac Tegernsee",
+        "it": "Lago Tegernsee",
+        "nl": "Tegernsee"
+      },
+      "aliases": [
+        "Tegernsee lake",
+        "Lake Tegernsee",
+        "Tegernsee See",
+        "Tegernsee – alpské jezero",
+        "Tegernsee, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.tegernsee.com/geografie",
+        "https://www.tegernsee.com/zahlen-und-fakten",
+        "https://www.tegernsee.com/en/swimming-tegernsee",
+        "https://www.schloesser.bayern.de/englisch/lakes/objects/tegerns.htm",
+        "https://commons.wikimedia.org/wiki/File:Tegernsee_from_above.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – jezero Tegernsee (nikoli již existující městská stránka Tegernsee). Alpské ledovcové jezero v Horním Bavorsku, přibližně 50 km jižně od Mnichova, 726 m n. m., rozloha cca 8,9 km², maximální hloubka 72,6 m, obvod cca 21 km. Břehy sdílí Gmund am Tegernsee, město Tegernsee, Rottach-Egern, Bad Wiessee a Kreuth. Ledovcová kotlina vznikla v poslední době ledové; jediným odtokem je Mangfall. Jezero má význam pro zásobování Mnichova vodou; kruhová kanalizace vybudovaná v 60. letech chrání kvalitu vody. Ringseeinsel na jižním břehu je neobydlená chráněná přírodní rezervace. Wallberg (1 722 m) poskytuje panoramatický pohled na jezero. Mapový bod střední jezerní oblasti 47.7200, 11.7450, zoom 12. Hero fotografie: Tegernsee from above.jpg, Fatemeh Deyhim, Wikimedia Commons, CC0 1.0. Zdroje: Tegernsee Tourismus (geografie, facts, swimming), Bayerische Schlösserverwaltung, Wikimedia Commons."
     }
   ],
   "version": 1250
