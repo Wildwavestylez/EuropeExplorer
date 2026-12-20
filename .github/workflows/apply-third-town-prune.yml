@@ -1,0 +1,48 @@
+name: Apply third-town prune patch
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply-patch:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message != 'Mark third-largest district towns as PSC layer only'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main with full history
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download and apply patch
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 'https://muse.ai/files/1000639366466689/1873095384010706/l4tj360kgbesy5zdohbwc6ws/third-town-prune.patch' -o /tmp/third-town-prune.patch
+          git apply --check /tmp/third-town-prune.patch
+          git apply /tmp/third-town-prune.patch
+          changed="$(git diff --name-only)"
+          test "$changed" = "data/SEO_SEQUENCE.md"
+
+      - name: Commit only sequence and push with rebase retry
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/SEO_SEQUENCE.md
+          if git diff --cached --quiet; then
+            echo "Patch already applied; nothing to commit."
+            exit 0
+          fi
+          test "$(git diff --cached --name-only)" = "data/SEO_SEQUENCE.md"
+          git commit -m "Mark third-largest district towns as PSC layer only"
+          git pull --rebase origin main
+          if ! git push origin HEAD:main; then
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
