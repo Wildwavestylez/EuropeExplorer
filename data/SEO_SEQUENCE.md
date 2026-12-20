@@ -2026,3 +2026,4 @@ První společně potvrzené destinace v pořadí výroby:
 2019. Hagen – samostatné město (kreisfreie Stadt) na jižním okraji Porúří, známé muzeem pod širým nebem LWL-Freilichtmuseum, historickou průmyslovou krajinou a polohou u řek Ruhr a Volme
 2020. Hamm – samostatné město (kreisfreie Stadt) na východě Porúří, regionální centrum s historickým jádrem, hinduistickým chrámem Sri Kamadchi Ampal a rozsáhlým parkem Maximilianpark
 2021. Herne – samostatné město (kreisfreie Stadt) v centrálním Porúří, průmyslové město s muzeem LWL-Museum für Archäologie, zámkem Strünkede a tradicí veletrhu Cranger Kirmes
+2022. Niedersachsen – rozlehlá severoněmecká spolková země mezi Severním mořem, Lüneburským vřesovištěm, Harzem a Weserberglandem, s historickými městy, pobřežím Waddenského moře UNESCO, ostrovy, přírodními parky a výraznou tradicí Dolního Saska
