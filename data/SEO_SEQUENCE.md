@@ -2942,3 +2942,9 @@ První společně potvrzené destinace v pořadí výroby:
 2897. O Barco de Valdeorras
 2898. Pontevedra
 2899. Vigo
+
+2900. Islas Canarias
+2901. Las Palmas de Gran Canaria
+2902. Telde
+2903. Santa Cruz de Tenerife
+2904. San Cristóbal de La Laguna
