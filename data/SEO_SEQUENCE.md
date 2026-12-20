@@ -1367,7 +1367,7 @@ První společně potvrzené destinace v pořadí výroby:
 1358. Burg Parsberg – dochovaný hradní a zámecký areál, připomínající dějiny rytířského rodu Parsbergů a tvořící dominantu města — PSČ
 1359. Wallfahrtskirche Maria Heil der Kranken am Habsberg – rokokový poutní kostel z 18. století na výrazném návrší s dlouhou poutní tradicí a výhledy do krajiny — PSČ
 1360. Ludwig-Donau-Main-Kanal – historická vodní cesta z 19. století s dochovanými plavebními komorami a technickými památkami mezi Dunajem a Mohanem — PSČ
-1361. Neustadt an der Waldnaab – okresní město s historickým centrem, Lobkowiczkým zámkem a barokní zahradou
+1361. Neustadt an der Waldnaab – okresní město s historickým centrem, Lobkowiczkým zámkem a barokní zahradou — HOTOVO
 1362. Vohenstrauß – historické město s renesančním zámkem Friedrichsburg a dochovaným městským jádrem — PSČ
 1363. Windischeschenbach – historické město u údolí Waldnaabtal s výraznou místní částí Neuhaus — PSČ
 1364. Pleystein – historické město s poutním kostelem na mimořádném křemencovém vrchu Kreuzberg — PSČ
