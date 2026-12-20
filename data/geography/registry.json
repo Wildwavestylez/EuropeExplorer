@@ -1,5 +1,5 @@
 {
-  "registry_version": 1255,
+  "registry_version": 1256,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50255,7 +50255,59 @@
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku, poprvé písemně doložené 1114 a s tržními právy od 13. století. Stadtplatz s tradičními štítovými měšťanskými domy a úzkými uličkami; město známé jako kolébka bavorského kroje (Miesbacher Tracht). Farní kostel Mariä Himmelfahrt, trhy a kulturní slavnosti; v 19. století rozvoj těžby uhlí a železnice. Mapa historického centra: 47.7895,11.8298 zoom 16. Hero fotografie: Rathaus Miesbach.jpg, Avaholic, Wikimedia Commons, CC BY 4.0; ověřená stránka souboru a licence. Zdroje: Miesbach Tourismus, Alpenregion Tegernsee Schliersee, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1118; seven-language city landing page"
+    },
+    {
+      "id": "de-tegernsee",
+      "name": "Tegernsee",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tegernsee",
+      "source_file": "seo-pages/places/germany/tegernsee.js",
+      "coordinates": {
+        "lat": 47.7077,
+        "lon": 11.7567
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tegernsee",
+        "de": "Tegernsee",
+        "en": "Tegernsee",
+        "es": "Tegernsee",
+        "fr": "Tegernsee",
+        "it": "Tegernsee",
+        "nl": "Tegernsee"
+      },
+      "aliases": [
+        "Tegernsee",
+        "Tegernsee town",
+        "Tegernsee, Bavaria, Germany",
+        "Kloster Tegernsee"
+      ],
+      "sources": [
+        "https://www.stadt.tegernsee.de/unsere-gemeinde/geschichte/historisches",
+        "https://www.tegernsee.com/en/culture-tradition/history",
+        "https://www.tegernsee.com/en/tegernsee-town",
+        "https://www.tegernsee.com/en/pois/museum-tegernsee-valley-culture-history",
+        "https://commons.wikimedia.org/wiki/File:Klosterkirche_Tegernsee_03.jpg"
+      ],
+      "editorial_notes": "Historické město na jihovýchodním břehu jezera Tegernsee, kulturní centrum údolí díky benediktinskému opatství založenému podle tradice roku 746. Klášter byl zrušen při sekularizaci 1803; roku 1817 bývalý komplex získal bavorský král Max I. Josef jako letní rezidenci, což podpořilo příliv umělců a rozvoj turismu. Farní kostel sv. Quirina je bývalým klášterním kostelem; Museum Tegernseer Tal uchovává více než 850 exponátů v 17 místnostech. Mapový bod historického klášterního centra 47.7077,11.7567 zoom 16. Hero fotografie Klosterkirche Tegernsee 03.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0; stránka souboru a licence ověřeny. Zdroje: Stadt Tegernsee, Tegernsee.com, Museum Tegernseer Tal, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1119; seven-language city landing page"
     }
   ],
-  "version": 1249
+  "version": 1250
 }
