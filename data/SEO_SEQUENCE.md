@@ -1930,3 +1930,5 @@ První společně potvrzené destinace v pořadí výroby:
 1925. Schweich – druhé největší město Landkreis Trier-Saarburg, regionální centrum na Mosele s vinařskou tradicí, římskou historií a polohou na Moselské vinné stezce
 
 941. Stein am Rhein – malované hrázděné domy, historické centrum a hrad Hohenklingen na horním Rýnu — HOTOVO
+1926. Daun – Kreisstadt Landkreis Vulkaneifel, lázeňské a správní centrum v srdci Vulkaneifelu s vulkanickými jezery Dauner Maare, historickým centrem a přírodními stezkami
+1927. Gerolstein – druhé největší město Landkreis Vulkaneifel, lázeňské a železniční město v údolí Kyll známé minerálními prameny Gerolsteiner, skalním útvarem Gerolsteiner Dolomiten a vulkanickou krajinou
