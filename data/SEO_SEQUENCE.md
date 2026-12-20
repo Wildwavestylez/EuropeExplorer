@@ -1216,7 +1216,7 @@ První společně potvrzené destinace v pořadí výroby:
 1206. Tittmoning – historické město s hradem, městským náměstím a zachovalou zástavbou — PSČ
 1207. Trostberg – historické centrum v inn-salzachském stylu a průmyslová historie na řece Alz — PSČ
 1208. Traunreut – modernější město s poválečnou historií a kulturním zázemím — PSČ
-1209. Ruhpolding – významné alpské turistické středisko s tradiční bavorskou architekturou
+1209. Ruhpolding – významné alpské turistické středisko s tradiční bavorskou architekturou — HOTOVO
 1210. Reit im Winkl – známé horské letovisko a centrum pěší i zimní turistiky
 1211. Inzell – alpské rekreační středisko známé také rychlobruslařskou tradicí — PSČ
 1212. Waging am See – historické městečko a hlavní turistické centrum u jezera Waginger See — PSČ
