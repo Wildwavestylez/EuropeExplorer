@@ -122,6 +122,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-cham",
+      "name": "Cham",
+      "route": "/places/germany/cham",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2179,
+        "lon": 12.6661
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cham",
+        "de": "Cham",
+        "en": "Cham",
+        "es": "Cham",
+        "fr": "Cham",
+        "it": "Cham",
+        "nl": "Cham"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
