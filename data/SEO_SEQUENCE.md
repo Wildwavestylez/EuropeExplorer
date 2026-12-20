@@ -2523,3 +2523,9 @@ První společně potvrzené destinace v pořadí výroby:
 2504. Bosa – významné město provincie Oristano, barevné historické město u řeky Temo s hradem Malaspina a pobřežní krajinou
 2505. Carbonia – hlavní město provincie Sud Sardegna, město s modernistickou architekturou a dědictvím uhelného průmyslu
 2506. Porto Torres – významné město provincie Sassari, přístavní centrum s římskými památkami a přístupem k severozápadnímu pobřeží
+
+2507. Malta – přehled ostrovního státu ve Středozemním moři, historických měst, megalitických chrámů, pevností, zátok a středomořského pobřeží
+2508. Valletta – hlavní město Malty, opevněné historické centrum UNESCO s barokní architekturou, přístavy a kulturními památkami
+2509. St. Paul’s Bay (San Pawl il-Baħar) – nejlidnatější maltská lokalita, pobřežní oblast s turistickými centry, promenádami a zátokami
+2510. Birkirkara – jedno z největších měst Malty, vnitrozemské městské centrum s historickými kostely a tradičními čtvrtěmi
+2511. Mosta – významné maltské město proslulé monumentální rotundou, historickým centrem a živým městským prostředím
