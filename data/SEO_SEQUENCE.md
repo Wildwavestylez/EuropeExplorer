@@ -2778,3 +2778,29 @@ První společně potvrzené destinace v pořadí výroby:
 2748. Saint-Malo
 2749. Vannes
 2750. Lorient
+
+2751. Nouvelle-Aquitaine
+2752. Angoulême
+2753. Cognac
+2754. La Rochelle
+2755. Rochefort
+2756. Tulle
+2757. Brive-la-Gaillarde
+2758. Guéret
+2759. Aubusson
+2760. Périgueux
+2761. Bergerac
+2762. Bordeaux
+2763. Mérignac
+2764. Mont-de-Marsan
+2765. Dax
+2766. Agen
+2767. Villeneuve-sur-Lot
+2768. Pau
+2769. Bayonne
+2770. Niort
+2771. Bressuire
+2772. Poitiers
+2773. Châtellerault
+2774. Limoges
+2775. Saint-Junien
