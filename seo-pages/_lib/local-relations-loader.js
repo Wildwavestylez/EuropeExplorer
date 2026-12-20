@@ -96,6 +96,7 @@ const loaders = {
   "de-munich-odeonsplatz": () => import("../../data/geography/local-relations/de-munich-odeonsplatz.json", { with: { type: "json" } }),
   "de-munich-residenz": () => import("../../data/geography/local-relations/de-munich-residenz.json", { with: { type: "json" } }),
   "de-munich-viktualienmarkt": () => import("../../data/geography/local-relations/de-munich-viktualienmarkt.json", { with: { type: "json" } }),
+  "de-neue-residenz-bamberg": () => import("../../data/geography/local-relations/de-neue-residenz-bamberg.json", { with: { type: "json" } }),
   "de-olympiapark-olympiastadion": () => import("../../data/geography/local-relations/de-olympiapark-olympiastadion.json", { with: { type: "json" } }),
   "de-passau-dom-st-stephan": () => import("../../data/geography/local-relations/de-passau-dom-st-stephan.json", { with: { type: "json" } }),
   "de-passau-veste-oberhaus": () => import("../../data/geography/local-relations/de-passau-veste-oberhaus.json", { with: { type: "json" } }),
