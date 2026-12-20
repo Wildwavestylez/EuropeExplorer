@@ -2202,3 +2202,37 @@ První společně potvrzené destinace v pořadí výroby:
 2192. Dessau-Roßlau – samostatné město (kreisfreie Stadt) v Anhaltsku, kulturní centrum Bauhausu UNESCO s historickými zámky, parky a dědictvím moderní architektury
 2193. Halle (Saale) – samostatné město (kreisfreie Stadt) s historickým centrem, univerzitou, Händelovým dědictvím, muzei a významnou kulturní i průmyslovou tradicí
 2194. Magdeburg – samostatné město (kreisfreie Stadt) a hlavní město Sachsen-Anhalt, historická metropole na Labi s dómem, kláštery, Hundertwasserovou Zelenou citadelou a moderní architekturou
+
+2195. Land Brandenburg – severovýchodní spolková země s Berlínem uprostřed, historickými městy, jezery, lesy, řekami, Spreewaldem a kulturním dědictvím Pruska
+2196. Eberswalde – Kreisstadt Landkreis Barnim, historické město s lesnickou univerzitou, kanálem Finow, muzei a okolní jezerní i lesní krajinou
+2197. Bernau bei Berlin – významné město Landkreis Barnim s dochovaným středověkým opevněním, historickým centrem a polohou na okraji Berlína
+2198. Lübben (Spreewald) – Kreisstadt Landkreis Dahme-Spreewald, historické město v biosférické rezervaci Spreewald s vodními kanály, tradičními čluny a lužickou kulturou
+2199. Königs Wusterhausen – významné město Landkreis Dahme-Spreewald s barokním zámkem, rozhlasovou historií a jezerní krajinou jihovýchodně od Berlína
+2200. Herzberg (Elster) – Kreisstadt Landkreis Elbe-Elster, historické město na řece Schwarze Elster s kostely, starým centrem a venkovskou krajinou jižního Braniborska
+2201. Finsterwalde – významné město Landkreis Elbe-Elster s historickým centrem, hudební tradicí a kulturním dědictvím Dolní Lužice
+2202. Rathenow – Kreisstadt Landkreis Havelland, historické město na Havole známé optickou tradicí, muzei a říční krajinou Havellandu
+2203. Falkensee – významné město Landkreis Havelland na západním okraji Berlína s parky, místní historií a příměstskou atmosférou
+2204. Seelow – Kreisstadt Landkreis Märkisch-Oderland, historické město s památníkem bitvy o Seelow, muzei a krajinou východního Braniborska
+2205. Strausberg – významné město Landkreis Märkisch-Oderland u jezera Straussee s historickým centrem, přírodou a rekreačním zázemím nedaleko Berlína
+2206. Oranienburg – Kreisstadt Landkreis Oberhavel, historické město s barokním zámkem, parky, muzei a památníkem Sachsenhausen
+2207. Hennigsdorf – významné město Landkreis Oberhavel u Berlína s průmyslovou a dopravní historií, vodními cestami a moderním městským centrem
+2208. Senftenberg – Kreisstadt Landkreis Oberspreewald-Lausitz, historické město s renesančním zámkem, přístavem a rekreační krajinou Lužických jezer
+2209. Lübbenau/Spreewald – významné město Landkreis Oberspreewald-Lausitz s historickým centrem, přístavem, tradičními čluny a přístupem do Spreewaldu
+2210. Beeskow – Kreisstadt Landkreis Oder-Spree, historické město na Sprévě s hradem, středověkým centrem a říční krajinou východního Braniborska
+2211. Fürstenwalde/Spree – významné město Landkreis Oder-Spree s dómem, historickým centrem a polohou na řece Sprévě
+2212. Neuruppin – Kreisstadt Landkreis Ostprignitz-Ruppin, klasicistní město u jezera Ruppiner See spojené s Theodorem Fontanem, historickým centrem a promenádou
+2213. Wittstock/Dosse – významné město Landkreis Ostprignitz-Ruppin s historickým opevněním, středověkým centrem a památkami severní Braniborska
+2214. Bad Belzig – Kreisstadt Landkreis Potsdam-Mittelmark, historické město s hradem Eisenhardt, lázeňskou tradicí a krajinou přírodního parku Hoher Fläming
+2215. Teltow – významné město Landkreis Potsdam-Mittelmark s historickým centrem, městskými památkami a polohou v berlínské aglomeraci
+2216. Perleberg – Kreisstadt Landkreis Prignitz, historické město s hrázděným centrem, gotickými kostely a tradicí staré Altmark a Prignitz
+2217. Wittenberge – významné město Landkreis Prignitz na Labi s přístavem, průmyslovou historií, hodinovou věží a říční promenádou
+2218. Forst (Lausitz) – Kreisstadt Landkreis Spree-Neiße, historické město s textilní tradicí, růžovou zahradou a polohou u německo-polské hranice
+2219. Guben – významné město Landkreis Spree-Neiße na Nise, historické průmyslové centrum rozdělené hranicí s polským Gubinem
+2220. Luckenwalde – Kreisstadt Landkreis Teltow-Fläming, historické město s průmyslovou a textilní tradicí, tržištěm a architekturou moderního období
+2221. Jüterbog – významné město Landkreis Teltow-Fläming s mimořádně zachovalým středověkým centrem, městskými branami a cihlovou gotikou
+2222. Prenzlau – Kreisstadt Landkreis Uckermark, historické město u jezera Unteruckersee s gotickými kostely, hradbami a kulturním dědictvím severovýchodního Braniborska
+2223. Schwedt/Oder – významné město Landkreis Uckermark na Odře s průmyslovou historií, zámkem, divadlem a blízkostí národního parku Dolní Odra
+2224. Brandenburg an der Havel – samostatné město (kreisfreie Stadt) s historickými ostrovními centry, dómem, kostely a vodní krajinou Havoly
+2225. Cottbus – samostatné město (kreisfreie Stadt) v Dolní Lužici, kulturní centrum s Branitzským parkem, divadlem a lužickosrbským dědictvím
+2226. Frankfurt (Oder) – samostatné město (kreisfreie Stadt) na Odře s historickým centrem, univerzitní tradicí a přeshraničním spojením s polským Słubice
+2227. Potsdam – samostatné město (kreisfreie Stadt) a hlavní město Braniborska, kulturní metropole s paláci a parky UNESCO, Sanssouci, historickými čtvrtěmi a jezery
