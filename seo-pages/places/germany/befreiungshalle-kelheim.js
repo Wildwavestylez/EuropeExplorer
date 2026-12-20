@@ -1,6 +1,3 @@
-import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
-import { getLocalDestinationRelations } from '../../../functions/_lib/local-relations-loader.js'
-
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/befreiungshalle-kelheim'
 const ID='de-befreiungshalle-kelheim'
