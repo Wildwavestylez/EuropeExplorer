@@ -1,5 +1,5 @@
 {
-  "registry_version": 1268,
+  "registry_version": 1269,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51708,6 +51708,57 @@
       ],
       "editorial_notes": "Významná přírodní destinace v Horním Bavorsku, přibližně 25–30 km jihozápadně od Mnichova; jezero ledovcového původu (Isar-Loisach), asi 57 km², délka téměř 20 km, maximální hloubka 127,8 m. Historický Würmsee, jméno Starnberger See se ustálilo v 60. letech 20. století. Mnichovský dvůr sem jezdil již v 17.–18. století; Possenhofen spojeno s dětstvím Sisi, Roseninsel s Ludvíkem II. a zámečkem Casino, podvodní pravěké kůlové osady Roseninsel součást UNESCO World Heritage. Smrt Ludvíka II. u Bergu 1886, Votivkapelle a kříž ve vodě. Mapový bod 47.9039, 11.3072, zoom 11 pro široký výřez jezera. Hero photo: Starnberger See Panorama.jpg, SimonWaldherr, Wikimedia Commons, CC BY-SA 4.0, 1600×800. Zdroje: Bavarian Palace Administration, StarnbergAmmersee Tourism, Munich Travel, UNESCO pile dwellings portal, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1204; seven-language natural destination landing page"
+    },
+    {
+      "id": "de-traunstein",
+      "name": "Traunstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/traunstein",
+      "source_file": "seo-pages/places/germany/traunstein.js",
+      "coordinates": {
+        "lat": 47.8682,
+        "lon": 12.6435
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traunstein",
+        "de": "Traunstein",
+        "en": "Traunstein",
+        "es": "Traunstein",
+        "fr": "Traunstein",
+        "it": "Traunstein",
+        "nl": "Traunstein"
+      },
+      "aliases": [
+        "Traunstein",
+        "Traunstein, Bavaria",
+        "Traunstein, Chiemgau"
+      ],
+      "sources": [
+        "https://www.traunstein.de/tourismus-freizeit/",
+        "https://www.traunstein.de/tourismus-freizeit/traunsteiner-stadtfuehrungen/stadtrundgaenge-auf-eigene-faust/stadtspaziergang-ein-rundweg-durch-traunstein",
+        "https://www.traunstein.de/tourismus-freizeit/traunsteiner-sehenswuerdigkeiten/",
+        "https://www.chiemsee-chiemgau.info/en/traunstein",
+        "https://commons.wikimedia.org/wiki/File:Traunstein_Stadtplatz_Jacklturm_412.jpg"
+      ],
+      "editorial_notes": "Samostatná okresní a velká kruhová obec v Horním Bavorsku, centrum Chiemgau mezi Chiemsee, Waginger See a Chiemgauskými Alpami. První písemná zmínka 1245, definitivní začlenění do Bavorska 1275; středověké bohatství díky obchodu se solí. Historické náměstí s farním kostelem St. Oswald, Lindlbrunnen a Jacklturm (obnoven 1999). Bývalá salina v Au: Salinenhäuser, Salinenkapelle St. Rupert und Maximilian a Salinenpark; expozice popisuje první dálkovou solnou/solankovou pipeline. Dnes tři pivovary, trhy a kulturní akce včetně Georgiritt a Schwerttanz. Reprezentativní mapový bod Stadtplatz 47.8682, 12.6435, zoom 16. Hero fotografie: Traunstein Stadtplatz Jacklturm 412.jpg, GFreihalter, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Traunstein, Chiemsee-Chiemgau Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1205; seven-language city landing page"
     }
   ],
   "version": 1262
