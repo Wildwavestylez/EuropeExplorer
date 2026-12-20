@@ -1,5 +1,5 @@
 {
-  "registry_version": 1290,
+  "registry_version": 1291,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52927,6 +52927,56 @@
         "https://commons.wikimedia.org/wiki/File:Bodenmais_(Bavorsko)_Silberberg_(1).jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace pod Silberbergem v Bavorském lese. První písemný doklad o těžbě zlata kolem roku 1300; od 15. století těžba stříbra, svobodná hornická obec s privilegii 1522. Po poklesu drahých kovů výroba vitriolu a potée/Polierrot, oxid železa pro leštění skla a zrcadel; produkt se exportoval. Poslední směna v dole 27. 5. 1962, historické návštěvnické důlní muzeum. Sklářská tradice v regionu od 15. století, JOSKA Waldglashütte/Glasparadies. Silberberg 955 m, dvojvrchol Bischofshaube; tradiční centrum s kostelem Mariä Himmelfahrt, Rißlochfälle, lesní krajina a Großer Arber v okolí. Reprezentativní mapový bod 49.0667,13.1000, zoom 15. Hero foto: Bodenmais (Bavorsko) Silberberg (1).jpg, Lubor Ferenc, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Markt Bodenmais Ortsgeschichte a Silberberg, Bayerisches Landesamt für Umwelt, Wikimedia Commons."
+    },
+    {
+      "id": "de-grosser-arber",
+      "name": "Großer Arber",
+      "country_code": "DE",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/grosser-arber",
+      "source_file": "seo-pages/places/germany/grosser-arber.js",
+      "coordinates": {
+        "lat": 49.112,
+        "lon": 13.137
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Großer Arber (Velký Javor)",
+        "de": "Großer Arber",
+        "en": "Großer Arber",
+        "es": "Großer Arber",
+        "fr": "Großer Arber",
+        "it": "Großer Arber",
+        "nl": "Großer Arber"
+      },
+      "aliases": [
+        "Großer Arber",
+        "Velký Javor",
+        "King of the Bavarian Forest",
+        "Großer Arber, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.bayerischer-wald.de/attraktion/grosser-arber-dc2c76be82",
+        "https://www.naturpark-bayer-wald.de/king-of-the-forest.html",
+        "https://www.arber.de/sommer/der-koenig-des-waldes/",
+        "https://commons.wikimedia.org/wiki/File:Gipfel-Plateau_Gro%C3%9Fer_Arber.jpg"
+      ],
+      "editorial_notes": "Samostatná přírodní horská destinace na bavorsko-české hranici, 1 456 m, nejvyšší hora Bavorského lesa i Bavorského a Českého hraničního masivu. Výrazné skalní bloky na otevřené vrcholové plošině, panorama Bavorského lesa, Šumavy a při dobré viditelnosti Alp. Vrcholová stanoviště s postglaciálními reliktními druhy, součást Natura 2000; návštěvníci mají zůstat na značených cestách. Pěší trasy i lanovka, v zimě lyžařské středisko; okolní přírodní prvky zahrnují Velké a Malé Javorské jezero, mokřady, lesy a vodopády Rißloch. Reprezentativní bod 49.1120,13.1370, zoom 15. Hero fotografie: Gipfel-Plateau Großer Arber.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerischer Wald, Naturpark Bayerischer Wald, Arberland, Wikimedia Commons."
     }
   ],
   "version": 1266
