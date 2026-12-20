@@ -1198,7 +1198,7 @@ První společně potvrzené destinace v pořadí výroby:
 1188. Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem — PSČ
 1189. Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami — PSČ
 1190. Innspitz a soutok Inn–Mangfall – veřejně přístupná přírodní a rekreační oblast u soutoku řek — PSČ
-1191. Starnberg – okresní město na břehu Starnberger See s historickým centrem, přístavem a kulturními památkami
+1191. Starnberg – okresní město na břehu Starnberger See s historickým centrem, přístavem a kulturními památkami — HOTOVO
 1192. Herrsching am Ammersee – významné letovisko na břehu Ammersee s dlouhou promenádou, přístavem a přístupem k poutnímu areálu Andechs — PSČ
 1193. Tutzing – historické sídlo na západním břehu Starnberger See s promenádou, přístavem a kulturní tradicí — PSČ
 1194. Gauting – významná obec v údolí Würmu s historickým jádrem a archeologickými stopami římského osídlení — PSČ
