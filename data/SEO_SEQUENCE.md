@@ -2870,3 +2870,9 @@ První společně potvrzené destinace v pořadí výroby:
 2836. Draguignan
 2837. Avignon
 2838. Orange
+
+2839. Corse
+2840. Ajaccio
+2841. Bastia
+2842. Porto-Vecchio
+2843. Corte
