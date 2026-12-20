@@ -1,5 +1,5 @@
 {
-  "registry_version": 1271,
+  "registry_version": 1272,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51963,6 +51963,56 @@
         "https://commons.wikimedia.org/wiki/File:Schongau,_das_Ballenhaus.jpg"
       ],
       "editorial_notes": "Historické město Horního Bavorska nad Lechem, poloha na vyvýšeném Umlaufbergu řeky a obchodní trase Augsburg–Tyrolsko–Itálie. Původní sídlo v Altenstadtu, nové opevněné Schongau získalo městská práva a mincovní privilegium na přelomu 13. století; za Wittelsbachů správní centrum, vedlejší rezidence a bavorská pohraniční pevnost na švábském Lechu. Městská hradba z 13. století téměř úplná, 1 630 m, z původních 15 věží zůstalo 5 a ze tří bran dvě; průchozí Wehrgang. Pozdně gotické Ballenhaus na Marienplatz sloužilo od roku 1419 jako Warenniederlage/warehouse a městská správa; městská váha od 1407. Další body: Maxtor, Frauentor, Kasselturm, Münzgebäude, barokní Stadtpfarrkirche Mariä Himmelfahrt, Heiliggeist-Spitalkirche St. Anna, Stadtmuseum v bývalé Erasmuskirche. Mapový bod 47.8121,10.8967, zoom 16. Hero photo Ballenhaus, Dguendel, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Schongau tourism/history, Peiting tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-wieskirche",
+      "name": "Wieskirche",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wieskirche",
+      "source_file": "seo-pages/places/germany/wieskirche.js",
+      "coordinates": {
+        "lat": 47.6817,
+        "lon": 10.8985
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wieskirche",
+        "de": "Wieskirche",
+        "en": "Wieskirche",
+        "es": "Wieskirche",
+        "fr": "Wieskirche",
+        "it": "Wieskirche",
+        "nl": "Wieskirche"
+      },
+      "aliases": [
+        "Wieskirche",
+        "Pilgrimage Church of Wies",
+        "Wies, Steingaden",
+        "Wieskirche Steingaden"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/271/",
+        "https://www.wieskirche.de/en/history.html",
+        "https://www.steingaden.de/tourismus-kultur/sehenswuerdigkeiten/wieskirche-unesco-weltkulturerbe",
+        "https://commons.wikimedia.org/wiki/File:Wieskirche_Steingaden.jpg"
+      ],
+      "editorial_notes": "Rokoková poutní kostelní památka v obci Wies u Steingadenu, Horní Bavorsko, zapsaná UNESCO 1983. Poutní příběh od 1738 po údajném zázraku se sochou Bičovaného Krista; stavba 1745–1754 podle Dominika Zimmermanna, freska Johanna Baptista Zimmermanna, významný příklad bavorského rokoka. Bod 47.6817,10.8985, zoom 16. Hero fotografie ověřit licence před CI. Zdroje UNESCO, Wieskirche official, Steingaden tourism."
     }
   ],
   "version": 1262
