@@ -1111,7 +1111,7 @@ První společně potvrzené destinace v pořadí výroby:
 1100. Zugspitze – nejvyšší hora Německa a mimořádný vysokohorský turistický cíl v pohoří Wetterstein — HOTOVO
 1101. Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou — HOTOVO
 1102. Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach — HOTOVO
-1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí
+1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí — HOTOVO
 1104. Ingolstadt – samostatné statutární město na Dunaji, významné historické centrum s dochovaným starým městem, pevnostním dědictvím a průmyslovou historií
 1105. Landsberg am Lech – okresní město s mimořádně zachovalým historickým centrem, městskými branami, radnicí a vodními díly na řece Lech
 1106. Dießen am Ammersee – historické tržní městečko s významným barokním Marienmünsterem, uměleckou tradicí a polohou u Ammersee — PSČ
