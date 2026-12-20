@@ -1,5 +1,5 @@
 {
-  "registry_version": 1251,
+  "registry_version": 1252,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50060,6 +50060,55 @@
       ],
       "editorial_notes": "Významná přírodní památka a geotop jižně od Garmisch-Partenkirchenu, soutěska řeky Partnach na úpatí Wettersteinu. Délka přibližně 700 m, stěny až 86 m; řeka pramení v Reintalangeru a je napájena zejména tajícím sněhem Schneeferneru na Zugspitzplatt. Geologicky odhaluje vrstvy Reifling- a Steinalm-kalků a Partnachské souvrství středního triasu (cca 245 mil. let). V roce 1912 byla vyhlášena přírodní památkou a zpřístupněna. Mapový bod 47.462805,11.124132, zoom 16. Hero fotografie Naturdenkmal Partnachklamm.jpg, Pueblodelapablo, Wikimedia Commons, CC BY-SA 4.0; souborová stránka ověřena. Zdroje: Bayerisches Landesamt für Umwelt, UmweltAtlas Bayern, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 1102; seven-language landmark landing page"
+    },
+    {
+      "id": "de-kloster-ettal",
+      "name": "Kloster Ettal",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kloster-ettal",
+      "source_file": "seo-pages/places/germany/kloster-ettal.js",
+      "coordinates": {
+        "lat": 47.5698,
+        "lon": 11.0945
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kloster Ettal",
+        "de": "Kloster Ettal",
+        "en": "Ettal Abbey",
+        "es": "Abadía de Ettal",
+        "fr": "Abbaye d’Ettal",
+        "it": "Abbazia di Ettal",
+        "nl": "Abdij Ettal"
+      },
+      "aliases": [
+        "Kloster Ettal",
+        "Ettal Abbey",
+        "Benediktinerabtei Ettal",
+        "Ettal Monastery"
+      ],
+      "sources": [
+        "https://www.kloster-ettal.de/",
+        "https://www.bavaria.by/"
+      ],
+      "editorial_notes": "Benediktinské opatství v Horním Bavorsku založené roku 1330 císařem Ludvíkem IV. Bavorským. Monumentální barokní bazilika s kupolí, aktivní klášter, klášterní pivovar a dlouhá kulturní tradice. Mapa: klášterní areál 47.5698,11.0945, zoom 16. Hero photo metadata must be verified before release; image link currently uses Wikimedia Commons category fallback and should be replaced with exact file/source and license.",
+      "created_from": "SEO_SEQUENCE.md item 1103; seven-language landmark landing page"
     }
   ],
   "version": 1248
