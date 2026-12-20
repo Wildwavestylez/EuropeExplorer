@@ -2479,3 +2479,16 @@ První společně potvrzené destinace v pořadí výroby:
 2463. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture
 2464. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
 2465. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi
+
+2466. Calabria (Kalábrie) – regionální přehled jižní Itálie, hornaté oblasti na špičce italské boty mezi Tyrhénským a Jónským mořem, s plážemi, historickými městy, národními parky a řeckým kulturním dědictvím
+2467. Catanzaro – hlavní město regionu Calabria a provincie Catanzaro, město na kopcích s historickým centrem, mostem Morandi a blízkostí jónského pobřeží
+2468. Lamezia Terme – významné město provincie Catanzaro, dopravní a lázeňské centrum s historickými čtvrtěmi, termálními prameny a polohou mezi dvěma pobřežími
+2469. Cosenza – hlavní město provincie Cosenza, historické město na soutoku řek s významným starým centrem, hradem a kulturní tradicí
+2470. Corigliano-Rossano – významné město provincie Cosenza, rozsáhlé pobřežní město s historickými jádry Corigliano a Rossano, byzantským dědictvím a jónskými plážemi
+2471. Crotone – hlavní město provincie Crotone, jónské přístavní město s antickým řeckým dědictvím, hradem a pobřežními archeologickými lokalitami
+2472. Isola di Capo Rizzuto – významné pobřežní centrum provincie Crotone, známé chráněnou mořskou oblastí, plážemi a přírodní krajinou
+2473. Reggio Calabria – hlavní město metropolitní oblasti Reggio Calabria, přístavní město s archeologickým muzeem bronzů z Riace, promenádou a výhledy na Sicílii
+2474. Gioia Tauro – významné město metropolitní oblasti Reggio Calabria, přístavní a obchodní centrum na pobřeží Tyrhénského moře
+2475. Vibo Valentia – hlavní město provincie Vibo Valentia, historické město na kopci s hradem, archeologickým muzeem a výhledy na pobřeží
+2476. Tropea – významné město provincie Vibo Valentia, ikonické přímořské letovisko s historickým centrem na útesu, plážemi a svatyní Santa Maria dell’Isola
+2477. Cosenza – významné město regionu s historickým centrem a kulturním dědictvím Kalábrie
