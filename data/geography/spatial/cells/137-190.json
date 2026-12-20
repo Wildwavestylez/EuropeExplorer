@@ -341,6 +341,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-schongau",
+      "name": "Schongau",
+      "route": "/places/germany/schongau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8121,
+        "lon": 10.8967
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schongau",
+        "de": "Schongau",
+        "en": "Schongau",
+        "es": "Schongau",
+        "fr": "Schongau",
+        "it": "Schongau",
+        "nl": "Schongau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wieskirche",
+      "name": "Wieskirche",
+      "route": "/places/germany/wieskirche",
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.6817,
+        "lon": 10.8985
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wieskirche",
+        "de": "Wieskirche",
+        "en": "Wieskirche",
+        "es": "Wieskirche",
+        "fr": "Wieskirche",
+        "it": "Wieskirche",
+        "nl": "Wieskirche"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-zugspitze",
       "name": "Zugspitze",
       "route": "/places/germany/zugspitze",

@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-deggendorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-landau-an-der-isar",
+        "name": "Landau an der Isar",
+        "route": "/places/germany/landau-an-der-isar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Klášter Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 62
+      }
+    ],
+    "de": [
+      {
+        "id": "de-landau-an-der-isar",
+        "name": "Landau an der Isar",
+        "route": "/places/germany/landau-an-der-isar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Markt Eisenstein",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Bergreichenstein",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-susice",
+        "name": "Schüttenhofen",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Stift Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 62
+      }
+    ],
+    "en": [
+      {
+        "id": "de-landau-an-der-isar",
+        "name": "Landau an der Isar",
+        "route": "/places/germany/landau-an-der-isar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Reichersberg Abbey",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 62
+      }
+    ],
+    "es": [
+      {
+        "id": "de-landau-an-der-isar",
+        "name": "Landau an der Isar",
+        "route": "/places/germany/landau-an-der-isar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abadía de Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 62
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-landau-an-der-isar",
+        "name": "Landau an der Isar",
+        "route": "/places/germany/landau-an-der-isar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abbaye de Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 62
+      }
+    ],
+    "it": [
+      {
+        "id": "de-landau-an-der-isar",
+        "name": "Landau an der Isar",
+        "route": "/places/germany/landau-an-der-isar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abbazia di Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 62
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-landau-an-der-isar",
+        "name": "Landau an der Isar",
+        "route": "/places/germany/landau-an-der-isar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-schaerding",
+        "name": "Schärding",
+        "route": "/places/austria/schaerding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abdij Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 62
+      }
+    ]
+  }
+}

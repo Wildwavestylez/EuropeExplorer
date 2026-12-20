@@ -812,6 +812,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-freyung",
+      "name": "Freyung",
+      "route": "/places/germany/freyung",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8077,
+        "lon": 13.546
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freyung",
+        "de": "Freyung",
+        "en": "Freyung",
+        "es": "Freyung",
+        "fr": "Freyung",
+        "it": "Freyung",
+        "nl": "Freyung"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-grafenau",
+      "name": "Grafenau",
+      "route": "/places/germany/grafenau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8557,
+        "lon": 13.3967
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grafenau",
+        "de": "Grafenau",
+        "en": "Grafenau",
+        "es": "Grafenau",
+        "fr": "Grafenau",
+        "it": "Grafenau",
+        "nl": "Grafenau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

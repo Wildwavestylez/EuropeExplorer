@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-abensberg",
+      "name": "Abensberg",
+      "route": "/places/germany/abensberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8167,
+        "lon": 11.8494
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Abensberg",
+        "de": "Abensberg",
+        "en": "Abensberg",
+        "es": "Abensberg",
+        "fr": "Abensberg",
+        "it": "Abensberg",
+        "nl": "Abensberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-dachau",
       "name": "Dachau",
       "route": "/places/germany/dachau",
@@ -225,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kelheim",
+      "name": "Kelheim",
+      "route": "/places/germany/kelheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.91858,
+        "lon": 11.87268
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kelheim",
+        "de": "Kelheim",
+        "en": "Kelheim",
+        "es": "Kelheim",
+        "fr": "Kelheim",
+        "it": "Kelheim",
+        "nl": "Kelheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-munich",
       "name": "München",
       "route": "/places/germany/munich",
@@ -282,6 +344,68 @@
         "fr": "Neuburg an der Donau",
         "it": "Neuburg an der Donau",
         "nl": "Neuburg an der Donau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-pfaffenhofen-an-der-ilm",
+      "name": "Pfaffenhofen an der Ilm",
+      "route": "/places/germany/pfaffenhofen-an-der-ilm",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5298,
+        "lon": 11.5077
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pfaffenhofen an der Ilm",
+        "de": "Pfaffenhofen an der Ilm",
+        "en": "Pfaffenhofen an der Ilm",
+        "es": "Pfaffenhofen an der Ilm",
+        "fr": "Pfaffenhofen an der Ilm",
+        "it": "Pfaffenhofen an der Ilm",
+        "nl": "Pfaffenhofen an der Ilm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schrobenhausen",
+      "name": "Schrobenhausen",
+      "route": "/places/germany/schrobenhausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5634,
+        "lon": 11.2607
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schrobenhausen",
+        "de": "Schrobenhausen",
+        "en": "Schrobenhausen",
+        "es": "Schrobenhausen",
+        "fr": "Schrobenhausen",
+        "it": "Schrobenhausen",
+        "nl": "Schrobenhausen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

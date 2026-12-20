@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-grafenau",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-schwarzenbersky-plavebni-kanal",
+        "name": "Schwarzenberský plavební kanál",
+        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-ulrichsberg",
+        "name": "Ulrichsberg",
+        "route": "/places/austria/ulrichsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "de": [
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Markt Eisenstein",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Bergreichenstein",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-schwarzenbersky-plavebni-kanal",
+        "name": "Schwarzenbergscher Schwemmkanal",
+        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Winterberg",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-susice",
+        "name": "Schüttenhofen",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-ulrichsberg",
+        "name": "Ulrichsberg",
+        "route": "/places/austria/ulrichsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "en": [
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-schwarzenbersky-plavebni-kanal",
+        "name": "Schwarzenberg Canal",
+        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-ulrichsberg",
+        "name": "Ulrichsberg",
+        "route": "/places/austria/ulrichsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "es": [
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-schwarzenbersky-plavebni-kanal",
+        "name": "Canal de Schwarzenberg",
+        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-ulrichsberg",
+        "name": "Ulrichsberg",
+        "route": "/places/austria/ulrichsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-schwarzenbersky-plavebni-kanal",
+        "name": "Canal de flottage Schwarzenberg",
+        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-ulrichsberg",
+        "name": "Ulrichsberg",
+        "route": "/places/austria/ulrichsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "it": [
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-schwarzenbersky-plavebni-kanal",
+        "name": "Canale di Schwarzenberg",
+        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-ulrichsberg",
+        "name": "Ulrichsberg",
+        "route": "/places/austria/ulrichsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-schwarzenbersky-plavebni-kanal",
+        "name": "Schwarzenbergkanaal",
+        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-ulrichsberg",
+        "name": "Ulrichsberg",
+        "route": "/places/austria/ulrichsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ]
+  }
+}

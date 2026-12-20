@@ -628,6 +628,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-chiemsee",
+      "name": "Chiemsee",
+      "route": "/places/germany/chiemsee",
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.866,
+        "lon": 12.405
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chiemsee",
+        "de": "Chiemsee",
+        "en": "Lake Chiemsee",
+        "es": "Lago Chiemsee",
+        "fr": "Lac Chiemsee",
+        "it": "Lago Chiemsee",
+        "nl": "Chiemsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-kampenwand",
+      "name": "Kampenwand",
+      "route": "/places/germany/kampenwand",
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.75552,
+        "lon": 12.36419
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kampenwand",
+        "de": "Kampenwand",
+        "en": "Kampenwand",
+        "es": "Kampenwand",
+        "fr": "Kampenwand",
+        "it": "Kampenwand",
+        "nl": "Kampenwand"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-koenigssee-st-bartholomae",
       "name": "Königssee and St. Bartholomä",
       "route": "/places/germany/koenigssee-st-bartholomae",
@@ -690,6 +752,161 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-prien-am-chiemsee",
+      "name": "Prien am Chiemsee",
+      "route": "/places/germany/prien-am-chiemsee",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8569,
+        "lon": 12.3472
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prien am Chiemsee",
+        "de": "Prien am Chiemsee",
+        "en": "Prien am Chiemsee",
+        "es": "Prien am Chiemsee",
+        "fr": "Prien am Chiemsee",
+        "it": "Prien am Chiemsee",
+        "nl": "Prien am Chiemsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-reit-im-winkl",
+      "name": "Reit im Winkl",
+      "route": "/places/germany/reit-im-winkl",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6769,
+        "lon": 12.4648
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reit im Winkl",
+        "de": "Reit im Winkl",
+        "en": "Reit im Winkl",
+        "es": "Reit im Winkl",
+        "fr": "Reit im Winkl",
+        "it": "Reit im Winkl",
+        "nl": "Reit im Winkl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rosenheim",
+      "name": "Rosenheim",
+      "route": "/places/germany/rosenheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8557,
+        "lon": 12.127
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rosenheim",
+        "de": "Rosenheim",
+        "en": "Rosenheim",
+        "es": "Rosenheim",
+        "fr": "Rosenheim",
+        "it": "Rosenheim",
+        "nl": "Rosenheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-ruhpolding",
+      "name": "Ruhpolding",
+      "route": "/places/germany/ruhpolding",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7628,
+        "lon": 12.6481
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ruhpolding",
+        "de": "Ruhpolding",
+        "en": "Ruhpolding",
+        "es": "Ruhpolding",
+        "fr": "Ruhpolding",
+        "it": "Ruhpolding",
+        "nl": "Ruhpolding"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-traunstein",
+      "name": "Traunstein",
+      "route": "/places/germany/traunstein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8682,
+        "lon": 12.6435
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Traunstein",
+        "de": "Traunstein",
+        "en": "Traunstein",
+        "es": "Traunstein",
+        "fr": "Traunstein",
+        "it": "Traunstein",
+        "nl": "Traunstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-watzmann",
       "name": "Watzmann",
       "route": "/places/germany/watzmann",
@@ -716,6 +933,37 @@
         "fr": "Watzmann",
         "it": "Watzmann",
         "nl": "Watzmann"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wendelstein",
+      "name": "Wendelstein",
+      "route": "/places/germany/wendelstein",
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.7036,
+        "lon": 12.0082
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wendelstein",
+        "de": "Wendelstein",
+        "en": "Wendelstein",
+        "es": "Wendelstein",
+        "fr": "Wendelstein",
+        "it": "Wendelstein",
+        "nl": "Wendelstein"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
