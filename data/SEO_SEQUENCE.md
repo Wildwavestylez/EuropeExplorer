@@ -2724,3 +2724,21 @@ První společně potvrzené destinace v pořadí výroby:
 2698. Mulhouse
 2699. Épinal
 2700. Saint-Dié-des-Vosges
+
+2684. Bourgogne-Franche-Comté
+2685. Dijon
+2686. Beaune
+2687. Besançon
+2688. Montbéliard
+2689. Lons-le-Saunier
+2690. Dole
+2691. Nevers
+2692. Cosne-Cours-sur-Loire
+2693. Vesoul
+2694. Héricourt
+2695. Mâcon
+2696. Chalon-sur-Saône
+2697. Auxerre
+2698. Sens
+2699. Belfort
+2700. Delle
