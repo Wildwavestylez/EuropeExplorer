@@ -1,5 +1,5 @@
 {
-  "registry_version": 1276,
+  "registry_version": 1277,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -40782,6 +40782,59 @@
       ],
       "editorial_notes": "Významná přírodní památka a geotop jižně od Garmisch-Partenkirchenu, soutěska řeky Partnach na úpatí Wettersteinu. Délka přibližně 700 m, stěny až 86 m; řeka pramení v Reintalangeru a je napájena zejména tajícím sněhem Schneeferneru na Zugspitzplatt. Geologicky odhaluje vrstvy Reifling- a Steinalm-kalků a Partnachské souvrství středního triasu (cca 245 mil. let). V roce 1912 byla vyhlášena přírodní památkou a zpřístupněna. Mapový bod 47.462805,11.124132, zoom 16. Hero fotografie Naturdenkmal Partnachklamm.jpg, Pueblodelapablo, Wikimedia Commons, CC BY-SA 4.0; souborová stránka ověřena. Zdroje: Bayerisches Landesamt für Umwelt, UmweltAtlas Bayern, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 1102; seven-language landmark landing page"
+    },
+    {
+      "id": "de-passau",
+      "name": "Passau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/passau",
+      "source_file": "seo-pages/places/germany/passau.js",
+      "coordinates": {
+        "lat": 48.5744,
+        "lon": 13.4639
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pasov",
+        "de": "Passau",
+        "en": "Passau",
+        "es": "Passau",
+        "fr": "Passau",
+        "it": "Passau",
+        "nl": "Passau"
+      },
+      "aliases": [
+        "Passau",
+        "Passau an der Donau",
+        "Passau, Bavaria",
+        "Passau, Niederbayern",
+        "Passau, Germany",
+        "Pasov"
+      ],
+      "sources": [
+        "https://tourism.passau.de/discover-passau/sights/st-stephens-cathedral/",
+        "https://tourism.passau.de/discover-passau/sights/fortress-veste-oberhaus/",
+        "https://www.ostbayern-tourismus.de/region/east-bavaria/towns-cities/passau-the-city-on-three-rivers",
+        "https://commons.wikimedia.org/wiki/File:Passau-Rathaus-Dom-02-2017-gje.jpg"
+      ],
+      "editorial_notes": "Passau (česky Pasov) leží na soutoku Dunaje, Innu a Ilzu, římské Batavis se stalo důležitým bodem a město později rozvíjeli biskupové a obchod. Po požáru 1662 přestavěli historické centrum italští barokní stavitelé. Katedrála sv. Štěpána kombinuje gotiku a baroko; její varhany mají 17 974 píšťal a 233 rejstříků. Pevnost Veste Oberhaus byla založena 1219 a po staletí sloužila pasovským knížecím biskupům; nabízí panorama starého města a soutoku tří řek. Mapa zaměřena na Dom St. Stephan / Altstadt 48.5744,13.4639, zoom 16. Hero photo Passau-Rathaus-Dom-02-2017-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Passau Tourismus, Ostbayern Tourismus, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md city request; seven-language historical city landing page"
     },
     {
       "id": "de-pfaffenhofen-an-der-ilm",
