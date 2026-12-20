@@ -2879,3 +2879,6 @@ První společně potvrzené destinace v pořadí výroby:
 
 2844. Saint-Tropez
 2845. Monaco
+
+2846. Andorra
+2847. Andorra la Vella
