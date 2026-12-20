@@ -1,5 +1,6 @@
 import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
-import destinationPhotoIndex from '../../../data/geography/destination-photos.json' with { type: 'json' }\nimport { localLandmarkDiscoveryHtml } from '../../_lib/local-cluster-discovery.js'
+import destinationPhotoIndex from '../../../data/geography/destination-photos.json' with { type: 'json' }
+import { localLandmarkDiscoveryHtml } from '../../_lib/local-cluster-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/munich', ID='de-munich';
 const CENTER={lat:48.1372,lon:11.5756,zoom:15}, LANGS=['cs','de','en','es','fr','it','nl'];
