@@ -1126,7 +1126,7 @@ První společně potvrzené destinace v pořadí výroby:
 1115. UNESCO-Welterbe Prähistorische Pfahlbauten in Pestenacker und Unfriedshausen – dvě archeologické lokality v okrese, součást světového dědictví pravěkých kůlových staveb kolem Alp — PSČ
 1116. Erzabtei Sankt Ottilien – významný benediktinský misijní klášter u Eresingu s rozsáhlým areálem a bazilikou — PSČ
 1117. Wallfahrtskirche Vilgertshofen – významné barokní poutní místo s mimořádnou architekturou a uměleckou výzdobou — PSČ
-1118. Miesbach – okresní město s historickým náměstím, tradiční bavorskou architekturou a kulturní tradicí regionu
+1118. Miesbach – okresní město s historickým náměstím, tradiční bavorskou architekturou a kulturní tradicí regionu — HOTOVO
 1119. Tegernsee – historické město na břehu stejnojmenného jezera s bývalým benediktinským klášterem a významným kulturním dědictvím
 1120. Holzkirchen – významné tržní město a regionální centrum severní části okresu Miesbach — PSČ
 1121. Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí
