@@ -1455,7 +1455,7 @@ První společně potvrzené destinace v pořadí výroby:
 1446. Klein Venedig Bamberg – samostatná SEO podstránka Bambergu — HOTOVO
 1447. Gärtnerstadt Bamberg – samostatná SEO podstránka Bambergu — PSČ
 1448. Schloss Seehof – rokoková letní rezidence bamberských knížecích biskupů v Memmelsdorfu s parkem, kaskádami a zahradní architekturou — PSČ
-1449. Schloss Weißenstein Pommersfelden – mimořádný barokní zámecký komplex vybudovaný pro knížete-biskupa Lothara Franze von Schönborn
+1449. Schloss Weißenstein Pommersfelden – mimořádný barokní zámecký komplex vybudovaný pro knížete-biskupa Lothara Franze von Schönborn — HOTOVO
 1450. Ehemaliges Zisterzienserkloster Ebrach – významný cisterciácký klášter založený ve 12. století s monumentálním klášterním kostelem — PSČ
 1451. Giechburg – středověký hrad na výrazném kopci nad krajinou u Scheßlitz, poprvé písemně doložený roku 1125 — PSČ
 1452. Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století — PSČ
