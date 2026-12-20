@@ -2425,3 +2425,12 @@ První společně potvrzené destinace v pořadí výroby:
 2411. Foligno – druhé významné město provincie Perugia, historické centrum v údolí řeky Topino a důležitý dopravní i kulturní uzel Umbrie
 2412. Terni – hlavní město provincie Terni, průmyslové a historické město v údolí Nery, známé blízkostí vodopádů Cascata delle Marmore
 2413. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím
+2414. Lazio – regionální přehled středoitalského regionu Lazio, krajiny kolem Říma, Apenin, Tyrhénského pobřeží, historických měst a archeologického dědictví
+2415. Frosinone – hlavní město provincie Frosinone, historické město v jižním Laziu s výhledy do údolí řeky Sacco a blízkostí Apenin
+2416. Cassino – významné město provincie Frosinone, známé opatstvím Montecassino, historickým dědictvím a polohou na jihu regionu
+2417. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží
+2418. Aprilia – druhé největší město provincie Latina, rozvíjející se městské a průmyslové centrum nedaleko Říma a pobřeží
+2419. Rieti – hlavní město provincie Rieti, historické město v údolí řeky Velino obklopené Apeninami a známé jako geografické srdce Itálie
+2420. Fara in Sabina – významné město provincie Rieti, historické centrum v Sabinských kopcích s panoramaty a kulturním dědictvím
+2421. Viterbo – hlavní město provincie Viterbo, středověké město s papežským palácem, hradbami, termálními prameny a historickou čtvrtí San Pellegrino
+2422. Tarquinia – významné historické město provincie Viterbo, proslulé etruskými nekropolemi UNESCO, archeologickým muzeem a starým městem
