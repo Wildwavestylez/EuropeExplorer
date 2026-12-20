@@ -52482,6 +52482,56 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-passau-dom-st-stephan",
+      "name": "Passau – Dom St. Stephan",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "major",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/passau-dom-st-stephan",
+      "source_file": "seo-pages/places/germany/passau-dom-st-stephan.js",
+      "coordinates": {
+        "lat": 48.57478,
+        "lon": 13.46335
+      },
+      "parent_id": "de-passau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pasovský dóm sv. Štěpána",
+        "de": "Dom St. Stephan",
+        "en": "St Stephen’s Cathedral",
+        "es": "Catedral de San Esteban",
+        "fr": "Cathédrale Saint-Étienne",
+        "it": "Duomo di Santo Stefano",
+        "nl": "Dom van Sint-Stefanus"
+      },
+      "aliases": [
+        "Dom St. Stephan Passau",
+        "Passau Cathedral",
+        "St Stephen's Cathedral Passau",
+        "Passauer Dom"
+      ],
+      "sources": [
+        "https://tourism.passau.de/discover-passau/sights/st-stephens-cathedral/",
+        "https://commons.wikimedia.org/wiki/File:Passau-Rathaus-Dom-02-2017-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná památková destinace v lokálním landmark clusteru města Passau. Dóm sv. Štěpána: gotické kořeny, barokní přestavba po požáru 1662 a slavná varhanní soustava (17 974 píšťal, 233 rejstříků). Souřadnice konkrétního dómu 48.57478,13.46335. Hero photo: Passau-Rathaus-Dom-02-2017-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1265
