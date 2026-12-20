@@ -1164,7 +1164,7 @@ První společně potvrzené destinace v pořadí výroby:
 1153. Olympiapark a Olympiastadion – areál olympijských her 1972 s charakteristickou architekturou, sportovní historií a veřejným parkem — HOTOVO
 1154. Königsplatz – monumentální klasicistní náměstí obklopené významnými kulturními institucemi a antikizující architekturou — PSČ
 1155. Bavaria a Ruhmeshalle – monumentální socha Bavorska a sousední síň slávy nad prostranstvím Theresienwiese — PSČ
-1156. Deutsches Museum – významné muzeum vědy a techniky s rozsáhlými expozicemi na ostrově v řece Isar
+1156. Deutsches Museum – významné muzeum vědy a techniky s rozsáhlými expozicemi na ostrově v řece Isar — HOTOVO
 1157. Kunstareal München – významná muzejní a kulturní čtvrť s Pinakotheken, Lenbachhausem, Museum Brandhorst a dalšími institucemi — PSČ
 1158. Bayerisches Nationalmuseum – významné muzeum evropského a bavorského umění, řemesel a kulturních dějin — PSČ
 1159. NS-Dokumentationszentrum München – veřejná dokumentační a vzdělávací instituce věnovaná dějinám nacismu a roli Mnichova — PSČ
