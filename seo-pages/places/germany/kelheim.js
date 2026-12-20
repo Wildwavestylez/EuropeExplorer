@@ -34,7 +34,7 @@ const LANGS = {
     back:'Zpět do Dolního Bavorska', distance:'přibližně', tag:'MAPA OBJEVŮ',
     storyTitle:'Město mezi dvěma řekami a dějinami Bavorska',
     story:'Kelheim vyrůstal na místě, jehož význam určovala řeka a obchodní cesty. Soutok Dunaje a Altmühlu spojoval údolní trasy a chráněná krajina kolem něj lákala osídlení už od pravěku. Ve středověku se město pevně spojilo s Wittelsbachy a stalo se významným bodem jejich bavorského území. Staré centrum dodnes připomínají historické městské brány Donautor, Altmühlt or a Mittertor, barevné domy s ozdobnými štíty a uličky kolem Ludwigsplatz s historickou radnicí. Nad městem se tyčí Befreiungshalle, kterou nechal král Ludvík I. Bavorský vystavět jako památník vítězství nad Napoleonem a válek za osvobození. Monumentální kruhová stavba s 34 sochami Viktorií zároveň vyjadřuje ideu jednoty. Kelheim je také vstupní branou k Dunajskému průlomu u Weltenburgu: úzkému údolí, kde řeka protéká mezi vysokými vápencovými stěnami a kde stojí benediktinský klášter Weltenburg.',
-    relatedHeading:'Pokračujte v objevování Evropy', relatedIntro:'Osm nejbližších dalších destinací podle přímé vzdálenosti, bez ohledu na hranice regionů a států.'
+    typeLabels:{city:'Město',landmark:'Památka',region:'Region',natural_place:'Přírodní místo',historic_area:'Historická oblast',museum:'Muzeum',other:'Místo k objevování'}, relatedHeading:'Pokračujte v objevování Evropy', relatedIntro:'Osm nejbližších dalších destinací podle přímé vzdálenosti, bez ohledu na hranice regionů a států.'
   },
   de: {
     locale:'de_DE', region:'Niederbayern', country:'Deutschland',
@@ -48,7 +48,7 @@ const LANGS = {
     back:'Zurück nach Niederbayern', distance:'ca.', tag:'ENTDECKERKARTE',
     storyTitle:'Eine Stadt zwischen zwei Flüssen und Bayerns Geschichte',
     story:'Kelheims Bedeutung wurde früh von seiner Lage geprägt: An der Mündung der Altmühl in die Donau treffen Flusstäler und Handelswege aufeinander. Die geschützte Landschaft war schon in vorgeschichtlicher Zeit besiedelt. Im Mittelalter entwickelte sich Kelheim zu einer wichtigen Wittelsbacher Stadt und zu einem bedeutenden Ort im bayerischen Herrschaftsgebiet. Die Altstadt bewahrt bis heute historische Stadttore wie Donautor, Mittertor, farbige Bürgerhäuser mit kunstvollen Giebeln sowie die Gassen rund um den Ludwigsplatz und das Alte Rathaus. Hoch über der Stadt ließ König Ludwig I. von Bayern die Befreiungshalle als Denkmal für die Siege über Napoleon und die Befreiungskriege errichten. Der monumentale Rundbau mit 34 Siegesgöttinnen, die sich im Inneren die Hände reichen, steht zugleich für den Gedanken der Einheit. Kelheim ist außerdem das Tor zum Donaudurchbruch bei Weltenburg: Hier zwängt sich der Fluss zwischen steilen Kalksteinfelsen, neben denen die Benediktinerabtei Weltenburg liegt.',
-    relatedHeading:'Europa weiter entdecken', relatedIntro:'Die acht nächstgelegenen weiteren Ziele nach Luftlinienentfernung, unabhängig von Regions- und Staatsgrenzen.'
+    typeLabels:{city:'Town',landmark:'Landmark',region:'Region',natural_place:'Natural place',historic_area:'Historic area',museum:'Museum',other:'Place to discover'}, relatedHeading:'Europa weiter entdecken', relatedIntro:'Die acht nächstgelegenen weiteren Ziele nach Luftlinienentfernung, unabhängig von Regions- und Staatsgrenzen.'
   },
   en: {
     locale:'en_DE', region:'Lower Bavaria', country:'Germany',
@@ -62,7 +62,7 @@ const LANGS = {
     back:'Back to Lower Bavaria', distance:'approx.', tag:'DISCOVERY MAP',
     storyTitle:'A town shaped by two rivers and Bavarian history',
     story:'Kelheim grew at a place where geography shaped trade and settlement. The meeting of the Danube and Altmühl connected river routes, while the surrounding sheltered landscape attracted people from prehistoric times. In the Middle Ages, the town became closely associated with the Wittelsbach dynasty and an important centre within their Bavarian lands. Its old town still preserves historic gates such as Donautor, Mittertor, colourful houses with ornate gables, and lanes around Ludwigsplatz and the Old Town Hall. High above the streets, King Ludwig I of Bavaria commissioned the Befreiungshalle as a memorial to victories over Napoleon and the Wars of Liberation. The monumental circular building, with 34 figures of Victory joining hands inside, also expresses the ideal of unity. Kelheim is a gateway to the Danube Gorge near Weltenburg, where the river passes between towering limestone cliffs and the Benedictine abbey stands close to the water. Town, monument and landscape are closely linked here: the rivers explain Kelheim’s early importance, while the hilltop hall gives its skyline a distinctive silhouette.',
-    relatedHeading:'Keep exploring Europe', relatedIntro:'The eight closest other destinations by straight-line distance, regardless of regional or national borders.'
+    typeLabels:{city:'Ciudad',landmark:'Monumento',region:'Región',natural_place:'Lugar natural',historic_area:'Zona histórica',museum:'Museo',other:'Lugar por descubrir'}, relatedHeading:'Keep exploring Europe', relatedIntro:'The eight closest other destinations by straight-line distance, regardless of regional or national borders.'
   },
   es: {
     locale:'es_DE', region:'Baja Baviera', country:'Alemania',
@@ -76,7 +76,7 @@ const LANGS = {
     back:'Volver a Baja Baviera', distance:'aprox.', tag:'MAPA DE DESCUBRIMIENTOS',
     storyTitle:'Una ciudad entre dos ríos y la historia de Baviera',
     story:'Kelheim creció en un lugar cuya importancia dependía de los ríos y las rutas comerciales. La confluencia del Danubio y el Altmühl conectaba caminos fluviales, y el paisaje protegido de la zona atrajo asentamientos desde la prehistoria. En la Edad Media, la ciudad quedó estrechamente vinculada a la dinastía Wittelsbach y se convirtió en un punto destacado de sus dominios bávaros. El casco antiguo conserva puertas históricas como Donautor, Mittertor, casas coloridas con frontones ornamentados y callejuelas alrededor de Ludwigsplatz y el antiguo ayuntamiento. En lo alto, el rey Luis I de Baviera mandó construir la Befreiungshalle como monumento a las victorias contra Napoleón y las guerras de liberación. El edificio circular, con 34 figuras de la Victoria que se enlazan las manos, expresa también la idea de unidad. Kelheim es además la puerta al desfiladero del Danubio cerca de Weltenburg: el río atraviesa allí altos muros de piedra caliza y junto a sus aguas se encuentra la abadía benedictina de Weltenburg.',
-    relatedHeading:'Sigue descubriendo Europa', relatedIntro:'Los ocho destinos distintos más cercanos en línea recta, sin importar las fronteras regionales o nacionales.'
+    typeLabels:{city:'Ville',landmark:'Monument',region:'Région',natural_place:'Site naturel',historic_area:'Site historique',museum:'Musée',other:'Lieu à découvrir'}, relatedHeading:'Sigue descubriendo Europa', relatedIntro:'Los ocho destinos distintos más cercanos en línea recta, sin importar las fronteras regionales o nacionales.'
   },
   fr: {
     locale:'fr_DE', region:'Basse-Bavière', country:'Allemagne',
@@ -90,7 +90,7 @@ const LANGS = {
     back:'Retour en Basse-Bavière', distance:'env.', tag:'CARTE DE DÉCOUVERTE',
     storyTitle:'Une ville entre deux fleuves et l’histoire bavaroise',
     story:'Kelheim s’est développée dans un lieu dont l’importance dépendait des fleuves et des routes commerciales. Le confluent du Danube et de l’Altmühl reliait les voies fluviales, tandis que le paysage protégé attirait des habitants dès la préhistoire. Au Moyen Âge, la ville s’est étroitement liée à la dynastie des Wittelsbach et est devenue un centre important de leurs terres bavaroises. Le centre ancien conserve des portes historiques comme Donautor, Mittertor, des maisons colorées aux pignons ornés et des ruelles autour de Ludwigsplatz et de l’ancien hôtel de ville. Sur la colline, le roi Louis Ier de Bavière fit construire la Befreiungshalle en mémoire des victoires contre Napoléon et des guerres de libération. Le bâtiment circulaire monumental, avec 34 figures de Victoires se tenant la main, incarne aussi l’idée d’unité. Kelheim ouvre également l’accès aux gorges du Danube près de Weltenburg : le fleuve traverse alors de hautes falaises calcaires, près de l’abbaye bénédictine de Weltenburg.',
-    relatedHeading:'Continuez à découvrir l’Europe', relatedIntro:'Les huit autres destinations les plus proches à vol d’oiseau, sans tenir compte des frontières régionales ou nationales.'
+    typeLabels:{city:'Città',landmark:'Monumento',region:'Regione',natural_place:'Luogo naturale',historic_area:'Area storica',museum:'Museo',other:'Luogo da scoprire'}, relatedHeading:'Continuez à découvrir l’Europe', relatedIntro:'Les huit autres destinations les plus proches à vol d’oiseau, sans tenir compte des frontières régionales ou nationales.'
   },
   it: {
     locale:'it_DE', region:'Bassa Baviera', country:'Germania',
@@ -104,7 +104,7 @@ const LANGS = {
     back:'Torna in Bassa Baviera', distance:'circa', tag:'MAPPA DELLE SCOPERTE',
     storyTitle:'Una città tra due fiumi e la storia bavarese',
     story:'Kelheim si sviluppò in un luogo la cui importanza era legata ai fiumi e alle rotte commerciali. La confluenza del Danubio e dell’Altmühl collegava le vie fluviali, mentre il paesaggio riparato attirava insediamenti fin dalla preistoria. Nel Medioevo la città si legò strettamente alla dinastia dei Wittelsbach e divenne un centro importante dei loro territori bavaresi. Il centro storico conserva porte antiche come Donautor, Mittertor, case colorate con frontoni decorati e vicoli intorno a Ludwigsplatz e al vecchio municipio. In alto, il re Ludovico I di Baviera fece costruire la Befreiungshalle come memoriale delle vittorie su Napoleone e delle guerre di liberazione. L’edificio circolare monumentale, con 34 figure della Vittoria che si tengono per mano, esprime anche l’idea di unità. Kelheim è inoltre la porta della gola del Danubio presso Weltenburg: qui il fiume scorre tra alte pareti calcaree e sulle sue rive sorge l’abbazia benedettina di Weltenburg.',
-    relatedHeading:'Continua a scoprire l’Europa', relatedIntro:'Le otto altre destinazioni più vicine in linea d’aria, indipendentemente dai confini regionali o nazionali.'
+    typeLabels:{city:'Stad',landmark:'Bezienswaardigheid',region:'Regio',natural_place:'Natuurgebied',historic_area:'Historisch gebied',museum:'Museum',other:'Plek om te ontdekken'}, relatedHeading:'Continua a scoprire l’Europa', relatedIntro:'Le otto altre destinazioni più vicine in linea d’aria, indipendentemente dai confini regionali o nazionali.'
   },
   nl: {
     locale:'nl_DE', region:'Neder-Beieren', country:'Duitsland',
@@ -120,6 +120,15 @@ const LANGS = {
     story:'Kelheim groeide op een plek waar rivieren en handelsroutes het belang bepaalden. De samenvloeiing van Donau en Altmühl verbond vaarwegen, terwijl het beschutte landschap al in de prehistorie mensen aantrok. In de middeleeuwen raakte de stad nauw verbonden met de dynastie van Wittelsbach en werd zij een belangrijke plaats in hun Beierse gebied. De oude binnenstad bewaart historische poorten zoals Donautor, Mittertorn Mittertor, kleurrijke huizen met sierlijke geveltoppen en straatjes rond de Ludwigsplatz en het oude stadhuis. Hoog boven de stad liet koning Ludwig I van Beieren de Befreiungshalle bouwen als monument voor de overwinningen op Napoleon en de bevrijdingsoorlogen. Het ronde monument met 34 beelden van Overwinning die elkaar de hand reiken, verbeeldt ook het idee van eenheid. Kelheim vormt bovendien de toegang tot de Dona doorbraak bij Weltenburg: de rivier stroomt daar tussen hoge kalksteenwanden en vlak bij het water ligt de benedictijner abdij van Weltenburg.',
     relatedHeading:'Ontdek verder in Europa', relatedIntro:'De acht dichtstbijzijnde andere bestemmingen hemelsbreed, ongeacht regionale of landsgrenzen.'
   }
+}
+
+function typeLabel(type, t) { return t.typeLabels[type] || t.typeLabels.other }
+function renderRelatedCards(items, lang, t) {
+  return items.map(item => {
+    const photo = destinationPhotoIndex.photos?.[item.id]
+    const image = photo ? '<img src="' + escapeHtml(photo.src) + '" alt="" loading="lazy" decoding="async" width="160" height="112"><span class="related-photo-credit">Photo: ' + escapeHtml(photo.author) + ' · <a href="' + escapeHtml(photo.filePage) + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + escapeHtml(photo.licenseUrl) + '" target="_blank" rel="license noopener noreferrer">' + escapeHtml(photo.license) + '</a></span>' : ''
+    return '<article class="related-item"><a class="related-card" href="/' + lang + escapeHtml(item.route) + '"><span class="related-copy"><strong>' + escapeHtml(item.name) + '</strong><span class="related-type">' + escapeHtml(typeLabel(item.type, t)) + '</span><span class="related-distance">' + escapeHtml(t.distance) + ' ' + escapeHtml(item.distance_km) + ' km</span></span>' + (photo ? '<span class="related-media">' + image.split('<span class="related-photo-credit">')[0] + '</span>' : '') + '</a>' + (photo ? '<span class="related-credit">' + image.split('<span class="related-photo-credit">')[1].replace('</span>', '') + '</span>' : '') + '</article>'
+  }).join('')
 }
 
 function mapUrl(lang) {
@@ -142,14 +151,9 @@ export async function onRequestGet({ params, env }) {
     ]}
   ]
   const registryEntry = destinationRegistry.destinations.find(item => item.id === DESTINATION_ID)
-  const relationResult = await getDestinationRelations({ destinationId:DESTINATION_ID, lang, registry:destinationRegistry, env })
-  const related = relationResult?.destinations || []
-  const relatedCards = related.map(item => {
-    const target = destinationRegistry.destinations.find(entry => entry.id === item.id)
-    const photo = destinationPhotoIndex.destinations?.[item.id]
-    const href = '/' + lang + target.route
-    return '<div class="related-item"><a class="related-card" href="' + escapeHtml(href) + '"><span class="related-copy"><strong>' + escapeHtml(target.localized_names?.[lang] || target.name) + '</strong><span class="related-type">' + escapeHtml(t.typeLabels?.[target.type] || target.type) + '</span><span class="related-distance">' + escapeHtml(t.distance) + ' ' + Math.round(item.distanceKm) + ' km</span></span>' + (photo?.src ? '<span class="related-media"><img src="' + escapeHtml(photo.src) + '" width="320" height="200" loading="lazy" decoding="async" alt="' + escapeHtml(target.localized_names?.[lang] || target.name) + '"></span>' : '') + '</a>' + (photo?.src ? '<small class="related-credit">Photo: ' + escapeHtml(photo.author) + ' · <a href="' + escapeHtml(photo.filePage) + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + escapeHtml(photo.licenseUrl) + '" target="_blank" rel="license noopener noreferrer">' + escapeHtml(photo.license) + '</a></small>' : '') + '</div>'
-  }).join('')
+  const relations = await getDestinationRelations(DESTINATION_ID)
+  const related = relations?.[lang] || []
+  const relatedCards = renderRelatedCards(related, lang, t)
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
