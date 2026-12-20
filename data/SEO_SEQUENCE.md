@@ -1436,7 +1436,7 @@ První společně potvrzené destinace v pořadí výroby:
 1427. Bad Neualbenreuth – historický pohraniční trh ve Stiftlandu s tradiční venkovskou architekturou — PSČ
 1428. Falkenberg – malebný historický trh sevřený kolem středověkého hradu nad řekou Waldnaab — PSČ
 1429. Burg Falkenberg – středověký hrad nad obcí s historií sahající do 12. století a významnou vazbou na dějiny Stiftlandu — PSČ
-1430. Stiftsbasilika und Kloster Waldsassen – monumentální barokní klášterní areál s mimořádným interiérem baziliky a cisterciáckou historií
+1430. Stiftsbasilika und Kloster Waldsassen – monumentální barokní klášterní areál s mimořádným interiérem baziliky a cisterciáckou historií — HOTOVO
 1431. Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice — PSČ
 1432. Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny — PSČ
 1433. Weiden in der Oberpfalz – samostatné statutární město Horní Falce s historickým centrem, renesančním Altem Rathaus, kostely a tradicí výroby porcelánu a skla
