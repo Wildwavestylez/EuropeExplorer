@@ -3006,3 +3006,7 @@ První společně potvrzené destinace v pořadí výroby:
 2953. Región de Murcia
 2954. Murcia
 2955. Cartagena
+
+2956. Navarra
+2957. Pamplona
+2958. Tudela
