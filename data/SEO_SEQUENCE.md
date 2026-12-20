@@ -1135,7 +1135,7 @@ První společně potvrzené destinace v pořadí výroby:
 1124. Bayrischzell – výrazná alpská obec pod Wendelsteinem s tradičním centrem a celoroční turistickou nabídkou — PSČ
 1125. Tegernsee – alpské jezero – významná jezerní krajina obklopená historickými obcemi, promenádami a horskými vyhlídkami — HOTOVO
 1126. Schloss Ringberg – architektonicky pozoruhodný zámek nad Tegernsee s výhledy na jezero a okolní Alpy — PSČ
-1127. Mühldorf am Inn – okresní město s mimořádně zachovalým historickým náměstím, podloubími a typickou architekturou regionu Inn-Salzach
+1127. Mühldorf am Inn – okresní město s mimořádně zachovalým historickým náměstím, podloubími a typickou architekturou regionu Inn-Salzach — HOTOVO
 1128. Waldkraiburg – největší město okresu s poválečnou historií, kulturními institucemi a industriálním dědictvím — PSČ
 1129. Neumarkt-Sankt Veit – historické město s bývalým benediktinským klášterem, starým náměstím a sakrálními památkami — PSČ
 1130. Haag in Oberbayern – historické tržní městečko s výrazným hradním areálem a zámeckou věží — PSČ
