@@ -1322,7 +1322,7 @@ První společně potvrzené destinace v pořadí výroby:
 1313. Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy — HOTOVO
 1314. Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa — PSČ
 1315. Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu — PSČ
-1316. Straubing – samostatné historické město na Dunaji s významným středověkým centrem, městskou věží a bohatým kulturním dědictvím
+1316. Straubing – samostatné historické město na Dunaji s významným středověkým centrem, městskou věží a bohatým kulturním dědictvím — HOTOVO
 1317. Bogen – největší město okresu Straubing-Bogen, historické centrum a významná poloha nad Dunajem — PSČ
 1318. Geiselhöring – historické město v úrodné oblasti Gäuboden s tradičním centrem a sakrálními památkami — PSČ
 1319. Mallersdorf-Pfaffenberg – historický tržní celek s výraznou klášterní dominantou a kulturním dědictvím — PSČ
