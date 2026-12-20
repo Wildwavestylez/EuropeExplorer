@@ -2974,3 +2974,23 @@ První společně potvrzené destinace v pořadí výroby:
 2925. Tàrrega
 2926. Tarragona
 2927. Reus
+
+2928. Castilla y León
+2929. Ávila
+2930. Arévalo
+2931. Burgos
+2932. Miranda de Ebro
+2933. León
+2934. Ponferrada
+2935. Palencia
+2936. Aguilar de Campoo
+2937. Salamanca
+2938. Béjar
+2939. Segovia
+2940. Cuéllar
+2941. Soria
+2942. Almazán
+2943. Valladolid
+2944. Medina del Campo
+2945. Zamora
+2946. Benavente
