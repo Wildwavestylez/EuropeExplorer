@@ -5,15 +5,23 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/cs/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/cs/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/cs/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -21,7 +29,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/cs/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -29,7 +37,7 @@
       {
         "id": "de-passau",
         "name": "Pasov",
-        "route": "/places/germany/passau",
+        "route": "/cs/places/germany/passau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -37,7 +45,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/cs/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -45,7 +53,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/cs/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -53,33 +61,33 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/cs/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-schwarzenbersky-plavebni-kanal",
-        "name": "Schwarzenberský plavební kanál",
-        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 35
       }
     ],
     "de": [
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/de/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/de/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/de/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -87,7 +95,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/de/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -95,7 +103,7 @@
       {
         "id": "de-passau",
         "name": "Passau",
-        "route": "/places/germany/passau",
+        "route": "/de/places/germany/passau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -103,7 +111,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/de/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -111,7 +119,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Markt Eisenstein",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/de/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -119,33 +127,33 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Bergreichenstein",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/de/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-schwarzenbersky-plavebni-kanal",
-        "name": "Schwarzenbergscher Schwemmkanal",
-        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 35
       }
     ],
     "en": [
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/en/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/en/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/en/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -153,7 +161,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen on the Danube",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/en/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -161,7 +169,7 @@
       {
         "id": "de-passau",
         "name": "Passau",
-        "route": "/places/germany/passau",
+        "route": "/en/places/germany/passau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -169,7 +177,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/en/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -177,7 +185,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/en/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -185,33 +193,33 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/en/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-schwarzenbersky-plavebni-kanal",
-        "name": "Schwarzenberg Canal",
-        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 35
       }
     ],
     "es": [
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/es/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/es/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/es/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -219,7 +227,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/es/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -227,7 +235,7 @@
       {
         "id": "de-passau",
         "name": "Passau",
-        "route": "/places/germany/passau",
+        "route": "/es/places/germany/passau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -235,7 +243,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/es/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -243,7 +251,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/es/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -251,33 +259,33 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/es/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-schwarzenbersky-plavebni-kanal",
-        "name": "Canal de Schwarzenberg",
-        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 35
       }
     ],
     "fr": [
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/fr/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/fr/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/fr/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -285,7 +293,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen-sur-le-Danube",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/fr/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -293,7 +301,7 @@
       {
         "id": "de-passau",
         "name": "Passau",
-        "route": "/places/germany/passau",
+        "route": "/fr/places/germany/passau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -301,7 +309,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/fr/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -309,7 +317,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/fr/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -317,33 +325,33 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/fr/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-schwarzenbersky-plavebni-kanal",
-        "name": "Canal de flottage Schwarzenberg",
-        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 35
       }
     ],
     "it": [
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/it/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/it/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/it/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -351,7 +359,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen sul Danubio",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/it/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -359,7 +367,7 @@
       {
         "id": "de-passau",
         "name": "Passau",
-        "route": "/places/germany/passau",
+        "route": "/it/places/germany/passau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -367,7 +375,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/it/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -375,7 +383,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/it/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -383,33 +391,33 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/it/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-schwarzenbersky-plavebni-kanal",
-        "name": "Canale di Schwarzenberg",
-        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 35
       }
     ],
     "nl": [
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/nl/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/nl/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/nl/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -417,7 +425,7 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen aan de Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/nl/places/germany/vilshofen-an-der-donau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -425,7 +433,7 @@
       {
         "id": "de-passau",
         "name": "Passau",
-        "route": "/places/germany/passau",
+        "route": "/nl/places/germany/passau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -433,7 +441,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/nl/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -441,7 +449,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/nl/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -449,18 +457,10 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/nl/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-schwarzenbersky-plavebni-kanal",
-        "name": "Schwarzenbergkanaal",
-        "route": "/places/czechia/schwarzenbersky-plavebni-kanal",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 35
       }
     ]
   }
