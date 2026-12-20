@@ -2926,3 +2926,9 @@ První společně potvrzené destinace v pořadí výroby:
 2883. Llodio
 2884. San Sebastián
 2885. Irun
+
+2886. Extremadura
+2887. Badajoz
+2888. Mérida
+2889. Cáceres
+2890. Plasencia
