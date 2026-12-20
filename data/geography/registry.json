@@ -1,5 +1,5 @@
 {
-  "registry_version": 1252,
+  "registry_version": 1253,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50109,6 +50109,52 @@
       ],
       "editorial_notes": "Benediktinské opatství v Horním Bavorsku založené roku 1330 císařem Ludvíkem IV. Bavorským. Monumentální barokní bazilika s kupolí, aktivní klášter, klášterní pivovar a dlouhá kulturní tradice. Mapa: klášterní areál 47.5698,11.0945, zoom 16. Hero photo metadata must be verified before release; image link currently uses Wikimedia Commons category fallback and should be replaced with exact file/source and license.",
       "created_from": "SEO_SEQUENCE.md item 1103; seven-language landmark landing page"
+    },
+    {
+      "id": "de-ingolstadt",
+      "name": "Ingolstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ingolstadt",
+      "source_file": "seo-pages/places/germany/ingolstadt.js",
+      "coordinates": {
+        "lat": 48.7636,
+        "lon": 11.425
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ingolstadt",
+        "de": "Ingolstadt",
+        "en": "Ingolstadt",
+        "es": "Ingolstadt",
+        "fr": "Ingolstadt",
+        "it": "Ingolstadt",
+        "nl": "Ingolstadt"
+      },
+      "aliases": [
+        "Ingolstadt",
+        "Ingolstadt an der Donau"
+      ],
+      "sources": [
+        "https://www.ingolstadt.de/",
+        "https://www.ingolstadt-tourismus.de/"
+      ],
+      "editorial_notes": "Historické statutární město na Dunaji v Horním Bavorsku; gotický Münster Zur Schönen Unserer Lieben Frau, středověké městské brány a pevnostní dědictví. Bavorská univerzita založena 1472; moderní průmyslová historie a automobilová výroba. Souřadnice historického centra 48.7636,11.4250 zoom 16. Fotografie vynechána do ověření konkrétního souboru, autora a licence."
     }
   ],
   "version": 1248
