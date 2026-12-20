@@ -2659,3 +2659,6 @@ První společně potvrzené destinace v pořadí výroby:
 2636. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
 2637. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
 2638. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
+
+2639. Francie – rozcestník metropolitní Francie: regiony, departementy, hlavní města, krajina, památky a turistické oblasti
+2640. Île-de-France – regionální rozcestník okolí Paříže: Paříž, departementy, Versailles, historická sídla, kulturní místa a výlety v regionu
