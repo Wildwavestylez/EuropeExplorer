@@ -1,5 +1,5 @@
 {
-  "registry_version": 1292,
+  "registry_version": 1293,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53029,6 +53029,57 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-amberg",
+      "name": "Amberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/amberg",
+      "source_file": "seo-pages/places/germany/amberg.js",
+      "coordinates": {
+        "lat": 49.4428,
+        "lon": 11.8572
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Amberg",
+        "de": "Amberg",
+        "en": "Amberg",
+        "es": "Amberg",
+        "fr": "Amberg",
+        "it": "Amberg",
+        "nl": "Amberg"
+      },
+      "aliases": [
+        "Amberg in der Oberpfalz",
+        "Amberg, Bavaria",
+        "Amberg, Germany"
+      ],
+      "sources": [
+        "https://amberg.de/kultourismus/heimat-geschichte/zeittafel-wappen",
+        "https://amberg.de/kultourismus/heimat-tradition/bauten-denkmaeler/stadttore/stadtbrille",
+        "https://amberg.de/kultourismus/heimat-tradition/bauten-denkmaeler/stadttore/stadtbefestigung",
+        "https://tourismus.amberg.de/wp-content/uploads/2022/01/20261012_Tourist-Information-Amberg-Pocketguide_web.pdf",
+        "https://commons.wikimedia.org/wiki/File:Stadtbrille_Amberg_01.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Horní Falci na řece Vils, správní centrum Amberg-Sulzbach. První písemná zmínka 1034, roku 1242 doloženo jako civitas a 1269 přechod pod Wittelsbachy. Historické centrum je obepnuto zachovalým oválným opevněním, jehož budování začalo roku 1326; místní mu říkají Amberger Ei. Charakteristická Stadtbrille je vodní brána nad Vils, doložená 1454, upravovaná 1580 a 1698; délka cca 46 m. Další dominanty: gotický kostel St. Martin, stavba od 1421, historická radnice doložená 1348, Neues Schloss od 1417. Reprezentativní mapový bod 49.4428,11.8572 zoom 16, historické centrum a Stadtbrille. Hero fotografie Stadtbrille Amberg 01.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Zdroje: městská časová osa, oficiální Stadtbrille a opevnění, turistický pocket guide a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1323; seven-language Amberg city landing page"
     }
   ],
   "version": 1266
