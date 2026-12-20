@@ -1,5 +1,5 @@
 {
-  "registry_version": 1301,
+  "registry_version": 1302,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53547,6 +53547,59 @@
         "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke,_Regensburg.jpg"
       ],
       "editorial_notes": "Samostatná landmark SEO stránka Regensburgu, lokální cluster landmarks (parent de-regensburg), mimo globální evropský nearest-eight. Kamenný most přes Dunaj budovaný 1135–1146; románská oblouková konstrukce, zásadní dunajský přechod téměř 800 let do 1935, původní tři obranné věže, dochovaný Brückturm a socha Bruckmandl. Souřadnice z reprezentativního bodu mostu 49.02105,12.0985, mapový zoom 17. Hero foto Steinerne Brücke, Regensburg.jpg, Renate Hano, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Regensburg Tourismus, Tag des offenen Denkmals, Wikimedia Commons.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-regensburg-schloss-st-emmeram",
+      "name": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-st-emmeram",
+      "source_file": "seo-pages/places/germany/schloss-st-emmeram.js",
+      "coordinates": {
+        "lat": 49.01572,
+        "lon": 12.09583
+      },
+      "parent_id": "de-regensburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+        "de": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+        "en": "St. Emmeram Palace / Thurn and Taxis Palace",
+        "es": "Palacio de San Emmeram / Palacio Thurn y Taxis",
+        "fr": "Palais Saint-Emmeram / Palais Thurn et Taxis",
+        "it": "Palazzo Sant’Emmeram / Palazzo Thurn und Taxis",
+        "nl": "Slot St. Emmeram / Slot Thurn und Taxis"
+      },
+      "aliases": [
+        "Schloss St. Emmeram",
+        "Schloss Thurn und Taxis",
+        "St. Emmeram Palace",
+        "Thurn and Taxis Palace",
+        "Regensburg palace"
+      ],
+      "sources": [
+        "https://www.thurnundtaxis.de/informieren/schloss-st-emmeram",
+        "https://www.thurnundtaxis.de/entdecken/besuch-schloss-st-emmeram",
+        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/fuerstliches-schloss-thurn-und-taxis",
+        "https://commons.wikimedia.org/wiki/File:Schloss_St._Emmeram_Regensburg_01.JPG"
+      ],
+      "editorial_notes": "Samostatná landmark SEO stránka v lokálním landmark clusteru Regensburgu, parent de-regensburg. Bývalá říšská benediktinská abbey založená kolem 800 u hrobu sv. Emmerama; nejstarší dochované části z počátku 12. století. Sekularizace 1810, Thurn und Taxis získali areál v 1812 jako kompenzaci za znárodněnou poštovní službu. Přibližně sto let přestaveb na rezidenci s 500+ pokoji. Klášterní ambit, bazilika, krypta, reprezentativní sály, marstall a pokladnice; jižní křídlo dokončeno 1883. Mapový bod 49.01572,12.09583, zoom 17. Hero photo Schloss St. Emmeram Regensburg 01.JPG, Dr. Bernd Gross, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Thurn und Taxis, Regensburg Tourismus, Wikimedia. Sedm lokalizací, discovery_scope local_cluster, local_discovery_mode nearest_eight, local_discovery_group landmarks.",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
