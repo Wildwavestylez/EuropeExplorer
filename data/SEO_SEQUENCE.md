@@ -1430,7 +1430,7 @@ První společně potvrzené destinace v pořadí výroby:
 1421. Erbendorf – historické město na úpatí Steinwaldu s hornickou minulostí a tradičním městským centrem — PSČ
 1422. Kemnath – historické město s dochovaným centrem, městskými branami a polohou mezi rybniční krajinou a Steinwaldem — PSČ
 1423. Mitterteich – město spojené s tradiční výrobou porcelánu a keramiky a průmyslovou historií regionu — PSČ
-1424. Tirschenreuth – okresní město s historickým centrem a jedinečnou tradicí rybníkářství v krajině Stiftlandu
+1424. Tirschenreuth – okresní město s historickým centrem a jedinečnou tradicí rybníkářství v krajině Stiftlandu — HOTOVO
 1425. Waldershof – město na okraji přírodního parku Steinwald s vazbami na historické hrady a žulovou krajinu — PSČ
 1426. Waldsassen – historické město Stiftlandu s mimořádným cisterciáckým klášterním dědictvím — PSČ
 1427. Bad Neualbenreuth – historický pohraniční trh ve Stiftlandu s tradiční venkovskou architekturou — PSČ
