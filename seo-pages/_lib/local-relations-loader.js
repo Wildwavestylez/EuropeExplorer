@@ -86,6 +86,7 @@ const loaders = {
   "cz-rostejn": () => import("../../data/geography/local-relations/cz-rostejn.json", { with: { type: "json" } }),
   "cz-zeliv-klaster": () => import("../../data/geography/local-relations/cz-zeliv-klaster.json", { with: { type: "json" } }),
   "de-asamkirche": () => import("../../data/geography/local-relations/de-asamkirche.json", { with: { type: "json" } }),
+  "de-befreiungshalle-kelheim": () => import("../../data/geography/local-relations/de-befreiungshalle-kelheim.json", { with: { type: "json" } }),
   "de-burg-zu-burghausen": () => import("../../data/geography/local-relations/de-burg-zu-burghausen.json", { with: { type: "json" } }),
   "de-fraueninsel-frauenwoerth": () => import("../../data/geography/local-relations/de-fraueninsel-frauenwoerth.json", { with: { type: "json" } }),
   "de-kloster-andechs": () => import("../../data/geography/local-relations/de-kloster-andechs.json", { with: { type: "json" } }),
