@@ -1,5 +1,5 @@
 {
-  "registry_version": 1272,
+  "registry_version": 1273,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52013,7 +52013,60 @@
         "https://commons.wikimedia.org/wiki/File:Wieskirche_Steingaden.jpg"
       ],
       "editorial_notes": "Rokoková poutní kostelní památka v obci Wies u Steingadenu, Horní Bavorsko, zapsaná UNESCO 1983. Poutní příběh od 1738 po údajném zázraku se sochou Bičovaného Krista; stavba 1745–1754 podle Dominika Zimmermanna, freska Johanna Baptista Zimmermanna, významný příklad bavorského rokoka. Bod 47.6817,10.8985, zoom 16. Hero fotografie ověřit licence před CI. Zdroje UNESCO, Wieskirche official, Steingaden tourism."
+    },
+    {
+      "id": "de-deggendorf",
+      "name": "Deggendorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/deggendorf",
+      "source_file": "seo-pages/places/germany/deggendorf.js",
+      "coordinates": {
+        "lat": 48.8329,
+        "lon": 12.9619
+      },
+      "parent_id": "de-niederbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Deggendorf",
+        "de": "Deggendorf",
+        "en": "Deggendorf",
+        "es": "Deggendorf",
+        "fr": "Deggendorf",
+        "it": "Deggendorf",
+        "nl": "Deggendorf"
+      },
+      "aliases": [
+        "Deggendorf",
+        "Deggendorf, Bavaria",
+        "Deggendorf an der Donau",
+        "Deggendorf, Germany"
+      ],
+      "sources": [
+        "https://www.deggendorf.de/kunst-und-kultur/geschichte",
+        "https://www.deggendorf.de/kunst-und-kultur/geschichte/zeittafel",
+        "https://deggendorf.travel/sehenswuerdigkeiten/historische-stadtmauer",
+        "https://deggendorf.travel/sehenswuerdigkeiten/altes-rathaus",
+        "https://deggendorf.travel/sehenswuerdigkeiten/pfarrkirche-mariae-himmelfahrt",
+        "https://mariae-himmelfahrt.de/portfolio/grabkirche/",
+        "https://commons.wikimedia.org/wiki/File:Deggendorf_Altes_Rathaus_02.jpg"
+      ],
+      "editorial_notes": "Historické okresní město v Dolním Bavorsku na Dunaji, označované jako brána Bavorského lesa. První písemná zmínka 1002, městská práva ve 13. století. Tržní ulice a historický Stadtplatz; jižní část Altes Rathaus datována 1535, gotická věž a heraldické kamenické detaily. Grabkirche St. Peter und Paul vznikla kolem 1360–1390, barokní věž od Michaela Fischera dokončena 1727. Stadtmauer ze 14. století původně obepínala město, zůstal asi 30 m úsek s dřevěným Wehrgangem; na počátku 19. století se části prodávaly pro stavební využití. Stadtpfarrkirche Mariä Himmelfahrt na starším sídelním místě má pozdně gotický chór a věž, barokní loď 1655–57 a baldachýnový hlavní oltář Matthiase Seybolda z roku 1749, původně pro Eichstätt. Město mezi Dunajem a zalesněnými svahy Bavorského lesa, výškový rozdíl v rámci městského území uváděn kolem 800 m. Mapový bod Altes Rathaus/Stadtplatz 48.8329,12.9619, zoom 16. Hero foto Deggendorf Altes Rathaus 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Deggendorf, Deggendorf Travel, Stadtpfarrei, Ostbayern Tourismus, Wikimedia Commons."
     }
   ],
-  "version": 1262
+  "version": 1263
 }
