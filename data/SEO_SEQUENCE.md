@@ -1350,7 +1350,7 @@ První společně potvrzené destinace v pořadí výroby:
 1341. Marienmünster Chammünster – významný historický kostelní areál s gotickým kostelem a raně středověkými kořeny — PSČ
 1342. Biertor Cham – dochovaná středověká městská brána Chamu s příběhem proměny z Burgtoru na pivovarskou bránu a dramatickým poškozením v roce 1742 — PSČ
 1343. Neumarkt in der Oberpfalz – velké okresní město s historickým náměstím, Münster St. Johannes, falckraběcím zámkem a výrazným kulturním dědictvím — HOTOVO
-1344. Berching – mimořádně zachovalé středověké město s téměř kompletním městským opevněním, věžemi, branami a historickými uličkami
+1344. Berching – mimořádně zachovalé středověké město s téměř kompletním městským opevněním, věžemi, branami a historickými uličkami — HOTOVO
 1345. Dietfurt an der Altmühl – historické město v údolí Altmühlu, známé jako město sedmi údolí, s tradičním centrem a sakrálními památkami — PSČ
 1346. Freystadt – historické město s opevněným centrem a významnou barokní poutní tradicí — PSČ
 1347. Parsberg – historické město s dominantním hradním a zámeckým areálem a dědictvím někdejšího rytířského panství — PSČ
