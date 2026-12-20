@@ -1,5 +1,5 @@
 {
-  "registry_version": 1254,
+  "registry_version": 1255,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50205,6 +50205,56 @@
         "https://commons.wikimedia.org/wiki/File:Landsberg_am_Lech_Altstadt_1.jpg"
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na řece Lech; zachovalé středověké centrum mezi řekou a východním vysokým břehem. Dominanty Bayertor (gotická brána z 15. století, historická celnice na solné cestě), historická radnice s barokní výzdobou spojenou s Dominikem Zimmermannem a Schmalzturm. Lechwehr poprvé doložené/konstruované do roku 1364 vedlo vodu do Mühlbachu pro mlýny a pily; Lech sloužil také vorové dopravě. Mapový bod starého města 48.0482,10.8798, zoom 16. Hero fotografie: Landsberg am Lech Altstadt 1.jpg, Drclausoberloher, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Landsberg am Lech, Tourismusverband Landsberg-Ammersee-Lech, Wikimedia Commons."
+    },
+    {
+      "id": "de-miesbach",
+      "name": "Miesbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/miesbach",
+      "source_file": "seo-pages/places/germany/miesbach.js",
+      "coordinates": {
+        "lat": 47.7895,
+        "lon": 11.8298
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Miesbach",
+        "de": "Miesbach",
+        "en": "Miesbach",
+        "es": "Miesbach",
+        "fr": "Miesbach",
+        "it": "Miesbach",
+        "nl": "Miesbach"
+      },
+      "aliases": [
+        "Miesbach",
+        "Miesbach, Oberbayern",
+        "Miesbach, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.miesbach-tourismus.de/geschichte-miesbach",
+        "https://www.miesbach-tourismus.de/a-miesbachermarktplatz",
+        "https://www.tegernsee-schliersee.de/miesbach",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Miesbach.jpg"
+      ],
+      "editorial_notes": "Historické okresní město v Horním Bavorsku, poprvé písemně doložené 1114 a s tržními právy od 13. století. Stadtplatz s tradičními štítovými měšťanskými domy a úzkými uličkami; město známé jako kolébka bavorského kroje (Miesbacher Tracht). Farní kostel Mariä Himmelfahrt, trhy a kulturní slavnosti; v 19. století rozvoj těžby uhlí a železnice. Mapa historického centra: 47.7895,11.8298 zoom 16. Hero fotografie: Rathaus Miesbach.jpg, Avaholic, Wikimedia Commons, CC BY 4.0; ověřená stránka souboru a licence. Zdroje: Miesbach Tourismus, Alpenregion Tegernsee Schliersee, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1118; seven-language city landing page"
     }
   ],
   "version": 1249
