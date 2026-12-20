@@ -1446,7 +1446,7 @@ První společně potvrzené destinace v pořadí výroby:
 1437. Schlüsselfeld – historické město s městskými branami, tradičním centrem a vazbou na staré obchodní cesty — PSČ
 1438. Ebrach – historický trh spojený s významným cisterciáckým klášterním dědictvím — PSČ
 1439. Bamberg – hlavní městská landing page historického města zapsaného na seznamu UNESCO World Heritage v roce 1993 — HOTOVO
-1440. Bamberger Dom St. Peter und St. Georg – samostatná SEO podstránka Bambergu
+1440. Bamberger Dom St. Peter und St. Georg – samostatná SEO podstránka Bambergu — HOTOVO
 1441. Altes Rathaus Bamberg – samostatná SEO podstránka Bambergu
 1442. Neue Residenz Bamberg – samostatná SEO podstránka Bambergu
 1443. Alte Hofhaltung Bamberg – samostatná SEO podstránka Bambergu — PSČ
