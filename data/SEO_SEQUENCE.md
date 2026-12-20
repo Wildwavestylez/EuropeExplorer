@@ -1181,7 +1181,7 @@ První společně potvrzené destinace v pořadí výroby:
 1170. Wasserburg am Inn – výjimečně zachovalé historické centrum na poloostrově v meandru Innu s městskými branami a barevnými fasádami — HOTOVO
 1171. Bad Aibling – historické lázeňské město s centrem, městskými parky a tradicí rašelinového lázeňství — PSČ
 1172. Kolbermoor – město s průmyslovou historií spojenou s textilní výrobou a zajímavým industriálním dědictvím — PSČ
-1173. Prien am Chiemsee – významné turistické městečko a hlavní výchozí přístav pro výlety na Chiemsee a jeho ostrovy
+1173. Prien am Chiemsee – významné turistické městečko a hlavní výchozí přístav pro výlety na Chiemsee a jeho ostrovy — HOTOVO
 1174. Aschau im Chiemgau – alpská obec pod Kampenwandem s historickým zámkem Hohenaschau a výraznou horskou krajinou — PSČ
 1175. Bad Endorf – lázeňské městečko u Eggstätt-Hemhofer Seenplatte s historickým centrem a polohou v jezerní krajině — PSČ
 1176. Neubeuern – malebné historické tržní městečko s barevným náměstím, tradičními domy a zámkem nad obcí — PSČ
