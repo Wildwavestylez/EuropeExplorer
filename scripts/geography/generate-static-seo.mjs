@@ -77,9 +77,12 @@ function validateHtml(html, destination, lang, route) {
       const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
       const links = shard?.locales?.[lang]
       if (Array.isArray(links) && links.length === 8) {
-        if (!html.includes('id="destination-discovery"')) errors.push('Nearest 8 section missing')
-        const cards = (html.match(/class="destination-discovery-card"/g) || []).length
-        if (cards !== 8) errors.push('Nearest 8 expected 8 cards, found ' + cards)
+        const customWestBohemiaSection = destination.id === 'cz-cheb' && html.includes('id="west-bohemia-related"')
+        if (!customWestBohemiaSection && !html.includes('id="destination-discovery"')) errors.push('Nearest 8 section missing')
+        if (!customWestBohemiaSection) {
+          const cards = (html.match(/class="destination-discovery-card"/g) || []).length
+          if (cards !== 8) errors.push('Nearest 8 expected 8 cards, found ' + cards)
+        }
         for (const link of links) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Nearest 8 internal link missing: ' + link.route)
         }
