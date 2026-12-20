@@ -1,5 +1,5 @@
 {
-  "registry_version": 1263,
+  "registry_version": 1264,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51136,6 +51136,58 @@
       ],
       "editorial_notes": "Historické město v Horním Bavorsku na poloostrově téměř obklopeném řekou Inn. Zachované historické centrum s pastelovými měšťanskými domy, arkádami, úzkými uličkami a architekturou Inn-Salzach. Brucktor je poprvé písemně doloženo roku 1339; Wasserburg byl od roku 1247 v držení Wittelsbachů a díky Inn fungoval jako významný obchodní přístav a překladiště pro Mnichov. Reprezentativní mapový bod starého města/Marienplatz 48.0610,12.2320, zoom 16. Hero photo: Blick auf die Altstadt von Wasserburg-9.jpg, Rufus46, Wikimedia Commons CC BY-SA 3.0. Zdroje: městský turistický flyer, Inn-Salzach Tourismus, Chiemsee-Alpenland, Bavaria Tourism a Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1170; seven-language city landing page"
+    },
+    {
+      "id": "de-prien-am-chiemsee",
+      "name": "Prien am Chiemsee",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/prien-am-chiemsee",
+      "source_file": "seo-pages/places/germany/prien-am-chiemsee.js",
+      "coordinates": {
+        "lat": 47.8569,
+        "lon": 12.3472
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prien am Chiemsee",
+        "de": "Prien am Chiemsee",
+        "en": "Prien am Chiemsee",
+        "es": "Prien am Chiemsee",
+        "fr": "Prien am Chiemsee",
+        "it": "Prien am Chiemsee",
+        "nl": "Prien am Chiemsee"
+      },
+      "aliases": [
+        "Prien am Chiemsee",
+        "Prien",
+        "Prien/Stock",
+        "Prien am Chiemsee, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.tourismus.prien.de/erlebnisse/prien-am-chiemsee/",
+        "https://www.tourismus.prien.de/erlebnisse/schifffahrt-dampfeisenbahn-prien-am-chiemsee-oberbayern/?c=80",
+        "https://www.tourismus.prien.de/erlebnisse/chiemsee-inseln/?c=80",
+        "https://www.chiemseeundco.de/en/orte/prien-am-chiemsee",
+        "https://commons.wikimedia.org/wiki/File:Hafen_Prien.JPG"
+      ],
+      "editorial_notes": "Významné turistické městečko na Chiemsee, hlavní výchozí přístav pro lodní výlety na Herreninsel a Fraueninsel. Historická Chiemsee-Bahn spojuje nádraží s přístavem od roku 1887; železniční spojení Rosenheim–Salzburg od roku 1860 a otevření Herrenchiemsee návštěvníkům roku 1886 přispěly k rozvoji cestovního ruchu. Herrenchiemsee je od roku 2025 součástí UNESCO World Heritage. Mapový bod přístavu Prien/Stock 47.8569,12.3472 zoom 15. Hero photo: Hafen Prien.JPG, Immanuel Giel, public domain. Zdroje: oficiální Tourism Prien, Chiemsee-Schifffahrt, Chiemsee & Co., Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1173; seven-language city landing page"
     }
   ],
   "version": 1256
