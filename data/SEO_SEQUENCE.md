@@ -1193,7 +1193,7 @@ První společně potvrzené destinace v pořadí výroby:
 1182. Hochries a Samerberg – panoramatický horský vrchol a okolní krajina tradičních osad s výhledy do Alp — PSČ
 1183. Eggstätt-Hemhofer Seenplatte – přírodní rezervace tvořená soustavou jezer, mokřadů a pozůstatků ledovcové krajiny — PSČ
 1184. Schloss Hohenaschau – významný hradní a zámecký komplex nad údolím Prienu a historická dominanta Aschau — PSČ
-1185. Chiemsee – významné alpské jezero a ostrovní krajina s přírodními a kulturními hodnotami1186. Rosenheim – samostatné statutární město s historickým centrem, architekturou regionu Inn-Salzach a kulturní nabídkou
+1185. Chiemsee – významné alpské jezero a ostrovní krajina s přírodními a kulturními hodnotami1186. Rosenheim – samostatné statutární město s historickým centrem, architekturou regionu Inn-Salzach a kulturní nabídkou — HOTOVO
 1187. Max-Josefs-Platz a historické centrum Rosenheimu – hlavní městské náměstí s barevnými fasádami, podloubími a historickou zástavbou — PSČ
 1188. Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem — PSČ
 1189. Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami — PSČ
