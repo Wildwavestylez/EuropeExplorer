@@ -1276,7 +1276,7 @@ První společně potvrzené destinace v pořadí výroby:
 1267. Riedenburg – město tří hradů v malebném údolí Altmühlu — PSČ
 1268. Essing – mimořádně malebný historický trh v údolí Altmühlu, sevřený vápencovými skalami — PSČ
 1269. Langquaid – historické tržní městečko s dochovaným centrem a regionálním významem — PSČ
-1270. Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem
+1270. Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem — HOTOVO
 1271. Römerkastell Abusina v Einingu – pozůstatky římského pohraničního kastelu, součást světového dědictví UNESCO Dunajský limes — PSČ
 1272. Rottenburg an der Laaber – historické město s tradičním centrem a regionálním významem — PSČ
 1273. Vilsbiburg – historické město na řece Vils s městským centrem a poutní tradicí — PSČ
@@ -1287,8 +1287,8 @@ První společně potvrzené destinace v pořadí výroby:
 1278. Essenbach – významné sídlo v údolí Isaru s historickými kořeny — PSČ
 1279. Schloss Kronwinkl – historický hradní a zámecký areál nad údolím Isaru u obce Eching — PSČ
 1280. Wallfahrtskirche Mariä Himmelfahrt Heiligenbrunn – významné poutní místo s barokním kostelem a dlouhou tradicí — PSČ
-1281. Landshut – historické město na Isaru a správní centrum Dolního Bavorska
-1282. Passau – historické město na soutoku Dunaje, Innu a Ilzu, známé barokním centrem a dómem sv. Štěpána
+1281. Landshut – historické město na Isaru a správní centrum Dolního Bavorska — HOTOVO
+1282. Passau – historické město na soutoku Dunaje, Innu a Ilzu, známé barokním centrem a dómem sv. Štěpána — HOTOVO
 1283. Passau – Dom St. Stephan – monumentální barokní katedrála v historickém centru města, proslulá mimořádnými chrámovými varhanami
 1284. Passau – Veste Oberhaus – rozsáhlá středověká pevnost na Georgsbergu nad Dunajem s muzeem a panoramatickým výhledem na město
 1285. Passau – Dreiflüsseeck – ikonické místo soutoku Dunaje, Innu a Ilzu — PSČ
