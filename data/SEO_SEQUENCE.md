@@ -1046,7 +1046,7 @@ První společně potvrzené destinace v pořadí výroby:
 1035. Wimbachklamm – horská soutěska s vodopády a dřevěnými chodníky u Ramsau — PSČ
 1036. Freilassing – významné město na železničním a dopravním uzlu u rakouské hranice, s historickým centrem — PSČ
 1037. Bischofswiesen – alpská obec v údolí Bischofswiesener Ache s tradičními osadami a výhledy na horské masivy — PSČ
-1038. Dachau – významné historické město severozápadně od Mnichova s historickým centrem, zámkem, kulturními institucemi a pamětí 20. století
+1038. Dachau – významné historické město severozápadně od Mnichova s historickým centrem, zámkem, kulturními institucemi a pamětí 20. století — HOTOVO
 1039. Altomünster – historické tržní městečko s výrazným klášterním areálem a kostelem sv. Alta a sv. Birgitty — PSČ
 1040. Markt Indersdorf – historické tržní městečko s bývalým augustiniánským klášterem a významným klášterním kostelem — PSČ
 1041. Karlsfeld – největší obec okresu Dachau, významné sídlo na severním okraji Mnichova s rekreačním zázemím — PSČ
