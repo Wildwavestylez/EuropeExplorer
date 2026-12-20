@@ -1,5 +1,5 @@
 {
-  "registry_version": 1306,
+  "registry_version": 1307,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -53899,7 +53899,59 @@
         "https://commons.wikimedia.org/wiki/File:Altes_Rathaus,_Bamberg.jpg"
       ],
       "editorial_notes": "Významná městská destinace Horních Frank; Bamberg jako příklad středoevropského raně středověkého městského půdorysu. Jindřich II. založil biskupství 1007; historické město UNESCO od 1993 tvoří Bergstadt, Inselstadt a Gärtnerstadt. Císařský dóm sv. Petra a Jiřího se čtyřmi věžemi, hrob Jindřicha II. a Kunhuty, hrob papeže Klementa II.; slavný Altes Rathaus na umělém ostrově Regnitz; Malé Benátky, barokní Nová rezidence a růžová zahrada, zahradnická tradice, E. T. A. Hoffmann a francká pivní kultura. Reprezentativní mapový bod 49.8917,10.8863, zoom 17. Hero photo Altes Rathaus, Bamberg.jpg, Chhelp, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, Bamberg Tourismus, visit Bamberg, Wikimedia Commons."
+    },
+    {
+      "id": "de-bamberg-dom",
+      "name": "Bamberger Dom St. Peter und St. Georg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bamberg-dom",
+      "source_file": "seo-pages/places/germany/bamberg-dom.js",
+      "coordinates": {
+        "lat": 49.89092,
+        "lon": 10.88265
+      },
+      "parent_id": "de-bamberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bamberger Dom sv. Petra a Jiřího",
+        "de": "Bamberger Dom St. Peter und St. Georg",
+        "en": "Bamberg Cathedral of St Peter and St George",
+        "es": "Catedral de Bamberg de San Pedro y San Jorge",
+        "fr": "Cathédrale de Bamberg Saints-Pierre-et-Georges",
+        "it": "Cattedrale di Bamberga dei Santi Pietro e Giorgio",
+        "nl": "Dom van Bamberg: Sint-Pieter en Sint-Joris"
+      },
+      "aliases": [
+        "Bamberger Dom",
+        "Bamberg Cathedral",
+        "Kaiserdom Bamberg"
+      ],
+      "sources": [
+        "https://www.domberg-bamberg.de/highlights/dom-st-peter-und-st-georg/",
+        "https://bamberger-dom.de/architektur/Romanik-und-Gotik/",
+        "https://whc.unesco.org/en/list/624/",
+        "https://www.unesco.de/staette/altstadt-von-bamberg/",
+        "https://commons.wikimedia.org/wiki/File:Bamberg-Dom-106-2013-gje.jpg"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "editorial_notes": "Samostatná památková landing page pro bamberský císařský dóm; lokální landmark cluster města Bamberg, nikoli globální síť měst. První dóm Jindřicha II. vysvěcen 1012, dnešní chrám vznikal po požáru 1185 přibližně 1200–1237; čtyři věže, Bamberský jezdec, císařská hrobka Jindřicha II. a Kunhuty od Tilmana Riemenschneidera, jediný zachovaný papežský hrob severně od Alp – Klement II. Reprezentativní bod 49.89092,10.88265, map zoom 17. Hero photo Bamberg-Dom-106-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje Domberg Bamberg, oficiální Dom Bamberg, UNESCO a Wikimedia Commons."
     }
   ],
-  "version": 1269
+  "version": 1270
 }
