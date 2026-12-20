@@ -1,4 +1,7 @@
-import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }\nimport destinationPhotoIndex from '../../../data/geography/destination-photos.json' with { type: 'json' }\n\nconst SITE='https://europe-explorer.org', SLUG='/places/germany/munich', ID='de-munich';
+import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
+import destinationPhotoIndex from '../../../data/geography/destination-photos.json' with { type: 'json' }
+
+const SITE='https://europe-explorer.org', SLUG='/places/germany/munich', ID='de-munich';
 const CENTER={lat:48.1372,lon:11.5756,zoom:15}, LANGS=['cs','de','en','es','fr','it','nl'];
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCnchen_Marienplatz_.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Marienplatz_.jpg',author:'Nicknicknick97',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'};
 const T={
