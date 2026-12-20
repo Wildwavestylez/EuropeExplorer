@@ -2448,3 +2448,14 @@ První společně potvrzené destinace v pořadí výroby:
 2434. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi
 2435. Isernia – hlavní město provincie Isernia, historické město v údolí řeky Sordo s archeologickým dědictvím a blízkostí národních parků
 2436. Venafro – druhé největší město provincie Isernia, historické centrum na úpatí hor s římskými památkami, hradem Pandone a olivovou tradicí
+2437. Campania – regionální přehled jižní Itálie, Neapolského zálivu, Amalfitánského pobřeží, Vesuvu, historických měst, ostrovů a krajiny Apenin
+2438. Napoli – hlavní město metropolitní oblasti Napoli a regionu Campania, živá historická metropole s UNESCO centrem, archeologií, Vesuvem a neapolskou gastronomií
+2439. Giugliano in Campania – druhé nejlidnatější město metropolitní oblasti Napoli, rozsáhlé městské centrum severozápadně od Neapole poblíž pobřeží a archeologických lokalit
+2440. Salerno – hlavní město provincie Salerno, historické přístavní město s dómem, promenádou a branou k Amalfitánskému pobřeží a Cilentu
+2441. Battipaglia – druhé největší město provincie Salerno, významné dopravní a zemědělské centrum v nížině Sele
+2442. Caserta – hlavní město provincie Caserta, známé královským palácem UNESCO, rozlehlými zahradami a historickým centrem
+2443. Aversa – druhé největší město provincie Caserta, historické centrum severně od Neapole s normanským dědictvím a významnou městskou tradicí
+2444. Avellino – hlavní město provincie Avellino, město v Irpinských kopcích s historickým centrem, kulturními památkami a vinařským zázemím
+2445. Ariano Irpino – druhé významné město provincie Avellino, historické město na kopcích s normanským hradem, katedrálou a panoramaty Apenin
+2446. Benevento – hlavní město provincie Benevento, historické město s římským Trajánovým obloukem, divadlem, lombardským dědictvím a kostelem Santa Sofia UNESCO
+2447. Montesarchio – významné město provincie Benevento, historické centrum v údolí Caudina s věží a hradem na kopci a výhledy na Apeniny
