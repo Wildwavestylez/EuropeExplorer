@@ -1,5 +1,5 @@
 {
-  "registry_version": 1307,
+  "registry_version": 1308,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54002,7 +54002,58 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
       "editorial_notes": "Samostatná památková landing page pro Altes Rathaus Bamberg, lokální landmark cluster města Bamberg, nikoli globální síť měst. Radnice je v Regnitz na umělém ostrově, místo doloženo od 14. století; propojení dvěma mosty; legenda o odmítnutém pozemku; stavební soubor s věží a Rottmeisterhäuschen; Johann Anwander vytvořil roku 1755 barokní fasádní fresky včetně iluzivní plastiky; sídlí zde Sammlung Ludwig s porcelánem a fajánsí. Souřadnice 49.89105,10.88677 zoom 17. Hero photo 00 3560 Bamberg - Altes Rathaus.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bamberg Tourismus, městská památková dokumentace, bamberg.info a Wikimedia Commons."
+    },
+    {
+      "id": "de-neue-residenz-bamberg",
+      "name": "Neue Residenz Bamberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neue-residenz-bamberg",
+      "source_file": "seo-pages/places/germany/neue-residenz-bamberg.js",
+      "coordinates": {
+        "lat": 49.89115,
+        "lon": 10.88335
+      },
+      "parent_id": "de-bamberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neue Residenz Bamberg",
+        "de": "Neue Residenz Bamberg",
+        "en": "Bamberg New Residence",
+        "es": "Nueva Residencia de Bamberg",
+        "fr": "Nouvelle Résidence de Bamberg",
+        "it": "Nuova Residenza di Bamberga",
+        "nl": "Nieuwe Residentie van Bamberg"
+      },
+      "aliases": [
+        "Neue Residenz Bamberg",
+        "New Residence Bamberg",
+        "Residenzmuseum Bamberg"
+      ],
+      "sources": [
+        "https://residenz-bamberg.de/englisch/residenz/index.htm",
+        "https://residenz-bamberg.de/englisch/tourist/index.htm",
+        "https://www.bamberg.info/poi/neue_residenz_bamberg-4663/",
+        "https://commons.wikimedia.org/wiki/File:2018_Bamberg_Neue_Residenz_1.jpg"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "editorial_notes": "Samostatná památková landing page pro Neue Residenz Bamberg, součást lokálního landmark clusteru města Bamberg, mimo globální evropskou síť měst. Barokní rezidence knížecích biskupů vznikala na přelomu 17. a 18. století; dnes zahrnuje přes 40 reprezentačních místností, Kaisersaal, knížecí apartmány, Staatsgalerie a Staatsbibliothek. Vnitřní nádvoří tvoří růžová zahrada s více než 4 000 růžemi, pavilonem a výhledem na historické město. Reprezentativní bod 49.89115,10.88335, map zoom 17. Hero photo 2018 Bamberg Neue Residenz 1.jpg, Klaus Bärwinkel, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bavarian Palace Administration, Bamberg Tourismus, Bamberg.info a Wikimedia Commons."
     }
   ],
-  "version": 1270
+  "version": 1271
 }
