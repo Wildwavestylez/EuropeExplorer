@@ -14,7 +14,7 @@ const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'
 const languages=['cs','de','en','es','fr','it','nl']
 setRelationAssets({fetch:async()=>new Response(JSON.stringify(relationShard),{status:200,headers:{'content-type':'application/json'}})})
 
-test('Regensburg has a unique registry entry, seven localized SSR pages, licensed landmark photo and nearest-eight map discovery',async()=>{
+test('Regensburg has a unique registry entry, seven localized SSR pages, licensed landmark photo, Roman and UNESCO story and nearest-eight map discovery',async()=>{
  const destination=registry.destinations.find(item=>item.id==='de-regensburg')
  assert.ok(destination)
  assert.equal(destination.country_code,'DE')
