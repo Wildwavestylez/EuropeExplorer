@@ -1156,7 +1156,7 @@ První společně potvrzené destinace v pořadí výroby:
 1145. Frauenkirche – ikonická pozdně gotická katedrála s charakteristickými dvojvěžemi, symbolem mnichovského panoramatu — HOTOVO
 1146. Alter Peter – kostel sv. Petra, jeden z nejstarších chrámů města s vyhlídkovou věží nad historickým centrem — PSČ
 1147. Münchner Residenz a Hofgarten – bývalá panovnická rezidence Wittelsbachů s reprezentačními sály, pokladnicí a historickou zahradou — HOTOVO
-1148. Viktualienmarkt – tradiční mnichovský trh v historickém centru s dlouhou gastronomickou a společenskou tradicí
+1148. Viktualienmarkt – tradiční mnichovský trh v historickém centru s dlouhou gastronomickou a společenskou tradicí — HOTOVO
 1149. Odeonsplatz, Theatinerkirche a Feldherrnhalle – monumentální náměstí s výraznou barokní architekturou a významnou historií
 1150. Asamkirche – mimořádně zdobný barokní kostel, jedna z nejvýraznějších sakrálních památek Mnichova
 1151. Schloss Nymphenburg a zámecký park – rozsáhlá barokní rezidence bavorských panovníků s historickými pavilony a zahradami
