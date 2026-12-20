@@ -715,6 +715,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'switzerland/sarnen.js', slug: '/places/switzerland/sarnen', name: 'Sarnen', lat: '46.8965', lon: '8.2454', mapLat: '46.8965', mapLon: '8.2454', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'switzerland/engelberg.js', slug: '/places/switzerland/engelberg', name: 'Engelberg', lat: '46.8198', lon: '8.4074', mapLat: '46.8198', mapLon: '8.4074', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/kloster-andechs.js', slug: '/places/germany/kloster-andechs', name: 'Kloster Andechs', lat: '47.97433', lon: '11.18253', mapLat: '47.97433', mapLon: '11.18253', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
+
+  { file: 'germany/befreiungshalle-kelheim.js', slug: '/places/germany/befreiungshalle-kelheim', name: 'Befreiungshalle Kelheim', lat: '48.918528', lon: '11.858667', mapLat: '48.918528', mapLon: '11.858667', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
