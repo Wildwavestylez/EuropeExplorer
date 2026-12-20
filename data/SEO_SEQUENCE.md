@@ -2948,3 +2948,7 @@ První společně potvrzené destinace v pořadí výroby:
 2902. Telde
 2903. Santa Cruz de Tenerife
 2904. San Cristóbal de La Laguna
+
+2905. Cantabria
+2906. Santander
+2907. Torrelavega
