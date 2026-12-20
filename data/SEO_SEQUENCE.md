@@ -1315,7 +1315,7 @@ První společně potvrzené destinace v pořadí výroby:
 1306. Schloss Mariakirchen – historický zámecký areál v Mariakirchen u Arnstorfu — PSČ
 1307. Wasserschloss Schönau – historický vodní zámek s parkovým areálem v Schönau — PSČ
 1308. Wallfahrtskirche Anzenberg – výrazný poutní kostel v malé venkovské lokalitě Anzenberg u Massingu — PSČ
-1309. Regen – okresní město na řece Schwarzer Regen s historickým centrem a výraznou polohou v Bavorském lese
+1309. Regen – okresní město na řece Schwarzer Regen s historickým centrem a výraznou polohou v Bavorském lese — HOTOVO
 1310. Zwiesel – historické sklářské město s tradičním centrem a kostelem sv. Mikuláše
 1311. Viechtach – historické město v údolí řeky Schwarzer Regen, známé také geologickou lokalitou Großer Pfahl — PSČ
 1312. Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií
