@@ -1127,7 +1127,7 @@ První společně potvrzené destinace v pořadí výroby:
 1116. Erzabtei Sankt Ottilien – významný benediktinský misijní klášter u Eresingu s rozsáhlým areálem a bazilikou — PSČ
 1117. Wallfahrtskirche Vilgertshofen – významné barokní poutní místo s mimořádnou architekturou a uměleckou výzdobou — PSČ
 1118. Miesbach – okresní město s historickým náměstím, tradiční bavorskou architekturou a kulturní tradicí regionu — HOTOVO
-1119. Tegernsee – historické město na břehu stejnojmenného jezera s bývalým benediktinským klášterem a významným kulturním dědictvím — HOTOVO
+1119. Tegernsee – historické město na břehu stejnojmenného jezera s bývalým benediktinským klášterem a významným kulturním dědictvím
 1120. Holzkirchen – významné tržní město a regionální centrum severní části okresu Miesbach — PSČ
 1121. Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí
 1122. Rottach-Egern – známé rekreační sídlo na jižním břehu Tegernsee s historickými částmi a horskou kulisou Wallbergu — PSČ
