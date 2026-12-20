@@ -50460,7 +50460,58 @@
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na řece Inn, poprvé písemně doložené roku 935 a jako město roku 1239. Po staletí salcburská enkláva uprostřed Bavorska; k Bavorsku se vrátilo 1802. Historický Stadtplatz zhruba 500 m, založen kolem 1300, po požáru 1640 přestavěn v Inn-Salzach stylu s barevnými měšťanskými domy a arkádami. Významné: Rathaus s mlýnským kolem, Nagelschmiedturm (Münchner Tor), Stadtpfarrkirche St. Nikolaus, Haberkasten. Mapový střed 48.2425, 12.5229, zoom 16. Hero fotografie Stadtplatz Mühldorf am Inn 01.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Mühldorf, Inn-Salzach Tourismus, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1127; seven-language city landing page"
+    },
+    {
+      "id": "de-munich",
+      "name": "München",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/munich",
+      "source_file": "seo-pages/places/germany/munich.js",
+      "coordinates": {
+        "lat": 48.1372,
+        "lon": 11.5756
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mnichov",
+        "de": "München",
+        "en": "Munich",
+        "es": "Múnich",
+        "fr": "Munich",
+        "it": "Monaco di Baviera",
+        "nl": "München"
+      },
+      "aliases": [
+        "München",
+        "Munich",
+        "Munich, Bavaria, Germany",
+        "München Altstadt"
+      ],
+      "sources": [
+        "https://www.munich.travel/en/topics/urban-districts/munich",
+        "https://www.munich.travel/en/pois/urban-districts/marienplatz",
+        "https://www.muenchen.de/en/sights/attractions/marienplatz-munichs-old-town",
+        "https://www.muenchen.de/en/sights/churches/cathedral-church-our-lady-all-about-frauenkirche-munich",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Marienplatz_.jpg"
+      ],
+      "editorial_notes": "Bavorská metropole na řece Isar, tradičně založená roku 1158. Marienplatz s Mariensäule a Novou radnicí/Glockenspiel je historické centrum; nedaleko stojí pozdně gotická Frauenkirche s dvojicí věží. Královská Residenz a Nymphenburg dokládají dědictví Wittelsbachů, Pinakotheken a Deutsches Museum jsou významnými kulturními a vědeckými institucemi. Englischer Garten podél Isaru nabízí rozsáhlou zelenou rekreační oblast a slavnou surfovací vlnu na Eisbachu. Mapa: Marienplatz 48.1372,11.5756, zoom 15. Hero fotografie München Marienplatz .jpg, Nicknicknick97, Wikimedia Commons, CC BY-SA 4.0; file page and license verified. Zdroje: Munich Travel, Stadt München, Wikimedia Commons."
     }
   ],
-  "version": 1250
+  "version": 1251
 }
