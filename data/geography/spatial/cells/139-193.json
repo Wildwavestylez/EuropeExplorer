@@ -678,6 +678,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bodenmais",
+      "name": "Bodenmais",
+      "route": "/places/germany/bodenmais",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.0667,
+        "lon": 13.1
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bodenmais",
+        "de": "Bodenmais",
+        "en": "Bodenmais",
+        "es": "Bodenmais",
+        "fr": "Bodenmais",
+        "it": "Bodenmais",
+        "nl": "Bodenmais"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-zwiesel",
       "name": "Zwiesel",
       "route": "/places/germany/zwiesel",

@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-hrad-pernstejn",
-        "name": "Hrad Pernštejn",
-        "route": "/places/czechia/hrad-pernstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
         "id": "cz-nove-mesto-na-morave",
         "name": "Nové Město na Moravě",
         "route": "/places/czechia/nove-mesto-na-morave",
@@ -65,17 +57,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
       }
     ],
     "de": [
-      {
-        "id": "cz-hrad-pernstejn",
-        "name": "Burg Pernštejn",
-        "route": "/places/czechia/hrad-pernstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 9
-      },
       {
         "id": "cz-nove-mesto-na-morave",
         "name": "Neustadt in Mähren",
@@ -131,18 +123,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Zwittau",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
       }
     ],
     "en": [
       {
-        "id": "cz-hrad-pernstejn",
-        "name": "Pernštejn Castle",
-        "route": "/places/czechia/hrad-pernstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
         "id": "cz-nove-mesto-na-morave",
         "name": "Nové Město na Moravě",
         "route": "/places/czechia/nove-mesto-na-morave",
@@ -197,18 +189,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
       }
     ],
     "es": [
       {
-        "id": "cz-hrad-pernstejn",
-        "name": "Castillo de Pernštejn",
-        "route": "/places/czechia/hrad-pernstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
         "id": "cz-nove-mesto-na-morave",
         "name": "Nové Město na Moravě",
         "route": "/places/czechia/nove-mesto-na-morave",
@@ -263,18 +255,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
       }
     ],
     "fr": [
       {
-        "id": "cz-hrad-pernstejn",
-        "name": "Château de Pernštejn",
-        "route": "/places/czechia/hrad-pernstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
         "id": "cz-nove-mesto-na-morave",
         "name": "Nové Město na Moravě",
         "route": "/places/czechia/nove-mesto-na-morave",
@@ -329,18 +321,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
       }
     ],
     "it": [
       {
-        "id": "cz-hrad-pernstejn",
-        "name": "Castello di Pernštejn",
-        "route": "/places/czechia/hrad-pernstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
         "id": "cz-nove-mesto-na-morave",
         "name": "Nové Město na Moravě",
         "route": "/places/czechia/nove-mesto-na-morave",
@@ -395,18 +387,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
       }
     ],
     "nl": [
       {
-        "id": "cz-hrad-pernstejn",
-        "name": "Kasteel Pernštejn",
-        "route": "/places/czechia/hrad-pernstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
         "id": "cz-nove-mesto-na-morave",
         "name": "Nové Město na Moravě",
         "route": "/places/czechia/nove-mesto-na-morave",
@@ -461,6 +453,14 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
       }
     ]
   }
