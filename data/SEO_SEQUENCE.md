@@ -2768,3 +2768,13 @@ První společně potvrzené destinace v pořadí výroby:
 2739. La Flèche
 2740. La Roche-sur-Yon
 2741. Les Sables-d'Olonne
+
+2742. Bretagne
+2743. Saint-Brieuc
+2744. Lannion
+2745. Quimper
+2746. Brest
+2747. Rennes
+2748. Saint-Malo
+2749. Vannes
+2750. Lorient
