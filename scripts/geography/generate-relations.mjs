@@ -3,6 +3,7 @@ import path from "node:path";
 import {fileURLToPath} from "node:url";
 
 // Explicit main-branch regeneration is orchestrated by the deploy workflow.
+// A registry deactivation must rebuild every nearest-eight shard so all neighbor lists exclude paused destinations.
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 const writeJson = (p, value) => fs.writeFileSync(path.join(ROOT, p), JSON.stringify(value, null, 2) + "\n");
