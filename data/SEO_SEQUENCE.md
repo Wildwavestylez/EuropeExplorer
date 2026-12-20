@@ -1961,3 +1961,23 @@ První společně potvrzené destinace v pořadí výroby:
 1954. Köln – samostatné město (kreisfreie Stadt), největší město Severního Porýní-Vestfálska s gotickou katedrálou UNESCO, římským dědictvím, historickým centrem a živou kulturní scénou
 1955. Leverkusen – samostatné město (kreisfreie Stadt) na Rýně, známé průmyslovou historií Bayeru, muzeem Morsbroich, zámeckým areálem a sportovní tradicí
 1956. Nordrhein-Westfalen – nejlidnatější spolková země Německa, průmyslové a kulturní srdce západu s metropolitními oblastmi Rhein-Ruhr, historickými městy, památkami UNESCO a přírodními regiony
+1957. Kleve – Kreisstadt Kreis Kleve, historické centrum Dolního Rýna s hradem Schwanenburg, gotickým kostelem sv. Marie a významnou regionální funkcí u nizozemské hranice
+1958. Goch – jedno z největších měst Kreis Kleve po Kreisstadt, historické centrum s kostelem sv. Marie Magdalény, městskými hradbami a polohou v dolnorýnské krajině
+1959. Mettmann – Kreisstadt Kreis Mettmann, historické centrum s tržištěm, Neanderthal Museum v blízkém údolí Neander a polohou mezi Düsseldorfem a Wuppertalem
+1960. Velbert – největší město Kreis Mettmann, průmyslové centrum známé výrobou zámků a bezpečnostní techniky, s muzeem Deutsches Schloss- und Beschlägemuseum a historickými čtvrtěmi
+1961. Neuss – Kreisstadt Rhein-Kreis Neuss, jedno z nejstarších německých měst s římským dědictvím, bazilikou sv. Quirina, historickým centrem a polohou na Rýně
+1962. Dormagen – jedno z největších měst Rhein-Kreis Neuss, historické centrum s římským dědictvím v městské části Zons, zachovalými hradbami a polohou na Rýně
+1963. Viersen – Kreisstadt Kreis Viersen, historické a kulturní centrum s městskými parky, místními muzei a tradicí výroby textilu
+1964. Willich – největší další město Kreis Viersen, moderní regionální centrum s historickými místními částmi, zámkem Neersen a dobrou dostupností do metropolitní oblasti Rhein-Ruhr
+1965. Wesel – Kreisstadt Kreis Wesel, historické pevnostní město na Dolním Rýně s citadelou, starým centrem a významnou říční i regionální funkcí
+1966. Moers – největší město Kreis Wesel, historické centrum s hradem Moers, městským parkem a kulturní tradicí na západním okraji oblasti Rhein-Ruhr
+1967. Düsseldorf – hlavní město Nordrhein-Westfalen a samostatné město (kreisfreie Stadt), známé historickým Altstadtem, promenádou na Rýně, uměleckými institucemi a významným módním i obchodním centrem
+1968. Duisburg – samostatné město (kreisfreie Stadt) na soutoku Rýna a Ruhr, významné průmyslové a přístavní centrum s Landschaftspark Duisburg-Nord, vnitřním přístavem a muzei
+1969. Essen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, kulturní a průmyslové centrum s památkou UNESCO Zeche Zollverein, muzeem Folkwang a historickou vilou Hügel
+1970. Krefeld – samostatné město (kreisfreie Stadt), historické centrum textilního průmyslu známé hedvábnickou tradicí, muzeem Haus der Seidenkultur a architekturou Bauhausu
+1971. Mönchengladbach – samostatné město (kreisfreie Stadt) na západě oblasti Rhein-Ruhr, s münsterskou bazilikou, muzeem Abteiberg, historickými čtvrtěmi a fotbalovou tradicí
+1972. Mülheim an der Ruhr – samostatné město (kreisfreie Stadt) na řece Ruhr, známé vodní a říční krajinou, zámkem Broich, historickým centrem a industriálním dědictvím
+1973. Oberhausen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, průmyslové dědictví s Gasometrem, významným kulturním centrem a rozsáhlým nákupním i volnočasovým areálem
+1974. Remscheid – samostatné město (kreisfreie Stadt) v Bergisches Land, tradiční centrum nástrojářství a kovoprůmyslu s Deutsches Werkzeugmuseum a okolními lesnatými kopci
+1975. Solingen – samostatné město (kreisfreie Stadt), proslulé výrobou nožů a příborů, s muzeem Deutsches Klingenmuseum, hradem Schloss Burg a historickou průmyslovou krajinou
+1976. Wuppertal – samostatné město (kreisfreie Stadt) v Bergisches Land, známé visutou dráhou Schwebebahn, muzeem Von der Heydt, údolím řeky Wupper a industriální architekturou
