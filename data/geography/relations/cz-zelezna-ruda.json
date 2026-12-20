@@ -3,9 +3,17 @@
   "locales": {
     "cs": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/cs/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/cs/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -13,7 +21,7 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/cs/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -21,7 +29,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/cs/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -29,7 +37,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/cs/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -37,7 +45,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/cs/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -45,7 +53,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/cs/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
@@ -53,15 +61,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Domažlice",
-        "route": "/places/czechia/domazlice",
+        "route": "/cs/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -69,9 +69,17 @@
     ],
     "de": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/de/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/de/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -79,7 +87,7 @@
       {
         "id": "cz-susice",
         "name": "Schüttenhofen",
-        "route": "/places/czechia/susice",
+        "route": "/de/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -87,7 +95,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Bergreichenstein",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/de/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -95,7 +103,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klattau",
-        "route": "/places/czechia/klatovy",
+        "route": "/de/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -103,7 +111,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/de/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -111,7 +119,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/de/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
@@ -119,15 +127,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horaschdowitz",
-        "route": "/places/czechia/horazdovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Taus",
-        "route": "/places/czechia/domazlice",
+        "route": "/de/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -135,9 +135,17 @@
     ],
     "en": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/en/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/en/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -145,7 +153,7 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/en/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -153,7 +161,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/en/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -161,7 +169,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/en/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -169,7 +177,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/en/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -177,7 +185,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/en/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
@@ -185,15 +193,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Domažlice",
-        "route": "/places/czechia/domazlice",
+        "route": "/en/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -201,9 +201,17 @@
     ],
     "es": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/es/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/es/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -211,7 +219,7 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/es/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -219,7 +227,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/es/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -227,7 +235,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/es/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -235,7 +243,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/es/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -243,7 +251,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/es/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
@@ -251,15 +259,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Domažlice",
-        "route": "/places/czechia/domazlice",
+        "route": "/es/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -267,9 +267,17 @@
     ],
     "fr": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/fr/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/fr/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -277,7 +285,7 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/fr/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -285,7 +293,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/fr/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -293,7 +301,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/fr/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -301,7 +309,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/fr/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -309,7 +317,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/fr/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
@@ -317,15 +325,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Domažlice",
-        "route": "/places/czechia/domazlice",
+        "route": "/fr/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -333,9 +333,17 @@
     ],
     "it": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/it/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/it/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -343,7 +351,7 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/it/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -351,7 +359,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/it/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -359,7 +367,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/it/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -367,7 +375,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/it/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -375,7 +383,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/it/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
@@ -383,15 +391,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Domažlice",
-        "route": "/places/czechia/domazlice",
+        "route": "/it/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -399,9 +399,17 @@
     ],
     "nl": [
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/nl/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/nl/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -409,7 +417,7 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/nl/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -417,7 +425,7 @@
       {
         "id": "cz-kasperske-hory",
         "name": "Kašperské Hory",
-        "route": "/places/czechia/kasperske-hory",
+        "route": "/nl/places/czechia/kasperske-hory",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -425,7 +433,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/nl/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -433,7 +441,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/nl/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -441,7 +449,7 @@
       {
         "id": "de-deggendorf",
         "name": "Deggendorf",
-        "route": "/places/germany/deggendorf",
+        "route": "/nl/places/germany/deggendorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
@@ -449,15 +457,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Domažlice",
-        "route": "/places/czechia/domazlice",
+        "route": "/nl/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
