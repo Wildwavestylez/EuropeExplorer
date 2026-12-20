@@ -1211,7 +1211,7 @@ První společně potvrzené destinace v pořadí výroby:
 1201. Votivkapelle a Gedenkkreuz König Ludwig II. – pamětní kaple a kříž u místa tragického úmrtí bavorského krále Ludvíka II. — PSČ
 1202. Bismarckturm bei Assenhausen – historická vyhlídková věž na východním břehu Starnberger See — PSČ
 1203. Schloss Seefeld – historický zámecký areál nad Pilsensee s dochovanými stavebními částmi a kulturním zázemím — PSČ
-1204. Starnberger See – významné alpské jezero s historickými sídly, královskými památkami a rekreační krajinou
+1204. Starnberger See – významné alpské jezero s historickými sídly, královskými památkami a rekreační krajinou — HOTOVO
 1205. Traunstein – okresní město s historickým náměstím, solnou historií a tradičním pivovarnictvím
 1206. Tittmoning – historické město s hradem, městským náměstím a zachovalou zástavbou — PSČ
 1207. Trostberg – historické centrum v inn-salzachském stylu a průmyslová historie na řece Alz — PSČ
