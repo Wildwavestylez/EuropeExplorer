@@ -1,5 +1,5 @@
 {
-  "registry_version": 1261,
+  "registry_version": 1262,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51034,7 +51034,58 @@
       ],
       "editorial_notes": "Historické město v Horním Bavorsku; první zmínka kolem 790 jako scropinhusun. Po zničení v roce 1388 bylo na počátku 15. století znovu opevněno kamennými hradbami, věžemi a dvojitým příkopem. Zachovaný Stadtwall byl roku 1825 osázen stromy a obklopuje centrum zeleným okruhem. Město je rodištěm portrétisty Franze von Lenbacha a známé chřestem; Evropské muzeum chřestu sídlí v historické obranné věži. Centrum 48.5634, 11.2607, zoom 16. Hero photo: Schrobenhausen - Rathaus und Stadtplatz - Panorama.jpg, Helmlechner, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 1161; seven-language destination landing page"
+    },
+    {
+      "id": "de-pfaffenhofen-an-der-ilm",
+      "name": "Pfaffenhofen an der Ilm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pfaffenhofen-an-der-ilm",
+      "source_file": "seo-pages/places/germany/pfaffenhofen-an-der-ilm.js",
+      "coordinates": {
+        "lat": 48.5298,
+        "lon": 11.5077
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pfaffenhofen an der Ilm",
+        "de": "Pfaffenhofen an der Ilm",
+        "en": "Pfaffenhofen an der Ilm",
+        "es": "Pfaffenhofen an der Ilm",
+        "fr": "Pfaffenhofen an der Ilm",
+        "it": "Pfaffenhofen an der Ilm",
+        "nl": "Pfaffenhofen an der Ilm"
+      },
+      "aliases": [
+        "Pfaffenhofen an der Ilm",
+        "Pfaffenhofen",
+        "Pfaffenhofen an der Ilm, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://pfaffenhofen.de/artikel/stadtgeschichte/",
+        "https://pfaffenhofen.de/artikel/hauptplatz/",
+        "https://pfaffenhofen.de/artikel/rathaus-pfaffenhofen-a-d-ilm-geschichte/",
+        "https://pfaffenhofen.de/artikel/stadtpfarrkirche-st-johannes-baptist/",
+        "https://commons.wikimedia.org/wiki/File:Hauptplatz_Pfaffenhofen_an_der_Ilm.jpg"
+      ],
+      "editorial_notes": "Historické okresní město v Horním Bavorsku na soutoku Ilm a Gerolsbachu a křižovatce obchodních cest. První zmínky z 12. století; tržní práva doložena 1197. Hauptplatz (asi 300 m) je historickým obchodním centrem s trhy, pivovary, hostinci a tradičními řemesly. Radnice byla postavena 1865–1868 v novogotice, věž vysoká 39,02 m; městský kostel St. Johannes Baptist byl po požáru 1388 přestavěn pozdně goticky a dokončen 1409, později barokně upraven. Mapový bod Hauptplatz 48.5298, 11.5077, zoom 16. Hero photo: Hauptplatz Pfaffenhofen an der Ilm.jpg, Derbrauni, Wikimedia Commons CC BY 4.0. Zdroje: oficiální Stadt Pfaffenhofen, městské dějiny, Hauptplatz, Rathaus a Stadtpfarrkirche.",
+      "created_from": "SEO_SEQUENCE.md item 1164; seven-language city landing page"
     }
   ],
-  "version": 1255
+  "version": 1256
 }
