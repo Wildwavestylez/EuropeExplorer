@@ -8,8 +8,8 @@ const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Klosteranlage%20Frauenw%C3%B6rth.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Klosteranlage_Frauenw%C3%B6rth.jpg',
   author: 'Schreinermeister',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const COUNTRY = {
   cs: 'Německo', de: 'Deutschland', en: 'Germany',
