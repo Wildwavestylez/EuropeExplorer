@@ -2994,3 +2994,7 @@ První společně potvrzené destinace v pořadí výroby:
 2944. Medina del Campo
 2945. Zamora
 2946. Benavente
+
+2947. La Rioja
+2948. Logroño
+2949. Calahorra
