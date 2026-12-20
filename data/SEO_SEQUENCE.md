@@ -1380,7 +1380,7 @@ První společně potvrzené destinace v pořadí výroby:
 1371. KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti — HOTOVO
 1372. Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou — PSČ
 1373. Regensburg – hlavní městská landing page historického města na Dunaji, s římským dědictvím, středověkým centrem a dvojím UNESCO — HOTOVO
-1374. Dom St. Peter – samostatná SEO podstránka Regensburgu
+1374. Dom St. Peter – samostatná SEO podstránka Regensburgu — HOTOVO
 1375. Steinerne Brücke – samostatná SEO podstránka Regensburgu
 1376. Porta Praetoria – samostatná SEO podstránka Regensburgu — PSČ
 1377. Altes Rathaus und Reichssaal – samostatná SEO podstránka Regensburgu — PSČ
