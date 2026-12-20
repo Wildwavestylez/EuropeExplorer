@@ -1,5 +1,5 @@
 {
-  "registry_version": 1267,
+  "registry_version": 1268,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51601,7 +51601,61 @@
       ],
       "editorial_notes": "Kleine einzige Insel des Starnberger Sees bei Feldafing, 2,56 ha, mit königlicher Villa Casino und Rosarium. Casino nach Auftrag König Maximilians II. 1851–1853 von Franz Jakob Kreuter errichtet, italienische/Pompejanische Gestaltung; Park und ovales Rosarium von Peter Joseph von Lenné. Rund 600 Rosenstöcke, Blüte meist Juni. Ludwig II. empfing hier unter anderem Richard Wagner und Kaiserin Elisabeth. Prähistorische Pfahlbaureste in Flachwasserzonen um die Insel gehören seit 2011 zur UNESCO-Welterbestätte „Prähistorische Pfahlbauten um die Alpen“. Map-Punkt 47.9417, 11.3025, Zoom 16. Hero-Foto: Rose Island - Lake Starnberg.jpg, Reinraum, Wikimedia Commons, Public domain. Quellen: Bayerische Schlösserverwaltung, Bayerisches Landesportal, Museum Starnberger See, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1199; seven-language destination landing page"
+    },
+    {
+      "id": "de-kloster-andechs",
+      "name": "Kloster Andechs",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kloster-andechs",
+      "source_file": "seo-pages/places/germany/kloster-andechs.js",
+      "coordinates": {
+        "lat": 47.97433,
+        "lon": 11.18253
+      },
+      "parent_id": "de-munich",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kloster Andechs",
+        "de": "Kloster Andechs",
+        "en": "Kloster Andechs",
+        "es": "Kloster Andechs",
+        "fr": "Kloster Andechs",
+        "it": "Kloster Andechs",
+        "nl": "Kloster Andechs"
+      },
+      "aliases": [
+        "Andechs Abbey",
+        "Andechs Monastery",
+        "Kloster Andechs",
+        "Wallfahrtsort Andechs",
+        "Andechs, Bavaria"
+      ],
+      "sources": [
+        "https://www.andechs.de/en/pilgrimage-church",
+        "https://www.andechs.de/en/pilgrimage-church/pilgrimage-history.html",
+        "https://www.andechs.de/en/introducing-the-andechs-monastery.html",
+        "https://www.andechs.de/en/monastery-brewery.html",
+        "https://commons.wikimedia.org/wiki/File:Kloster_Andechs_Ammersee.jpg"
+      ],
+      "editorial_notes": "Významný poutní klášter v Andechs nad Ammersee, v Horním Bavorsku; samostatná turistická landing page v lokálním landmark clusteru města München (parent_id de-munich), oddělená od globální evropské městské sítě. Poutní tradice doložena od 12. století, roku 1128 Berthold II. vyžadoval každoroční uctívání relikvií; hrad zničen 1246 kromě kaple, sbírka relikvií podle tradice znovu nalezena 1388. Benediktini z Tegernsee přišli 1455. Poutní kostel sv. Mikuláše a sv. Alžběty leží nad 700 m n. m. a charakterizuje jej cibulová kopule. Klášterní pivovar je stále veden aktivním benediktinským řádem a podporuje mnišskou práci a sociální projekty. Souřadnice areálu 47.97433, 11.18253; mapový zoom 16. Hlavní foto Kloster Andechs Ammersee.jpg, Sebastian Grünwald, Wikimedia Commons, CC BY 3.0. Zdroje: oficiální Kloster Andechs, Wikimedia Commons.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 1261
+  "version": 1262
 }
