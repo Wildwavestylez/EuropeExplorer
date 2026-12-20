@@ -1,5 +1,5 @@
 {
-  "registry_version": 1266,
+  "registry_version": 1267,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51548,7 +51548,60 @@
       ],
       "editorial_notes": "Kreisstadt des Landkreises Starnberg in Oberbayern am Nordufer des Starnberger Sees. Ortsgeschichte vom Fischerdorf zum Sommerfrischeort; Bahnverbindung München–Starnberg 1854. Sehenswürdigkeiten: Schloss Starnberg auf früherer mittelalterlicher Burganlage mit öffentlichem Schlossgarten, Museum Starnberger See, St. Maria, historisches Achheimviertel, Bodendenkmal St. Benedikt, Seepromenade und Dampfersteg. Repräsentativer Map-Punkt 47.9978, 11.3420, Zoom 16, im Altstadt-/Schlossbereich. Hero-Foto: Starnberg, Stadt und Schloss.jpg, Boschfoto, Wikimedia Commons, CC BY-SA 3.0. Quellen: StarnbergAmmersee Tourismus, Stadt Starnberg, Museum Starnberger See, Schloss Starnberg / Starnbergersee.de, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1191; seven-language city landing page"
+    },
+    {
+      "id": "de-roseninsel-unesco",
+      "name": "Roseninsel und UNESCO",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/roseninsel-unesco",
+      "source_file": "seo-pages/places/germany/roseninsel-unesco.js",
+      "coordinates": {
+        "lat": 47.9417,
+        "lon": 11.3025
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roseninsel a UNESCO",
+        "de": "Roseninsel und UNESCO",
+        "en": "Roseninsel and UNESCO",
+        "es": "Roseninsel y la UNESCO",
+        "fr": "Roseninsel et UNESCO",
+        "it": "Roseninsel e UNESCO",
+        "nl": "Roseninsel en UNESCO"
+      },
+      "aliases": [
+        "Roseninsel",
+        "Rose Island",
+        "Roseninsel Starnberger See",
+        "Roseninsel UNESCO",
+        "Roseninsel Feldafing"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/Schloss/objekte/feldafin.htm",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/feldafin.htm",
+        "https://www.bayern.de/fueracker-175-jahre-casino-auf-der-roseninsel-roseninsel-im-starnberger-see-verbindet-heimat-natur-kultur-und-welterbe-fassadensanierung-am-casino-im-jubilaeumsjahr/",
+        "https://www.museum-starnberger-see.de/ausstellungen/aktuell/unter-wasser/ausstellungstexte",
+        "https://commons.wikimedia.org/wiki/File:Rose_Island_-_Lake_Starnberg.jpg"
+      ],
+      "editorial_notes": "Kleine einzige Insel des Starnberger Sees bei Feldafing, 2,56 ha, mit königlicher Villa Casino und Rosarium. Casino nach Auftrag König Maximilians II. 1851–1853 von Franz Jakob Kreuter errichtet, italienische/Pompejanische Gestaltung; Park und ovales Rosarium von Peter Joseph von Lenné. Rund 600 Rosenstöcke, Blüte meist Juni. Ludwig II. empfing hier unter anderem Richard Wagner und Kaiserin Elisabeth. Prähistorische Pfahlbaureste in Flachwasserzonen um die Insel gehören seit 2011 zur UNESCO-Welterbestätte „Prähistorische Pfahlbauten um die Alpen“. Map-Punkt 47.9417, 11.3025, Zoom 16. Hero-Foto: Rose Island - Lake Starnberg.jpg, Reinraum, Wikimedia Commons, Public domain. Quellen: Bayerische Schlösserverwaltung, Bayerisches Landesportal, Museum Starnberger See, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1199; seven-language destination landing page"
     }
   ],
-  "version": 1260
+  "version": 1261
 }
