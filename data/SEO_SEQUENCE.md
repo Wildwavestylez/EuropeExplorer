@@ -2491,3 +2491,23 @@ První společně potvrzené destinace v pořadí výroby:
 2474. Gioia Tauro – významné město metropolitní oblasti Reggio Calabria, přístavní a obchodní centrum na pobřeží Tyrhénského moře
 2475. Vibo Valentia – hlavní město provincie Vibo Valentia, historické město na kopci s hradem, archeologickým muzeem a výhledy na pobřeží
 2476. Tropea – významné město provincie Vibo Valentia, ikonické přímořské letovisko s historickým centrem na útesu, plážemi a svatyní Santa Maria dell’Isola
+
+2477. Sicilia (Sicílie) – regionální přehled největšího ostrova Středomoří, sopečné krajiny Etny, antických památek, barokních měst, pobřeží a menších ostrovů
+2478. Palermo – hlavní město regionu Sicilia a metropolitní oblasti Palermo, kulturní centrum s arab normanskými památkami, historickými trhy a paláci
+2479. Cefalù – významné město metropolitní oblasti Palermo, přímořské historické centrum s normanskou katedrálou, plážemi a skalním masivem La Rocca
+2480. Catania – hlavní město metropolitní oblasti Catania, barokní město pod Etnou s historickým centrem, tržišti a černým lávovým kamenem
+2481. Acireale – významné město metropolitní oblasti Catania, barokní centrum na pobřeží s kostely, karnevalovou tradicí a výhledy na Etnu
+2482. Messina – hlavní město metropolitní oblasti Messina, přístavní město u průlivu s katedrálou, astronomickými hodinami a výhledy na Kalábrii
+2483. Taormina – významné město metropolitní oblasti Messina, proslulé antickým divadlem, historickými uličkami a panoramaty Etny i moře
+2484. Agrigento – hlavní město provincie Agrigento, historické město u Údolí chrámů UNESCO a jižního pobřeží Sicílie
+2485. Sciacca – významné město provincie Agrigento, přístavní a lázeňské centrum s historickým jádrem, termálními prameny a rybářskou tradicí
+2486. Caltanissetta – hlavní město provincie Caltanissetta, vnitrozemské historické centrum spojené s těžbou síry a sicilskou kulturou
+2487. Gela – významné město provincie Caltanissetta, pobřežní centrum s antickými řeckými kořeny, archeologickými lokalitami a dlouhými plážemi
+2488. Enna – hlavní město provincie Enna, horské město ve středu ostrova s panoramaty, hradem Lombardie a historickým centrem
+2489. Piazza Armerina – významné město provincie Enna, známé římskou vilou Casale UNESCO s mimořádnými antickými mozaikami
+2490. Ragusa – hlavní město provincie Ragusa, barokní město UNESCO s čtvrtí Ragusa Ibla, kostely, paláci a malebnými uličkami
+2491. Modica – významné město provincie Ragusa, barokní město UNESCO proslulé členitým historickým centrem a tradiční čokoládou
+2492. Siracusa (Syracuse) – hlavní město provincie Siracusa, antické město s archeologickým parkem, ostrovem Ortigia a barokními památkami
+2493. Noto – významné město provincie Siracusa, barokní město UNESCO s monumentální katedrálou, paláci a elegantními ulicemi
+2494. Trapani – hlavní město provincie Trapani, přístavní město na západním cípu Sicílie s historickým centrem, solnými pláněmi a blízkými ostrovy
+2495. Marsala – významné město provincie Trapani, známé historickým centrem, vinařstvím Marsala, přístavem a archeologickým dědictvím
