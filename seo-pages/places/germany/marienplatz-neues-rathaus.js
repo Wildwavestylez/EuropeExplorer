@@ -1,5 +1,6 @@
 import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
-import destinationPhotoIndex from '../../../data/geography/destination-photos.json' with { type: 'json' }\nimport { localLandmarkDiscoveryHtml } from '../../_lib/local-cluster-discovery.js'
+import destinationPhotoIndex from '../../../data/geography/destination-photos.json' with { type: 'json' }
+import { localLandmarkDiscoveryHtml } from '../../_lib/local-cluster-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/marienplatz-neues-rathaus', ID='de-marienplatz-neues-rathaus', PARENT='de-munich';
 const CENTER={lat:48.1377,lon:11.5755,zoom:17}, LANGS=['cs','de','en','es','fr','it','nl'];
