@@ -1981,3 +1981,16 @@ První společně potvrzené destinace v pořadí výroby:
 1974. Remscheid – samostatné město (kreisfreie Stadt) v Bergisches Land, tradiční centrum nástrojářství a kovoprůmyslu s Deutsches Werkzeugmuseum a okolními lesnatými kopci
 1975. Solingen – samostatné město (kreisfreie Stadt), proslulé výrobou nožů a příborů, s muzeem Deutsches Klingenmuseum, hradem Schloss Burg a historickou průmyslovou krajinou
 1976. Wuppertal – samostatné město (kreisfreie Stadt) v Bergisches Land, známé visutou dráhou Schwebebahn, muzeem Von der Heydt, údolím řeky Wupper a industriální architekturou
+1977. Borken – Kreisstadt Kreis Borken, historické centrum západního Münsterlandu s gotickým kostelem sv. Remigia, tržištěm a regionální správní funkcí
+1978. Bocholt – největší město Kreis Borken, historické centrum s radnicí, textilním dědictvím, muzeem LWL-Industriemuseum a cykloturistickými trasami u nizozemské hranice
+1979. Coesfeld – Kreisstadt Kreis Coesfeld, historické město s tržištěm, barokními branami, kostelem sv. Lamberta a významnou regionální funkcí
+1980. Dülmen – největší další město Kreis Coesfeld, známé divokými koňmi Dülmener Wildpferde, historickým centrem, zámkem a přírodní krajinou Münsterlandu
+1981. Recklinghausen – Kreisstadt Kreis Recklinghausen, historické staré město s gotickou radnicí, festivalem Ruhrfestspiele a významným kulturním centrem na severním okraji Porúří
+1982. Marl – jedno z největších měst Kreis Recklinghausen, průmyslové a moderní regionální centrum s muzeem Glaskasten, sochařskými instalacemi a dědictvím těžby uhlí
+1983. Steinfurt – Kreisstadt Kreis Steinfurt, historické město s hradem Burgsteinfurt, starým tržištěm a charakteristickou krajinou severního Münsterlandu
+1984. Rheine – největší město Kreis Steinfurt, historické centrum na řece Ems s klášterem Bentlage, říční promenádou a významnou regionální funkcí
+1985. Warendorf – Kreisstadt Kreis Warendorf, malebné historické centrum s hrázděnými domy, muzeem koní a tradicí jezdeckého sportu
+1986. Ahlen – největší další město Kreis Warendorf, historické průmyslové centrum s muzeem umění, starým městem a dědictvím těžby i zpracování uhlí
+1987. Bottrop – samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster, známé zábavním parkem Movie Park Germany, vyhlídkou Tetraeder a industriálními památkami Porúří
+1988. Gelsenkirchen – samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster, průmyslové město s areálem Nordsternpark, fotbalovou tradicí Schalke 04 a kulturními institucemi
+1989. Münster – samostatné město (kreisfreie Stadt) a správní sídlo Regierungsbezirk Münster, historické univerzitní město s Prinzipalmarkt, dómem sv. Pavla, zámkem a cyklistickou kulturou
