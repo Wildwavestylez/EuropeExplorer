@@ -2443,3 +2443,8 @@ První společně potvrzené destinace v pořadí výroby:
 2429. Montesilvano – druhé největší město provincie Pescara, oblíbené pobřežní letovisko s plážemi, promenádou a moderním městským zázemím
 2430. Chieti – hlavní město provincie Chieti, historické město na kopci s římským dědictvím, archeologickým muzeem a výhledy na Jadran
 2431. Lanciano – významné historické město provincie Chieti, známé středověkým centrem, bazilikou eucharistického zázraku a kulturní tradicí
+2432. Molise – regionální přehled jižní Itálie, malého regionu mezi Apeninami a Jaderským mořem s historickými městy, horskými vesnicemi, archeologickými památkami a pobřežím
+2433. Campobasso – hlavní město regionu Molise a provincie Campobasso, historické město na kopci s hradem Monforte, starým centrem a panoramaty Apenin
+2434. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi
+2435. Isernia – hlavní město provincie Isernia, historické město v údolí řeky Sordo s archeologickým dědictvím a blízkostí národních parků
+2436. Venafro – druhé největší město provincie Isernia, historické centrum na úpatí hor s římskými památkami, hradem Pandone a olivovou tradicí
