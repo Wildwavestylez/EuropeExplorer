@@ -46,3 +46,5 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
+# Triggered by a follow-up main push so the patch job executes.
