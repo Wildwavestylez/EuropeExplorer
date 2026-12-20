@@ -57,7 +57,7 @@ export async function westBohemiaRelated(lang, currentId, customIntro = '') {
     type: item.note[lang],
     distance_km: null
   }))
-  const displayLinks = links.length ? links : fallback
+  const displayLinks = links.length >= 8 ? links : fallback
   if (displayLinks.length < 8) return ''
 
   const cards = displayLinks.slice(0, 8).map(item => {
