@@ -2109,3 +2109,28 @@ První společně potvrzené destinace v pořadí výroby:
 2102. Oldenburg – samostatné město (kreisfreie Stadt) a významné kulturní i univerzitní centrum s bývalým vévodským zámkem, historickým centrem, muzei a rozsáhlými parky
 2103. Osnabrück – samostatné město (kreisfreie Stadt), historické centrum Vestfálského míru s radnicí, dómem, starým městem, univerzitou a významnými kulturními institucemi
 2104. Wilhelmshaven – samostatné město (kreisfreie Stadt) na pobřeží Severního moře, námořní přístav s muzei, promenádou Südstrand, Jadebusen a přístupem k Waddenskému moři UNESCO
+
+2105. Freistaat Sachsen – východoněmecká spolková země s Drážďany a Lipskem, historickými městy, kulturním dědictvím, Krušnými horami, Saským Švýcarskem a krajinou Horní Lužice
+2106. Annaberg-Buchholz – Kreisstadt Erzgebirgskreis, historické hornické město UNESCO s pozdně gotickým kostelem sv. Anny, tradiční krušnohorskou architekturou a dědictvím těžby stříbra
+2107. Aue-Bad Schlema – významné město Erzgebirgskreis, průmyslové a lázeňské centrum s hornickou historií, radonovými lázněmi a polohou v údolí řeky Zwickauer Mulde
+2108. Freiberg – Kreisstadt Landkreis Mittelsachsen, historické hornické a univerzitní město s dómem, stříbrnou tradicí a významným dědictvím Krušných hor
+2109. Döbeln – jedno z největších měst Landkreis Mittelsachsen, historické město na soutoku řek Freiberger Mulde a Zschopau s centrem, mosty a regionální tradicí
+2110. Plauen – Kreisstadt Vogtlandkreis, historické město známé textilní a krajkářskou tradicí, starým centrem, radnicí a kulturním dědictvím Vogtlandu
+2111. Auerbach/Vogtl. – významné město Vogtlandkreis s historickým centrem, věžemi, tradiční vogtlandskou architekturou a polohou v kopcovité krajině
+2112. Zwickau – Kreisstadt Landkreis Zwickau, historické město s dómem sv. Marie, automobilovou tradicí, Robertem Schumannem a významným průmyslovým dědictvím
+2113. Glauchau – jedno z největších měst Landkreis Zwickau, historické město s rozsáhlým renesančním zámkem, starým centrem a průmyslovou tradicí
+2114. Bautzen – Kreisstadt Landkreis Bautzen, historické město Horní Lužice s věžemi, středověkým centrem, lužickosrbským kulturním dědictvím a opevněním
+2115. Hoyerswerda – jedno z největších měst Landkreis Bautzen, historické město s barokním zámkem, starým centrem a moderními částmi spojenými s těžbou a rekultivací Lužické jezerní krajiny
+2116. Görlitz – Kreisstadt Landkreis Görlitz, mimořádně zachovalé historické město s gotickou, renesanční a barokní architekturou na hranici s Polskem
+2117. Zittau – významné město Landkreis Görlitz, historické centrum u trojmezí Německa, Polska a Česka s kostely, muzei a přístupem do Žitavských hor
+2118. Meißen – Kreisstadt Landkreis Meißen, historické město na Labi proslulé Albrechtsburgem, dómem a tradicí míšeňského porcelánu
+2119. Radebeul – jedno z největších měst Landkreis Meißen, vinařské a kulturní město s vilovou architekturou, vinicemi a muzeem Karla Maye
+2120. Pirna – Kreisstadt Landkreis Sächsische Schweiz-Osterzgebirge, historické město na Labi s renesančním centrem a branou do skalní krajiny Saského Švýcarska
+2121. Freital – jedno z největších měst Landkreis Sächsische Schweiz-Osterzgebirge, průmyslové a obytné centrum v údolí Weißeritz s hornickou historií a blízkostí Drážďan
+2122. Borna – Kreisstadt Landkreis Leipzig, historické město s tržištěm, kostely a průmyslovým dědictvím oblasti Lipské nížiny a bývalé těžby hnědého uhlí
+2123. Grimma – významné město Landkreis Leipzig na řece Mulde, historické centrum s klášterními a městskými památkami, mosty a okolní říční krajinou
+2124. Torgau – Kreisstadt Landkreis Nordsachsen, historické město na Labi s renesančním zámkem Hartenfels, významným reformací a dějinami 2. světové války
+2125. Delitzsch – jedno z největších měst Landkreis Nordsachsen, historické město s barokním zámkem, opevněním, tržištěm a významnou polohou severně od Lipska
+2126. Chemnitz – samostatné město (kreisfreie Stadt) v Sasku, významné průmyslové a kulturní centrum s modernistickou architekturou, muzei a tradicí strojírenství
+2127. Dresden – samostatné město (kreisfreie Stadt) a hlavní město Saska, kulturní metropole na Labi s Frauenkirche, Zwingerem, Semperoper a historickým centrem
+2128. Leipzig – samostatné město (kreisfreie Stadt) v Sasku, významné kulturní, hudební, univerzitní a obchodní centrum s historickým jádrem, kostely a tradicí knižních veletrhů
