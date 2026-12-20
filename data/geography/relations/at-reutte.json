@@ -3,6 +3,30 @@
   "locales": {
     "cs": [
       {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
         "id": "at-nassereith",
         "name": "Nassereith",
         "route": "/places/austria/nassereith",
@@ -27,48 +51,48 @@
         "distance_km": 28
       },
       {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz a Piburger See – historická obec a horské jezero",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 35
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "at-landeck",
-        "name": "Landeck",
-        "route": "/places/austria/landeck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-murnau-am-staffelsee",
-        "name": "Murnau am Staffelsee",
-        "route": "/places/germany/murnau-am-staffelsee",
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 29
       },
       {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall a Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 44
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
       }
     ],
     "de": [
       {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
         "id": "at-nassereith",
         "name": "Nassereith",
         "route": "/places/austria/nassereith",
@@ -93,48 +117,48 @@
         "distance_km": 28
       },
       {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz und Piburger See – historischer Ort und Bergsee",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 35
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "at-landeck",
-        "name": "Landeck",
-        "route": "/places/austria/landeck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-murnau-am-staffelsee",
-        "name": "Murnau am Staffelsee",
-        "route": "/places/germany/murnau-am-staffelsee",
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 29
       },
       {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall und Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 44
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
       }
     ],
     "en": [
       {
+        "id": "de-schloss-linderhof",
+        "name": "Linderhof Palace",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
         "id": "at-nassereith",
         "name": "Nassereith",
         "route": "/places/austria/nassereith",
@@ -159,48 +183,48 @@
         "distance_km": 28
       },
       {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz and Lake Piburger See – historic village and mountain lake",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 35
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "at-landeck",
-        "name": "Landeck",
-        "route": "/places/austria/landeck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-murnau-am-staffelsee",
-        "name": "Murnau am Staffelsee",
-        "route": "/places/germany/murnau-am-staffelsee",
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 29
       },
       {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall and Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 44
+        "id": "de-kloster-ettal",
+        "name": "Ettal Abbey",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
       }
     ],
     "es": [
       {
+        "id": "de-schloss-linderhof",
+        "name": "Palacio de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
         "id": "at-nassereith",
         "name": "Nassereith",
         "route": "/places/austria/nassereith",
@@ -225,48 +249,48 @@
         "distance_km": 28
       },
       {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz y Piburger See – pueblo histórico y lago alpino",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 35
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "at-landeck",
-        "name": "Landeck",
-        "route": "/places/austria/landeck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-murnau-am-staffelsee",
-        "name": "Murnau am Staffelsee",
-        "route": "/places/germany/murnau-am-staffelsee",
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 29
       },
       {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall y Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 44
+        "id": "de-kloster-ettal",
+        "name": "Abadía de Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
       }
     ],
     "fr": [
       {
+        "id": "de-schloss-linderhof",
+        "name": "Château de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
         "id": "at-nassereith",
         "name": "Nassereith",
         "route": "/places/austria/nassereith",
@@ -291,48 +315,48 @@
         "distance_km": 28
       },
       {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz et Piburger See – village historique et lac alpin",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 35
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "at-landeck",
-        "name": "Landeck",
-        "route": "/places/austria/landeck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-murnau-am-staffelsee",
-        "name": "Murnau am Staffelsee",
-        "route": "/places/germany/murnau-am-staffelsee",
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 29
       },
       {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall et Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 44
+        "id": "de-kloster-ettal",
+        "name": "Abbaye d’Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
       }
     ],
     "it": [
       {
+        "id": "de-schloss-linderhof",
+        "name": "Castello di Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
         "id": "at-nassereith",
         "name": "Nassereith",
         "route": "/places/austria/nassereith",
@@ -357,48 +381,48 @@
         "distance_km": 28
       },
       {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz e Piburger See – borgo storico e lago alpino",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 35
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "at-landeck",
-        "name": "Landeck",
-        "route": "/places/austria/landeck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-murnau-am-staffelsee",
-        "name": "Murnau am Staffelsee",
-        "route": "/places/germany/murnau-am-staffelsee",
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 29
       },
       {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall e Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 44
+        "id": "de-kloster-ettal",
+        "name": "Abbazia di Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
       }
     ],
     "nl": [
       {
+        "id": "de-schloss-linderhof",
+        "name": "Slot Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
         "id": "at-nassereith",
         "name": "Nassereith",
         "route": "/places/austria/nassereith",
@@ -423,44 +447,20 @@
         "distance_km": 28
       },
       {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz en Piburger See – historisch dorp en bergmeer",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 35
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "at-landeck",
-        "name": "Landeck",
-        "route": "/places/austria/landeck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-murnau-am-staffelsee",
-        "name": "Murnau am Staffelsee",
-        "route": "/places/germany/murnau-am-staffelsee",
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 29
       },
       {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall en Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 44
+        "id": "de-kloster-ettal",
+        "name": "Abdij Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
       }
     ]
   }

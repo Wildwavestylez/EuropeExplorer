@@ -3,6 +3,38 @@
   "locales": {
     "cs": [
       {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee – alpské jezero",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-walchensee",
         "name": "Walchensee",
         "route": "/places/germany/walchensee",
@@ -33,42 +65,42 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 38
-      },
-      {
-        "id": "at-rattenberg",
-        "name": "Rattenberg",
-        "route": "/places/austria/rattenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-brixlegg",
-        "name": "Brixlegg",
-        "route": "/places/austria/brixlegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 45
-      },
-      {
-        "id": "de-garmisch-partenkirchen",
-        "name": "Garmisch-Partenkirchen",
-        "route": "/places/germany/garmisch-partenkirchen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "de": [
       {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-walchensee",
         "name": "Walchensee",
         "route": "/places/germany/walchensee",
@@ -99,42 +131,42 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 38
-      },
-      {
-        "id": "at-rattenberg",
-        "name": "Rattenberg",
-        "route": "/places/austria/rattenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-brixlegg",
-        "name": "Brixlegg",
-        "route": "/places/austria/brixlegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 45
-      },
-      {
-        "id": "de-garmisch-partenkirchen",
-        "name": "Garmisch-Partenkirchen",
-        "route": "/places/germany/garmisch-partenkirchen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "en": [
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lake Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-walchensee",
         "name": "Walchensee",
         "route": "/places/germany/walchensee",
@@ -165,42 +197,42 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 38
-      },
-      {
-        "id": "at-rattenberg",
-        "name": "Rattenberg",
-        "route": "/places/austria/rattenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-brixlegg",
-        "name": "Brixlegg",
-        "route": "/places/austria/brixlegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 45
-      },
-      {
-        "id": "de-garmisch-partenkirchen",
-        "name": "Garmisch-Partenkirchen",
-        "route": "/places/germany/garmisch-partenkirchen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "es": [
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-walchensee",
         "name": "Walchensee",
         "route": "/places/germany/walchensee",
@@ -231,42 +263,42 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 38
-      },
-      {
-        "id": "at-rattenberg",
-        "name": "Rattenberg",
-        "route": "/places/austria/rattenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-brixlegg",
-        "name": "Brixlegg",
-        "route": "/places/austria/brixlegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 45
-      },
-      {
-        "id": "de-garmisch-partenkirchen",
-        "name": "Garmisch-Partenkirchen",
-        "route": "/places/germany/garmisch-partenkirchen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "fr": [
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lac Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-walchensee",
         "name": "Walchensee",
         "route": "/places/germany/walchensee",
@@ -297,42 +329,42 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 38
-      },
-      {
-        "id": "at-rattenberg",
-        "name": "Rattenberg",
-        "route": "/places/austria/rattenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-brixlegg",
-        "name": "Brixlegg",
-        "route": "/places/austria/brixlegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 45
-      },
-      {
-        "id": "de-garmisch-partenkirchen",
-        "name": "Garmisch-Partenkirchen",
-        "route": "/places/germany/garmisch-partenkirchen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "it": [
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-walchensee",
         "name": "Walchensee",
         "route": "/places/germany/walchensee",
@@ -363,42 +395,42 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 38
-      },
-      {
-        "id": "at-rattenberg",
-        "name": "Rattenberg",
-        "route": "/places/austria/rattenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-brixlegg",
-        "name": "Brixlegg",
-        "route": "/places/austria/brixlegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 45
-      },
-      {
-        "id": "de-garmisch-partenkirchen",
-        "name": "Garmisch-Partenkirchen",
-        "route": "/places/germany/garmisch-partenkirchen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "nl": [
       {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-walchensee",
         "name": "Walchensee",
         "route": "/places/germany/walchensee",
@@ -429,38 +461,6 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 38
-      },
-      {
-        "id": "at-rattenberg",
-        "name": "Rattenberg",
-        "route": "/places/austria/rattenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-brixlegg",
-        "name": "Brixlegg",
-        "route": "/places/austria/brixlegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 45
-      },
-      {
-        "id": "de-garmisch-partenkirchen",
-        "name": "Garmisch-Partenkirchen",
-        "route": "/places/germany/garmisch-partenkirchen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 46
       }
     ]
   }

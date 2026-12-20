@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-kloster-ettal",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-walchensee",
+        "name": "Walchensee",
+        "route": "/places/germany/walchensee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      }
+    ],
+    "de": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-walchensee",
+        "name": "Walchensee",
+        "route": "/places/germany/walchensee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      }
+    ],
+    "en": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Linderhof Palace",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnach Gorge",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-walchensee",
+        "name": "Walchensee",
+        "route": "/places/germany/walchensee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      }
+    ],
+    "es": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Palacio de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Garganta de Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-walchensee",
+        "name": "Walchensee",
+        "route": "/places/germany/walchensee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Château de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Gorge de la Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-walchensee",
+        "name": "Walchensee",
+        "route": "/places/germany/walchensee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      }
+    ],
+    "it": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Castello di Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Gola della Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-walchensee",
+        "name": "Walchensee",
+        "route": "/places/germany/walchensee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Slot Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-walchensee",
+        "name": "Walchensee",
+        "route": "/places/germany/walchensee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-schliersee",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee – alpské jezero",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal a Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal und Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lake Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal and Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal y Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lac Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal et Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal e Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal en Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 33
+      }
+    ]
+  }
+}

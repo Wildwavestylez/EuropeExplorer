@@ -192,6 +192,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-ingolstadt",
+      "name": "Ingolstadt",
+      "route": "/places/germany/ingolstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7636,
+        "lon": 11.425
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ingolstadt",
+        "de": "Ingolstadt",
+        "en": "Ingolstadt",
+        "es": "Ingolstadt",
+        "fr": "Ingolstadt",
+        "it": "Ingolstadt",
+        "nl": "Ingolstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-munich",
+      "name": "München",
+      "route": "/places/germany/munich",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1372,
+        "lon": 11.5756
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mnichov",
+        "de": "München",
+        "en": "Munich",
+        "es": "Múnich",
+        "fr": "Munich",
+        "it": "Monaco di Baviera",
+        "nl": "München"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

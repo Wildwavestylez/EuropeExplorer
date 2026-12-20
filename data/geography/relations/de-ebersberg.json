@@ -11,6 +11,30 @@
         "distance_km": 26
       },
       {
+        "id": "de-munich",
+        "name": "Mnichov",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-freising",
         "name": "Freising",
         "route": "/places/germany/freising",
@@ -19,52 +43,28 @@
         "distance_km": 39
       },
       {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee – alpské jezero",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 43
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-dachau",
         "name": "Dachau",
         "route": "/places/germany/dachau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-bad-toelz",
-        "name": "Bad Tölz",
-        "route": "/places/germany/bad-toelz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-fuerstenfeldbruck",
-        "name": "Fürstenfeldbruck",
-        "route": "/places/germany/fuerstenfeldbruck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-altotting",
-        "name": "Altötting",
-        "route": "/places/germany/altotting",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "at-kufstein",
-        "name": "Kufstein",
-        "route": "/places/austria/kufstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal a Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 57
       }
     ],
     "de": [
@@ -77,6 +77,30 @@
         "distance_km": 26
       },
       {
+        "id": "de-munich",
+        "name": "München",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-freising",
         "name": "Freising",
         "route": "/places/germany/freising",
@@ -85,52 +109,28 @@
         "distance_km": 39
       },
       {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 43
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-dachau",
         "name": "Dachau",
         "route": "/places/germany/dachau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-bad-toelz",
-        "name": "Bad Tölz",
-        "route": "/places/germany/bad-toelz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-fuerstenfeldbruck",
-        "name": "Fürstenfeldbruck",
-        "route": "/places/germany/fuerstenfeldbruck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-altotting",
-        "name": "Altötting",
-        "route": "/places/germany/altotting",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "at-kufstein",
-        "name": "Kufstein",
-        "route": "/places/austria/kufstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal und Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 57
       }
     ],
     "en": [
@@ -143,6 +143,30 @@
         "distance_km": 26
       },
       {
+        "id": "de-munich",
+        "name": "Munich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-freising",
         "name": "Freising",
         "route": "/places/germany/freising",
@@ -151,52 +175,28 @@
         "distance_km": 39
       },
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lake Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 43
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-dachau",
         "name": "Dachau",
         "route": "/places/germany/dachau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-bad-toelz",
-        "name": "Bad Tölz",
-        "route": "/places/germany/bad-toelz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-fuerstenfeldbruck",
-        "name": "Fürstenfeldbruck",
-        "route": "/places/germany/fuerstenfeldbruck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-altotting",
-        "name": "Altötting",
-        "route": "/places/germany/altotting",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "at-kufstein",
-        "name": "Kufstein",
-        "route": "/places/austria/kufstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal and Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 57
       }
     ],
     "es": [
@@ -209,6 +209,30 @@
         "distance_km": 26
       },
       {
+        "id": "de-munich",
+        "name": "Múnich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-freising",
         "name": "Freising",
         "route": "/places/germany/freising",
@@ -217,52 +241,28 @@
         "distance_km": 39
       },
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 43
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-dachau",
         "name": "Dachau",
         "route": "/places/germany/dachau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-bad-toelz",
-        "name": "Bad Tölz",
-        "route": "/places/germany/bad-toelz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-fuerstenfeldbruck",
-        "name": "Fürstenfeldbruck",
-        "route": "/places/germany/fuerstenfeldbruck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-altotting",
-        "name": "Altötting",
-        "route": "/places/germany/altotting",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "at-kufstein",
-        "name": "Kufstein",
-        "route": "/places/austria/kufstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal y Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 57
       }
     ],
     "fr": [
@@ -275,6 +275,30 @@
         "distance_km": 26
       },
       {
+        "id": "de-munich",
+        "name": "Munich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-freising",
         "name": "Freising",
         "route": "/places/germany/freising",
@@ -283,52 +307,28 @@
         "distance_km": 39
       },
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lac Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 43
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-dachau",
         "name": "Dachau",
         "route": "/places/germany/dachau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-bad-toelz",
-        "name": "Bad Tölz",
-        "route": "/places/germany/bad-toelz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-fuerstenfeldbruck",
-        "name": "Fürstenfeldbruck",
-        "route": "/places/germany/fuerstenfeldbruck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-altotting",
-        "name": "Altötting",
-        "route": "/places/germany/altotting",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "at-kufstein",
-        "name": "Kufstein",
-        "route": "/places/austria/kufstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal et Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 57
       }
     ],
     "it": [
@@ -341,6 +341,30 @@
         "distance_km": 26
       },
       {
+        "id": "de-munich",
+        "name": "Monaco di Baviera",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-freising",
         "name": "Freising",
         "route": "/places/germany/freising",
@@ -349,52 +373,28 @@
         "distance_km": 39
       },
       {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 43
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-dachau",
         "name": "Dachau",
         "route": "/places/germany/dachau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-bad-toelz",
-        "name": "Bad Tölz",
-        "route": "/places/germany/bad-toelz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-fuerstenfeldbruck",
-        "name": "Fürstenfeldbruck",
-        "route": "/places/germany/fuerstenfeldbruck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-altotting",
-        "name": "Altötting",
-        "route": "/places/germany/altotting",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "at-kufstein",
-        "name": "Kufstein",
-        "route": "/places/austria/kufstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal e Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 57
       }
     ],
     "nl": [
@@ -407,6 +407,30 @@
         "distance_km": 26
       },
       {
+        "id": "de-munich",
+        "name": "München",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-schliersee",
+        "name": "Schliersee",
+        "route": "/places/germany/schliersee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-freising",
         "name": "Freising",
         "route": "/places/germany/freising",
@@ -415,52 +439,28 @@
         "distance_km": 39
       },
       {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 43
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-dachau",
         "name": "Dachau",
         "route": "/places/germany/dachau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-bad-toelz",
-        "name": "Bad Tölz",
-        "route": "/places/germany/bad-toelz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-fuerstenfeldbruck",
-        "name": "Fürstenfeldbruck",
-        "route": "/places/germany/fuerstenfeldbruck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-altotting",
-        "name": "Altötting",
-        "route": "/places/germany/altotting",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "at-kufstein",
-        "name": "Kufstein",
-        "route": "/places/austria/kufstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal en Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 57
       }
     ]
   }

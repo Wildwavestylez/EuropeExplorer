@@ -277,6 +277,99 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-eibsee",
+      "name": "Eibsee",
+      "route": "/places/germany/eibsee",
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.4598,
+        "lon": 10.9862
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eibsee",
+        "de": "Eibsee",
+        "en": "Eibsee",
+        "es": "Eibsee",
+        "fr": "Eibsee",
+        "it": "Eibsee",
+        "nl": "Eibsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schloss-linderhof",
+      "name": "Schloss Linderhof",
+      "route": "/places/germany/schloss-linderhof",
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.5712,
+        "lon": 10.9559
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Linderhof",
+        "de": "Schloss Linderhof",
+        "en": "Linderhof Palace",
+        "es": "Palacio de Linderhof",
+        "fr": "Château de Linderhof",
+        "it": "Castello di Linderhof",
+        "nl": "Slot Linderhof"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-zugspitze",
+      "name": "Zugspitze",
+      "route": "/places/germany/zugspitze",
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.4211,
+        "lon": 10.9853
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zugspitze",
+        "de": "Zugspitze",
+        "en": "Zugspitze",
+        "es": "Zugspitze",
+        "fr": "Zugspitze",
+        "it": "Zugspitze",
+        "nl": "Zugspitze"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-190",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "de-landsberg-am-lech",
+      "name": "Landsberg am Lech",
+      "route": "/places/germany/landsberg-am-lech",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0482,
+        "lon": 10.8798
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landsberg am Lech",
+        "de": "Landsberg am Lech",
+        "en": "Landsberg am Lech",
+        "es": "Landsberg am Lech",
+        "fr": "Landsberg am Lech",
+        "it": "Landsberg am Lech",
+        "nl": "Landsberg am Lech"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

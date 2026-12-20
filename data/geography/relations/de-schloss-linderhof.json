@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-schloss-linderhof",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "de": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "en": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Ettal Abbey",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnach Gorge",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "es": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abadía de Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Garganta de Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abbaye d’Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Gorge de la Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "it": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abbazia di Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Gola della Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abdij Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      }
+    ]
+  }
+}
