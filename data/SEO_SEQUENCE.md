@@ -1129,7 +1129,7 @@ První společně potvrzené destinace v pořadí výroby:
 1118. Miesbach – okresní město s historickým náměstím, tradiční bavorskou architekturou a kulturní tradicí regionu — HOTOVO
 1119. Tegernsee – historické město na břehu stejnojmenného jezera s bývalým benediktinským klášterem a významným kulturním dědictvím — HOTOVO
 1120. Holzkirchen – významné tržní město a regionální centrum severní části okresu Miesbach — PSČ
-1121. Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí
+1121. Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí — HOTOVO
 1122. Rottach-Egern – známé rekreační sídlo na jižním břehu Tegernsee s historickými částmi a horskou kulisou Wallbergu — PSČ
 1123. Bad Wiessee – lázeňské městečko na západním břehu Tegernsee proslulé jodovo-sirnými prameny — PSČ
 1124. Bayrischzell – výrazná alpská obec pod Wendelsteinem s tradičním centrem a celoroční turistickou nabídkou — PSČ
