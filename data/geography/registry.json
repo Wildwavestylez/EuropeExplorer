@@ -1,5 +1,5 @@
 {
-  "registry_version": 1246,
+  "registry_version": 1247,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49760,6 +49760,56 @@
         "https://commons.wikimedia.org/wiki/File:Obermarkt_8_Murnau.jpg"
       ],
       "editorial_notes": "Historická tržní obec v Horním Bavorsku, poprvé písemně doložená kolem roku 1150 na cestě mezi Weilheimem a Mittenwaldem. Roku 1332 ji Ludvík Bavorský předal klášteru Ettal; klášterní vrchnost zde trvala do sekularizace 1803. Mezi lety 1619 a 1851 městečko téměř celé čtyřikrát vyhořelo. Architekt Emanuel von Seidl kolem roku 1900 vtiskl Obermarkt a okolí barevné fasády a vilovou podobu. Gabriele Münterová koupila dům v roce 1909 a často zde pobývala s Wassilym Kandinským; dům se stal místem setkávání umělců Der Blaue Reiter. Dnes připomíná tuto historii Münter-Haus a Schlossmuseum. Staffelsee má sedm ostrovů; okolní Murnauer Moos je rozsáhlou mokřadní krajinou. Mapový bod Obermarkt 47.6807, 11.2019, zoom 16. Hero fotografie Obermarkt 8 Murnau.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY 4.0. Zdroje: Tourismus Murnau – Geschichte, Münter-Haus, Staffelsee; Das Blaue Land; Wikimedia Commons."
+    },
+    {
+      "id": "de-mittenwald",
+      "name": "Mittenwald",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mittenwald",
+      "source_file": "seo-pages/places/germany/mittenwald.js",
+      "coordinates": {
+        "lat": 47.4424,
+        "lon": 11.2611
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mittenwald",
+        "de": "Mittenwald",
+        "en": "Mittenwald",
+        "es": "Mittenwald",
+        "fr": "Mittenwald",
+        "it": "Mittenwald",
+        "nl": "Mittenwald"
+      },
+      "aliases": [
+        "Mittenwald",
+        "Mittenwald, Oberbayern",
+        "Mittenwald, Bavaria, Germany",
+        "Mittenwald, Bayern, Deutschland"
+      ],
+      "sources": [
+        "https://www.alpenwelt-karwendel.de/ortsgeschichte-mittenwald",
+        "https://www.alpenwelt-karwendel.de/geigenbaumuseum",
+        "https://www.alpenwelt-karwendel.de/en/a-mittenwald",
+        "https://commons.wikimedia.org/wiki/File:MiWald_Neunerhaus.jpg"
+      ],
+      "editorial_notes": "Historické alpské městečko v údolí Isaru v Horním Bavorsku, na staré obchodní cestě přes Alpy, poprvé písemně doložené před více než 900 lety. Bozeńský trh sem v letech 1487–1679 přilákal benátské obchodníky a přinesl rozkvět. Houslař Matthias Klotz se vyučil v Padově a vrátil se roku 1684; jeho tradice dala Mittenwaldu mezinárodní renomé ve výrobě smyčcových nástrojů. Geigenbaumuseum vystavuje přibližně 200 houslí a dalších strunných nástrojů. Obermarkt a historické domy zdobí Lüftlmalerei s biblickými, řemeslnými a tržními motivy; významnou dominantu tvoří barokní kostel St. Peter und Paul. V okolí Karwendel, Kranzberg, Dammkar, Lautersee a Ferchensee. Mapový bod Obermarkt 47.4424, 11.2611, zoom 16. Hero fotografie Neunerhaus Obermarkt 24, autor Bbb, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Alpenwelt Karwendel – Ortsgeschichte, Mittenwald, Geigenbaumuseum; Wikimedia Commons."
     }
   ],
   "version": 1237
