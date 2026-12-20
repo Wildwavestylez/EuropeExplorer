@@ -1937,3 +1937,7 @@ První společně potvrzené destinace v pořadí výroby:
 1930. Worms – samostatné město (kreisfreie Stadt) v Rheinland-Pfalz, významné historické centrum na Rýně s románským dómem sv. Petra, židovským dědictvím UNESCO a legendou o Nibelunzích
 1931. Alzey – Kreisstadt Landkreis Alzey-Worms, historické správní centrum Rheinhessenu s tržištěm, zámkem a vinařskou tradicí
 1932. Osthofen – druhé největší město Landkreis Alzey-Worms, historické vinařské město v Rheinhessenu známé starým centrem, vinařskou kulturou a památníkem bývalého koncentračního tábora
+1933. Frankenthal (Pfalz) – samostatné město (kreisfreie Stadt) v severní Falci, historické centrum s barokním kostelem Dreifaltigkeitskirche, městskými kulturními institucemi a významnou polohou v metropolitní oblasti Rhein-Neckar
+1934. Neustadt an der Weinstraße – samostatné město (kreisfreie Stadt) na Německé vinné stezce, historické centrum s tržištěm a gotickým kostelem, vinařskou tradicí a blízkostí hradu Hambach
+1935. Speyer – samostatné město (kreisfreie Stadt) na Rýně, proslulé románským dómem UNESCO, historickou židovskou tradicí, starým městem a technickým muzeem
+1936. Zweibrücken – samostatné město (kreisfreie Stadt) v jihozápadní Falci, historické vévodské centrum s barokním zámkem, rozsáhlou růžovou zahradou a tradicí chovu koní
