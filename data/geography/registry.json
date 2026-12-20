@@ -1,5 +1,5 @@
 {
-  "registry_version": 1295,
+  "registry_version": 1296,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53179,6 +53179,65 @@
       ],
       "editorial_notes": "Historické okresní město Horní Falce v krajině Bavorského lesa; centrum tvoří Marktplatz, pozdně gotická radnice, kostel sv. Jakuba a kašna. Biertor je jediná dochovaná ze čtyř původních městských bran; pravděpodobně ze 14. století, od roku 1642 v něm sídlil kurfiřtský pivovar na Weißbier. Hlavní obrazová licence CC BY-SA 4.0, autor Rosa-Maria Rinkl. Verified official city and regional tourism sources.",
       "created_from": "SEO_SEQUENCE item 1333; seven-language Cham city landing page"
+    },
+    {
+      "id": "de-neumarkt-in-der-oberpfalz",
+      "name": "Neumarkt in der Oberpfalz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neumarkt-in-der-oberpfalz",
+      "source_file": "seo-pages/places/germany/neumarkt-in-der-oberpfalz.js",
+      "coordinates": {
+        "lat": 49.2798,
+        "lon": 11.4579
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neumarkt in der Oberpfalz",
+        "de": "Neumarkt in der Oberpfalz",
+        "en": "Neumarkt in der Oberpfalz",
+        "es": "Neumarkt in der Oberpfalz",
+        "fr": "Neumarkt in der Oberpfalz",
+        "it": "Neumarkt in der Oberpfalz",
+        "nl": "Neumarkt in der Oberpfalz"
+      },
+      "aliases": [
+        "Neumarkt in der Oberpfalz",
+        "Neumarkt i.d.OPf.",
+        "Neumarkt/Oberpfalz",
+        "Neumarkt in der Oberpfalz, Bavaria, Germany"
+      ],
+      "source_urls": [
+        "https://www.neumarkt.de/kultur-stadtinfo/stadtgeschichte/",
+        "https://www.tourismus-neumarkt.de/stadtgeschichte/",
+        "https://www.tourismus-neumarkt.de/sehenswertes/muenster_st_johannes-27811/",
+        "https://www.ostbayern-tourismus.de/region/die-staedte-in-ostbayern/tipps-fuer-geschichtsinteressierte/historische-handelsstaedte/traditionsreicher-marktplatz-des-mittelalters",
+        "https://www.vgn.de/staedtetouren/neumarkt/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus%20Neumarkt%20in%20der%20Oberpfalz%20001.JPG?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_Neumarkt_in_der_Oberpfalz_001.JPG",
+        "author": "DALIBRI",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Historické město Horní Falce vzniklé na obchodních cestách; roku 1410 rezidence falckraběte Jana. Hlavními motivy jsou historické tržiště a radnice (zničena 1945, znovu vystavěna 1956–57), Münster St. Johannes z let 1404–1434 s 72m věží, románskou křtitelnicí a kopií Isenheimského oltáře, renesanční rezidenční čtvrť s Hofkirche a Reitstadelem a nad městem hrad Wolfstein doložený 1120. Městská landing page; scope global.",
+      "source_license": "CC BY-SA 4.0 photo from Wikimedia Commons"
     }
   ],
   "version": 1266
