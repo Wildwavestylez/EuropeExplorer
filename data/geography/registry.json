@@ -1,5 +1,5 @@
 {
-  "registry_version": 1242,
+  "registry_version": 1243,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49604,6 +49604,58 @@
         "https://commons.wikimedia.org/wiki/File:Eichst%C3%A4tt_Willibaldsburg_von_NW.JPG"
       ],
       "editorial_notes": "Historická biskupská a univerzitní městská destinace v srdci Naturpark Altmühltal, globální city node (ne lokální landmark). Biskupství zde vzniklo v 8. století; historické centrum je známé barokním Residenzplatzem, katedrálou s křížovou chodbou, sakrálními muzei a architekturou bývalých knížecích biskupů. Willibaldsburg založena 1355, později přestavěna na reprezentativní rezidenci; zachovány opevnění, bastiony, Gemmingenbau, dnes Jura-Museum a muzeum pravěku/raných dějin. Bastionsgarten inspirovaný Hortus Eystettensis. Solnhofenské vápence zachovávají fosilie tropické lagunové krajiny před cca 150 miliony let; Jura-Museum vystavuje Archaeopteryx a Juravenator, mimo jiné. Eichstätt je kulturní výchozí bod Altmühltal-Panoramaweg a pěších/cyklistických tras. Mapa: historické centrum Residenzplatz, souřadnice 48.8924,11.1846 zoom 16. Hero fotografie Eichstätt Willibaldsburg von NW.JPG, Heinrich Stürzl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Eichstätt, Willibaldsburg, Jura-Museum, Franken Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-fuerstenfeldbruck",
+      "name": "Fürstenfeldbruck",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/fuerstenfeldbruck",
+      "source_file": "seo-pages/places/germany/fuerstenfeldbruck.js",
+      "coordinates": {
+        "lat": 48.1797,
+        "lon": 11.2554
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fürstenfeldbruck",
+        "de": "Fürstenfeldbruck",
+        "en": "Fürstenfeldbruck",
+        "es": "Fürstenfeldbruck",
+        "fr": "Fürstenfeldbruck",
+        "it": "Fürstenfeldbruck",
+        "nl": "Fürstenfeldbruck"
+      },
+      "aliases": [
+        "Fürstenfeldbruck",
+        "Bruck",
+        "Fürstenfeld",
+        "Fürstenfeldbruck, Bavaria",
+        "Fürstenfeldbruck, Germany"
+      ],
+      "sources": [
+        "https://www.fuerstenfeldbruck.de/ffb/web.nsf/id/pa_pp_fuerstenfeld.html",
+        "https://www.fuerstenfeldbruck.de/ffb/web.nsf/id/pa_historie_stadtgeschichte.html",
+        "https://www.munich.travel/pois/berge-seen/fuerstenfeldbruck",
+        "https://commons.wikimedia.org/wiki/File:Kloster_F%C3%BCrstenfeldbruck.jpg"
+      ],
+      "editorial_notes": "Historische Große Kreisstadt westlich von München an der Amper. Zwei Ortskerne: Markt Bruck am Flussübergang und Zisterzienserkloster Fürstenfeld. Markt Bruck erstmals 1306 urkundlich; Kloster 1263 von Herzog Ludwig II. als Bußstiftung gegründet. Barockanlage ab 1691, Klosterkirche Mariä Himmelfahrt ab 1700; heute Kultur- und Veranstaltungsareal, Museum und Konzertforum. Stadtname Fürstenfeldbruck seit 1908, Stadterhebung 1935, Große Kreisstadt seit 2006. Map center Altstadt/Amper/kloster connection 48.1797, 11.2554, zoom 16. Hero photo file to verify before release. Sources: Stadt Fürstenfeldbruck, Oberbayern Tourism, Munich Tourism, Wikimedia Commons.",
+      "created_from": "SEO landing-page implementation; seven-language city page"
     }
   ],
   "version": 1237
