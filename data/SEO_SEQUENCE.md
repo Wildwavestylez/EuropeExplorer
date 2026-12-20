@@ -1242,7 +1242,7 @@ První společně potvrzené destinace v pořadí výroby:
 1232. Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem — PSČ
 1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou — PSČ
 1234. Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury — PSČ
-1235. Deggendorf – okresní město s historickým centrem, radnicí, městskými hradbami a významnými kostely
+1235. Deggendorf – okresní město s historickým centrem, radnicí, městskými hradbami a významnými kostely — HOTOVO
 1236. Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí — PSČ1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu — PSČ
 1238. Hengersberg – historické tržní městečko s poutními kostely na Frauenbergu a Rohrbergu — PSČ
 1239. Metten – historické sídlo spojené s významným benediktinským klášterem — PSČ
