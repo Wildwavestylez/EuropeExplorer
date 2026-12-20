@@ -1399,7 +1399,7 @@ První společně potvrzené destinace v pořadí výroby:
 1390. Kallmünz – malebné historické městečko na soutoku Naabu a Vilsu s hradní dominantou — PSČ
 1391. Laaber – historický trh v údolí Schwarze Laber s hradní zříceninou — PSČ
 1392. Regenstauf – historický trh na řece Regen se Schlossbergem a vyhlídkovou věží — PSČ
-1393. Walhalla – monumentální klasicistní síň slávy nad Dunajem, vybudovaná bavorským králem Ludvíkem I.
+1393. Walhalla – monumentální klasicistní síň slávy nad Dunajem, vybudovaná bavorským králem Ludvíkem I. — HOTOVO
 1394. Burg Wolfsegg – výjimečně zachovalý středověký hrad s příběhy šlechtických rodů a místními pověstmi — PSČ
 1395. Burgruine Donaustauf – rozsáhlá středověká hradní zřícenina na kopci nad Dunajem — PSČ
 1396. Burgruine Kallmünz – hradní zřícenina nad soutokem Naabu a Vilsu s výraznou středověkou a válečnou historií — PSČ
