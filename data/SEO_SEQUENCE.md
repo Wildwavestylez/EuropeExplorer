@@ -3022,3 +3022,76 @@ První společně potvrzené destinace v pořadí výroby:
 2966. Gibraltar
 2967. Ceuta
 2968. Melilla
+
+2969. Portugal
+2970. Distrito de Aveiro
+2971. Aveiro
+2972. Espinho
+2973. Distrito de Beja
+2974. Beja
+2975. Serpa
+2976. Distrito de Braga
+2977. Braga
+2978. Guimarães
+2979. Distrito de Bragança
+2980. Bragança
+2981. Mirandela
+2982. Distrito de Castelo Branco
+2983. Castelo Branco
+2984. Covilhã
+2985. Distrito de Coimbra
+2986. Coimbra
+2987. Figueira da Foz
+2988. Distrito de Évora
+2989. Évora
+2990. Estremoz
+2991. Distrito de Faro
+2992. Faro
+2993. Portimão
+2994. Distrito da Guarda
+2995. Guarda
+2996. Seia
+2997. Distrito de Leiria
+2998. Leiria
+2999. Caldas da Rainha
+3000. Distrito de Lisboa
+3001. Lisboa
+3002. Sintra
+3003. Distrito de Portalegre
+3004. Portalegre
+3005. Elvas
+3006. Distrito do Porto
+3007. Porto
+3008. Vila Nova de Gaia
+3009. Distrito de Santarém
+3010. Santarém
+3011. Tomar
+3012. Distrito de Setúbal
+3013. Setúbal
+3014. Almada
+3015. Distrito de Viana do Castelo
+3016. Viana do Castelo
+3017. Ponte de Lima
+3018. Distrito de Vila Real
+3019. Vila Real
+3020. Chaves
+3021. Distrito de Viseu
+3022. Viseu
+3023. Lamego
+3024. Região Autónoma dos Açores
+3025. Ponta Delgada
+3026. Angra do Heroísmo
+3027. Horta
+3028. Ilha de São Miguel
+3029. Ilha Terceira
+3030. Ilha do Faial
+3031. Ilha do Pico
+3032. Ilha de São Jorge
+3033. Ilha Graciosa
+3034. Ilha das Flores
+3035. Ilha do Corvo
+3036. Ilha de Santa Maria
+3037. Região Autónoma da Madeira
+3038. Funchal
+3039. Câmara de Lobos
+3040. Porto Santo
