@@ -1207,7 +1207,7 @@ První společně potvrzené destinace v pořadí výroby:
 1197. Pöcking a Possenhofen – obec a historická lokalita spojená s císařovnou Alžbětou, veřejným zámeckým parkem a muzeem Sisi — PSČ
 1198. Gilching – významná obec s archeologickým dědictvím z římského období a regionální historií — PSČ
 1199. Roseninsel a UNESCO – ostrov ve Starnberger See s růžovou zahradou a královským kasinem, součást světového dědictví pravěkých kůlových staveb v Alpách — HOTOVO
-1200. Kloster Andechs – benediktinský poutní klášter s významným barokním kostelem a dlouhou poutní tradicí
+1200. Kloster Andechs – benediktinský poutní klášter s významným barokním kostelem a dlouhou poutní tradicí — HOTOVO
 1201. Votivkapelle a Gedenkkreuz König Ludwig II. – pamětní kaple a kříž u místa tragického úmrtí bavorského krále Ludvíka II. — PSČ
 1202. Bismarckturm bei Assenhausen – historická vyhlídková věž na východním břehu Starnberger See — PSČ
 1203. Schloss Seefeld – historický zámecký areál nad Pilsensee s dochovanými stavebními částmi a kulturním zázemím — PSČ
