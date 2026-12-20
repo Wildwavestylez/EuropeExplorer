@@ -1,5 +1,5 @@
 {
-  "registry_version": 1253,
+  "registry_version": 1254,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50155,7 +50155,57 @@
         "https://www.ingolstadt-tourismus.de/"
       ],
       "editorial_notes": "Historické statutární město na Dunaji v Horním Bavorsku; gotický Münster Zur Schönen Unserer Lieben Frau, středověké městské brány a pevnostní dědictví. Bavorská univerzita založena 1472; moderní průmyslová historie a automobilová výroba. Souřadnice historického centra 48.7636,11.4250 zoom 16. Fotografie vynechána do ověření konkrétního souboru, autora a licence."
+    },
+    {
+      "id": "de-landsberg-am-lech",
+      "name": "Landsberg am Lech",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/landsberg-am-lech",
+      "source_file": "seo-pages/places/germany/landsberg-am-lech.js",
+      "coordinates": {
+        "lat": 48.0482,
+        "lon": 10.8798
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landsberg am Lech",
+        "de": "Landsberg am Lech",
+        "en": "Landsberg am Lech",
+        "es": "Landsberg am Lech",
+        "fr": "Landsberg am Lech",
+        "it": "Landsberg am Lech",
+        "nl": "Landsberg am Lech"
+      },
+      "aliases": [
+        "Landsberg am Lech",
+        "Landsberg",
+        "Landsberg am Lech, Bayern"
+      ],
+      "sources": [
+        "https://www.landsberg.de/tourismus/erlebnisse/sehenswuerdigkeiten/bayertor-stadtmauer/",
+        "https://www.landsberg.de/tourismus/erlebnisse/sehenswuerdigkeiten/lechwehr/",
+        "https://www.landsberg.de/tourismus/erlebnisse/sehenswuerdigkeiten/historisches-rathaus-hauptplatz/",
+        "https://www.landsberg.de/kultur/stadtgeschichte/landsberg-und-der-lech/",
+        "https://commons.wikimedia.org/wiki/File:Landsberg_am_Lech_Altstadt_1.jpg"
+      ],
+      "editorial_notes": "Historické okresní město v Horním Bavorsku na řece Lech; zachovalé středověké centrum mezi řekou a východním vysokým břehem. Dominanty Bayertor (gotická brána z 15. století, historická celnice na solné cestě), historická radnice s barokní výzdobou spojenou s Dominikem Zimmermannem a Schmalzturm. Lechwehr poprvé doložené/konstruované do roku 1364 vedlo vodu do Mühlbachu pro mlýny a pily; Lech sloužil také vorové dopravě. Mapový bod starého města 48.0482,10.8798, zoom 16. Hero fotografie: Landsberg am Lech Altstadt 1.jpg, Drclausoberloher, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Landsberg am Lech, Tourismusverband Landsberg-Ammersee-Lech, Wikimedia Commons."
     }
   ],
-  "version": 1248
+  "version": 1249
 }
