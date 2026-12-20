@@ -1,5 +1,5 @@
 {
-  "registry_version": 1260,
+  "registry_version": 1261,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50883,6 +50883,58 @@
         "https://commons.wikimedia.org/wiki/File:Munich_-_Olympiapark_3.jpg"
       ],
       "editorial_notes": "Samostatná památková landing page v lokálním landmark clusteru města München; nepatří do globální evropské městské sítě. Olympiapark vznikl na Oberwiesenfeldu pro letní olympijské hry 1972; část území byla po druhé světové válce využívána jako skládka válečných trosek. Behnisch & Partner navrhli sportoviště zasazená do terénních prohlubní; Frei Otto a další odborníci vytvořili ikonickou kabelovou střechu s akrylátovými panely, která propojuje stadion, olympijskou halu a plaveckou halu. Krajinný koncept Günthera Grzimeka zahrnuje jezero, louky, cesty a Olympiaberg. Olympiastadion je od září 2025 uzavřen kvůli rekonstrukci; oficiální informace aktuálně uvádí práce do 2029. Reprezentativní bod 48.1765,11.5512. Foto: Tiia Monto, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Olympiapark official, Stadt München, Munich tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-munich-deutsches-museum",
+      "name": "Deutsches Museum",
+      "country_code": "DE",
+      "type": "museum",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/deutsches-museum",
+      "source_file": "seo-pages/places/germany/deutsches-museum.js",
+      "coordinates": {
+        "lat": 48.1299,
+        "lon": 11.5831
+      },
+      "parent_id": "de-munich",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Deutsches Museum",
+        "de": "Deutsches Museum",
+        "en": "Deutsches Museum",
+        "es": "Deutsches Museum",
+        "fr": "Deutsches Museum",
+        "it": "Deutsches Museum",
+        "nl": "Deutsches Museum"
+      },
+      "aliases": [
+        "Deutsches Museum München",
+        "German Museum Munich",
+        "Deutsches Museum Museumsinsel",
+        "Deutsches Museum Munich"
+      ],
+      "sources": [
+        "https://www.deutsches-museum.de/en/museum/about-us",
+        "https://www.deutsches-museum.de/en/museum-island/visit",
+        "https://www.deutsches-museum.de/en/museum/ueber-uns/history",
+        "https://commons.wikimedia.org/wiki/File:The_main_building_of_the_Deutsches_Museum_in_Munich.jpg"
+      ],
+      "editorial_notes": "Samostatná muzejní landing page v lokálním landmark clusteru města München; nepatří do globální evropské městské sítě. Deutsches Museum založil roku 1903 Oskar von Miller, hlavní budova na Museumsinsel v řece Isar byla otevřena 5. května 1925. Muzeum zprostředkovává vědu a techniku originálními exponáty, modely, experimenty a interaktivními stanovišti. Hlavní mnichovská lokalita uvádí 20 stálých expozic na přibližně 20 000 m²; celá instituce spravuje více než 125 000 sbírkových předmětů a má další pobočky, knihovnu, archiv, dílny a výzkum. Reprezentativní bod Museumsinsel 48.1299,11.5831, mapový zoom 17. Hero photo: The main building of the Deutsches Museum in Munich.jpg, Robert von Oliva (naruciakk), Wikimedia Commons, CC0 1.0. Zdroje: Deutsches Museum official, Wikimedia Commons."
     }
   ],
   "version": 1255
