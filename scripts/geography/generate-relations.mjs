@@ -3,6 +3,7 @@ import path from "node:path";
 import {fileURLToPath} from "node:url";
 
 // Explicit main-branch regeneration is orchestrated by the deploy workflow.
+// Pausing a registry destination is a non-additive change: refresh the complete nearest-eight graph, not an incremental --add update.
 // A registry deactivation must rebuild every nearest-eight shard so all neighbor lists exclude paused destinations.
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
