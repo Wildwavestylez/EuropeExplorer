@@ -2344,3 +2344,12 @@ První společně potvrzené destinace v pořadí výroby:
 2330. Meran (Merano) – druhé největší město Jižního Tyrolska, elegantní lázeňské město s promenádami, termálními lázněmi, zahradami a horským panoramatem
 2331. Trento – hlavní město autonomní provincie Trento a regionu Trentino-Alto Adige, historické centrum s dómem, hradem Buonconsiglio a alpskou kulturou
 2332. Rovereto – druhé největší město provincie Trento, kulturní centrum s MART, historickým centrem a památkami první světové války
+2333. Friuli-Venezia Giulia – regionální přehled severovýchodní Itálie, oblast s Jadranským pobřežím, Julskými Alpami, historickými městy, vinicemi a slovinsko-furlanskou kulturou
+2334. Udine – hlavní město správní oblasti Udine, historické centrum s benátským náměstím, hradem a furlanskou kulturou
+2335. Codroipo – druhé největší město oblasti Udine, městské centrum v rovinaté furlanské krajině s historickými památkami a zemědělským zázemím
+2336. Pordenone – hlavní město správní oblasti Pordenone, historické centrum s podloubími, paláci a kulturními festivaly
+2337. Sacile – druhé největší město oblasti Pordenone, malebné historické centrum na řece Livenza s benátskou architekturou
+2338. Gorizia – hlavní město správní oblasti Gorizia, historické pohraniční město s hradem a středoevropským kulturním dědictvím
+2339. Monfalcone – druhé největší město oblasti Gorizia, přístavní a loděnicové centrum u Jadranu s pobřežními přírodními rezervacemi
+2340. Trieste – hlavní město regionu i správní oblasti Trieste, kosmopolitní přístavní město s náměstím Piazza Unità d’Italia, zámky a kavárenskou tradicí
+2341. Muggia – druhé největší město oblasti Trieste, malebné přímořské městečko s benátským historickým centrem a slovinsko-italskou kulturou
