@@ -1,5 +1,5 @@
 {
-  "registry_version": 1288,
+  "registry_version": 1289,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52876,6 +52876,57 @@
         "https://commons.wikimedia.org/wiki/File:00_2722_Zwiesel_-_Stadtpfarrkirche_St._Nikolaus.jpg"
       ],
       "editorial_notes": "Historické město v Bavorském lese na soutoku Velkého a Malého Regenu, první písemná zmínka 1254. Tradiční sklářská oblast s doloženou výrobou od 15. století a Glasfachschule založenou 1904. Dominantou neogotický červený cihlový kostel sv. Mikuláše z let 1892–1896 podle Johanna Baptisty Schotta, věž vysoká 86 m; město oficiálně užívá označení Glasstadt. Reprezentativní bod 49.0150,13.2336 na kostele a centru, zoom 16. Hero fotografie: 00 2722 Zwiesel - Stadtpfarrkirche St. Nikolaus.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Zwiesel, městský průvodce 2025, Wikimedia Commons."
+    },
+    {
+      "id": "de-bodenmais",
+      "name": "Bodenmais",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bodenmais",
+      "source_file": "seo-pages/places/germany/bodenmais.js",
+      "coordinates": {
+        "lat": 49.0667,
+        "lon": 13.1
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bodenmais",
+        "de": "Bodenmais",
+        "en": "Bodenmais",
+        "es": "Bodenmais",
+        "fr": "Bodenmais",
+        "it": "Bodenmais",
+        "nl": "Bodenmais"
+      },
+      "aliases": [
+        "Bodenmais",
+        "Markt Bodenmais",
+        "Bodenmais im Bayerischen Wald",
+        "Bodenmais, Bavaria",
+        "Bodenmais, Germany"
+      ],
+      "sources": [
+        "https://www.bodenmais.de/buergerservice/en/service-aktuelles/ortsgeschichte",
+        "https://www.bodenmais.de/silberberg",
+        "https://www.lfu.bayern.de/geologie/bayerns_schoenste_geotope/17/index.htm",
+        "https://commons.wikimedia.org/wiki/File:Bodenmais_(Bavorsko)_Silberberg_(1).jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace pod Silberbergem v Bavorském lese. První písemný doklad o těžbě zlata kolem roku 1300; od 15. století těžba stříbra, svobodná hornická obec s privilegii 1522. Po poklesu drahých kovů výroba vitriolu a potée/Polierrot, oxid železa pro leštění skla a zrcadel; produkt se exportoval. Poslední směna v dole 27. 5. 1962, historické návštěvnické důlní muzeum. Sklářská tradice v regionu od 15. století, JOSKA Waldglashütte/Glasparadies. Silberberg 955 m, dvojvrchol Bischofshaube; tradiční centrum s kostelem Mariä Himmelfahrt, Rißlochfälle, lesní krajina a Großer Arber v okolí. Reprezentativní mapový bod 49.0667,13.1000, zoom 15. Hero foto: Bodenmais (Bavorsko) Silberberg (1).jpg, Lubor Ferenc, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Markt Bodenmais Ortsgeschichte a Silberberg, Bayerisches Landesamt für Umwelt, Wikimedia Commons."
     }
   ],
   "version": 1266
