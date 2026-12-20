@@ -2459,3 +2459,17 @@ První společně potvrzené destinace v pořadí výroby:
 2445. Ariano Irpino – druhé významné město provincie Avellino, historické město na kopcích s normanským hradem, katedrálou a panoramaty Apenin
 2446. Benevento – hlavní město provincie Benevento, historické město s římským Trajánovým obloukem, divadlem, lombardským dědictvím a kostelem Santa Sofia UNESCO
 2447. Montesarchio – významné město provincie Benevento, historické centrum v údolí Caudina s věží a hradem na kopci a výhledy na Apeniny
+
+2448. Puglia (Apulien) – regionální přehled jihovýchodní Itálie, oblasti Salenta, jadranského a Jónského pobřeží, olivových hájů, trulli, historických měst a středomořské kultury
+2449. Bari – hlavní město regionu Puglia a metropolitní oblasti Bari, významné jadranské přístavní město se starým městem, bazilikou sv. Mikuláše a pobřežní promenádou
+2450. Monopoli – významné město metropolitní oblasti Bari, malebný historický přístav s opevněným centrem, rybářskou tradicí a plážemi
+2451. Barletta – jedno ze správních center provincie Barletta-Andria-Trani, historické město s hradem, kolosem a pobřežní promenádou
+2452. Trani – jedno ze správních center provincie Barletta-Andria-Trani, přístavní město s románskou katedrálou u moře a historickým centrem
+2453. Brindisi – hlavní město provincie Brindisi, historický přístav na Jadranu s římskými sloupy, nábřežím a významnou námořní tradicí
+2454. Ostuni – významné město provincie Brindisi, proslulé bíle omítnutým historickým centrem na kopci a panoramaty olivové krajiny
+2455. Foggia – hlavní město provincie Foggia, historické a zemědělské centrum Tavoliere s katedrálou, náměstími a kulturním dědictvím
+2456. Manfredonia – významné pobřežní město provincie Foggia, přístavní centrum u poloostrova Gargano s hradem a přírodními scenériemi
+2457. Lecce – hlavní město provincie Lecce, barokní město Salenta s bohatě zdobenými kostely, římským amfiteátrem a historickým centrem
+2458. Nardò – významné město provincie Lecce, elegantní historické centrum s barokními paláci a blízkostí pobřeží Jónského moře
+2459. Taranto – hlavní město provincie Taranto, historické přístavní město mezi dvěma moři s antickým dědictvím, starým městem a námořní tradicí
+2460. Martina Franca – významné město provincie Taranto, barokní centrum v údolí Itria s paláci, úzkými uličkami a tradiční architekturou
