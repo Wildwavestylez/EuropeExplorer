@@ -3,12 +3,36 @@
   "locales": {
     "cs": [
       {
+        "id": "de-weiden",
+        "name": "Weiden in der Oberpfalz",
+        "route": "/places/germany/weiden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
         "id": "de-kz-gedenkstaette-flossenbuerg",
         "name": "KZ-Gedenkstätte Flossenbürg",
         "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
         "country_code": "DE",
         "type": "landmark",
         "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-nabburg",
+        "name": "Nabburg",
+        "route": "/places/germany/nabburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
       },
       {
         "id": "cz-tachov",
@@ -41,33 +65,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-marianske-lazne",
-        "name": "Mariánské Lázně",
-        "route": "/places/czechia/marianske-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 55
       }
     ],
     "de": [
+      {
+        "id": "de-weiden",
+        "name": "Weiden in der Oberpfalz",
+        "route": "/places/germany/weiden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "de-kz-gedenkstaette-flossenbuerg",
         "name": "KZ-Gedenkstätte Flossenbürg",
@@ -75,6 +83,22 @@
         "country_code": "DE",
         "type": "landmark",
         "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-nabburg",
+        "name": "Nabburg",
+        "route": "/places/germany/nabburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
       },
       {
         "id": "cz-tachov",
@@ -107,33 +131,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Franzensbad",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-marianske-lazne",
-        "name": "Mariánské Lázně",
-        "route": "/places/czechia/marianske-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "cz-as",
-        "name": "Asch",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 55
       }
     ],
     "en": [
+      {
+        "id": "de-weiden",
+        "name": "Weiden in the Upper Palatinate",
+        "route": "/places/germany/weiden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "de-kz-gedenkstaette-flossenbuerg",
         "name": "Flossenbürg Concentration Camp Memorial",
@@ -143,6 +151,22 @@
         "distance_km": 13
       },
       {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-nabburg",
+        "name": "Nabburg",
+        "route": "/places/germany/nabburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
         "id": "cz-tachov",
         "name": "Tachov",
         "route": "/places/czechia/tachov",
@@ -173,33 +197,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-marianske-lazne",
-        "name": "Mariánské Lázně",
-        "route": "/places/czechia/marianske-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 55
       }
     ],
     "es": [
+      {
+        "id": "de-weiden",
+        "name": "Weiden in el Alto Palatinado",
+        "route": "/places/germany/weiden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "de-kz-gedenkstaette-flossenbuerg",
         "name": "Memorial de Flossenbürg",
@@ -209,6 +217,22 @@
         "distance_km": 13
       },
       {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-nabburg",
+        "name": "Nabburg",
+        "route": "/places/germany/nabburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
         "id": "cz-tachov",
         "name": "Tachov",
         "route": "/places/czechia/tachov",
@@ -239,33 +263,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-marianske-lazne",
-        "name": "Mariánské Lázně",
-        "route": "/places/czechia/marianske-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 55
       }
     ],
     "fr": [
+      {
+        "id": "de-weiden",
+        "name": "Weiden dans le Haut-Palatinat",
+        "route": "/places/germany/weiden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "de-kz-gedenkstaette-flossenbuerg",
         "name": "Mémorial de Flossenbürg",
@@ -275,6 +283,22 @@
         "distance_km": 13
       },
       {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-nabburg",
+        "name": "Nabburg",
+        "route": "/places/germany/nabburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
         "id": "cz-tachov",
         "name": "Tachov",
         "route": "/places/czechia/tachov",
@@ -305,33 +329,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-marianske-lazne",
-        "name": "Mariánské Lázně",
-        "route": "/places/czechia/marianske-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 55
       }
     ],
     "it": [
+      {
+        "id": "de-weiden",
+        "name": "Weiden nell'Alto Palatinato",
+        "route": "/places/germany/weiden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "de-kz-gedenkstaette-flossenbuerg",
         "name": "Memoriale di Flossenbürg",
@@ -341,6 +349,22 @@
         "distance_km": 13
       },
       {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-nabburg",
+        "name": "Nabburg",
+        "route": "/places/germany/nabburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
         "id": "cz-tachov",
         "name": "Tachov",
         "route": "/places/czechia/tachov",
@@ -371,33 +395,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-marianske-lazne",
-        "name": "Mariánské Lázně",
-        "route": "/places/czechia/marianske-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 55
       }
     ],
     "nl": [
+      {
+        "id": "de-weiden",
+        "name": "Weiden in Opper-Palts",
+        "route": "/places/germany/weiden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "de-kz-gedenkstaette-flossenbuerg",
         "name": "Herdenkingsplaats Flossenbürg",
@@ -407,6 +415,22 @@
         "distance_km": 13
       },
       {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-nabburg",
+        "name": "Nabburg",
+        "route": "/places/germany/nabburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
         "id": "cz-tachov",
         "name": "Tachov",
         "route": "/places/czechia/tachov",
@@ -437,30 +461,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-marianske-lazne",
-        "name": "Mariánské Lázně",
-        "route": "/places/czechia/marianske-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 55
       }
     ]
   }
