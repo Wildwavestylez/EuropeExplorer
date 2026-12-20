@@ -1112,7 +1112,7 @@ První společně potvrzené destinace v pořadí výroby:
 1101. Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou — HOTOVO
 1102. Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach — HOTOVO
 1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí — HOTOVO
-1104. Ingolstadt – samostatné statutární město na Dunaji, významné historické centrum s dochovaným starým městem, pevnostním dědictvím a průmyslovou historií
+1104. Ingolstadt – samostatné statutární město na Dunaji, významné historické centrum s dochovaným starým městem, pevnostním dědictvím a průmyslovou historií — HOTOVO
 1105. Landsberg am Lech – okresní město s mimořádně zachovalým historickým centrem, městskými branami, radnicí a vodními díly na řece Lech
 1106. Dießen am Ammersee – historické tržní městečko s významným barokním Marienmünsterem, uměleckou tradicí a polohou u Ammersee — PSČ
 1107. Kaufering – významné tržní městečko na řece Lech s historickým jádrem a důležitou polohou v aglomeraci Landsbergu — PSČ
