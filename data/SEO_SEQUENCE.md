@@ -2342,6 +2342,5 @@ První společně potvrzené destinace v pořadí výroby:
 2328. Trentino-Alto Adige/Südtirol – regionální přehled autonomního regionu tvořeného provinciemi Trento a Bolzano, alpská oblast s Dolomity UNESCO, horskými údolími, hrady, vinařstvím a německo-italskou kulturou
 2329. Bozen (Bolzano) – hlavní město Jižního Tyrolska, alpské město s historickým centrem, dómem, muzeem Ötziho a soužitím italské a německé kultury
 2330. Meran (Merano) – druhé největší město Jižního Tyrolska, elegantní lázeňské město s promenádami, termálními lázněmi, zahradami a horským panoramatem
-2331. Trentino – přehled autonomní provincie Trento, alpské oblasti s Dolomity Brenta, jezery, historickými hrady a horskými údolími
-2332. Trento – hlavní město autonomní provincie Trento a regionu Trentino-Alto Adige, historické centrum s dómem, hradem Buonconsiglio a alpskou kulturou
-2333. Rovereto – druhé největší město provincie Trento, kulturní centrum s MART, historickým centrem a památkami první světové války
+2331. Trento – hlavní město autonomní provincie Trento a regionu Trentino-Alto Adige, historické centrum s dómem, hradem Buonconsiglio a alpskou kulturou
+2332. Rovereto – druhé největší město provincie Trento, kulturní centrum s MART, historickým centrem a památkami první světové války
