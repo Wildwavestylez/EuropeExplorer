@@ -2932,3 +2932,13 @@ První společně potvrzené destinace v pořadí výroby:
 2888. Mérida
 2889. Cáceres
 2890. Plasencia
+
+2891. Galicia
+2892. A Coruña
+2893. Santiago de Compostela
+2894. Lugo
+2895. Monforte de Lemos
+2896. Ourense
+2897. O Barco de Valdeorras
+2898. Pontevedra
+2899. Vigo
