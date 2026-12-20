@@ -1064,7 +1064,7 @@ První společně potvrzené destinace v pořadí výroby:
 1053. Taufkirchen (Vils) – významné sídlo na řece Vils s historickým centrem a vodním zámkem — PSČ
 1054. Isen – historické tržní městečko s bývalým klášterním kostelem St. Zeno a významným románským dědictvím — PSČ
 1055. Wartenberg – historické tržní městečko v údolí řeky Strogen s tradičním centrem a církevními památkami — PSČ
-1056. Eichstätt – historické biskupské a univerzitní město s barokním Residenzplatz, dómem a významným kulturním dědictvím
+1056. Eichstätt – historické biskupské a univerzitní město s barokním Residenzplatz, dómem a významným kulturním dědictvím — HOTOVO
 1057. Beilngries – historické město v údolí Altmühlu s dochovanými středověkými věžemi, barokním centrem a zámkem Hirschberg — PSČ
 1058. Gaimersheim – významné tržní městečko u Ingolstadtu s historickým centrem a kostelem sv. Martina — PSČ
 1059. Kösching – historické tržní městečko s dědictvím sahajícím do římského období a kostelem sv. Mořice — PSČ
