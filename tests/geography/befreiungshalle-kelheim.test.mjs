@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import shard from '../../data/geography/local-relations/de-befreiungshalle-kelheim.json' with { type: 'json' }
+import photoIndex from '../../data/geography/destination-photos.json' with { type: 'json' }
 import { getLocalLandmarkRelations } from '../../seo-pages/_lib/local-relations-loader.js'
 import { localLandmarkDiscoveryHtml } from '../../seo-pages/_lib/local-cluster-discovery.js'
 import { onRequest } from '../../seo-pages/places/_middleware.js'
@@ -22,6 +23,7 @@ test('Befreiungshalle Kelheim is a seven-locale localized landmark page in Kelhe
  assert.deepEqual(destination.coordinates,{lat:48.918528,lon:11.858667})
  assert.deepEqual(destination.supported_languages,locales)
  assert.ok(destination.sources.includes('https://commons.wikimedia.org/wiki/File:Befreiungshalle_Kelheim_P1320512.jpg'))
+ assert.deepEqual(photoIndex.photos[destination.id],{src:'https://commons.wikimedia.org/wiki/Special:FilePath/Befreiungshalle_Kelheim_P1320512.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Befreiungshalle_Kelheim_P1320512.jpg',author:'Fischer.H',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'})
  assert.equal(shard.destination_id,destination.id)
  assert.deepEqual(shard.locales,{cs:[],de:[],en:[],es:[],fr:[],it:[],nl:[]})
  assert.deepEqual(await getLocalLandmarkRelations(destination.id),shard.locales)
