@@ -1,6 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
+import shard from '../../data/geography/local-relations/de-befreiungshalle-kelheim.json' with { type: 'json' }
+import { getLocalLandmarkRelations } from '../../seo-pages/_lib/local-relations-loader.js'
+import { localLandmarkDiscoveryHtml } from '../../seo-pages/_lib/local-cluster-discovery.js'
+import { onRequest } from '../../seo-pages/places/_middleware.js'
 import { onRequestGet } from '../../seo-pages/places/germany/befreiungshalle-kelheim.js'
 import { CURRENT_DESTINATION_PAGES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
@@ -18,6 +22,9 @@ test('Befreiungshalle Kelheim is a seven-locale localized landmark page in Kelhe
  assert.deepEqual(destination.coordinates,{lat:48.918528,lon:11.858667})
  assert.deepEqual(destination.supported_languages,locales)
  assert.ok(destination.sources.includes('https://commons.wikimedia.org/wiki/File:Befreiungshalle_Kelheim_P1320512.jpg'))
+ assert.equal(shard.destination_id,destination.id)
+ assert.deepEqual(shard.locales,{cs:[],de:[],en:[],es:[],fr:[],it:[],nl:[]})
+ assert.deepEqual(await getLocalLandmarkRelations(destination.id),shard.locales)
  const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug===slug)
  assert.ok(page)
  for(const lang of locales){
@@ -30,5 +37,14 @@ test('Befreiungshalle Kelheim is a seven-locale localized landmark page in Kelhe
   assert.ok(html.includes('48.918528')&&html.includes('11.858667')&&html.includes('zoom=16'),lang+' map coordinates')
   assert.ok(html.includes('href="/'+lang+'/places/germany/kelheim"'),lang+' parent city link')
   assert.ok(html.includes('Befreiungshalle Kelheim'),lang+' localized landmark name')
+  const rendered=await onRequest({request:new Request('https://europe-explorer.org/'+lang+slug),next:async()=>new Response(html,{headers:{'content-type':'text/html; charset=utf-8'}})})
+  const output=await rendered.text()
+  assert.ok(output.includes('id="destination-local-landmarks"'),lang+' local landmark parent navigation')
+  assert.ok(output.includes('href="/'+lang+'/places/germany/kelheim"'),lang+' parent link in middleware')
+  assert.ok(!output.includes('id="destination-discovery"'),lang+' excluded from global discovery')
+  const hub=await localLandmarkDiscoveryHtml(lang,'de-kelheim')
+  assert.ok(hub.includes('href="/'+lang+slug),lang+' Kelheim hub landmark card')
+  assert.ok(hub.includes('Befreiungshalle_Kelheim_P1320512.jpg'),lang+' photo card')
+  assert.ok(hub.includes('Fischer.H'),lang+' photo attribution')
  }
 })
