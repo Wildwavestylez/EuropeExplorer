@@ -2353,3 +2353,18 @@ První společně potvrzené destinace v pořadí výroby:
 2339. Monfalcone – druhé největší město oblasti Gorizia, přístavní a loděnicové centrum u Jadranu s pobřežními přírodními rezervacemi
 2340. Trieste – hlavní město regionu i správní oblasti Trieste, kosmopolitní přístavní město s náměstím Piazza Unità d’Italia, zámky a kavárenskou tradicí
 2341. Muggia – druhé největší město oblasti Trieste, malebné přímořské městečko s benátským historickým centrem a slovinsko-italskou kulturou
+2342. Veneto – regionální přehled Benátska, severovýchodní Itálie s Benátkami, Dolomity, historickými městy, vilami, lagunami a Jaderským pobřežím
+2343. Belluno – hlavní město provincie Belluno, alpské město s historickým centrem, Dolomity v okolí a horskou krajinou
+2344. Feltre – druhé významné město provincie Belluno, zachovalé historické centrum s renesančními paláci a výhledy na Dolomity
+2345. Padova – hlavní město provincie Padova, univerzitní a poutní město s bazilikou sv. Antonína, kaplí Scrovegni UNESCO a historickým centrem
+2346. Albignasego – druhé významné město provincie Padova, rozvíjející se městské centrum na jižním okraji Padovy
+2347. Rovigo – hlavní město provincie Rovigo, historické město v deltě Pádu s věžemi, paláci a kulturním centrem Polesine
+2348. Adria – druhé největší město provincie Rovigo, historické město s archeologickým dědictvím a polohou u delty Pádu
+2349. Treviso – hlavní město provincie Treviso, malebné město s kanály, freskami, hradbami a tradicí prosecca
+2350. Conegliano – druhé největší město provincie Treviso, vinařské centrum Prosecco s historickým hradem a starým městem
+2351. Venezia – hlavní město metropolitní oblasti Venezia a regionu Veneto, jedinečné město laguny s kanály, paláci a památkami UNESCO
+2352. Chioggia – druhé významné město metropolitní oblasti Venezia, rybářské přístavní město s kanály a historickým centrem na jižním okraji laguny
+2353. Verona – hlavní město provincie Verona, město UNESCO s římskou arénou, historickými náměstími a romantickou tradicí Romea a Julie
+2354. Villafranca di Verona – druhé významné město provincie Verona, historické město s hradem Scaligerů a strategickou polohou západně od Verony
+2355. Vicenza – hlavní město provincie Vicenza, město Palladiovy architektury UNESCO, elegantních paláců a historického centra
+2356. Bassano del Grappa – druhé největší město provincie Vicenza, malebné město u řeky Brenta s dřevěným mostem Ponte degli Alpini a tradicí grappy
