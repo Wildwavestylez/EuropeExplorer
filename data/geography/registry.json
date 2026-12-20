@@ -1,5 +1,5 @@
 {
-  "registry_version": 1265,
+  "registry_version": 1266,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51392,6 +51392,58 @@
         "https://commons.wikimedia.org/wiki/File:Kampenwand_mit_Gipfelkreuz.jpg"
       ],
       "editorial_notes": "Samostatná přírodní turistická destinace v Chiemgauských Alpách, nikoli město. Hlavní vrchol 1 669 m, východní vrchol 1 664 m nese 12m Chiemgaukreuz, největší železný vrcholový kříž Bavorských Alp. Dřevěný kříž z roku 1923 zničil blesk; nové železné dílo zhotovili kovář Josef Hell a truhlář Franz Schaffner, roku 1950 byly využity i součásti vyřazeného tanku, kříž požehnán v srpnu 1951. Lanovka z Aschau im Chiemgau trvá asi 15 minut na stanici přibližně 1 467 m. Místní síť panoramatických stezek, alpské pastviny a náročné skalnaté výstupy; vrcholový přístup vyžaduje jistotu kroku a některé úseky jsou exponované. Mapový bod hlavního vrcholu 47.75552, 12.36419, zoom 14. Hero foto Kampenwand mit Gipfelkreuz.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Chiemsee-Alpenland Tourismus, Kampenwandseilbahn, Aschau Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-chiemsee",
+      "name": "Chiemsee",
+      "country_code": "DE",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/chiemsee",
+      "source_file": "seo-pages/places/germany/chiemsee.js",
+      "coordinates": {
+        "lat": 47.866,
+        "lon": 12.405
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chiemsee",
+        "de": "Chiemsee",
+        "en": "Lake Chiemsee",
+        "es": "Lago Chiemsee",
+        "fr": "Lac Chiemsee",
+        "it": "Lago Chiemsee",
+        "nl": "Chiemsee"
+      },
+      "aliases": [
+        "Chiemsee",
+        "Lake Chiemsee",
+        "Bayerisches Meer",
+        "Bavarian Sea",
+        "Chiemsee lake"
+      ],
+      "sources": [
+        "https://www.chiemsee-chiemgau.info/en/chiemsee",
+        "https://www.gstadt.de/entdecken/chiemsee/?lang=en",
+        "https://www.chiemsee-alpenland.de/_Resources/Persistent/8ff09ef60c67d192899da76b3b637e53ca24bdae/Basistex_Wasserparadies.pdf",
+        "https://commons.wikimedia.org/wiki/File:Fraueninsel_Chiemsee_Panorama.jpg"
+      ],
+      "editorial_notes": "Největší jezero Bavorska, přibližně 80 km², označované jako Bayerisches Meer; ledovcového původu (vznik před cca 10 000 lety). Důležitá destinace Horního Bavorska, s Herreninsel (Schloss Herrenchiemsee, od 2025 součást UNESCO zámků Ludvíka II.) a Fraueninsel (benediktinský klášter Frauenwörth a rybářská vesnice); také neobydlená Krautinsel a Schalch. Lodní spoje z Prien/Stock a Gstadt. Hero fotografie Fraueninsel Chiemsee Panorama.jpg, SimonWaldherr, CC BY-SA 4.0, 3840×1920. Mapa: střed jezera 47.866, 12.405, zoom 12. Zdroje: Chiemsee-Chiemgau Tourism, Gstadt tourism, Chiemsee-Alpenland Tourism, Wikimedia Commons.",
+      "created_from": "Seven-language destination landing page; Chiemsee lake"
     }
   ],
   "version": 1259
