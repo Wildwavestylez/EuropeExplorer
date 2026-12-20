@@ -12,7 +12,7 @@ const T={
     "description": "Objevte Kloster Andechs nad Ammersee: nejstarší bavorskou poutní tradici, barokní kostel s cibulovou kopulí a benediktinský klášter.",
     "kicker": "Horní Bavorsko · poutní místo a benediktinské dědictví",
     "lead": "Na Svaté hoře nad Ammersee se zvedá Kloster Andechs, místo staleté poutní tradice, barokní architektury a benediktinské pohostinnosti. Charakteristická cibulová kopule kostela je viditelná už z dálky.",
-    "support": "Prozkoumejte klášterní areál, poutní kostel a okolí Ammersee na mapě Europe Exploreru.",
+    "support": "Na mapě Europe Exploreru prozkoumejte poutní kostel, klášterní areál i krajinu kolem Ammersee.",
     "cta": "Objevit Kloster Andechs na mapě",
     "storyTitle": "Svatá hora, kam míří poutníci už téměř devět století",
     "factLabel": "Věděli jste?",
