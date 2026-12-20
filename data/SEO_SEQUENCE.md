@@ -2058,3 +2058,25 @@ První společně potvrzené destinace v pořadí výroby:
 2051. Braunschweig – samostatné město (kreisfreie Stadt) v Niedersachsen, významné historické a kulturní centrum s Burg Dankwarderode, katedrálou sv. Blažeje, hrázděným dědictvím a moderní vědou
 2052. Salzgitter – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a regionální centrum s historickým zámkem Salder, jezerem Salzgittersee a přírodními oblastmi předhůří Harzu
 2053. Wolfsburg – samostatné město (kreisfreie Stadt) v Niedersachsen, moderní centrum automobilového průmyslu s Autostadt, Volkswagen muzeem, kulturními institucemi a rozsáhlými parky
+2054. Celle – Kreisstadt Landkreis Celle, historické rezidenční město s hrázděným starým centrem, vévodským zámkem, muzei a branou do jižního Lüneburského vřesoviště
+2055. Bergen – významné město Landkreis Celle na severovýchodě regionu, známé památníkem Bergen-Belsen, historickým centrem a polohou v lesnaté krajině Lüneburského vřesoviště
+2056. Cuxhaven – Kreisstadt Landkreis Cuxhaven a významné přístavní město u ústí Labe do Severního moře, s plážemi, přístavem, námořní historií a přístupem k Waddenskému moři UNESCO
+2057. Geestland – jedno z největších měst Landkreis Cuxhaven, rozlehlé venkovské město s historickými místními centry, kostely a polohou mezi pobřežím Severního moře a Geestlandschaft
+2058. Winsen (Luhe) – Kreisstadt Landkreis Harburg, historické město na řece Luhe se zámkem, starým centrem a významnou polohou v metropolitním zázemí Hamburku
+2059. Seevetal – jedno z největších sídel Landkreis Harburg, moderní obec s rozmanitými historickými částmi, přírodními oblastmi a výhodnou polohou jižně od Hamburku
+2060. Bad Fallingbostel – Kreisstadt Landkreis Heidekreis, historické město v Lüneburském vřesovišti s lázeňskou tradicí, parky a blízkostí přírodních i vojenských historických oblastí
+2061. Walsrode – významné město Landkreis Heidekreis, známé světovým ptačím parkem, historickým centrem, klášterem a polohou v krajině Lüneburského vřesoviště
+2062. Lüchow – Kreisstadt Landkreis Lüchow-Dannenberg, historické město s hrázděným centrem, věží Amtsturm a charakteristickou krajinou Wendlandu
+2063. Dannenberg (Elbe) – významné město Landkreis Lüchow-Dannenberg, historické centrum s hrázděnými domy, věží Waldemarturm a polohou u Labe a biosférické rezervace
+2064. Lüneburg – Kreisstadt Landkreis Lüneburg, zachovalé hanzovní město s cihlovou gotikou, historickými náměstími, solnou historií a univerzitní atmosférou
+2065. Bleckede – významné město Landkreis Lüneburg na Labi, známé historickým centrem, přístavem, přírodní krajinou říční nivy a návštěvnickým centrem biosférické rezervace
+2066. Osterholz-Scharmbeck – Kreisstadt Landkreis Osterholz, historické regionální centrum s tržištěm, muzei a polohou mezi Brémami a mokřadní krajinou Teufelsmoor
+2067. Schwanewede – jedno z největších městských sídel Landkreis Osterholz, rozlehlá obec s vesnickými centry, lesy a přírodními oblastmi severně od Brém
+2068. Rotenburg (Wümme) – Kreisstadt Landkreis Rotenburg (Wümme), historické město s kostelem sv. Vavřince, zelenými parky a polohou mezi Brémami a Hamburkem
+2069. Zeven – významné město Landkreis Rotenburg (Wümme), historické centrum s klášterní tradicí, muzeem a typickou krajinou severního Dolního Saska
+2070. Stade – Kreisstadt Landkreis Stade, historické hanzovní město s přístavem, hrázděným starým centrem, cihlovou gotikou a námořní tradicí oblasti Altes Land
+2071. Buxtehude – významné město Landkreis Stade, historické centrum s hrázděnými domy, přístavním kanálem, pověstí o zajíci a ježkovi a polohou u Hamburku
+2072. Uelzen – Kreisstadt Landkreis Uelzen, historické město známé expresionistickým nádražím Hundertwasser, starým centrem a polohou v Lüneburském vřesovišti
+2073. Bad Bevensen – významné lázeňské město Landkreis Uelzen, známé termálními lázněmi, Kurparkem, říční krajinou Ilmenau a klidnou rekreační atmosférou
+2074. Verden (Aller) – Kreisstadt Landkreis Verden, historické město na řece Aller s dómem, jezdeckou tradicí, starým centrem a významnou regionální funkcí
+2075. Achim – jedno z největších měst Landkreis Verden, historické a moderní regionální centrum na Weseru s místními památkami, zelenými čtvrtěmi a polohou u Brém
