@@ -1189,7 +1189,7 @@ První společně potvrzené destinace v pořadí výroby:
 1178. Schloss Herrenchiemsee a Herreninsel – královský zámek Ludvíka II. inspirovaný Versailles, zámecké zahrady, muzeum a bývalý klášterní areál — HOTOVO
 1179. Fraueninsel a klášter Frauenwörth – malebný ostrov Chiemsee s benediktinským klášterem, historickým kostelem a tradiční ostrovní zástavbou — HOTOVO
 1180. Wendelstein – výrazný alpský vrchol s horským kostelem, observatoří, jeskyní a panoramatickými výhledy — HOTOVO
-1181. Kampenwand – charakteristický skalnatý horský masiv nad Chiemsee a jeden ze symbolů Chiemgauských Alp
+1181. Kampenwand – charakteristický skalnatý horský masiv nad Chiemsee a jeden ze symbolů Chiemgauských Alp — HOTOVO
 1182. Hochries a Samerberg – panoramatický horský vrchol a okolní krajina tradičních osad s výhledy do Alp — PSČ
 1183. Eggstätt-Hemhofer Seenplatte – přírodní rezervace tvořená soustavou jezer, mokřadů a pozůstatků ledovcové krajiny — PSČ
 1184. Schloss Hohenaschau – významný hradní a zámecký komplex nad údolím Prienu a historická dominanta Aschau — PSČ
