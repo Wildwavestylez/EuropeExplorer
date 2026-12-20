@@ -1,5 +1,5 @@
 {
-  "registry_version": 1250,
+  "registry_version": 1251,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49960,6 +49960,56 @@
       ],
       "editorial_notes": "Samostatná globální přírodní destinace – Zugspitze, nejvyšší hora Německa (2 962 m) v masivu Wetterstein na hranici Bavorska a Tyrolska. Vrcholová oblast nabízí výhledy do Německa, Rakouska a při dobré viditelnosti na další alpské země. Z bavorské strany dominuje nad Höllental a Eibsee; přístup umožňují lanovky a ozubnicová železnice z Garmisch-Partenkirchenu přes tunel na Zugspitzplatt. Poslední německý ledovec pod vrcholem představuje významný přírodní a klimatický motiv. Mapový bod vrcholu 47.4211,10.9853, zoom 14. Hero foto Zugspitze - summit.jpg, Tiia Monto, Wikimedia Commons, CC BY-SA 3.0; ověřeno na souborové stránce. Zdroje: Zugspitze official, Bavaria tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 1100; seven-language natural destination landing page"
+    },
+    {
+      "id": "de-eibsee",
+      "name": "Eibsee",
+      "country_code": "DE",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eibsee",
+      "source_file": "seo-pages/places/germany/eibsee.js",
+      "coordinates": {
+        "lat": 47.4598,
+        "lon": 10.9862
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eibsee",
+        "de": "Eibsee",
+        "en": "Eibsee",
+        "es": "Eibsee",
+        "fr": "Eibsee",
+        "it": "Eibsee",
+        "nl": "Eibsee"
+      },
+      "aliases": [
+        "Eibsee",
+        "Lake Eibsee",
+        "Eibsee lake",
+        "Eibsee, Grainau, Bavaria"
+      ],
+      "sources": [
+        "https://www.grainau.de/eibsee/",
+        "https://zugspitze.de/en",
+        "https://commons.wikimedia.org/wiki/File:Lake_Eibsee_and_Zugspitze.jpg"
+      ],
+      "editorial_notes": "Významné alpské jezero u Grainau pod Zugspitze, známé průzračnou zelenomodrou vodou, ostrůvky a okružní pobřežní stezkou. Jeho vznik se spojuje s mohutným skalním sesuvem přibližně před 3 600 lety. Oblíbené koupání, čluny a paddleboard v sezoně; jezero je zároveň nástupním bodem lanovky na Zugspitze. Mapový bod 47.4598,10.9862, zoom 15. Hero foto Lake Eibsee and Zugspitze.jpg, Sameed Tehami, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Grainau tourism, Zugspitze official, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1101; seven-language natural-place landing page"
     }
   ],
   "version": 1248
