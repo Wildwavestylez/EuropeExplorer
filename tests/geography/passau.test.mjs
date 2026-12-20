@@ -17,7 +17,7 @@ test('Passau renders seven localized pages about the three-river city, cathedral
   assert.ok(html.includes('Gerd Eichmann')&&html.includes('CC BY-SA 4.0'),locale+' photo credit and license')
   assert.ok(/17[.,\s]?974/.test(html)&&html.includes('233'),locale+' organ facts')
   assert.ok(html.includes('1219')&&html.includes('1662'),locale+' Veste and city fire history')
-  assert.ok(html.includes('Dona')||html.includes('Donau')||html.includes('Danube'),locale+' river confluence')
+  assert.ok(html.includes('Ilz'),locale+' three-river confluence')
  }
  assert.equal((await onRequestGet({params:{lang:'xx'}})).status,404)
 })
