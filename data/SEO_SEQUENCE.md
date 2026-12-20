@@ -1172,7 +1172,7 @@ První společně potvrzené destinace v pořadí výroby:
 1161. Schrobenhausen – historické město s dochovanými městskými hradbami, městským valem a kulturní tradicí spojenou s Franzem von Lenbachem — HOTOVO
 1162. Burgheim – historické tržní městečko na severu okresu Neuburg-Schrobenhausen s tradičním centrem a sakrálními památkami — PSČ
 1163. Hofkirche Zu Unserer Lieben Frau – významný pozdně renesanční a manýristický kostel na Karlsplatzu v Neuburgu an der Donau — PSČ
-1164. Pfaffenhofen an der Ilm – okresní město s historickým Hauptplatzem, radnicí, městskými věžemi a zachovalým centrem
+1164. Pfaffenhofen an der Ilm – okresní město s historickým Hauptplatzem, radnicí, městskými věžemi a zachovalým centrem — HOTOVO
 1165. Geisenfeld – historické město s bývalým benediktinským klášterem, klášterním kostelem a polohou v oblasti Hallertau — PSČ
 1166. Vohburg an der Donau – historické město na Dunaji s hradním areálem, městskými branami a dochovaným historickým jádrem — PSČ
 1167. Wolnzach – významné tržní městečko v centru chmelařské oblasti Hallertau s výraznou regionální identitou — PSČ
