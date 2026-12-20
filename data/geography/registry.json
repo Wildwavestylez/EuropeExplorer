@@ -1,7 +1,7 @@
 {
-  "registry_version": 1304,
+  "registry_version": 1305,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "supported_languages": [
     "cs",
     "de",
@@ -53748,6 +53748,58 @@
         "https://commons.wikimedia.org/wiki/File:Schwandorf_Marktplatz_2011.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace v Horní Falci, okresní město a centrum Oberpfälzer Seenland. Historické centrum s protáhlým trojúhelníkovým Marktplatzem, Blasturm jako posledním plně zachovaným strážním věžovým pozůstatkem někdejšího opevnění; roku 1812 se zde narodil Konrad Max Kunz, skladatel melodie bavorské hymny. Pod městem rozsáhlé historické Felsenkellerlabyrinth s více než 60 místnostmi a chodbami, část vytesaná před více než 500 lety. Dalšími motivy jsou Stadtmuseum, Naab, Kreuzberg a regionální jezera. Reprezentativní mapový bod 49.3264,12.1095, Marktplatz, zoom 17. Hero fotografie Schwandorf Marktplatz 2011.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schwandorf, Oberpfälzer Seenland, Wikimedia Commons. Sedm jazyků, global discovery scope."
+    },
+    {
+      "id": "de-tirschenreuth",
+      "name": "Tirschenreuth",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tirschenreuth",
+      "source_file": "seo-pages/places/germany/tirschenreuth.js",
+      "coordinates": {
+        "lat": 49.8802,
+        "lon": 12.342
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tirschenreuth",
+        "de": "Tirschenreuth",
+        "en": "Tirschenreuth",
+        "es": "Tirschenreuth",
+        "fr": "Tirschenreuth",
+        "it": "Tirschenreuth",
+        "nl": "Tirschenreuth"
+      },
+      "aliases": [
+        "Tirschenreuth",
+        "Stadt Tirschenreuth",
+        "Tirschenreuth, Bavaria",
+        "Tirschenreuth, Oberpfalz",
+        "Tirschenreuth, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-tirschenreuth.de/sprachseiten/en/",
+        "https://tourismus.stadt-tirschenreuth.de/sehenswertes/stadtrundgang",
+        "https://tourismus.stadt-tirschenreuth.de/sehenswertes/architektur-in-der-natur",
+        "https://tourismus.stadt-tirschenreuth.de/museumsquartier/ausstellungen-abteilungen/dauerausstellung-abteilungen",
+        "https://commons.wikimedia.org/wiki/File:Tirschenreuth_011.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Tirschenreuth ve Stiftlandu/Horní Falci, globální discovery scope. Město vzniklo v 10. století na ostrově mezi dvěma rybníky; od 1217 spojené s cisterciáckým klášterem Waldsassen a rybníkářstvím. Fischhof byl klášterní hospodářský dvůr na ostrově v horním městském rybníku; městský rybník obnoven částečně v rámci Natur in Tirschenreuth 2013. Historické centrum: renesanční Rathaus 1582/83, farní kostel s počátky ve 13. století, Klettnersturm 1330; MuseumsQuartier s rybářstvím, porcelánem, dějinami a Johann Andreas Schmeller. Reprezentativní mapový bod Fischhof/Fischhofbrücke: 49.8802,12.3420, zoom 17. Hero fotografie Tirschenreuth 011.jpg, Heinrich Becher, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský turistický web, Fischhofpark, Wikimedia Commons."
     }
   ],
   "version": 1269
