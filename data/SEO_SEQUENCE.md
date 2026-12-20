@@ -1590,193 +1590,193 @@ První společně potvrzené destinace v pořadí výroby:
 1583. Zirndorf – okresní město Landkreis Fürth, historické centrum a nejvýznamnější sídlo mimo samostatné město Fürth
 1584. Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti
 1585. Neustadt an der Aisch – okresní město Landkreis Neustadt an der Aisch-Bad Windsheim a historické centrum regionu Aischgrund
-1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu
+1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu — PSČ
 1588. Lauf an der Pegnitz – okresní město Landkreis Nürnberger Land, historické centrum na řece Pegnitz a správní sídlo regionu
 1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem
-1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí
+1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí — PSČ
 1591. Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií
 1592. Kaiserburg Nürnberg – mimořádně významný císařský hrad a jedna z nejdůležitějších historických pevností Svaté říše římské, dominantní památka Norimberku
 1593. Roth – okresní město Landkreis Roth, historické centrum a správní sídlo regionu
 1594. Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku
-1595. Hilpoltstein – druhé největší další město okresu, historické město s hradem a dochovaným centrem
+1595. Hilpoltstein – druhé největší další město okresu, historické město s hradem a dochovaným centrem — PSČ
 1596. Schwabach – samostatné statutární město jižně od Norimberku, historické centrum s tradicí zpracování zlata a významnou městskou historií
 1597. Weißenburg in Bayern – Kreisstadt Landkreis Weißenburg-Gunzenhausen, historické centrum s římským dědictvím, městskými hradbami a významnou regionální rolí
 1598. Gunzenhausen – druhé největší město okresu, historické centrum na okraji Fränkisches Seenland a významná turistická základna
-1599. Treuchtlingen – třetí největší město okresu, historické sídlo v údolí Altmühl a důležitý železniční i turistický uzel
+1599. Treuchtlingen – třetí největší město okresu, historické sídlo v údolí Altmühl a důležitý železniční i turistický uzel — PSČ
 1600. Aschaffenburg – Kreisstadt Landkreis Aschaffenburg, historické město na Mohanu a významné centrum Bayerischer Untermain
 1601. Alzenau – největší další město Landkreis Aschaffenburg, historické centrum pod pohořím Spessart a významné sídlo v oblasti Kahlgrund
-1602. Großostheim – významné třetí město okresu, historické tržní městečko na západním okraji Spessartu
+1602. Großostheim – významné třetí město okresu, historické tržní městečko na západním okraji Spessartu — PSČ
 1603. Bad Kissingen – Kreisstadt Landkreis Bad Kissingen, významné historické lázeňské město s kolonádami, lázeňskými parky a tradicí evropských panovnických návštěv
 1604. Hammelburg – největší další město okresu, historické vinařské město na Frankách Saale s dlouhou vojenskou a klášterní historií
-1605. Bad Brückenau – významné lázeňské město v jižní části okresu, s historickým lázeňským areálem a zámeckou architekturou
+1605. Bad Brückenau – významné lázeňské město v jižní části okresu, s historickým lázeňským areálem a zámeckou architekturou — PSČ
 1606. Haßfurt – Kreisstadt Landkreis Haßberge, historické město na Mohanu a správní i hospodářské centrum regionu
 1607. Ebern – druhé největší město okresu, zachovalé historické centrum a středověká městská struktura
-1608. Knetzgau – třetí největší obec okresu, významné sídlo v oblasti Main a Haßberge
+1608. Knetzgau – třetí největší obec okresu, významné sídlo v oblasti Main a Haßberge — PSČ
 1609. Kitzingen – Kreisstadt Landkreis Kitzingen, historické vinařské město na Mohanu s dochovaným centrem a významnou regionální rolí
 1610. Volkach – největší další město okresu, známé vinařskou krajinou, historickým centrem a poutním kostelem Maria im Weingarten
-1611. Iphofen – významné historické vinařské město s dochovanými hradbami, branami a středověkým jádrem
+1611. Iphofen – významné historické vinařské město s dochovanými hradbami, branami a středověkým jádrem — PSČ
 1612. Karlstadt – Kreisstadt Landkreis Main-Spessart, historické město na Mohanu s dochovaným centrem a významnou správní rolí
 1613. Lohr am Main – největší město okresu, malebné historické centrum na Mohanu a významné regionální hospodářské i kulturní středisko
-1614. Marktheidenfeld – třetí největší město okresu, historické město na Mohanu a důležité regionální centrum
+1614. Marktheidenfeld – třetí největší město okresu, historické město na Mohanu a důležité regionální centrum — PSČ
 1615. Miltenberg – Kreisstadt Landkreis Miltenberg, mimořádně zachovalé historické město na Mohanu s hrázděnými domy
 1616. Erlenbach am Main – největší město okresu, významné regionální centrum na Mohanu
-1617. Obernburg am Main – historické město s římskými kořeny a důležitým centrem dolního údolí Mohanu
+1617. Obernburg am Main – historické město s římskými kořeny a důležitým centrem dolního údolí Mohanu — PSČ
 1618. Bad Neustadt an der Saale – Kreisstadt Landkreis Rhön-Grabfeld, největší město okresu a regionální centrum na Fränkische Saale
 1619. Bad Königshofen im Grabfeld – druhé největší město okresu, historické lázeňské město v Grabfeldu
-1620. Mellrichstadt – třetí největší město okresu, historické centrum na řece Streu a významné severní regionální sídlo
+1620. Mellrichstadt – třetí největší město okresu, historické centrum na řece Streu a významné severní regionální sídlo — PSČ
 1621. Schweinfurt – samostatné statutární město a správní sídlo Landkreis Schweinfurt, průmyslové a kulturní centrum regionu Main-Rhön
 1622. Gerolzhofen – největší město uvnitř Landkreis Schweinfurt, historické centrum jižní části okresu
-1623. Werneck – významné tržní městečko a rozsáhlé lokální centrum západní části okresu
+1623. Werneck – významné tržní městečko a rozsáhlé lokální centrum západní části okresu — PSČ
 1624. Würzburg – samostatné statutární město a správní sídlo Landkreis Würzburg, významné historické a kulturní centrum Frank
 1625. Ochsenfurt – největší město uvnitř Landkreis Würzburg, historické město na Mohanu s dochovaným středověkým jádrem
-1626. Veitshöchheim – významné městečko na Mohanu, známé würzburskou rezidencí letních zahrad a kulturním areálem
+1626. Veitshöchheim – významné městečko na Mohanu, známé würzburskou rezidencí letních zahrad a kulturním areálem — PSČ
 1627. Festung Marienberg – monumentální würzburgská pevnost nad Mohanem, historická biskupská rezidence, rozsáhlé opevnění, nádvoří, zahrady a vyhlídky na město
 1628. Aichach – Kreisstadt Landkreis Aichach-Friedberg, historické město a správní centrum severovýchodní části Augsburgu
 1629. Friedberg – největší město okresu, historické bavorské město s hradem a starým centrem
-1630. Mering – významné a populačně třetí město okresu, rychle rostoucí sídlo v augsburské aglomeraci
+1630. Mering – významné a populačně třetí město okresu, rychle rostoucí sídlo v augsburské aglomeraci — PSČ
 1631. Augsburg – samostatné statutární město, správní a kulturní centrum Schwaben, historické město s římskými kořeny a památkami UNESCO
 1632. Königsbrunn – největší město Landkreis Augsburg, významné sídlo jižně od Augsburgu v metropolitní oblasti
 1633. Gersthofen – druhé největší město okresu, průmyslové a regionální centrum severozápadně od Augsburgu
 1634. Dillingen an der Donau – Kreisstadt Landkreis Dillingen, historické město na Dunaji a správní centrum regionu
 1635. Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu
-1636. Höchstädt an der Donau – historické město na Dunaji, významné regionální centrum s dědictvím bitvy u Höchstädtu
+1636. Höchstädt an der Donau – historické město na Dunaji, významné regionální centrum s dědictvím bitvy u Höchstädtu — PSČ
 1637. Günzburg – Große Kreisstadt a správní sídlo Landkreis Günzburg, historické město na Dunaji a známé rodinnou atrakcí Legoland Deutschland v okolí
 1638. Krumbach (Schwaben) – druhé největší město okresu, významné obchodní a kulturní centrum v údolí Kammel
-1639. Burgau – třetí největší město okresu, historické centrum na řece Mindel s regionálním významem
+1639. Burgau – třetí největší město okresu, historické centrum na řece Mindel s regionálním významem — PSČ
 1640. Lindau (Bodensee) – Kreisstadt Landkreis Lindau, ostrovní historické město u Bodamského jezera s přístavem a významnou turistickou tradicí
 1641. Lindenberg im Allgäu – největší město okresu na pevnině, horské a regionální centrum Westallgäu
-1642. Wasserburg (Bodensee) – malebné jezerní městečko na poloostrově, významná turistická destinace Bodamského jezera
+1642. Wasserburg (Bodensee) – malebné jezerní městečko na poloostrově, významná turistická destinace Bodamského jezera — PSČ
 1643. Neu-Ulm – Große Kreisstadt a správní sídlo Landkreis Neu-Ulm, město na Dunaji naproti Ulmu a významné hospodářské centrum
 1644. Illertissen – druhé největší město okresu, historické centrum na Illeru a významné regionální sídlo
-1645. Vöhringen – třetí největší město okresu, průmyslové a regionální centrum v údolí Illeru
+1645. Vöhringen – třetí největší město okresu, průmyslové a regionální centrum v údolí Illeru — PSČ
 1646. Sonthofen – Kreisstadt Landkreis Oberallgäu, alpské město a správní centrum jižního Allgäu
 1647. Immenstadt im Allgäu – druhé největší město okresu, historické centrum u jezera Großer Alpsee a brána do alpské krajiny
-1648. Oberstdorf – významná alpská turistická destinace, horské středisko a centrum pěší turistiky i zimních sportů
+1648. Oberstdorf – významná alpská turistická destinace, horské středisko a centrum pěší turistiky i zimních sportů — PSČ
 1649. Marktoberdorf – Kreisstadt Landkreis Ostallgäu a největší město regionu, správní a hospodářské centrum podhůří Allgäu
 1650. Füssen – historické město na Lechu, turistické centrum Königswinkelu u Alp a významná destinace s historickým jádrem
-1651. Buchloe – třetí největší město okresu, významný železniční uzel a regionální centrum severního Ostallgäu
+1651. Buchloe – třetí největší město okresu, významný železniční uzel a regionální centrum severního Ostallgäu — PSČ
 1652. Schloss Neuschwanstein – světově proslulý pohádkový zámek u Schwangau, ikonická bavorská památka a hlavní turistický cíl Ostallgäu
 1653. Donauwörth – Kreisstadt Landkreis Donau-Ries, historické město na soutoku Dunaje a Wörnitz a správní centrum regionu
 1654. Nördlingen – největší město okresu, zachovalé středověké opevněné centrum v kráteru Nördlinger Ries a významná turistická destinace
-1655. Rain – třetí největší město okresu, historické centrum na soutoku Lechu a Dunaje a regionální hospodářské centrum
+1655. Rain – třetí největší město okresu, historické centrum na soutoku Lechu a Dunaje a regionální hospodářské centrum — PSČ
 1656. Mindelheim – Kreisstadt Landkreis Unterallgäu, historické správní a hospodářské centrum regionu na řece Mindel
 1657. Bad Wörishofen – největší město okresu, známé lázeňské a Kneippovo léčebné centrum s významnou turistickou tradicí
-1658. Ottobeuren – třetí největší sídlo okresu, proslulé benediktinské opatství a barokní bazilika tvoří výraznou kulturní dominantu Allgäu
+1658. Ottobeuren – třetí největší sídlo okresu, proslulé benediktinské opatství a barokní bazilika tvoří výraznou kulturní dominantu Allgäu — PSČ
 1659. Memmingen – samostatné statutární město v Schwabenu, významné historické centrum Allgäu s zachovalým středověkým jádrem, městskými branami a dějinami reformace
 1660. Baden-Württemberg – spolková země na jihozápadě Německa s metropolitním Stuttgartem, historickými městy, Schwarzwaldem, Bodamským jezerem a krajinou Neckaru
 1661. Böblingen – Kreisstadt Landkreis Böblingen, správní centrum a historické město v metropolitní oblasti Stuttgartu
 1662. Sindelfingen – největší město okresu, významné průmyslové a hospodářské centrum s historickým jádrem
-1663. Herrenberg – významné historické město s malebným starým centrem, kolegiátním kostelem a branou do oblasti Schönbuch
+1663. Herrenberg – významné historické město s malebným starým centrem, kolegiátním kostelem a branou do oblasti Schönbuch — PSČ
 1664. Esslingen am Neckar – Kreisstadt Landkreis Esslingen, zachovalé středověké město s hrázděnými domy, hradem a historickým centrem na Neckaru
 1665. Filderstadt – největší město okresu, významné regionální centrum jižně od Stuttgartu u letiště a výstaviště
-1666. Nürtingen – významné historické město na Neckaru s malebným centrem a regionální funkcí v předalpské oblasti
+1666. Nürtingen – významné historické město na Neckaru s malebným centrem a regionální funkcí v předalpské oblasti — PSČ
 1667. Göppingen – Kreisstadt Landkreis Göppingen, významné město v údolí Fils s historickým centrem, zámkem a regionální kulturní i hospodářskou funkcí
 1668. Geislingen an der Steige – druhé největší město okresu, historické centrum v údolí Fils a brána do krajiny Švábské Alby
-1669. Eislingen/Fils – třetí největší město okresu, významné sídlo a průmyslové centrum v údolí Fils
+1669. Eislingen/Fils – třetí největší město okresu, významné sídlo a průmyslové centrum v údolí Fils — PSČ
 1670. Neckarsulm – největší město Landkreis Heilbronn, významné průmyslové a regionální centrum u soutoku Neckaru a Sulmu, s historickým centrem a Deutschordensschloss
 1671. Bad Rappenau – druhé největší město okresu, lázeňské a regionální centrum s historickými památkami a zámeckým areálem
-1672. Eppingen – třetí největší město okresu, historické město s mimořádně zachovalými hrázděnými domy a středověkým centrem
+1672. Eppingen – třetí největší město okresu, historické město s mimořádně zachovalými hrázděnými domy a středověkým centrem — PSČ
 1673. Heilbronn – samostatné statutární město na Neckaru, významné historické a hospodářské centrum vinařského regionu s gotickým kostelem Kilianskirche a historickou radnicí
 1674. Ludwigsburg – Kreisstadt Landkreis Ludwigsburg, barokní rezidenční město se zámkem Residenzschloss a rozsáhlými zámeckými zahradami
 1675. Bietigheim-Bissingen – druhé největší město okresu, historické centrum na soutoku Enzu a Neckaru s hrázděnou architekturou
-1676. Kornwestheim – významné třetí město okresu, průmyslové a dopravní centrum v metropolitní oblasti Stuttgartu
+1676. Kornwestheim – významné třetí město okresu, průmyslové a dopravní centrum v metropolitní oblasti Stuttgartu — PSČ
 1677. Künzelsau – Kreisstadt Hohenlohekreis, správní centrum regionu Hohenlohe s historickým jádrem a zámkem
 1678. Öhringen – největší město Hohenlohekreis, historické centrum s renesančním zámkem a branou do krajiny Hohenlohe
-1679. Bretzfeld – významná a populačně třetí největší obec Hohenlohekreis, vinařské a regionální centrum v údolí Brettach
+1679. Bretzfeld – významná a populačně třetí největší obec Hohenlohekreis, vinařské a regionální centrum v údolí Brettach — PSČ
 1680. Tauberbischofsheim – Kreisstadt Main-Tauber-Kreis, historické správní centrum na řece Tauber s hradem Kurmainzisches Schloss
 1681. Bad Mergentheim – největší město Main-Tauber-Kreis, známé lázeňské město s historickým centrem a zámkem řádu německých rytířů
-1682. Wertheim – druhé největší město Main-Tauber-Kreis, historické centrum na soutoku Mohanu a Tauberu s výrazným hradem
+1682. Wertheim – druhé největší město Main-Tauber-Kreis, historické centrum na soutoku Mohanu a Tauberu s výrazným hradem — PSČ
 1683. Aalen – Kreisstadt a největší město Ostalbkreis, správní a hospodářské centrum východního Württemberska s historickým jádrem a římským dědictvím
 1684. Schwäbisch Gmünd – druhé největší město Ostalbkreis, historické město s významným středověkým centrem, kostely a kulturní tradicí
-1685. Ellwangen (Jagst) – třetí největší město Ostalbkreis, historické centrum s barokním zámkem a významným klášterním dědictvím
+1685. Ellwangen (Jagst) – třetí největší město Ostalbkreis, historické centrum s barokním zámkem a významným klášterním dědictvím — PSČ
 1686. Waiblingen – Kreisstadt Rems-Murr-Kreis, historické správní centrum na Remsu s zachovalým starým městem
 1687. Schorndorf – největší město Rems-Murr-Kreis, historické město s hrázděným centrem a významnou regionální funkcí
-1688. Backnang – druhé největší město Rems-Murr-Kreis, historické a průmyslové centrum v údolí Murr
+1688. Backnang – druhé největší město Rems-Murr-Kreis, historické a průmyslové centrum v údolí Murr — PSČ
 1689. Schwäbisch Hall – Kreisstadt a největší město Landkreis Schwäbisch Hall, historické centrum na Kocheru s mimořádně zachovalým středověkým jádrem a gotickým kostelem sv. Michala
 1690. Crailsheim – druhé největší město okresu, významné regionální a železniční centrum na Jagstu s historickým městským jádrem
-1691. Gaildorf – třetí největší město okresu, historické centrum v údolí Kocheru a tradiční správní i kulturní středisko Limpurger Land
+1691. Gaildorf – třetí největší město okresu, historické centrum v údolí Kocheru a tradiční správní i kulturní středisko Limpurger Land — PSČ
 1692. Stuttgart – samostatný Stadtkreis a hlavní město Baden-Württembergu, významné kulturní, hospodářské a dopravní centrum s historickým jádrem, Schlossplatzem a státními muzei
 1693. Heidenheim an der Brenz – Kreisstadt Landkreis Heidenheim, největší město okresu a významné průmyslové, kulturní i správní centrum na východním okraji Švábské Alby
 1694. Giengen an der Brenz – druhé největší město Landkreis Heidenheim, historické centrum na řece Brenz a tradiční regionální sídlo s významnou průmyslovou historií
-1695. Herbrechtingen – třetí největší město Landkreis Heidenheim, regionální centrum v údolí Brenz s historickými kořeny a blízkostí krajiny Švábské Alby
+1695. Herbrechtingen – třetí největší město Landkreis Heidenheim, regionální centrum v údolí Brenz s historickými kořeny a blízkostí krajiny Švábské Alby — PSČ
 1696. Ulm – samostatné statutární město a sídlo správy Alb-Donau-Kreis, významné historické a kulturní centrum na Dunaji s gotickým dómem a dochovaným starým městem
 1697. Ehingen (Donau) – největší město Alb-Donau-Kreis, historické centrum na Dunaji a významné správní, hospodářské i kulturní středisko jižní části okresu
 1698. Blaustein – druhé největší město Alb-Donau-Kreis, významné regionální sídlo v bezprostředním zázemí Ulmu s historickými kořeny a polohou na Dunaji
 1699. Biberach an der Riß – Kreisstadt a největší město Landkreis Biberach, historické centrum na řece Riß s gotickým kostelem sv. Martina, tržištěm a významnou regionální správní i kulturní funkcí
 1700. Laupheim – druhé největší město Landkreis Biberach, historické sídlo s významnou židovskou kulturní historií, zámkem Großlaupheim a regionální hospodářskou rolí
-1701. Riedlingen – třetí největší město Landkreis Biberach, historické město na Dunaji s malebným centrem, městskými branami a významnou funkcí v západní části okresu
+1701. Riedlingen – třetí největší město Landkreis Biberach, historické město na Dunaji s malebným centrem, městskými branami a významnou funkcí v západní části okresu — PSČ
 1702. Friedrichshafen – Kreisstadt Bodenseekreis, největší město regionu a významné přístavní, hospodářské i kulturní centrum u Bodamského jezera
 1703. Überlingen – druhé největší město Bodenseekreis, historické jezerní město s dochovaným starým centrem, městskými hradbami a významnou lázeňskou i turistickou tradicí
-1704. Tettnang – třetí největší město Bodenseekreis, historické centrum oblasti s barokním zámkem a dlouhou tradicí pěstování chmele
+1704. Tettnang – třetí největší město Bodenseekreis, historické centrum oblasti s barokním zámkem a dlouhou tradicí pěstování chmele — PSČ
 1705. Ravensburg – Kreisstadt Landkreis Ravensburg, největší město regionu a významné historické centrum Oberschwaben s dochovaným starým městem, věžemi a kulturní tradicí
 1706. Wangen im Allgäu – druhé největší město okresu, mimořádně zachovalé historické centrum někdejší svobodné říšské městské obce a významné regionální sídlo Westallgäu
-1707. Weingarten – třetí největší město okresu, významné kulturní a historické centrum s barokní bazilikou sv. Martina, jednou z největších barokních kostelních staveb v Německu
+1707. Weingarten – třetí největší město okresu, významné kulturní a historické centrum s barokní bazilikou sv. Martina, jednou z největších barokních kostelních staveb v Německu — PSČ
 1708. Reutlingen – Kreisstadt Landkreis Reutlingen, největší město regionu a významné historické i hospodářské centrum na úpatí Švábské Alby s dochovaným starým městem a charakteristickou Achalmou
 1709. Metzingen – druhé největší město okresu, historické město na Ermsu známé mezinárodním outletovým centrem, vinařskou tradicí a okolní krajinou podhůří Alby
-1710. Pfullingen – třetí největší město okresu, historické sídlo pod Švábskou Albou s klášterními kořeny, kulturními památkami a přístupem k přírodní krajině Echaztal
+1710. Pfullingen – třetí největší město okresu, historické sídlo pod Švábskou Albou s klášterními kořeny, kulturními památkami a přístupem k přírodní krajině Echaztal — PSČ
 1711. Sigmaringen – Kreisstadt Landkreis Sigmaringen, historické město na Dunaji s výrazným zámkem Hohenzollernů, starým centrem a významnou správní i kulturní funkcí
 1712. Bad Saulgau – největší město Landkreis Sigmaringen, tradiční lázeňské a regionální centrum s historickým jádrem, termálními lázněmi a kulturním dědictvím Horního Švábska
-1713. Pfullendorf – třetí největší město Landkreis Sigmaringen, historické město s dochovaným středověkým centrem, městskými věžemi a turistickým zázemím v oblasti Linzgau
+1713. Pfullendorf – třetí největší město Landkreis Sigmaringen, historické město s dochovaným středověkým centrem, městskými věžemi a turistickým zázemím v oblasti Linzgau — PSČ
 1714. Tübingen – Kreisstadt Landkreis Tübingen, univerzitní město s téměř tisíciletou historií, malebným historickým centrem, zámkem a charakteristickými stocherkahnskými čluny na Neckaru
 1715. Rottenburg am Neckar – druhé největší město Landkreis Tübingen, historická biskupská a římská osada Sumelocenna s dochovaným starým městem, dómem a kulturními památkami
-1716. Mössingen – třetí největší město Landkreis Tübingen, centrum oblasti Früchtetrauf na úpatí Švábské Alby s přírodními stezkami, geologickým sesuvem a industriální památkou Pausa
+1716. Mössingen – třetí největší město Landkreis Tübingen, centrum oblasti Früchtetrauf na úpatí Švábské Alby s přírodními stezkami, geologickým sesuvem a industriální památkou Pausa — PSČ
 1717. Balingen – Kreisstadt Zollernalbkreis, historické správní a hospodářské centrum na úpatí Švábské Alby s dochovaným starým městem, Zollernschloss a přístupem k přírodním trasám Zollernalb
 1718. Albstadt – největší město Zollernalbkreis, rozlehlé městské centrum na Švábské Albě s textilní průmyslovou historií, muzei a rozsáhlou sítí turistických i cyklistických tras
-1719. Hechingen – třetí největší město Zollernalbkreis, historické sídlo Hohenzollernů s významnými památkami a výchozí bod k ikonickému hradu Burg Hohenzollern
+1719. Hechingen – třetí největší město Zollernalbkreis, historické sídlo Hohenzollernů s významnými památkami a výchozí bod k ikonickému hradu Burg Hohenzollern — PSČ
 1720. Freiburg im Breisgau – sídelní město Regierungsbezirk Freiburg a správní sídlo Landkreis Breisgau-Hochschwarzwald, univerzitní a historické centrum s katedrálou Münster, starým městem a charakteristickými městskými potůčky
 1721. Bad Krozingen – největší město Landkreis Breisgau-Hochschwarzwald, významné lázeňské centrum s termálními prameny, Kurparkem a historickým jádrem v oblasti Breisgau
-1722. Müllheim im Markgräflerland – druhé největší město Landkreis Breisgau-Hochschwarzwald, historické a vinařské centrum Markgräflerlandu s regionální kulturou a blízkostí lázeňského Badenweileru
+1722. Müllheim im Markgräflerland – druhé největší město Landkreis Breisgau-Hochschwarzwald, historické a vinařské centrum Markgräflerlandu s regionální kulturou a blízkostí lázeňského Badenweileru — PSČ
 1723. Emmendingen – Kreisstadt Landkreis Emmendingen a největší město okresu, historické centrum oblasti Breisgau s tržištěm, městským muzeem a regionální správní i kulturní funkcí
 1724. Waldkirch – druhé největší město Landkreis Emmendingen, historické město v údolí Elz s tradicí výroby orchestrionů, starým centrem a přístupem do Černého lesa
-1725. Denzlingen – třetí největší obec Landkreis Emmendingen, významné sídlo mezi Freiburgem a údolím Elz s historickými kořeny, zeleným okolím a regionální dopravní funkcí
+1725. Denzlingen – třetí největší obec Landkreis Emmendingen, významné sídlo mezi Freiburgem a údolím Elz s historickými kořeny, zeleným okolím a regionální dopravní funkcí — PSČ
 1726. Konstanz – Kreisstadt Landkreis Konstanz a největší město okresu, historické jezerní centrum na Bodamském jezeře s římskými kořeny, katedrálou, starým městem a významnou rolí v dějinách Kostnického koncilu
 1727. Singen (Hohentwiel) – druhé největší město Landkreis Konstanz, významné hospodářské a dopravní centrum pod vulkanickým vrchem Hohentwiel s pevnostními ruinami a kulturním zázemím Hegau
-1728. Radolfzell am Bodensee – třetí největší město Landkreis Konstanz, historické město na břehu Bodamského jezera s Münsterem, promenádou a přírodní rezervací Mettnau
+1728. Radolfzell am Bodensee – třetí největší město Landkreis Konstanz, historické město na břehu Bodamského jezera s Münsterem, promenádou a přírodní rezervací Mettnau — PSČ
 1729. Lörrach – Kreisstadt Landkreis Lörrach a největší město okresu, významné centrum trojzemí Německa, Švýcarska a Francie s historickým centrem, zámkem Rötteln a kulturním zázemím regionu Basel
 1730. Rheinfelden (Baden) – druhé největší město Landkreis Lörrach, mladší historické město na Hochrheinu s říční promenádou, starými čtvrtěmi a významnou přeshraniční vazbou na švýcarské Rheinfelden
-1731. Weil am Rhein – třetí největší město Landkreis Lörrach, nejjihozápadnější německé město známé muzeem designu Vitra, architektonickým parkem a Dreiländerbrücke spojující Německo s Francií
+1731. Weil am Rhein – třetí největší město Landkreis Lörrach, nejjihozápadnější německé město známé muzeem designu Vitra, architektonickým parkem a Dreiländerbrücke spojující Německo s Francií — PSČ
 1732. Offenburg – Kreisstadt Ortenaukreis a největší město okresu, historické centrum Ortenau s barokní radnicí, tradičním tržištěm a významnou regionální kulturní i hospodářskou funkcí
 1733. Lahr/Schwarzwald – druhé největší město Ortenaukreis, historické město na úpatí Černého lesa známé chryzantémovým festivalem, starým centrem a regionální průmyslovou tradicí
-1734. Kehl – třetí největší město Ortenaukreis, přeshraniční město na Rýně naproti Štrasburku s promenádami, zahradami a významnou evropskou dopravní i kulturní polohou
+1734. Kehl – třetí největší město Ortenaukreis, přeshraniční město na Rýně naproti Štrasburku s promenádami, zahradami a významnou evropskou dopravní i kulturní polohou — PSČ
 1735. Rottweil – Kreisstadt Landkreis Rottweil a největší město okresu, historické centrum s dochovaným středověkým jádrem, římskou minulostí a výraznou vyhlídkovou věží Thyssenkrupp Testturm
 1736. Schramberg – druhé největší město Landkreis Rottweil, město v údolí Černého lesa s průmyslovou historií, muzeem automobilů a hodinářství a malebnou okolní krajinou
-1737. Oberndorf am Neckar – třetí největší město Landkreis Rottweil, historické sídlo na Neckaru s kulturními památkami, přírodním okolím a průmyslovou tradicí
+1737. Oberndorf am Neckar – třetí největší město Landkreis Rottweil, historické sídlo na Neckaru s kulturními památkami, přírodním okolím a průmyslovou tradicí — PSČ
 1738. Villingen-Schwenningen – Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu, dvojměstí s historickým centrem Villingen, městskými hradbami a významnou regionální kulturní i hospodářskou funkcí1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí
-1740. Bad Dürrheim – třetí největší město Schwarzwald-Baar-Kreis, tradiční solné a klimatické lázně s wellness nabídkou, Kurparkem a polohou na náhorní plošině Baar
+1740. Bad Dürrheim – třetí největší město Schwarzwald-Baar-Kreis, tradiční solné a klimatické lázně s wellness nabídkou, Kurparkem a polohou na náhorní plošině Baar — PSČ
 1741. Waldshut-Tiengen – Kreisstadt Landkreis Waldshut a největší město okresu, dvojměstí na Hochrheinu s historickým centrem Waldshutu, starým Tiengenem a výhledy na jižní Černý les
 1742. Bad Säckingen – druhé největší město Landkreis Waldshut, historické lázeňské město na Rýně s krytým dřevěným mostem, barokním Münsterem a malebným starým centrem
-1743. Weilheim – třetí největší obec Landkreis Waldshut, venkovské sídlo v jižním Černém lese s tradičními vesnicemi, přírodní krajinou a blízkostí soutěsek a turistických tras
+1743. Weilheim – třetí největší obec Landkreis Waldshut, venkovské sídlo v jižním Černém lese s tradičními vesnicemi, přírodní krajinou a blízkostí soutěsek a turistických tras — PSČ
 1744. Tuttlingen – Kreisstadt Landkreis Tuttlingen a největší město okresu, historické město na Dunaji s hradem Honberg, kulturními památkami a významnou zdravotnickou i průmyslovou tradicí
 1745. Trossingen – druhé největší město Landkreis Tuttlingen, známé hudebními nástroji a harmonikářskou tradicí, s muzeem Hohner a kulturním zázemím na Baaru
-1746. Spaichingen – třetí největší město Landkreis Tuttlingen, regionální centrum na úpatí Švábské Alby s výraznou dominantou Dreifaltigkeitsberg a přístupem k turistickým trasám
+1746. Spaichingen – třetí největší město Landkreis Tuttlingen, regionální centrum na úpatí Švábské Alby s výraznou dominantou Dreifaltigkeitsberg a přístupem k turistickým trasám — PSČ
 1747. Karlsruhe – sídelní město Regierungsbezirk Karlsruhe a samostatné město, plánovitě založené barokní centrum s palácem Karlsruhe, rozsáhlým vějířovitým půdorysem a významnou kulturní i právní funkcí
 1748. Bruchsal – Kreisstadt Landkreis Karlsruhe a největší město okresu, známé barokním zámkem s monumentálním schodištěm, historickým centrem a regionální správní funkcí
 1749. Ettlingen – druhé největší město Landkreis Karlsruhe, historické město jižně od Karlsruhe s barokním zámkem, zachovalým centrem a kulturní tradicí
-1750. Bretten – třetí největší město Landkreis Karlsruhe, historické město s malebným starým centrem a vazbou na reformátora Philippa Melanchthona
+1750. Bretten – třetí největší město Landkreis Karlsruhe, historické město s malebným starým centrem a vazbou na reformátora Philippa Melanchthona — PSČ
 1751. Pforzheim – Verwaltungssitz Enzkreis a samostatné město, historické centrum německého šperkařství na soutoku Enz, Nagold a Würm s muzeem šperků a významnou regionální kulturní funkcí
 1752. Mühlacker – největší město Enzkreis, středisko v údolí Enz s historickými částmi Lienzingen a Dürrmenz, vinicemi a regionálním významem
 1753. Freudenstadt – Kreisstadt Landkreis Freudenstadt a největší město okresu, známé rozlehlým historickým tržištěm, charakteristickou arkádovou zástavbou a turistickým zázemím v severním Černém lese
 1754. Horb am Neckar – druhé největší město Landkreis Freudenstadt, historické město na Neckaru s malebným starým centrem, kolegiátním kostelem a dominantou Schurkenturm
-1755. Baiersbronn – třetí největší obec Landkreis Freudenstadt, známé horské a turistické středisko v Černém lese s rozsáhlými pěšími trasami a vyhlášenou gastronomií
+1755. Baiersbronn – třetí největší obec Landkreis Freudenstadt, známé horské a turistické středisko v Černém lese s rozsáhlými pěšími trasami a vyhlášenou gastronomií — PSČ
 1756. Rastatt – Kreisstadt Landkreis Rastatt a největší město okresu, barokní rezidenční centrum s markraběcím zámkem, historickým jádrem a významnou kulturní i správní funkcí
 1757. Gaggenau – druhé největší město Landkreis Rastatt, průmyslové město v údolí Murg s automobilovou tradicí, muzeem Unimog a blízkostí přírodních tras Černého lesa
-1758. Bühl – třetí největší město Landkreis Rastatt, historické centrum na okraji Horního Rýna známé vinařstvím, ovocnářstvím a zachovalým městským jádrem
+1758. Bühl – třetí největší město Landkreis Rastatt, historické centrum na okraji Horního Rýna známé vinařstvím, ovocnářstvím a zachovalým městským jádrem — PSČ
 1759. Baden-Baden – samostatné lázeňské město na okraji Černého lesa, proslulé termálními lázněmi, elegantními parky, Kurhausem a kulturní tradicí
 1760. Calw – Kreisstadt Landkreis Calw, malebné historické město na řece Nagold s hrázděným centrem a literární tradicí Hermanna Hesseho
 1761. Nagold – druhé významné město Landkreis Calw, historické centrum s hradem Hohennagold a zachovalými hrázděnými domy
-1762. Bad Wildbad – lázeňské město v údolí Enz, známé termálními lázněmi, Kurparkem a horskou lanovkou Sommerbergbahn
+1762. Bad Wildbad – lázeňské město v údolí Enz, známé termálními lázněmi, Kurparkem a horskou lanovkou Sommerbergbahn — PSČ
 1763. Mannheim – samostatné město na soutoku Rýna a Neckaru, známé barokním čtvercovým půdorysem centra, Mannheimským zámkem a významnou průmyslovou i kulturní tradicí
 1764. Heidelberg – správní sídlo Rhein-Neckar-Kreis, ačkoli je samostatným městským okresem, světoznámé univerzitní město s romantickým hradem, Starým mostem a historickým centrem v údolí Neckaru
 1765. Weinheim – největší město Rhein-Neckar-Kreis, přezdívané město dvou hradů díky zříceninám Windeck a Wachenburg, s malebným centrem a zámeckým parkem
 1766. Sinsheim – druhé největší město Rhein-Neckar-Kreis, známé technickým muzeem s rozsáhlou sbírkou letadel a automobilů a stadionem PreZero Arena
-1767. Wiesloch – třetí největší město Rhein-Neckar-Kreis, historické město s centrem na obchodních trasách, vinařskou tradicí a významným regionálním zdravotnickým zázemím
+1767. Wiesloch – třetí největší město Rhein-Neckar-Kreis, historické město s centrem na obchodních trasách, vinařskou tradicí a významným regionálním zdravotnickým zázemím — PSČ
 1768. Mosbach – Kreisstadt a největší město Neckar-Odenwald-Kreis, historické hrázděné centrum s Palm’scher Haus, malebným tržištěm a polohou v údolí Neckaru
 1769. Buchen (Odenwald) – druhé největší město Neckar-Odenwald-Kreis, historické centrum s hrázděnými domy, zámkem a blízkými krasovými jeskyněmi v Eberstadtu
-1770. Walldürn – třetí největší město okresu, známé poutní bazilikou sv. Jiří, historickým centrem a polohou v oblasti Odenwaldu a Baulandu
+1770. Walldürn – třetí největší město okresu, známé poutní bazilikou sv. Jiří, historickým centrem a polohou v oblasti Odenwaldu a Baulandu — PSČ
 1771. Hessen – spolková země ve středním Německu s metropolí Wiesbaden, finančním a dopravním centrem Frankfurt nad Mohanem, historickými městy, pohořím Taunus a krajinou Rýna, Mohanu a Wesery
 1772. Heppenheim – Kreisstadt Landkreis Bergstraße, historické město na úpatí Odenwaldu s malebným hrázděným centrem, tržištěm a hradem Starkenburg
 1773. Bensheim – největší město Landkreis Bergstraße, historické centrum na Bergstraße s vinařskou tradicí, zámkem Auerbach a blízkostí Odenwaldu
-1774. Viernheim – třetí významné město Landkreis Bergstraße, regionální centrum u metropolitní oblasti Mannheimu s městskými parky, kulturním zázemím a nákupními i rekreačními možnostmi
+1774. Viernheim – třetí významné město Landkreis Bergstraße, regionální centrum u metropolitní oblasti Mannheimu s městskými parky, kulturním zázemím a nákupními i rekreačními možnostmi — PSČ
 1775. Darmstadt – samostatné statutární město obklopené Landkreis Darmstadt-Dieburg, významné vědecké a kulturní centrum s Mathildenhöhe UNESCO, rezidenčním palácem a historickým jádrem
 1776. Dieburg – Kreisstadt Landkreis Darmstadt-Dieburg, historické správní centrum s dochovaným starým městem, středověkými památkami a regionální funkcí
 1777. Groß-Umstadt – významné město východní části Landkreis Darmstadt-Dieburg, historické centrum s hrázděnými domy, renesanční radnicí a vinařskou tradicí Odenwaldské „Weininsel“
@@ -1784,143 +1784,143 @@ První společně potvrzené destinace v pořadí výroby:
 1779. Frankfurt Altstadt – samostatná SEO stránka historického centra Frankfurtu, zaměřená na Römerberg, Römer, Kaiserdom, Paulskirche a nově obnovenou Neue Altstadt
 1780. Groß-Gerau – Kreisstadt Landkreis Groß-Gerau, historické městské centrum a regionální správní i hospodářské zázemí v metropolitní oblasti Frankfurtu nad Mohanem
 1781. Rüsselsheim am Main – největší město Landkreis Groß-Gerau se zvláštním statutem, automobilová metropole spojená se značkou Opel, s průmyslovou historií a polohou na řece Mohan
-1782. Mörfelden-Walldorf – druhé největší město Landkreis Groß-Gerau, dvojměstí v blízkosti frankfurtského letiště s městskými rekreačními možnostmi a přístupem do přírodní oblasti Mönchbruch
+1782. Mörfelden-Walldorf – druhé největší město Landkreis Groß-Gerau, dvojměstí v blízkosti frankfurtského letiště s městskými rekreačními možnostmi a přístupem do přírodní oblasti Mönchbruch — PSČ
 1783. Bad Homburg vor der Höhe – Kreisstadt a zároveň největší město Hochtaunuskreis, významné lázeňské centrum s historickým starým městem, zámkem a rozsáhlými lázeňskými parky
 1784. Oberursel (Taunus) – druhé největší město Hochtaunuskreis, historické centrum s hrázděnými domy, kostelem sv. Uršuly a přístupem do přírody Taunusu
-1785. Friedrichsdorf – třetí největší město Hochtaunuskreis, město spojené s Philippem Reisem a vývojem telefonu, s regionální historií a zeleným okolím
+1785. Friedrichsdorf – třetí největší město Hochtaunuskreis, město spojené s Philippem Reisem a vývojem telefonu, s regionální historií a zeleným okolím — PSČ
 1786. Kronberg im Taunus – výjimečně zařazené malebné historické město s hradem Kronberg, hrázděným starým jádrem a panoramatickými výhledy na oblast Frankfurtu a Taunusu
 1787. Gelnhausen – Kreisstadt Main-Kinzig-Kreis, Barbarossastadt s mimořádně zachovalým středověkým centrem, hrázděnými domy, císařským palácem a kostelem Marienkirche
 1788. Maintal – největší město Main-Kinzig-Kreis, městské centrum na soutoku metropolitního zázemí Frankfurtu a Hanau, s polohou u řeky Mohan a zelenými říčními oblastmi
-1789. Bruchköbel – třetí největší město Main-Kinzig-Kreis, historické centrum s hrázděnými domy, starou radnicí a příjemným městským prostředím v blízkosti Hanau
+1789. Bruchköbel – třetí největší město Main-Kinzig-Kreis, historické centrum s hrázděnými domy, starou radnicí a příjemným městským prostředím v blízkosti Hanau — PSČ
 1790. Hanau – samostatné statutární město v Regierungsbezirk Darmstadt, město bratří Grimmů s historickým centrem, zámkem Philippsruhe, kulturními památkami a polohou na Mohanu
 1791. Offenbach am Main – samostatné statutární město v Regierungsbezirk Darmstadt, kreativní a průmyslové centrum s tradicí kožedělnictví, zámkem Isenburg, muzei a nábřežím Mohanu
 1792. Erbach – Kreisstadt Odenwaldkreis, historické město s barokním zámkem Erbach, zámeckým areálem a muzeem slonoviny v srdci Odenwaldu
 1793. Michelstadt – největší město Odenwaldkreis, proslulé malebným hrázděným starým městem, historickou radnicí z 15. století a tradičním trhem
-1794. Bad König – třetí významné město Odenwaldkreis, lázeňské a rekreační centrum s termálními prameny, lázeňským parkem a zeleným okolím Odenwaldu
+1794. Bad König – třetí významné město Odenwaldkreis, lázeňské a rekreační centrum s termálními prameny, lázeňským parkem a zeleným okolím Odenwaldu — PSČ
 1795. Dietzenbach – Kreisstadt Landkreis Offenbach, moderní správní a regionální centrum s historickým jádrem, městskými parky a dobrou dostupností do frankfurtské metropolitní oblasti
 1796. Dreieich – významné město Landkreis Offenbach, soubor historických městských částí s hradem Hayn, hrázděným centrem Dreieichenhain a zeleným okolím
 1797. Bad Schwalbach – Kreisstadt Rheingau-Taunus-Kreis, tradiční lázeňské město s termálními prameny, Kurparkem a historickým centrem v krajině Taunusu
 1798. Taunusstein – největší město Rheingau-Taunus-Kreis, regionální centrum tvořené několika městskými částmi, s historickým zázemím a přístupem do přírody Taunusu
-1799. Idstein – druhé největší město Rheingau-Taunus-Kreis, malebné historické centrum s hrázděnými domy, věží Hexenturm a zámkem
+1799. Idstein – druhé největší město Rheingau-Taunus-Kreis, malebné historické centrum s hrázděnými domy, věží Hexenturm a zámkem — PSČ
 1800. Friedberg (Hessen) – Kreisstadt Wetteraukreis, historické město s hradem, středověkým starým městem a významnými památkami včetně kostela Liebfrauenkirche
 1801. Bad Nauheim – největší město Wetteraukreis, proslulé lázeňské centrum s termálními prameny, lázeňskými parky a výraznou architekturou Jugendstil
-1802. Bad Vilbel – druhé největší město Wetteraukreis, známé minerálními prameny, historickým hradem, městskými parky a polohou v severním zázemí Frankfurtu
+1802. Bad Vilbel – druhé největší město Wetteraukreis, známé minerálními prameny, historickým hradem, městskými parky a polohou v severním zázemí Frankfurtu — PSČ
 1803. Hofheim am Taunus – Kreisstadt Main-Taunus-Kreis, historické centrum s hrázděnými domy, starým zámkem a polohou mezi Frankfurtem a Taunusem
 1804. Eschborn – významné město Main-Taunus-Kreis v bezprostředním zázemí Frankfurtu, moderní obchodní a kancelářské centrum s městskými parky a dobrou dopravní dostupností
-1805. Kelkheim (Taunus) – významné město Main-Taunus-Kreis s historickými částmi, klášterem Kelkheim-Münster, zeleným okolím a přístupem do přírody Taunusu
+1805. Kelkheim (Taunus) – významné město Main-Taunus-Kreis s historickými částmi, klášterem Kelkheim-Münster, zeleným okolím a přístupem do přírody Taunusu — PSČ
 1806. Wiesbaden – samostatné statutární město a hlavní město Hesenska, významné lázeňské centrum s Kurhausem, historickým centrem, Nerobergem a reprezentativní architekturou
 1807. Gießen – Universitätsstadt, Kreisstadt a Stadt mit Sonderstatus im Regierungsbezirk Gießen, významné univerzitní a regionální centrum s Mathematikum, historickým jádrem a polohou na řece Lahn
 1808. Pohlheim – druhé největší město Landkreis Gießen, známé jako Limesstadt díky stopám římského Limes UNESCO, historickým místním částem a zelenému okolí
-1809. Lich – třetí největší město Landkreis Gießen, historické centrum s hrázděnými domy, zámkem Lich, klášterem Arnsburg a malebnou krajinou Gießener Land
+1809. Lich – třetí největší město Landkreis Gießen, historické centrum s hrázděnými domy, zámkem Lich, klášterem Arnsburg a malebnou krajinou Gießener Land — PSČ
 1810. Wetzlar – Kreisstadt a Stadt mit Sonderstatus Lahn-Dill-Kreis, historické město na řece Lahn s malebným hrázděným starým městem, dómem, Alte Lahnbrücke a průmyslovou i optickou tradicí
 1811. Dillenburg – druhé největší město Lahn-Dill-Kreis, Oranienstadt s historickým centrem, Wilhelmsturm, zámkem a významnou vazbou na rod Nassau-Oranien
-1812. Herborn – třetí největší město Lahn-Dill-Kreis, malebné historické centrum s hrázděnými domy, renesanční radnicí, zámkem a tradicí univerzitního města
+1812. Herborn – třetí největší město Lahn-Dill-Kreis, malebné historické centrum s hrázděnými domy, renesanční radnicí, zámkem a tradicí univerzitního města — PSČ
 1813. Limburg an der Lahn – Kreisstadt Landkreis Limburg-Weilburg, historické město s románským dómem sv. Jiří, hrázděným starým městem a malebnou polohou nad řekou Lahn
 1814. Bad Camberg – druhé největší město Landkreis Limburg-Weilburg, tradiční Kneippovy lázně s historickým hrázděným centrem, lázeňským parkem a dominantou Kreuzkapelle
-1815. Weilburg – třetí největší město Landkreis Limburg-Weilburg, barokní rezidenční město s impozantním zámkem, historickým centrem na skalním ostrohu a polohou v údolí řeky Lahn
+1815. Weilburg – třetí největší město Landkreis Limburg-Weilburg, barokní rezidenční město s impozantním zámkem, historickým centrem na skalním ostrohu a polohou v údolí řeky Lahn — PSČ
 1816. Marburg – Kreisstadt Landkreis Marburg-Biedenkopf a Stadt mit Sonderstatus, univerzitní město s mimořádně zachovalým historickým centrem, Landgrafenschloss, kostelem sv. Alžběty a malebnou polohou nad řekou Lahn
 1817. Biedenkopf – druhé významné město Landkreis Marburg-Biedenkopf, historické centrum s hrázděnými domy, hradem Biedenkopf a polohou v zalesněném údolí horní Lahny
-1818. Kirchhain – další významné město Landkreis Marburg-Biedenkopf, historické tržiště, kostel sv. Michaela a poloha v úrodné oblasti Amöneburger Becken
+1818. Kirchhain – další významné město Landkreis Marburg-Biedenkopf, historické tržiště, kostel sv. Michaela a poloha v úrodné oblasti Amöneburger Becken — PSČ
 1819. Lauterbach (Hessen) – Kreisstadt Vogelsbergkreis, historické centrum s hrázděnými domy, tržištěm a kostelem Stadtkirche, regionální kulturní a správní centrum v krajině Vogelsbergu
 1820. Alsfeld – největší město Vogelsbergkreis, mimořádně zachovalé hrázděné staré město s historickou radnicí, tržištěm a památkovým centrem
-1821. Schotten – třetí největší město Vogelsbergkreis, historické centrum s kostelem Liebfrauenkirche a přístupem k přírodním scenériím Vogelsbergu, Hoherodskopfu a jezeru Niddastausee
+1821. Schotten – třetí největší město Vogelsbergkreis, historické centrum s kostelem Liebfrauenkirche a přístupem k přírodním scenériím Vogelsbergu, Hoherodskopfu a jezeru Niddastausee — PSČ
 1822. Bad Hersfeld – Kreisstadt Landkreis Hersfeld-Rotenburg, historické centrum s románskou Stiftsruine, každoročními Hersfelder Festspielen a významnou polohou na dopravním uzlu středního Německa
 1823. Bebra – druhé největší město Landkreis Hersfeld-Rotenburg, železniční uzel s historickou železniční tradicí, muzeem a polohou v údolí řeky Fuldy
-1824. Rotenburg an der Fulda – třetí největší město Landkreis Hersfeld-Rotenburg, malebné hrázděné historické centrum, zámek Landgrafenschloss a poloha na řece Fulda
+1824. Rotenburg an der Fulda – třetí největší město Landkreis Hersfeld-Rotenburg, malebné hrázděné historické centrum, zámek Landgrafenschloss a poloha na řece Fulda — PSČ
 1825. Kassel – samostatné statutární město a centrum Regierungsbezirk Kassel, kulturní město s Bergpark Wilhelmshöhe UNESCO, Herkulesem, zámkem a významnými muzei
 1826. Baunatal – největší město Landkreis Kassel, průmyslové a regionální centrum s Volkswagenwerk, městskými parky a dobrou dostupností do Kasselu
 1827. Vellmar – druhé největší město Landkreis Kassel, zelené příměstské centrum severně od Kasselu s rekreačními plochami podél řeky Ahne a městským parkem Ahnepark
 1828. Homberg (Efze) – Kreisstadt Schwalm-Eder-Kreis, historické centrum s hrázděnými domy, tržištěm, kostelem sv. Marie a polohou v údolí řeky Efze
 1829. Schwalmstadt – největší město Schwalm-Eder-Kreis, regionální centrum vzniklé spojením historických měst Treysa a Ziegenhain, s hrázděným centrem Treysa a vodním zámkem Ziegenhain
-1830. Fritzlar – druhé největší město Schwalm-Eder-Kreis, významné historické město s románskou katedrálou sv. Petra, hrázděným tržištěm a středověkými hradbami
+1830. Fritzlar – druhé největší město Schwalm-Eder-Kreis, významné historické město s románskou katedrálou sv. Petra, hrázděným tržištěm a středověkými hradbami — PSČ
 1831. Korbach – Kreisstadt Waldeck-Frankenberg, historické hanzovní město s hrázděným starým jádrem, gotickým kostelem sv. Kiliána a zámkem Schloss Korbach
 1832. Frankenberg (Eder) – druhé největší město Waldeck-Frankenberg, proslulé hrázděnou radnicí s deseti věžičkami, historickým tržištěm a polohou u řeky Eder
-1833. Bad Wildungen – třetí největší město Waldeck-Frankenberg, významné lázeňské centrum s historickým starým městem, lázeňskými parky a blízkostí národního parku Kellerwald-Edersee
+1833. Bad Wildungen – třetí největší město Waldeck-Frankenberg, významné lázeňské centrum s historickým starým městem, lázeňskými parky a blízkostí národního parku Kellerwald-Edersee — PSČ
 1834. Eschwege – Kreisstadt Werra-Meißner-Kreis, historické centrum s hrázděnými domy, tržištěm, zámkem Landgrafenschloss a malebnou polohou na řece Werra
 1835. Witzenhausen – druhé největší město Werra-Meißner-Kreis, historické hrázděné centrum, univerzitní a zemědělská tradice, známé také jako město třešní
-1836. Sontra – třetí významné město Werra-Meißner-Kreis, historické centrum s hrázděnými domy a kostelem sv. Jiří, obklopené kopcovitou krajinou východního Hesenska
+1836. Sontra – třetí významné město Werra-Meißner-Kreis, historické centrum s hrázděnými domy a kostelem sv. Jiří, obklopené kopcovitou krajinou východního Hesenska — PSČ
 1837. Saarland – nejmenší německá spolková země na západě Německa, s hlavním městem Saarbrücken, průmyslovou a francouzsko-německou historií, památkami UNESCO Völklinger Hütte a přírodní krajinou údolí Sáry, Saarschleife a Hunsrücku
 1838. Merzig – Kreisstadt Landkreis Merzig-Wadern, největší sídlo okresu s historickým centrem na řece Saar, románským kostelem St. Peter a významnou správní i regionální funkcí
 1839. Losheim am See – největší další obec Landkreis Merzig-Wadern, významné regionální centrum s přibližně 16,5 tisíci obyvateli, polohou v přírodním parku Saar-Hunsrück a jezerem Losheimer Stausee
-1840. Wadern – druhé největší další město Landkreis Merzig-Wadern, historické regionální centrum s přibližně 16,5 tisíci obyvateli, hradem Dagstuhl a polohou u Schwarzwälder Hochwald
+1840. Wadern – druhé největší další město Landkreis Merzig-Wadern, historické regionální centrum s přibližně 16,5 tisíci obyvateli, hradem Dagstuhl a polohou u Schwarzwälder Hochwald — PSČ
 1841. Neunkirchen – Kreisstadt Landkreis Neunkirchen, největší město okresu a významné průmyslové i kulturní centrum Sárska
 1842. Eppelborn – nejlidnatější obec Landkreis Neunkirchen po Kreisstadt, regionální centrum s venkovským charakterem a historickými místními částmi
-1843. Illingen – třetí největší obec Landkreis Neunkirchen, regionální centrum v severní části okresu s historickým jádrem a okolní přírodou
+1843. Illingen – třetí největší obec Landkreis Neunkirchen, regionální centrum v severní části okresu s historickým jádrem a okolní přírodou — PSČ
 1844. Saarlouis – Kreisstadt Landkreis Saarlouis, historické pevnostní město na řece Saar s barokním centrem a významnou regionální funkcí
 1845. Dillingen/Saar – druhé největší město Landkreis Saarlouis, průmyslové a regionální centrum na soutoku řek Saar a Prims
-1846. Lebach – třetí největší město Landkreis Saarlouis, regionální centrum v srdci Sárska s historickým jádrem a okolní zelenou krajinou
+1846. Lebach – třetí největší město Landkreis Saarlouis, regionální centrum v srdci Sárska s historickým jádrem a okolní zelenou krajinou — PSČ
 1847. Homburg – Kreisstadt Saarpfalz-Kreis, historické centrum s tržištěm a římským dědictvím, významné zdravotnické, univerzitní a regionální centrum
 1848. St. Ingbert – největší další město Saarpfalz-Kreis, historické průmyslové a kulturní centrum na západě okresu
-1849. Blieskastel – třetí největší město Saarpfalz-Kreis, barokní historické centrum a brána do biosférické rezervace Bliesgau
+1849. Blieskastel – třetí největší město Saarpfalz-Kreis, barokní historické centrum a brána do biosférické rezervace Bliesgau — PSČ
 1850. St. Wendel – Kreisstadt Landkreis St. Wendel, historické centrum s bazilikou, tržištěm a významnou regionální funkcí v severním Sársku
 1851. Tholey – největší další obec Landkreis St. Wendel, známá benediktinským opatstvím a bazilikou sv. Mauritius i polohou pod vrchem Schaumberg
-1852. Marpingen – druhá největší další obec Landkreis St. Wendel, regionální centrum s poutním místem Härtelwald a venkovskou krajinou
+1852. Marpingen – druhá největší další obec Landkreis St. Wendel, regionální centrum s poutním místem Härtelwald a venkovskou krajinou — PSČ
 1853. Saarbrücken – Verwaltungssitz Regionalverband Saarbrücken a hlavní město Sárska, historické centrum, barokní Ludwigskirche a významná francouzsko-německá kulturní metropole
 1854. Völklingen – druhé největší sídlo Regionalverband Saarbrücken, známé průmyslovým areálem Völklinger Hütte zapsaným na seznamu UNESCO
-1855. Heusweiler – třetí nejlidnatější obec Regionalverband Saarbrücken, regionální centrum s historickými místními částmi a dobrým dopravním napojením
+1855. Heusweiler – třetí nejlidnatější obec Regionalverband Saarbrücken, regionální centrum s historickými místními částmi a dobrým dopravním napojením — PSČ
 1856. Rheinland-Pfalz – spolková země na západě Německa s údolím Rýna a Mosely, historickými městy Mainz, Trier a Koblenz, hrady, vinicemi a přírodními oblastmi Eifel, Hunsrück a Pfälzerwald
 1857. Bad Neuenahr-Ahrweiler – Kreisstadt Landkreis Ahrweiler, dvojměstí s lázeňskou tradicí, historickým centrem a vinicemi v údolí Ahr
 1858. Remagen – druhé největší město Landkreis Ahrweiler, historické město na Rýně známé mostem Ludendorffbrücke a římským dědictvím
-1859. Sinzig – třetí největší město Landkreis Ahrweiler, historické centrum u Rýna s románskou bazilikou sv. Petra a přírodními oblastmi kolem ústí Ahr
+1859. Sinzig – třetí největší město Landkreis Ahrweiler, historické centrum u Rýna s románskou bazilikou sv. Petra a přírodními oblastmi kolem ústí Ahr — PSČ
 1860. Altenkirchen (Westerwald) – Kreisstadt Landkreis Altenkirchen, historické správní centrum Westerwaldu s tržištěm a kostelem sv. Jakuba
 1861. Betzdorf – největší město Landkreis Altenkirchen, železniční a regionální centrum v údolí Sieg
-1862. Wissen – druhé největší město Landkreis Altenkirchen, historické město na řece Sieg a centrum severní části Westerwaldu
+1862. Wissen – druhé největší město Landkreis Altenkirchen, historické město na řece Sieg a centrum severní části Westerwaldu — PSČ
 1863. Bad Dürkheim – Kreisstadt Landkreis Bad Dürkheim, známé lázeňské město na Německé vinné stezce s historickým centrem a ruinami opatství Limburg
 1864. Grünstadt – největší další město Landkreis Bad Dürkheim, historické regionální centrum v oblasti Pfälzerwald a vinic
-1865. Haßloch – druhá největší další obec Landkreis Bad Dürkheim, významné sídlo v oblasti Vorderpfalz s historickým jádrem a rekreačním parkem
+1865. Haßloch – druhá největší další obec Landkreis Bad Dürkheim, významné sídlo v oblasti Vorderpfalz s historickým jádrem a rekreačním parkem — PSČ
 1866. Bad Kreuznach – Kreisstadt Landkreis Bad Kreuznach, lázeňské město na řece Nahe s historickým centrem, mostními domy a vinicemi
 1867. Kirn – největší další město Landkreis Bad Kreuznach, historické centrum v údolí Nahe s hradem Kyrburg a vinařskou tradicí
-1868. Meisenheim – druhé největší další město Landkreis Bad Kreuznach, zachovalé historické město s hrázděnými domy a středověkým půdorysem
+1868. Meisenheim – druhé největší další město Landkreis Bad Kreuznach, zachovalé historické město s hrázděnými domy a středověkým půdorysem — PSČ
 1869. Wittlich – Kreisstadt Landkreis Bernkastel-Wittlich, historické centrum v oblasti Mosely s tržištěm, kostely a vinařskou krajinou
 1870. Bernkastel-Kues – největší další město Landkreis Bernkastel-Wittlich, známé hrázděným starým městem, vinařstvím a polohou na Mosele
-1871. Traben-Trarbach – druhé největší další město Landkreis Bernkastel-Wittlich, secesní architekturou, historickými vinnými sklepy a malebnou polohou na Mosele
+1871. Traben-Trarbach – druhé největší další město Landkreis Bernkastel-Wittlich, secesní architekturou, historickými vinnými sklepy a malebnou polohou na Mosele — PSČ
 1872. Birkenfeld – Kreisstadt Landkreis Birkenfeld, historické správní centrum na horní Nahe s hradem a starým městem
 1873. Idar-Oberstein – největší město Landkreis Birkenfeld, proslulé tradicí drahokamů, muzeem minerálů a hradem Oberstein
-1874. Baumholder – druhé největší další město Landkreis Birkenfeld, historické městečko na okraji Hunsrücku a regionální centrum Verbandsgemeinde
+1874. Baumholder – druhé největší další město Landkreis Birkenfeld, historické městečko na okraji Hunsrücku a regionální centrum Verbandsgemeinde — PSČ
 1875. Cochem – Kreisstadt Landkreis Cochem-Zell, historické město na Mosele s proslulým hradem Reichsburg, starým centrem a významnou turistickou i správní funkcí
 1876. Zell (Mosel) – největší město Landkreis Cochem-Zell po Kreisstadt, historické vinařské centrum na Mosele známé vínem Zeller Schwarze Katz
-1877. Kaisersesch – druhé největší další město Landkreis Cochem-Zell, regionální centrum v Eifelu s historickým jádrem a dobrou polohou mezi Moselou a vulkanickou krajinou
+1877. Kaisersesch – druhé největší další město Landkreis Cochem-Zell, regionální centrum v Eifelu s historickým jádrem a dobrou polohou mezi Moselou a vulkanickou krajinou — PSČ
 1878. Kirchheimbolanden – Kreisstadt Donnersbergkreis, historické centrum s renesančním zámkem, tržištěm a významnou správní funkcí v severní části Falce
 1879. Eisenberg (Pfalz) – nejlidnatější město Donnersbergkreis, regionální centrum s historickým jádrem a polohou u okraje přírodního parku Pfälzerwald
-1880. Rockenhausen – třetí nejlidnatější město Donnersbergkreis, historické centrum v údolí Alsenz s muzei, regionálními službami a okolní krajinou Donnersbergu
+1880. Rockenhausen – třetí nejlidnatější město Donnersbergkreis, historické centrum v údolí Alsenz s muzei, regionálními službami a okolní krajinou Donnersbergu — PSČ
 1881. Bitburg – Kreisstadt Eifelkreis Bitburg-Prüm, historické centrum s radnicí a tržištěm, pivovarnickou tradicí a významnou regionální funkcí v jižní Eifeli
 1882. Prüm – druhé největší město Eifelkreis Bitburg-Prüm, historické centrum s benediktinským opatstvím a bazilikou sv. Salvátora, obklopené krajinou Eifelu
-1883. Speicher – třetí největší město Eifelkreis Bitburg-Prüm, historické regionální centrum v údolí Kyll s tradiční keramikou a polohou v jižní Eifeli
+1883. Speicher – třetí největší město Eifelkreis Bitburg-Prüm, historické regionální centrum v údolí Kyll s tradiční keramikou a polohou v jižní Eifeli — PSČ
 1884. Germersheim – Kreisstadt Landkreis Germersheim, historické pevnostní město na Rýně s barokním půdorysem, muzeem a významnou regionální funkcí
 1885. Wörth am Rhein – druhé největší město Landkreis Germersheim, průmyslové a přístavní centrum na Rýně s rozsáhlou říční krajinou
-1886. Kandel – třetí nejlidnatější město Landkreis Germersheim, historické regionální centrum v jižní Falci s tržištěm a okolní zemědělskou krajinou
+1886. Kandel – třetí nejlidnatější město Landkreis Germersheim, historické regionální centrum v jižní Falci s tržištěm a okolní zemědělskou krajinou — PSČ
 1887. Kaiserslautern – samostatné město (kreisfreie Stadt) a správní centrum regionu Westpfalz, významné historické a univerzitní město s průmyslovou tradicí, stadionem Fritz-Walter a blízkostí Pfälzerwaldu
 1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce
 1889. Bruchmühlbach-Miesau – druhá nejlidnatější obec Landkreis Kaiserslautern, regionální sídlo s dopravním napojením a okolní krajinou Westrichu
-1890. Ramstein-Miesenbach – třetí největší město Landkreis Kaiserslautern, regionální centrum u letecké základny Ramstein s historickým jádrem a významným dopravním napojením
+1890. Ramstein-Miesenbach – třetí největší město Landkreis Kaiserslautern, regionální centrum u letecké základny Ramstein s historickým jádrem a významným dopravním napojením — PSČ
 1891. Kusel – Kreisstadt Landkreis Kusel, historické správní centrum západní Falce s tržištěm, muzeem a okolní krajinou
 1892. Schönenberg-Kübelberg – největší další obec Landkreis Kusel, regionální centrum v oblasti Westrichu s historickými místními částmi
-1893. Waldmohr – druhá největší další obec Landkreis Kusel, regionální sídlo poblíž hranice Sárska s okolní venkovskou krajinou
+1893. Waldmohr – druhá největší další obec Landkreis Kusel, regionální sídlo poblíž hranice Sárska s okolní venkovskou krajinou — PSČ
 1894. Mainz – hlavní město Rheinland-Pfalz a samostatné město (kreisfreie Stadt), historické centrum na Rýně s katedrálou, římským dědictvím a významnou kulturní i univerzitní funkcí
 1895. Ingelheim am Rhein – Kreisstadt Landkreis Mainz-Bingen, historické město známé císařským palácem Karla Velikého, vinařstvím a polohou na Rýně
 1896. Bingen am Rhein – největší další město Landkreis Mainz-Bingen, historické město na soutoku Rýna a Nahe s památkami UNESCO v údolí Horního středního Rýna
-1897. Nieder-Olm – druhé největší další město Landkreis Mainz-Bingen, rostoucí regionální centrum v Rheinhessenu s vinařskou tradicí
+1897. Nieder-Olm – druhé největší další město Landkreis Mainz-Bingen, rostoucí regionální centrum v Rheinhessenu s vinařskou tradicí — PSČ
 1898. Koblenz – samostatné město (kreisfreie Stadt) a správní sídlo Landkreis Mayen-Koblenz, významné historické město na soutoku Rýna a Mosely s Deutsches Eck, pevností Ehrenbreitstein a rozsáhlým historickým centrem
 1899. Andernach – největší město Landkreis Mayen-Koblenz, historické město na Rýně známé městskými hradbami, kulatou věží a římským dědictvím
-1900. Mayen – druhé největší město Landkreis Mayen-Koblenz, historické centrum s hradem Genovevaburg, tržištěm a tradicí výroby čedičových kamenů
-1901. Bendorf – třetí největší město Landkreis Mayen-Koblenz, historické město na Rýně známé zámkem Sayn, zámeckým parkem a průmyslovou tradicí
+1900. Mayen – druhé největší město Landkreis Mayen-Koblenz, historické centrum s hradem Genovevaburg, tržištěm a tradicí výroby čedičových kamenů — PSČ
+1901. Bendorf – třetí největší město Landkreis Mayen-Koblenz, historické město na Rýně známé zámkem Sayn, zámeckým parkem a průmyslovou tradicí — PSČ
 1902. Neuwied – Kreisstadt Landkreis Neuwied, velké město na Rýně známé jako Deichstadt, s historickým centrem, nábřežím a významnou průmyslovou i regionální funkcí
 1903. Asbach – nejlidnatější obec Landkreis Neuwied po Kreisstadt, regionální centrum severního Westerwaldu s historickým jádrem a správní funkcí Verbandsgemeinde
 1904. Neustadt (Wied) – druhá nejlidnatější obec Landkreis Neuwied po Kreisstadt, rozptýlené regionální centrum v údolí Wied s okolní přírodou Westerwaldu
 1905. Simmern/Hunsrück – Kreisstadt Rhein-Hunsrück-Kreis, historické správní centrum Hunsrücku s historickým jádrem, tržištěm a regionální funkcí
 1906. Boppard – největší město Rhein-Hunsrück-Kreis, historické město na Rýně s promenádou, římskými památkami a polohou v údolí Horního středního Rýna
-1907. Kastellaun – druhé největší město Rhein-Hunsrück-Kreis, historické centrum Hunsrücku s hradem, starým městem a okolní přírodou
+1907. Kastellaun – druhé největší město Rhein-Hunsrück-Kreis, historické centrum Hunsrücku s hradem, starým městem a okolní přírodou — PSČ
 1908. Bad Ems – Kreisstadt Rhein-Lahn-Kreis, lázeňské město v údolí Lahn s historickou architekturou, promenádou a tradicí evropského lázeňství
 1909. Lahnstein – největší město Rhein-Lahn-Kreis, historické město na soutoku Rýna a Lahn s hradem Lahneck a starým centrem
-1910. Diez – druhé největší město Rhein-Lahn-Kreis, historické město na Lahn s hradem Oranienstein, zámkem a zachovalým centrem
+1910. Diez – druhé největší město Rhein-Lahn-Kreis, historické město na Lahn s hradem Oranienstein, zámkem a zachovalým centrem — PSČ
 1911. Ludwigshafen am Rhein – samostatné město (kreisfreie Stadt) a správní sídlo Rhein-Pfalz-Kreis, významné průmyslové a kulturní centrum na Rýně s rozsáhlou městskou promenádou a muzeem Wilhelm-Hack
 1912. Schifferstadt – největší město Rhein-Pfalz-Kreis, historické centrum známé nálezem Zlatého klobouku z doby bronzové a regionálními službami
 1913. Mutterstadt – druhá největší samostatná obec Rhein-Pfalz-Kreis, významné regionální centrum Vorderpfalz s historickým jádrem a zemědělskou tradicí
-1914. Limburgerhof – třetí největší samostatná obec Rhein-Pfalz-Kreis, moderní sídlo s parkem, historií zemědělského výzkumu a dobrou dostupností do metropolitní oblasti Rhein-Neckar
+1914. Limburgerhof – třetí největší samostatná obec Rhein-Pfalz-Kreis, moderní sídlo s parkem, historií zemědělského výzkumu a dobrou dostupností do metropolitní oblasti Rhein-Neckar — PSČ
 1915. Landau in der Pfalz – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südliche Weinstraße, historické centrum na Německé vinné stezce s pevnostními prvky, tržištěm a vinařskou tradicí
 1916. Herxheim bei Landau/Pfalz – největší obec Landkreis Südliche Weinstraße, významné regionální centrum s historickými místními částmi a archeologickým dědictvím
 1917. Bad Bergzabern – druhé největší město Landkreis Südliche Weinstraße, lázeňské centrum na jižní Německé vinné stezce s historickým jádrem a zámkem
-1918. Annweiler am Trifels – třetí největší město Landkreis Südliche Weinstraße, historické město pod hradem Trifels s malebným centrem a polohou u Pfälzerwaldu
+1918. Annweiler am Trifels – třetí největší město Landkreis Südliche Weinstraße, historické město pod hradem Trifels s malebným centrem a polohou u Pfälzerwaldu — PSČ
 1919. Pirmasens – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südwestpfalz, historické centrum obuvnického průmyslu s Dynamikum Science Center a okolní krajinou Pfälzerwaldu
 1920. Rodalben – největší město Landkreis Südwestpfalz, regionální centrum u řeky Rodalb s historickým jádrem a přístupem do přírodního parku Pfälzerwald
 1921. Contwig – největší obec Landkreis Südwestpfalz po Rodalben, regionální sídlo v oblasti Zweibrücken-Land s venkovským charakterem a dobrou dostupností
