@@ -1,5 +1,5 @@
 {
-  "registry_version": 1262,
+  "registry_version": 1263,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51085,6 +51085,57 @@
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na soutoku Ilm a Gerolsbachu a křižovatce obchodních cest. První zmínky z 12. století; tržní práva doložena 1197. Hauptplatz (asi 300 m) je historickým obchodním centrem s trhy, pivovary, hostinci a tradičními řemesly. Radnice byla postavena 1865–1868 v novogotice, věž vysoká 39,02 m; městský kostel St. Johannes Baptist byl po požáru 1388 přestavěn pozdně goticky a dokončen 1409, později barokně upraven. Mapový bod Hauptplatz 48.5298, 11.5077, zoom 16. Hero photo: Hauptplatz Pfaffenhofen an der Ilm.jpg, Derbrauni, Wikimedia Commons CC BY 4.0. Zdroje: oficiální Stadt Pfaffenhofen, městské dějiny, Hauptplatz, Rathaus a Stadtpfarrkirche.",
       "created_from": "SEO_SEQUENCE.md item 1164; seven-language city landing page"
+    },
+    {
+      "id": "de-wasserburg-am-inn",
+      "name": "Wasserburg am Inn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wasserburg-am-inn",
+      "source_file": "seo-pages/places/germany/wasserburg-am-inn.js",
+      "coordinates": {
+        "lat": 48.061,
+        "lon": 12.232
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wasserburg am Inn",
+        "de": "Wasserburg am Inn",
+        "en": "Wasserburg am Inn",
+        "es": "Wasserburg am Inn",
+        "fr": "Wasserburg am Inn",
+        "it": "Wasserburg am Inn",
+        "nl": "Wasserburg am Inn"
+      },
+      "aliases": [
+        "Wasserburg am Inn",
+        "Wasserburg",
+        "Wasserburg, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.wasserburg.de/fileadmin/Dateien/Dateien/Wasserburg/Tourismus_Freizeit/Prospekte/flyer_stadt_english_kom.pdf",
+        "https://www.inn-salzach.com/wasserburg-a-inn",
+        "https://www.chiemsee-alpenland.de/entdecken/region/alle-orte/wasserburg-a.inn-7859a769a3",
+        "https://bavaria.travel/stories/wasserburg-sightseeing/",
+        "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Altstadt_von_Wasserburg-9.jpg"
+      ],
+      "editorial_notes": "Historické město v Horním Bavorsku na poloostrově téměř obklopeném řekou Inn. Zachované historické centrum s pastelovými měšťanskými domy, arkádami, úzkými uličkami a architekturou Inn-Salzach. Brucktor je poprvé písemně doloženo roku 1339; Wasserburg byl od roku 1247 v držení Wittelsbachů a díky Inn fungoval jako významný obchodní přístav a překladiště pro Mnichov. Reprezentativní mapový bod starého města/Marienplatz 48.0610,12.2320, zoom 16. Hero photo: Blick auf die Altstadt von Wasserburg-9.jpg, Rufus46, Wikimedia Commons CC BY-SA 3.0. Zdroje: městský turistický flyer, Inn-Salzach Tourismus, Chiemsee-Alpenland, Bavaria Tourism a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1170; seven-language city landing page"
     }
   ],
   "version": 1256
