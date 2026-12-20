@@ -5,7 +5,7 @@
       {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/cs/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -13,7 +13,7 @@
       {
         "id": "de-landau-an-der-isar",
         "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
+        "route": "/cs/places/germany/landau-an-der-isar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -21,7 +21,15 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/cs/places/germany/vilshofen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/cs/places/germany/zwiesel",
         "country_code": "DE",
         "type": "city",
         "distance_km": 28
@@ -29,7 +37,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/cs/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -37,7 +45,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/cs/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
@@ -45,7 +53,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/cs/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -53,25 +61,17 @@
       {
         "id": "de-pfarrkirchen",
         "name": "Pfarrkirchen",
-        "route": "/places/germany/pfarrkirchen",
+        "route": "/cs/places/germany/pfarrkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-passau",
-        "name": "Pasov",
-        "route": "/places/germany/passau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "de": [
       {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/de/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -79,7 +79,7 @@
       {
         "id": "de-landau-an-der-isar",
         "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
+        "route": "/de/places/germany/landau-an-der-isar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -87,7 +87,15 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/de/places/germany/vilshofen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/de/places/germany/zwiesel",
         "country_code": "DE",
         "type": "city",
         "distance_km": 28
@@ -95,7 +103,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/de/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -103,7 +111,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Markt Eisenstein",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/de/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
@@ -111,7 +119,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/de/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -119,25 +127,17 @@
       {
         "id": "de-pfarrkirchen",
         "name": "Pfarrkirchen",
-        "route": "/places/germany/pfarrkirchen",
+        "route": "/de/places/germany/pfarrkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-passau",
-        "name": "Passau",
-        "route": "/places/germany/passau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "en": [
       {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/en/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -145,7 +145,7 @@
       {
         "id": "de-landau-an-der-isar",
         "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
+        "route": "/en/places/germany/landau-an-der-isar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -153,7 +153,15 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen on the Danube",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/en/places/germany/vilshofen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/en/places/germany/zwiesel",
         "country_code": "DE",
         "type": "city",
         "distance_km": 28
@@ -161,7 +169,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/en/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -169,7 +177,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/en/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
@@ -177,7 +185,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/en/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -185,25 +193,17 @@
       {
         "id": "de-pfarrkirchen",
         "name": "Pfarrkirchen",
-        "route": "/places/germany/pfarrkirchen",
+        "route": "/en/places/germany/pfarrkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-passau",
-        "name": "Passau",
-        "route": "/places/germany/passau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "es": [
       {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/es/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -211,7 +211,7 @@
       {
         "id": "de-landau-an-der-isar",
         "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
+        "route": "/es/places/germany/landau-an-der-isar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -219,7 +219,15 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen an der Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/es/places/germany/vilshofen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/es/places/germany/zwiesel",
         "country_code": "DE",
         "type": "city",
         "distance_km": 28
@@ -227,7 +235,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/es/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -235,7 +243,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/es/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
@@ -243,7 +251,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/es/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -251,25 +259,17 @@
       {
         "id": "de-pfarrkirchen",
         "name": "Pfarrkirchen",
-        "route": "/places/germany/pfarrkirchen",
+        "route": "/es/places/germany/pfarrkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-passau",
-        "name": "Passau",
-        "route": "/places/germany/passau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "fr": [
       {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/fr/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -277,7 +277,7 @@
       {
         "id": "de-landau-an-der-isar",
         "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
+        "route": "/fr/places/germany/landau-an-der-isar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -285,7 +285,15 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen-sur-le-Danube",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/fr/places/germany/vilshofen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/fr/places/germany/zwiesel",
         "country_code": "DE",
         "type": "city",
         "distance_km": 28
@@ -293,7 +301,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/fr/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -301,7 +309,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/fr/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
@@ -309,7 +317,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/fr/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -317,25 +325,17 @@
       {
         "id": "de-pfarrkirchen",
         "name": "Pfarrkirchen",
-        "route": "/places/germany/pfarrkirchen",
+        "route": "/fr/places/germany/pfarrkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-passau",
-        "name": "Passau",
-        "route": "/places/germany/passau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "it": [
       {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/it/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -343,7 +343,7 @@
       {
         "id": "de-landau-an-der-isar",
         "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
+        "route": "/it/places/germany/landau-an-der-isar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -351,7 +351,15 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen sul Danubio",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/it/places/germany/vilshofen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/it/places/germany/zwiesel",
         "country_code": "DE",
         "type": "city",
         "distance_km": 28
@@ -359,7 +367,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/it/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -367,7 +375,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/it/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
@@ -375,7 +383,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/it/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -383,25 +391,17 @@
       {
         "id": "de-pfarrkirchen",
         "name": "Pfarrkirchen",
-        "route": "/places/germany/pfarrkirchen",
+        "route": "/it/places/germany/pfarrkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-passau",
-        "name": "Passau",
-        "route": "/places/germany/passau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "nl": [
       {
         "id": "de-regen",
         "name": "Regen",
-        "route": "/places/germany/regen",
+        "route": "/nl/places/germany/regen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -409,7 +409,7 @@
       {
         "id": "de-landau-an-der-isar",
         "name": "Landau an der Isar",
-        "route": "/places/germany/landau-an-der-isar",
+        "route": "/nl/places/germany/landau-an-der-isar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -417,7 +417,15 @@
       {
         "id": "de-vilshofen-an-der-donau",
         "name": "Vilshofen aan de Donau",
-        "route": "/places/germany/vilshofen-an-der-donau",
+        "route": "/nl/places/germany/vilshofen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/nl/places/germany/zwiesel",
         "country_code": "DE",
         "type": "city",
         "distance_km": 28
@@ -425,7 +433,7 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/nl/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -433,7 +441,7 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/nl/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
@@ -441,7 +449,7 @@
       {
         "id": "de-freyung",
         "name": "Freyung",
-        "route": "/places/germany/freyung",
+        "route": "/nl/places/germany/freyung",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -449,18 +457,10 @@
       {
         "id": "de-pfarrkirchen",
         "name": "Pfarrkirchen",
-        "route": "/places/germany/pfarrkirchen",
+        "route": "/nl/places/germany/pfarrkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "de-passau",
-        "name": "Passau",
-        "route": "/places/germany/passau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ]
   }
