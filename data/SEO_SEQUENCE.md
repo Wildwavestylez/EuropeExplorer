@@ -1330,7 +1330,7 @@ První společně potvrzené destinace v pořadí výroby:
 1321. Wallfahrtskirche Bogenberg – významný poutní kostel na výrazném návrší nad Dunajem s dlouhou mariánskou tradicí — PSČ
 1322. Klosterkirche Oberalteich – monumentální barokní klášterní kostel bývalého benediktinského opatství u Bogenu — PSČ
 1323. Amberg – samostatné historické město Horní Falce s mimořádně zachovalým středověkým centrem, městskými hradbami a gotickou architekturou — HOTOVO
-1324. Sulzbach-Rosenberg – historické hornické a správní centrum Horní Falce se zachovalým starým městem a výrazným zámeckým areálem
+1324. Sulzbach-Rosenberg – historické hornické a správní centrum Horní Falce se zachovalým starým městem a výrazným zámeckým areálem — HOTOVO
 1325. Auerbach in der Oberpfalz – historické město na severozápadě okresu s tradičním centrem a kulturním dědictvím místní části Michelfeld — PSČ
 1326. Vilseck – historické město s hradem Dagestein, městskými branami a dochovanými pozůstatky opevnění — PSČ
 1327. Hirschau – historické město spojené s těžbou kaolinu a charakteristickou průmyslovou krajinou severovýchodní Horní Falce — PSČ
