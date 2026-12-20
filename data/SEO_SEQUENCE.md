@@ -1299,7 +1299,7 @@ První společně potvrzené destinace v pořadí výroby:
 1290. Hauzenberg – město v Bavorském lese s žulovou historií, tradičním centrem a charakteristickou krajinou — PSČ
 1291. Bad Griesbach im Rottal – historické město v oblasti Rottal s lázeňskou tradicí a venkovským kulturním zázemím — PSČ
 1292. Fürstenzell – historické tržní městečko s výrazným bývalým cisterciáckým klášterním areálem a barokním dědictvím — PSČ
-1293. Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra
+1293. Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra — HOTOVO
 1294. Tittling – historické tržní městečko v Bavorském lese s tradičním centrem a regionální historií — PSČ
 1295. Hutthurm – historické tržní městečko severně od Pasova s tradičním centrem a významem pro okolní venkovskou oblast — PSČ
 1296. Aldersbach – historické tržní městečko s bývalým cisterciáckým Kloster Aldersbach a mimořádnou barokní Asamkirche — PSČ
