@@ -1,5 +1,5 @@
 {
-  "registry_version": 1247,
+  "registry_version": 1248,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49810,7 +49810,58 @@
         "https://commons.wikimedia.org/wiki/File:MiWald_Neunerhaus.jpg"
       ],
       "editorial_notes": "Historické alpské městečko v údolí Isaru v Horním Bavorsku, na staré obchodní cestě přes Alpy, poprvé písemně doložené před více než 900 lety. Bozeńský trh sem v letech 1487–1679 přilákal benátské obchodníky a přinesl rozkvět. Houslař Matthias Klotz se vyučil v Padově a vrátil se roku 1684; jeho tradice dala Mittenwaldu mezinárodní renomé ve výrobě smyčcových nástrojů. Geigenbaumuseum vystavuje přibližně 200 houslí a dalších strunných nástrojů. Obermarkt a historické domy zdobí Lüftlmalerei s biblickými, řemeslnými a tržními motivy; významnou dominantu tvoří barokní kostel St. Peter und Paul. V okolí Karwendel, Kranzberg, Dammkar, Lautersee a Ferchensee. Mapový bod Obermarkt 47.4424, 11.2611, zoom 16. Hero fotografie Neunerhaus Obermarkt 24, autor Bbb, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Alpenwelt Karwendel – Ortsgeschichte, Mittenwald, Geigenbaumuseum; Wikimedia Commons."
+    },
+    {
+      "id": "de-oberammergau",
+      "name": "Oberammergau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberammergau",
+      "source_file": "seo-pages/places/germany/oberammergau.js",
+      "coordinates": {
+        "lat": 47.5981,
+        "lon": 11.0664
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberammergau",
+        "de": "Oberammergau",
+        "en": "Oberammergau",
+        "es": "Oberammergau",
+        "fr": "Oberammergau",
+        "it": "Oberammergau",
+        "nl": "Oberammergau"
+      },
+      "aliases": [
+        "Oberammergau",
+        "Oberammergau, Bavaria, Germany",
+        "Oberammergau, Oberbayern",
+        "Passionsspielort Oberammergau"
+      ],
+      "sources": [
+        "https://www.ammergauer-alpen.de/en/oberammergau/geschichte-des-ortes",
+        "https://www.ammergauer-alpen.de/en/oberammergau/schnitzkunst/All",
+        "https://www.passionsspiele-oberammergau.de/en/play/history",
+        "https://www.passionsspiele-oberammergau.de/en/visit/passion-play-theatre",
+        "https://commons.wikimedia.org/wiki/File:Steinbachergasse_1_bjs120926-02.jpg"
+      ],
+      "editorial_notes": "Významné alpské městečko v údolí Ammeru pod Kofelem, proslulé pašijovými hrami, Lüftlmalerei a řezbářstvím. Obyvatelé podle tradice v roce 1633 složili slib během morové epidemie; první doložené pašijové hry se konaly roku 1634. Od 16. století měli místní řezbáři cechovní pravidla a jejich sakrální výrobky se rozšířily po Evropě. Malíř Franz Seraph Zwinck (1748–1792) patří k charakteristickým tvůrcům místní Lüftlmalerei. Passionstheater stojí na současném místě od roku 1830. Mapový bod historického centra 47.5981, 11.0664, zoom 16. Hero fotografie Steinbachergasse 1, autor Bjs, Wikimedia Commons, CC0 1.0. Zdroje: Ammergauer Alpen – Ortsgeschichte, wood carving; Passionsspiele Oberammergau – history, theatre; Wikimedia Commons."
     }
   ],
-  "version": 1237
+  "version": 1248
 }
