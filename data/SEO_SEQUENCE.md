@@ -1384,7 +1384,7 @@ První společně potvrzené destinace v pořadí výroby:
 1375. Steinerne Brücke – samostatná SEO podstránka Regensburgu — HOTOVO
 1376. Porta Praetoria – samostatná SEO podstránka Regensburgu — PSČ
 1377. Altes Rathaus und Reichssaal – samostatná SEO podstránka Regensburgu — PSČ
-1378. Schloss St. Emmeram / Schloss Thurn und Taxis – samostatná SEO podstránka Regensburgu
+1378. Schloss St. Emmeram / Schloss Thurn und Taxis – samostatná SEO podstránka Regensburgu — HOTOVO
 1379. Goliathhaus – samostatná SEO podstránka Regensburgu — PSČ
 1380. document Neupfarrplatz – samostatná SEO podstránka Regensburgu — PSČ
 1381. Schottenportal St. Jakob – samostatná SEO podstránka Regensburgu — PSČ
