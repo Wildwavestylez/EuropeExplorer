@@ -15,7 +15,7 @@ function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 export async function onRequestGet({params}){
  const lang=String(params.lang||'').toLowerCase()
  if(!LANGS.includes(lang))return new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8'}})
- const t=T[lang],canonical=SITE+'/'+lang+SLUG,countryUrl='/'+lang+'/places/germany',regionUrl='/'+lang+'/places/germany/oberbayern'
+ const t=T[lang],canonical=SITE+'/'+lang+SLUG,countryUrl='/',regionUrl='/'+lang+'/places/germany/oberbayern'
  const alternates=LANGS.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=LANGS.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
  const factCards=t.facts.map(([name,desc])=>'<article class="fact-card"><h3>'+esc(name)+'</h3><p>'+esc(desc)+'</p></article>').join('')
