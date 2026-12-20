@@ -1095,7 +1095,7 @@ První společně potvrzené destinace v pořadí výroby:
 1084. Kloster Fürstenfeld – bývalý cisterciácký klášter s mimořádným barokním kostelem Nanebevzetí Panny Marie a významným kulturním areálem — PSČ
 1085. Garmisch-Partenkirchen – okresní město s historickými centry, olympijskou tradicí a polohou pod Zugspitze — HOTOVO
 1086. Murnau am Staffelsee – historické městečko a kulturní centrum oblasti Blaues Land spojené se skupinou Der Blaue Reiter — HOTOVO
-1087. Mittenwald – alpské městečko s malovanými fasádami, tradicí výroby houslí a horskou kulisou Karwendelu
+1087. Mittenwald – alpské městečko s malovanými fasádami, tradicí výroby houslí a horskou kulisou Karwendelu — HOTOVO
 1088. Oberammergau – světoznámé městečko pašijových her, malovaných domů a tradiční řezbářské tvorby
 1089. Grainau – alpská obec pod Zugspitze a výchozí bod k jezeru Eibsee — PSČ
 1090. Bad Kohlgrub – tradiční lázeňská obec v Ammergauských Alpách s horskou krajinou — PSČ
