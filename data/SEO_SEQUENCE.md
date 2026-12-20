@@ -3018,3 +3018,7 @@ První společně potvrzené destinace v pořadí výroby:
 2963. Gandia
 2964. Alicante
 2965. Elche
+
+2966. Gibraltar
+2967. Ceuta
+2968. Melilla
