@@ -1,5 +1,5 @@
 {
-  "registry_version": 1256,
+  "registry_version": 1257,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50307,6 +50307,56 @@
       ],
       "editorial_notes": "Historické město na jihovýchodním břehu jezera Tegernsee, kulturní centrum údolí díky benediktinskému opatství založenému podle tradice roku 746. Klášter byl zrušen při sekularizaci 1803; roku 1817 bývalý komplex získal bavorský král Max I. Josef jako letní rezidenci, což podpořilo příliv umělců a rozvoj turismu. Farní kostel sv. Quirina je bývalým klášterním kostelem; Museum Tegernseer Tal uchovává více než 850 exponátů v 17 místnostech. Mapový bod historického klášterního centra 47.7077,11.7567 zoom 16. Hero fotografie Klosterkirche Tegernsee 03.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0; stránka souboru a licence ověřeny. Zdroje: Stadt Tegernsee, Tegernsee.com, Museum Tegernseer Tal, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1119; seven-language city landing page"
+    },
+    {
+      "id": "de-schliersee",
+      "name": "Schliersee",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schliersee",
+      "source_file": "seo-pages/places/germany/schliersee.js",
+      "coordinates": {
+        "lat": 47.7362,
+        "lon": 11.8594
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schliersee",
+        "de": "Schliersee",
+        "en": "Schliersee",
+        "es": "Schliersee",
+        "fr": "Schliersee",
+        "it": "Schliersee",
+        "nl": "Schliersee"
+      },
+      "aliases": [
+        "Schliersee",
+        "Schliersee town",
+        "Schliersee, Bavaria, Germany",
+        "Lake Schliersee"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/seen/objekte/schliers.htm",
+        "https://www.schliersee.de/en/so/kultur-lebensart/kirchen/",
+        "https://commons.wikimedia.org/wiki/File:Schliersee_WinterAnsichtA.jpg"
+      ],
+      "editorial_notes": "Bavorské alpské městečko u jezera Schliersee; farní kostel sv. Sixta stojí na místě někdejšího kláštera a barokní stavba vznikla 1712–1715 podle Caspara Cläßla, fresky a štuky vytvořil Johann Baptist Zimmermann. Nedaleká Nikolauskapelle uchovává pozdně gotický křídlový oltář. Ostrov Wörth je veřejně přístupný a od roku 1971 patří Svobodnému státu Bavorsko. Mapový bod města 47.7362,11.8594 zoom 16. Hero fotografie Schliersee WinterAnsichtA.jpg, autor Bbb, Wikimedia Commons, CC BY-SA 3.0; stránka souboru a licence ověřeny.",
+      "created_from": "SEO_SEQUENCE.md item 1121; seven-language city landing page"
     }
   ],
   "version": 1250
