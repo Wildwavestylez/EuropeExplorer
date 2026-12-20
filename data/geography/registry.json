@@ -1,5 +1,5 @@
 {
-  "registry_version": 1302,
+  "registry_version": 1303,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53596,6 +53596,57 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-walhalla",
+      "name": "Walhalla",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/walhalla",
+      "source_file": "seo-pages/places/germany/walhalla.js",
+      "coordinates": {
+        "lat": 49.0301,
+        "lon": 12.2237
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Walhalla",
+        "de": "Walhalla",
+        "en": "Walhalla",
+        "es": "Walhalla",
+        "fr": "Walhalla",
+        "it": "Walhalla",
+        "nl": "Walhalla"
+      },
+      "aliases": [
+        "Walhalla Donaustauf",
+        "Walhalla Regensburg",
+        "Walhalla memorial",
+        "Walhalla Ruhmeshalle",
+        "Walhalla Bavaria"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/walhalla.htm",
+        "https://www.stmwk.bayern.de/kunst-und-kultur/museen/andere-museen/walhalla.html",
+        "https://museen-in-bayern.de/museen/detailseite-museum/walhalla",
+        "https://commons.wikimedia.org/wiki/File:Walhalla_bei_Donaustauf.jpg"
+      ],
+      "editorial_notes": "Samostatná významná landmark destinace nad Dunajem u Donaustaufu, bez mateřské landing page obce; parent_id null a discovery_scope global. Bavorský král Ludvík I. prosazoval památník významným osobnostem německého jazyka po napoleonských válkách; architekt Leo von Klenze položil základní kámen 1830, slavnostní otevření 18. 10. 1842. Inspirace Parthenónem, ale vlastní klasicistní řešení; v interiéru mramorové busty a pamětní desky, původních 96 bust doplňováno od 1962. Reprezentativní bod 49.0301,12.2237, zoom 17. Hero fotografie Walhalla bei Donaustauf.jpg, Freak-Line-Community, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, Bayerisches Staatsministerium für Wissenschaft und Kunst, Museen in Bayern, Wikimedia Commons."
     }
   ],
   "version": 1268
