@@ -52532,6 +52532,57 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-passau-veste-oberhaus",
+      "name": "Passau – Veste Oberhaus",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/passau/veste-oberhaus",
+      "source_file": "seo-pages/places/germany/passau-veste-oberhaus.js",
+      "coordinates": {
+        "lat": 48.5747,
+        "lon": 13.4632
+      },
+      "parent_id": "de-passau",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Passau – Veste Oberhaus",
+        "de": "Passau – Veste Oberhaus",
+        "en": "Passau – Veste Oberhaus",
+        "es": "Passau – Veste Oberhaus",
+        "fr": "Passau – Veste Oberhaus",
+        "it": "Passau – Veste Oberhaus",
+        "nl": "Passau – Veste Oberhaus"
+      },
+      "aliases": [
+        "Veste Oberhaus",
+        "Oberhaus Fortress",
+        "Oberhausmuseum",
+        "Passau Fortress"
+      ],
+      "sources": [
+        "https://tourism.passau.de/passau-sehen-erleben/sehenswuerdigkeiten-in-passau/burganlage-veste-oberhaus/",
+        "https://www.oberhausmuseum.passau.de/veste/geschichte/",
+        "https://commons.wikimedia.org/wiki/File:Veste_Oberhaus,_Passau.jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page Veste Oberhaus, založené roku 1219 pasovským knížecím biskupem Ulrichem II. na Georgsbergu nad Dunajem. Pevnost po téměř 600 let sloužila pasovským knížecím biskupům jako obranná opora a rezidence; areál se rozvíjel od středověké pevnosti přes renesanční sídlo až k novověkému opevnění. Kaple sv. Jiří uchovává gotické fresky. Po sekularizaci byla využívána mimo jiné jako vojenská věznice; město Passau převzalo areál roku 1932 a zřídilo muzeum. Dnes muzeum prezentuje dějiny města a středověký život, vyhlídky nabízejí panorama starého Pasova a soutoku Dunaje, Innu a Ilzu. Souřadnice konkrétní památky: 48.5747,13.4632, zoom 17. Hero photo: Veste Oberhaus, Passau.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Passau Tourism, Oberhausmuseum, Wikimedia Commons."
     }
   ],
   "version": 1265
