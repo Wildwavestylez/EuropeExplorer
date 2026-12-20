@@ -1294,7 +1294,7 @@ První společně potvrzené destinace v pořadí výroby:
 1285. Passau – Dreiflüsseeck – ikonické místo soutoku Dunaje, Innu a Ilzu — PSČ
 1286. Passau – Altes Rathaus – historická radnice s věží, freskami a povodňovými značkami na nábřeží Dunaje — PSČ
 1287. Passau – Wallfahrtskirche Mariahilf – významný poutní kostel a klášterní areál nad údolím Innu s krytým poutním schodištěm — PSČ
-1288. Vilshofen an der Donau – největší město okresu Passau, historické centrum na Dunaji a významná poloha na soutoku Vilsu a Dunaje
+1288. Vilshofen an der Donau – největší město okresu Passau, historické centrum na Dunaji a významná poloha na soutoku Vilsu a Dunaje — HOTOVO
 1289. Pocking – významné město v jižní části okresu s historickým centrem a regionální identitou oblasti Rottal — PSČ
 1290. Hauzenberg – město v Bavorském lese s žulovou historií, tradičním centrem a charakteristickou krajinou — PSČ
 1291. Bad Griesbach im Rottal – historické město v oblasti Rottal s lázeňskou tradicí a venkovským kulturním zázemím — PSČ
