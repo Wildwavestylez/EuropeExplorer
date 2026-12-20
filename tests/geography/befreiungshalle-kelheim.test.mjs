@@ -17,6 +17,7 @@ test('Befreiungshalle Kelheim is a seven-locale localized landmark page in Kelhe
  assert.equal(destination.local_discovery_group,'landmarks')
  assert.deepEqual(destination.coordinates,{lat:48.918528,lon:11.858667})
  assert.deepEqual(destination.supported_languages,locales)
+ assert.ok(destination.sources.includes('https://commons.wikimedia.org/wiki/File:Befreiungshalle_Kelheim_P1320512.jpg'))
  const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug===slug)
  assert.ok(page)
  for(const lang of locales){
