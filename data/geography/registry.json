@@ -1,5 +1,5 @@
 {
-  "registry_version": 1297,
+  "registry_version": 1298,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53344,6 +53344,58 @@
         "https://commons.wikimedia.org/wiki/File:Neustadt_a_d_Waldnaab_(Stadtpanorama).jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, okresní město v Horní Falci na okraji přírodního parku Nördlicher Oberpfälzer Wald. První písemná zmínka 1218; osídlení je doloženo už kolem 1150. Od 16. století rezidenční sídlo Lobkowiczů; v letech 1641–1808 rezidenční město. Starý pozdně gotický zámek a nedokončený Nový zámek zahájený roku 1698/1700 tvoří oválný Stadtplatz; oba dnes slouží okresní správě. Barokní kostel sv. Jiří, městské muzeum s historií sklářství; tři sklárny založené 1890–1905 a významné evropské centrum sklářské výroby ve 20. století. Bockl-Radweg 52 km po bývalé železniční trati; Goldsteig a vstup do Nördlicher Oberpfälzer Wald. Reprezentativní bod 49.73090,12.17260, historický Stadtplatz, zoom 16. Hero fotografie panorama Neustadt an der Waldnaab, Richard Huber, Wikimedia Commons CC BY-SA 3.0. Zdroje: městský oficiální portál, Oberpfälzer Wald, Literaturportal Bayern, Ostbayern Tourismus, Wikimedia Commons. Samostatná městská landing page v sedmi jazycích, global discovery scope."
+    },
+    {
+      "id": "de-kz-gedenkstaette-flossenbuerg",
+      "name": "KZ-Gedenkstätte Flossenbürg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+      "source_file": "seo-pages/places/germany/kz-gedenkstaette-flossenbuerg.js",
+      "coordinates": {
+        "lat": 49.7349,
+        "lon": 12.3591
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "KZ-Gedenkstätte Flossenbürg",
+        "de": "KZ-Gedenkstätte Flossenbürg",
+        "en": "Flossenbürg Concentration Camp Memorial",
+        "es": "Memorial de Flossenbürg",
+        "fr": "Mémorial de Flossenbürg",
+        "it": "Memoriale di Flossenbürg",
+        "nl": "Herdenkingsplaats Flossenbürg"
+      },
+      "aliases": [
+        "Flossenbürg Memorial",
+        "Flossenbürg Concentration Camp Memorial",
+        "KZ Flossenbürg",
+        "Concentration Camp Flossenbürg"
+      ],
+      "sources": [
+        "https://www.gedenkstaette-flossenbuerg.de/en/history/flossenbuerg",
+        "https://www.stiftung-bayerische-gedenkstaetten.de/en/flossenbuerg_concentration_camp_memorial_site",
+        "https://www.gedenkstaette-flossenbuerg.de/en/visit/information",
+        "https://encyclopedia.ushmm.org/content/en/article/flossenbuerg",
+        "https://commons.wikimedia.org/wiki/File:Tal_des_Todes_Flossenb%C3%BCrg_01.jpg"
+      ],
+      "editorial_notes": "Samostatná památková a historická destinace, nikoli městský hub. Koncentrační tábor založený nacistickým režimem v roce 1938 poblíž žulových lomů; vězni byli nuceni pracovat v nelidských podmínkách, od roku 1943 také v produkci pro zbrojní průmysl. Přibližně 100 000 vězňů prošlo komplexem, nejméně 30 000 nepřežilo. Rozsáhlý komplex zahrnoval mnoho pobočných táborů. Památník založený přeživšími v letech 1946–47 uchovává apelplatz, strážní věže, krematorium a další pozůstatky. Historické expozice představují dějiny tábora i jeho následky. Mapový bod: memorial grounds 49.7349,12.3591, zoom 16. Hero image Tal des Todes Flossenbürg 01.jpg, Kritzolina, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální KZ-Gedenkstätte Flossenbürg, Stiftung Bayerische Gedenkstätten, US Holocaust Memorial Museum.",
+      "created_from": "SEO_SEQUENCE.md item 1371; seven-language memorial landing page"
     }
   ],
   "version": 1266
