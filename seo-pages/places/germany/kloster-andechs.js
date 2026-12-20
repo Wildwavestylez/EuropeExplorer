@@ -17,7 +17,7 @@ const T={
     "storyTitle": "Svatá hora, kam míří poutníci už téměř devět století",
     "factLabel": "Věděli jste?",
     "fact": "Poutní tradice v Andechs je doložena od 12. století; benediktini zde žijí od roku 1455.",
-    "alt": "Kloster Andechs a jeho barokní kostel na Svaté hoře nad Ammersee",
+    "alt": "Barokní poutní kostel Kloster Andechs s cibulovou kopulí na Svaté hoře nad Ammersee",
     "back": "Zpět na průvodce Mnichovem",
     "story": "Andechs bývalo sídlem hrabat z rodu Andechs. Poutní příběh se opírá o relikvie, které podle tradice přinesl hrabě Rasso z cesty do Svaté země. Poutě jsou doloženy od 12. století a roku 1128 hrabě Berthold II. nařídil poddaným každoroční uctívání zdejší sbírky. Hrad byl roku 1246 zničen, s výjimkou kaple; relikvie měly být znovu nalezeny v roce 1388. Benediktini přišli z Tegernsee roku 1455 a proměnili Svatou horu v duchovní centrum. Poutní kostel zasvěcený svatému Mikuláši a svaté Alžbětě stojí nad 700 metrů nad mořem a jeho cibulová kopule tvoří výraznou siluetu krajiny. Klášter dodnes propojuje modlitbu, barokní dědictví a pohostinnost s vlastní pivovarskou tradicí, která pomáhá financovat jeho činnost i sociální projekty."
   },
