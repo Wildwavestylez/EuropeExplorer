@@ -2420,3 +2420,8 @@ První společně potvrzené destinace v pořadí výroby:
 2406. Civitanova Marche – druhé největší město provincie Macerata, přístavní a přímořské centrum s plážemi, rybářskou tradicí a moderní promenádou
 2407. Pesaro – hlavní město provincie Pesaro e Urbino, jadranské město s historickým centrem, hudební tradicí Rossiniho a pobřežními promenádami
 2408. Urbino – historické univerzitní město provincie Pesaro e Urbino, renesanční centrum UNESCO s vévodským palácem a odkazem Rafaela
+2409. Umbria – regionální přehled středoitalského regionu Umbrie, zelené krajiny Apenin, středověkých měst, poutních míst, jezer a historických vesnic
+2410. Perugia – hlavní město regionu Umbria a provincie Perugia, etruské a středověké město na kopci s historickým centrem, univerzitami a kulturními festivaly
+2411. Foligno – druhé významné město provincie Perugia, historické centrum v údolí řeky Topino a důležitý dopravní i kulturní uzel Umbrie
+2412. Terni – hlavní město provincie Terni, průmyslové a historické město v údolí Nery, známé blízkostí vodopádů Cascata delle Marmore
+2413. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím
