@@ -1259,7 +1259,7 @@ První společně potvrzené destinace v pořadí výroby:
 1250. Reisbach – významný tržní celek ve Vilstalu s historickými sídly a regionální tradicí — PSČ
 1251. Eichendorf – historické tržní městečko a správní centrum venkovské oblasti Vilstalu — PSČ
 1252. Kloster Niederviehbach – historický klášterní areál s kostelem a dlouhou řeholní tradicí — PSČ
-1253. Freyung – okresní město s historickým centrem, zámkem Wolfstein a významnou polohou u hranic
+1253. Freyung – okresní město s historickým centrem, zámkem Wolfstein a významnou polohou u hranic — HOTOVO
 1254. Grafenau – historické město a důležité centrum turistické oblasti Bavorského lesa
 1255. Waldkirchen – historické město s kostelem sv. Petra a Pavla a pozůstatky městského opevnění — PSČ
 1256. Schönberg – historické tržní městečko na západním okraji národního parku — PSČ
