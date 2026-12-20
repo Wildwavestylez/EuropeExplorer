@@ -1,5 +1,5 @@
 {
-  "registry_version": 1243,
+  "registry_version": 1244,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49656,6 +49656,57 @@
       ],
       "editorial_notes": "Historische Große Kreisstadt westlich von München an der Amper. Zwei Ortskerne: Markt Bruck am Flussübergang und Zisterzienserkloster Fürstenfeld. Markt Bruck erstmals 1306 urkundlich; Kloster 1263 von Herzog Ludwig II. als Bußstiftung gegründet. Barockanlage ab 1691, Klosterkirche Mariä Himmelfahrt ab 1700; heute Kultur- und Veranstaltungsareal, Museum und Konzertforum. Stadtname Fürstenfeldbruck seit 1908, Stadterhebung 1935, Große Kreisstadt seit 2006. Map center Altstadt/Amper/kloster connection 48.1797, 11.2554, zoom 16. Hero photo file to verify before release. Sources: Stadt Fürstenfeldbruck, Oberbayern Tourism, Munich Tourism, Wikimedia Commons.",
       "created_from": "SEO landing-page implementation; seven-language city page"
+    },
+    {
+      "id": "de-garmisch-partenkirchen",
+      "name": "Garmisch-Partenkirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/garmisch-partenkirchen",
+      "source_file": "seo-pages/places/germany/garmisch-partenkirchen.js",
+      "coordinates": {
+        "lat": 47.4917,
+        "lon": 11.0955
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garmisch-Partenkirchen",
+        "de": "Garmisch-Partenkirchen",
+        "en": "Garmisch-Partenkirchen",
+        "es": "Garmisch-Partenkirchen",
+        "fr": "Garmisch-Partenkirchen",
+        "it": "Garmisch-Partenkirchen",
+        "nl": "Garmisch-Partenkirchen"
+      },
+      "aliases": [
+        "Garmisch",
+        "Partenkirchen",
+        "Garmisch-Partenkirchen",
+        "Garmisch-Partenkirchen, Bayern, Deutschland"
+      ],
+      "sources": [
+        "https://markt.gapa.de/zahlen-und-fakten/",
+        "https://www.munich.travel/en/pois/lakes-mountains/garmisch-partenkirchen",
+        "https://gapa-tourismus.de/partnachklamm/en/History",
+        "https://www.partenkirchen-erleben.de/entdeckungstour/",
+        "https://commons.wikimedia.org/wiki/File:Garmisch-Partenkirchen-Panorama.jpg"
+      ],
+      "editorial_notes": "Alpská dvojobec v Werdenfelser Land v Horním Bavorsku, ležící v široké kotlině na soutoku Loisach a Partnach mezi masivy Wetterstein, Ammergebirge a Estergebirge. Partenkirchen navazuje na římskou stanici Partanum na Via Raetia; Garmisch se rozvíjel jako samostatná obec. Sloučení obou míst bylo v roce 1935 vynuceno v souvislosti s přípravou zimních olympijských her 1936; dodnes mají odlišné historické jádro. Ludwigstraße v Partenkirchenu je známá tradičními domy s Lüftlmalerei. Místní olympijské areály a Novoroční skok připomínají sportovní dědictví. Reprezentativní okolní cíle: Zugspitze (2 962 m), Partnachklamm (přírodní památka od 1912), Eibsee. Mapa: centrum 47.4917, 11.0955, zoom 15. Hero panorama soubor Garmisch-Partenkirchen-Panorama.jpg, autor Octagon, Wikimedia Commons, CC BY 3.0. Zdroje: Markt Garmisch-Partenkirchen, Munich Travel, GaPa Tourismus, Partenkirchen erleben, Wikimedia Commons."
     }
   ],
   "version": 1237
