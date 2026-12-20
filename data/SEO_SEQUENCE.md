@@ -1030,7 +1030,7 @@ První společně potvrzené destinace v pořadí výroby:
 1019. Kochelsee a Loisach-Kochelsee-Moore – alpské jezero a rozsáhlá mokřadní krajina s mimořádnou přírodní hodnotou — PSČ
 1020. Sylvensteinsee – alpská přehradní nádrž s ikonickým mostem a horskou krajinou v oblasti Isarwinkel — PSČ
 1021. Herzogstand – výrazný vyhlídkový vrchol nad Walchensee s panoramaty bavorských jezer a Alp — PSČ
-1022. Berchtesgaden – historické alpské město, bývalá knížecí rezidence a hlavní turistické centrum oblasti
+1022. Berchtesgaden – historické alpské město, bývalá knížecí rezidence a hlavní turistické centrum oblasti — HOTOVO
 1023. Bad Reichenhall – historické lázeňské město s tradicí těžby a zpracování soli a horskou kulisou
 1024. Laufen an der Salzach – historické město na rakouské hranici se starým centrem, kolegiátním kostelem a mostem přes Salzach — PSČ
 1025. Ramsau bei Berchtesgaden – alpská obec s ikonickým kostelem sv. Šebestiána a malebnou krajinou horského údolí — PSČ
