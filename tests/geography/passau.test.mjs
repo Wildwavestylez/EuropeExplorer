@@ -15,7 +15,7 @@ test('Passau renders seven localized pages about the three-river city, cathedral
   assert.ok(html.includes('view=map')&&html.includes('country=DE')&&html.includes('lat=48.5744')&&html.includes('lon=13.4639')&&html.includes('zoom=16'),locale+' map deep link')
   assert.ok(html.includes('Passau-Rathaus-Dom-02-2017-gje.jpg'),locale+' representative cathedral photo')
   assert.ok(html.includes('Gerd Eichmann')&&html.includes('CC BY-SA 4.0'),locale+' photo credit and license')
-  assert.ok(html.includes('17.974')&&html.includes('233'),locale+' organ facts')
+  assert.ok(/17[.,\\s]?974/.test(html)&&html.includes('233'),locale+' organ facts')
   assert.ok(html.includes('1219')&&html.includes('1662'),locale+' Veste and city fire history')
   assert.ok(html.includes('Dona')||html.includes('Donau')||html.includes('Danube'),locale+' river confluence')
  }
