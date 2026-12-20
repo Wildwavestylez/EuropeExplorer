@@ -1,5 +1,5 @@
 {
-  "registry_version": 1259,
+  "registry_version": 1260,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -50670,7 +50670,58 @@
         "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Viktualienmarkt.jpg"
       ],
       "editorial_notes": "Samostatná landmark landing page v lokálním mnichovském clusteru de-munich, nikoli globální city destinace. Viktualienmarkt je centrální potravinový trh v mnichovské Altstadt. Na dnešní místo mezi Heilig-Geist-Kirche a Frauenstraße byl přesunut královským rozhodnutím Maxe I. Josefa z 2. 5. 1807, protože Marienplatz už kapacitně nestačil. Rozšíření 1823–1829; Schrannenhalle 1852; současná velikost kolem 1890. Název z pozdně latinského victualia = potraviny. Přibližně 100–140 stánků, potraviny, květiny, speciality, pivní zahrada, májka a kašny věnované mnichovským umělcům/populárním osobnostem. Po válečném poškození obnoven; pěší zóna od 6. 11. 1975. Tržní tradice zapsána 2014 do Bavorského zemského seznamu nehmotného kulturního dědictví. Reprezentativní bod 48.1351,11.5759, mapový zoom 17. Fotografie: München - Viktualienmarkt.jpg, Fred Romero, Wikimedia Commons, CC BY 2.0. Zdroje: město München, Munich Travel, Viktualienmarkt official, Markthallen München, Wikimedia Commons."
+    },
+    {
+      "id": "de-munich-odeonsplatz",
+      "name": "Odeonsplatz, Theatinerkirche und Feldherrnhalle",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/odeonsplatz",
+      "source_file": "seo-pages/places/germany/odeonsplatz.js",
+      "coordinates": {
+        "lat": 48.1414,
+        "lon": 11.5775
+      },
+      "parent_id": "de-munich",
+      "discovery_scope": "local",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Odeonsplatz, Theatinerkirche a Feldherrnhalle",
+        "de": "Odeonsplatz, Theatinerkirche und Feldherrnhalle",
+        "en": "Odeonsplatz, Theatinerkirche and Feldherrnhalle",
+        "es": "Odeonsplatz, Theatinerkirche y Feldherrnhalle",
+        "fr": "Odeonsplatz, Theatinerkirche et Feldherrnhalle",
+        "it": "Odeonsplatz, Theatinerkirche e Feldherrnhalle",
+        "nl": "Odeonsplatz, Theatinerkirche en Feldherrnhalle"
+      },
+      "aliases": [
+        "Odeonsplatz München",
+        "Munich Odeonsplatz",
+        "Odeonsplatz Theatinerkirche Feldherrnhalle",
+        "Feldherrnhalle Munich",
+        "Theatinerkirche Odeonsplatz"
+      ],
+      "sources": [
+        "https://www.muenchen.de/en/sights/odeonsplatz",
+        "https://www.munich.travel/en/pois/urban-districts/odeonsplatz",
+        "https://www.muenchen.de/en/sights/churches/theatiner-church-st-kajetan-odeonsplatz-all-you-need-know",
+        "https://commons.wikimedia.org/wiki/File:Mueodeonsplatzstr042018c90.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark stránka v lokálním mnichovském clusteru de-munich; nezapojuje se do globální městské sítě. Odeonsplatz jako součást Ludwigstraße plánován od 1816 a pojmenován po koncertní budově Odeon v 1827. Theatinerkirche St. Kajetan: stavba od 1663 jako votivní kostel po narození Maxe Emanuela, návrh Agostina Barelli inspirovaný Sant’Andrea della Valle v Římě; fasádu v rokoku dokončil François de Cuvilliés mladší v 1768. Feldherrnhalle vystavěna 1841–1844 na příkaz Ludvíka I. podle florentské Loggie dei Lanzi, bronzové sochy připomínají Tillyho a Wredeho. Souřadnice reprezentativního bodu 48.1414,11.5775; mapa zoom 17. Fotografie Mueodeonsplatzstr042018c90.jpg, Fentriss, Wikimedia Commons, CC0 1.0. Zdroje: město München, Munich Travel, Wikimedia Commons."
     }
   ],
-  "version": 1252
+  "version": 1253
 }
