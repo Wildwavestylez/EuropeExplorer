@@ -155,6 +155,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kz-gedenkstaette-flossenbuerg",
+      "name": "KZ-Gedenkstätte Flossenbürg",
+      "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.7349,
+        "lon": 12.3591
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "KZ-Gedenkstätte Flossenbürg",
+        "de": "KZ-Gedenkstätte Flossenbürg",
+        "en": "Flossenbürg Concentration Camp Memorial",
+        "es": "Memorial de Flossenbürg",
+        "fr": "Mémorial de Flossenbürg",
+        "it": "Memoriale di Flossenbürg",
+        "nl": "Herdenkingsplaats Flossenbürg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-neustadt-an-der-waldnaab",
       "name": "Neustadt an der Waldnaab",
       "route": "/places/germany/neustadt-an-der-waldnaab",
@@ -181,6 +212,37 @@
         "fr": "Neustadt an der Waldnaab",
         "it": "Neustadt an der Waldnaab",
         "nl": "Neustadt an der Waldnaab"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-regensburg",
+      "name": "Regensburg",
+      "route": "/places/germany/regensburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.022,
+        "lon": 12.096
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Řezno",
+        "de": "Regensburg",
+        "en": "Regensburg",
+        "es": "Ratisbona",
+        "fr": "Ratisbonne",
+        "it": "Ratisbona",
+        "nl": "Regensburg"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
