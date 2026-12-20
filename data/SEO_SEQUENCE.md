@@ -2964,3 +2964,13 @@ První společně potvrzené destinace v pořadí výroby:
 2916. Azuqueca de Henares
 2917. Toledo
 2918. Talavera de la Reina
+
+2919. Cataluña
+2920. Barcelona
+2921. L'Hospitalet de Llobregat
+2922. Girona
+2923. Figueres
+2924. Lleida
+2925. Tàrrega
+2926. Tarragona
+2927. Reus
