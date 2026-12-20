@@ -1158,7 +1158,7 @@ První společně potvrzené destinace v pořadí výroby:
 1147. Münchner Residenz a Hofgarten – bývalá panovnická rezidence Wittelsbachů s reprezentačními sály, pokladnicí a historickou zahradou — HOTOVO
 1148. Viktualienmarkt – tradiční mnichovský trh v historickém centru s dlouhou gastronomickou a společenskou tradicí — HOTOVO
 1149. Odeonsplatz, Theatinerkirche a Feldherrnhalle – monumentální náměstí s výraznou barokní architekturou a významnou historií — HOTOVO
-1150. Asamkirche – mimořádně zdobný barokní kostel, jedna z nejvýraznějších sakrálních památek Mnichova
+1150. Asamkirche – mimořádně zdobný barokní kostel, jedna z nejvýraznějších sakrálních památek Mnichova — HOTOVO
 1151. Schloss Nymphenburg a zámecký park – rozsáhlá barokní rezidence bavorských panovníků s historickými pavilony a zahradami
 1152. Englischer Garten – rozsáhlý městský park s ikonickými místy Eisbachwelle, Monopteros a Chinesischer Turm
 1153. Olympiapark a Olympiastadion – areál olympijských her 1972 s charakteristickou architekturou, sportovní historií a veřejným parkem
