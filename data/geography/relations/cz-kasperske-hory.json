@@ -5,7 +5,7 @@
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/cs/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 10
@@ -13,7 +13,7 @@
       {
         "id": "cz-vimperk",
         "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
+        "route": "/cs/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -21,7 +21,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
+        "route": "/cs/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 22
@@ -29,15 +29,23 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/cs/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/cs/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-strakonice",
         "name": "Strakonice",
-        "route": "/places/czechia/strakonice",
+        "route": "/cs/places/czechia/strakonice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
@@ -45,7 +53,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/cs/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -53,25 +61,17 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/cs/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-prachatice",
-        "name": "Prachatice",
-        "route": "/places/czechia/prachatice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "de": [
       {
         "id": "cz-susice",
         "name": "Schüttenhofen",
-        "route": "/places/czechia/susice",
+        "route": "/de/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 10
@@ -79,7 +79,7 @@
       {
         "id": "cz-vimperk",
         "name": "Winterberg",
-        "route": "/places/czechia/vimperk",
+        "route": "/de/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -87,7 +87,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horaschdowitz",
-        "route": "/places/czechia/horazdovice",
+        "route": "/de/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 22
@@ -95,15 +95,23 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Markt Eisenstein",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/de/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/de/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-strakonice",
         "name": "Strakonice",
-        "route": "/places/czechia/strakonice",
+        "route": "/de/places/czechia/strakonice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
@@ -111,7 +119,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klattau",
-        "route": "/places/czechia/klatovy",
+        "route": "/de/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -119,25 +127,17 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/de/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-prachatice",
-        "name": "Prachatitz",
-        "route": "/places/czechia/prachatice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "en": [
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/en/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 10
@@ -145,7 +145,7 @@
       {
         "id": "cz-vimperk",
         "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
+        "route": "/en/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -153,7 +153,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
+        "route": "/en/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 22
@@ -161,15 +161,23 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/en/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/en/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-strakonice",
         "name": "Strakonice",
-        "route": "/places/czechia/strakonice",
+        "route": "/en/places/czechia/strakonice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
@@ -177,7 +185,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/en/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -185,25 +193,17 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/en/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-prachatice",
-        "name": "Prachatice",
-        "route": "/places/czechia/prachatice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "es": [
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/es/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 10
@@ -211,7 +211,7 @@
       {
         "id": "cz-vimperk",
         "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
+        "route": "/es/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -219,7 +219,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
+        "route": "/es/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 22
@@ -227,15 +227,23 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/es/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/es/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-strakonice",
         "name": "Strakonice",
-        "route": "/places/czechia/strakonice",
+        "route": "/es/places/czechia/strakonice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
@@ -243,7 +251,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/es/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -251,25 +259,17 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/es/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-prachatice",
-        "name": "Prachatice",
-        "route": "/places/czechia/prachatice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "fr": [
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/fr/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 10
@@ -277,7 +277,7 @@
       {
         "id": "cz-vimperk",
         "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
+        "route": "/fr/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -285,7 +285,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
+        "route": "/fr/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 22
@@ -293,15 +293,23 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/fr/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/fr/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-strakonice",
         "name": "Strakonice",
-        "route": "/places/czechia/strakonice",
+        "route": "/fr/places/czechia/strakonice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
@@ -309,7 +317,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/fr/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -317,25 +325,17 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/fr/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-prachatice",
-        "name": "Prachatice",
-        "route": "/places/czechia/prachatice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "it": [
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/it/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 10
@@ -343,7 +343,7 @@
       {
         "id": "cz-vimperk",
         "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
+        "route": "/it/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -351,7 +351,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
+        "route": "/it/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 22
@@ -359,15 +359,23 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/it/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/it/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-strakonice",
         "name": "Strakonice",
-        "route": "/places/czechia/strakonice",
+        "route": "/it/places/czechia/strakonice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
@@ -375,7 +383,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/it/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -383,25 +391,17 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/it/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-prachatice",
-        "name": "Prachatice",
-        "route": "/places/czechia/prachatice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "nl": [
       {
         "id": "cz-susice",
         "name": "Sušice",
-        "route": "/places/czechia/susice",
+        "route": "/nl/places/czechia/susice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 10
@@ -409,7 +409,7 @@
       {
         "id": "cz-vimperk",
         "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
+        "route": "/nl/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -417,7 +417,7 @@
       {
         "id": "cz-horazdovice",
         "name": "Horažďovice",
-        "route": "/places/czechia/horazdovice",
+        "route": "/nl/places/czechia/horazdovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 22
@@ -425,15 +425,23 @@
       {
         "id": "cz-zelezna-ruda",
         "name": "Železná Ruda",
-        "route": "/places/czechia/zelezna-ruda",
+        "route": "/nl/places/czechia/zelezna-ruda",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
       },
       {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/nl/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-strakonice",
         "name": "Strakonice",
-        "route": "/places/czechia/strakonice",
+        "route": "/nl/places/czechia/strakonice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 28
@@ -441,7 +449,7 @@
       {
         "id": "cz-klatovy",
         "name": "Klatovy",
-        "route": "/places/czechia/klatovy",
+        "route": "/nl/places/czechia/klatovy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 34
@@ -449,18 +457,10 @@
       {
         "id": "de-grafenau",
         "name": "Grafenau",
-        "route": "/places/germany/grafenau",
+        "route": "/nl/places/germany/grafenau",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "cz-prachatice",
-        "name": "Prachatice",
-        "route": "/places/czechia/prachatice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
       }
     ]
   }
