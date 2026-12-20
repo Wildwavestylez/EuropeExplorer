@@ -1074,7 +1074,7 @@ První společně potvrzené destinace v pořadí výroby:
 1063. Wellheim – tržní městečko v údolí Urdonautal s hradní zříceninou a výraznou krasovou krajinou — PSČ
 1064. Kinding – historické tržní městečko v údolí Altmühlu obklopené skalními útvary a církevními památkami — PSČ
 1065. UNESCO-Welterbe Römischer Limes bei Pfünz und Böhming – pozůstatky římského pohraničního systému a pevností Pfünz a Böhming, součást světového dědictví Frontiers of the Roman Empire — PSČ
-1066. Freising – historické biskupské a univerzitní město s více než 1 300letou historií, starým centrem a Dombergem s dómem Mariendom
+1066. Freising – historické biskupské a univerzitní město s více než 1 300letou historií, starým centrem a Dombergem s dómem Mariendom — HOTOVO
 1067. Moosburg an der Isar – historické město s malebným centrem, významným kostelem St. Kastulus a polohou mezi Isarou a Amperou — PSČ
 1068. Neufahrn bei Freising – významná obec severně od Mnichova s rozsáhlým sídelním a rekreačním zázemím — PSČ
 1069. Eching – významná obec mnichovské aglomerace s vlastním centrem a rekreační krajinou v okolí — PSČ
