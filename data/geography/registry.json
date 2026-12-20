@@ -1,5 +1,5 @@
 {
-  "registry_version": 1234,
+  "registry_version": 1235,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -48981,7 +48981,58 @@
         "https://commons.wikimedia.org/wiki/File:Berchtesgaden-Panorama.jpg"
       ],
       "editorial_notes": "Historická alpská městská destinace v jihovýchodním Bavorsku pod masivem Watzmann, centrum oblasti Berchtesgadener Land. Augustiniánské klášterní kanonie založeno kolem 1102; z ní vznikla knížecí proboštství, které bylo samostatným církevním územím do sekularizace 1803. Místní historie úzce spjata s těžbou soli; Berchtesgaden definitivně připojeno k Bavorsku 1810. Historické centrum kolem kolegiátního kostela a bývalé rezidence; poblíž Königssee a Nationalpark Berchtesgaden. Reprezentativní mapový bod 47.6324,13.0019 zoom 16. Hero fotografie Berchtesgaden-Panorama.jpg, Bernd Thaller, Wikimedia Commons, licenční údaje ověřit na souborové stránce. Zdroje: Markt Berchtesgaden Ortsgeschichte, Berchtesgaden Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-reichenhall",
+      "name": "Bad Reichenhall",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-reichenhall",
+      "source_file": "seo-pages/places/germany/bad-reichenhall.js",
+      "coordinates": {
+        "lat": 47.7235,
+        "lon": 12.8787
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Reichenhall",
+        "de": "Bad Reichenhall",
+        "en": "Bad Reichenhall",
+        "es": "Bad Reichenhall",
+        "fr": "Bad Reichenhall",
+        "it": "Bad Reichenhall",
+        "nl": "Bad Reichenhall"
+      },
+      "aliases": [
+        "Bad Reichenhall",
+        "Reichenhall",
+        "Bad Reichenhall, Bavaria",
+        "Bad Reichenhall, Germany"
+      ],
+      "sources": [
+        "https://www.bad-reichenhall.de/geschichte/salzgeschichte",
+        "https://www.bad-reichenhall.de/alte-saline",
+        "https://www.bad-reichenhall.de/salzige-touren/stadtfuehrungen",
+        "https://www.germany.travel/en/experience-enjoy/bad-reichenhall.html",
+        "https://commons.wikimedia.org/wiki/File:Alte_Saline_(Reichenhall).jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace a alpské lázeňské město v jihovýchodním Bavorsku, Landkreis Berchtesgadener Land, v údolí Saalach mezi Berchtesgadenskými Alpami a Chiemgauskými Alpami. Solné prameny u Gruttensteinu a výroba odpařované soli jsou doloženy od raného středověku, solná výroba nejpozději roku 696. Po městském požáru 1834 nechal bavorský král Ludvík I. vystavět dnešní Alte Saline v letech 1836–1851, neorománský průmyslový komplex s čerpací budovou, kaplí a podzemními štolami; od roku 1929 byla výroba přesunuta do Neue Saline a historická zařízení slouží k čerpání léčivé solanky. Königlicher Kurgarten s Gradierhaus je lázeňské zelené centrum od 19. století. Další identita: Predigtstuhlbahn, RupertusTherme, Bad Reichenhaller AlpenSalz, Reber Mozartkugeln. Reprezentativní mapový bod historického centra/Alte Saline 47.7235,12.8787 zoom 16. Hero fotografie Alte Saline (Reichenhall).jpg, Jörg Braukmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Bad Reichenhall, Alte Saline, Germany Travel, Wikimedia Commons."
     }
   ],
-  "version": 1234
+  "version": 1235
 }
