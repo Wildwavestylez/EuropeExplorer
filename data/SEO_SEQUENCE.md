@@ -3010,3 +3010,11 @@ První společně potvrzené destinace v pořadí výroby:
 2956. Navarra
 2957. Pamplona
 2958. Tudela
+
+2959. Comunitat Valenciana
+2960. Castellón de la Plana
+2961. Vila-real
+2962. Valencia
+2963. Gandia
+2964. Alicante
+2965. Elche
