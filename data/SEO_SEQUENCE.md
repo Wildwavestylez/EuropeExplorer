@@ -1254,7 +1254,7 @@ První společně potvrzené destinace v pořadí výroby:
 1245. Schloss Egg – středověký vodní hrad přestavěný v romantickém novogotickém stylu — PSČ
 1246. Museum Quintana a římské dědictví Künzingu – archeologické muzeum a lokalita římského vicu, součást světového dědictví UNESCO Dunajský limes — PSČ
 1247. Dingolfing – okresní město s historickým centrem, Herzogsburg, městskými branami a průmyslovou historií — HOTOVO
-1248. Landau an der Isar – historické vévodské město s výrazným náměstím, kostely a archeologickým dědictvím
+1248. Landau an der Isar – historické vévodské město s výrazným náměstím, kostely a archeologickým dědictvím — HOTOVO
 1249. Frontenhausen – historické tržní městečko známé také díky filmové sérii Eberhofer — PSČ
 1250. Reisbach – významný tržní celek ve Vilstalu s historickými sídly a regionální tradicí — PSČ
 1251. Eichendorf – historické tržní městečko a správní centrum venkovské oblasti Vilstalu — PSČ
