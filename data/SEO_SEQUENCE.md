@@ -1439,7 +1439,7 @@ První společně potvrzené destinace v pořadí výroby:
 1430. Stiftsbasilika und Kloster Waldsassen – monumentální barokní klášterní areál s mimořádným interiérem baziliky a cisterciáckou historií — HOTOVO
 1431. Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice — PSČ
 1432. Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny — PSČ
-1433. Weiden in der Oberpfalz – samostatné statutární město Horní Falce s historickým centrem, renesančním Altem Rathaus, kostely a tradicí výroby porcelánu a skla
+1433. Weiden in der Oberpfalz – samostatné statutární město Horní Falce s historickým centrem, renesančním Altem Rathaus, kostely a tradicí výroby porcelánu a skla — HOTOVO
 1434. Baunach – historické městečko na soutoku několika řek s tradičním náměstím a starými měšťanskými domy — PSČ
 1435. Hallstadt – historické město severně od Bambergu s dlouhou tradicí osídlení v údolí Mohanu — PSČ
 1436. Scheßlitz – historické město na okraji Fränkische Schweiz, obklopené hrady, skalami a poutními místy — PSČ
