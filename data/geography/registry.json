@@ -1,5 +1,5 @@
 {
-  "registry_version": 1269,
+  "registry_version": 1270,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51861,6 +51861,57 @@
         "https://commons.wikimedia.org/wiki/File:Reit_im_Winkl_%E2%80%93_Kirche.jpg"
       ],
       "editorial_notes": "Chiemgau alpine village in Landkreis Traunstein, Bavaria, Germany. First documented in 1160; name relates to forest clearing and settlement in a mountain corner. Local Schellunter playing-card legend links its allocation to Bavaria in 1806; King Maximilian II visit in 1858 marks tourism beginning. Parish St Pankratius mentioned 1393, current church consecrated 1913. Village centre representative coordinates 47.6769,12.4648; map zoom 16. Main image St Pankratius church, Wikimedia Commons file by Simon Scharfenberger, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-weilheim-in-oberbayern",
+      "name": "Weilheim in Oberbayern",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weilheim-in-oberbayern",
+      "source_file": "seo-pages/places/germany/weilheim-in-oberbayern.js",
+      "coordinates": {
+        "lat": 47.8394,
+        "lon": 11.1418
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weilheim in Oberbayern",
+        "de": "Weilheim in Oberbayern",
+        "en": "Weilheim in Oberbayern",
+        "es": "Weilheim in Oberbayern",
+        "fr": "Weilheim in Oberbayern",
+        "it": "Weilheim in Oberbayern",
+        "nl": "Weilheim in Oberbayern"
+      },
+      "aliases": [
+        "Weilheim in Oberbayern",
+        "Weilheim",
+        "Weilheim, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.weilheim.de/touristinfo/freizeit-gastronomie/sehenswuerdigkeiten-und-fuehrungen",
+        "https://weilheim-tourismus.de/aktivitaeten/stadtgeschichte-zum-weitererzaehlen/",
+        "https://weilheim-tourismus.de/aktivitaeten/architektur-des-glaubens/",
+        "https://www.stadtmuseum-weilheim.de/das-museum/geschichte-des-hauses",
+        "https://www.stadtmuseum-weilheim.de/ausstellungen-und-veranstaltungen/die-sammlung",
+        "https://commons.wikimedia.org/wiki/File:Weilheim_in_Oberbayern,_Marienplatz_mit_Mariens%C3%A4ule.jpg"
+      ],
+      "editorial_notes": "Historické město Horního Bavorska a centrum Pfaffenwinkelu, první písemná zmínka jako Wilhaim 1010, poprvé označeno jako město 1238. Středověké opevnění ze 14. století, dochována část hradeb. Marienplatz s mariánským sloupem z 1698 a historickými měšťanskými domy; kostel Mariä Himmelfahrt podle Hanse Krumppera 1624–1628 s raně barokními stropními malbami a Wessobrunner štukem. Weilheimer Schule jako významné centrum sakrálního umění 16.–17. století; Stadtmuseum založené 1882 v bývalé radnici s městskou historií, uměním a archeologií. Souřadnice 47.8394, 11.1418, zoom 16. Hero fotografie Marienplatz mit Mariensäule, Dguendel, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Weilheim, Weilheim Tourismus, Stadtmuseum Weilheim, Wikimedia Commons."
     }
   ],
   "version": 1262

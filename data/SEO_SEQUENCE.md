@@ -1226,7 +1226,7 @@ První společně potvrzené destinace v pořadí výroby:
 1216. Bergen – horská obec a důležité nástupní místo do oblasti Hochfellnu — PSČ
 1217. Kloster Seeon – historický benediktinský klášterní areál na ostrově v jezeře Seeoner See — PSČ
 1218. Burg Stein an der Traun – mimořádný hradní komplex s částmi vytesanými do skalního masivu — PSČ
-1219. Weilheim in Oberbayern – okresní město s historickým Marienplatzem, městskými branami a zachovalým centrem
+1219. Weilheim in Oberbayern — HOTOVO
 1220. Schongau – středověké město nad Lechem s dochovanými hradbami a historickými branami
 1221. Penzberg – město s výraznou hornickou historií a průmyslovým dědictvím — PSČ
 1222. Peißenberg – historické hornické městečko spojené s těžbou uhlí a průmyslovou minulostí — PSČ
