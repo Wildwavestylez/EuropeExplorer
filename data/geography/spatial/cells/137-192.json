@@ -688,6 +688,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-watzmann",
+      "name": "Watzmann",
+      "route": "/places/germany/watzmann",
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.555,
+        "lon": 12.923
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Watzmann",
+        "de": "Watzmann",
+        "en": "Watzmann",
+        "es": "Watzmann",
+        "fr": "Watzmann",
+        "it": "Watzmann",
+        "nl": "Watzmann"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
