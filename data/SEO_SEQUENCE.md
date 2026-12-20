@@ -2027,3 +2027,17 @@ První společně potvrzené destinace v pořadí výroby:
 2020. Hamm – samostatné město (kreisfreie Stadt) na východě Porúří, regionální centrum s historickým jádrem, hinduistickým chrámem Sri Kamadchi Ampal a rozsáhlým parkem Maximilianpark
 2021. Herne – samostatné město (kreisfreie Stadt) v centrálním Porúří, průmyslové město s muzeem LWL-Museum für Archäologie, zámkem Strünkede a tradicí veletrhu Cranger Kirmes
 2022. Niedersachsen – rozlehlá severoněmecká spolková země mezi Severním mořem, Lüneburským vřesovištěm, Harzem a Weserberglandem, s historickými městy, pobřežím Waddenského moře UNESCO, ostrovy, přírodními parky a výraznou tradicí Dolního Saska
+2023. Hannover – hlavní město Niedersachsen a centrum zvláštní správní oblasti Region Hannover, známé historickým Altstadtem, Herrenhäuser Gärten, Maschsee, veletržním areálem a významnou kulturní i dopravní funkcí
+2024. Garbsen – jedno z největších měst Region Hannover mimo hlavní město, moderní regionální centrum u jezera Berenbostel a přírodních oblastí, s dobrou dostupností do Hannoveru
+2025. Diepholz – Kreisstadt Landkreis Diepholz, historické správní centrum s tržištěm, zámkem a muzeem, ležící v krajině mezi Dümmer See a Lüneburským vřesovištěm
+2026. Syke – významné město Landkreis Diepholz a jedno z jeho největších sídel, zelené regionální centrum s historickým jádrem, Friedeholz a polohou jižně od Brém
+2027. Hameln – Kreisstadt Landkreis Hameln-Pyrmont, proslulé město krysařské legendy s hrázděným starým městem, Weserpromenade a branami do Weserberglandu
+2028. Bad Pyrmont – významné lázeňské město Landkreis Hameln-Pyrmont, známé historickým Kurparkem, palmengartenem, termálními prameny a lázeňskou architekturou
+2029. Hildesheim – Kreisstadt Landkreis Hildesheim, historické město UNESCO s katedrálou a kostelem sv. Michala, románskými památkami, hrázděným centrem a muzei
+2030. Alfeld (Leine) – významné město Landkreis Hildesheim na řece Leine, známé historickým centrem, radnicí, kostelem sv. Mikuláše a památkou UNESCO Fagus-Werk
+2031. Holzminden – Kreisstadt Landkreis Holzminden, historické město na Weseru s hrázděným centrem, vůní a parfémářskou tradicí, muzeem a říční promenádou
+2032. Stadtoldendorf – jedno z největších dalších měst Landkreis Holzminden, historické městečko na okraji Sollingu s tradičním centrem, železniční historií a blízkými přírodními stezkami
+2033. Nienburg/Weser – Kreisstadt Landkreis Nienburg, historické město na Weseru s hrázděným starým centrem, kostelem sv. Martina, říční promenádou a regionální správní funkcí
+2034. Rehburg-Loccum – významné město Landkreis Nienburg/Weser u Steinhuder Meer, známé klášterem Loccum, přírodní krajinou, muzei a dinosauřími stopami v Münchehagenu
+2035. Stadthagen – Kreisstadt Landkreis Schaumburg, historické rezidenční město s renesančním zámkem, hrázděným starým centrem, tržištěm a tradicí Schaumburg-Lippe
+2036. Rinteln – největší město Landkreis Schaumburg, malebné historické město na Weseru s hrázděným centrem, městskými hradbami a přístupem do Weserberglandu
