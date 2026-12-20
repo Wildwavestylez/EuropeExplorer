@@ -1,5 +1,5 @@
 {
-  "registry_version": 1284,
+  "registry_version": 1285,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52676,6 +52676,56 @@
         "Füssing",
         "Bad Fuessing"
       ]
+    },
+    {
+      "id": "de-eggenfelden",
+      "name": "Eggenfelden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eggenfelden",
+      "source_file": "seo-pages/places/germany/eggenfelden.js",
+      "coordinates": {
+        "lat": 48.4037,
+        "lon": 12.7619
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eggenfelden",
+        "de": "Eggenfelden",
+        "en": "Eggenfelden",
+        "es": "Eggenfelden",
+        "fr": "Eggenfelden",
+        "it": "Eggenfelden",
+        "nl": "Eggenfelden"
+      },
+      "aliases": [
+        "Eggenfelden",
+        "Etinvelt",
+        "Ecknfeld"
+      ],
+      "sources": [
+        "https://www.eggenfelden.de/heimat-perspektive/geschichte",
+        "https://www.eggenfelden.de/rathaus-eggenfelden/grusswort",
+        "https://www.eggenfelden.de/heimat-perspektive/sehenswertes",
+        "https://www.st-nikolaus-eggenfelden.de/",
+        "https://www.rottalermuseumsstrasse.de/de/OID/Eggenfelden/Raum-fuer-Geschichte-und-Kunst"
+      ],
+      "editorial_notes": "Historischer Marktort im oberen Rottal, urkundlich erwähnt 1120; langgestreckter Stadtplatz, spätgotische Stadtpfarrkirche St. Nikolaus und St. Stephan („Dom des Rottals“), Kulturensemble SchlossÖkonomie Gern und Theater an der Rott."
     }
   ],
   "version": 1265
