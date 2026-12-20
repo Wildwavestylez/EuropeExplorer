@@ -2511,3 +2511,15 @@ První společně potvrzené destinace v pořadí výroby:
 2493. Noto – významné město provincie Siracusa, barokní město UNESCO s monumentální katedrálou, paláci a elegantními ulicemi
 2494. Trapani – hlavní město provincie Trapani, přístavní město na západním cípu Sicílie s historickým centrem, solnými pláněmi a blízkými ostrovy
 2495. Marsala – významné město provincie Trapani, známé historickým centrem, vinařstvím Marsala, přístavem a archeologickým dědictvím
+
+2496. Sardegna (Sardinie) – regionální přehled středomořského ostrova s tyrkysovým pobřežím, nuragickou civilizací, horskou krajinou, tradičními vesnicemi a přírodními rezervacemi
+2497. Cagliari – hlavní město regionu Sardegna a metropolitní oblasti Cagliari, přístavní město s historickou čtvrtí Castello, římskými památkami a plážemi
+2498. Iglesias – významné město provincie Sud Sardegna, historické centrum spojené s hornickou tradicí, kostely a krajinou jihozápadní Sardinie
+2499. Sassari – hlavní město provincie Sassari, historické město na severozápadě ostrova s katedrálou, paláci a kulturním dědictvím
+2500. Alghero – významné město provincie Sassari, katalánsky ovlivněné historické centrum, hradby, přístav a pobřeží s jeskyněmi
+2501. Nuoro – hlavní město provincie Nuoro, kulturní centrum vnitrozemí s tradiční sardinskou kulturou a blízkými horskými oblastmi
+2502. Olbia – významné město provincie Sassari, severovýchodní přístavní a turistické centrum u Costa Smeralda s archeologickými památkami
+2503. Oristano – hlavní město provincie Oristano, historické město na západním pobřeží s tradicemi, lagunami a plážemi Sinis
+2504. Bosa – významné město provincie Oristano, barevné historické město u řeky Temo s hradem Malaspina a pobřežní krajinou
+2505. Carbonia – hlavní město provincie Sud Sardegna, město s modernistickou architekturou a dědictvím uhelného průmyslu
+2506. Porto Torres – významné město provincie Sassari, přístavní centrum s římskými památkami a přístupem k severozápadnímu pobřeží
