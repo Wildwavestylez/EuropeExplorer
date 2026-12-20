@@ -1,5 +1,5 @@
 {
-  "registry_version": 1282,
+  "registry_version": 1283,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52583,6 +52583,57 @@
         "https://commons.wikimedia.org/wiki/File:Veste_Oberhaus,_Passau.jpg"
       ],
       "editorial_notes": "Samostatná památková landing page Veste Oberhaus, založené roku 1219 pasovským knížecím biskupem Ulrichem II. na Georgsbergu nad Dunajem. Pevnost po téměř 600 let sloužila pasovským knížecím biskupům jako obranná opora a rezidence; areál se rozvíjel od středověké pevnosti přes renesanční sídlo až k novověkému opevnění. Kaple sv. Jiří uchovává gotické fresky. Po sekularizaci byla využívána mimo jiné jako vojenská věznice; město Passau převzalo areál roku 1932 a zřídilo muzeum. Dnes muzeum prezentuje dějiny města a středověký život, vyhlídky nabízejí panorama starého Pasova a soutoku Dunaje, Innu a Ilzu. Souřadnice konkrétní památky: 48.5747,13.4632, zoom 17. Hero photo: Veste Oberhaus, Passau.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Passau Tourism, Oberhausmuseum, Wikimedia Commons."
+    },
+    {
+      "id": "de-vilshofen-an-der-donau",
+      "name": "Vilshofen an der Donau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/vilshofen-an-der-donau",
+      "source_file": "seo-pages/places/germany/vilshofen-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.6344,
+        "lon": 13.1856
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vilshofen an der Donau",
+        "de": "Vilshofen an der Donau",
+        "en": "Vilshofen on the Danube",
+        "es": "Vilshofen an der Donau",
+        "fr": "Vilshofen-sur-le-Danube",
+        "it": "Vilshofen sul Danubio",
+        "nl": "Vilshofen aan de Donau"
+      },
+      "aliases": [
+        "Vilshofen",
+        "Vilshofen an der Donau",
+        "Vilshofen on the Danube",
+        "Vilshofen, Bavaria",
+        "Vilshofen, Lower Bavaria"
+      ],
+      "sources": [
+        "https://www.vilshofen.de/freizeit-geniessen/vilshofen-entdecken/sehenswuerdigkeiten",
+        "https://www.vilshofen.de/wir-in-vilshofen/seien-sie-willkommen/grusswort",
+        "https://www.vilshofen.de/fileadmin/Gemeinde/Allgemein/Weitere/jubilaeumsbroschuere_web.pdf",
+        "https://commons.wikimedia.org/wiki/File:Stadtplatz_von_Vilshofen_an_der_Donau_-_2014.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na soutoku Vilsu, Wolfachu a Dunaje. Vilusa je poprvé písemně doložena roku 776 při darování klášteru Mondsee; městská práva 1206. Historické jádro leží na výběžku mezi Dunajem a Vilsou; Stadtplatz, Stadtturm, kostel St. Johannes, staré říční uličky, bývalé Mauthaus a opatství Schweiklberg s dvojicí věží jsou hlavními motivy. Velký požár 1794 a následná obnova v Inn-Salzach stylu. Reprezentativní bod 48.6344,13.1856, zoom 16. Hlavní foto Stadtplatz von Vilshofen an der Donau - 2014.jpg, High Contrast, Wikimedia Commons, CC BY 3.0 DE. Zdroje: městský oficiální portál, jubilejní brožura 1250 let, Ostbayern Tourismus."
     }
   ],
   "version": 1265
