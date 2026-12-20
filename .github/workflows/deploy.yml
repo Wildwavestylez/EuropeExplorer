@@ -60,8 +60,7 @@ jobs:
             node scripts/testing/select-tests.mjs "$PUSH_BEFORE" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
           fi
 
-      - name: Regenerate sitemap after destination registry changes
-        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true'
+      - name: Regenerate sitemap from current destination registry
         run: node scripts/generate-sitemap.mjs
 
       - name: Validate sitemap XML and production URLs
