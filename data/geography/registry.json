@@ -1,5 +1,5 @@
 {
-  "registry_version": 1238,
+  "registry_version": 1239,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49185,6 +49185,59 @@
         "https://commons.wikimedia.org/wiki/File:Der_Watzmann.jpg"
       ],
       "editorial_notes": "Výrazný vápencový masiv Berchtesgadenských Alp, dominanta regionu. Mittelspitze 2 713 m je druhý nejvyšší vrchol Německa; hlavní hřeben tvoří Hocheck (2 651 m), Mittelspitze (2 713 m) a Südspitze (2 712 m). Východní stěna se zvedá přibližně 1 800 m od Königssee a je nejdelší souvislou skalní stěnou Východních Alp; výstup je dlouhý, orientačně náročný a velmi nebezpečný, vhodný jen pro zkušené horolezce s horským průvodcem. Watzmannhaus v 1 930 m je samostatný náročný turistický cíl, ne summit. Regionální pověst vypráví o králi Watzovi a jeho rodině proměněných v kámen; jde o legendu, nikoli vědeckou etymologii. Caspar David Friedrich maloval Watzmann kolem 1824–25, aniž Berchtesgaden navštívil. Mapový bod masivu 47.5550,12.9230, zoom 12. Hero fotografie Der Watzmann.jpg, autor Bergknappe, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Berchtesgaden Tourismus, Munich Travel, Wikimedia Commons."
+    },
+    {
+      "id": "de-kehlsteinhaus-obersalzberg",
+      "name": "Kehlsteinhaus und Obersalzberg",
+      "country_code": "DE",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kehlsteinhaus-obersalzberg",
+      "source_file": "seo-pages/places/germany/kehlsteinhaus-obersalzberg.js",
+      "coordinates": {
+        "lat": 47.6303,
+        "lon": 13.0411
+      },
+      "parent_id": "de-berchtesgaden",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kehlsteinhaus a Obersalzberg",
+        "de": "Kehlsteinhaus und Obersalzberg",
+        "en": "Kehlsteinhaus and Obersalzberg",
+        "es": "Kehlsteinhaus y Obersalzberg",
+        "fr": "Kehlsteinhaus et Obersalzberg",
+        "it": "Kehlsteinhaus e Obersalzberg",
+        "nl": "Kehlsteinhaus en Obersalzberg"
+      },
+      "aliases": [
+        "Eagle's Nest",
+        "Kehlstein",
+        "Dokumentation Obersalzberg",
+        "Obersalzberg Nazi power centre",
+        "Berghof site"
+      ],
+      "sources": [
+        "https://www.berchtesgaden.de/kehlstein",
+        "https://obersalzberg.de/en/exhibitions/dauerausstellung/",
+        "https://obersalzberg.de/en/historischer-ort/",
+        "https://obersalzberg.de/en/besuch/",
+        "https://www.kehlsteinhaus.de/english/",
+        "https://commons.wikimedia.org/wiki/File:Eagle%27s_Nest_from_below.jpg"
+      ],
+      "editorial_notes": "Obersalzberg byl před nástupem nacismu alpskou zemědělskou osadou a turistickým letoviskem; v letech 1933–1945 se stal druhým významným mocenským centrem NS režimu vedle Berlína. Hitler zde pobýval v Berghofu a jeho nejbližší okolí připravovalo rozhodnutí o pronásledování, válce a genocidě. Kehlsteinhaus, postavený 1937–38 jako reprezentativní horská čajovna, byl spíše symbolem a místem přijímání zahraničních hostů než hlavním místem rozhodování; Hitler jej navštěvoval zřídka. Dokumentace Obersalzberg dnes nabízí výstavu „Idyla a zločin“ s cca 350 artefakty, dokumenty, fotografiemi, multimédii a částí historických bunkrů, zaměřenou i na osudy obětí. Kehlsteinhaus vážně poškodil velký požár v noci 23.–24.10.2026 a je uzavřen bez stanoveného termínu obnovy; Dokumentace Obersalzberg zůstává otevřena. Mapový bod u dokumentačního centra 47.6303,13.0411, zoom 14. Hero foto Eagle's Nest from below.jpg, autor Sixlocal, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Berchtesgaden Tourismus, Dokumentation Obersalzberg, Kehlsteinhaus official site, Wikimedia Commons."
     }
   ],
   "version": 1235
