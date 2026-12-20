@@ -1410,7 +1410,7 @@ První společně potvrzené destinace v pořadí výroby:
 1401. Kloster Frauenzell – bývalé benediktinské opatství s barokním kostelem a historií klášterního života — PSČ
 1402. Burglengenfeld – historické město nad Naabou s výrazným hradem a zachovalým městským jádrem — PSČ
 1403. Maxhütte-Haidhof – město s průmyslovou historií spojenou s někdejší železárnou Maxhütte — PSČ
-1404. Nabburg – mimořádně zachovalé středověké město s hradbami, branami a gotickým kostelem
+1404. Nabburg – mimořádně zachovalé středověké město s hradbami, branami a gotickým kostelem — HOTOVO
 1405. Neunburg vorm Wald – historické město s městským opevněním, hradem a kulturní tradicí — PSČ
 1406. Nittenau – historické město na řece Regen s vazbami na okolní hrady a říční krajinu — PSČ
 1407. Oberviechtach – historické město spojené s hornickou minulostí a tradicí těžby zlata — PSČ
