@@ -62,7 +62,7 @@ export async function westBohemiaRelated(lang, currentId, customIntro = '') {
 
   const cards = displayLinks.slice(0, 8).map(item => {
     const photo = destinationPhotoIndex.photos?.[item.id]
-    const image = photo?.src ? '<img src="' + esc(photo.src) + '" alt="" width="320" height="180" loading="lazy" decoding="async" style="display:block;width:30%;min-width:100px;max-width:180px;height:110px;object-fit:cover;border-radius:8px">' : ''
+    const image = photo?.src ? '<img src="' + esc(photo.src) + '" alt="" width="320" height="180" loading="lazy" decoding="async" style="display:block;flex:0 0 30%;width:30%;min-width:100px;max-width:180px;aspect-ratio:16/9;height:auto;object-fit:cover;border-radius:8px">' : ''
     return '<a href="/' + lang + esc(item.route) + '" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px;border:1px solid #34495b;border-radius:12px;background:#142437;color:#eef2f4;text-decoration:none;min-width:0"><span style="display:block;flex:1;min-width:0"><strong style="display:block;margin-bottom:7px;overflow-wrap:anywhere">' + esc(item.name) + '</strong><span style="display:block;color:#aab8c2;font-size:13px;line-height:1.55">' + esc(item.type.replace(/_/g, ' ')) + '</span>' + (item.distance_km != null ? '<span style="display:block;margin-top:12px;color:#e5a45f;font:11px monospace">' + esc(DISTANCE_LABEL[lang]) + ' ' + item.distance_km + ' km</span>' : '') + '</span>' + image + '</a>'
   }).join('')
 
