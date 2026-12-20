@@ -2330,3 +2330,12 @@ První společně potvrzené destinace v pořadí výroby:
 2316. Valle d’Aosta – regionální přehled autonomního údolí Aosta, alpského regionu s Mont Blancem, Matterhornem, hrady, horskými údolími a zimními i letními středisky
 2317. Aosta – hlavní město Valle d’Aosta, římské památky, historické centrum, katedrála a alpská brána s výhledy na okolní hory
 2318. Sarre – druhá největší obec Valle d’Aosta, známá královským zámkem a polohou v údolí nedaleko Aosty
+2319. Liguria – regionální přehled Ligurie, italského pobřežního regionu s Ligurskou riviérou, barevnými přístavy, plážemi, historickými městy a horským zázemím
+2320. Genova – hlavní město metropolitní oblasti Genova a regionu Liguria, významná historická přístavní metropole s paláci UNESCO, starým přístavem a námořní tradicí
+2321. Rapallo – druhé významné město metropolitní oblasti Genova, přímořské letovisko s promenádou, přístavem a výchozím bodem k Portofinu
+2322. Imperia – hlavní město provincie Imperia, pobřežní město s přístavem, historickými čtvrtěmi Porto Maurizio a Oneglia a olivovou tradicí
+2323. Sanremo – největší město provincie Imperia, známé festivalem italské písně, kasinem, květinářstvím a elegantní Ligurskou riviérou
+2324. La Spezia – hlavní město provincie La Spezia, významný přístav a námořní centrum u zálivu Golfo dei Poeti, brána do Cinque Terre
+2325. Sarzana – druhé největší město provincie La Spezia, historické centrum s pevnostmi, středověkými ulicemi a polohou mezi Ligurií a Toskánskem
+2326. Savona – hlavní město provincie Savona, historické přístavní město s pevností Priamar, dómem a pobřežní promenádou
+2327. Albenga – druhé největší město provincie Savona, zachovalé středověké centrum, římské dědictví a přímořská krajina Riviera di Ponente
