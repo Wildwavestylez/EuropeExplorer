@@ -1050,7 +1050,7 @@ První společně potvrzené destinace v pořadí výroby:
 1039. Altomünster – historické tržní městečko s výrazným klášterním areálem a kostelem sv. Alta a sv. Birgitty — PSČ
 1040. Markt Indersdorf – historické tržní městečko s bývalým augustiniánským klášterem a významným klášterním kostelem — PSČ
 1041. Karlsfeld – největší obec okresu Dachau, významné sídlo na severním okraji Mnichova s rekreačním zázemím — PSČ
-1042. KZ-Gedenkstätte Dachau – samostatná paměťová a vzdělávací stránka věnovaná místu bývalého nacistického koncentračního tábora a jeho historickému odkazu
+1042. KZ-Gedenkstätte Dachau – samostatná paměťová a vzdělávací stránka věnovaná místu bývalého nacistického koncentračního tábora a jeho historickému odkazu — HOTOVO
 1043. Basilika St. Peter am Petersberg – významná románská bazilika z počátku 12. století na vrchu Petersberg u Erdwegu — PSČ
 1044. Ebersberg – okresní město s historickým centrem, poutním kostelem sv. Šebestiána a kulturním areálem Klosterbauhof
 1045. Grafing bei München – historické město s tradičním centrem, městským muzeem a významnou polohou východně od Mnichova — PSČ
