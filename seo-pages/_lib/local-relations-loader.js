@@ -89,6 +89,7 @@ const loaders = {
   "de-befreiungshalle-kelheim": () => import("../../data/geography/local-relations/de-befreiungshalle-kelheim.json", { with: { type: "json" } }),
   "de-burg-zu-burghausen": () => import("../../data/geography/local-relations/de-burg-zu-burghausen.json", { with: { type: "json" } }),
   "de-fraueninsel-frauenwoerth": () => import("../../data/geography/local-relations/de-fraueninsel-frauenwoerth.json", { with: { type: "json" } }),
+  "de-klein-venedig-bamberg": () => import("../../data/geography/local-relations/de-klein-venedig-bamberg.json", { with: { type: "json" } }),
   "de-kloster-andechs": () => import("../../data/geography/local-relations/de-kloster-andechs.json", { with: { type: "json" } }),
   "de-kz-gedenkstaette-dachau": () => import("../../data/geography/local-relations/de-kz-gedenkstaette-dachau.json", { with: { type: "json" } }),
   "de-marienplatz-neues-rathaus": () => import("../../data/geography/local-relations/de-marienplatz-neues-rathaus.json", { with: { type: "json" } }),
