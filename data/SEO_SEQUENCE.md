@@ -2529,3 +2529,41 @@ První společně potvrzené destinace v pořadí výroby:
 2509. St. Paul’s Bay (San Pawl il-Baħar) – nejlidnatější maltská lokalita, pobřežní oblast s turistickými centry, promenádami a zátokami
 2510. Birkirkara – jedno z největších měst Malty, vnitrozemské městské centrum s historickými kostely a tradičními čtvrtěmi
 2511. Mosta – významné maltské město proslulé monumentální rotundou, historickým centrem a živým městským prostředím
+
+2512. Slovenija (Slovinsko) – přehled státu ve střední Evropě, Julských Alp, jezer, jeskyní, historických měst, zelené krajiny a krátkého jadranského pobřeží
+2513. Pomurska – statistický region na severovýchodě Slovinska, krajina řeky Mury, termálních lázní, vinic a rovinatého Prekmurje
+2514. Murska Sobota – hlavní městské centrum regionu Pomurska, historické město s hradem, parky a kulturním životem
+2515. Lendava – významné město regionu Pomurska, multikulturní centrum u maďarské hranice s hradem, vinicemi a termálními lázněmi
+2516. Podravska – statistický region kolem řeky Drávy, vinařské oblasti, historických měst a severovýchodního Slovinska
+2517. Maribor – hlavní městské centrum regionu Podravska, město u Drávy s historickým jádrem, nejstarší révou a kulturní scénou
+2518. Ptuj – významné město regionu Podravska, jedno z nejstarších slovinských měst s hradem, římskou historií a tradičním karnevalem
+2519. Koroška – statistický region slovinského Korutan, horské krajiny, lesů, údolí a průmyslových měst
+2520. Slovenj Gradec – hlavní městské centrum regionu Koroška, historické město s kulturní tradicí a starým náměstím
+2521. Ravne na Koroškem – významné město regionu Koroška, centrum ocelářské tradice, sportu a údolní krajiny
+2522. Savinjska – statistický region kolem řeky Savinja, měst, lázní, údolí a horské krajiny
+2523. Celje – hlavní městské centrum regionu Savinjska, historické město s hradem Celje a významným středověkým dědictvím
+2524. Velenje – významné město regionu Savinjska, moderní město s jezerem, hornickou historií a kulturními atrakcemi
+2525. Zasavska – nejmenší slovinský statistický region, údolí řeky Sávy s hornickou a průmyslovou historií
+2526. Trbovlje – hlavní městské centrum regionu Zasavska, bývalé hornické město s průmyslovou krajinou a výraznými kulturními projekty
+2527. Zagorje ob Savi – významné město regionu Zasavska, údolní centrum s hornickou minulostí a okolními kopci
+2528. Posavska – statistický region podél dolního toku Sávy, historických měst, vinic a říční krajiny
+2529. Krško – hlavní městské centrum regionu Posavska, město u Sávy s historickým jádrem a významným energetickým zázemím
+2530. Brežice – významné město regionu Posavska, historické centrum s hradem, termálními lázněmi a blízkostí hranic
+2531. Jugovzhodna Slovenija – jihovýchodní statistický region, krajina Dolenjska a Bílá krajina, řek, lesů a historických sídel
+2532. Novo mesto – hlavní městské centrum regionu Jugovzhodna Slovenija, historické město na řece Krce s významným kulturním a průmyslovým zázemím
+2533. Kočevje – významné město regionu Jugovzhodna Slovenija, centrum rozsáhlých lesů Kočevsko a přírody jižního Slovinska
+2534. Primorsko-notranjska – jihozápadní vnitrozemský statistický region, krasových jezer, jeskyní, lesů a náhorní krajiny
+2535. Postojna – hlavní městské centrum regionu Primorsko-notranjska, známé Postojenskou jeskyní, krasovou krajinou a historickým centrem
+2536. Ilirska Bistrica – významné město regionu Primorsko-notranjska, centrum pod Snežnikem s lesnatou krajinou a trasami do hor
+2537. Osrednjeslovenska – centrální statistický region Slovinska, metropolitní zázemí hlavního města, řeky, kopce a kulturní památky
+2538. Ljubljana – hlavní město Slovinska a regionu Osrednjeslovenska, historické centrum u řeky Ljubljanice s hradem, mosty a živou kulturní scénou
+2539. Domžale – významné město regionu Osrednjeslovenska, severní předměstské centrum Lublaně s průmyslovou tradicí a zeleným okolím
+2540. Gorenjska – severozápadní statistický region Slovinska, Julské Alpy, jezero Bled, horská údolí a alpská města
+2541. Kranj – hlavní městské centrum regionu Gorenjska, historické město na soutoku řek pod Alpami s kulturními památkami
+2542. Jesenice – významné město regionu Gorenjska, alpské průmyslové centrum poblíž hranic s Rakouskem a horských středisek
+2543. Goriška – západní statistický region Slovinska, údolí Soči, vinice, krasová krajina a pohraniční města
+2544. Nova Gorica – hlavní městské centrum regionu Goriška, moderní město u italské hranice s kulturním a vinařským zázemím
+2545. Ajdovščina – významné město regionu Goriška, historické centrum v údolí Vipavy obklopené vinicemi a krasovou krajinou
+2546. Obalno-kraška – jihozápadní statistický region Slovinska, Jadranské pobřeží, přístavy, krasová krajina a historická města
+2547. Koper – hlavní městské centrum regionu Obalno-kraška, slovinský přístav s benátským historickým jádrem a pobřežní promenádou
+2548. Izola – významné pobřežní město regionu Obalno-kraška, bývalé rybářské město s historickým centrem, přístavem a plážemi
