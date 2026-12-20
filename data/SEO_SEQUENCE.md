@@ -2473,3 +2473,9 @@ První společně potvrzené destinace v pořadí výroby:
 2458. Nardò – významné město provincie Lecce, elegantní historické centrum s barokními paláci a blízkostí pobřeží Jónského moře
 2459. Taranto – hlavní město provincie Taranto, historické přístavní město mezi dvěma moři s antickým dědictvím, starým městem a námořní tradicí
 2460. Martina Franca – významné město provincie Taranto, barokní centrum v údolí Itria s paláci, úzkými uličkami a tradiční architekturou
+
+2461. Basilicata – regionální přehled jižní Itálie, hornaté oblasti mezi Apeninami a Jónským mořem s historickými městy, skalními vesnicemi, archeologickým dědictvím a přírodními parky
+2462. Potenza – hlavní město regionu Basilicata a provincie Potenza, horské město s historickým centrem, katedrálou a panoramaty Apenin
+2463. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture
+2464. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
+2465. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi
