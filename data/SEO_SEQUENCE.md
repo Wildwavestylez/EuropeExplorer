@@ -1459,7 +1459,7 @@ První společně potvrzené destinace v pořadí výroby:
 1450. Ehemaliges Zisterzienserkloster Ebrach – významný cisterciácký klášter založený ve 12. století s monumentálním klášterním kostelem — PSČ
 1451. Giechburg – středověký hrad na výrazném kopci nad krajinou u Scheßlitz, poprvé písemně doložený roku 1125 — PSČ
 1452. Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století — PSČ
-1453. Bayreuth – hlavní městská landing page samostatného statutárního města Horních Frank, s markraběcí historií, barokním urbanismem a kulturním dědictvím
+1453. Bayreuth – hlavní městská landing page samostatného statutárního města Horních Frank, s markraběcí historií, barokním urbanismem a kulturním dědictvím — HOTOVO
 1454. Hofgarten Bayreuth – volně přístupná historická zámecká zahrada v centru města, založená v 16. století a později rozšířená v markraběcí době — PSČ
 1455. Hofgarten Eremitage – volně přístupný historický park Markraběnky Vilemíny s alejemi, vodními prvky, grottami a romantickými zahradními stavbami
 1456. Barockgarten Schloss Birken – bezplatně přístupná obnovená barokní zahrada s historickým čajovým pavilonem — PSČ
