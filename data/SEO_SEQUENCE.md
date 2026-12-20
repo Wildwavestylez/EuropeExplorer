@@ -2041,3 +2041,20 @@ První společně potvrzené destinace v pořadí výroby:
 2034. Rehburg-Loccum – významné město Landkreis Nienburg/Weser u Steinhuder Meer, známé klášterem Loccum, přírodní krajinou, muzei a dinosauřími stopami v Münchehagenu
 2035. Stadthagen – Kreisstadt Landkreis Schaumburg, historické rezidenční město s renesančním zámkem, hrázděným starým centrem, tržištěm a tradicí Schaumburg-Lippe
 2036. Rinteln – největší město Landkreis Schaumburg, malebné historické město na Weseru s hrázděným centrem, městskými hradbami a přístupem do Weserberglandu
+2037. Gifhorn – Kreisstadt Landkreis Gifhorn, historické správní centrum na soutoku řek Ise a Aller s hrázděným starým městem, vodním zámkem a muzeem větrných mlýnů
+2038. Wittingen – jedno z největších měst Landkreis Gifhorn, historické městečko v jižní Heide s kostelem sv. Štěpána, tradičním centrem a venkovskou krajinou
+2039. Goslar – Kreisstadt Landkreis Goslar, historické císařské město UNESCO na úpatí Harzu s císařským palácem, hrázděným centrem, doly Rammelsberg a středověkým dědictvím
+2040. Bad Harzburg – významné lázeňské město Landkreis Goslar na severním okraji Harzu, známé termálními lázněmi, lanovkou na Burgberg, přírodními stezkami a horskou krajinou
+2041. Göttingen – Kreisstadt Landkreis Göttingen a významné univerzitní město se středověkým starým centrem, historickou univerzitou, vědeckými institucemi a kulturní tradicí
+2042. Hann. Münden – jedno z největších měst Landkreis Göttingen, malebné historické město na soutoku Werra a Fulda, kde vzniká Weser, s hrázděným centrem a říční krajinou
+2043. Helmstedt – Kreisstadt Landkreis Helmstedt, historické univerzitní město s renesančními stavbami, klášterem Marienberg, starým centrem a dědictvím někdejší vnitroněmecké hranice
+2044. Königslutter am Elm – významné město Landkreis Helmstedt s románským dómem císaře Lothara, historickým centrem a polohou u lesnatého pohoří Elm
+2045. Northeim – Kreisstadt Landkreis Northeim, historické město s hrázděným starým centrem, městskými hradbami, kostely a polohou v jižním Dolním Sasku
+2046. Einbeck – významné město Landkreis Northeim, zachovalé hrázděné historické centrum známé pivovarnickou tradicí, muzeem PS Speicher a kulturním dědictvím
+2047. Peine – Kreisstadt Landkreis Peine, historické město s tržištěm, kostelem sv. Jakuba, zámkem a průmyslovou tradicí v oblasti mezi Hannoverem a Braunschweigem
+2048. Ilsede – jedno z největších sídel Landkreis Peine, známé průmyslovým dědictvím bývalých železáren, muzeem a polohou v historické oblasti Braunschweiger Land
+2049. Wolfenbüttel – Kreisstadt Landkreis Wolfenbüttel, barokní rezidenční město s zámkem, hrázděným centrem, knihovnou Herzog August a kulturním dědictvím vévodství Braunschweig
+2050. Schladen – významné město Landkreis Wolfenbüttel v jižní části regionu, s historickým kostelem, zemědělskou tradicí a polohou mezi Harzem a Braunschweigem
+2051. Braunschweig – samostatné město (kreisfreie Stadt) v Niedersachsen, významné historické a kulturní centrum s Burg Dankwarderode, katedrálou sv. Blažeje, hrázděným dědictvím a moderní vědou
+2052. Salzgitter – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a regionální centrum s historickým zámkem Salder, jezerem Salzgittersee a přírodními oblastmi předhůří Harzu
+2053. Wolfsburg – samostatné město (kreisfreie Stadt) v Niedersachsen, moderní centrum automobilového průmyslu s Autostadt, Volkswagen muzeem, kulturními institucemi a rozsáhlými parky
