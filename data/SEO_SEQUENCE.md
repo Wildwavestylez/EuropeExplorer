@@ -2876,3 +2876,6 @@ První společně potvrzené destinace v pořadí výroby:
 2841. Bastia
 2842. Porto-Vecchio
 2843. Corte
+
+2844. Saint-Tropez
+2845. Monaco
