@@ -2630,3 +2630,32 @@ První společně potvrzené destinace v pořadí výroby:
 2608. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
 2609. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
 2610. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
+
+2611. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
+2612. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
+2613. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
+2614. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
+2615. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
+2616. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
+2617. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
+2618. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
+2619. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
+2620. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
+2621. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
+2622. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
+2623. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
+2624. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
+2625. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
+2626. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
+2627. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
+2628. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
+2629. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
+2630. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
+2631. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
+2632. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
+2633. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
+2634. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
+2635. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
+2636. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
+2637. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
+2638. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
