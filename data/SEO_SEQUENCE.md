@@ -2007,3 +2007,22 @@ První společně potvrzené destinace v pořadí výroby:
 2000. Paderborn – Kreisstadt Kreis Paderborn, historické univerzitní město s dómem, prameny řeky Pader, císařským palácem a významným kulturním dědictvím
 2001. Delbrück – největší další město Kreis Paderborn, regionální centrum v zemědělské krajině s historickým kostelem, místními tradicemi a venkovským charakterem
 2002. Bielefeld – samostatné město (kreisfreie Stadt) v Regierungsbezirk Detmold, významné centrum Ostwestfalen-Lippe s hradem Sparrenburg, historickým starým městem, muzei a Teutoburským lesem
+2003. Schwelm – Kreisstadt Ennepe-Ruhr-Kreis, historické správní centrum s tržištěm, starým městským jádrem a polohou mezi Porúřím a kopcovitou krajinou Bergisches Land
+2004. Witten – největší město Ennepe-Ruhr-Kreis, průmyslové a univerzitní centrum s hornickým dědictvím, muzeem LWL-Industriemuseum Zeche Nachtigall a zelenou krajinou údolí Ruhr
+2005. Meschede – Kreisstadt Hochsauerlandkreis, regionální centrum Sauerlandu na řece Ruhr s historickým jádrem, klášterem Königsmünster a jezerní krajinou Hennesee
+2006. Arnsberg – největší město Hochsauerlandkreis a sídlo Bezirksregierung Arnsberg, historické rezidenční město s malebným starým městem, zámkem a lesnatou krajinou Sauerlandu
+2007. Lüdenscheid – Kreisstadt Märkischer Kreis, historické průmyslové centrum známé výrobou světelné techniky a kovových výrobků, s muzeem Phänomenta a okolními kopci Sauerlandu
+2008. Iserlohn – největší město Märkischer Kreis, průmyslové a kulturní centrum s historickým starým městem, jeskyní Dechenhöhle a tradicí výroby kovových předmětů
+2009. Olpe – Kreisstadt Kreis Olpe, historické město u Biggesee s tržištěm, kostelem sv. Martina, přístavními místy a rekreační krajinou jižního Sauerlandu
+2010. Attendorn – významné další město Kreis Olpe, historické centrum s hrázděnými domy, jeskyní Atta-Höhle a blízkostí přehrady Biggesee
+2011. Siegen – Kreisstadt Kreis Siegen-Wittgenstein, univerzitní a kulturní centrum s horním a dolním zámkem, historickým jádrem a průmyslovým dědictvím Siegerlandu
+2012. Kreuztal – významné další město Kreis Siegen-Wittgenstein, průmyslové a regionální centrum v údolí Ferndorf s hutnickou tradicí, zelenými kopci a dobrou dostupností do Siegerlandu
+2013. Soest – Kreisstadt Kreis Soest, významné hanzovní město s románskými kostely, zachovalými městskými hradbami, historickým tržištěm a typickou zelenou pískovcovou architekturou
+2014. Lippstadt – největší město Kreis Soest, historické město na řece Lippe s vodními kanály, starým centrem, městskými parky a regionální kulturní tradicí
+2015. Unna – Kreisstadt Kreis Unna, historické město s hrázděným centrem, středověkou věží, muzeem světla Zentrum für Internationale Lichtkunst a významnou polohou východně od Porúří
+2016. Lünen – největší další město Kreis Unna, historické a průmyslové centrum na řece Lippe s městským parkem, kulturními institucemi a dědictvím těžby uhlí
+2017. Bochum – samostatné město (kreisfreie Stadt) v Regierungsbezirk Arnsberg, významné centrum Porúří s Deutsches Bergbau-Museum, divadlem, univerzitou a industriálním dědictvím
+2018. Dortmund – samostatné město (kreisfreie Stadt), největší město Regierungsbezirk Arnsberg a významné centrum Porúří s průmyslovou historií, fotbalovou tradicí, Westfalenparkem a kulturními institucemi
+2019. Hagen – samostatné město (kreisfreie Stadt) na jižním okraji Porúří, známé muzeem pod širým nebem LWL-Freilichtmuseum, historickou průmyslovou krajinou a polohou u řek Ruhr a Volme
+2020. Hamm – samostatné město (kreisfreie Stadt) na východě Porúří, regionální centrum s historickým jádrem, hinduistickým chrámem Sri Kamadchi Ampal a rozsáhlým parkem Maximilianpark
+2021. Herne – samostatné město (kreisfreie Stadt) v centrálním Porúří, průmyslové město s muzeem LWL-Museum für Archäologie, zámkem Strünkede a tradicí veletrhu Cranger Kirmes
