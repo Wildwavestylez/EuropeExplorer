@@ -1268,7 +1268,7 @@ První společně potvrzené destinace v pořadí výroby:
 1259. Mauth – pohraniční obec v Bavorském lese s historickou tradicí a vazbou na staré obchodní stezky — PSČ
 1260. Finsterau a Freilichtmuseum Finsterau – pohraniční sídlo a muzeum v přírodě s historickými usedlostmi, dílnami a tradiční architekturou Bavorského lesa — PSČ
 1261. Dreisessel a kamenné moře – charakteristický horský masiv s rozsáhlými žulovými skalními útvary a geologickými zvláštnostmi — PSČ
-1262. Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví
+1262. Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví — HOTOVO
 1263. Bad Abbach – historické lázeňské město na Dunaji s termální tradicí a pozůstatky hradu — PSČ
 1264. Kelheim – okresní město na soutoku Dunaje a Altmühlu s historickým centrem
 1265. Mainburg – významné město v srdci chmelařské oblasti Hallertau — PSČ
