@@ -352,6 +352,11 @@ test('adding a destination to the shared contract tests only that changed destin
 
   const sharedChange = selectTestPlan(['tests/geography/destination-page-contract.mjs'])
   assert.deepEqual(sharedChange.contractSlugs, ['*'])
+
+  const focusedPage = selectTestPlan(['tests/geography/destination-page-contract.mjs', 'tests/geography/landshut.test.mjs'])
+  assert.deepEqual(focusedPage.contractSlugs, ['/places/germany/landshut'])
+  assert.ok(focusedPage.tests.includes('landshut.test.mjs'))
+  assert.ok(focusedPage.tests.includes('destination-page-contract.test.mjs'))
 })
 
 test('a sitemap update alongside a city change runs only the changed city test and build', () => {

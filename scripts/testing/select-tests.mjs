@@ -7,6 +7,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const TESTS = path.join(ROOT, 'tests/geography')
 const CONTRACT_SOURCE = fs.readFileSync(path.join(TESTS, 'destination-page-contract.mjs'), 'utf8')
 const CONTRACT_PAGE_FILES = new Set([...CONTRACT_SOURCE.matchAll(/\bfile:\s*'([^']+)'/g)].map(match => match[1]))
+const CONTRACT_PAGE_ROUTES = new Map([...CONTRACT_SOURCE.matchAll(/\{[^}]*file:\s*'([^']+)'[^}]*slug:\s*'([^']+)'[^}]*\}/g)].map(match => [match[1], match[2]]))
 
 const SPATIAL_TESTS = [
   'spatial-shards.test.mjs',
@@ -115,10 +116,27 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
 
     if (file.startsWith('tests/geography/')) {
       const name = path.basename(file)
-      if (name === 'destination-page-contract.test.mjs' || name === 'destination-page-contract.mjs') {
+      if (name === 'destination-page-contract.test.mjs') {
+        add(name)
+        contractSlugs.add('*')
+      } else if (name === 'destination-page-contract.mjs') {
         add('destination-page-contract.test.mjs')
         const hasDestinationRouteChange = changedFiles.some(changed => /^(?:functions\/\[lang\]\/places\/[^/]+|seo-pages\/places\/[^/]+)\/.+\.js$/.test(changed))
-        if (name !== 'destination-page-contract.mjs' || !hasDestinationRouteChange) contractSlugs.add('*')
+        const focusedTests = changedFiles
+          .map(changed => changed.match(/^tests\/geography\/([^/]+)\.test\.mjs$/)?.[1])
+          .filter(Boolean)
+        let focusedContractFound = false
+        if (!hasDestinationRouteChange) {
+          for (const slug of focusedTests) {
+            const route = CONTRACT_PAGE_ROUTES.get('germany/' + slug + '.js')
+              || [...CONTRACT_PAGE_ROUTES].find(([file]) => file.endsWith('/' + slug + '.js'))?.[1]
+            if (route) {
+              contractSlugs.add(route)
+              focusedContractFound = true
+            }
+          }
+        }
+        if (!hasDestinationRouteChange && !focusedContractFound) contractSlugs.add('*')
       } else if (name === 'selector.test.mjs') {
         add(name)
         runBuild = true

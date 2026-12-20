@@ -30,6 +30,7 @@ test('Landshut has a unique registry entry, seven localized SSR pages, licensed 
  assert.equal(destinationPhotos.photos?.['de-landshut']?.src,'https://commons.wikimedia.org/wiki/Special:FilePath/Landshut_St._Martin_2.JPG?width=1800')
  assert.equal(destinationPhotos.photos?.['de-landshut']?.author,'Zairon')
  assert.equal(destinationPhotos.photos?.['de-landshut']?.license,'CC BY-SA 4.0')
+ assert.ok(destination.sources.includes('https://www.munich.travel/en/pois/lakes-mountains/landshut'))
  for(const locale of languages){
   assert.ok(sitemap.includes('https://europe-explorer.org/'+locale+page.slug),locale+' sitemap route')
   assert.equal(relationShard.locales?.[locale]?.length,8,locale+' nearest eight')
