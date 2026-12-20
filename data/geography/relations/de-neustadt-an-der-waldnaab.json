@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-neustadt-an-der-waldnaab",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-amberg",
+        "name": "Amberg",
+        "route": "/places/germany/amberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-sulzbach-rosenberg",
+        "name": "Sulzbach-Rosenberg",
+        "route": "/places/germany/sulzbach-rosenberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-tachov",
+        "name": "Tachau",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-amberg",
+        "name": "Amberg",
+        "route": "/places/germany/amberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-sulzbach-rosenberg",
+        "name": "Sulzbach-Rosenberg",
+        "route": "/places/germany/sulzbach-rosenberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Franzensbad",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-as",
+        "name": "Asch",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Mies",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-amberg",
+        "name": "Amberg",
+        "route": "/places/germany/amberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-sulzbach-rosenberg",
+        "name": "Sulzbach-Rosenberg",
+        "route": "/places/germany/sulzbach-rosenberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-amberg",
+        "name": "Amberg",
+        "route": "/places/germany/amberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-sulzbach-rosenberg",
+        "name": "Sulzbach-Rosenberg",
+        "route": "/places/germany/sulzbach-rosenberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-amberg",
+        "name": "Amberg",
+        "route": "/places/germany/amberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-sulzbach-rosenberg",
+        "name": "Sulzbach-Rosenberg",
+        "route": "/places/germany/sulzbach-rosenberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-amberg",
+        "name": "Amberg",
+        "route": "/places/germany/amberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-sulzbach-rosenberg",
+        "name": "Sulzbach-Rosenberg",
+        "route": "/places/germany/sulzbach-rosenberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-amberg",
+        "name": "Amberg",
+        "route": "/places/germany/amberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-sulzbach-rosenberg",
+        "name": "Sulzbach-Rosenberg",
+        "route": "/places/germany/sulzbach-rosenberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      }
+    ]
+  }
+}
