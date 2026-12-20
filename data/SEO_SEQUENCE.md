@@ -2254,3 +2254,31 @@ První společně potvrzené destinace v pořadí výroby:
 2241. Bergen auf Rügen – významné město Landkreis Vorpommern-Rügen v centru ostrova Rügen s historickým kostelem, městským centrem a přístupem k pobřežní krajině
 2242. Rostock – samostatné město (kreisfreie Stadt), největší město země a významný hanzovní přístav s historickým centrem, univerzitou, Warnemünde a baltským pobřežím
 2243. Schwerin – samostatné město (kreisfreie Stadt) a hlavní město Mecklenburg-Vorpommern s pohádkovým zámkem na jezeře, historickým centrem, muzei a parky
+
+2244. Schleswig-Holstein – nejsevernější spolková země Německa mezi Severním a Baltským mořem s hanzovními městy, ostrovy, přímořskými letovisky, wattovým pobřežím a dánským kulturním vlivem
+2245. Heide – Kreisstadt Kreis Dithmarschen, historické město s rozlehlým tržištěm, muzei a tradicí zemědělství i pobřežního regionu
+2246. Büsum – významné přímořské město Kreis Dithmarschen s přístavem, plážemi, rybářskou tradicí a přístupem k Waddenskému moři
+2247. Ratzeburg – Kreisstadt Kreis Herzogtum Lauenburg, historické ostrovní město s dómem, jezerem a kulturním dědictvím jižního Schleswig-Holsteinu
+2248. Geesthacht – významné město Kreis Herzogtum Lauenburg na Labi s vodní elektrárnou, říční krajinou a blízkostí Hamburku
+2249. Husum – Kreisstadt Kreis Nordfriesland, historické přístavní město s hrázděným centrem, muzei, pobřežní atmosférou a tradicí Theodora Storma
+2250. Niebüll – významné město Kreis Nordfriesland, dopravní brána k ostrovům Föhr, Amrum a Sylt s frískou kulturou a pobřežní krajinou
+2251. Eutin – Kreisstadt Kreis Ostholstein, historické rezidenční město s barokním zámkem, zámeckým parkem a jezerní krajinou Holsteinské Švýcarsko
+2252. Neustadt in Holstein – významné přístavní a přímořské město Kreis Ostholstein s historickým centrem, marínou a baltskými plážemi
+2253. Pinneberg – Kreisstadt Kreis Pinneberg, historické město s parkem, muzei, zahradnickou tradicí a polohou v metropolitní oblasti Hamburku
+2254. Elmshorn – významné město Kreis Pinneberg na řece Krückau s historickým centrem, průmyslovou minulostí a kulturními institucemi
+2255. Plön – Kreisstadt Kreis Plön, malebné historické město na jezeře s vévodským zámkem, starým centrem a přírodou Holsteinské Švýcarsko
+2256. Preetz – významné město Kreis Plön s historickým klášterním areálem, centrem, jezery a zelenou krajinou
+2257. Rendsburg – Kreisstadt Kreis Rendsburg-Eckernförde, historické město na Kielském kanálu s železničním mostem, přístavem a vodními cestami
+2258. Eckernförde – významné přímořské město Kreis Rendsburg-Eckernförde s plážemi, rybářským přístavem, promenádou a baltským pobřežím
+2259. Schleswig – Kreisstadt Kreis Schleswig-Flensburg, historické město u fjordu Schlei s dómem, zámkem Gottorf a vikingským dědictvím Hedeby UNESCO
+2260. Kappeln – významné přístavní město Kreis Schleswig-Flensburg na fjordu Schlei s rybářskou tradicí, mostem a přímořskou krajinou
+2261. Bad Segeberg – Kreisstadt Kreis Segeberg, historické město s vápencovou skálou Kalkberg, lázeňskou tradicí a festivalem Karl-May-Spiele
+2262. Norderstedt – významné město Kreis Segeberg v metropolitní oblasti Hamburku s parky, muzei a moderním městským zázemím
+2263. Itzehoe – Kreisstadt Kreis Steinburg, historické město na Stör s klášterní tradicí, starým centrem a kulturními památkami
+2264. Glückstadt – významné město Kreis Steinburg na Labi s plánovaným historickým centrem, přístavem a tradicí rybolovu i námořní dopravy
+2265. Bad Oldesloe – Kreisstadt Kreis Stormarn, historické město na Trave s lázeňskou minulostí, centrem a polohou mezi Hamburkem a Lübeckem
+2266. Ahrensburg – významné město Kreis Stormarn s renesančním vodním zámkem, historickým dědictvím a příměstským zázemím Hamburku
+2267. Flensburg – samostatné město (kreisfreie Stadt) na fjordu Flensburg u dánské hranice, historické přístavní centrum s námořní tradicí a dánsko-německou kulturou
+2268. Kiel – samostatné město (kreisfreie Stadt) a hlavní město Schleswig-Holstein, baltský přístav s Kielským týdnem, námořní historií, univerzitou a promenádami
+2269. Lübeck – samostatné město (kreisfreie Stadt), hanzovní metropole UNESCO s Holstentor, gotickými kostely, historickým centrem a tradicí marcipánu
+2270. Neumünster – samostatné město (kreisfreie Stadt) s textilní a průmyslovou historií, muzei, kulturními institucemi a centrální polohou v Schleswig-Holstein
