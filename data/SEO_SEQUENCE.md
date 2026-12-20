@@ -2662,19 +2662,31 @@ První společně potvrzené destinace v pořadí výroby:
 
 2639. Francie
 2640. Île-de-France
-
-2641. Paris (75) – Paris
-2642. Seine-et-Marne (77) – Melun, Meaux
-2643. Yvelines (78) – Versailles, Saint-Germain-en-Laye
-2644. Essonne (91) – Évry-Courcouronnes, Massy
-2645. Hauts-de-Seine (92) – Nanterre, Boulogne-Billancourt
-2646. Seine-Saint-Denis (93) – Bobigny, Saint-Denis
-2647. Val-de-Marne (94) – Créteil, Vitry-sur-Seine
-2648. Val-d’Oise (95) – Cergy, Argenteuil
-
-2649. Hauts-de-France
-2650. Nord (59) – Lille, Roubaix, Valenciennes
-2651. Pas-de-Calais (62) – Arras, Calais, Boulogne-sur-Mer
-2652. Somme (80) – Amiens, Abbeville
-2653. Oise (60) – Beauvais, Compiègne
-2654. Aisne (02) – Laon, Saint-Quentin
+2641. Paris
+2642. Melun
+2643. Meaux
+2644. Versailles
+2645. Saint-Germain-en-Laye
+2646. Évry-Courcouronnes
+2647. Massy
+2648. Nanterre
+2649. Boulogne-Billancourt
+2650. Bobigny
+2651. Saint-Denis
+2652. Créteil
+2653. Vitry-sur-Seine
+2654. Cergy
+2655. Argenteuil
+2656. Hauts-de-France
+2657. Lille
+2658. Roubaix
+2659. Valenciennes
+2660. Arras
+2661. Calais
+2662. Boulogne-sur-Mer
+2663. Amiens
+2664. Abbeville
+2665. Beauvais
+2666. Compiègne
+2667. Laon
+2668. Saint-Quentin
