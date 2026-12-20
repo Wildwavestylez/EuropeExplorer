@@ -1,5 +1,5 @@
 {
-  "registry_version": 1249,
+  "registry_version": 1250,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49910,6 +49910,56 @@
       ],
       "editorial_notes": "Zámek Ludvíka II. Bavorského v Ettalu, jediný jeho palác dokončený za života; historizující rezidence, francouzské formální zahrady, Venušina jeskyně a Maurský kiosk. Součást UNESCO serial property Palaces of King Ludwig II of Bavaria. Map center 47.5712, 10.9559 zoom 16. Verify Wikimedia image/license during review.",
       "created_from": "SEO_SEQUENCE.md item 1098; seven-language landmark landing page"
+    },
+    {
+      "id": "de-zugspitze",
+      "name": "Zugspitze",
+      "country_code": "DE",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/zugspitze",
+      "source_file": "seo-pages/places/germany/zugspitze.js",
+      "coordinates": {
+        "lat": 47.4211,
+        "lon": 10.9853
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zugspitze",
+        "de": "Zugspitze",
+        "en": "Zugspitze",
+        "es": "Zugspitze",
+        "fr": "Zugspitze",
+        "it": "Zugspitze",
+        "nl": "Zugspitze"
+      },
+      "aliases": [
+        "Zugspitze",
+        "Zugspitzgipfel",
+        "Zugspitze summit",
+        "Zugspitzmassiv"
+      ],
+      "sources": [
+        "https://zugspitze.de/en",
+        "https://www.bavaria.travel/places/zugspitze/",
+        "https://commons.wikimedia.org/wiki/File:Zugspitze_-_summit.jpg"
+      ],
+      "editorial_notes": "Samostatná globální přírodní destinace – Zugspitze, nejvyšší hora Německa (2 962 m) v masivu Wetterstein na hranici Bavorska a Tyrolska. Vrcholová oblast nabízí výhledy do Německa, Rakouska a při dobré viditelnosti na další alpské země. Z bavorské strany dominuje nad Höllental a Eibsee; přístup umožňují lanovky a ozubnicová železnice z Garmisch-Partenkirchenu přes tunel na Zugspitzplatt. Poslední německý ledovec pod vrcholem představuje významný přírodní a klimatický motiv. Mapový bod vrcholu 47.4211,10.9853, zoom 14. Hero foto Zugspitze - summit.jpg, Tiia Monto, Wikimedia Commons, CC BY-SA 3.0; ověřeno na souborové stránce. Zdroje: Zugspitze official, Bavaria tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1100; seven-language natural destination landing page"
     }
   ],
   "version": 1248
