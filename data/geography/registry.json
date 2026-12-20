@@ -1,5 +1,5 @@
 {
-  "registry_version": 1305,
+  "registry_version": 1306,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -53800,6 +53800,57 @@
         "https://commons.wikimedia.org/wiki/File:Tirschenreuth_011.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Tirschenreuth ve Stiftlandu/Horní Falci, globální discovery scope. Město vzniklo v 10. století na ostrově mezi dvěma rybníky; od 1217 spojené s cisterciáckým klášterem Waldsassen a rybníkářstvím. Fischhof byl klášterní hospodářský dvůr na ostrově v horním městském rybníku; městský rybník obnoven částečně v rámci Natur in Tirschenreuth 2013. Historické centrum: renesanční Rathaus 1582/83, farní kostel s počátky ve 13. století, Klettnersturm 1330; MuseumsQuartier s rybářstvím, porcelánem, dějinami a Johann Andreas Schmeller. Reprezentativní mapový bod Fischhof/Fischhofbrücke: 49.8802,12.3420, zoom 17. Hero fotografie Tirschenreuth 011.jpg, Heinrich Becher, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský turistický web, Fischhofpark, Wikimedia Commons."
+    },
+    {
+      "id": "de-weiden",
+      "name": "Weiden in der Oberpfalz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weiden",
+      "source_file": "seo-pages/places/germany/weiden.js",
+      "coordinates": {
+        "lat": 49.67528,
+        "lon": 12.16316
+      },
+      "parent_id": "de-oberpfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weiden in der Oberpfalz",
+        "de": "Weiden in der Oberpfalz",
+        "en": "Weiden in the Upper Palatinate",
+        "es": "Weiden in el Alto Palatinado",
+        "fr": "Weiden dans le Haut-Palatinat",
+        "it": "Weiden nell'Alto Palatinato",
+        "nl": "Weiden in Opper-Palts"
+      },
+      "aliases": [
+        "Weiden",
+        "Weiden i.d.OPf.",
+        "Weiden in der Oberpfalz",
+        "Weiden, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.tourismus-weiden.de/sehen-erleben/altstadt-an-der-goldenen-strasse",
+        "https://www.oberpfaelzerwald.de/information/orte-und-regionen/weiden-idopf",
+        "https://www.weiden.de/kultur/kultur/museen/stadtmuseum",
+        "https://www.wir-entdecken-bayern.de/portraets/weiden-in-der-oberpfalz",
+        "https://commons.wikimedia.org/wiki/File:Oberer_Markt_Weiden_in_der_Oberpfalz_2021.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace severní Horní Falce, centrum na řece Waldnaab a křižovatce historických obchodních tras včetně Goldene Straße mezi Prahou a Norimberkem. První písemná zmínka 1241. Historické centrum: Oberer a Unterer Markt, barevné renesanční měšťanské domy, Altes Rathaus z let 1539–1545 se zvonkohrou; městská věž a části hradeb. Max Reger zde prožil část dětství a později se vrátil; městské muzeum a Max-Reger-Sammlung. Stadtpfarrkirche St. Josef má neorománský exteriér a secesní interiér; St. Michael a její Max-Reger-Gedächtnisorgel. Významná tradice výroby skla a porcelánu (Bauscher, Seltmann, Nachtmann), dnes kulturní, obchodní a regionální centrum. Reprezentativní bod 49.67528,12.16316, Oberer Markt/Altes Rathaus, zoom 17. Hero photo Oberer Markt Weiden in der Oberpfalz 2021.jpg, HaSt, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tourismus Stadt Weiden, Oberpfälzer Wald, Stadt Weiden, Bayern Tourismus."
     }
   ],
   "version": 1269
