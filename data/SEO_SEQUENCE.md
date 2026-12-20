@@ -2567,3 +2567,66 @@ První společně potvrzené destinace v pořadí výroby:
 2546. Obalno-kraška – jihozápadní statistický region Slovinska, Jadranské pobřeží, přístavy, krasová krajina a historická města
 2547. Koper – hlavní městské centrum regionu Obalno-kraška, slovinský přístav s benátským historickým jádrem a pobřežní promenádou
 2548. Izola – významné pobřežní město regionu Obalno-kraška, bývalé rybářské město s historickým centrem, přístavem a plážemi
+
+2549. Hrvatska (Chorvatsko) – přehled státu na Jadranu, historických měst, ostrovů, pobřeží, národních parků a středomořské i středoevropské krajiny
+2550. Zagrebačka županija – župa obklopující hlavní město, zelené kopce, historická sídla a příměstskou krajinu
+2551. Samobor – významné město Zagrebačke županije, historické centrum, náměstí, cukrářská tradice a výletní okolí
+2552. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky
+2553. Krapinsko-zagorska županija – župa severně od Záhřebu, zelené pahorky, hrady, lázně a tradiční zagorské vesnice
+2554. Krapina – správní centrum župy, historické město a významné naleziště neandertálců
+2555. Zabok – významné město župy, dopravní a obchodní centrum Zagorje s okolními historickými sídly
+2556. Sisačko-moslavačka županija – župa podél řek Sávy a Kupy, historických měst, lesů a přírodních parků
+2557. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
+2558. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
+2559. Karlovačka županija – župa řek, lesů, historických pevností a přechodu do horské oblasti
+2560. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
+2561. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
+2562. Varaždinska županija – župa severního Chorvatska s historickými městy, lázněmi a zelenou krajinou
+2563. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
+2564. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
+2565. Koprivničko-križevačka županija – župa Podráví, zemědělské krajiny, historických měst a kulturních tradic
+2566. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
+2567. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
+2568. Bjelovarsko-bilogorska županija – župa vnitrozemí s lesy, zemědělskou krajinou, lázněmi a historickými městy
+2569. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
+2570. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
+2571. Primorsko-goranska županija – župa Kvarneru, přístavních měst, ostrovů, hor a jadranského pobřeží
+2572. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
+2573. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
+2574. Ličko-senjska županija – rozlehlá župa hor, lesů, krasu, pobřeží a národních parků
+2575. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
+2576. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
+2577. Virovitičko-podravska županija – župa Podráví s říční krajinou, lesy, zemědělstvím a historickými městy
+2578. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
+2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
+2580. Požeško-slavonska županija – župa Slavonie s úrodnými pláněmi, vinicemi a horským pohořím Papuk
+2581. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
+2582. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
+2583. Brodsko-posavska županija – župa podél Sávy, slavonské roviny, historických měst a přírodních oblastí
+2584. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
+2585. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
+2586. Zadarska županija – župa severní Dalmácie, ostrovů, pobřeží, historických měst a přírodních parků
+2587. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
+2588. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
+2589. Osječko-baranjska županija – župa východní Slavonie a Baranji, řek, úrodných rovin a kulturních měst
+2590. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
+2591. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
+2592. Šibensko-kninska županija – župa střední Dalmácie s ostrovy, historickým pobřežím a krasovým vnitrozemím
+2593. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
+2594. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
+2595. Vukovarsko-srijemska županija – župa východní Slavonie a Srijemu, řek, historických měst a zemědělské krajiny
+2596. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
+2597. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
+2598. Splitsko-dalmatinska županija – župa střední Dalmácie, pobřeží, ostrovů, hor a historických měst
+2599. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
+2600. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
+2601. Istarska županija – župa Istrie, poloostrova historických měst, vinic, olivových hájů a jadranského pobřeží
+2602. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
+2603. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
+2604. Dubrovačko-neretvanska županija – jižní župa Chorvatska, historického pobřeží, ostrovů a údolí Neretvy
+2605. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
+2606. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
+2607. Međimurska županija – nejsevernější župa Chorvatska mezi řekami Mura a Dráva, zelená krajina a vinařské tradice
+2608. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
+2609. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
+2610. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
