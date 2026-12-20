@@ -2742,3 +2742,17 @@ První společně potvrzené destinace v pořadí výroby:
 2715. Sens
 2716. Belfort
 2717. Delle
+
+2718. Centre-Val de Loire
+2719. Bourges
+2720. Vierzon
+2721. Chartres
+2722. Dreux
+2723. Châteauroux
+2724. Issoudun
+2725. Tours
+2726. Joué-lès-Tours
+2727. Blois
+2728. Romorantin-Lanthenay
+2729. Orléans
+2730. Olivet
