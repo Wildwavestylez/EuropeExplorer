@@ -19,12 +19,36 @@
         "distance_km": 12
       },
       {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Národní park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee a St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
         "id": "at-kaprun",
         "name": "Kaprun",
         "route": "/places/austria/kaprun",
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       },
       {
         "id": "at-werfen",
@@ -41,30 +65,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 28
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Vysokohorské přehrady Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "de": [
@@ -85,12 +85,36 @@
         "distance_km": 12
       },
       {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationalpark Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee und St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
         "id": "at-kaprun",
         "name": "Kaprun",
         "route": "/places/austria/kaprun",
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       },
       {
         "id": "at-werfen",
@@ -107,30 +131,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 28
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Kapruner Hochgebirgsstauseen",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "en": [
@@ -151,12 +151,36 @@
         "distance_km": 12
       },
       {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Berchtesgaden National Park",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee and St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
         "id": "at-kaprun",
         "name": "Kaprun",
         "route": "/places/austria/kaprun",
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       },
       {
         "id": "at-werfen",
@@ -173,30 +197,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 28
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Kaprun High Alpine Reservoirs",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "es": [
@@ -217,12 +217,36 @@
         "distance_km": 12
       },
       {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parque Nacional de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee y St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
         "id": "at-kaprun",
         "name": "Kaprun",
         "route": "/places/austria/kaprun",
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       },
       {
         "id": "at-werfen",
@@ -239,30 +263,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 28
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Embalses alpinos de Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "fr": [
@@ -283,12 +283,36 @@
         "distance_km": 12
       },
       {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parc national de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee et St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
         "id": "at-kaprun",
         "name": "Kaprun",
         "route": "/places/austria/kaprun",
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       },
       {
         "id": "at-werfen",
@@ -305,30 +329,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 28
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Retenues alpines de Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "it": [
@@ -349,12 +349,36 @@
         "distance_km": 12
       },
       {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parco nazionale di Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee e St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
         "id": "at-kaprun",
         "name": "Kaprun",
         "route": "/places/austria/kaprun",
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       },
       {
         "id": "at-werfen",
@@ -371,30 +395,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 28
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Bacini alpini di Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "nl": [
@@ -415,12 +415,36 @@
         "distance_km": 12
       },
       {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationaal park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee en St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
         "id": "at-kaprun",
         "name": "Kaprun",
         "route": "/places/austria/kaprun",
         "country_code": "AT",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       },
       {
         "id": "at-werfen",
@@ -437,30 +461,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 28
-      },
-      {
-        "id": "at-st-johann-im-pongau",
-        "name": "St. Johann im Pongau",
-        "route": "/places/austria/st-johann-im-pongau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Hoogalpiene stuwmeren van Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 29
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
       }
     ]
   }

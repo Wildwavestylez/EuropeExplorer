@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-berchtesgaden",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee a St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Národní park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salcburské muzeum v přírodě",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "de": [
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee und St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationalpark Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salzburger Freilichtmuseum",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "en": [
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee and St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Berchtesgaden National Park",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salzburg Open-Air Museum",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "es": [
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee y St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parque Nacional de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Museo al Aire Libre de Salzburgo",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee et St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parc national de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Musée en plein air de Salzbourg",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "it": [
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee e St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parco nazionale di Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Museo all’aperto di Salisburgo",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee en St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationaal park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburger-freilichtmuseum-grossgmain",
+        "name": "Salzburgs openluchtmuseum",
+        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 14
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ]
+  }
+}

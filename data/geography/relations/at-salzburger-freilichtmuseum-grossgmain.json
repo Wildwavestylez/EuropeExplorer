@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
         "id": "at-untersberg",
         "name": "Untersberg",
         "route": "/places/austria/untersberg",
@@ -27,6 +35,14 @@
         "distance_km": 14
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "at-seekirchen-am-wallersee",
         "name": "Seekirchen am Wallersee",
         "route": "/places/austria/seekirchen-am-wallersee",
@@ -43,32 +59,24 @@
         "distance_km": 22
       },
       {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee a Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee a St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 23
       }
     ],
     "de": [
       {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
         "id": "at-untersberg",
         "name": "Untersberg",
         "route": "/places/austria/untersberg",
@@ -93,6 +101,14 @@
         "distance_km": 14
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "at-seekirchen-am-wallersee",
         "name": "Seekirchen am Wallersee",
         "route": "/places/austria/seekirchen-am-wallersee",
@@ -109,32 +125,24 @@
         "distance_km": 22
       },
       {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee und Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee und St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 23
       }
     ],
     "en": [
       {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
         "id": "at-untersberg",
         "name": "Untersberg",
         "route": "/places/austria/untersberg",
@@ -159,6 +167,14 @@
         "distance_km": 14
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "at-seekirchen-am-wallersee",
         "name": "Seekirchen am Wallersee",
         "route": "/places/austria/seekirchen-am-wallersee",
@@ -175,31 +191,23 @@
         "distance_km": 22
       },
       {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Lake Mattsee and Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
-        "id": "at-fuschlsee",
-        "name": "Lake Fuschl",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee and St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 23
       }
     ],
     "es": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "at-untersberg",
         "name": "Untersberg",
@@ -225,6 +233,14 @@
         "distance_km": 14
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "at-seekirchen-am-wallersee",
         "name": "Seekirchen am Wallersee",
         "route": "/places/austria/seekirchen-am-wallersee",
@@ -241,31 +257,23 @@
         "distance_km": 22
       },
       {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee y Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee y St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 23
       }
     ],
     "fr": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "at-untersberg",
         "name": "Untersberg",
@@ -291,6 +299,14 @@
         "distance_km": 14
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "at-seekirchen-am-wallersee",
         "name": "Seekirchen am Wallersee",
         "route": "/places/austria/seekirchen-am-wallersee",
@@ -307,31 +323,23 @@
         "distance_km": 22
       },
       {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee et Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee et St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 23
       }
     ],
     "it": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "at-untersberg",
         "name": "Untersberg",
@@ -357,6 +365,14 @@
         "distance_km": 14
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "at-seekirchen-am-wallersee",
         "name": "Seekirchen am Wallersee",
         "route": "/places/austria/seekirchen-am-wallersee",
@@ -373,31 +389,23 @@
         "distance_km": 22
       },
       {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee e Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee e St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 23
       }
     ],
     "nl": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
       {
         "id": "at-untersberg",
         "name": "Untersberg",
@@ -423,6 +431,14 @@
         "distance_km": 14
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "at-seekirchen-am-wallersee",
         "name": "Seekirchen am Wallersee",
         "route": "/places/austria/seekirchen-am-wallersee",
@@ -439,28 +455,12 @@
         "distance_km": 22
       },
       {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee en Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 27
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee en St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 23
       }
     ]
   }

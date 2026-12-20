@@ -11,6 +11,14 @@
         "distance_km": 8
       },
       {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "at-golling-an-der-salzach",
         "name": "Golling an der Salzach",
         "route": "/places/austria/golling-an-der-salzach",
@@ -35,36 +43,28 @@
         "distance_km": 14
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee a St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 18
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Národní park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 20
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-abtenau",
-        "name": "Abtenau",
-        "route": "/places/austria/abtenau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-seekirchen-am-wallersee",
-        "name": "Seekirchen am Wallersee",
-        "route": "/places/austria/seekirchen-am-wallersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 18
       }
     ],
     "de": [
@@ -75,6 +75,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 8
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
       },
       {
         "id": "at-golling-an-der-salzach",
@@ -101,36 +109,28 @@
         "distance_km": 14
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee und St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 18
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationalpark Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 20
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-abtenau",
-        "name": "Abtenau",
-        "route": "/places/austria/abtenau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-seekirchen-am-wallersee",
-        "name": "Seekirchen am Wallersee",
-        "route": "/places/austria/seekirchen-am-wallersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 18
       }
     ],
     "en": [
@@ -141,6 +141,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 8
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
       },
       {
         "id": "at-golling-an-der-salzach",
@@ -167,36 +175,28 @@
         "distance_km": 14
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Lake Fuschl",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee and St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 18
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Berchtesgaden National Park",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 20
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-abtenau",
-        "name": "Abtenau",
-        "route": "/places/austria/abtenau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-seekirchen-am-wallersee",
-        "name": "Seekirchen am Wallersee",
-        "route": "/places/austria/seekirchen-am-wallersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 18
       }
     ],
     "es": [
@@ -207,6 +207,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 8
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
       },
       {
         "id": "at-golling-an-der-salzach",
@@ -233,36 +241,28 @@
         "distance_km": 14
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee y St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 18
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parque Nacional de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 20
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-abtenau",
-        "name": "Abtenau",
-        "route": "/places/austria/abtenau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-seekirchen-am-wallersee",
-        "name": "Seekirchen am Wallersee",
-        "route": "/places/austria/seekirchen-am-wallersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 18
       }
     ],
     "fr": [
@@ -273,6 +273,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 8
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
       },
       {
         "id": "at-golling-an-der-salzach",
@@ -299,36 +307,28 @@
         "distance_km": 14
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee et St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 18
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parc national de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 20
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-abtenau",
-        "name": "Abtenau",
-        "route": "/places/austria/abtenau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-seekirchen-am-wallersee",
-        "name": "Seekirchen am Wallersee",
-        "route": "/places/austria/seekirchen-am-wallersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 18
       }
     ],
     "it": [
@@ -339,6 +339,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 8
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
       },
       {
         "id": "at-golling-an-der-salzach",
@@ -365,36 +373,28 @@
         "distance_km": 14
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee e St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 18
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parco nazionale di Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 20
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-abtenau",
-        "name": "Abtenau",
-        "route": "/places/austria/abtenau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-seekirchen-am-wallersee",
-        "name": "Seekirchen am Wallersee",
-        "route": "/places/austria/seekirchen-am-wallersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 18
       }
     ],
     "nl": [
@@ -405,6 +405,14 @@
         "country_code": "AT",
         "type": "natural_place",
         "distance_km": 8
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
       },
       {
         "id": "at-golling-an-der-salzach",
@@ -431,36 +439,28 @@
         "distance_km": 14
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-koenigssee-st-bartholomae",
+        "name": "Königssee en St. Bartholomä",
+        "route": "/places/germany/koenigssee-st-bartholomae",
+        "country_code": "DE",
+        "type": "destination_cluster",
+        "distance_km": 18
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationaal park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 20
-      },
-      {
-        "id": "at-st-gilgen-am-wolfgangsee",
-        "name": "St. Gilgen am Wolfgangsee",
-        "route": "/places/austria/st-gilgen-am-wolfgangsee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-abtenau",
-        "name": "Abtenau",
-        "route": "/places/austria/abtenau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "at-seekirchen-am-wallersee",
-        "name": "Seekirchen am Wallersee",
-        "route": "/places/austria/seekirchen-am-wallersee",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
+        "distance_km": 18
       }
     ]
   }

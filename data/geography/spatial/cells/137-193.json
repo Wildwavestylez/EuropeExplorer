@@ -1246,6 +1246,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-berchtesgaden",
+      "name": "Berchtesgaden",
+      "route": "/places/germany/berchtesgaden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6324,
+        "lon": 13.0019
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Berchtesgaden",
+        "de": "Berchtesgaden",
+        "en": "Berchtesgaden",
+        "es": "Berchtesgaden",
+        "fr": "Berchtesgaden",
+        "it": "Berchtesgaden",
+        "nl": "Berchtesgaden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

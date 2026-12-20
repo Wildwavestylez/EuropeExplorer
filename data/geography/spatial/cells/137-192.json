@@ -595,6 +595,99 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-bad-reichenhall",
+      "name": "Bad Reichenhall",
+      "route": "/places/germany/bad-reichenhall",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7235,
+        "lon": 12.8787
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Reichenhall",
+        "de": "Bad Reichenhall",
+        "en": "Bad Reichenhall",
+        "es": "Bad Reichenhall",
+        "fr": "Bad Reichenhall",
+        "it": "Bad Reichenhall",
+        "nl": "Bad Reichenhall"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-koenigssee-st-bartholomae",
+      "name": "Königssee and St. Bartholomä",
+      "route": "/places/germany/koenigssee-st-bartholomae",
+      "country_code": "DE",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.5461,
+        "lon": 12.9656
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Königssee a St. Bartholomä",
+        "de": "Königssee und St. Bartholomä",
+        "en": "Königssee and St. Bartholomä",
+        "es": "Königssee y St. Bartholomä",
+        "fr": "Königssee et St. Bartholomä",
+        "it": "Königssee e St. Bartholomä",
+        "nl": "Königssee en St. Bartholomä"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-nationalpark-berchtesgaden",
+      "name": "Nationalpark Berchtesgaden",
+      "route": "/places/germany/nationalpark-berchtesgaden",
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.546,
+        "lon": 12.965
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Národní park Berchtesgaden",
+        "de": "Nationalpark Berchtesgaden",
+        "en": "Berchtesgaden National Park",
+        "es": "Parque Nacional de Berchtesgaden",
+        "fr": "Parc national de Berchtesgaden",
+        "it": "Parco nazionale di Berchtesgaden",
+        "nl": "Nationaal park Berchtesgaden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
