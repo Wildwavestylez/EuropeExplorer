@@ -814,6 +814,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bad-fuessing",
+      "name": "Bad Füssing",
+      "route": "/places/germany/bad-fuessing",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3517,
+        "lon": 13.312
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Füssing",
+        "de": "Bad Füssing",
+        "en": "Bad Füssing",
+        "es": "Bad Füssing",
+        "fr": "Bad Füssing",
+        "it": "Bad Füssing",
+        "nl": "Bad Füssing"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-freyung",
       "name": "Freyung",
       "route": "/places/germany/freyung",
