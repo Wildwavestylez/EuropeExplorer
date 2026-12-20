@@ -1,5 +1,5 @@
 {
-  "registry_version": 1308,
+  "registry_version": 1309,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54053,6 +54053,59 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
       "editorial_notes": "Samostatná památková landing page pro Neue Residenz Bamberg, součást lokálního landmark clusteru města Bamberg, mimo globální evropskou síť měst. Barokní rezidence knížecích biskupů vznikala na přelomu 17. a 18. století; dnes zahrnuje přes 40 reprezentačních místností, Kaisersaal, knížecí apartmány, Staatsgalerie a Staatsbibliothek. Vnitřní nádvoří tvoří růžová zahrada s více než 4 000 růžemi, pavilonem a výhledem na historické město. Reprezentativní bod 49.89115,10.88335, map zoom 17. Hero photo 2018 Bamberg Neue Residenz 1.jpg, Klaus Bärwinkel, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bavarian Palace Administration, Bamberg Tourismus, Bamberg.info a Wikimedia Commons."
+    },
+    {
+      "id": "de-klein-venedig-bamberg",
+      "name": "Klein Venedig Bamberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/klein-venedig-bamberg",
+      "source_file": "seo-pages/places/germany/klein-venedig-bamberg.js",
+      "coordinates": {
+        "lat": 49.8936,
+        "lon": 10.8824
+      },
+      "parent_id": "de-bamberg",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klein Venedig Bamberg",
+        "de": "Klein Venedig Bamberg",
+        "en": "Little Venice Bamberg",
+        "es": "Pequeña Venecia de Bamberg",
+        "fr": "Petite Venise de Bamberg",
+        "it": "Piccola Venezia di Bamberga",
+        "nl": "Klein Venetië Bamberg"
+      },
+      "aliases": [
+        "Klein Venedig",
+        "Klein-Venedig Bamberg",
+        "Little Venice Bamberg",
+        "Bamberger Fischersiedlung",
+        "Fischerhäuser Klein Venedig"
+      ],
+      "sources": [
+        "https://www.bamberg.info/poi/little_venice-4650/",
+        "https://www.visitbamberg.com/en/poi/little-venice/",
+        "https://www.stadt.bamberg.de/buergerinformationssystem/wicket/resource/org.apache.wicket.Application/doc1093946.pdf",
+        "https://commons.wikimedia.org/wiki/File:Bamberg_klein_Venedig-20200421-RM-160802.jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Klein Venedig, bývalou rybářskou osadu v bamberské Inselstadt, lokální landmark cluster města Bamberg a mimo globální evropskou síť měst. Důmřadí na Regnitz tvoří převážně historické hrázděné domy s drobnými zahradami a přístupy k řece; nejstarší části sahají do 15. století. Označení Klein Venedig se podle Bamberg Tourismus objevilo poprvé v tisku roku 1842. Nejlepší výhled je z protějšího nábřeží Am Leinritt, odkud míjejí domy také vyhlídkové lodě. Souřadnice reprezentativního bodu 49.8936,10.8824, zoom 17. Hero photo Bamberg klein Venedig-20200421-RM-160802.jpg, Reinhold Möller (Ermell), Wikimedia Commons, CC BY-SA 4.0. Zdroje Bamberg Tourismus, visit Bamberg, městská památková dokumentace a Wikimedia Commons."
     }
   ],
   "version": 1271
