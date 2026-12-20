@@ -1035,7 +1035,7 @@ První společně potvrzené destinace v pořadí výroby:
 1024. Laufen an der Salzach – historické město na rakouské hranici se starým centrem, kolegiátním kostelem a mostem přes Salzach — PSČ
 1025. Ramsau bei Berchtesgaden – alpská obec s ikonickým kostelem sv. Šebestiána a malebnou krajinou horského údolí — PSČ
 1026. Schönau am Königssee – turistické středisko a výchozí bod k jezeru Königssee a do národního parku — PSČ
-1027. Königssee a St. Bartholomä – slavné alpské jezero s lodní dopravou a poutním kostelem s charakteristickými červenými věžemi
+1027. Königssee a St. Bartholomä – slavné alpské jezero s lodní dopravou a poutním kostelem s charakteristickými červenými věžemi — HOTOVO
 1028. Nationalpark Berchtesgaden – jediný německý národní park v Alpách, rozsáhlá vysokohorská příroda a mimořádná biodiverzita
 1029. Watzmann – legendární horský masiv s výraznou východní stěnou, symbolem Berchtesgadenských Alp
 1030. Hintersee a Zauberwald – horské jezero a pohádkový les s balvany, potoky a turistickými stezkami — PSČ
