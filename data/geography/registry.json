@@ -1,5 +1,5 @@
 {
-  "registry_version": 1303,
+  "registry_version": 1304,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53647,6 +53647,57 @@
         "https://commons.wikimedia.org/wiki/File:Walhalla_bei_Donaustauf.jpg"
       ],
       "editorial_notes": "Samostatná významná landmark destinace nad Dunajem u Donaustaufu, bez mateřské landing page obce; parent_id null a discovery_scope global. Bavorský král Ludvík I. prosazoval památník významným osobnostem německého jazyka po napoleonských válkách; architekt Leo von Klenze položil základní kámen 1830, slavnostní otevření 18. 10. 1842. Inspirace Parthenónem, ale vlastní klasicistní řešení; v interiéru mramorové busty a pamětní desky, původních 96 bust doplňováno od 1962. Reprezentativní bod 49.0301,12.2237, zoom 17. Hero fotografie Walhalla bei Donaustauf.jpg, Freak-Line-Community, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, Bayerisches Staatsministerium für Wissenschaft und Kunst, Museen in Bayern, Wikimedia Commons."
+    },
+    {
+      "id": "de-nabburg",
+      "name": "Nabburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/nabburg",
+      "source_file": "seo-pages/places/germany/nabburg.js",
+      "coordinates": {
+        "lat": 49.454,
+        "lon": 12.18
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nabburg",
+        "de": "Nabburg",
+        "en": "Nabburg",
+        "es": "Nabburg",
+        "fr": "Nabburg",
+        "it": "Nabburg",
+        "nl": "Nabburg"
+      },
+      "aliases": [
+        "Nabburg",
+        "Marca Napurch",
+        "Nab-Burg"
+      ],
+      "sources": [
+        "https://www.nabburg.de/tourismus-kultur/geschichte/wappen/",
+        "https://www.nabburg.de/tourismus-kultur/auf-einen-blick/sehenswuerdigkeiten/",
+        "https://www.nabburg.de/tourismus-kultur/auf-einen-blick/herzlich-willkommen-in-nabburg/",
+        "https://www.oberpfaelzerwald.de/geschichten/nabburg-altstadt-mit-flair",
+        "https://hdbg.eu/gemeinden/index.php/detail?rschl=09376144",
+        "https://commons.wikimedia.org/wiki/File:Altstadt_Nabburg.jpg"
+      ],
+      "editorial_notes": "Historische Stadt in der Oberpfalz, urkundlich erstmals 929 erwähnt. Mittelalterliche Altstadt auf schmalem Höhenrücken über der Naab; weitgehend erhaltene Stadtmauer mit Mähntor und Obertor, Rathaus 1417, gotische Stadtpfarrkirche St. Johannes Baptist. Zwingerrundweg verläuft zwischen innerer und äußerer Befestigung und bietet Ausblicke auf das Naabtal. Repräsentative Map-Koordinaten 49.4540, 12.1800, Zoom 17. Hero-Foto Altstadt Nabburg.jpg, eigener Upload Heigeheige, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Nabburg, Tourismusverband Oberpfälzer Wald, Haus der Bayerischen Geschichte."
     }
   ],
   "version": 1268
