@@ -1941,3 +1941,23 @@ První společně potvrzené destinace v pořadí výroby:
 1934. Neustadt an der Weinstraße – samostatné město (kreisfreie Stadt) na Německé vinné stezce, historické centrum s tržištěm a gotickým kostelem, vinařskou tradicí a blízkostí hradu Hambach
 1935. Speyer – samostatné město (kreisfreie Stadt) na Rýně, proslulé románským dómem UNESCO, historickou židovskou tradicí, starým městem a technickým muzeem
 1936. Zweibrücken – samostatné město (kreisfreie Stadt) v jihozápadní Falci, historické vévodské centrum s barokním zámkem, rozsáhlou růžovou zahradou a tradicí chovu koní
+1937. Aachen – správní sídlo StädteRegion Aachen a historické císařské město s dómem UNESCO, katedrálou, karolínským dědictvím a významnou univerzitní i kulturní funkcí
+1938. Eschweiler – druhé největší město StädteRegion Aachen, historické centrum na Inde s průmyslovou minulostí, zámkem Weisweiler a blízkostí přírodního parku Eifel
+1939. Düren – Kreisstadt Kreis Düren, regionální centrum na řece Rur s historickým městským jádrem, muzeem Leopolda-Hoesch a významnou průmyslovou i kulturní tradicí
+1940. Jülich – druhé největší město Kreis Düren, renesanční pevnostní město s citadelou, historickým centrem a výzkumným kampusem Forschungszentrum Jülich
+1941. Euskirchen – Kreisstadt Kreis Euskirchen, historické regionální centrum s tržištěm, městským muzeem a polohou mezi Kolínem a Eifelem
+1942. Mechernich – druhé největší město Kreis Euskirchen, regionální centrum v Eifelu známé hornickým dědictvím, muzeem LVR-Freilichtmuseum Kommern a hradem Satzvey
+1943. Heinsberg – Kreisstadt Kreis Heinsberg, historické město na řece Wurm s pozůstatky opevnění, kostely a významnou funkcí v západním pohraničí Německa
+1944. Erkelenz – největší další město Kreis Heinsberg, historické centrum s bazilikou sv. Lamberta, tržištěm a regionální tradicí v oblasti Dolního Rýna
+1945. Gummersbach – Kreisstadt Oberbergischer Kreis, historické a průmyslové centrum Bergisches Land s městským jádrem, kulturními institucemi a okolními lesnatými kopci
+1946. Wiehl – druhé největší město Oberbergischer Kreis, malebné regionální centrum s historickými místními částmi, jeskyní Wiehler Tropfsteinhöhle a přírodou Oberbergisches Land
+1947. Bergheim – Kreisstadt Rhein-Erft-Kreis, regionální centrum na Erftu s historickým starým městem, zámkem Paffendorf a průmyslovou historií rýnské hnědouhelné oblasti
+1948. Kerpen – největší další město Rhein-Erft-Kreis, historické město s hradem Loersfeld, závodní tradicí Michaela Schumachera a významnou polohou v oblasti Kolína
+1949. Bergisch Gladbach – Kreisstadt Rheinisch-Bergischer Kreis a největší město Bergisches Land, s historickou čtvrtí Bensberg, barokním zámkem a tradicí papírenského průmyslu
+1950. Wermelskirchen – druhé největší město Rheinisch-Bergischer Kreis, historické centrum v Bergisches Land s kostelem na tržišti, okolními lesy a tradičními vesnickými částmi
+1951. Siegburg – Kreisstadt Rhein-Sieg-Kreis, historické město s benediktinským opatstvím Michaelsberg, keramickou tradicí a významným železničním spojením
+1952. Troisdorf – největší další město Rhein-Sieg-Kreis, průmyslové a regionální centrum mezi Kolínem a Bonnem s přírodní rezervací Wahner Heide a muzeem Bilderbuchmuseum
+1953. Bonn – samostatné město (kreisfreie Stadt) na Rýně, bývalé hlavní město západního Německa s univerzitou, Beethovenovým dědictvím, muzei a významnými institucemi OSN
+1954. Köln – samostatné město (kreisfreie Stadt), největší město Severního Porýní-Vestfálska s gotickou katedrálou UNESCO, římským dědictvím, historickým centrem a živou kulturní scénou
+1955. Leverkusen – samostatné město (kreisfreie Stadt) na Rýně, známé průmyslovou historií Bayeru, muzeem Morsbroich, zámeckým areálem a sportovní tradicí
+1956. Nordrhein-Westfalen – nejlidnatější spolková země Německa, průmyslové a kulturní srdce západu s metropolitními oblastmi Rhein-Ruhr, historickými městy, památkami UNESCO a přírodními regiony
