@@ -1,5 +1,5 @@
 {
-  "registry_version": 1283,
+  "registry_version": 1284,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52634,6 +52634,48 @@
         "https://commons.wikimedia.org/wiki/File:Stadtplatz_von_Vilshofen_an_der_Donau_-_2014.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace na soutoku Vilsu, Wolfachu a Dunaje. Vilusa je poprvé písemně doložena roku 776 při darování klášteru Mondsee; městská práva 1206. Historické jádro leží na výběžku mezi Dunajem a Vilsou; Stadtplatz, Stadtturm, kostel St. Johannes, staré říční uličky, bývalé Mauthaus a opatství Schweiklberg s dvojicí věží jsou hlavními motivy. Velký požár 1794 a následná obnova v Inn-Salzach stylu. Reprezentativní bod 48.6344,13.1856, zoom 16. Hlavní foto Stadtplatz von Vilshofen an der Donau - 2014.jpg, High Contrast, Wikimedia Commons, CC BY 3.0 DE. Zdroje: městský oficiální portál, jubilejní brožura 1250 let, Ostbayern Tourismus."
+    },
+    {
+      "id": "de-bad-fuessing",
+      "name": "Bad Füssing",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-fuessing",
+      "source_file": "seo-pages/places/germany/bad-fuessing.js",
+      "coordinates": {
+        "lat": 48.3517,
+        "lon": 13.312
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Füssing",
+        "de": "Bad Füssing",
+        "en": "Bad Füssing",
+        "es": "Bad Füssing",
+        "fr": "Bad Füssing",
+        "it": "Bad Füssing",
+        "nl": "Bad Füssing"
+      },
+      "aliases": [
+        "Bad Füssing",
+        "Füssing",
+        "Bad Fuessing"
+      ]
     }
   ],
   "version": 1265
