@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-190",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "de-bamberg",
+      "name": "Bamberg",
+      "route": "/places/germany/bamberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8917,
+        "lon": 10.8863
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bamberg",
+        "de": "Bamberg",
+        "en": "Bamberg",
+        "es": "Bamberg",
+        "fr": "Bamberg",
+        "it": "Bamberg",
+        "nl": "Bamberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
