@@ -2285,3 +2285,28 @@ První společně potvrzené destinace v pořadí výroby:
 2271. Hamburg – samostatné město a spolková země (Stadtstaat), významná přístavní metropole s historickým centrem, Speicherstadt UNESCO, Elbphilharmonie a živou kulturní scénou
 2272. Bremen – samostatné město a spolková země (Stadtstaat), hanzovní město s historickým náměstím UNESCO, radnicí, sochou Rolanda a námořní tradicí
 2273. Bremerhaven – samostatné přístavní město ve spolkové zemi Bremen, významné námořní centrum s Deutsches Schifffahrtsmuseum, Klimahaus, přístavními promenádami a historií emigrace
+2274. Lombardia – regionální přehled Lombardie, severoitalského regionu s Milánem, jezery, Alpami, historickými městy, uměním a průmyslovou tradicí
+2275. Bergamo – hlavní město provincie Bergamo, historické Città Alta UNESCO a významné kulturní centrum Lombardie
+2276. Treviglio – druhé významné město provincie Bergamo, železniční uzel a historické centrum v rovinaté krajině
+2277. Brescia – hlavní město provincie Brescia, římské památky UNESCO, historické náměstí a kulturní dědictví
+2278. Desenzano del Garda – druhé největší město provincie Brescia, živé letovisko u Gardského jezera s přístavem a historickým centrem
+2279. Como – hlavní město provincie Como, elegantní jezerní město s katedrálou, promenádou a výhledy na Alpy
+2280. Cantù – druhé největší město provincie Como, známé nábytkářskou tradicí, historickým centrem a bazilikou San Vincenzo
+2281. Cremona – hlavní město provincie Cremona, město houslařství s dómem, Torrazzo a hudební tradicí
+2282. Crema – druhé největší město provincie Cremona, historické město s renesančními paláci, náměstími a filmovou atmosférou
+2283. Lecco – hlavní město provincie Lecco, město u jezera Como obklopené horami a spojené s literárním dílem I Promessi Sposi
+2284. Merate – druhé významné město provincie Lecco, historické centrum v Brianze a zázemí pro výlety do okolní krajiny
+2285. Lodi – hlavní město provincie Lodi, historické město s renesančním náměstím, katedrálou a řekou Adda
+2286. Codogno – druhé významné město provincie Lodi, zemědělské a železniční centrum s historickým jádrem
+2287. Mantova – hlavní město provincie Mantova, renesanční město Gonzagů s paláci, jezery a památkami UNESCO
+2288. Castiglione delle Stiviere – druhé největší město provincie Mantova, historické centrum a významné kulturní i průmyslové zázemí
+2289. Milano – hlavní město metropolitní oblasti Milano a Lombardie, světová metropole módy, designu, umění a architektury
+2290. Sesto San Giovanni – druhé největší město metropolitní oblasti Milano, významné bývalé průmyslové centrum s moderní městskou proměnou
+2291. Monza – hlavní město provincie Monza e della Brianza, známé královskou vilou, parkem a závodním okruhem Formula 1
+2292. Lissone – druhé největší město provincie Monza e della Brianza, centrum nábytkářství a designu v oblasti Brianza
+2293. Pavia – hlavní město provincie Pavia, univerzitní město s historickým centrem, klášterem Certosa a krytým mostem přes Ticino
+2294. Vigevano – druhé největší město provincie Pavia, renesanční Piazza Ducale, vévodský zámek a tradice obuvnictví
+2295. Sondrio – hlavní město provincie Sondrio, alpské město v údolí Valtellina s historickým centrem a horskou krajinou
+2296. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím
+2297. Varese – hlavní město provincie Varese, zahradní město s vilami, parky a blízkostí jezer i Alp
+2298. Busto Arsizio – druhé největší město provincie Varese, historické textilní centrum s průmyslovým dědictvím a městskou kulturou
