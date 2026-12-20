@@ -2175,3 +2175,30 @@ První společně potvrzené destinace v pořadí výroby:
 2166. Jena – samostatné město (kreisfreie Stadt), univerzitní a vědecké centrum s historickým jádrem, muzei, optickou tradicí a okolními kopci
 2167. Suhl – samostatné město (kreisfreie Stadt) v Durynském lese s tradicí zbrojního a strojírenského průmyslu, muzei a horskou krajinou
 2168. Weimar – samostatné město (kreisfreie Stadt) UNESCO s dědictvím Goetheho, Schillera a Bauhausu, historickým centrem, zámky a významnou kulturní historií
+
+2169. Sachsen-Anhalt – spolková země ve středním Německu s Magdeburkem, historickými městy, krajinou řek Labe a Saale, pohořím Harz a dědictvím středověku i reformace
+2170. Salzwedel – Kreisstadt Altmarkkreis Salzwedel, historické město s hrázděným centrem, věžemi, tradičním pečivem Baumkuchen a krajinou severní Altmark
+2171. Gardelegen – významné město Altmarkkreis Salzwedel s historickým centrem, městskými branami a venkovskou krajinou severního Saska-Anhaltska
+2172. Köthen (Anhalt) – Kreisstadt Landkreis Anhalt-Bitterfeld, historické rezidenční město spojené s Johannem Sebastianem Bachem, zámkem a kulturní tradicí Anhaltska
+2173. Bitterfeld-Wolfen – významné město Landkreis Anhalt-Bitterfeld s průmyslovou historií, muzei, přeměněnou jezerní krajinou a Goitzsche
+2174. Haldensleben – Kreisstadt Landkreis Börde, historické město s hradem Hundisburg, starým centrem a polohou mezi Magdeburgem a Altmarkem
+2175. Oschersleben (Bode) – významné město Landkreis Börde s historickým centrem, zemědělskou tradicí a známým motoristickým okruhem
+2176. Burg bei Magdeburg – Kreisstadt Landkreis Jerichower Land, historické město s věžemi, kostely, starým centrem a polohou u kanálu Elbe-Havel
+2177. Genthin – významné město Landkreis Jerichower Land s historickým centrem, vodními cestami a tradicí průmyslu i dopravy
+2178. Halberstadt – Kreisstadt Landkreis Harz, historické město s gotickým dómem, kostelem sv. Martina, starým centrem a kulturním dědictvím Harzu
+2179. Wernigerode – významné město Landkreis Harz s barevným hrázděným centrem, pohádkovým zámkem a přístupem k pohoří Harz a Brocken
+2180. Bernburg (Saale) – Kreisstadt Salzlandkreis, historické město na Saale s renesančním zámkem, starým centrem a kulturními památkami Anhaltska
+2181. Aschersleben – významné město Salzlandkreis, jedno z nejstarších měst regionu s dochovaným opevněním, historickým centrem a městskou tradicí
+2182. Lutherstadt Wittenberg – Kreisstadt Landkreis Wittenberg, město Martina Luthera a reformace s památkami UNESCO, zámeckým kostelem a historickým centrem
+2183. Gräfenhainichen – významné město Landkreis Wittenberg s historickým centrem, regionální tradicí a blízkostí krajiny bývalé těžby i jezera Gremmin
+2184. Sangerhausen – Kreisstadt Landkreis Mansfeld-Südharz, historické město s růžovou zahradou Europa-Rosarium, muzei a tradicí jižního Harzu
+2185. Lutherstadt Eisleben – významné město Landkreis Mansfeld-Südharz, rodiště a místo úmrtí Martina Luthera s památkami UNESCO a hornickou historií
+2186. Merseburg – Kreisstadt Saalekreis, historické město na Saale s dómem, zámkem, muzei a významným dědictvím středověkého arcibiskupství
+2187. Querfurt – významné město Saalekreis s mohutným středověkým hradem, historickým centrem a krajinou jižního Saska-Anhaltska
+2188. Naumburg (Saale) – Kreisstadt Burgenlandkreis, historické město s dómem UNESCO, středověkým centrem, vinařskou tradicí a okolím údolí Saale a Unstrut
+2189. Zeitz – významné město Burgenlandkreis s barokním zámkem Moritzburg, historickým centrem a průmyslovým dědictvím jižního regionu
+2190. Stendal – Kreisstadt Landkreis Stendal, historické město Altmark s gotickými kostely, hrázděným centrem a tradicí cihlové gotiky
+2191. Tangermünde – významné město Landkreis Stendal s mimořádně zachovalým středověkým centrem, městskými hradbami a polohou na soutoku Labe a Tangeru
+2192. Dessau-Roßlau – samostatné město (kreisfreie Stadt) v Anhaltsku, kulturní centrum Bauhausu UNESCO s historickými zámky, parky a dědictvím moderní architektury
+2193. Halle (Saale) – samostatné město (kreisfreie Stadt) s historickým centrem, univerzitou, Händelovým dědictvím, muzei a významnou kulturní i průmyslovou tradicí
+2194. Magdeburg – samostatné město (kreisfreie Stadt) a hlavní město Sachsen-Anhalt, historická metropole na Labi s dómem, kláštery, Hundertwasserovou Zelenou citadelou a moderní architekturou
