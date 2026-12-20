@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-zwiesel",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/cs/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/cs/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/cs/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/cs/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/cs/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/cs/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/cs/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/cs/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "de": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/de/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Markt Eisenstein",
+        "route": "/de/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/de/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Bergreichenstein",
+        "route": "/de/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/de/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-susice",
+        "name": "Schüttenhofen",
+        "route": "/de/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/de/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Winterberg",
+        "route": "/de/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "en": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/en/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/en/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/en/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/en/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/en/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/en/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/en/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/en/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "es": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/es/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/es/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/es/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/es/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/es/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/es/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/es/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/es/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/fr/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/fr/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/fr/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/fr/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/fr/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/fr/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/fr/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/fr/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "it": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/it/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/it/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/it/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/it/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/it/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/it/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/it/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/it/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/nl/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/nl/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/nl/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/nl/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/nl/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/nl/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/nl/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/nl/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ]
+  }
+}
