@@ -1934,3 +1934,6 @@ První společně potvrzené destinace v pořadí výroby:
 1927. Gerolstein – druhé největší město Landkreis Vulkaneifel, lázeňské a železniční město v údolí Kyll známé minerálními prameny Gerolsteiner, skalním útvarem Gerolsteiner Dolomiten a vulkanickou krajinou
 1928. Montabaur – Kreisstadt a správní centrum Westerwaldkreis, historické město s renesančním zámkem, starým tržištěm a moderní architekturou obchodního centra Forum Mittelrhein
 1929. Höhr-Grenzhausen – druhé největší město Westerwaldkreis, centrum tradiční keramické výroby v Kannenbäckerlandu s Keramikmuseum Westerwald, řemeslnými dílnami a charakteristickou krajinou Westerwaldu
+1930. Worms – samostatné město (kreisfreie Stadt) v Rheinland-Pfalz, významné historické centrum na Rýně s románským dómem sv. Petra, židovským dědictvím UNESCO a legendou o Nibelunzích
+1931. Alzey – Kreisstadt Landkreis Alzey-Worms, historické správní centrum Rheinhessenu s tržištěm, zámkem a vinařskou tradicí
+1932. Osthofen – druhé největší město Landkreis Alzey-Worms, historické vinařské město v Rheinhessenu známé starým centrem, vinařskou kulturou a památníkem bývalého koncentračního tábora
