@@ -2434,3 +2434,12 @@ První společně potvrzené destinace v pořadí výroby:
 2420. Fara in Sabina – významné město provincie Rieti, historické centrum v Sabinských kopcích s panoramaty a kulturním dědictvím
 2421. Viterbo – hlavní město provincie Viterbo, středověké město s papežským palácem, hradbami, termálními prameny a historickou čtvrtí San Pellegrino
 2422. Tarquinia – významné historické město provincie Viterbo, proslulé etruskými nekropolemi UNESCO, archeologickým muzeem a starým městem
+2423. Abruzzo – regionální přehled středoitalského regionu Abruzzo, horské krajiny Apenin a Gran Sasso, národních parků, historických měst a jadranského pobřeží
+2424. L’Aquila – hlavní město regionu Abruzzo a provincie L’Aquila, historické město v Apeninách s bazilikami, pevností a blízkostí masivu Gran Sasso
+2425. Avezzano – druhé největší město provincie L’Aquila, významné centrum oblasti Marsica u jezera Fucino a podhůří Apenin
+2426. Teramo – hlavní město provincie Teramo, historické město mezi Gran Sasso a Jadranem s římskými památkami a katedrálou
+2427. Giulianova – významné pobřežní město provincie Teramo, přímořské letovisko s historickým centrem, přístavem a dlouhými plážemi
+2428. Pescara – hlavní město provincie Pescara, největší město Abruzza a živá jadranská metropole s plážemi, přístavem a kulturními památkami
+2429. Montesilvano – druhé největší město provincie Pescara, oblíbené pobřežní letovisko s plážemi, promenádou a moderním městským zázemím
+2430. Chieti – hlavní město provincie Chieti, historické město na kopci s římským dědictvím, archeologickým muzeem a výhledy na Jadran
+2431. Lanciano – významné historické město provincie Chieti, známé středověkým centrem, bazilikou eucharistického zázraku a kulturní tradicí
