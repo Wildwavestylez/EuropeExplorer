@@ -1161,7 +1161,7 @@ První společně potvrzené destinace v pořadí výroby:
 1150. Asamkirche – mimořádně zdobný barokní kostel, jedna z nejvýraznějších sakrálních památek Mnichova — HOTOVO
 1151. Schloss Nymphenburg a zámecký park – rozsáhlá barokní rezidence bavorských panovníků s historickými pavilony a zahradami — HOTOVO
 1152. Englischer Garten – rozsáhlý městský park s ikonickými místy Eisbachwelle, Monopteros a Chinesischer Turm — HOTOVO
-1153. Olympiapark a Olympiastadion – areál olympijských her 1972 s charakteristickou architekturou, sportovní historií a veřejným parkem
+1153. Olympiapark a Olympiastadion – areál olympijských her 1972 s charakteristickou architekturou, sportovní historií a veřejným parkem — HOTOVO
 1154. Königsplatz – monumentální klasicistní náměstí obklopené významnými kulturními institucemi a antikizující architekturou — PSČ
 1155. Bavaria a Ruhmeshalle – monumentální socha Bavorska a sousední síň slávy nad prostranstvím Theresienwiese — PSČ
 1156. Deutsches Museum – významné muzeum vědy a techniky s rozsáhlými expozicemi na ostrově v řece Isar
