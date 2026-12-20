@@ -2491,4 +2491,3 @@ První společně potvrzené destinace v pořadí výroby:
 2474. Gioia Tauro – významné město metropolitní oblasti Reggio Calabria, přístavní a obchodní centrum na pobřeží Tyrhénského moře
 2475. Vibo Valentia – hlavní město provincie Vibo Valentia, historické město na kopci s hradem, archeologickým muzeem a výhledy na pobřeží
 2476. Tropea – významné město provincie Vibo Valentia, ikonické přímořské letovisko s historickým centrem na útesu, plážemi a svatyní Santa Maria dell’Isola
-2477. Cosenza – významné město regionu s historickým centrem a kulturním dědictvím Kalábrie
