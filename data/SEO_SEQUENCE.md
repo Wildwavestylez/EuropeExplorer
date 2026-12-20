@@ -1319,7 +1319,7 @@ První společně potvrzené destinace v pořadí výroby:
 1310. Zwiesel – historické sklářské město s tradičním centrem a kostelem sv. Mikuláše — HOTOVO (CI #10518 PASS; Cloudflare Pages deploy PASS; live URL not independently verified)
 1311. Viechtach – historické město v údolí řeky Schwarzer Regen, známé také geologickou lokalitou Großer Pfahl — PSČ
 1312. Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií — HOTOVO
-1313. Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy
+1313. Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy — HOTOVO
 1314. Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa — PSČ
 1315. Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu — PSČ
 1316. Straubing – samostatné historické město na Dunaji s významným středověkým centrem, městskou věží a bohatým kulturním dědictvím
