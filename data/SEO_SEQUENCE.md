@@ -1186,7 +1186,7 @@ První společně potvrzené destinace v pořadí výroby:
 1175. Bad Endorf – lázeňské městečko u Eggstätt-Hemhofer Seenplatte s historickým centrem a polohou v jezerní krajině — PSČ
 1176. Neubeuern – malebné historické tržní městečko s barevným náměstím, tradičními domy a zámkem nad obcí — PSČ
 1177. Bernau am Chiemsee – významné rekreační sídlo na jižním břehu jezera s výhledy na Chiemsee a Alpy — PSČ
-1178. Schloss Herrenchiemsee a Herreninsel – královský zámek Ludvíka II. inspirovaný Versailles, zámecké zahrady, muzeum a bývalý klášterní areál
+1178. Schloss Herrenchiemsee a Herreninsel – královský zámek Ludvíka II. inspirovaný Versailles, zámecké zahrady, muzeum a bývalý klášterní areál — HOTOVO
 1179. Fraueninsel a klášter Frauenwörth – malebný ostrov Chiemsee s benediktinským klášterem, historickým kostelem a tradiční ostrovní zástavbou
 1180. Wendelstein – výrazný alpský vrchol s horským kostelem, observatoří, jeskyní a panoramatickými výhledy
 1181. Kampenwand – charakteristický skalnatý horský masiv nad Chiemsee a jeden ze symbolů Chiemgauských Alp
