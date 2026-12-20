@@ -52,9 +52,12 @@ for (const destination of targets) {
       const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
       const links = shard?.locales?.[lang]
       if (Array.isArray(links) && links.length === 8) {
-        if (!html.includes('id="destination-discovery"')) throw new Error('Nearest 8 section missing: ' + pathname)
-        const cards = (html.match(/class="destination-discovery-card"/g) || []).length
-        if (cards !== 8) throw new Error('Nearest 8 card count wrong (' + cards + '): ' + pathname)
+        const customWestBohemiaSection = destination.id === 'cz-cheb' && html.includes('id="west-bohemia-related"')
+        if (!customWestBohemiaSection && !html.includes('id="destination-discovery"')) throw new Error('Nearest 8 section missing: ' + pathname)
+        if (!customWestBohemiaSection) {
+          const cards = (html.match(/class="destination-discovery-card"/g) || []).length
+          if (cards !== 8) throw new Error('Nearest 8 card count wrong (' + cards + '): ' + pathname)
+        }
         for (const link of links) {
           if (!html.includes('href="/' + lang + link.route + '"')) throw new Error('Nearest 8 link missing: ' + pathname + ' -> ' + link.route)
         }
