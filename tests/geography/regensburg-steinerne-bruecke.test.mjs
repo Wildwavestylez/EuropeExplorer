@@ -33,7 +33,7 @@ test('Regensburg Stone Bridge is a seven-language landmark page in its local clu
   const html=await response.text()
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,...page}),[],lang+' shared page contract')
   assert.ok(html.includes('view=map')&&html.includes('country=DE')&&html.includes('lat=49.02105')&&html.includes('lon=12.0985')&&html.includes('zoom=17'),lang+' map deep link')
-  assert.ok(html.includes('Steinerne_Brücke'),lang+' bridge photo')
+  assert.ok(html.includes('Steinerne_Br%C3%BCcke%2C_Regensburg.jpg'),lang+' bridge photo')
   assert.ok(html.includes('Renate Hano')&&html.includes('CC BY-SA 4.0'),lang+' photo attribution and licence')
   assert.ok(html.includes('href="/'+lang+'/places/germany/regensburg"'),lang+' parent city link')
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+' local landmark discovery')
