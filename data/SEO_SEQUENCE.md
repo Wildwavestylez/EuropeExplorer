@@ -2671,3 +2671,10 @@ První společně potvrzené destinace v pořadí výroby:
 2646. Seine-Saint-Denis (93) – prefektura Bobigny, další významné město Saint-Denis; severovýchodní pařížská předměstí, kulturní dědictví a moderní městský rozvoj
 2647. Val-de-Marne (94) – prefektura Créteil, další významné město Vitry-sur-Seine; jihovýchodní předměstí Paříže, údolí řeky Marne a městské parky
 2648. Val-d’Oise (95) – prefektura Cergy, další významné město Argenteuil; severozápad regionu, údolí Oise, předměstské aglomerace a historická města
+
+2649. Hauts-de-France – regionální rozcestník severní Francie: Lille, pobřeží Lamanšského průlivu, Flandry, historická města, průmyslové dědictví a krajina Sommy
+2650. Nord (59) – prefektura Lille, další významná města Roubaix a Valenciennes; metropolitní Lille, francouzské Flandry, průmyslová historie a kulturní města
+2651. Pas-de-Calais (62) – prefektura Arras, další významná města Calais a Boulogne-sur-Mer; Opálové pobřeží, úžina Dover, přístavy, pláže a historické bojiště
+2652. Somme (80) – prefektura Amiens, další významné město Abbeville; katedrála v Amiens, údolí Sommy, záliv Somme a památky první světové války
+2653. Oise (60) – prefektura Beauvais, další významné město Compiègne; katedrála Beauvais, královské a císařské dědictví, lesy a historická sídla
+2654. Aisne (02) – prefektura Laon, další významné město Saint-Quentin; historická Laon, údolí řek, katedrály, Champagne a památky válečné historie
