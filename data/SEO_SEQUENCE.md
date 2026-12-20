@@ -1237,7 +1237,7 @@ První společně potvrzené destinace v pořadí výroby:
 1227. Wessobrunn – historická klášterní obec spojená s významnou bavorskou štukatérskou tradicí — PSČ
 1228. Polling – historická klášterní obec s významným kostelem a barokním kulturním dědictvím — PSČ
 1229. Rottenbuch – historická obec s bývalým augustiniánským klášterem a významným kostelem — PSČ
-1230. Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO
+1230. Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO — HOTOVO
 1231. Kloster Wessobrunn – historický klášterní areál s barokním prelátstvím a významnou uměleckou tradicí — PSČ
 1232. Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem — PSČ
 1233. Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou — PSČ
