@@ -1,5 +1,5 @@
 {
-  "registry_version": 1241,
+  "registry_version": 1242,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49446,6 +49446,57 @@
         "https://commons.wikimedia.org/wiki/File:Schrannenplatz_Erding_02.jpg"
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na trase mezi Mnichovem a Landshutem. V roce 1228 udělil vévoda Ludvík Kelheimský Erdingu městská práva; město vzniklo jako opevněné tržiště kolem Schrannenplatz. Historická Schranne patřila k významným altbavorským obilným trhům. Schöner Turm (Landshuter Tor) je poslední dochovanou městskou bránou, postavenou roku 1408 v pozdně gotickém stylu. Městský kostel sv. Jana má samostatně stojící zvonici, výraznou dominantu historického centra. V roce 1632 město vyplenili Švédové; roku 1648 bylo během bojů a požáru téměř celé zničeno, zachovalo se jen několik domů a kostely. Schrannenhalle je novogotická tržní budova z roku 1866. Museum Erding bylo založeno roku 1856 a patří mezi nejstarší městská muzea v Bavorsku. Erding získal statut Große Kreisstadt roku 2013. Reprezentativní mapový bod Schrannenplatz 48.3064, 11.9069, zoom 16. Hero foto Schrannenplatz Erding 02.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Erding Stadtgeschichte, Museum Erding, Stadt(turm)führungen, Oberbayern Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-freising",
+      "name": "Freising",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/freising",
+      "source_file": "seo-pages/places/germany/freising.js",
+      "coordinates": {
+        "lat": 48.3958,
+        "lon": 11.7405
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freising",
+        "de": "Freising",
+        "en": "Freising",
+        "es": "Freising",
+        "fr": "Freising",
+        "it": "Freising",
+        "nl": "Freising"
+      },
+      "aliases": [
+        "Freising",
+        "Stadt Freising",
+        "Freising, Oberbayern",
+        "Freising, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.freising.de/stadtportraet/geschichte-der-stadt-freising",
+        "https://tourismus.freising.de/sehenswert",
+        "https://tourismus.freising.de/sehenswert/domberg",
+        "https://tourismus.freising.de/sehenswert/domberg/mariendom",
+        "https://commons.wikimedia.org/wiki/File:Domberg_(Freising)_von_S%C3%BCden.jpg"
+      ],
+      "editorial_notes": "Historické biskupské město v Horním Bavorsku, jedno z nejstarších sídel v regionu, s více než 1 300letou tradicí. Agilolfingové založili na Dombergu vévodskou falc kolem roku 700; misionář Korbinian přišel kolem 720 a stal se prvním biskupem i patronem. Bonifác založil diecézi roku 739 a Domberg byl dlouhá staletí sídlem knížecích biskupů. Tržní právo získalo sídliště pod kopcem roku 996. Mariendom má románskou kryptu a slavnou Bestiensäule, interiér barokně upravili bratři Asamové v 18. století. Historické centrum kolem Marienplatz má měšťanské domy, Asamgebäude a otevřený tok Stadtmoosach. Na protějším Weihenstephaner Bergu býval benediktinský klášter; dnes je zde univerzitní kampus, pivovarské vědy, tradiční pivovar a zahrady. Freising je městem propojujícím církevní dějiny, vzdělávání, zahradnictví a pivovarskou kulturu. Reprezentativní mapový bod Domberg/Mariendom 48.3958, 11.7405, zoom 16. Hero fotografie Domberg (Freising) von Süden.jpg, Vuxi, Wikimedia Commons, CC BY 3.0. Zdroje: Stadt Freising Geschichte, Tourismus Freising Sehenswürdigkeiten/Domberg/Mariendom, Landkreis Freising, Wikimedia Commons."
     }
   ],
   "version": 1237
