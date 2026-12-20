@@ -938,6 +938,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-regen",
+      "name": "Regen",
+      "route": "/places/germany/regen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.9707,
+        "lon": 13.1277
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Regen",
+        "de": "Regen",
+        "en": "Regen",
+        "es": "Regen",
+        "fr": "Regen",
+        "it": "Regen",
+        "nl": "Regen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-vilshofen-an-der-donau",
       "name": "Vilshofen an der Donau",
       "route": "/places/germany/vilshofen-an-der-donau",

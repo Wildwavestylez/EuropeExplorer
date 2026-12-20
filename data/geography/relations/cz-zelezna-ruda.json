@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "cz-susice",
         "name": "Sušice",
         "route": "/places/czechia/susice",
@@ -57,17 +65,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "cz-vimperk",
-        "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
       }
     ],
     "de": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "cz-susice",
         "name": "Schüttenhofen",
@@ -123,17 +131,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "cz-vimperk",
-        "name": "Winterberg",
-        "route": "/places/czechia/vimperk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
       }
     ],
     "en": [
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "cz-susice",
         "name": "Sušice",
@@ -186,14 +194,6 @@
         "id": "cz-domazlice",
         "name": "Domažlice",
         "route": "/places/czechia/domazlice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-vimperk",
-        "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -201,6 +201,14 @@
     ],
     "es": [
       {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "cz-susice",
         "name": "Sušice",
         "route": "/places/czechia/susice",
@@ -252,14 +260,6 @@
         "id": "cz-domazlice",
         "name": "Domažlice",
         "route": "/places/czechia/domazlice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-vimperk",
-        "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -267,6 +267,14 @@
     ],
     "fr": [
       {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "cz-susice",
         "name": "Sušice",
         "route": "/places/czechia/susice",
@@ -318,14 +326,6 @@
         "id": "cz-domazlice",
         "name": "Domažlice",
         "route": "/places/czechia/domazlice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-vimperk",
-        "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -333,6 +333,14 @@
     ],
     "it": [
       {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "cz-susice",
         "name": "Sušice",
         "route": "/places/czechia/susice",
@@ -384,14 +392,6 @@
         "id": "cz-domazlice",
         "name": "Domažlice",
         "route": "/places/czechia/domazlice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-vimperk",
-        "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
@@ -399,6 +399,14 @@
     ],
     "nl": [
       {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "cz-susice",
         "name": "Sušice",
         "route": "/places/czechia/susice",
@@ -450,14 +458,6 @@
         "id": "cz-domazlice",
         "name": "Domažlice",
         "route": "/places/czechia/domazlice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-vimperk",
-        "name": "Vimperk",
-        "route": "/places/czechia/vimperk",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
