@@ -1339,7 +1339,7 @@ První společně potvrzené destinace v pořadí výroby:
 1330. Klosterburg Kastl – monumentální románský klášterní a hradní areál na skalnatém ostrohu nad údolím Lauterach — PSČ
 1331. Kloster Ensdorf a kostel sv. Jakuba – historický benediktinský klášterní areál s barokním kostelem a uměleckou tradicí rodiny Asamů — PSČ
 1332. Burg Dagestein – středověký hrad ve Vilsecku s románským bergfriedem, dochovanými stavebními částmi a historickými malbami — PSČ
-1333. Cham – okresní město Horní Falce s historickým náměstím, Biertorem, městskými věžemi a kostelem sv. Jakuba
+1333. Cham – okresní město Horní Falce s historickým náměstím, Biertorem, městskými věžemi a kostelem sv. Jakuba — HOTOVO
 1334. Furth im Wald – historické pohraniční město s tradičním náměstím a kulturním dědictvím na česko-bavorské hranici — PSČ
 1335. Bad Kötzting – historické lázeňské město s kostely, poutní tradicí a významnými místními slavnostmi — PSČ
 1336. Roding – historické město na řece Regen s tradičním centrem a sakrálními památkami — PSČ
