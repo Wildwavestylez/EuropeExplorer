@@ -2902,3 +2902,11 @@ První společně potvrzené destinace v pořadí výroby:
 2863. Marbella
 2864. Sevilla
 2865. Dos Hermanas
+
+2866. Aragón
+2867. Huesca
+2868. Monzón
+2869. Teruel
+2870. Alcañiz
+2871. Zaragoza
+2872. Calatayud
