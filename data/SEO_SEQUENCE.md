@@ -1108,7 +1108,7 @@ První společně potvrzené destinace v pořadí výroby:
 1097. Oberau – obec v údolí Loisach na historické dopravní trase mezi Garmischem a Ettalem — PSČ
 1098. Schloss Linderhof – královský zámek Ludvíka II. s historickými zahradami, součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského — HOTOVO
 1099. Königshaus am Schachen – horské královské sídlo Ludvíka II., součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského — PSČ
-1100. Zugspitze – nejvyšší hora Německa a mimořádný vysokohorský turistický cíl v pohoří Wetterstein
+1100. Zugspitze – nejvyšší hora Německa a mimořádný vysokohorský turistický cíl v pohoří Wetterstein — HOTOVO
 1101. Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou
 1102. Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach
 1103. Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí
