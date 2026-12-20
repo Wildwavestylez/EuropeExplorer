@@ -2662,3 +2662,12 @@ První společně potvrzené destinace v pořadí výroby:
 
 2639. Francie – rozcestník metropolitní Francie: regiony, departementy, hlavní města, krajina, památky a turistické oblasti
 2640. Île-de-France – regionální rozcestník okolí Paříže: Paříž, departementy, Versailles, historická sídla, kulturní místa a výlety v regionu
+
+2641. Paris (75) – departement a město Paříž, hlavní město Francie; zvláštní správní celek tvořený jedinou obcí
+2642. Seine-et-Marne (77) – prefektura Melun, další významné město Meaux; nejrozlehlejší departement Île-de-France s venkovskými oblastmi, historickými městy a Fontainebleau
+2643. Yvelines (78) – prefektura Versailles, další významné město Saint-Germain-en-Laye; královské dědictví, západní předměstí Paříže a zelené území
+2644. Essonne (91) – prefektura Évry-Courcouronnes, další významné město Massy; jižní část regionu, výzkumné centrum Saclay a městská i venkovská krajina
+2645. Hauts-de-Seine (92) – prefektura Nanterre, další významné město Boulogne-Billancourt; hustě urbanizovaná západní pařížská předměstí a obchodní čtvrť La Défense
+2646. Seine-Saint-Denis (93) – prefektura Bobigny, další významné město Saint-Denis; severovýchodní pařížská předměstí, kulturní dědictví a moderní městský rozvoj
+2647. Val-de-Marne (94) – prefektura Créteil, další významné město Vitry-sur-Seine; jihovýchodní předměstí Paříže, údolí řeky Marne a městské parky
+2648. Val-d’Oise (95) – prefektura Cergy, další významné město Argenteuil; severozápad regionu, údolí Oise, předměstské aglomerace a historická města
