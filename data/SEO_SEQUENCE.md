@@ -3002,3 +3002,7 @@ První společně potvrzené destinace v pořadí výroby:
 2950. Comunidad de Madrid
 2951. Madrid
 2952. Alcalá de Henares
+
+2953. Región de Murcia
+2954. Murcia
+2955. Cartagena
