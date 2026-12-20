@@ -1083,7 +1083,7 @@ První společně potvrzené destinace v pořadí výroby:
 1072. Nandlstadt – historické tržní městečko v oblasti Hallertau, spojené s tradičním pěstováním chmele — PSČ
 1073. Allershausen – významná obec v západní části okresu Freising s historickým centrem a polohou na důležitých dopravních trasách — PSČ
 1074. Schloss Hohenkammer – renesanční vodní zámek ze 16. století, významná historická památka obce Hohenkammer — PSČ
-1075. Fürstenfeldbruck – okresní město s historickým centrem na řece Amper a významným kulturním dědictvím bývalého kláštera Fürstenfeld
+1075. Fürstenfeldbruck – okresní město s historickým centrem na řece Amper a významným kulturním dědictvím bývalého kláštera Fürstenfeld — HOTOVO
 1076. Germering – velké město na západním okraji Mnichova s archeologickým dědictvím, muzeem a moderním kulturním životem — PSČ
 1077. Olching – město na řece Amper s historickými částmi, rekreační krajinou a výraznou místní tradicí — PSČ
 1078. Puchheim – město s historickou částí Puchheim-Ort a moderním centrem Puchheim-Bahnhof — PSČ
