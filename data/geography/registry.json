@@ -1,5 +1,5 @@
 {
-  "registry_version": 1240,
+  "registry_version": 1241,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49395,6 +49395,57 @@
         "https://commons.wikimedia.org/wiki/File:Im_Klosterbauhof_1_Ebersberg-1.jpg"
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku asi 30 km východně od Mnichova, v morénové krajině na okraji Ebersberger Forst. Místní tradice klade založení opevněného sídla a kaple hraběte Siegharta kolem 880; klášterní centrum se vyvinulo v 10. století, klášter datován 934. Poutní tradice sv. Šebestiána s relikvií světce přivedla poutníky z jižního Německa. Benediktini, jezuité a maltézští rytíři utvářeli dlouhou historii. St. Sebastian: původ 10. století, gotická přestavba po požáru 1305, pozdně gotická síňová stavba Ulricha Randecka 1481/84, barokní úpravy 1733/34, Sebastianikapelle 1668/69. Klosterbauhof je čtyřkřídlý klášterní hospodářský dvůr z roku 1495, dnes kulturní a vzdělávací prostor. Historická tavernová budova Rathaus byla postavena 1529 a slouží jako radnice od 1873. Ludwigshöhe a Ebersberger Forst, Egglburger See a Ebrach valley formují rekreační zázemí. Ebersberg získal statut města 12. 6. 1954 a S-Bahn spojení 1972. Souřadnice reprezentativního historického centra/Klosterbauhof 48.0770,11.9710 zoom 16. Hero fotografie Im Klosterbauhof 1 Ebersberg-1.jpg, Rufus46, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Ebersberg Stadtgeschichte, Kloster Ebersberg, Sehenswürdigkeiten, Ebersberg in Zahlen, Wikimedia Commons."
+    },
+    {
+      "id": "de-erding",
+      "name": "Erding",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/erding",
+      "source_file": "seo-pages/places/germany/erding.js",
+      "coordinates": {
+        "lat": 48.3064,
+        "lon": 11.9069
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erding",
+        "de": "Erding",
+        "en": "Erding",
+        "es": "Erding",
+        "fr": "Erding",
+        "it": "Erding",
+        "nl": "Erding"
+      },
+      "aliases": [
+        "Erding",
+        "Stadt Erding",
+        "Erding, Oberbayern",
+        "Erding, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.erding.de/stadtgeschichte",
+        "https://www.erding.de/museum-erding",
+        "https://www.erding.de/stadt-turm-fuehrungen",
+        "https://www.oberbayern.de/region/stadt-erding/",
+        "https://commons.wikimedia.org/wiki/File:Schrannenplatz_Erding_02.jpg"
+      ],
+      "editorial_notes": "Historické okresní město v Horním Bavorsku na trase mezi Mnichovem a Landshutem. V roce 1228 udělil vévoda Ludvík Kelheimský Erdingu městská práva; město vzniklo jako opevněné tržiště kolem Schrannenplatz. Historická Schranne patřila k významným altbavorským obilným trhům. Schöner Turm (Landshuter Tor) je poslední dochovanou městskou bránou, postavenou roku 1408 v pozdně gotickém stylu. Městský kostel sv. Jana má samostatně stojící zvonici, výraznou dominantu historického centra. V roce 1632 město vyplenili Švédové; roku 1648 bylo během bojů a požáru téměř celé zničeno, zachovalo se jen několik domů a kostely. Schrannenhalle je novogotická tržní budova z roku 1866. Museum Erding bylo založeno roku 1856 a patří mezi nejstarší městská muzea v Bavorsku. Erding získal statut Große Kreisstadt roku 2013. Reprezentativní mapový bod Schrannenplatz 48.3064, 11.9069, zoom 16. Hero foto Schrannenplatz Erding 02.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Erding Stadtgeschichte, Museum Erding, Stadt(turm)führungen, Oberbayern Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1237
