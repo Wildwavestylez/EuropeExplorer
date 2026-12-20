@@ -2409,3 +2409,14 @@ První společně potvrzené destinace v pořadí výroby:
 2395. Poggibonsi – druhé největší město provincie Siena, historické a obchodní centrum Val d’Elsa s pevností, archeologickým parkem a vinařským zázemím
 2396. San Marino – přehled samostatného evropského mikrostátu San Marino, horské republiky obklopené Itálií s historickým dědictvím, středověkými věžemi, pevnostmi a panoramaty Apenin
 2397. Città di San Marino – hlavní město republiky San Marino, historické opevněné město na hoře Monte Titano s věžemi Guaita, Cesta a Montale, náměstími a památkami UNESCO
+2398. Marche – regionální přehled středoitalského regionu Marken, s jadranským pobřežím, Apeninami, renesančními městy, historickými vesnicemi a kulturním dědictvím
+2399. Ancona – hlavní město regionu Marche a provincie Ancona, přístavní město s katedrálou San Ciriaco, historickým centrem a výhledy na Jadran
+2400. Jesi – druhé významné město provincie Ancona, historické opevněné centrum s paláci, divadly a vinařskou tradicí Verdicchio
+2401. Ascoli Piceno – hlavní město provincie Ascoli Piceno, město travertinových náměstí, středověkých věží a architektury kolem Piazza del Popolo
+2402. San Benedetto del Tronto – druhé největší město provincie Ascoli Piceno, živé jadranské letovisko s rybářským přístavem, palmami a dlouhou promenádou
+2403. Fermo – hlavní město provincie Fermo, historické město na kopci s katedrálou, římskou cisternou a panoramaty pobřeží
+2404. Porto Sant’Elpidio – významné pobřežní město provincie Fermo, známé plážemi, promenádou a obuvnickou tradicí
+2405. Macerata – hlavní město provincie Macerata, historické univerzitní město s arénou Sferisterio, paláci a kulturními festivaly
+2406. Civitanova Marche – druhé největší město provincie Macerata, přístavní a přímořské centrum s plážemi, rybářskou tradicí a moderní promenádou
+2407. Pesaro – hlavní město provincie Pesaro e Urbino, jadranské město s historickým centrem, hudební tradicí Rossiniho a pobřežními promenádami
+2408. Urbino – historické univerzitní město provincie Pesaro e Urbino, renesanční centrum UNESCO s vévodským palácem a odkazem Rafaela
