@@ -88,6 +88,7 @@ const loaders = {
   "de-burg-zu-burghausen": () => import("../../data/geography/local-relations/de-burg-zu-burghausen.json", { with: { type: "json" } }),
   "de-kz-gedenkstaette-dachau": () => import("../../data/geography/local-relations/de-kz-gedenkstaette-dachau.json", { with: { type: "json" } }),
   "de-marienplatz-neues-rathaus": () => import("../../data/geography/local-relations/de-marienplatz-neues-rathaus.json", { with: { type: "json" } }),
+  "de-olympiapark-olympiastadion": () => import("../../data/geography/local-relations/de-olympiapark-olympiastadion.json", { with: { type: "json" } }),
   "de-weihenstephan": () => import("../../data/geography/local-relations/de-weihenstephan.json", { with: { type: "json" } }),
   "it-castel-sant-angelo": () => import("../../data/geography/local-relations/it-castel-sant-angelo.json", { with: { type: "json" } }),
   "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { with: { type: "json" } }),
