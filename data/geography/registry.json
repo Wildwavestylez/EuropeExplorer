@@ -1,5 +1,5 @@
 {
-  "registry_version": 1285,
+  "registry_version": 1286,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52777,6 +52777,56 @@
         "https://commons.wikimedia.org/wiki/File:Rottauen_Pfarrkirchen.jpg"
       ],
       "editorial_notes": "Kreisstadt des Landkreises Rottal-Inn, in die niederbayerische Hügellandschaft über sieben Hügel eingebettet. Wahrzeichen ist die doppeltürmige Marienwallfahrtskirche Gartlberg, 1661–1715 nach Plänen Domenico Zuccallis erbaut. Wallfahrtstradition entstand 1659 durch ein Marienbild des Hutmachers Wolfgang Schmierdorfer; Kreuzweg mit 15 Stationen von 1888. Stadtplatz mit historischen Fassaden, Altem Rathaus und Wimmer-Ross, dazu Ringallee auf dem Verlauf des ehemaligen Befestigungsrings. Repräsentativer Stadtzentrumspunkt 48.4321,12.9376; Karte zoom 16. Hero-Foto: Rottauen Pfarrkirchen.jpg, Edelmauswaldgeist, Wikimedia Commons, CC0 1.0. Quellen: Stadt Pfarrkirchen, Ostbayern Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-regen",
+      "name": "Regen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/regen",
+      "source_file": "seo-pages/places/germany/regen.js",
+      "coordinates": {
+        "lat": 48.9707,
+        "lon": 13.1277
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Regen",
+        "de": "Regen",
+        "en": "Regen",
+        "es": "Regen",
+        "fr": "Regen",
+        "it": "Regen",
+        "nl": "Regen"
+      },
+      "aliases": [
+        "Regen, Bavaria",
+        "Regen im Bayerischen Wald",
+        "Kreisstadt Regen"
+      ],
+      "sources": [
+        "https://www.regen.de/startseite/buergerservice/rathaus/geschichte",
+        "https://www.regen.de/startseite/erlebnis-regen/wandern-in-regen/terrainkurwanderwege.html",
+        "https://www.arberland-bayerischer-wald.de/point-of-interest/stadtpfarrkirche-st-michael/",
+        "https://www.bayerischer-wald.de/ort/regen-54bb090943",
+        "https://commons.wikimedia.org/wiki/File:Stadtplatz_Regen.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt im Bayerischen Wald am Schwarzen Regen. Stadtplatz mit Rathaus und Mariensäule; Stadtpfarrkirche St. Michael mit markantem Turm; Regeninsel mit Kurpark und Spazierwegen; lokale Wanderwege und Sehenswürdigkeiten bei Weißenstein, Pfahl und Gläserner Wald. Kirche urkundlich erstmals 1148 erwähnt; Brücke über den Regen 1207 belegt; Markt erhielt 1448 Wappen und Siegel. Repräsentative Koordinaten Zentrum/Stadtplatz 48.9707,13.1277, zoom 16. Hero image Stadtplatz Regen.jpg, Erwin, Wikimedia Commons, CC0 1.0. Quellen: Stadt Regen Ortsgeschichte, Stadt Regen Terrainkurwanderwege, Arberland Stadtpfarrkirche St. Michael, Bayerischer Wald Regen."
     }
   ],
   "version": 1266
