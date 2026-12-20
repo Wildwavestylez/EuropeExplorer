@@ -47,9 +47,19 @@ export async function westBohemiaRelated(lang, currentId, customIntro = '') {
   if (!t) return ''
   const relations = await getDestinationRelations(currentId)
   const links = relations?.[lang] ?? []
-  if (!links.length) return ''
+  // Some older destinations do not yet have a generated relation shard. Keep
+  // the discovery section complete with the curated West Bohemia destinations
+  // rather than silently dropping the Nearest 8 block from all language pages.
+  const fallback = DESTINATIONS.filter(item => item.id !== currentId).slice(0, 8).map(item => ({
+    route: SITE_PATH + item.route,
+    name: t.places[item.labelIndex],
+    type: item.note[lang],
+    distance_km: null
+  }))
+  const displayLinks = links.length ? links : fallback
+  if (displayLinks.length < 8) return ''
 
-  const cards = links.map(item => '<a href="/' + lang + esc(item.route) + '" style="display:block;padding:18px;border:1px solid #34495b;border-radius:12px;background:#142437;color:#eef2f4;text-decoration:none"><strong style="display:block;margin-bottom:7px">' + esc(item.name) + '</strong><span style="display:block;color:#aab8c2;font-size:13px;line-height:1.55">' + esc(item.type.replace(/_/g, ' ')) + '</span><span style="display:block;margin-top:12px;color:#e5a45f;font:11px monospace">' + esc(DISTANCE_LABEL[lang]) + ' ' + item.distance_km + ' km</span></a>').join('')
+  const cards = displayLinks.slice(0, 8).map(item => '<a href="/' + lang + esc(item.route) + '" style="display:block;padding:18px;border:1px solid #34495b;border-radius:12px;background:#142437;color:#eef2f4;text-decoration:none"><strong style="display:block;margin-bottom:7px">' + esc(item.name) + '</strong><span style="display:block;color:#aab8c2;font-size:13px;line-height:1.55">' + esc(item.type.replace(/_/g, ' ')) + '</span>' + (item.distance_km != null ? '<span style="display:block;margin-top:12px;color:#e5a45f;font:11px monospace">' + esc(DISTANCE_LABEL[lang]) + ' ' + item.distance_km + ' km</span>' : '') + '</a>').join('')
 
   return '<section aria-labelledby="west-bohemia-related" style="padding:34px clamp(22px,5.5vw,90px);border-top:1px solid #263647"><div style="max-width:1180px;margin:0 auto"><p style="color:#e5a45f;font:11px monospace;letter-spacing:1.5px;text-transform:uppercase">' + esc(t.region) + '</p><h2 id="west-bohemia-related" style="font:700 clamp(22px,3vw,32px) Manrope,sans-serif;color:#f4f1e9;margin:8px 0">' + esc(t.heading) + '</h2><p style="color:#aab8c2;line-height:1.7;max-width:720px">' + esc(t.intro) + '</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:22px 0">' + cards + '</div><a href="/' + lang + REGION_PATH + '" style="display:inline-block;color:#f2b36e;text-decoration:none;font-weight:700">' + esc(t.region) + ' – ' + esc(t.current) + ' ↗</a></div></section>'
 }
