@@ -1,5 +1,5 @@
 {
-  "registry_version": 1286,
+  "registry_version": 1287,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -52827,6 +52827,55 @@
         "https://commons.wikimedia.org/wiki/File:Stadtplatz_Regen.jpg"
       ],
       "editorial_notes": "Historische Kreisstadt im Bayerischen Wald am Schwarzen Regen. Stadtplatz mit Rathaus und Mariensäule; Stadtpfarrkirche St. Michael mit markantem Turm; Regeninsel mit Kurpark und Spazierwegen; lokale Wanderwege und Sehenswürdigkeiten bei Weißenstein, Pfahl und Gläserner Wald. Kirche urkundlich erstmals 1148 erwähnt; Brücke über den Regen 1207 belegt; Markt erhielt 1448 Wappen und Siegel. Repräsentative Koordinaten Zentrum/Stadtplatz 48.9707,13.1277, zoom 16. Hero image Stadtplatz Regen.jpg, Erwin, Wikimedia Commons, CC0 1.0. Quellen: Stadt Regen Ortsgeschichte, Stadt Regen Terrainkurwanderwege, Arberland Stadtpfarrkirche St. Michael, Bayerischer Wald Regen."
+    },
+    {
+      "id": "de-zwiesel",
+      "name": "Zwiesel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/zwiesel",
+      "source_file": "seo-pages/places/germany/zwiesel.js",
+      "coordinates": {
+        "lat": 49.015,
+        "lon": 13.2336
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zwiesel",
+        "de": "Zwiesel",
+        "en": "Zwiesel",
+        "es": "Zwiesel",
+        "fr": "Zwiesel",
+        "it": "Zwiesel",
+        "nl": "Zwiesel"
+      },
+      "aliases": [
+        "Zwiesel",
+        "Zwiesel im Bayerischen Wald",
+        "Glasstadt Zwiesel"
+      ],
+      "sources": [
+        "https://www.zwiesel.de/wirtschaft-und-stadtentwicklung/stadtgeschichte.html",
+        "https://www.zwiesel.de/kunst-und-kultur/kirchenkapellenwallfahrtenundpilgerwege/katholische-stadtpfarrkirche-st-nikolaus.html",
+        "https://www.zwiesel.de/media/user_upload/stadt_zwiesel_stadtfuhrer_2025_web.pdf",
+        "https://commons.wikimedia.org/wiki/File:00_2722_Zwiesel_-_Stadtpfarrkirche_St._Nikolaus.jpg"
+      ],
+      "editorial_notes": "Historické město v Bavorském lese na soutoku Velkého a Malého Regenu, první písemná zmínka 1254. Tradiční sklářská oblast s doloženou výrobou od 15. století a Glasfachschule založenou 1904. Dominantou neogotický červený cihlový kostel sv. Mikuláše z let 1892–1896 podle Johanna Baptisty Schotta, věž vysoká 86 m; město oficiálně užívá označení Glasstadt. Reprezentativní bod 49.0150,13.2336 na kostele a centru, zoom 16. Hero fotografie: 00 2722 Zwiesel - Stadtpfarrkirche St. Nikolaus.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Zwiesel, městský průvodce 2025, Wikimedia Commons."
     }
   ],
   "version": 1266
