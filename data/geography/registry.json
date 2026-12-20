@@ -1,5 +1,5 @@
 {
-  "registry_version": 1270,
+  "registry_version": 1271,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -51912,6 +51912,57 @@
         "https://commons.wikimedia.org/wiki/File:Weilheim_in_Oberbayern,_Marienplatz_mit_Mariens%C3%A4ule.jpg"
       ],
       "editorial_notes": "Historické město Horního Bavorska a centrum Pfaffenwinkelu, první písemná zmínka jako Wilhaim 1010, poprvé označeno jako město 1238. Středověké opevnění ze 14. století, dochována část hradeb. Marienplatz s mariánským sloupem z 1698 a historickými měšťanskými domy; kostel Mariä Himmelfahrt podle Hanse Krumppera 1624–1628 s raně barokními stropními malbami a Wessobrunner štukem. Weilheimer Schule jako významné centrum sakrálního umění 16.–17. století; Stadtmuseum založené 1882 v bývalé radnici s městskou historií, uměním a archeologií. Souřadnice 47.8394, 11.1418, zoom 16. Hero fotografie Marienplatz mit Mariensäule, Dguendel, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Weilheim, Weilheim Tourismus, Stadtmuseum Weilheim, Wikimedia Commons."
+    },
+    {
+      "id": "de-schongau",
+      "name": "Schongau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schongau",
+      "source_file": "seo-pages/places/germany/schongau.js",
+      "coordinates": {
+        "lat": 47.8121,
+        "lon": 10.8967
+      },
+      "parent_id": "de-oberbayern",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schongau",
+        "de": "Schongau",
+        "en": "Schongau",
+        "es": "Schongau",
+        "fr": "Schongau",
+        "it": "Schongau",
+        "nl": "Schongau"
+      },
+      "aliases": [
+        "Schongau",
+        "Schongau, Bavaria",
+        "Schongau am Lech",
+        "Schongau, Germany"
+      ],
+      "sources": [
+        "https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Sehenswuerdigkeiten",
+        "https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Stadtgeschichte",
+        "https://www.schongau.de/de/Schongau-erleben",
+        "https://www.peiting.de/en/tourismus/culture-and-attractions/surrounding-area/schongau/",
+        "https://commons.wikimedia.org/wiki/File:Schongau,_das_Ballenhaus.jpg"
+      ],
+      "editorial_notes": "Historické město Horního Bavorska nad Lechem, poloha na vyvýšeném Umlaufbergu řeky a obchodní trase Augsburg–Tyrolsko–Itálie. Původní sídlo v Altenstadtu, nové opevněné Schongau získalo městská práva a mincovní privilegium na přelomu 13. století; za Wittelsbachů správní centrum, vedlejší rezidence a bavorská pohraniční pevnost na švábském Lechu. Městská hradba z 13. století téměř úplná, 1 630 m, z původních 15 věží zůstalo 5 a ze tří bran dvě; průchozí Wehrgang. Pozdně gotické Ballenhaus na Marienplatz sloužilo od roku 1419 jako Warenniederlage/warehouse a městská správa; městská váha od 1407. Další body: Maxtor, Frauentor, Kasselturm, Münzgebäude, barokní Stadtpfarrkirche Mariä Himmelfahrt, Heiliggeist-Spitalkirche St. Anna, Stadtmuseum v bývalé Erasmuskirche. Mapový bod 47.8121,10.8967, zoom 16. Hero photo Ballenhaus, Dguendel, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Schongau tourism/history, Peiting tourism, Wikimedia Commons."
     }
   ],
   "version": 1262
