@@ -2914,3 +2914,7 @@ První společně potvrzené destinace v pořadí výroby:
 2873. Asturias
 2874. Oviedo
 2875. Gijón
+
+2876. Islas Baleares
+2877. Palma
+2878. Manacor
