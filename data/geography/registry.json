@@ -1,5 +1,5 @@
 {
-  "registry_version": 1298,
+  "registry_version": 1299,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53396,6 +53396,57 @@
       ],
       "editorial_notes": "Samostatná památková a historická destinace, nikoli městský hub. Koncentrační tábor založený nacistickým režimem v roce 1938 poblíž žulových lomů; vězni byli nuceni pracovat v nelidských podmínkách, od roku 1943 také v produkci pro zbrojní průmysl. Přibližně 100 000 vězňů prošlo komplexem, nejméně 30 000 nepřežilo. Rozsáhlý komplex zahrnoval mnoho pobočných táborů. Památník založený přeživšími v letech 1946–47 uchovává apelplatz, strážní věže, krematorium a další pozůstatky. Historické expozice představují dějiny tábora i jeho následky. Mapový bod: memorial grounds 49.7349,12.3591, zoom 16. Hero image Tal des Todes Flossenbürg 01.jpg, Kritzolina, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální KZ-Gedenkstätte Flossenbürg, Stiftung Bayerische Gedenkstätten, US Holocaust Memorial Museum.",
       "created_from": "SEO_SEQUENCE.md item 1371; seven-language memorial landing page"
+    },
+    {
+      "id": "de-regensburg",
+      "name": "Regensburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/regensburg",
+      "source_file": "seo-pages/places/germany/regensburg.js",
+      "coordinates": {
+        "lat": 49.022,
+        "lon": 12.096
+      },
+      "parent_id": "de-oberpfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Řezno",
+        "de": "Regensburg",
+        "en": "Regensburg",
+        "es": "Ratisbona",
+        "fr": "Ratisbonne",
+        "it": "Ratisbona",
+        "nl": "Regensburg"
+      },
+      "aliases": [
+        "Regensburg",
+        "Ratisbona",
+        "Ratisbonne",
+        "Řezno",
+        "Regensburg, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1155/",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/st-peters-cathedral",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/unesco-world-heritage"
+      ],
+      "editorial_notes": "Významná městská destinace Horní Falce; římské Castra Regina založené roku 179 n. l., zachovaná Porta Praetoria, středověké obchodní centrum, kamenný most z let 1135–1146, gotický dóm sv. Petra a dvě UNESCO vrstvy: historické centrum se Stadtamhof (2006) a římský Dunajský limes (2021). Městská stránka; samostatné landmark podstránky se přidávají podle SEO_SEQUENCE."
     }
   ],
   "version": 1266
