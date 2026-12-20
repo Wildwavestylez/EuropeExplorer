@@ -1,5 +1,5 @@
 {
-  "registry_version": 1233,
+  "registry_version": 1234,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -48931,6 +48931,56 @@
         "https://commons.wikimedia.org/wiki/File:Walchensee.png"
       ],
       "editorial_notes": "Alpské jezero v Horním Bavorsku na území obce Kochel am See, přibližně 75–80 km jižně od Mnichova. Hladina kolem 799,5 m n. m., plocha přibližně 16,1–16,4 km², maximální hloubka asi 189,5–190 m. Je jedním z nejhlubších alpských jezer Německa; průzračná tyrkysová voda mu vynesla přezdívku Bavorský Karibik. Nad severním břehem Herzogstand a Jochberg, na jihu panorama Karwendelu. Oblíbený pro koupání, plachtění, windsurfing, potápění a horskou turistiku; bez motorových člunů, přírodní břehy a omezená parkovací kapacita. Od roku 1924 slouží jako zásobárna pro Walchenseekraftwerk; elektrárna leží zhruba 200 m níže u Kochelsee. Reprezentativní mapový bod 47.595,11.3194 zoom 13. Hero fotografie Walchensee.png, Joe MiGo, Wikimedia Commons, CC0 1.0. Zdroje: Munich Travel, město Mnichov, Tölzer Land, okres Bad Tölz-Wolfratshausen, Wikimedia Commons."
+    },
+    {
+      "id": "de-berchtesgaden",
+      "name": "Berchtesgaden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/berchtesgaden",
+      "source_file": "seo-pages/places/germany/berchtesgaden.js",
+      "coordinates": {
+        "lat": 47.6324,
+        "lon": 13.0019
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Berchtesgaden",
+        "de": "Berchtesgaden",
+        "en": "Berchtesgaden",
+        "es": "Berchtesgaden",
+        "fr": "Berchtesgaden",
+        "it": "Berchtesgaden",
+        "nl": "Berchtesgaden"
+      },
+      "aliases": [
+        "Berchtesgaden",
+        "Markt Berchtesgaden",
+        "Berchtesgaden, Bavaria",
+        "Berchtesgaden, Germany"
+      ],
+      "sources": [
+        "https://www.gemeinde.berchtesgaden.de/ortsgeschichte",
+        "https://www.berchtesgaden.de/en/pois/koenigliches-schloss",
+        "https://www.berchtesgaden.de/en/touren/historischer-rundgang-berchtesgaden",
+        "https://commons.wikimedia.org/wiki/File:Berchtesgaden-Panorama.jpg"
+      ],
+      "editorial_notes": "Historická alpská městská destinace v jihovýchodním Bavorsku pod masivem Watzmann, centrum oblasti Berchtesgadener Land. Augustiniánské klášterní kanonie založeno kolem 1102; z ní vznikla knížecí proboštství, které bylo samostatným církevním územím do sekularizace 1803. Místní historie úzce spjata s těžbou soli; Berchtesgaden definitivně připojeno k Bavorsku 1810. Historické centrum kolem kolegiátního kostela a bývalé rezidence; poblíž Königssee a Nationalpark Berchtesgaden. Reprezentativní mapový bod 47.6324,13.0019 zoom 16. Hero fotografie Berchtesgaden-Panorama.jpg, Bernd Thaller, Wikimedia Commons, licenční údaje ověřit na souborové stránce. Zdroje: Markt Berchtesgaden Ortsgeschichte, Berchtesgaden Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1234
