@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-berching",
+      "name": "Berching",
+      "route": "/places/germany/berching",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1061,
+        "lon": 11.4417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Berching",
+        "de": "Berching",
+        "en": "Berching",
+        "es": "Berching",
+        "fr": "Berching",
+        "it": "Berching",
+        "nl": "Berching"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-neumarkt-in-der-oberpfalz",
       "name": "Neumarkt in der Oberpfalz",
       "route": "/places/germany/neumarkt-in-der-oberpfalz",
