@@ -50566,6 +50566,59 @@
         "https://commons.wikimedia.org/wiki/File:Neues_Rathaus,_Marienplatz,_Munich,_Bavaria.jpg"
       ],
       "editorial_notes": "Samostatná památková landing page pro Marienplatz a Neues Rathaus, v lokálním landmark clusteru města München. Náměstí je centrem města od roku 1158; jméno Marienplatz přijalo roku 1854 podle Mariensäule. Nová radnice Georga von Hauberrissera byla postavena 1867–1909 v neogotickém historismu. Glockenspiel v radniční věži od roku 1908 vyobrazuje svatbu vévody Viléma V. s Renatou Lotrinskou (1568) a Schäfflertanz. Souřadnice náměstí 48.1377, 11.5755, zoom 17. Hero photo: Neues Rathaus, Marienplatz, Munich, Bavaria.jpg, Saptarshi Pal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský portál München, Deutsche Stiftung Denkmalschutz, Wikimedia Commons. Lokální nearest-eight síť památkových stránek Mnichova; landmark scope zůstává oddělený od globální městské sítě."
+    },
+    {
+      "id": "de-munich-residenz",
+      "name": "Münchner Residenz a Hofgarten",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/munich-residenz",
+      "source_file": "seo-pages/places/germany/munich-residenz.js",
+      "coordinates": {
+        "lat": 48.1416,
+        "lon": 11.5799
+      },
+      "parent_id": "de-munich",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Münchner Residenz a Hofgarten",
+        "de": "Münchner Residenz und Hofgarten",
+        "en": "Munich Residenz and Hofgarten",
+        "es": "Residenz y Hofgarten de Múnich",
+        "fr": "Résidence de Munich et Hofgarten",
+        "it": "Residenza di Monaco e Hofgarten",
+        "nl": "Münchner Residenz en Hofgarten"
+      },
+      "aliases": [
+        "Münchner Residenz",
+        "Munich Residenz",
+        "Residenz München",
+        "Hofgarten München",
+        "Munich Residence and Court Garden"
+      ],
+      "sources": [
+        "https://www.residenz-muenchen.de/deutsch/hofgart/",
+        "https://www.residenz-muenchen.de/deutsch/museum/antiquar.htm",
+        "https://www.muenchen.de/en/sights/museums/residence",
+        "https://commons.wikimedia.org/wiki/File:Residenz_Ansicht_Hofgarten,_M%C3%BCnchen.jpg"
+      ],
+      "editorial_notes": "Samostatná lokální landmark stránka Mnichova pro komplex Münchner Residenz a sousední Hofgarten, rodičovská destinace de-munich; discovery_scope local_cluster, local_discovery_mode nearest_eight, group landmarks (nevstupuje do globální evropské sítě). Residenz byla po staletí sídlem Wittelsbachů; původní Neuveste je doložena jako gotický vodní hrad z roku 1385, rozvoj paláce probíhal od 1508 do 1918; Antiquarium vzniklo 1568–1571, po přeměně na muzeum otevřeno 1920. Hofgarten založen od 1613 pod Maxmiliánem I., Dianatempel z roku 1615; zahrada zpřístupněna veřejnosti 1780. Mapový bod 48.1416, 11.5799, zoom 17. Hero photo: Residenz Ansicht Hofgarten, München.jpg, Gryffindor, Wikimedia Commons, public domain. Zdroje: Bayerische Schlösserverwaltung, Residenz München, München.de, Wikimedia Commons."
     }
   ],
   "version": 1252
