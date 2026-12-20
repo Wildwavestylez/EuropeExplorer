@@ -51242,6 +51242,47 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
     }
+    },
+    {
+      "id": "de-fraueninsel-frauenwoerth",
+      "name": "Fraueninsel und Kloster Frauenwörth",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/fraueninsel-frauenwoerth",
+      "source_file": "seo-pages/places/germany/fraueninsel-frauenwoerth.js",
+      "coordinates": {
+        "lat": 47.8730,
+        "lon": 12.4210
+      },
+      "parent_id": "de-prien-am-chiemsee",
+      "discovery_scope": "local_cluster",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Fraueninsel a klášter Frauenwörth",
+        "de": "Fraueninsel und Kloster Frauenwörth",
+        "en": "Fraueninsel and Frauenwörth Abbey",
+        "es": "Fraueninsel y la abadía Frauenwörth",
+        "fr": "Fraueninsel et l’abbaye Frauenwörth",
+        "it": "Fraueninsel e abbazia Frauenwörth",
+        "nl": "Fraueninsel en Frauenwörth-abdij"
+      },
+      "aliases": ["Fraueninsel", "Frauenchiemsee", "Abtei Frauenwörth", "Kloster Frauenwörth", "Frauenwörth Abbey"],
+      "sources": [
+        "https://www.frauenwoerth.de/",
+        "https://www.chiemsee-alpenland.de/entdecken/chiemsee/fraueninsel",
+        "https://www.tourismus.prien.de/en/experience/island-frauenchiemsee/",
+        "https://www.chiemsee-schifffahrt.de/en/erlebnisse/chiemseer-gschichten",
+        "https://commons.wikimedia.org/wiki/File:Klosteranlage_Frauenw%C3%B6rth.jpg"
+      ],
+      "editorial_notes": "Fraueninsel s benediktinským klášterem Frauenwörth, tradiční založení 782 vévodou Tassilem III.; první známá abatyše Irmengard (†866), patronka Chiemgau. Klášterní münster, karolinská torhalle, samostatný Campanile, rybářská vesnice a umělecká tradice; sekularizace 1803, pozdější obnova a školní tradice. Ostrov bez aut a jízdních kol, přibližně půlhodinový pěší okruh. Mapový bod 47.8730, 12.4210; zoom 16. Hero fotografie Klosteranlage Frauenwörth.jpg, Schreinermeister, Wikimedia Commons; licence ověřit v souborovém popisu. Zdroje: Frauenwörth Abbey, Chiemsee-Alpenland Tourism, Prien Tourism, Chiemsee-Schifffahrt a Wikimedia Commons.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    }
   ],
-  "version": 1257
+  "version": 1258
 }
