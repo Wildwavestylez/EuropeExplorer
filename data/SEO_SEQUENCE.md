@@ -2804,3 +2804,29 @@ První společně potvrzené destinace v pořadí výroby:
 2773. Châtellerault
 2774. Limoges
 2775. Saint-Junien
+
+2776. Auvergne-Rhône-Alpes
+2777. Bourg-en-Bresse
+2778. Oyonnax
+2779. Moulins
+2780. Montluçon
+2781. Privas
+2782. Annonay
+2783. Aurillac
+2784. Saint-Flour
+2785. Valence
+2786. Montélimar
+2787. Grenoble
+2788. Vienne
+2789. Saint-Étienne
+2790. Roanne
+2791. Le Puy-en-Velay
+2792. Yssingeaux
+2793. Clermont-Ferrand
+2794. Riom
+2795. Lyon
+2796. Villeurbanne
+2797. Chambéry
+2798. Aix-les-Bains
+2799. Annecy
+2800. Thonon-les-Bains
