@@ -2134,3 +2134,44 @@ První společně potvrzené destinace v pořadí výroby:
 2126. Chemnitz – samostatné město (kreisfreie Stadt) v Sasku, významné průmyslové a kulturní centrum s modernistickou architekturou, muzei a tradicí strojírenství
 2127. Dresden – samostatné město (kreisfreie Stadt) a hlavní město Saska, kulturní metropole na Labi s Frauenkirche, Zwingerem, Semperoper a historickým centrem
 2128. Leipzig – samostatné město (kreisfreie Stadt) v Sasku, významné kulturní, hudební, univerzitní a obchodní centrum s historickým jádrem, kostely a tradicí knižních veletrhů
+
+2129. Freistaat Thüringen – středoněmecká spolková země s historickými městy, kulturním dědictvím, Durynským lesem, hrady, zámky a krajinou spojenou s německou reformací
+2130. Heilbad Heiligenstadt – Kreisstadt Landkreis Eichsfeld, historické lázeňské město s kostely, barokním centrem a kulturní tradicí regionu Eichsfeld
+2131. Leinefelde-Worbis – významné město Landkreis Eichsfeld, dvojměstí s historickými částmi Worbis a Leinefelde, regionálními službami a krajinou severozápadního Durynska
+2132. Nordhausen – Kreisstadt Landkreis Nordhausen, historické město na jižním okraji Harzu s dómem, muzei, starým centrem a tradicí výroby alkoholu
+2133. Bleicherode – významné město Landkreis Nordhausen s historickým centrem, hornickou tradicí a polohou v krajině jižního Harzu
+2134. Bad Salzungen – Kreisstadt Wartburgkreis, historické lázeňské město u Werra s solnými prameny, promenádou a kulturními památkami
+2135. Eisenach – významné město Wartburgkreis s hradem Wartburg UNESCO, dědictvím Martina Luthera, Johannem Sebastianem Bachem a historickým centrem
+2136. Mühlhausen/Thüringen – Kreisstadt Unstrut-Hainich-Kreis, historické město s gotickými kostely, středověkým opevněním a významnou reformátorskou tradicí
+2137. Bad Langensalza – významné město Unstrut-Hainich-Kreis s historickým centrem, lázeňskými parky, zahradami a termálními prameny
+2138. Sondershausen – Kreisstadt Kyffhäuserkreis, historické rezidenční město se zámkem, hudební tradicí a památkami v severním Durynsku
+2139. Artern – významné město Kyffhäuserkreis v údolí Unstrut s historickým centrem, solnou tradicí a okolní zemědělskou krajinou
+2140. Meiningen – Kreisstadt Landkreis Schmalkalden-Meiningen, kulturní město s vévodským zámkem, divadlem, historickým centrem a parky
+2141. Schmalkalden – významné město Landkreis Schmalkalden-Meiningen s hrázděným centrem, renesančním zámkem Wilhelmsburg a reformátorskou historií
+2142. Gotha – Kreisstadt Landkreis Gotha, historické rezidenční město s barokním zámkem Friedenstein, oranžerií, muzei a kulturním dědictvím
+2143. Waltershausen – významné město Landkreis Gotha s historickým centrem, kostelem městské tradice a polohou na úpatí Durynského lesa
+2144. Sömmerda – Kreisstadt Landkreis Sömmerda, historické město na řece Unstrut s městskými památkami, parky a průmyslovou tradicí
+2145. Kölleda – významné město Landkreis Sömmerda s historickým tržištěm, kostely a tradicí regionálního zemědělského a průmyslového centra
+2146. Hildburghausen – Kreisstadt Landkreis Hildburghausen, historické rezidenční město s bývalým vévodským zámkem, muzei a centrem jižního Durynska
+2147. Schleusingen – významné město Landkreis Hildburghausen s historickým zámkem Bertholdsburg, starým centrem a blízkostí Durynského lesa
+2148. Arnstadt – Kreisstadt Ilm-Kreis, historické město spojené s Johannem Sebastianem Bachem, kostely, starým centrem a kulturními památkami
+2149. Ilmenau – významné město Ilm-Kreis, univerzitní a technologické centrum na okraji Durynského lesa s historickým centrem a turistickým zázemím
+2150. Apolda – Kreisstadt Weimarer Land, historické město známé zvonařstvím a textilní tradicí s muzei, parky a kulturním centrem
+2151. Bad Berka – významné lázeňské město Weimarer Land s historickým centrem, léčebnými zařízeními a zelenou krajinou údolí Ilm
+2152. Sonneberg – Kreisstadt Landkreis Sonneberg, historické město proslulé výrobou hraček, muzei, starým centrem a polohou u hranic s Bavorskem
+2153. Neuhaus am Rennweg – významné město Landkreis Sonneberg v horské krajině Durynského lesa s tradiční sklářskou a lesnickou historií
+2154. Saalfeld/Saale – Kreisstadt Landkreis Saalfeld-Rudolstadt, historické město na Saale s městskými branami, kostely, starým centrem a barevnými jeskyněmi Feengrotten
+2155. Rudolstadt – významné město Landkreis Saalfeld-Rudolstadt s barokním zámkem Heidecksburg, historickým centrem a kulturními festivaly
+2156. Eisenberg – Kreisstadt Saale-Holzland-Kreis, historické město s tržištěm, kostely, zámkem a regionální polohou mezi Jena a Gera
+2157. Stadtroda – významné město Saale-Holzland-Kreis s historickým centrem, kostelem, městskou tradicí a okolní zalesněnou krajinou
+2158. Schleiz – Kreisstadt Saale-Orla-Kreis, historické město s rezidenční tradicí, zámkem, motoristickým okruhem a polohou v krajině východního Durynska
+2159. Pößneck – významné město Saale-Orla-Kreis s historickým centrem, průmyslovou a textilní tradicí a městskými památkami
+2160. Greiz – Kreisstadt Landkreis Greiz, historické rezidenční město s horním a dolním zámkem, parkem a malebnou polohou v údolí řeky Weiße Elster
+2161. Zeulenroda-Triebes – významné město Landkreis Greiz s historickým centrem, průmyslovou tradicí a blízkostí přehrady Zeulenroda
+2162. Altenburg – Kreisstadt Landkreis Altenburger Land, historické město s vévodským zámkem, kostely, muzei a tradicí výroby hracích karet
+2163. Schmölln – významné město Landkreis Altenburger Land s historickým centrem, průmyslovou tradicí a dědictvím výroby knoflíků
+2164. Erfurt – samostatné město (kreisfreie Stadt) a hlavní město Thüringen, historické centrum s dómem, Krämerbrücke, klášterními památkami a významnou kulturní tradicí
+2165. Gera – samostatné město (kreisfreie Stadt) východního Durynska s historickými vilami, divadlem, muzei a průmyslovým dědictvím
+2166. Jena – samostatné město (kreisfreie Stadt), univerzitní a vědecké centrum s historickým jádrem, muzei, optickou tradicí a okolními kopci
+2167. Suhl – samostatné město (kreisfreie Stadt) v Durynském lese s tradicí zbrojního a strojírenského průmyslu, muzei a horskou krajinou
+2168. Weimar – samostatné město (kreisfreie Stadt) UNESCO s dědictvím Goetheho, Schillera a Bauhausu, historickým centrem, zámky a významnou kulturní historií
