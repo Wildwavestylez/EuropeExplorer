@@ -3,11 +3,11 @@ const SLUG = '/places/germany/regen'
 const CENTER = { lat: '48.9707', lon: '13.1277', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/a/a8/Stadtplatz_Regen.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/2/27/Stadtplatz_Regen.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Stadtplatz_Regen.jpg',
   author: 'Erwin',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  license: 'CC0 1.0',
+  licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
 }
 const LANGS = {
   cs: { locale:'cs_CZ', title:'Regen – město na řece Schwarzer Regen v Bavorském lese | Europe Explorer', description:'Poznejte Regen, historické okresní město v Bavorském lese. Objevte městské náměstí, kostel sv. Michaela, říční ostrov i příběhy krajiny kolem Weißensteinu.', kicker:'Regen – město, které vyrůstá z řeky a lesní krajiny', lead:'Na březích řeky Schwarzer Regen se rozkládá klidné bavorské město, kde historické náměstí, výrazná věž kostela a zelené říční ostrovy přirozeně přecházejí do krajiny Bavorského lesa.', support:'Na mapě Europe Exploreru můžete objevovat historické centrum, říční zákoutí, kulturní místa i okolní krajinu.', cta:'Prozkoumat na mapě', storyTitle:'Od starého trhu k městu Bavorského lesa', story:'Regen má své kořeny v dávné obchodní a církevní minulosti Bavorského lesa. Kostel je písemně doložen už roku 1148 a o několik desetiletí později se prameny zmiňují také o mostě přes řeku, který pomáhal spojovat zdejší osídlení a obchodní cesty. Tržní místo postupně získávalo význam a roku 1448 mu vévoda Albrecht III. udělil znak a pečeť. Dnešní město si tuto historii uchovává ve Stadtplatzu s tradičními měšťanskými domy, radnicí a Mariánským sloupem. Nad centrem se zvedá kostel sv. Michaela, jehož mohutná věž připomíná starší obrannou stavbu a jehož podoba se proměňovala po požárech i přestavbách. Regen však není jen historické náměstí: řeka utváří každodenní rytmus města a na Regeninsel vznikl park, stezky i místa pro odpočinek. Nedaleko Weißensteinu se příběh města propojuje s křemencovým skalním hřbetem Pfahl, zříceninou hradu a neobvyklým Gläserner Waldem. Právě spojení drobné městské historie, živé řeky a lesní krajiny dává Regenu jeho osobitý charakter.', factLabel:'Věděli jste?', fact:'Regen je poprvé písemně doložen v souvislosti s místním kostelem 30. března 1148. Městské turistické trasy dnes propojují centrum s říčním údolím a okolím Weißensteinu.', imageAlt:'Historické náměstí Stadtplatz v bavorském městě Regen', back:'Zpět na Europe Explorer' },
