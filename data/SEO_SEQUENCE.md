@@ -2884,3 +2884,21 @@ První společně potvrzené destinace v pořadí výroby:
 2847. Andorra la Vella
 
 2848. España
+
+2849. Andalucía
+2850. Almería
+2851. El Ejido
+2852. Cádiz
+2853. Jerez de la Frontera
+2854. Córdoba
+2855. Lucena
+2856. Granada
+2857. Motril
+2858. Huelva
+2859. Lepe
+2860. Jaén
+2861. Linares
+2862. Málaga
+2863. Marbella
+2864. Sevilla
+2865. Dos Hermanas
