@@ -1377,7 +1377,7 @@ První společně potvrzené destinace v pořadí výroby:
 1368. Pressath – historické město v západní části okresu s tradičním městským centrem — PSČ
 1369. Leuchtenberg – historický trh s dominantní hradní zříceninou Burg Leuchtenberg — PSČ
 1370. Kloster Speinshart – významný barokní klášterní areál s mimořádným klášterním kostelem — PSČ
-1371. KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti
+1371. KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti — HOTOVO
 1372. Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou — PSČ
 1373. Regensburg – hlavní městská landing page historického města na Dunaji, s římským dědictvím, středověkým centrem a dvojím UNESCO
 1374. Dom St. Peter – samostatná SEO podstránka Regensburgu
