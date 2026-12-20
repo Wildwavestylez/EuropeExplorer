@@ -1039,7 +1039,7 @@ První společně potvrzené destinace v pořadí výroby:
 1028. Nationalpark Berchtesgaden – jediný německý národní park v Alpách, rozsáhlá vysokohorská příroda a mimořádná biodiverzita — HOTOVO
 1029. Watzmann – legendární horský masiv s výraznou východní stěnou, symbolem Berchtesgadenských Alp — HOTOVO
 1030. Hintersee a Zauberwald – horské jezero a pohádkový les s balvany, potoky a turistickými stezkami — PSČ
-1031. Kehlsteinhaus a Obersalzberg – historické místo spojené s nacistickým režimem, s dokumentačním a paměťovým kontextem 20. století
+1031. Kehlsteinhaus a Obersalzberg – historické místo spojené s nacistickým režimem, s dokumentačním a paměťovým kontextem 20. století — HOTOVO
 1032. Salzbergwerk Berchtesgaden – historický a dodnes činný solný důl s návštěvnickou trasou v podzemí — PSČ
 1033. Alte Saline Bad Reichenhall – významná technická a průmyslová památka dokumentující staletou historii výroby soli — PSČ
 1034. Almbachklamm – horská soutěska s vodopády, lávkami a potokem u Marktschellenbergu — PSČ
