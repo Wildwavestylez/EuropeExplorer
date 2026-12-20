@@ -1,5 +1,5 @@
 {
-  "registry_version": 1300,
+  "registry_version": 1301,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -53465,7 +53465,15 @@
         "lon": 12.09708
       },
       "parent_id": "de-regensburg",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
         "cs": "Dóm sv. Petra v Řezně",
         "de": "Dom St. Peter",
@@ -53475,7 +53483,12 @@
         "it": "Cattedrale di San Pietro",
         "nl": "Dom van Sint-Pieter"
       },
-      "aliases": ["Dom St. Peter Regensburg", "Regensburg Cathedral", "St Peter's Cathedral Regensburg", "Řezenský dóm"],
+      "aliases": [
+        "Dom St. Peter Regensburg",
+        "Regensburg Cathedral",
+        "St Peter's Cathedral Regensburg",
+        "Řezenský dóm"
+      ],
       "sources": [
         "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/dom-st-peter",
         "https://bistum-regensburg.de/bistum/dom-st-peter/der-bau",
@@ -53485,7 +53498,59 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-regensburg-steinerne-bruecke",
+      "name": "Regensburg – Steinerne Brücke",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/steinerne-bruecke",
+      "source_file": "seo-pages/places/germany/steinerne-bruecke.js",
+      "coordinates": {
+        "lat": 49.02105,
+        "lon": 12.0985
+      },
+      "parent_id": "de-regensburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kamenný most v Řezně",
+        "de": "Steinerne Brücke",
+        "en": "Stone Bridge",
+        "es": "Puente de Piedra",
+        "fr": "Pont de pierre",
+        "it": "Ponte di pietra",
+        "nl": "Stenen Brug"
+      },
+      "aliases": [
+        "Steinerne Brücke Regensburg",
+        "Stone Bridge Regensburg",
+        "Kamenný most v Řezně",
+        "Regensburger Donaubrücke"
+      ],
+      "sources": [
+        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/steinerne-bruecke",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge",
+        "https://www.tag-des-offenen-denkmals.de/denkmal/69688c65-c696-11ea-ab68-960000611c47/steinerne-brucke",
+        "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke,_Regensburg.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark SEO stránka Regensburgu, lokální cluster landmarks (parent de-regensburg), mimo globální evropský nearest-eight. Kamenný most přes Dunaj budovaný 1135–1146; románská oblouková konstrukce, zásadní dunajský přechod téměř 800 let do 1935, původní tři obranné věže, dochovaný Brückturm a socha Bruckmandl. Souřadnice z reprezentativního bodu mostu 49.02105,12.0985, mapový zoom 17. Hero foto Steinerne Brücke, Regensburg.jpg, Renate Hano, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Regensburg Tourismus, Tag des offenen Denkmals, Wikimedia Commons.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 1267
+  "version": 1268
 }
