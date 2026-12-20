@@ -1059,7 +1059,7 @@ První společně potvrzené destinace v pořadí výroby:
 1048. Markt Schwaben – historické tržní městečko s dochovaným centrem a kulturní tradicí — PSČ
 1049. Kirchseeon – významné tržní městečko na železničním spojení Mnichova s jihovýchodním Bavorskem — PSČ
 1050. Glonn – historické tržní městečko v jižní části okresu, zasazené do podhorské krajiny — PSČ
-1051. Erding – okresní město a historické bavorské vévodské město s dochovaným centrem, Schrannenplatz, Schönem Turmem a městskými kostely
+1051. Erding – okresní město a historické bavorské vévodské město s dochovaným centrem, Schrannenplatz, Schönem Turmem a městskými kostely — HOTOVO
 1052. Dorfen – historické město s výrazným náměstím, městskými branami a církevní architekturou — PSČ
 1053. Taufkirchen (Vils) – významné sídlo na řece Vils s historickým centrem a vodním zámkem — PSČ
 1054. Isen – historické tržní městečko s bývalým klášterním kostelem St. Zeno a významným románským dědictvím — PSČ
