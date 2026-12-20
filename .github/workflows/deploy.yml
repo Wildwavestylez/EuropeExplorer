@@ -37,6 +37,7 @@ jobs:
           PUSH_BEFORE: ${{ github.event.before }}
           PULL_REQUEST_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.sha }}
+          HEAD_COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
           GITHUB_REF: ${{ github.ref }}
         run: |
           if [ "$EVENT_NAME" = "pull_request" ]; then
@@ -58,6 +59,16 @@ jobs:
             node scripts/testing/select-tests.mjs "$BASE_SHA" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
           else
             node scripts/testing/select-tests.mjs "$PUSH_BEFORE" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
+          fi
+          if [ "$EVENT_NAME" = "push" ] && [ "$GITHUB_REF" = "refs/heads/main" ] && [[ "$HEAD_COMMIT_MESSAGE" == *"Regenerate global nearest-eight network"* ]]; then
+            {
+              echo "run_spatial=true"
+              echo "run_spatial_tests=true"
+              echo "run_full_geography=true"
+              echo "run_build=true"
+              echo "skip_application_checks=false"
+              echo "reasons=explicit global nearest-eight regeneration from current spatial shards"
+            } >> "$GITHUB_OUTPUT"
           fi
 
       - name: Regenerate sitemap from current destination registry
