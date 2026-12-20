@@ -2756,3 +2756,15 @@ První společně potvrzené destinace v pořadí výroby:
 2728. Romorantin-Lanthenay
 2729. Orléans
 2730. Olivet
+
+2731. Pays de la Loire
+2732. Nantes
+2733. Saint-Nazaire
+2734. Angers
+2735. Cholet
+2736. Laval
+2737. Château-Gontier-sur-Mayenne
+2738. Le Mans
+2739. La Flèche
+2740. La Roche-sur-Yon
+2741. Les Sables-d'Olonne
