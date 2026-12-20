@@ -1,5 +1,5 @@
 {
-  "registry_version": 1239,
+  "registry_version": 1240,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49344,6 +49344,57 @@
         "https://www.tourismus.dachau.de/en/kz-gedenkstaette/"
       ],
       "editorial_notes": "Samostatná památková a vzdělávací destinace v lokálním clusteru města Dachau, nikoli globální městská destinace. Nacistický režim otevřel tábor 22. 3. 1933 v areálu bývalé muniční továrny; přes 200 000 vězňů v táboře a pobočných táborech, nejméně 41 500 obětí. Osvobození 29. 4. 1945. Památník vznikl z iniciativy přeživších a otevřel se v květnu 1965; současná expozice sleduje „cestu vězňů“. Souřadnice návštěvnického areálu 48.2678,11.4677, zoom 16. Oficiální web potvrzuje denní otevírací dobu 9–17 a bezplatný vstup, uzavřeno 24. 12. Hero fotografii zatím vynechat, dokud nebude ověřený licenční asset."
+    },
+    {
+      "id": "de-ebersberg",
+      "name": "Ebersberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ebersberg",
+      "source_file": "seo-pages/places/germany/ebersberg.js",
+      "coordinates": {
+        "lat": 48.077,
+        "lon": 11.971
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ebersberg",
+        "de": "Ebersberg",
+        "en": "Ebersberg",
+        "es": "Ebersberg",
+        "fr": "Ebersberg",
+        "it": "Ebersberg",
+        "nl": "Ebersberg"
+      },
+      "aliases": [
+        "Ebersberg",
+        "Stadt Ebersberg",
+        "Ebersberg, Oberbayern",
+        "Ebersberg, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.ebersberg.de/kultur-freizeit-tourismus/stadtgeschichte",
+        "https://www.ebersberg.de/kultur-freizeit-tourismus/stadtgeschichte/kloster-ebersberg",
+        "https://www.ebersberg.de/kultur-freizeit-tourismus/sehenswuerdigkeiten",
+        "https://www.ebersberg.de/rathaus-service/buergerinformation/ebersberg-in",
+        "https://commons.wikimedia.org/wiki/File:Im_Klosterbauhof_1_Ebersberg-1.jpg"
+      ],
+      "editorial_notes": "Historické okresní město v Horním Bavorsku asi 30 km východně od Mnichova, v morénové krajině na okraji Ebersberger Forst. Místní tradice klade založení opevněného sídla a kaple hraběte Siegharta kolem 880; klášterní centrum se vyvinulo v 10. století, klášter datován 934. Poutní tradice sv. Šebestiána s relikvií světce přivedla poutníky z jižního Německa. Benediktini, jezuité a maltézští rytíři utvářeli dlouhou historii. St. Sebastian: původ 10. století, gotická přestavba po požáru 1305, pozdně gotická síňová stavba Ulricha Randecka 1481/84, barokní úpravy 1733/34, Sebastianikapelle 1668/69. Klosterbauhof je čtyřkřídlý klášterní hospodářský dvůr z roku 1495, dnes kulturní a vzdělávací prostor. Historická tavernová budova Rathaus byla postavena 1529 a slouží jako radnice od 1873. Ludwigshöhe a Ebersberger Forst, Egglburger See a Ebrach valley formují rekreační zázemí. Ebersberg získal statut města 12. 6. 1954 a S-Bahn spojení 1972. Souřadnice reprezentativního historického centra/Klosterbauhof 48.0770,11.9710 zoom 16. Hero fotografie Im Klosterbauhof 1 Ebersberg-1.jpg, Rufus46, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Ebersberg Stadtgeschichte, Kloster Ebersberg, Sehenswürdigkeiten, Ebersberg in Zahlen, Wikimedia Commons."
     }
   ],
   "version": 1237
