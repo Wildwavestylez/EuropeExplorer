@@ -1,5 +1,5 @@
 {
-  "registry_version": 1235,
+  "registry_version": 1236,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-20",
   "supported_languages": [
@@ -49133,6 +49133,58 @@
         "https://commons.wikimedia.org/wiki/File:Watzmann_1_Nationalpark_Berchtesgaden.jpg"
       ],
       "editorial_notes": "Jediný německý národní park v Alpách, vyhlášen 1. 8. 1978, rozloha přibližně 210 km²; chrání horskou krajinu Königssee, Watzmannu a Hochkalteru, jádrovou zónu a druhovou pestrost. Část území chráněna již od roku 1910, přírodní rezervace Königssee od roku 1921; od roku 1991 součást UNESCO biosférické rezervace Berchtesgadener Land. Reprezentativní bod 47.5460,12.9650, zoom 12. Hero foto Wikimedia Commons Watzmann 1 Nationalpark Berchtesgaden.jpg, autor Jürgen Hamann, CC BY-SA 4.0. Zdroje: Nationalparkverwaltung Berchtesgaden, Berchtesgaden Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-watzmann",
+      "name": "Watzmann",
+      "country_code": "DE",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/watzmann",
+      "source_file": "seo-pages/places/germany/watzmann.js",
+      "coordinates": {
+        "lat": 47.555,
+        "lon": 12.923
+      },
+      "parent_id": "de-berchtesgaden",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Watzmann",
+        "de": "Watzmann",
+        "en": "Watzmann",
+        "es": "Watzmann",
+        "fr": "Watzmann",
+        "it": "Watzmann",
+        "nl": "Watzmann"
+      },
+      "aliases": [
+        "Watzmann massif",
+        "Watzmann-Massiv",
+        "Watzmann-Mittelspitze",
+        "Watzmann East Face",
+        "Watzmann-Ostwand"
+      ],
+      "sources": [
+        "https://www.berchtesgaden.de/region/berge/watzmann",
+        "https://www.berchtesgaden.de/en/pois/die-watzmann-ostwand",
+        "https://www.berchtesgaden.de/en/touren/watzmannhaus",
+        "https://www.munich.travel/en/pois/lakes-mountains/watzmann",
+        "https://commons.wikimedia.org/wiki/File:Der_Watzmann.jpg"
+      ],
+      "editorial_notes": "Výrazný vápencový masiv Berchtesgadenských Alp, dominanta regionu. Mittelspitze 2 713 m je druhý nejvyšší vrchol Německa; hlavní hřeben tvoří Hocheck (2 651 m), Mittelspitze (2 713 m) a Südspitze (2 712 m). Východní stěna se zvedá přibližně 1 800 m od Königssee a je nejdelší souvislou skalní stěnou Východních Alp; výstup je dlouhý, orientačně náročný a velmi nebezpečný, vhodný jen pro zkušené horolezce s horským průvodcem. Watzmannhaus v 1 930 m je samostatný náročný turistický cíl, ne summit. Regionální pověst vypráví o králi Watzovi a jeho rodině proměněných v kámen; jde o legendu, nikoli vědeckou etymologii. Caspar David Friedrich maloval Watzmann kolem 1824–25, aniž Berchtesgaden navštívil. Mapový bod masivu 47.5550,12.9230, zoom 12. Hero fotografie Der Watzmann.jpg, autor Bergknappe, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Berchtesgaden Tourismus, Munich Travel, Wikimedia Commons."
     }
   ],
   "version": 1235
