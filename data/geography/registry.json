@@ -1,5 +1,5 @@
 {
-  "registry_version": 1345,
+  "registry_version": 1346,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55990,6 +55990,60 @@
         "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_und_Wendenbrunnen_Wendelstein.JPG"
       ],
       "editorial_notes": "Marktgemeinde südlich von Nürnberg im Landkreis Roth, Mittelfranken; klar von der gleichnamigen Alpenberg-Destination zu unterscheiden. Historische Besiedlung seit der Steinzeit, Königshof an der Schwarzach ab dem 11. Jahrhundert, erste urkundliche Erwähnung 1259. Ortskern auf Sandsteinsporn über dem Schwarzachtal. Gotische befestigte St.-Georgs-Kirche ältestes Bauwerk, mit Verehrung der seligen Achahildis und dem Dreikönigsaltar von Hans Süß von Kulmbach (1510); Reformation 1524. Seit dem Mittelalter Hammerwerke, Schleifmühlen, Messermacher und Klingenschmiede entlang der Schwarzach, vor allem für Nürnberg. Wendenbrunnen als Ludwigsbrunnen nach Entwurf Friedrich Wanderers 1878; Altes Rathaus in Neurenaissance 1886/87 von Max Lange. 1978 Zusammenschluss von Großschwarzenlohe, Kleinschwarzenlohe, Röthenbach bei St. Wolfgang und Wendelstein zur heutigen Gemeinde. Repräsentativer Map center Altort / Marktplatz: 49.3536, 11.1483, zoom 16. Hero photo Altes Rathaus und Wendenbrunnen by Aarp65, Wikimedia Commons, CC BY-SA 3.0. Sources: Markt Wendelstein Gemeindeportrait and history; Evangelisch-Lutherische Kirchengemeinde St. Georg; VGN; Landratsamt Roth; Wikimedia Commons."
+    },
+    {
+      "id": "de-schwabach",
+      "name": "Schwabach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwabach",
+      "source_file": "seo-pages/places/germany/schwabach.js",
+      "coordinates": {
+        "lat": 49.3291,
+        "lon": 11.0214
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwabach",
+        "de": "Schwabach",
+        "en": "Schwabach",
+        "es": "Schwabach",
+        "fr": "Schwabach",
+        "it": "Schwabach",
+        "nl": "Schwabach"
+      },
+      "aliases": [
+        "Schwabach",
+        "Schwabach, Mittelfranken",
+        "Schwabach, Bavaria",
+        "Schwabach, Germany",
+        "Goldschlägerstadt Schwabach"
+      ],
+      "sources": [
+        "https://www.schwabach.de/de/schwabach-erleben/stadtgeschichte.html",
+        "https://www.schwabach.de/de/politik/amt-fuer-personal-und-organisation/buergermeister-und-presseamt/allgemeines-aus-dem-buergermeister-und-presseamt/10516-stadtgeschichte-zeittalfel.html",
+        "https://www.schwabach.de/de/amt-fuer-liegenschaften-und-wirtschaftsfoerderung/27-einrichtungen-und-sachgebiete/461-tourist-information/272-allgemeines-der-tourist-information/302-schwabach-die-goldschlaegerstadt/307-geschichte-des-goldschlagens.html",
+        "https://www.schwabach.de/de/amt-fuer-liegenschaften-und-wirtschaftsfoerderung/27-einrichtungen-und-sachgebiete/461-tourist-information/272-allgemeines-der-tourist-information/377-sehenswertes/1252-rathaus.html",
+        "https://www.schwabach.de/de/amt-fuer-liegenschaften-und-wirtschaftsfoerderung/27-einrichtungen-und-sachgebiete/461-tourist-information/272-allgemeines-der-tourist-information/377-sehenswertes/1289-evangelische-stadtkirche-st-johannes-und-st-martin.html",
+        "https://www.schwabach.de/de/kulturportal-stadtmuseum/infoseiten-stadtmuseum/379-goldschlaeger-und-metallerstadt.html",
+        "https://commons.wikimedia.org/wiki/File:Schwabach_Rathaus_Stadtkirche_3425.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt südlich von Nürnberg in Mittelfranken, Teil der Metropolregion Nürnberg. Erste urkundliche Erwähnung 1117 als Suabach; vermutlich fränkischer Königshof um 800, Marktstatus um 1303, spätere Hohenzollernherrschaft. Königsplatz ist historischer Marktkern. Rathaus 1528/29, Stadtkirche St. Johannes d.T. und St. Martin im gotischen Bau von 1410 bis ca. 1509, 71 m Turm und monumentaler Wandelaltar aus der Werkstatt Michael Wolgemuts, Lehrer Albrecht Dürers. Schwabacher Goldschlägerhandwerk seit dem 16. Jahrhundert, über 500-jährige Blattgoldtradition; Rathaus-Türmchen 2002 mit lokalem Blattgold gedeckt, Goldener Saal mit 14.000 Goldblättern. Schwabacher Artikel als frühe reformatorische Bekenntnisschrift 1529. Map center Königsplatz / Rathaus-Stadtkirche 49.3291,11.0214 zoom 16. Hero photo Rathaus und Stadtkirche am Königsplatz by Buendia22, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Schwabach official city history, official Rathaus and Stadtkirche pages, Goldschläger history and museum pages, Wikimedia Commons file page."
     }
   ],
   "version": 1278

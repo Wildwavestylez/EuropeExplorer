@@ -722,6 +722,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/forchheim.js', slug: '/places/germany/forchheim', name: 'Forchheim', lat: '49.7199', lon: '11.0585', mapLat: '49.7199', mapLon: '11.0585', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/hof.js', slug: '/places/germany/hof', name: 'Hof', lat: '50.3218', lon: '11.9184', mapLat: '50.3218', mapLon: '11.9184', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/markt-wendelstein.js', slug: '/places/germany/markt-wendelstein', name: 'Markt Wendelstein', lat: '49.3536', lon: '11.1483', mapLat: '49.3536', mapLon: '11.1483', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/schwabach.js', slug: '/places/germany/schwabach', name: 'Schwabach', lat: '49.3291', lon: '11.0214', mapLat: '49.3291', mapLon: '11.0214', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
 
