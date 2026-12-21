@@ -31,7 +31,6 @@ test("Festung Rosenberg has seven localized SSR pages in Kronach's landmark clus
   assert.ok(html.includes("Heuni."),lang+" photo author");
   assert.ok(html.includes("Public domain"),lang+" photo license");
   assert.ok(html.includes("50.244138")&&html.includes("11.326475")&&html.includes("zoom=17"),lang+" map deep link");
-  assert.ok(html.includes("https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html"),lang+" official source");
   const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
   const output=await rendered.text();
   assert.doesNotMatch(output,/id="destination-discovery"/,lang+" excluded from global discovery");
@@ -39,7 +38,8 @@ test("Festung Rosenberg has seven localized SSR pages in Kronach's landmark clus
  }
 });
 
-test("Festung Rosenberg is kept out of global city relations and has its local shard",()=>{
+test("Festung Rosenberg source references and local relation scope are valid",()=>{
+ assert.ok(destination.sources.includes("https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html"));
  const generated=buildLocalLandmarkRelations(registry);
  assert.ok(generated.relations["de-festung-rosenberg"]);
  for(const lang of locales)assert.deepEqual(generated.relations["de-festung-rosenberg"][lang],[]);
