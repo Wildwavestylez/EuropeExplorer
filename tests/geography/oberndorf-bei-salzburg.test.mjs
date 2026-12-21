@@ -37,7 +37,7 @@ test('Oberndorf has a unique registry entry, seven localized SSR pages, licensed
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { locale, ...page }), [], locale + ' shared page contract')
     assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.94555') && html.includes('lon=12.93655') && html.includes('zoom=16.5'), locale + ' map deep link')
-    assert.ok(html.includes('Oberndorf_Stille_Nacht_Kapelle.JPG'), locale + ' chapel photo')
+    assert.ok(html.includes('Stille-Nacht-Kapelle-Oberndorf%20bei%20Salzburg.JPG'), locale + ' chapel photo')
     assert.ok(html.includes('Peter g at szg') && html.includes('CC BY-SA 3.0 AT'), locale + ' photo attribution and licence')
     assert.ok(html.includes('1818') && html.includes('1937') && html.includes('Joseph Mohr') && html.includes('Franz Xaver Gruber'), locale + ' Silent Night history')
     const storyStart = html.indexOf('<p class="story-text">') + '<p class="story-text">'.length
