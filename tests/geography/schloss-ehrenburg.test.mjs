@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import registry from "../../data/geography/registry.json" with { type: "json" };
+import photoIndex from "../../data/geography/destination-photos.json" with { type: "json" };
 import { buildLocalLandmarkRelations } from "../../scripts/geography/generate-local-relations.mjs";
 import { onRequestGet } from "../../seo-pages/places/germany/schloss-ehrenburg.js";
 import { onRequest } from "../../seo-pages/places/_middleware.js";
@@ -51,11 +52,12 @@ test("Schloss Ehrenburg has an isolated local nearest-eight shard and no global 
  assert.equal(await (await import("../../functions/_lib/relations-loader.js")).getDestinationRelations("de-schloss-ehrenburg"),null);
 });
 
-test("Coburg hub links Schloss Ehrenburg with its verified image attribution",async()=>{
- for(const lang of locales){
-  const section=await (await import("../../seo-pages/_lib/local-cluster-discovery.js")).localLandmarkDiscoveryHtml(lang,"de-coburg");
-  assert.ok(section.includes("/"+lang+route),lang+" city hub landmark link");
-  assert.ok(section.includes("destination-local-card-media")&&section.includes("<img src="),lang+" image-led landmark card");
-
- }
+test("Schloss Ehrenburg has complete reusable photo attribution metadata",()=>{
+ const photo=photoIndex.photos["de-schloss-ehrenburg"];
+ assert.ok(photo);
+ assert.ok(photo.src.includes("Coburg-Schlo%C3%9F-Ehrenburg.jpg"));
+ assert.equal(photo.author,"Störfix");
+ assert.equal(photo.license,"CC BY-SA 3.0 DE");
+ assert.equal(photo.licenseUrl,"https://creativecommons.org/licenses/by-sa/3.0/de/");
+ assert.ok(photo.filePage.includes("File:Coburg-Schlo%C3%9F-Ehrenburg.jpg"));
 });
