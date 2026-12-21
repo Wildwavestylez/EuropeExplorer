@@ -1,5 +1,5 @@
 {
-  "registry_version": 1330,
+  "registry_version": 1331,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -38516,6 +38516,57 @@
       "created_from": "SEO_SEQUENCE item 1323; seven-language Amberg city landing page"
     },
     {
+      "id": "de-ansbach",
+      "name": "Ansbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ansbach",
+      "source_file": "seo-pages/places/germany/ansbach.js",
+      "coordinates": {
+        "lat": 49.3009,
+        "lon": 10.5717
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ansbach",
+        "de": "Ansbach",
+        "en": "Ansbach",
+        "es": "Ansbach",
+        "fr": "Ansbach",
+        "it": "Ansbach",
+        "nl": "Ansbach"
+      },
+      "aliases": [
+        "Ansbach",
+        "Ansbach, Mittelfranken",
+        "Ansbach, Bavaria",
+        "Ansbach, Germany"
+      ],
+      "sources": [
+        "https://www.tourismus-ansbach.de/entdecken-erleben/geschichte",
+        "https://www.tourismus-ansbach.de/ansbach-erleben/sehenswuerdigkeiten",
+        "https://www.tourismus-ansbach.de/detail/id=61a6292e4c3fdc681074e74f",
+        "https://www.tourismus-ansbach.de/detail/id=64f6fe681bebef2ffcb2f047",
+        "https://commons.wikimedia.org/wiki/File:Ansbach,_Residenz-003.jpg"
+      ],
+      "editorial_notes": "Historische Residenzstadt Mittelfrankens und ehemalige Hauptstadt des Markgraftums Brandenburg-Ansbach, Sitz der Hohenzollern-Markgrafen ab dem 14. Jahrhundert. Über 1.250 Jahre Stadtgeschichte, früher Onolzbach. Residenz aus mittelalterlichem Kern, Umbau zur Barockresidenz 1705–1730, repräsentative Innenräume überwiegend 1734–1745 unter Leopoldo Retti, 27 Prunkräume. St. Gumbertus mit Klostertradition ab 748, gotischen Teilen, barockem Saalbau Retti 1736–1738, Fürstengruft. Hofgarten mit Orangerie, durch Karl Friedrich von Zocha errichtet und französisch inspiriert. Ansbach verbunden mit Simon Marius und Kaspar Hauser; kulturelle Veranstaltungen Rokoko-Festspiele und Bachwoche. Map center 49.3009,10.5717 zoom 16. Hero photo Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Quellen: offizieller Tourismus Ansbach, Wikimedia Commons."
+    },
+    {
       "id": "de-asamkirche",
       "name": "Asamkirche",
       "country_code": "DE",
@@ -38659,6 +38710,57 @@
         "https://commons.wikimedia.org/wiki/File:Alte_Saline_(Reichenhall).jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace a alpské lázeňské město v jihovýchodním Bavorsku, Landkreis Berchtesgadener Land, v údolí Saalach mezi Berchtesgadenskými Alpami a Chiemgauskými Alpami. Solné prameny u Gruttensteinu a výroba odpařované soli jsou doloženy od raného středověku, solná výroba nejpozději roku 696. Po městském požáru 1834 nechal bavorský král Ludvík I. vystavět dnešní Alte Saline v letech 1836–1851, neorománský průmyslový komplex s čerpací budovou, kaplí a podzemními štolami; od roku 1929 byla výroba přesunuta do Neue Saline a historická zařízení slouží k čerpání léčivé solanky. Königlicher Kurgarten s Gradierhaus je lázeňské zelené centrum od 19. století. Další identita: Predigtstuhlbahn, RupertusTherme, Bad Reichenhaller AlpenSalz, Reber Mozartkugeln. Reprezentativní mapový bod historického centra/Alte Saline 47.7235,12.8787 zoom 16. Hero fotografie Alte Saline (Reichenhall).jpg, Jörg Braukmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Bad Reichenhall, Alte Saline, Germany Travel, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-staffelstein",
+      "name": "Bad Staffelstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-staffelstein",
+      "source_file": "seo-pages/places/germany/bad-staffelstein.js",
+      "coordinates": {
+        "lat": 50.1013423,
+        "lon": 11.0002714
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Staffelstein",
+        "de": "Bad Staffelstein",
+        "en": "Bad Staffelstein",
+        "es": "Bad Staffelstein",
+        "fr": "Bad Staffelstein",
+        "it": "Bad Staffelstein",
+        "nl": "Bad Staffelstein"
+      },
+      "aliases": [
+        "Staffelstein",
+        "Bad Staffelstein",
+        "Bad Staffelstein, Bavaria",
+        "Bad Staffelstein, Upper Franconia"
+      ],
+      "sources": [
+        "https://bad-staffelstein.de/de/tourismus/bad-staffelstein/geschichte/",
+        "https://bad-staffelstein.de/en/tourismus/bad-staffelstein/history/",
+        "https://bad-staffelstein.de/de/tourismus/bad-staffelstein/",
+        "https://www.frankenweg.de/poi/rathaus-32954/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Bad_Staffelstein.JPG"
+      ],
+      "editorial_notes": "Historické město v Horních Frankách u Mohanu a lázeňské středisko. První písemná zmínka kolem roku 800; tržní práva 1130. Radnice na Marktplatz byla po požáru 1684 přestavěna 1685–1687, přízemí zachovává středověké zdivo. Matematik Adam Riese se narodil ve Staffelsteinu roku 1492. Vrt z roku 1975 objevil horkou minerální solanku; Obermain Therme otevřely 1986 a status Heilbad město získalo 15. 11. 2001. Regionální krajina Gottesgarten am Obermain zahrnuje baziliku Vierzehnheiligen, klášter Banz a keltské sídliště na Staffelbergu. Reprezentativní mapový bod: historická radnice Marktplatz 1, 50.1013423,11.0002714, zoom 17. Hero photo: Rathaus Bad Staffelstein.JPG, Aarp65, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie města, oficiální tourism portal, Frankenweg, Wikimedia Commons."
     },
     {
       "id": "de-bad-toelz",
@@ -39430,6 +39532,56 @@
       "editorial_notes": "Historické okresní město v Dolním Bavorsku na Dunaji, označované jako brána Bavorského lesa. První písemná zmínka 1002, městská práva ve 13. století. Tržní ulice a historický Stadtplatz; jižní část Altes Rathaus datována 1535, gotická věž a heraldické kamenické detaily. Grabkirche St. Peter und Paul vznikla kolem 1360–1390, barokní věž od Michaela Fischera dokončena 1727. Stadtmauer ze 14. století původně obepínala město, zůstal asi 30 m úsek s dřevěným Wehrgangem; na počátku 19. století se části prodávaly pro stavební využití. Stadtpfarrkirche Mariä Himmelfahrt na starším sídelním místě má pozdně gotický chór a věž, barokní loď 1655–57 a baldachýnový hlavní oltář Matthiase Seybolda z roku 1749, původně pro Eichstätt. Město mezi Dunajem a zalesněnými svahy Bavorského lesa, výškový rozdíl v rámci městského území uváděn kolem 800 m. Mapový bod Altes Rathaus/Stadtplatz 48.8329,12.9619, zoom 16. Hero foto Deggendorf Altes Rathaus 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Deggendorf, Deggendorf Travel, Stadtpfarrei, Ostbayern Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-dinkelsbuehl",
+      "name": "Dinkelsbühl",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dinkelsbuehl",
+      "source_file": "seo-pages/places/germany/dinkelsbuehl.js",
+      "coordinates": {
+        "lat": 49.0694,
+        "lon": 10.3197
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dinkelsbühl",
+        "de": "Dinkelsbühl",
+        "en": "Dinkelsbühl",
+        "es": "Dinkelsbühl",
+        "fr": "Dinkelsbühl",
+        "it": "Dinkelsbühl",
+        "nl": "Dinkelsbühl"
+      },
+      "aliases": [
+        "Dinkelsbühl, Bavaria",
+        "Dinkelsbühl, Germany"
+      ],
+      "sources": [
+        "https://www.dinkelsbuehl.de/englisch/historical-overview",
+        "https://www.dinkelsbuehl.de/englisch/discovery-tour/treasured-sights",
+        "https://www.dinkelsbuehl.de/deutsch/alle/stadt-dinkelsbuehl/stadtgeschichte/teil-i",
+        "https://www.tourismus-dinkelsbuehl.de/ihr-urlaubsort/stadtrundgang/segringer-tor",
+        "https://www.frankentourismus.com/cities/dinkelsbuehl/",
+        "https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_M%C3%BCnster_St._Georg_Chor.JPG"
+      ],
+      "editorial_notes": "Významné středověké město v bavorských Frankách, globální scope. Osídlení spojováno s franským královským dvorem kolem 8. století, první písemná zmínka 1188. Ve středověku svobodné říšské město s obchodem a výrobou sukna; 1323 právo používat vlastní míru sukna. Münster St. Georg vznikal 1448–1499. Současné městské opevnění se budovalo od cca 1372, dochovaný okruh asi 2,5 km, čtyři městské brány a 20 věží. Bavorský král Ludwig I. v roce 1826 zakázal bourání hradeb a věží. Reprezentativní mapový bod historického centra/Weinmarkt, 49.0694,10.3197, zoom 16. Hero photo: Dinkelsbühl Münster St. Georg Chor.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský historický přehled a sights, turistický servis Dinkelsbühl, FrankenTourismus, Wikimedia Commons."
+    },
+    {
       "id": "de-ebersberg",
       "name": "Ebersberg",
       "country_code": "DE",
@@ -39682,6 +39834,58 @@
         "https://commons.wikimedia.org/wiki/File:Schrannenplatz_Erding_02.jpg"
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na trase mezi Mnichovem a Landshutem. V roce 1228 udělil vévoda Ludvík Kelheimský Erdingu městská práva; město vzniklo jako opevněné tržiště kolem Schrannenplatz. Historická Schranne patřila k významným altbavorským obilným trhům. Schöner Turm (Landshuter Tor) je poslední dochovanou městskou bránou, postavenou roku 1408 v pozdně gotickém stylu. Městský kostel sv. Jana má samostatně stojící zvonici, výraznou dominantu historického centra. V roce 1632 město vyplenili Švédové; roku 1648 bylo během bojů a požáru téměř celé zničeno, zachovalo se jen několik domů a kostely. Schrannenhalle je novogotická tržní budova z roku 1866. Museum Erding bylo založeno roku 1856 a patří mezi nejstarší městská muzea v Bavorsku. Erding získal statut Große Kreisstadt roku 2013. Reprezentativní mapový bod Schrannenplatz 48.3064, 11.9069, zoom 16. Hero foto Schrannenplatz Erding 02.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Erding Stadtgeschichte, Museum Erding, Stadt(turm)führungen, Oberbayern Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-festung-rosenberg",
+      "name": "Festung Rosenberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/festung-rosenberg",
+      "source_file": "seo-pages/places/germany/festung-rosenberg.js",
+      "coordinates": {
+        "lat": 50.244138,
+        "lon": 11.326475
+      },
+      "parent_id": "de-kronach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Festung Rosenberg",
+        "de": "Festung Rosenberg",
+        "en": "Rosenberg Fortress",
+        "es": "Fortaleza Rosenberg",
+        "fr": "Forteresse de Rosenberg",
+        "it": "Fortezza Rosenberg",
+        "nl": "Festung Rosenberg"
+      },
+      "aliases": [
+        "Festung Rosenberg",
+        "Rosenberg Fortress",
+        "Fortress Rosenberg",
+        "Festung Kronach"
+      ],
+      "sources": [
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/209.Festung-Rosenberg.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html",
+        "https://www.kronach.de/tourismus-kultur/fuehrungen/festung-museum/394.Festungsfuehrung.html",
+        "https://commons.wikimedia.org/wiki/File:Festung_Rosenberg.JPG"
+      ],
+      "editorial_notes": "Samostatná památková destinace Kronachu, rozsáhlá pevnost někdejšího bamberského knížecího biskupství; první dochovaná písemná zmínka 1249. Středověké jádro, renesanční rozšíření, mohutné barokní bastiony a pentagonální opevnění dokončené 1699. Výstavba spojená s Maximilianem von Welschem a Balthasarem Neumannem. Kronach a pevnost nebyly nikdy dobyty; švédské pokusy 1632–1634 selhaly. Město koupilo areál roku 1888, dnes muzeum, kulturní centrum a prohlídky. Souřadnice 50.244138,11.326475, zoom 17. Hero photo Festung Rosenberg.JPG, Heuni., Wikimedia Commons, public domain. Zdroje oficiální Stadt Kronach a Wikimedia Commons.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "de-forchheim",
@@ -40096,6 +40300,59 @@
       "editorial_notes": "Samostatná přírodní horská destinace na bavorsko-české hranici, 1 456 m, nejvyšší hora Bavorského lesa i Bavorského a Českého hraničního masivu. Výrazné skalní bloky na otevřené vrcholové plošině, panorama Bavorského lesa, Šumavy a při dobré viditelnosti Alp. Vrcholová stanoviště s postglaciálními reliktními druhy, součást Natura 2000; návštěvníci mají zůstat na značených cestách. Pěší trasy i lanovka, v zimě lyžařské středisko; okolní přírodní prvky zahrnují Velké a Malé Javorské jezero, mokřady, lesy a vodopády Rißloch. Reprezentativní bod 49.1120,13.1370, zoom 15. Hero fotografie: Gipfel-Plateau Großer Arber.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerischer Wald, Naturpark Bayerischer Wald, Arberland, Wikimedia Commons."
     },
     {
+      "id": "de-hof",
+      "name": "Hof",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hof",
+      "source_file": "seo-pages/places/germany/hof.js",
+      "coordinates": {
+        "lat": 50.3218,
+        "lon": 11.9184
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hof",
+        "de": "Hof",
+        "en": "Hof",
+        "es": "Hof",
+        "fr": "Hof",
+        "it": "Hof",
+        "nl": "Hof"
+      },
+      "aliases": [
+        "Hof (Saale)",
+        "Hof, Bavaria",
+        "Hof, Oberfranken"
+      ],
+      "editorial_notes": "Samostatné statutární město na řece Sále v severovýchodním Bavorsku. Historické centrum utváří klasicistní a biedermeierovský celek Ludwigstraße a okolí po velkém požáru roku 1823; významnou dominantou je historická radnice s věží. Hof měl dlouhou textilní a bavlnářskou průmyslovou tradici. V roce 1989 přijížděly do města vlaky s uprchlíky z pražského velvyslanectví a Hof sehrál roli v cestě k německému sjednocení. Významnými místy jsou Bürgerpark Theresienstein, Saaleauen, Freiheitshalle a Museum Bayerisches Vogtland. Mapový střed na historické radnici a Ludwigstraße. Hero photo Rathaus Hof (Saale) 20221009 HOF05503cens.png, PantheraLeo1359531, Wikimedia Commons, CC BY 4.0; zdroje Stadt Hof, FrankenTourismus a Wikimedia Commons.",
+      "created_from": "city_landing_page",
+      "sources": [
+        "https://www.hof.de/en/live-experience/city-history",
+        "https://www.hof.de/en/live-experience/sights-in-hof",
+        "https://www.hof.de/en/live-experience/sights-in-hof/city-center",
+        "https://www.hof.de/en/live-experience/art-culture/freiheitshalle",
+        "https://www.hof.de/en/live-experience/active-in-hof/theresienstein",
+        "https://www.frankentourismus.de/orte/hof-243/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Hof_%28Saale%29_20221009_HOF05503cens.png"
+      ]
+    },
+    {
       "id": "de-hofgarten-eremitage",
       "name": "Hofgarten Eremitage",
       "country_code": "DE",
@@ -40459,6 +40716,60 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "de-kloster-banz",
+      "name": "Kloster Banz",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kloster-banz",
+      "source_file": "seo-pages/places/germany/kloster-banz.js",
+      "coordinates": {
+        "lat": 50.13345,
+        "lon": 11.0001
+      },
+      "parent_id": "de-bad-staffelstein",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kloster Banz",
+        "de": "Kloster Banz",
+        "en": "Kloster Banz",
+        "es": "Kloster Banz",
+        "fr": "Kloster Banz",
+        "it": "Kloster Banz",
+        "nl": "Kloster Banz"
+      },
+      "aliases": [
+        "Banz Abbey",
+        "Banz Monastery",
+        "Abtei Banz",
+        "Benediktinerabtei Banz",
+        "Banzberg Monastery",
+        "Former Benedictine Abbey of Banz"
+      ],
+      "sources": [
+        "https://www.hss.de/bildungszentren/kloster-banz",
+        "https://www.frankenweg.de/poi/kloster_banz-6967/",
+        "https://www.filmbayern.de/de/public/locations/kloster-banz",
+        "https://commons.wikimedia.org/wiki/File:KlosterBanz.jpg"
+      ],
+      "editorial_notes": "Samostatná historická památka a bývalé benediktinské opatství nad údolím Mohanu, lokální landmark cluster Bad Staffelstein, nikoli globální městská destinace. Původně hrad, kolem 1070 převeden na benediktinské opatství. Barokní přestavba spojena s Leonhardem a Johannem Dientzenhoferovými a Balthasarem Neumannem; klášterní kostel, reprezentativní prostory a výrazné schodiště. Po sekularizaci 1814 majetek bavorského vévody Wilhelma, přeměna na sídlo a sbírky historické, paleontologické a orientální. Od 1978 vlastnictví Hanns-Seidel-Stiftung, vzdělávací a konferenční centrum, muzeum. Reprezentativní bod 50.13345,11.00010, zoom 16. Hero photo: KlosterBanz.jpg, MaxEmanuel, Wikimedia Commons, CC0 1.0. Zdroje: Hanns-Seidel-Stiftung, Frankenweg, Film Commission Bayern, Wikimedia Commons."
+    },
+    {
       "id": "de-kloster-ettal",
       "name": "Kloster Ettal",
       "country_code": "DE",
@@ -40556,6 +40867,110 @@
         "https://commons.wikimedia.org/wiki/File:St._Bartholom%C3%A4_%28K%C3%B6nigssee%29.jpg"
       ],
       "editorial_notes": "Významná alpská přírodní a kulturní destinace v národním parku Berchtesgaden: jezero Königssee sevřené strmými skalními stěnami, lodní přístup na poloostrov Hirschau a poutní kostel St. Bartholomä založený roku 1134, s charakteristickou barokní trojapsidou z roku 1697. Bývalý lovecký zámeček byl po připojení Berchtesgadenu k Bavorsku roku 1810 oblíbeným místem bavorských králů. Mapový bod 47.5461, 12.9656, zoom 14. Hero image Wikimedia Commons File:St. Bartholomä (Königssee).jpg; ověřit aktuální licenci/atribuci přímo na file page při případném CI audit."
+    },
+    {
+      "id": "de-kronach",
+      "name": "Kronach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kronach",
+      "source_file": "seo-pages/places/germany/kronach.js",
+      "coordinates": {
+        "lat": 50.239,
+        "lon": 11.326
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kronach",
+        "de": "Kronach",
+        "en": "Kronach",
+        "es": "Kronach",
+        "fr": "Kronach",
+        "it": "Kronach",
+        "nl": "Kronach"
+      },
+      "aliases": [
+        "Kronach, Bavaria",
+        "Kronach, Oberfranken"
+      ],
+      "editorial_notes": "Historické okresní město v Horních Frankách a Frankenwaldu na soutoku řek Haßlach, Kronach a Rodach. Písemně doložené od roku 1003; opevněná Horní část s hrázděnými domy, branami a věžemi. Nad městem Festung Rosenberg, doložená od roku 1249, nikdy nebyla dobyta. Rodiště malíře Lucase Cranacha staršího (1472–1553). Mapový střed na pevnost Rosenberg a historické jádro. Hero photo: Kronach Festung Rosenberg Luftbild-20230819-RM-165603.jpg, Reinhold Möller, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "sources": [
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/stadtgeschichte/index.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/209.Festung-Rosenberg.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten",
+        "https://www.landkreis-kronach.de/landkreis-und-gemeinden/staedte-maerkte-und-gemeinden/stadt-kronach/",
+        "https://www.frankentourismus.de/orte/kronach-274/",
+        "https://commons.wikimedia.org/wiki/File:Kronach_Festung_Rosenberg_Luftbild-20230819-RM-165603.jpg"
+      ]
+    },
+    {
+      "id": "de-kulmbach",
+      "name": "Kulmbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kulmbach",
+      "source_file": "seo-pages/places/germany/kulmbach.js",
+      "coordinates": {
+        "lat": 50.1088,
+        "lon": 11.4558
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kulmbach",
+        "de": "Kulmbach",
+        "en": "Kulmbach",
+        "es": "Kulmbach",
+        "fr": "Kulmbach",
+        "it": "Kulmbach",
+        "nl": "Kulmbach"
+      },
+      "aliases": [
+        "Kulmbach, Bavaria",
+        "Kulmbach, Upper Franconia"
+      ],
+      "editorial_notes": "Historické okresní město Horních Frank na soutoku Červeného a Bílého Mohanu, pod dominantní renesanční pevností Plassenburg. Kulmbach první doložení 1027–1040, Plassenburg 1135. Po druhé markraběcí válce a vypálení města 1553 byla pevnost od 1557 přestavěna Casparem Vischerem pro markraběte Georga Friedricha jako renesanční sídlo Hohenzollernů. Schöner Hof s arkádami, hrázděné historické jádro, rokoková radnice a Luitpoldbrunnen. Pivovarnická tradice, Mönchshof s Bavorským pivovarským a pekařským muzeem a Německým muzeem koření. Plassenburg hostí několik muzeí, včetně Deutsches Zinnfigurenmuseum, a výhledy na město. Mapový bod Marktplatz/Altstadt 50.1088,11.4558 zoom 16. Hero photo Plassenburg Kulmbach 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Kulmbach, Museen auf der Plassenburg, Bayerische Schlösserverwaltung, FrankenTourismus a Wikimedia Commons.",
+      "created_from": "city_landing_page",
+      "sources": [
+        "https://www.kulmbach.de/seite/818785/geschichte-der-stadt-kulmbach.html",
+        "https://www.kulmbach.de/seite/712479/kulmbach-entdecken.html",
+        "https://www.kulmbach.de/verzeichnis/visitenkarte.php?mandat=254459",
+        "https://plassenburg.de/en/plassenburg",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/kulmbach.htm",
+        "https://medienservice.frankentourismus.de/perfekte-tage/kulmbach/",
+        "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
+      ]
     },
     {
       "id": "de-kz-gedenkstaette-dachau",
@@ -40816,6 +41231,108 @@
       ],
       "editorial_notes": "Historické město na Isaru a správní centrum Dolního Bavorska, založené vévodou Ludvíkem I. Kelheimským roku 1204 spolu s hradem Trausnitz. Od 1231 wittelsbašská rezidence, 1255–1503 sídlo dolnobavorských vévodů. Gotické centrum tvoří Altstadt a Neustadt s barevnými měšťanskými domy, vysokými štíty a historickými náměstími. Bazilika sv. Martina má cihlovou věž přibližně 130 m, nejvyšší cihlovou kostelní věž na světě. Hrad Trausnitz se stal wittelsbašskou rezidencí a později získal renesanční prvky. Radniční slavnostní sál připomíná Landshutskou svatbu 1475: vévoda Jiří Bohatý si vzal Hedviku, dceru polského krále. Historická slavnost se koná každé čtyři roky. Mapový bod Altstadt/St. Martin 48.5369,12.1517, zoom 16. Hero photo Landshut St. Martin 2.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Landshut Geschichte & Heimat, Stadt Landshut welcome guide, Bayerische Schlösserverwaltung, Burg Trausnitz, Landshut erleben, simply Munich tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1281; seven-language historical city landing page"
+    },
+    {
+      "id": "de-lichtenfels",
+      "name": "Lichtenfels",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lichtenfels",
+      "source_file": "seo-pages/places/germany/lichtenfels.js",
+      "coordinates": {
+        "lat": 50.145799,
+        "lon": 11.063377
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lichtenfels",
+        "de": "Lichtenfels",
+        "en": "Lichtenfels",
+        "es": "Lichtenfels",
+        "fr": "Lichtenfels",
+        "it": "Lichtenfels",
+        "nl": "Lichtenfels"
+      },
+      "aliases": [
+        "Lichtenfels, Oberfranken",
+        "Lichtenfels, Bavaria",
+        "Lichtenfels, Germany"
+      ],
+      "sources": [
+        "https://www.lichtenfels.de/kultur-und-tourismus/lichtenfels-entdecken/sehenswert/alstadt",
+        "https://www.lichtenfels.de/leben-und-wohnen/unser-lichtenfels/stadtportrait/die-geschichte-der-stadt-lichtenfels",
+        "https://www.lichtenfels.de/kultur-und-tourismus/lichtenfels-entdecken/museen-sammlungen/ausstellungen-im-stadtschloss",
+        "https://www.frankentourismus.de/orte/lichtenfels-290/",
+        "https://commons.wikimedia.org/wiki/File:Lichtenfels_Ofr_-_Marktplatz_1_-_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Horních Frankách na Horním Mohanu, globální scope. Lichtenfels pojmenován po hradě na světlé skále doloženém kolem roku 1000; v historickém území biskupství Bamberg. Barokní Rathaus na Marktplatz vznikl v letech 1740–45 podle Justuse Heinricha Dientzenhofera (dokončovací práce Michael Küchel). Stadtschloss postavil Caspar von Sternberg roku 1555 proti obavám obyvatel z opevněné tvrze; město jej získalo 1970 a po obnově otevřelo 1991, městské sbírky zde od 2023. Lichtenfels proslul košíkářstvím; po připojení k železnici 1846 se rozvinul mezinárodní obchod s pleteným zbožím; mezinárodní Korbmarkt. Reprezentativní bod Rathaus/Marktplatz 50.145799,11.063377, zoom 17. Hero foto Rathaus Marktplatz 1, Tors, Wikimedia Commons, CC BY-SA 3.0. Zdroje viz registry."
+    },
+    {
+      "id": "de-luisenburg-felsenlabyrinth",
+      "name": "Luisenburg-Felsenlabyrinth",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/luisenburg-felsenlabyrinth",
+      "source_file": "seo-pages/places/germany/luisenburg-felsenlabyrinth.js",
+      "coordinates": {
+        "lat": 50.010528,
+        "lon": 11.994479
+      },
+      "parent_id": "de-wunsiedel",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luisenburg-Felsenlabyrint",
+        "de": "Luisenburg-Felsenlabyrinth",
+        "en": "Luisenburg Rock Labyrinth",
+        "es": "Laberinto rocoso de Luisenburg",
+        "fr": "Labyrinthe rocheux de Luisenburg",
+        "it": "Labirinto roccioso di Luisenburg",
+        "nl": "Rotslabyrint Luisenburg"
+      },
+      "aliases": [
+        "Felsenlabyrinth Luisenburg",
+        "Luisenburg Rock Labyrinth",
+        "Luisenburg",
+        "Luisenburg-Felsenlabyrinth bei Wunsiedel"
+      ],
+      "sources": [
+        "https://www.wunsiedel.de/seite/847734/felsenlabyrinth-luisenburg.html",
+        "https://www.lfu.bayern.de/geologie/bayerns_schoenste_geotope/27/index.htm",
+        "https://www.dggv.de/gotm/das-nationale-geotop-felsenlabyrinth-luisenburg-bei-wunsiedel/",
+        "https://commons.wikimedia.org/wiki/File:1997-05-15-22_Im_Felsenlabyrinth_Luisenburg.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page v lokálním clusteru Wunsiedel, nikoli globální destinace. Luisenburg-Felsenlabyrinth je rozsáhlé žulové blokové moře na severovýchodním svahu Kösseine ve Fichtelgebirge; reprezentativní bod přesně u geotopu 50.010528, 11.994479, zoom 16. Granit vznikl přibližně před 300 miliony let; krajinu formovalo zvětrávání a gravitační svahové procesy. Goethe navštívil Luisenburg roku 1785 a 1820, používal označení labyrint a rozpoznal zvětrávání jako příčinu tvarů. Oblast byla zpřístupňována od konce 18. století jako krajinářská zahrada a je spojena s historickou tradicí open-air divadla. Od 1. února 2026 je podle Bayerisches Landesamt für Umwelt národním přírodním monumentem. Hero fotografie: 1997-05-15-22 Im Felsenlabyrinth Luisenburg.jpg, Stephan van Helden, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Wunsiedel, Bayerisches Landesamt für Umwelt, DGGV, Wikimedia Commons."
     },
     {
       "id": "de-marienplatz-neues-rathaus",
@@ -42110,6 +42627,59 @@
       "editorial_notes": "Kreisstadt des Landkreises Rottal-Inn, in die niederbayerische Hügellandschaft über sieben Hügel eingebettet. Wahrzeichen ist die doppeltürmige Marienwallfahrtskirche Gartlberg, 1661–1715 nach Plänen Domenico Zuccallis erbaut. Wallfahrtstradition entstand 1659 durch ein Marienbild des Hutmachers Wolfgang Schmierdorfer; Kreuzweg mit 15 Stationen von 1888. Stadtplatz mit historischen Fassaden, Altem Rathaus und Wimmer-Ross, dazu Ringallee auf dem Verlauf des ehemaligen Befestigungsrings. Repräsentativer Stadtzentrumspunkt 48.4321,12.9376; Karte zoom 16. Hero-Foto: Rottauen Pfarrkirchen.jpg, Edelmauswaldgeist, Wikimedia Commons, CC0 1.0. Quellen: Stadt Pfarrkirchen, Ostbayern Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-plassenburg-kulmbach",
+      "name": "Plassenburg Kulmbach",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/plassenburg-kulmbach",
+      "source_file": "seo-pages/places/germany/plassenburg-kulmbach.js",
+      "coordinates": {
+        "lat": 50.1057,
+        "lon": 11.4508
+      },
+      "parent_id": "de-kulmbach",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plassenburg u Kulmbachu",
+        "de": "Plassenburg Kulmbach",
+        "en": "Plassenburg Castle, Kulmbach",
+        "es": "Castillo de Plassenburg, Kulmbach",
+        "fr": "Château de Plassenburg, Kulmbach",
+        "it": "Castello di Plassenburg, Kulmbach",
+        "nl": "Plassenburg bij Kulmbach"
+      },
+      "aliases": [
+        "Plassenburg",
+        "Plassenburg Castle",
+        "Festung Plassenburg",
+        "Schloss Plassenburg"
+      ],
+      "editorial_notes": "Významná renesanční pevnost a bývalá rezidence franckých Hohenzollernů nad Kulmbachem. Poprvé doložena 1135, původní hrad spojován s hrabaty z Andechsu; od 1338/40 do 1791 mocenské centrum Hohenzollernů. Ve druhé markraběcí válce stará pevnost zničena 1554, od 1557 přestavěna markrabětem Georgem Friedrichem architektem Casparem Vischerem na reprezentativní čtyřkřídlou renesanční rezidenci s bastiony. Schöner Hof s arkádami. Po vojenské a vězeňské historii od 1929 muzejní využití; čtyři muzea. Mapový bod Plassenburg 50.1057,11.4508 zoom 17. Hero image Plassenburg_Kulmbach_02.jpg by H.Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Sources Bayerische Schlösserverwaltung, Museen auf der Plassenburg, FrankenTourismus, Museen in Bayern, Wikimedia Commons.",
+      "sources": [
+        "https://www.schloss.bayern.de/deutsch/schloss/objekte/kulmbach.htm",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/kulmbach.htm",
+        "https://plassenburg.de/de/plassenburg",
+        "https://plassenburg.de/en/plassenburg",
+        "https://www.frankentourismus.de/poi/plassenburg-22167/",
+        "https://museen-in-bayern.de/museen/detailseite-museum/plassenburg-kulmbach",
+        "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
+      ]
+    },
+    {
       "id": "de-prien-am-chiemsee",
       "name": "Prien am Chiemsee",
       "country_code": "DE",
@@ -42470,6 +43040,63 @@
       "editorial_notes": "Chiemgau alpine village in Landkreis Traunstein, Bavaria, Germany. First documented in 1160; name relates to forest clearing and settlement in a mountain corner. Local Schellunter playing-card legend links its allocation to Bavaria in 1806; King Maximilian II visit in 1858 marks tourism beginning. Parish St Pankratius mentioned 1393, current church consecrated 1913. Village centre representative coordinates 47.6769,12.4648; map zoom 16. Main image St Pankratius church, Wikimedia Commons file by Simon Scharfenberger, CC BY-SA 4.0."
     },
     {
+      "id": "de-roemerpark-ruffenhofen",
+      "name": "Römerpark Ruffenhofen",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/roemerpark-ruffenhofen",
+      "source_file": "seo-pages/places/germany/roemerpark-ruffenhofen.js",
+      "coordinates": {
+        "lat": 49.051231,
+        "lon": 10.482144
+      },
+      "parent_id": "de-dinkelsbuehl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Römerpark Ruffenhofen",
+        "de": "Römerpark Ruffenhofen",
+        "en": "Ruffenhofen Roman Park",
+        "es": "Parque romano de Ruffenhofen",
+        "fr": "Parc romain de Ruffenhofen",
+        "it": "Parco romano di Ruffenhofen",
+        "nl": "Romeins park Ruffenhofen"
+      },
+      "aliases": [
+        "Römerpark Ruffenhofen",
+        "Roman Park Ruffenhofen",
+        "Kastell Ruffenhofen",
+        "Ruffenhofen Roman Fort",
+        "LIMESEUM Ruffenhofen"
+      ],
+      "sources": [
+        "https://limeseum.de/de/der-roemerpark",
+        "https://limeseum.de/en/the-roman-park",
+        "https://limeseum.de/en/the-roman-park/cavalry-fort-and-vicus",
+        "https://limeseum.de/en/the-limes",
+        "https://www.frankentourismus.de/poi/roemerpark_ruffenhofen-1341/",
+        "https://www.denkmalschutz.de/denkmal/roemerpark.html",
+        "https://commons.wikimedia.org/wiki/File:Kastell-ruffenhofen1.jpg"
+      ],
+      "editorial_notes": "Samostatná archeologická landmark landing page Römerpark Ruffenhofen, lokální památkový cluster pod navigačním parentem Dinkelsbühl (nejbližší implementovaný městský průvodce; areál leží u Wittelshofen/Weiltingen/Gerolfingen). Římské jezdecké kastelové sídlo a civilní vicus na rätickém Limesu, antický název neznámý; výzkum naznačuje cohors VIIII Batavorum kolem poloviny 2. století. Kastel cca 190×197 m pro přibližně 500 jezdců, civilní osada do cca 260 n. l. Areál asi 40 ha nebyl moderně zastavěn; od 2002 chráněn jako louky, od 15. 7. 2005 součást UNESCO Limes. V parku jsou vegetací vyznačené půdorysy, vyhlídkový pahorek, mini-kastel v měřítku 1:10 a římský dům; LIMESEUM otevřeno 2012. Reprezentativní bod 49.051231,10.482144 podle GPS fotografie Kastell-ruffenhofen1.jpg, mapový zoom 16. Hero photo: Kastell-ruffenhofen1.jpg, Archaecopteryx, Wikimedia Commons, CC BY-SA 4.0. Zdroje: LIMESEUM, FrankenTourismus, Deutsche Stiftung Denkmalschutz, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1565; seven-language landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "de-rosenheim",
       "name": "Rosenheim",
       "country_code": "DE",
@@ -42572,6 +43199,56 @@
       ],
       "editorial_notes": "Kleine einzige Insel des Starnberger Sees bei Feldafing, 2,56 ha, mit königlicher Villa Casino und Rosarium. Casino nach Auftrag König Maximilians II. 1851–1853 von Franz Jakob Kreuter errichtet, italienische/Pompejanische Gestaltung; Park und ovales Rosarium von Peter Joseph von Lenné. Rund 600 Rosenstöcke, Blüte meist Juni. Ludwig II. empfing hier unter anderem Richard Wagner und Kaiserin Elisabeth. Prähistorische Pfahlbaureste in Flachwasserzonen um die Insel gehören seit 2011 zur UNESCO-Welterbestätte „Prähistorische Pfahlbauten um die Alpen“. Map-Punkt 47.9417, 11.3025, Zoom 16. Hero-Foto: Rose Island - Lake Starnberg.jpg, Reinraum, Wikimedia Commons, Public domain. Quellen: Bayerische Schlösserverwaltung, Bayerisches Landesportal, Museum Starnberger See, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1199; seven-language destination landing page"
+    },
+    {
+      "id": "de-rothenburg-ob-der-tauber",
+      "name": "Rothenburg ob der Tauber",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rothenburg-ob-der-tauber",
+      "source_file": "seo-pages/places/germany/rothenburg-ob-der-tauber.js",
+      "coordinates": {
+        "lat": 49.3772,
+        "lon": 10.1796
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rothenburg ob der Tauber",
+        "de": "Rothenburg ob der Tauber",
+        "en": "Rothenburg ob der Tauber",
+        "es": "Rothenburg ob der Tauber",
+        "fr": "Rothenburg ob der Tauber",
+        "it": "Rothenburg ob der Tauber",
+        "nl": "Rothenburg ob der Tauber"
+      },
+      "aliases": [
+        "Rothenburg ob der Tauber, Bavaria",
+        "Rothenburg ob der Tauber, Germany",
+        "Rothenburg",
+        "Rothenburg ob Tauber"
+      ],
+      "sources": [
+        "https://www.rothenburg.de/en/entdecken/zeitreise/kurze-stadtgeschichte",
+        "https://www.rothenburg.de/en/entdecken/sehenswuerdigkeiten/stadtmauer-und-stadttore",
+        "https://tourismus.nuernberg.de/en/discover/places-of-interest/location/rothenburg-ob-der-tauber-a-medieval-milestone-of-history/",
+        "https://commons.wikimedia.org/wiki/File:MK58711_Rothenburg_ob_der_Tauber.jpg"
+      ],
+      "editorial_notes": "Významná historická městská destinace ve středních Frankách, globální scope. Hrad doložený ve 12. století; roku 1274 získalo Rothenburg status svobodného říšského města a ve 14.–15. století patřilo k významným franckým městským státům. Historické jádro si uchovalo městskou siluetu, hrázděné domy, kostely, radnici a rozsáhlé opevnění. Roku 1631 obsazeno během třicetileté války; místní tradice spojuje záchranu města s legendou Meistertrunk. V 19. století jej objevili romantici a jeho středověké panorama se stalo symbolem německého romantismu. Městská zeď obepíná staré město přibližně čtyřkilometrovým okruhem; turistický zdroj popisuje 42 historických věží. Map focus: historické centrum a Marktplatz, 49.37720,10.17960, zoom 16. Hero photo: MK58711 Rothenburg ob der Tauber.jpg by Martin Kraft, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální turistický portál města, Tourismus Nürnberg, Wikimedia Commons."
     },
     {
       "id": "de-ruhpolding",
@@ -43550,6 +44227,59 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "de-vierzehnheiligen",
+      "name": "Wallfahrtsbasilika Vierzehnheiligen",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/vierzehnheiligen",
+      "source_file": "seo-pages/places/germany/vierzehnheiligen.js",
+      "coordinates": {
+        "lat": 50.115667,
+        "lon": 11.054072
+      },
+      "parent_id": "de-bad-staffelstein",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wallfahrtsbasilika Vierzehnheiligen",
+        "de": "Wallfahrtsbasilika Vierzehnheiligen",
+        "en": "Wallfahrtsbasilika Vierzehnheiligen",
+        "es": "Wallfahrtsbasilika Vierzehnheiligen",
+        "fr": "Wallfahrtsbasilika Vierzehnheiligen",
+        "it": "Wallfahrtsbasilika Vierzehnheiligen",
+        "nl": "Wallfahrtsbasilika Vierzehnheiligen"
+      },
+      "aliases": [
+        "Basilika Vierzehnheiligen",
+        "Vierzehnheiligen Basilica",
+        "Wallfahrtskirche Vierzehnheiligen",
+        "Pilgrimage Basilica of Vierzehnheiligen",
+        "Vierzehnheiligen bei Bad Staffelstein"
+      ],
+      "sources": [
+        "https://vierzehnheiligen.de/basilika/geschichte/",
+        "https://glauben.erzbistum-bamberg.de/wallfahrtsorte/wallfahrtsorte/vierzehnheiligen",
+        "https://marienwallfahrtsorte.erzbistum-bamberg.de/oberes-maintal/grundfeld-wallfahrtsbasilika-vierzehnheiligen/index.html",
+        "https://commons.wikimedia.org/wiki/File:Basilika_Vierzehnheiligen,_Meisterwerk_des_fr%C3%A4nkischen_Barocks.jpg"
+      ],
+      "editorial_notes": "Samostatná poutní bazilika u Bad Staffelsteinu, součást místního landmark clusteru, nikoli globální městská destinace. Poutní tradice vychází z vidění langheimského pastýře Hermanna Leichta v letech 1445–1446; kaple na místě vznikla 1448. Základní kámen dnešní baziliky položen 23. 4. 1743 podle projektu Balthasara Neumanna; vysvěcena 14. 9. 1772 po 29 letech stavby. Gnadenaltar na místě údajného zjevení vytvořil Michael Küchel, výzdobu a štuky Johann Michael Feichtmayr, fresky Giuseppe Appiani. Titul Basilica minor získala roku 1897. Reprezentativní bod 50.115667,11.054072, zoom 17. Hero photo: Basilika Vierzehnheiligen, Meisterwerk des fränkischen Barocks.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie baziliky; Arcidiecéze Bamberg; Wikimedia Commons."
+    },
+    {
       "id": "de-vilshofen-an-der-donau",
       "name": "Vilshofen an der Donau",
       "country_code": "DE",
@@ -44054,6 +44784,57 @@
         "https://commons.wikimedia.org/wiki/File:Wieskirche_Steingaden.jpg"
       ],
       "editorial_notes": "Rokoková poutní kostelní památka v obci Wies u Steingadenu, Horní Bavorsko, zapsaná UNESCO 1983. Poutní příběh od 1738 po údajném zázraku se sochou Bičovaného Krista; stavba 1745–1754 podle Dominika Zimmermanna, freska Johanna Baptista Zimmermanna, významný příklad bavorského rokoka. Bod 47.6817,10.8985, zoom 16. Hero fotografie ověřit licence před CI. Zdroje UNESCO, Wieskirche official, Steingaden tourism."
+    },
+    {
+      "id": "de-wunsiedel",
+      "name": "Wunsiedel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wunsiedel",
+      "source_file": "seo-pages/places/germany/wunsiedel.js",
+      "coordinates": {
+        "lat": 50.038,
+        "lon": 12.00423
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wunsiedel",
+        "de": "Wunsiedel",
+        "en": "Wunsiedel",
+        "es": "Wunsiedel",
+        "fr": "Wunsiedel",
+        "it": "Wunsiedel",
+        "nl": "Wunsiedel"
+      },
+      "aliases": [
+        "Wunsiedel im Fichtelgebirge",
+        "Wunsiedel, Bavaria",
+        "Wunsiedel, Upper Franconia"
+      ],
+      "sources": [
+        "https://www.wunsiedel.de/seite/827410/historie-der-stadt",
+        "https://www.wunsiedel.de/seite/828274/historischer-stadtrundgang.html",
+        "https://www.wunsiedel.de/seite/828276/wunsiedel-und-jean-paul.html",
+        "https://www.frankentourismus.de/orte/wunsiedel-511/karte/",
+        "https://www.literaturportal-bayern.de/themen?id=1288&task=lpbtheme.default",
+        "https://commons.wikimedia.org/wiki/File:Wunsiedel,_Markt_1-001.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt im Fichtelgebirge am Rösla-Tal, unterhalb der Kösseine. Erstnennung 1163, Stadtrecht 1326 und Hohenzollern-Verwaltungs- und Bergbauzentrum. Stadtbrände 1607 und 1731; letzter Großbrand 1834, danach geplanter Wiederaufbau mit breiten geraden Straßen und klassizistischem Marktplatz. Überreste: Koppetentor, Stadtmauerfragmente, Spitalhof, Katharinenberg-Ruine. Jean Paul (Johann Paul Friedrich Richter) wurde 1763 in Wunsiedel geboren; Geburtshaus am Jean-Paul-Platz bei Stadtkirche St. Veit. Luisenburg-Felsenlabyrinth wurde um 1800 erschlossen; Luisenburg-Festspiele seit 1914 professionelle Naturbühne. Map focus: Rathaus/Marktplatz, coordinates 50.03800,12.00423, zoom 17. Hero photo: Wunsiedel, Markt 1-001.jpg by Tilman2007, Wikimedia Commons CC BY-SA 3.0. Sources: Stadt Wunsiedel history, historic tour and Jean Paul pages; Franken Tourismus; Literaturportal Bayern; Wikimedia Commons."
     },
     {
       "id": "de-zugspitze",
@@ -54523,736 +55304,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-hof",
-      "name": "Hof",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/hof",
-      "source_file": "seo-pages/places/germany/hof.js",
-      "coordinates": {
-        "lat": 50.3218,
-        "lon": 11.9184
-      },
-      "parent_id": "de-oberfranken",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hof",
-        "de": "Hof",
-        "en": "Hof",
-        "es": "Hof",
-        "fr": "Hof",
-        "it": "Hof",
-        "nl": "Hof"
-      },
-      "aliases": [
-        "Hof (Saale)",
-        "Hof, Bavaria",
-        "Hof, Oberfranken"
-      ],
-      "editorial_notes": "Samostatné statutární město na řece Sále v severovýchodním Bavorsku. Historické centrum utváří klasicistní a biedermeierovský celek Ludwigstraße a okolí po velkém požáru roku 1823; významnou dominantou je historická radnice s věží. Hof měl dlouhou textilní a bavlnářskou průmyslovou tradici. V roce 1989 přijížděly do města vlaky s uprchlíky z pražského velvyslanectví a Hof sehrál roli v cestě k německému sjednocení. Významnými místy jsou Bürgerpark Theresienstein, Saaleauen, Freiheitshalle a Museum Bayerisches Vogtland. Mapový střed na historické radnici a Ludwigstraße. Hero photo Rathaus Hof (Saale) 20221009 HOF05503cens.png, PantheraLeo1359531, Wikimedia Commons, CC BY 4.0; zdroje Stadt Hof, FrankenTourismus a Wikimedia Commons.",
-      "created_from": "city_landing_page",
-      "sources": [
-        "https://www.hof.de/en/live-experience/city-history",
-        "https://www.hof.de/en/live-experience/sights-in-hof",
-        "https://www.hof.de/en/live-experience/sights-in-hof/city-center",
-        "https://www.hof.de/en/live-experience/art-culture/freiheitshalle",
-        "https://www.hof.de/en/live-experience/active-in-hof/theresienstein",
-        "https://www.frankentourismus.de/orte/hof-243/",
-        "https://commons.wikimedia.org/wiki/File:Rathaus_Hof_%28Saale%29_20221009_HOF05503cens.png"
-      ]
-    },
-    {
-      "id": "de-kronach",
-      "name": "Kronach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kronach",
-      "source_file": "seo-pages/places/germany/kronach.js",
-      "coordinates": {
-        "lat": 50.239,
-        "lon": 11.326
-      },
-      "parent_id": "de-oberfranken",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kronach",
-        "de": "Kronach",
-        "en": "Kronach",
-        "es": "Kronach",
-        "fr": "Kronach",
-        "it": "Kronach",
-        "nl": "Kronach"
-      },
-      "aliases": [
-        "Kronach, Bavaria",
-        "Kronach, Oberfranken"
-      ],
-      "editorial_notes": "Historické okresní město v Horních Frankách a Frankenwaldu na soutoku řek Haßlach, Kronach a Rodach. Písemně doložené od roku 1003; opevněná Horní část s hrázděnými domy, branami a věžemi. Nad městem Festung Rosenberg, doložená od roku 1249, nikdy nebyla dobyta. Rodiště malíře Lucase Cranacha staršího (1472–1553). Mapový střed na pevnost Rosenberg a historické jádro. Hero photo: Kronach Festung Rosenberg Luftbild-20230819-RM-165603.jpg, Reinhold Möller, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "city_landing_page",
-      "sources": [
-        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/stadtgeschichte/index.html",
-        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/209.Festung-Rosenberg.html",
-        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html",
-        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten",
-        "https://www.landkreis-kronach.de/landkreis-und-gemeinden/staedte-maerkte-und-gemeinden/stadt-kronach/",
-        "https://www.frankentourismus.de/orte/kronach-274/",
-        "https://commons.wikimedia.org/wiki/File:Kronach_Festung_Rosenberg_Luftbild-20230819-RM-165603.jpg"
-      ]
-    },
-    {
-      "id": "de-festung-rosenberg",
-      "name": "Festung Rosenberg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/festung-rosenberg",
-      "source_file": "seo-pages/places/germany/festung-rosenberg.js",
-      "coordinates": {
-        "lat": 50.244138,
-        "lon": 11.326475
-      },
-      "parent_id": "de-kronach",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Festung Rosenberg",
-        "de": "Festung Rosenberg",
-        "en": "Rosenberg Fortress",
-        "es": "Fortaleza Rosenberg",
-        "fr": "Forteresse de Rosenberg",
-        "it": "Fortezza Rosenberg",
-        "nl": "Festung Rosenberg"
-      },
-      "aliases": [
-        "Festung Rosenberg",
-        "Rosenberg Fortress",
-        "Fortress Rosenberg",
-        "Festung Kronach"
-      ],
-      "sources": [
-        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/209.Festung-Rosenberg.html",
-        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html",
-        "https://www.kronach.de/tourismus-kultur/fuehrungen/festung-museum/394.Festungsfuehrung.html",
-        "https://commons.wikimedia.org/wiki/File:Festung_Rosenberg.JPG"
-      ],
-      "editorial_notes": "Samostatná památková destinace Kronachu, rozsáhlá pevnost někdejšího bamberského knížecího biskupství; první dochovaná písemná zmínka 1249. Středověké jádro, renesanční rozšíření, mohutné barokní bastiony a pentagonální opevnění dokončené 1699. Výstavba spojená s Maximilianem von Welschem a Balthasarem Neumannem. Kronach a pevnost nebyly nikdy dobyty; švédské pokusy 1632–1634 selhaly. Město koupilo areál roku 1888, dnes muzeum, kulturní centrum a prohlídky. Souřadnice 50.244138,11.326475, zoom 17. Hero photo Festung Rosenberg.JPG, Heuni., Wikimedia Commons, public domain. Zdroje oficiální Stadt Kronach a Wikimedia Commons.",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "de-kulmbach",
-      "name": "Kulmbach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kulmbach",
-      "source_file": "seo-pages/places/germany/kulmbach.js",
-      "coordinates": {
-        "lat": 50.1088,
-        "lon": 11.4558
-      },
-      "parent_id": "de-oberfranken",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kulmbach",
-        "de": "Kulmbach",
-        "en": "Kulmbach",
-        "es": "Kulmbach",
-        "fr": "Kulmbach",
-        "it": "Kulmbach",
-        "nl": "Kulmbach"
-      },
-      "aliases": [
-        "Kulmbach, Bavaria",
-        "Kulmbach, Upper Franconia"
-      ],
-      "editorial_notes": "Historické okresní město Horních Frank na soutoku Červeného a Bílého Mohanu, pod dominantní renesanční pevností Plassenburg. Kulmbach první doložení 1027–1040, Plassenburg 1135. Po druhé markraběcí válce a vypálení města 1553 byla pevnost od 1557 přestavěna Casparem Vischerem pro markraběte Georga Friedricha jako renesanční sídlo Hohenzollernů. Schöner Hof s arkádami, hrázděné historické jádro, rokoková radnice a Luitpoldbrunnen. Pivovarnická tradice, Mönchshof s Bavorským pivovarským a pekařským muzeem a Německým muzeem koření. Plassenburg hostí několik muzeí, včetně Deutsches Zinnfigurenmuseum, a výhledy na město. Mapový bod Marktplatz/Altstadt 50.1088,11.4558 zoom 16. Hero photo Plassenburg Kulmbach 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Kulmbach, Museen auf der Plassenburg, Bayerische Schlösserverwaltung, FrankenTourismus a Wikimedia Commons.",
-      "created_from": "city_landing_page",
-      "sources": [
-        "https://www.kulmbach.de/seite/818785/geschichte-der-stadt-kulmbach.html",
-        "https://www.kulmbach.de/seite/712479/kulmbach-entdecken.html",
-        "https://www.kulmbach.de/verzeichnis/visitenkarte.php?mandat=254459",
-        "https://plassenburg.de/en/plassenburg",
-        "https://www.schloesser.bayern.de/englisch/palace/objects/kulmbach.htm",
-        "https://medienservice.frankentourismus.de/perfekte-tage/kulmbach/",
-        "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
-      ]
-    },
-    {
-      "id": "de-plassenburg-kulmbach",
-      "name": "Plassenburg Kulmbach",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/plassenburg-kulmbach",
-      "source_file": "seo-pages/places/germany/plassenburg-kulmbach.js",
-      "coordinates": {
-        "lat": 50.1057,
-        "lon": 11.4508
-      },
-      "parent_id": "de-kulmbach",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Plassenburg u Kulmbachu",
-        "de": "Plassenburg Kulmbach",
-        "en": "Plassenburg Castle, Kulmbach",
-        "es": "Castillo de Plassenburg, Kulmbach",
-        "fr": "Château de Plassenburg, Kulmbach",
-        "it": "Castello di Plassenburg, Kulmbach",
-        "nl": "Plassenburg bij Kulmbach"
-      },
-      "aliases": [
-        "Plassenburg",
-        "Plassenburg Castle",
-        "Festung Plassenburg",
-        "Schloss Plassenburg"
-      ],
-      "editorial_notes": "Významná renesanční pevnost a bývalá rezidence franckých Hohenzollernů nad Kulmbachem. Poprvé doložena 1135, původní hrad spojován s hrabaty z Andechsu; od 1338/40 do 1791 mocenské centrum Hohenzollernů. Ve druhé markraběcí válce stará pevnost zničena 1554, od 1557 přestavěna markrabětem Georgem Friedrichem architektem Casparem Vischerem na reprezentativní čtyřkřídlou renesanční rezidenci s bastiony. Schöner Hof s arkádami. Po vojenské a vězeňské historii od 1929 muzejní využití; čtyři muzea. Mapový bod Plassenburg 50.1057,11.4508 zoom 17. Hero image Plassenburg_Kulmbach_02.jpg by H.Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Sources Bayerische Schlösserverwaltung, Museen auf der Plassenburg, FrankenTourismus, Museen in Bayern, Wikimedia Commons.",
-      "sources": [
-        "https://www.schloss.bayern.de/deutsch/schloss/objekte/kulmbach.htm",
-        "https://www.schloesser.bayern.de/englisch/palace/objects/kulmbach.htm",
-        "https://plassenburg.de/de/plassenburg",
-        "https://plassenburg.de/en/plassenburg",
-        "https://www.frankentourismus.de/poi/plassenburg-22167/",
-        "https://museen-in-bayern.de/museen/detailseite-museum/plassenburg-kulmbach",
-        "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
-      ]
-    },
-    {
-      "id": "de-lichtenfels",
-      "name": "Lichtenfels",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lichtenfels",
-      "source_file": "seo-pages/places/germany/lichtenfels.js",
-      "coordinates": {
-        "lat": 50.145799,
-        "lon": 11.063377
-      },
-      "parent_id": "de-oberfranken",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lichtenfels",
-        "de": "Lichtenfels",
-        "en": "Lichtenfels",
-        "es": "Lichtenfels",
-        "fr": "Lichtenfels",
-        "it": "Lichtenfels",
-        "nl": "Lichtenfels"
-      },
-      "aliases": [
-        "Lichtenfels, Oberfranken",
-        "Lichtenfels, Bavaria",
-        "Lichtenfels, Germany"
-      ],
-      "sources": [
-        "https://www.lichtenfels.de/kultur-und-tourismus/lichtenfels-entdecken/sehenswert/alstadt",
-        "https://www.lichtenfels.de/leben-und-wohnen/unser-lichtenfels/stadtportrait/die-geschichte-der-stadt-lichtenfels",
-        "https://www.lichtenfels.de/kultur-und-tourismus/lichtenfels-entdecken/museen-sammlungen/ausstellungen-im-stadtschloss",
-        "https://www.frankentourismus.de/orte/lichtenfels-290/",
-        "https://commons.wikimedia.org/wiki/File:Lichtenfels_Ofr_-_Marktplatz_1_-_Rathaus.jpg"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace v Horních Frankách na Horním Mohanu, globální scope. Lichtenfels pojmenován po hradě na světlé skále doloženém kolem roku 1000; v historickém území biskupství Bamberg. Barokní Rathaus na Marktplatz vznikl v letech 1740–45 podle Justuse Heinricha Dientzenhofera (dokončovací práce Michael Küchel). Stadtschloss postavil Caspar von Sternberg roku 1555 proti obavám obyvatel z opevněné tvrze; město jej získalo 1970 a po obnově otevřelo 1991, městské sbírky zde od 2023. Lichtenfels proslul košíkářstvím; po připojení k železnici 1846 se rozvinul mezinárodní obchod s pleteným zbožím; mezinárodní Korbmarkt. Reprezentativní bod Rathaus/Marktplatz 50.145799,11.063377, zoom 17. Hero foto Rathaus Marktplatz 1, Tors, Wikimedia Commons, CC BY-SA 3.0. Zdroje viz registry."
-    },
-    {
-      "id": "de-bad-staffelstein",
-      "name": "Bad Staffelstein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-staffelstein",
-      "source_file": "seo-pages/places/germany/bad-staffelstein.js",
-      "coordinates": {
-        "lat": 50.1013423,
-        "lon": 11.0002714
-      },
-      "parent_id": "de-oberfranken",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Staffelstein",
-        "de": "Bad Staffelstein",
-        "en": "Bad Staffelstein",
-        "es": "Bad Staffelstein",
-        "fr": "Bad Staffelstein",
-        "it": "Bad Staffelstein",
-        "nl": "Bad Staffelstein"
-      },
-      "aliases": [
-        "Staffelstein",
-        "Bad Staffelstein",
-        "Bad Staffelstein, Bavaria",
-        "Bad Staffelstein, Upper Franconia"
-      ],
-      "sources": [
-        "https://bad-staffelstein.de/de/tourismus/bad-staffelstein/geschichte/",
-        "https://bad-staffelstein.de/en/tourismus/bad-staffelstein/history/",
-        "https://bad-staffelstein.de/de/tourismus/bad-staffelstein/",
-        "https://www.frankenweg.de/poi/rathaus-32954/",
-        "https://commons.wikimedia.org/wiki/File:Rathaus_Bad_Staffelstein.JPG"
-      ],
-      "editorial_notes": "Historické město v Horních Frankách u Mohanu a lázeňské středisko. První písemná zmínka kolem roku 800; tržní práva 1130. Radnice na Marktplatz byla po požáru 1684 přestavěna 1685–1687, přízemí zachovává středověké zdivo. Matematik Adam Riese se narodil ve Staffelsteinu roku 1492. Vrt z roku 1975 objevil horkou minerální solanku; Obermain Therme otevřely 1986 a status Heilbad město získalo 15. 11. 2001. Regionální krajina Gottesgarten am Obermain zahrnuje baziliku Vierzehnheiligen, klášter Banz a keltské sídliště na Staffelbergu. Reprezentativní mapový bod: historická radnice Marktplatz 1, 50.1013423,11.0002714, zoom 17. Hero photo: Rathaus Bad Staffelstein.JPG, Aarp65, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie města, oficiální tourism portal, Frankenweg, Wikimedia Commons."
-    },
-    {
-      "id": "de-vierzehnheiligen",
-      "name": "Wallfahrtsbasilika Vierzehnheiligen",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/vierzehnheiligen",
-      "source_file": "seo-pages/places/germany/vierzehnheiligen.js",
-      "coordinates": {
-        "lat": 50.115667,
-        "lon": 11.054072
-      },
-      "parent_id": "de-bad-staffelstein",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wallfahrtsbasilika Vierzehnheiligen",
-        "de": "Wallfahrtsbasilika Vierzehnheiligen",
-        "en": "Wallfahrtsbasilika Vierzehnheiligen",
-        "es": "Wallfahrtsbasilika Vierzehnheiligen",
-        "fr": "Wallfahrtsbasilika Vierzehnheiligen",
-        "it": "Wallfahrtsbasilika Vierzehnheiligen",
-        "nl": "Wallfahrtsbasilika Vierzehnheiligen"
-      },
-      "aliases": [
-        "Basilika Vierzehnheiligen",
-        "Vierzehnheiligen Basilica",
-        "Wallfahrtskirche Vierzehnheiligen",
-        "Pilgrimage Basilica of Vierzehnheiligen",
-        "Vierzehnheiligen bei Bad Staffelstein"
-      ],
-      "sources": [
-        "https://vierzehnheiligen.de/basilika/geschichte/",
-        "https://glauben.erzbistum-bamberg.de/wallfahrtsorte/wallfahrtsorte/vierzehnheiligen",
-        "https://marienwallfahrtsorte.erzbistum-bamberg.de/oberes-maintal/grundfeld-wallfahrtsbasilika-vierzehnheiligen/index.html",
-        "https://commons.wikimedia.org/wiki/File:Basilika_Vierzehnheiligen,_Meisterwerk_des_fr%C3%A4nkischen_Barocks.jpg"
-      ],
-      "editorial_notes": "Samostatná poutní bazilika u Bad Staffelsteinu, součást místního landmark clusteru, nikoli globální městská destinace. Poutní tradice vychází z vidění langheimského pastýře Hermanna Leichta v letech 1445–1446; kaple na místě vznikla 1448. Základní kámen dnešní baziliky položen 23. 4. 1743 podle projektu Balthasara Neumanna; vysvěcena 14. 9. 1772 po 29 letech stavby. Gnadenaltar na místě údajného zjevení vytvořil Michael Küchel, výzdobu a štuky Johann Michael Feichtmayr, fresky Giuseppe Appiani. Titul Basilica minor získala roku 1897. Reprezentativní bod 50.115667,11.054072, zoom 17. Hero photo: Basilika Vierzehnheiligen, Meisterwerk des fränkischen Barocks.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie baziliky; Arcidiecéze Bamberg; Wikimedia Commons."
-    },
-    {
-      "id": "de-kloster-banz",
-      "name": "Kloster Banz",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kloster-banz",
-      "source_file": "seo-pages/places/germany/kloster-banz.js",
-      "coordinates": {
-        "lat": 50.13345,
-        "lon": 11.0001
-      },
-      "parent_id": "de-bad-staffelstein",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kloster Banz",
-        "de": "Kloster Banz",
-        "en": "Kloster Banz",
-        "es": "Kloster Banz",
-        "fr": "Kloster Banz",
-        "it": "Kloster Banz",
-        "nl": "Kloster Banz"
-      },
-      "aliases": [
-        "Banz Abbey",
-        "Banz Monastery",
-        "Abtei Banz",
-        "Benediktinerabtei Banz",
-        "Banzberg Monastery",
-        "Former Benedictine Abbey of Banz"
-      ],
-      "sources": [
-        "https://www.hss.de/bildungszentren/kloster-banz",
-        "https://www.frankenweg.de/poi/kloster_banz-6967/",
-        "https://www.filmbayern.de/de/public/locations/kloster-banz",
-        "https://commons.wikimedia.org/wiki/File:KlosterBanz.jpg"
-      ],
-      "editorial_notes": "Samostatná historická památka a bývalé benediktinské opatství nad údolím Mohanu, lokální landmark cluster Bad Staffelstein, nikoli globální městská destinace. Původně hrad, kolem 1070 převeden na benediktinské opatství. Barokní přestavba spojena s Leonhardem a Johannem Dientzenhoferovými a Balthasarem Neumannem; klášterní kostel, reprezentativní prostory a výrazné schodiště. Po sekularizaci 1814 majetek bavorského vévody Wilhelma, přeměna na sídlo a sbírky historické, paleontologické a orientální. Od 1978 vlastnictví Hanns-Seidel-Stiftung, vzdělávací a konferenční centrum, muzeum. Reprezentativní bod 50.13345,11.00010, zoom 16. Hero photo: KlosterBanz.jpg, MaxEmanuel, Wikimedia Commons, CC0 1.0. Zdroje: Hanns-Seidel-Stiftung, Frankenweg, Film Commission Bayern, Wikimedia Commons."
-    },
-    {
-      "id": "de-wunsiedel",
-      "name": "Wunsiedel",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/wunsiedel",
-      "source_file": "seo-pages/places/germany/wunsiedel.js",
-      "coordinates": {
-        "lat": 50.038,
-        "lon": 12.00423
-      },
-      "parent_id": "de-oberfranken",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wunsiedel",
-        "de": "Wunsiedel",
-        "en": "Wunsiedel",
-        "es": "Wunsiedel",
-        "fr": "Wunsiedel",
-        "it": "Wunsiedel",
-        "nl": "Wunsiedel"
-      },
-      "aliases": [
-        "Wunsiedel im Fichtelgebirge",
-        "Wunsiedel, Bavaria",
-        "Wunsiedel, Upper Franconia"
-      ],
-      "sources": [
-        "https://www.wunsiedel.de/seite/827410/historie-der-stadt",
-        "https://www.wunsiedel.de/seite/828274/historischer-stadtrundgang.html",
-        "https://www.wunsiedel.de/seite/828276/wunsiedel-und-jean-paul.html",
-        "https://www.frankentourismus.de/orte/wunsiedel-511/karte/",
-        "https://www.literaturportal-bayern.de/themen?id=1288&task=lpbtheme.default",
-        "https://commons.wikimedia.org/wiki/File:Wunsiedel,_Markt_1-001.jpg"
-      ],
-      "editorial_notes": "Historische Kreisstadt im Fichtelgebirge am Rösla-Tal, unterhalb der Kösseine. Erstnennung 1163, Stadtrecht 1326 und Hohenzollern-Verwaltungs- und Bergbauzentrum. Stadtbrände 1607 und 1731; letzter Großbrand 1834, danach geplanter Wiederaufbau mit breiten geraden Straßen und klassizistischem Marktplatz. Überreste: Koppetentor, Stadtmauerfragmente, Spitalhof, Katharinenberg-Ruine. Jean Paul (Johann Paul Friedrich Richter) wurde 1763 in Wunsiedel geboren; Geburtshaus am Jean-Paul-Platz bei Stadtkirche St. Veit. Luisenburg-Felsenlabyrinth wurde um 1800 erschlossen; Luisenburg-Festspiele seit 1914 professionelle Naturbühne. Map focus: Rathaus/Marktplatz, coordinates 50.03800,12.00423, zoom 17. Hero photo: Wunsiedel, Markt 1-001.jpg by Tilman2007, Wikimedia Commons CC BY-SA 3.0. Sources: Stadt Wunsiedel history, historic tour and Jean Paul pages; Franken Tourismus; Literaturportal Bayern; Wikimedia Commons."
-    },
-    {
-      "id": "de-luisenburg-felsenlabyrinth",
-      "name": "Luisenburg-Felsenlabyrinth",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/luisenburg-felsenlabyrinth",
-      "source_file": "seo-pages/places/germany/luisenburg-felsenlabyrinth.js",
-      "coordinates": {
-        "lat": 50.010528,
-        "lon": 11.994479
-      },
-      "parent_id": "de-wunsiedel",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Luisenburg-Felsenlabyrint",
-        "de": "Luisenburg-Felsenlabyrinth",
-        "en": "Luisenburg Rock Labyrinth",
-        "es": "Laberinto rocoso de Luisenburg",
-        "fr": "Labyrinthe rocheux de Luisenburg",
-        "it": "Labirinto roccioso di Luisenburg",
-        "nl": "Rotslabyrint Luisenburg"
-      },
-      "aliases": [
-        "Felsenlabyrinth Luisenburg",
-        "Luisenburg Rock Labyrinth",
-        "Luisenburg",
-        "Luisenburg-Felsenlabyrinth bei Wunsiedel"
-      ],
-      "sources": [
-        "https://www.wunsiedel.de/seite/847734/felsenlabyrinth-luisenburg.html",
-        "https://www.lfu.bayern.de/geologie/bayerns_schoenste_geotope/27/index.htm",
-        "https://www.dggv.de/gotm/das-nationale-geotop-felsenlabyrinth-luisenburg-bei-wunsiedel/",
-        "https://commons.wikimedia.org/wiki/File:1997-05-15-22_Im_Felsenlabyrinth_Luisenburg.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark landing page v lokálním clusteru Wunsiedel, nikoli globální destinace. Luisenburg-Felsenlabyrinth je rozsáhlé žulové blokové moře na severovýchodním svahu Kösseine ve Fichtelgebirge; reprezentativní bod přesně u geotopu 50.010528, 11.994479, zoom 16. Granit vznikl přibližně před 300 miliony let; krajinu formovalo zvětrávání a gravitační svahové procesy. Goethe navštívil Luisenburg roku 1785 a 1820, používal označení labyrint a rozpoznal zvětrávání jako příčinu tvarů. Oblast byla zpřístupňována od konce 18. století jako krajinářská zahrada a je spojena s historickou tradicí open-air divadla. Od 1. února 2026 je podle Bayerisches Landesamt für Umwelt národním přírodním monumentem. Hero fotografie: 1997-05-15-22 Im Felsenlabyrinth Luisenburg.jpg, Stephan van Helden, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Wunsiedel, Bayerisches Landesamt für Umwelt, DGGV, Wikimedia Commons."
-    },
-    {
-      "id": "de-rothenburg-ob-der-tauber",
-      "name": "Rothenburg ob der Tauber",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rothenburg-ob-der-tauber",
-      "source_file": "seo-pages/places/germany/rothenburg-ob-der-tauber.js",
-      "coordinates": {
-        "lat": 49.3772,
-        "lon": 10.1796
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rothenburg ob der Tauber",
-        "de": "Rothenburg ob der Tauber",
-        "en": "Rothenburg ob der Tauber",
-        "es": "Rothenburg ob der Tauber",
-        "fr": "Rothenburg ob der Tauber",
-        "it": "Rothenburg ob der Tauber",
-        "nl": "Rothenburg ob der Tauber"
-      },
-      "aliases": [
-        "Rothenburg ob der Tauber, Bavaria",
-        "Rothenburg ob der Tauber, Germany",
-        "Rothenburg",
-        "Rothenburg ob Tauber"
-      ],
-      "sources": [
-        "https://www.rothenburg.de/en/entdecken/zeitreise/kurze-stadtgeschichte",
-        "https://www.rothenburg.de/en/entdecken/sehenswuerdigkeiten/stadtmauer-und-stadttore",
-        "https://tourismus.nuernberg.de/en/discover/places-of-interest/location/rothenburg-ob-der-tauber-a-medieval-milestone-of-history/",
-        "https://commons.wikimedia.org/wiki/File:MK58711_Rothenburg_ob_der_Tauber.jpg"
-      ],
-      "editorial_notes": "Významná historická městská destinace ve středních Frankách, globální scope. Hrad doložený ve 12. století; roku 1274 získalo Rothenburg status svobodného říšského města a ve 14.–15. století patřilo k významným franckým městským státům. Historické jádro si uchovalo městskou siluetu, hrázděné domy, kostely, radnici a rozsáhlé opevnění. Roku 1631 obsazeno během třicetileté války; místní tradice spojuje záchranu města s legendou Meistertrunk. V 19. století jej objevili romantici a jeho středověké panorama se stalo symbolem německého romantismu. Městská zeď obepíná staré město přibližně čtyřkilometrovým okruhem; turistický zdroj popisuje 42 historických věží. Map focus: historické centrum a Marktplatz, 49.37720,10.17960, zoom 16. Hero photo: MK58711 Rothenburg ob der Tauber.jpg by Martin Kraft, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální turistický portál města, Tourismus Nürnberg, Wikimedia Commons."
-    },
-    {
-      "id": "de-dinkelsbuehl",
-      "name": "Dinkelsbühl",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dinkelsbuehl",
-      "source_file": "seo-pages/places/germany/dinkelsbuehl.js",
-      "coordinates": {
-        "lat": 49.0694,
-        "lon": 10.3197
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dinkelsbühl",
-        "de": "Dinkelsbühl",
-        "en": "Dinkelsbühl",
-        "es": "Dinkelsbühl",
-        "fr": "Dinkelsbühl",
-        "it": "Dinkelsbühl",
-        "nl": "Dinkelsbühl"
-      },
-      "aliases": [
-        "Dinkelsbühl, Bavaria",
-        "Dinkelsbühl, Germany"
-      ],
-      "sources": [
-        "https://www.dinkelsbuehl.de/englisch/historical-overview",
-        "https://www.dinkelsbuehl.de/englisch/discovery-tour/treasured-sights",
-        "https://www.dinkelsbuehl.de/deutsch/alle/stadt-dinkelsbuehl/stadtgeschichte/teil-i",
-        "https://www.tourismus-dinkelsbuehl.de/ihr-urlaubsort/stadtrundgang/segringer-tor",
-        "https://www.frankentourismus.com/cities/dinkelsbuehl/",
-        "https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_M%C3%BCnster_St._Georg_Chor.JPG"
-      ],
-      "editorial_notes": "Významné středověké město v bavorských Frankách, globální scope. Osídlení spojováno s franským královským dvorem kolem 8. století, první písemná zmínka 1188. Ve středověku svobodné říšské město s obchodem a výrobou sukna; 1323 právo používat vlastní míru sukna. Münster St. Georg vznikal 1448–1499. Současné městské opevnění se budovalo od cca 1372, dochovaný okruh asi 2,5 km, čtyři městské brány a 20 věží. Bavorský král Ludwig I. v roce 1826 zakázal bourání hradeb a věží. Reprezentativní mapový bod historického centra/Weinmarkt, 49.0694,10.3197, zoom 16. Hero photo: Dinkelsbühl Münster St. Georg Chor.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský historický přehled a sights, turistický servis Dinkelsbühl, FrankenTourismus, Wikimedia Commons."
-    },
-    {
-      "id": "de-roemerpark-ruffenhofen",
-      "name": "Römerpark Ruffenhofen",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/roemerpark-ruffenhofen",
-      "source_file": "seo-pages/places/germany/roemerpark-ruffenhofen.js",
-      "coordinates": {
-        "lat": 49.051231,
-        "lon": 10.482144
-      },
-      "parent_id": "de-dinkelsbuehl",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Römerpark Ruffenhofen",
-        "de": "Römerpark Ruffenhofen",
-        "en": "Ruffenhofen Roman Park",
-        "es": "Parque romano de Ruffenhofen",
-        "fr": "Parc romain de Ruffenhofen",
-        "it": "Parco romano di Ruffenhofen",
-        "nl": "Romeins park Ruffenhofen"
-      },
-      "aliases": [
-        "Römerpark Ruffenhofen",
-        "Roman Park Ruffenhofen",
-        "Kastell Ruffenhofen",
-        "Ruffenhofen Roman Fort",
-        "LIMESEUM Ruffenhofen"
-      ],
-      "sources": [
-        "https://limeseum.de/de/der-roemerpark",
-        "https://limeseum.de/en/the-roman-park",
-        "https://limeseum.de/en/the-roman-park/cavalry-fort-and-vicus",
-        "https://limeseum.de/en/the-limes",
-        "https://www.frankentourismus.de/poi/roemerpark_ruffenhofen-1341/",
-        "https://www.denkmalschutz.de/denkmal/roemerpark.html",
-        "https://commons.wikimedia.org/wiki/File:Kastell-ruffenhofen1.jpg"
-      ],
-      "editorial_notes": "Samostatná archeologická landmark landing page Römerpark Ruffenhofen, lokální památkový cluster pod navigačním parentem Dinkelsbühl (nejbližší implementovaný městský průvodce; areál leží u Wittelshofen/Weiltingen/Gerolfingen). Římské jezdecké kastelové sídlo a civilní vicus na rätickém Limesu, antický název neznámý; výzkum naznačuje cohors VIIII Batavorum kolem poloviny 2. století. Kastel cca 190×197 m pro přibližně 500 jezdců, civilní osada do cca 260 n. l. Areál asi 40 ha nebyl moderně zastavěn; od 2002 chráněn jako louky, od 15. 7. 2005 součást UNESCO Limes. V parku jsou vegetací vyznačené půdorysy, vyhlídkový pahorek, mini-kastel v měřítku 1:10 a římský dům; LIMESEUM otevřeno 2012. Reprezentativní bod 49.051231,10.482144 podle GPS fotografie Kastell-ruffenhofen1.jpg, mapový zoom 16. Hero photo: Kastell-ruffenhofen1.jpg, Archaecopteryx, Wikimedia Commons, CC BY-SA 4.0. Zdroje: LIMESEUM, FrankenTourismus, Deutsche Stiftung Denkmalschutz, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1565; seven-language landmark landing page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1275
