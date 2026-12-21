@@ -1461,7 +1461,7 @@ První společně potvrzené destinace v pořadí výroby:
 1452. Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století — PSČ
 1453. Bayreuth – hlavní městská landing page samostatného statutárního města Horních Frank, s markraběcí historií, barokním urbanismem a kulturním dědictvím — HOTOVO
 1454. Hofgarten Bayreuth – volně přístupná historická zámecká zahrada v centru města, založená v 16. století a později rozšířená v markraběcí době — PSČ
-1455. Hofgarten Eremitage – volně přístupný historický park Markraběnky Vilemíny s alejemi, vodními prvky, grottami a romantickými zahradními stavbami
+1455. Hofgarten Eremitage – volně přístupný historický park Markraběnky Vilemíny s alejemi, vodními prvky, grottami a romantickými zahradními stavbami — HOTOVO
 1456. Barockgarten Schloss Birken – bezplatně přístupná obnovená barokní zahrada s historickým čajovým pavilonem — PSČ
 1457. St. Georgen Bayreuth – samostatná SEO podstránka barokní městské čtvrti s Ordenskirche, Matrosengasse a dochovanou urbanistickou strukturou — PSČ
 1458. Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou — PSČ
