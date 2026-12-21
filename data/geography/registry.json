@@ -1,5 +1,5 @@
 {
-  "registry_version": 1340,
+  "registry_version": 1341,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55617,6 +55617,60 @@
         "https://commons.wikimedia.org/wiki/File:Neustadt_an_der_Aisch,_Marktplatz_1-001.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, okresní město Landkreis Neustadt an der Aisch-Bad Windsheim v Mittelfranken, globální scope. Historie přes 1200 let; původní osada Riedfeld na severním břehu Aisch, Hohenzollernští norimberští purkrabí založili nové město na jižním břehu. Dochované zbytky středověkého opevnění a Nürnberger Tor, původně 16 věží. Altes Schloss s muzei včetně Aischgründer Karpfenmuseum. Neues Schloss zahájeno 1575 za markraběte Friedricha Georga a dokončeno 1626 za Christiana; fundament 643 dubových pilotů. Barokní radnice s mechanickým Geißbockem, symbolem, který se v poledne na věži hýbe a mečí. Město v Aischtalu mezi přírodními parky Steigerwald a Frankenhöhe; Aischtalradweg, tradice rybníkářství a Spiegelkarpfen. Mapový bod historického Marktplatz: 49.5795,10.6113, zoom 16. Hero fotografie Marktplatz 1, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: městský portál Neustadt an der Aisch, oficiální historický procházkový okruh, Tourismusverband Franken, VGN, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-windsheim",
+      "name": "Bad Windsheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-windsheim",
+      "source_file": "seo-pages/places/germany/bad-windsheim.js",
+      "coordinates": {
+        "lat": 49.5023,
+        "lon": 10.4167
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Windsheim",
+        "de": "Bad Windsheim",
+        "en": "Bad Windsheim",
+        "es": "Bad Windsheim",
+        "fr": "Bad Windsheim",
+        "it": "Bad Windsheim",
+        "nl": "Bad Windsheim"
+      },
+      "aliases": [
+        "Bad Windsheim",
+        "Windsheim",
+        "Bad Windsheim, Mittelfranken",
+        "Bad Windsheim, Bavaria",
+        "Bad Windsheim, Germany"
+      ],
+      "sources": [
+        "https://www.bad-windsheim.de/geschichte",
+        "https://www.bad-windsheim.de/ueber-bad-windsheim",
+        "https://www.bad-windsheim.de/sehenswuerdigkeiten/rathaus-bad-windsheim-wz5ymgmw",
+        "https://www.bad-windsheim.de/freilandmuseum",
+        "https://freilandmuseum.de/besuchen/basis-infos",
+        "https://www.bad-windsheim2027.de/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Windsheim,_Detailaufnahme_des_Rathauses.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, historické svobodné říšské město a lázně v Landkreis Neustadt an der Aisch-Bad Windsheim, Mittelfranken, globální scope. Windsheim poprvé písemně doložen 741 jako Uuinidesheim; roku 1284 poprvé jako město, 1295 král Adolf potvrdil Reichsstadt a vlastní jurisdikci. Reformace 1525; požár centra 3. 12. 1730, barokní radnice přestavěna 1731–1733. Astronomická Rathausuhr pochází z mechanismu 1717 a zobrazuje čas, měsíc, fázi Měsíce a zodiac. Heilquellen objeveny 1891, status Bad 1961. Fränkisches Freilandmuseum otevřeno 1982, 45 ha, cca 125 historických staveb, 700 let franckého každodenního života. Město hostí Bayerische Landesgartenschau 29. 4.–3. 10. 2027. Reprezentativní mapový bod historického Marktplatz/Rathaus: 49.5023,10.4167, zoom 16. Hero fotografie Rathaus detailaufnahme, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Stadt Bad Windsheim, Fränkisches Freilandmuseum, Landesgartenschau 2027 a Wikimedia Commons."
     }
   ],
   "version": 1276
