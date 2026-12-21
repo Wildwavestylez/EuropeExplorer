@@ -1,5 +1,5 @@
 {
-  "registry_version": 1364,
+  "registry_version": 1365,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -9,58 +9,7 @@
     "es",
     "fr",
     "it",
-    "nl",
-    {
-      "id": "de-ochsenfurt",
-      "name": "Ochsenfurt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ochsenfurt",
-      "source_file": "seo-pages/places/germany/ochsenfurt.js",
-      "coordinates": {
-        "lat": 49.6647,
-        "lon": 10.0623
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ochsenfurt",
-        "de": "Ochsenfurt",
-        "en": "Ochsenfurt",
-        "es": "Ochsenfurt",
-        "fr": "Ochsenfurt",
-        "it": "Ochsenfurt",
-        "nl": "Ochsenfurt"
-      },
-      "aliases": [
-        "Ochsenfurt am Main",
-        "Ochsenfurt, Bavaria",
-        "Ochsenfurt, Bayern",
-        "Ochsenfurt, Germany"
-      ],
-      "sources": [
-        "https://www.ochsenfurt.de/de/tourismus-kultur/sehenswuerdigkeiten/stadtportrait",
-        "https://www.ochsenfurt.de/en/sights/new-town-hall",
-        "https://www.ochsenfurt.de/en/sights/st-andrews-church",
-        "https://www.visitochsenfurt.de/historic-center/",
-        "https://commons.wikimedia.org/wiki/File:Ochsenfurt-rathaus.jpg"
-      ],
-      "editorial_notes": "Historické francké město na Mohanu v jižní části Landkreis Würzburg. Dochované městské opevnění s branami a věžemi, Nová radnice dokončená 1513 s figurkovými a měsíčními hodinami, Stará radnice s pranýřem a knihovnou, kostel sv. Ondřeje poprvé písemně zmíněný 1276 s dřevořezbou sv. Mikuláše od Tilmana Riemenschneidera. Mapa je centrována na historické centrum a Novou radnici. Hero photo: Bronstein, Wikimedia Commons, GFDL 1.2 or later. Sources: Stadt Ochsenfurt, Visit Ochsenfurt, Wikimedia Commons."
-    }
+    "nl"
   ],
   "countries_included": [
     "AT",
@@ -57031,7 +56980,58 @@
       ],
       "editorial_notes": "Samostatná městská destinace Würzburg v Dolních Frankách, Bavorsko, na řece Mohan. Knížecí rezidence budována 1720–1744 podle Balthasara Neumanna; interiéry dokončovány do 1770 a dvorní zahrady 1765–1780. Rezidence, Hofgarten a Residenzplatz zapsány UNESCO 1981. Starý most přes Mohan s barokními sochami, pevnost Marienberg nad městem, francké vinice. Historické centrum těžce zničeno 1945 a rekonstruováno. Reprezentativní mapový bod u Starého mostu / historického centra 49.7939,9.9293 zoom 16. Hero photo: Wuerzburg-Residenz-Parkfassade-08-2007-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage, Germany Travel, DB Regio Bayern / Discover Bavaria, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1624; seven-language city landing page"
+    },
+    {
+      "id": "de-ochsenfurt",
+      "name": "Ochsenfurt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ochsenfurt",
+      "source_file": "seo-pages/places/germany/ochsenfurt.js",
+      "coordinates": {
+        "lat": 49.6647,
+        "lon": 10.0623
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ochsenfurt",
+        "de": "Ochsenfurt",
+        "en": "Ochsenfurt",
+        "es": "Ochsenfurt",
+        "fr": "Ochsenfurt",
+        "it": "Ochsenfurt",
+        "nl": "Ochsenfurt"
+      },
+      "aliases": [
+        "Ochsenfurt am Main",
+        "Ochsenfurt, Bavaria",
+        "Ochsenfurt, Bayern",
+        "Ochsenfurt, Germany"
+      ],
+      "sources": [
+        "https://www.ochsenfurt.de/de/tourismus-kultur/sehenswuerdigkeiten/stadtportrait",
+        "https://www.ochsenfurt.de/en/sights/new-town-hall",
+        "https://www.ochsenfurt.de/en/sights/st-andrews-church",
+        "https://www.visitochsenfurt.de/historic-center/",
+        "https://commons.wikimedia.org/wiki/File:Ochsenfurt-rathaus.jpg"
+      ],
+      "editorial_notes": "Historické francké město na Mohanu v jižní části Landkreis Würzburg. Dochované městské opevnění s branami a věžemi, Nová radnice dokončená 1513 s figurkovými a měsíčními hodinami, Stará radnice s pranýřem a knihovnou, kostel sv. Ondřeje poprvé písemně zmíněný 1276 s dřevořezbou sv. Mikuláše od Tilmana Riemenschneidera. Mapa je centrována na historické centrum a Novou radnici. Hero photo: Bronstein, Wikimedia Commons, GFDL 1.2 or later. Sources: Stadt Ochsenfurt, Visit Ochsenfurt, Wikimedia Commons."
     }
   ],
-  "version": 1279
+  "version": 1280
 }
