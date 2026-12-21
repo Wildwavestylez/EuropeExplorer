@@ -1647,7 +1647,7 @@ První společně potvrzené destinace v pořadí výroby:
 1640. Lindau (Bodensee) – Kreisstadt Landkreis Lindau, ostrovní historické město u Bodamského jezera s přístavem a významnou turistickou tradicí — HOTOVO
 1641. Lindenberg im Allgäu – největší město okresu na pevnině, horské a regionální centrum Westallgäu — HOTOVO
 1642. Wasserburg (Bodensee) – malebné jezerní městečko na poloostrově, významná turistická destinace Bodamského jezera — PSČ
-1643. Neu-Ulm – Große Kreisstadt a správní sídlo Landkreis Neu-Ulm, město na Dunaji naproti Ulmu a významné hospodářské centrum
+1643. Neu-Ulm – Große Kreisstadt a správní sídlo Landkreis Neu-Ulm, město na Dunaji naproti Ulmu a významné hospodářské centrum — HOTOVO
 1644. Illertissen – druhé největší město okresu, historické centrum na Illeru a významné regionální sídlo
 1645. Vöhringen – třetí největší město okresu, průmyslové a regionální centrum v údolí Illeru — PSČ
 1646. Sonthofen – Kreisstadt Landkreis Oberallgäu, alpské město a správní centrum jižního Allgäu
