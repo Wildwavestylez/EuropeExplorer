@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
-const SITE='https://europe-explorer.org', SLUG='/places/germany/nuernberg', DESTINATION_ID='de-nuernberg'
+const SITE='https://europe-explorer.org', SLUG='/places/germany/schweinfurt', DESTINATION_ID='de-schweinfurt'
 const CENTER={lat:'50.0450',lon:'10.2340',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schweinfurt%2C_Markt%2C_Rathaus%2C_025.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Schweinfurt,_Markt,_Rathaus,_025.jpg',author:'Tilman2007',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const REGION_PATH='/places/germany/unterfranken', COUNTRY_PATH='/places/germany'
