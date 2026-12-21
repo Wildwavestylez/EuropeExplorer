@@ -1,5 +1,5 @@
 {
-  "registry_version": 1374,
+  "registry_version": 1375,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57858,6 +57858,59 @@
         "https://commons.wikimedia.org/wiki/File:Rathaus_Immenstadt_i._Allg%C3%A4u.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Immenstadt im Allgäu v Landkreis Oberallgäu, historická rezidenční a tržní městská obec pod Allgäuskými Alpami. První písemná zmínka 1275, městská práva a tržní privilegia 22. 7. 1360; tradičně uváděna jako nejstarší město Oberallgäu. Marienplatz s historickou radnicí, bývalým hraběcím úřadem a městským zámkem; význam obchodu na solné cestě Tyrolsko–Bodamské jezero, v 16. století také plátenictví. Obec zahrnuje Bühl am Großen Alpsee s poutní tradicí od 17. století; Großer Alpsee, Kleiner Alpsee, Mittag a Naturpark Nagelfluhkette jsou klíčovým přírodním zázemím. Mapový bod Marienplatz 47.5597,10.2192 zoom 16. Hero fotografie historické radnice Rathaus Immenstadt i. Allgäu.jpg, autor Stephan Möller, Wikimedia Commons, Public domain. Sedmijazyčná landing page, globální scope."
+    },
+    {
+      "id": "de-marktoberdorf",
+      "name": "Marktoberdorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/marktoberdorf",
+      "source_file": "seo-pages/places/germany/marktoberdorf.js",
+      "coordinates": {
+        "lat": 47.7784,
+        "lon": 10.6176
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marktoberdorf",
+        "de": "Marktoberdorf",
+        "en": "Marktoberdorf",
+        "es": "Marktoberdorf",
+        "fr": "Marktoberdorf",
+        "it": "Marktoberdorf",
+        "nl": "Marktoberdorf"
+      },
+      "aliases": [
+        "Marktoberdorf",
+        "Markt Oberdorf",
+        "Kreisstadt Marktoberdorf",
+        "Marktoberdorf, Ostallgäu",
+        "Marktoberdorf, Bavaria",
+        "Marktoberdorf, Bayern",
+        "Marktoberdorf, Germany"
+      ],
+      "sources": [
+        "https://www.touristik-marktoberdorf.de/stadtleben/stadtgeschichte",
+        "https://www.marktoberdorf.de/rathaus/bgm-stadtrat",
+        "https://www.schlosspark.de/das-ostallgaeu/orte-des-ostallgaeus/marktoberdorf",
+        "https://commons.wikimedia.org/wiki/File:Panorama_Allee_2011.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Ostallgäu. Reprezentativní bod historického centra u bývalého knížecího biskupského zámku a St. Martin: 47.7784,10.6176, map zoom 16. Město vzniklo ze staršího Oberdorfu; Marktrecht 1453. Zámek přestavěn barokně 1722 jako letní rezidence a lovecký zámek augsburských knížecích biskupů. Stavba St. Martin zahájena 1732. Kurfürstenallee založena posledním knížecím biskupem Clemensem Wenzeslausem kolem 1780, téměř 2 km lipová alej. Železnice 1876; Fendt první traktory 1930; městský status 1953. Hero photo: Panorama Allee 2011.jpg, BreTho, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Touristik Marktoberdorf Stadtgeschichte; Marktoberdorf Stadtportal; Schlosspark Ostallgäu; Wikimedia Commons. Global nearest-eight scope."
     }
   ],
   "version": 1285
