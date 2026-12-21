@@ -1,5 +1,5 @@
 {
-  "registry_version": 1311,
+  "registry_version": 1312,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54366,6 +54366,58 @@
       "created_from": "SEO_SEQUENCE.md item 1460",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "bayreuth-landmarks"
+    },
+    {
+      "id": "de-veste-coburg",
+      "name": "Veste Coburg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/veste-coburg",
+      "source_file": "seo-pages/places/germany/veste-coburg.js",
+      "coordinates": {
+        "lat": 50.263889,
+        "lon": 10.981389
+      },
+      "parent_id": "de-coburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veste Coburg",
+        "de": "Veste Coburg",
+        "en": "Veste Coburg",
+        "es": "Veste Coburg",
+        "fr": "Veste Coburg",
+        "it": "Veste Coburg",
+        "nl": "Veste Coburg"
+      },
+      "aliases": [
+        "Veste Coburg",
+        "Coburg Fortress",
+        "Festung Coburg",
+        "Fränkische Krone"
+      ],
+      "sources": [
+        "https://www.schloesser-coburg.de/deutsch/veste/index.htm",
+        "https://www.schloesser.bayern.de/deutsch/schloss/Objekte/co_veste.htm",
+        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/schloesser-veste/inhaltsseiten/veste.php",
+        "https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná památková destinace Coburgu; pevnost poprvé písemně doložená 1056, od 1353 Wettinové, významná reformace: pobyt Martina Luthera roku 1530 během Augšpurského říšského sněmu a práce na překladu Bible; rozšířená opevnění v dalších stoletích; romantická novogotická úprava v 19. století; od 1906 úpravy Bodo Ebhardta; dnes umělecké a kulturněhistorické sbírky coburských vévodů. Lokální landmark nearest-eight group pod městem de-coburg. Souřadnice 50.263889,10.981389, map zoom 17. Hero photo Coburg-Veste-20-2018-gje.jpg od Gerda Eichmanna, Wikimedia Commons CC BY-SA 4.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1272
