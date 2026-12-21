@@ -1518,7 +1518,7 @@ První společně potvrzené destinace v pořadí výroby:
 1510. Schwarzenbach am Wald – městečko ve Frankenwaldu v krajině kolem vrchu Döbraberg — PSČ
 1511. Helmbrechts – historické město s významnou textilní a řemeslnou tradicí — PSČ
 1512. Burgruine Lichtenberg – zřícenina někdejšího hradu nad městečkem Lichtenberg, samostatná SEO podstránka města — PSČ
-1513. Hof – samostatné statutární město a historické centrum Horních Frank — BLOKOVÁNO (cílené CI a generování geografických shardů zatím neověřeno)
+1513. Hof – samostatné statutární město a historické centrum Horních Frank — HOTOVO
 1514. Ludwigstraße und Biedermeierviertel Hof – dochovaný architektonický celek z období obnovy města po požáru roku 1823 — PSČ
 1515. Rathaus und Rathausturm Hof – historická radnice s renesanční věží, významná dominanta města — PSČ
 1516. St. Michaeliskirche Hof – hlavní evangelický kostel města s historií sahající do středověku — PSČ
