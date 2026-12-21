@@ -724,6 +724,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/markt-wendelstein.js', slug: '/places/germany/markt-wendelstein', name: 'Markt Wendelstein', lat: '49.3536', lon: '11.1483', mapLat: '49.3536', mapLon: '11.1483', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/schwabach.js', slug: '/places/germany/schwabach', name: 'Schwabach', lat: '49.3291', lon: '11.0214', mapLat: '49.3291', mapLon: '11.0214', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
+  { file: 'germany/weissenburg-in-bayern.js', slug: '/places/germany/weissenburg-in-bayern', name: 'Weißenburg in Bayern', lat: '49.0311', lon: '10.9714', mapLat: '49.0311', mapLon: '10.9714', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
