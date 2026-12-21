@@ -1595,7 +1595,7 @@ První společně potvrzené destinace v pořadí výroby:
 1588. Lauf an der Pegnitz – okresní město Landkreis Nürnberger Land, historické centrum na řece Pegnitz a správní sídlo regionu — HOTOVO
 1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem — HOTOVO
 1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí — PSČ
-1591. Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií
+1591. Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií — HOTOVO
 1592. Kaiserburg Nürnberg – mimořádně významný císařský hrad a jedna z nejdůležitějších historických pevností Svaté říše římské, dominantní památka Norimberku
 1593. Roth – okresní město Landkreis Roth, historické centrum a správní sídlo regionu
 1594. Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku
