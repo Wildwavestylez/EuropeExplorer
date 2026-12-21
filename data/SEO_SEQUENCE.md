@@ -1562,7 +1562,7 @@ První společně potvrzené destinace v pořadí výroby:
 1554. Thierstein – historické městečko s dominantní hradní zříceninou a dochovaným charakterem starého sídla — PSČ
 1555. Kirchenlamitz – historické město na úpatí Epprechtsteinu s tradicí zpracování žuly a osobitou krajinou severního Fichtelgebirge — PSČ
 1556. Weißenstadt – historické město s tradiční zástavbou, starými hospodářskými sklepy a kulturní krajinou horního údolí Ohře — PSČ
-1557. Luisenburg-Felsenlabyrinth – mimořádné žulové skalní město a Národní přírodní památka s jedinečným geologickým i kulturním příběhem
+1557. Luisenburg-Felsenlabyrinth – mimořádné žulové skalní město a Národní přírodní památka s jedinečným geologickým i kulturním příběhem — HOTOVO
 1558. Katharinenberg bei Wunsiedel – pozůstatky středověkého poutního kostela sv. Kateřiny a historická parková krajina na výrazném vrchu — PSČ
 1559. Rothenburg ob der Tauber – mimořádně zachovalé středověké město s městskými hradbami, věžemi, branami a jedinečným historickým centrem
 1560. Dinkelsbühl – výjimečně dochované středověké město s hradbami, městskými branami a pozoruhodným kostelem sv. Jiří
