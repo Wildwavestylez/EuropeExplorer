@@ -1,5 +1,5 @@
 {
-  "registry_version": 1350,
+  "registry_version": 1351,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56255,6 +56255,45 @@
       },
       "editorial_summary": "UNESCO Great Spa Towns of Europe: historischer Kurort mit Kurgarten von 1738, Regentenbau, Wandelhalle, Heilquellen, Salinen und Bismarck-Erinnerung.",
       "source_notes": "Official Great Spa Towns of Europe and Bad Kissingen UNESCO heritage site pages document the Kurgarten (1738), Wandelhalle, Regentenbau, spa history and Bismarck connection; official tourism site confirms UNESCO inscription in 2021. Wikimedia Commons File:Der Regentenbau in Bad Kissingen. 05.jpg by Holger Uwe Schmitt, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-hammelburg",
+      "name": "Hammelburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hammelburg",
+      "source_file": "seo-pages/places/germany/hammelburg.js",
+      "coordinates": {
+        "lat": 50.1188,
+        "lon": 9.8915
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hammelburg",
+        "de": "Hammelburg",
+        "en": "Hammelburg",
+        "es": "Hammelburg",
+        "fr": "Hammelburg",
+        "it": "Hammelburg",
+        "nl": "Hammelburg"
+      },
+      "editorial_summary": "Historische fränkische Weinstadt an der Saale, erstmals 716 erwähnt, mit Schloss Saaleck aus dem 12. Jahrhundert, Renaissance-Marktbrunnen und barockem Kellereischloss.",
+      "source_notes": "Official Stadt Hammelburg history, wine-town and tourism pages; Spessart tourism portal and city brochure document the 716/777 records, Schloss Saaleck, wine tradition, market fountain, Kellereischloss and 1854 fire. Wikimedia Commons File:Schloss Saaleck-01.jpg by Muck, CC BY-SA 3.0."
     }
   ],
   "version": 1279
