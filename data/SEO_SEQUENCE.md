@@ -1642,7 +1642,7 @@ První společně potvrzené destinace v pořadí výroby:
 1635. Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu — HOTOVO
 1636. Höchstädt an der Donau – historické město na Dunaji, významné regionální centrum s dědictvím bitvy u Höchstädtu — PSČ
 1637. Günzburg – Große Kreisstadt a správní sídlo Landkreis Günzburg, historické město na Dunaji a známé rodinnou atrakcí Legoland Deutschland v okolí — HOTOVO
-1638. Krumbach (Schwaben) – druhé největší město okresu, významné obchodní a kulturní centrum v údolí Kammel
+1638. Krumbach (Schwaben) – druhé největší město okresu, významné obchodní a kulturní centrum v údolí Kammel — HOTOVO
 1639. Burgau – třetí největší město okresu, historické centrum na řece Mindel s regionálním významem — PSČ
 1640. Lindau (Bodensee) – Kreisstadt Landkreis Lindau, ostrovní historické město u Bodamského jezera s přístavem a významnou turistickou tradicí
 1641. Lindenberg im Allgäu – největší město okresu na pevnině, horské a regionální centrum Westallgäu
