@@ -1605,7 +1605,7 @@ První společně potvrzené destinace v pořadí výroby:
 1598. Gunzenhausen – druhé největší město okresu, historické centrum na okraji Fränkisches Seenland a významná turistická základna — HOTOVO
 1599. Treuchtlingen – třetí největší město okresu, historické sídlo v údolí Altmühl a důležitý železniční i turistický uzel — PSČ
 1600. Aschaffenburg – Kreisstadt Landkreis Aschaffenburg, historické město na Mohanu a významné centrum Bayerischer Untermain — HOTOVO
-1601. Alzenau – největší další město Landkreis Aschaffenburg, historické centrum pod pohořím Spessart a významné sídlo v oblasti Kahlgrund
+1601. Alzenau – největší další město Landkreis Aschaffenburg, historické centrum pod pohořím Spessart a významné sídlo v oblasti Kahlgrund — HOTOVO
 1602. Großostheim – významné třetí město okresu, historické tržní městečko na západním okraji Spessartu — PSČ
 1603. Bad Kissingen – Kreisstadt Landkreis Bad Kissingen, významné historické lázeňské město s kolonádami, lázeňskými parky a tradicí evropských panovnických návštěv
 1604. Hammelburg – největší další město okresu, historické vinařské město na Frankách Saale s dlouhou vojenskou a klášterní historií
