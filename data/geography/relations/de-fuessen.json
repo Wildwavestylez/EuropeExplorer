@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-fuessen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-wieskirche",
+        "name": "Wieskirche",
+        "route": "/places/germany/wieskirche",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-wieskirche",
+        "name": "Wieskirche",
+        "route": "/places/germany/wieskirche",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Linderhof Palace",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-wieskirche",
+        "name": "Wieskirche",
+        "route": "/places/germany/wieskirche",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Ettal Abbey",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Palacio de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-wieskirche",
+        "name": "Wieskirche",
+        "route": "/places/germany/wieskirche",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abadía de Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Château de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-wieskirche",
+        "name": "Wieskirche",
+        "route": "/places/germany/wieskirche",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abbaye d’Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Castello di Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-wieskirche",
+        "name": "Wieskirche",
+        "route": "/places/germany/wieskirche",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abbazia di Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Slot Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-wieskirche",
+        "name": "Wieskirche",
+        "route": "/places/germany/wieskirche",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abdij Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ]
+  }
+}
