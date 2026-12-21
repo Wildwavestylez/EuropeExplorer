@@ -1,5 +1,5 @@
 {
-  "registry_version": 1339,
+  "registry_version": 1340,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55564,6 +55564,59 @@
       ],
       "editorial_notes": "Stadt im Landkreis Fürth am Rand der Metropolregion Nürnberg, 1994 zur Stadt erhoben und aus sechs historischen Dörfern plus der späteren Linder Siedlung gewachsen. Alt-Oberasbach bewahrt die St.-Lorenz-Kirche mit Kirchenschiff aus dem 13. Jahrhundert. Altenberg war Standort einer mittelalterlichen Turmhügelburg; das Gebiet wurde 1632 Teil von Wallensteins Lager während des Dreißigjährigen Kriegs. Hainberg-Naturschutzgebiet, Asbachgrund und drei markierte Rundwanderwege (4,4 / 7,9 / 14,3 km) bilden die grüne Freizeitseite. Eigene Stadt-Landingpage mit globaler Nearest-8-Einbindung. Kartenfokus St. Lorenz im historischen Ortskern, 49.4218,10.9583, Zoom 16. Foto: Evang.-Luth. Pfarrkirche St. Lorenz Oberasbach 2015-04-29 17.47.26.jpg, RicardoKnows, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Oberasbach Historisches, Zahlen-Daten-Fakten, Sehenswürdigkeiten, Porträt & Rundgang, Rad- und Wanderwege; Wikimedia Commons Foto.",
       "created_from": "SEO_SEQUENCE item 1584; seven-language city landing page"
+    },
+    {
+      "id": "de-neustadt-an-der-aisch",
+      "name": "Neustadt an der Aisch",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neustadt-an-der-aisch",
+      "source_file": "seo-pages/places/germany/neustadt-an-der-aisch.js",
+      "coordinates": {
+        "lat": 49.5795,
+        "lon": 10.6113
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neustadt an der Aisch",
+        "de": "Neustadt an der Aisch",
+        "en": "Neustadt an der Aisch",
+        "es": "Neustadt an der Aisch",
+        "fr": "Neustadt an der Aisch",
+        "it": "Neustadt an der Aisch",
+        "nl": "Neustadt an der Aisch"
+      },
+      "aliases": [
+        "Neustadt an der Aisch",
+        "Neustadt a.d.Aisch",
+        "Neustadt an der Aisch, Mittelfranken",
+        "Neustadt an der Aisch, Bavaria",
+        "Neustadt an der Aisch, Germany"
+      ],
+      "sources": [
+        "https://rathaus.neustadt-aisch.de/stadtinfo",
+        "https://freizeit.neustadt-aisch.de/stadtbummel/stadtrundgaenge",
+        "https://www.frankentourismus.de/orte/neustadt_adaisch-340/",
+        "https://www.frankentourismus.de/poi/neues_schloss-22171/",
+        "https://freizeit.neustadt-aisch.de/fileadmin/Dokumente/Freizeitportal/Downloads_und_Brosch%C3%BCren/Historischer_Stadtrundgang.pdf",
+        "https://commons.wikimedia.org/wiki/File:Neustadt_an_der_Aisch,_Marktplatz_1-001.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, okresní město Landkreis Neustadt an der Aisch-Bad Windsheim v Mittelfranken, globální scope. Historie přes 1200 let; původní osada Riedfeld na severním břehu Aisch, Hohenzollernští norimberští purkrabí založili nové město na jižním břehu. Dochované zbytky středověkého opevnění a Nürnberger Tor, původně 16 věží. Altes Schloss s muzei včetně Aischgründer Karpfenmuseum. Neues Schloss zahájeno 1575 za markraběte Friedricha Georga a dokončeno 1626 za Christiana; fundament 643 dubových pilotů. Barokní radnice s mechanickým Geißbockem, symbolem, který se v poledne na věži hýbe a mečí. Město v Aischtalu mezi přírodními parky Steigerwald a Frankenhöhe; Aischtalradweg, tradice rybníkářství a Spiegelkarpfen. Mapový bod historického Marktplatz: 49.5795,10.6113, zoom 16. Hero fotografie Marktplatz 1, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: městský portál Neustadt an der Aisch, oficiální historický procházkový okruh, Tourismusverband Franken, VGN, Wikimedia Commons."
     }
   ],
   "version": 1276
