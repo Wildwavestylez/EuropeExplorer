@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-miltenberg",
+      "name": "Miltenberg",
+      "route": "/places/germany/miltenberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7041,
+        "lon": 9.2591
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Miltenberg",
+        "de": "Miltenberg",
+        "en": "Miltenberg",
+        "es": "Miltenberg",
+        "fr": "Miltenberg",
+        "it": "Miltenberg",
+        "nl": "Miltenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
