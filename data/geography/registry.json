@@ -1,5 +1,5 @@
 {
-  "registry_version": 1381,
+  "registry_version": 1382,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -58426,6 +58426,58 @@
         "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_-_Stadtkirche_St._Dionys_-_20190822143841.jpg"
       ],
       "editorial_notes": "Standalone global city destination. First documented in 777; prospered as a trading town on the Neckar and became a Free Imperial City under Frederick Barbarossa. Old Town has more than 200 half-timbered buildings; Hafenmarkt continuous row dates 1328-1331. Old Town Hall built 1422, north facade redesigned by Heinrich Schickhardt in 1586-1589; St Dionysius Church construction c.1220-1315; Inner Bridge built 1286. Map centre at St Dionysius/market square, 48.7410,9.3040 zoom 17. Hero photo: Esslingen am Neckar - Stadtkirche St. Dionys - 20190822143841.jpg, author Ghareeb.falazi, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-filderstadt",
+      "name": "Filderstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/filderstadt",
+      "source_file": "seo-pages/places/germany/filderstadt.js",
+      "coordinates": {
+        "lat": 48.680261,
+        "lon": 9.218619
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Filderstadt",
+        "de": "Filderstadt",
+        "en": "Filderstadt",
+        "es": "Filderstadt",
+        "fr": "Filderstadt",
+        "it": "Filderstadt",
+        "nl": "Filderstadt"
+      },
+      "aliases": [
+        "Filderstadt, Baden-Württemberg",
+        "Filderstadt, Germany",
+        "Bernhausen",
+        "Bonlanden"
+      ],
+      "sources": [
+        "https://www.filderstadt.de/home/tourismus/Stadtportraet.html",
+        "https://www.filderstadt.de/home/tourismus/Sehenswertes.html",
+        "https://www.filderstadt.de/home/tourismus/bernhausen.html",
+        "https://www.filderstadt.de/home/tourismus/Ortsgeschichte%2BBonlanden.html",
+        "https://www.stuttgart-tourist.de/en/a-filderstadt",
+        "https://commons.wikimedia.org/wiki/File:Bernhausen_Jakobuskirche_01.jpg"
+      ],
+      "editorial_notes": "City formed in 1975 from five municipalities on the Filder plain. Official city profile: 46,274 residents (31 Dec 2025), second-largest city in Landkreis Esslingen, close to Stuttgart Airport and Messe. Bernhausen first documented 1089; Jakobuskirche tower 1422, church completed 1475; Old Schoolhouse 1537; Sonne-Mond-und-Sterne-Haus 1611; Old Town Hall 1616. Bonlanden old town has half-timbered buildings; its Old Town Hall is 1563/65, former manor/medieval castle site under present parsonage. Historic trail across the five districts >85 stops. Map/hero centre at Jakobuskirche (48.680261,9.218619), zoom 16. Photo: Bernhausen Jakobuskirche 01.jpg by Schwäbin, CC BY-SA 3.0 de."
     }
   ],
   "version": 1287
