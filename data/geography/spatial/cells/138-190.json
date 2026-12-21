@@ -285,6 +285,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-neu-ulm",
+      "name": "Neu-Ulm",
+      "route": "/places/germany/neu-ulm",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3931,
+        "lon": 10.0044
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neu-Ulm",
+        "de": "Neu-Ulm",
+        "en": "Neu-Ulm",
+        "es": "Neu-Ulm",
+        "fr": "Neu-Ulm",
+        "it": "Neu-Ulm",
+        "nl": "Neu-Ulm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
