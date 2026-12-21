@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-forchheim",
+      "name": "Forchheim",
+      "route": "/places/germany/forchheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7199,
+        "lon": 11.0585
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Forchheim",
+        "de": "Forchheim",
+        "en": "Forchheim",
+        "es": "Forchheim",
+        "fr": "Forchheim",
+        "it": "Forchheim",
+        "nl": "Forchheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-neumarkt-in-der-oberpfalz",
       "name": "Neumarkt in der Oberpfalz",
       "route": "/places/germany/neumarkt-in-der-oberpfalz",

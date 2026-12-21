@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-helfstyn",
-        "name": "Hrad Helfštýn",
-        "route": "/places/czechia/helfstyn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 3
-      },
-      {
         "id": "cz-hranice",
         "name": "Hranice",
         "route": "/places/czechia/hranice",
@@ -65,17 +57,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "de": [
-      {
-        "id": "cz-helfstyn",
-        "name": "Burg Helfštýn",
-        "route": "/places/czechia/helfstyn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 3
-      },
       {
         "id": "cz-hranice",
         "name": "Mährisch Weißkirchen",
@@ -131,17 +123,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kremsier",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
       }
     ],
     "en": [
-      {
-        "id": "cz-helfstyn",
-        "name": "Helfštýn Castle",
-        "route": "/places/czechia/helfstyn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 3
-      },
       {
         "id": "cz-hranice",
         "name": "Hranice",
@@ -194,6 +186,14 @@
         "id": "cz-valasske-mezirici",
         "name": "Valašské Meziříčí",
         "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -201,14 +201,6 @@
     ],
     "es": [
       {
-        "id": "cz-helfstyn",
-        "name": "Castillo de Helfštýn",
-        "route": "/places/czechia/helfstyn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 3
-      },
-      {
         "id": "cz-hranice",
         "name": "Hranice",
         "route": "/places/czechia/hranice",
@@ -260,6 +252,14 @@
         "id": "cz-valasske-mezirici",
         "name": "Valašské Meziříčí",
         "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -267,14 +267,6 @@
     ],
     "fr": [
       {
-        "id": "cz-helfstyn",
-        "name": "Château de Helfštýn",
-        "route": "/places/czechia/helfstyn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 3
-      },
-      {
         "id": "cz-hranice",
         "name": "Hranice",
         "route": "/places/czechia/hranice",
@@ -326,6 +318,14 @@
         "id": "cz-valasske-mezirici",
         "name": "Valašské Meziříčí",
         "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
@@ -333,13 +333,71 @@
     ],
     "it": [
       {
-        "id": "cz-helfstyn",
-        "name": "Castello di Helfštýn",
-        "route": "/places/czechia/helfstyn",
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 3
+        "type": "city",
+        "distance_km": 11
       },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
       {
         "id": "cz-hranice",
         "name": "Hranice",
@@ -395,69 +453,11 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-helfstyn",
-        "name": "Kasteel Helfštýn",
-        "route": "/places/czechia/helfstyn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 3
       },
       {
-        "id": "cz-hranice",
-        "name": "Hranice",
-        "route": "/places/czechia/hranice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "cz-prerov",
-        "name": "Přerov",
-        "route": "/places/czechia/prerov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "cz-bystrice-pod-hostynem",
-        "name": "Bystřice pod Hostýnem",
-        "route": "/places/czechia/bystrice-pod-hostynem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "cz-holesov",
-        "name": "Holešov",
-        "route": "/places/czechia/holesov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "cz-odry",
-        "name": "Odry",
-        "route": "/places/czechia/odry",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "cz-olomouc",
-        "name": "Olomouc",
-        "route": "/places/czechia/olomouc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "cz-valasske-mezirici",
-        "name": "Valašské Meziříčí",
-        "route": "/places/czechia/valasske-mezirici",
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
