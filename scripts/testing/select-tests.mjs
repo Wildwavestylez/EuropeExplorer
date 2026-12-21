@@ -121,22 +121,31 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
         contractSlugs.add('*')
       } else if (name === 'destination-page-contract.mjs') {
         add('destination-page-contract.test.mjs')
-        const hasDestinationRouteChange = changedFiles.some(changed => /^(?:functions\/\[lang\]\/places\/[^/]+|seo-pages\/places\/[^/]+)\/.+\.js$/.test(changed))
+        const destinationRouteChanges = changedFiles
+          .map(changed => changed.match(/^(?:functions\/\[lang\]\/places|seo-pages\/places)\/(.+\.js)$/)?.[1])
+          .filter(Boolean)
         const focusedTests = changedFiles
           .map(changed => changed.match(/^tests\/geography\/([^/]+)\.test\.mjs$/)?.[1])
           .filter(Boolean)
         let focusedContractFound = false
-        if (!hasDestinationRouteChange) {
-          for (const slug of focusedTests) {
-            const route = CONTRACT_PAGE_ROUTES.get('germany/' + slug + '.js')
-              || [...CONTRACT_PAGE_ROUTES].find(([file]) => file.endsWith('/' + slug + '.js'))?.[1]
-            if (route) {
-              contractSlugs.add(route)
-              focusedContractFound = true
-            }
+        for (const routeFile of destinationRouteChanges) {
+          const route = CONTRACT_PAGE_ROUTES.get(routeFile)
+          if (route) {
+            contractSlugs.add(route)
+            focusedContractFound = true
           }
         }
-        if (!hasDestinationRouteChange && !focusedContractFound) contractSlugs.add('*')
+        for (const slug of focusedTests) {
+          const route = CONTRACT_PAGE_ROUTES.get('germany/' + slug + '.js')
+            || [...CONTRACT_PAGE_ROUTES].find(([file]) => file.endsWith('/' + slug + '.js'))?.[1]
+          if (route) {
+            contractSlugs.add(route)
+            focusedContractFound = true
+          }
+        }
+        // Adding a new page's shared-contract record should test that page only.
+        // A shared contract edit without an identifiable destination remains a full audit.
+        if (!focusedContractFound) contractSlugs.add('*')
       } else if (name === 'selector.test.mjs') {
         add(name)
         runBuild = true
