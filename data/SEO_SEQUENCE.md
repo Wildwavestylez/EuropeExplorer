@@ -1631,7 +1631,7 @@ První společně potvrzené destinace v pořadí výroby:
 1624. Würzburg – samostatné statutární město a správní sídlo Landkreis Würzburg, významné historické a kulturní centrum Frank — HOTOVO
 1625. Ochsenfurt – největší město uvnitř Landkreis Würzburg, historické město na Mohanu s dochovaným středověkým jádrem — HOTOVO
 1626. Veitshöchheim – významné městečko na Mohanu, známé würzburskou rezidencí letních zahrad a kulturním areálem — PSČ
-1627. Festung Marienberg – monumentální würzburgská pevnost nad Mohanem, historická biskupská rezidence, rozsáhlé opevnění, nádvoří, zahrady a vyhlídky na město
+1627. Festung Marienberg – monumentální würzburgská pevnost nad Mohanem, historická biskupská rezidence, rozsáhlé opevnění, nádvoří, zahrady a vyhlídky na město — HOTOVO
 1628. Aichach – Kreisstadt Landkreis Aichach-Friedberg, historické město a správní centrum severovýchodní části Augsburgu
 1629. Friedberg – největší město okresu, historické bavorské město s hradem a starým centrem
 1630. Mering – významné a populačně třetí město okresu, rychle rostoucí sídlo v augsburské aglomeraci — PSČ
