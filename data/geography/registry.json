@@ -1,5 +1,5 @@
 {
-  "registry_version": 1363,
+  "registry_version": 1364,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56928,6 +56928,58 @@
         "https://commons.wikimedia.org/wiki/File:Gerolzhofen,_Marktplatz_und_Kirche_St._Maria_de_Rosario_und_St._Regiswindis.jpg"
       ],
       "editorial_notes": "Historické město na severním okraji Steigerwaldu v jižních Dolních Frankách. Jméno odvozeno od „Hof des Gerold“; osídlení 750–779 spojované s Ilbincsche Schenkung klášteru Fulda; roku 1350 městem a sídlem archidiakonátu. Historické centrum se dvěma prstenci hradeb, středověká vnitřní linie od 14. století, Weißer Turm, Hexenturm, historické hrázděné domy a renesanční radnice. Steigerwalddom (Stadtpfarrkirche Maria de Rosario und St. Regiswindis) dominantou. Městská muzea: Welterfolg Nähmaschine a Bayerisches Schulmuseum; Johanniskapelle z 1497 a expozice Kunst und Geist der Gotik. Steigerwald, vinice, pěší/cyklo trasy a 2Franken-Radweg v okolí. Mapové centrum Marktplatz: 49.900917, 10.349833, zoom 17. Hero photo: Dguendel, Wikimedia Commons, CC BY 3.0. Zdroje: městský turistický portál, městská historie, muzea, FrankenTourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-wuerzburg",
+      "name": "Würzburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wuerzburg",
+      "source_file": "seo-pages/places/germany/wuerzburg.js",
+      "coordinates": {
+        "lat": 49.7939,
+        "lon": 9.9293
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Würzburg",
+        "de": "Würzburg",
+        "en": "Würzburg",
+        "es": "Würzburg",
+        "fr": "Würzburg",
+        "it": "Würzburg",
+        "nl": "Würzburg"
+      },
+      "aliases": [
+        "Wuerzburg",
+        "Würzburg am Main",
+        "Würzburg, Bavaria",
+        "Würzburg, Bayern",
+        "Würzburg, Germany"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/169/",
+        "https://www.germany.travel/en/cities-culture/wuerzburg.html",
+        "https://www.discover-bavaria.com/destinations/wuerzburg-city-sightseeing",
+        "https://commons.wikimedia.org/wiki/File:Wuerzburg-Residenz-Parkfassade-08-2007-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Würzburg v Dolních Frankách, Bavorsko, na řece Mohan. Knížecí rezidence budována 1720–1744 podle Balthasara Neumanna; interiéry dokončovány do 1770 a dvorní zahrady 1765–1780. Rezidence, Hofgarten a Residenzplatz zapsány UNESCO 1981. Starý most přes Mohan s barokními sochami, pevnost Marienberg nad městem, francké vinice. Historické centrum těžce zničeno 1945 a rekonstruováno. Reprezentativní mapový bod u Starého mostu / historického centra 49.7939,9.9293 zoom 16. Hero photo: Wuerzburg-Residenz-Parkfassade-08-2007-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage, Germany Travel, DB Regio Bayern / Discover Bavaria, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1624; seven-language city landing page"
     }
   ],
   "version": 1279
