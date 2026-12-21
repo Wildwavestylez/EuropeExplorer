@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lauingen-donau",
+      "name": "Lauingen (Donau)",
+      "route": "/places/germany/lauingen-donau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5676,
+        "lon": 10.4286
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lauingen (Donau)",
+        "de": "Lauingen (Donau)",
+        "en": "Lauingen (Donau)",
+        "es": "Lauingen (Donau)",
+        "fr": "Lauingen (Donau)",
+        "it": "Lauingen (Donau)",
+        "nl": "Lauingen (Donau)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
