@@ -54680,6 +54680,58 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-kulmbach",
+      "name": "Kulmbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kulmbach",
+      "source_file": "seo-pages/places/germany/kulmbach.js",
+      "coordinates": {
+        "lat": 50.1088,
+        "lon": 11.4558
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kulmbach",
+        "de": "Kulmbach",
+        "en": "Kulmbach",
+        "es": "Kulmbach",
+        "fr": "Kulmbach",
+        "it": "Kulmbach",
+        "nl": "Kulmbach"
+      },
+      "aliases": [
+        "Kulmbach, Bavaria",
+        "Kulmbach, Upper Franconia"
+      ],
+      "editorial_notes": "Historické okresní město Horních Frank na soutoku Červeného a Bílého Mohanu, pod dominantní renesanční pevností Plassenburg. Kulmbach první doložení 1027–1040, Plassenburg 1135. Po druhé markraběcí válce a vypálení města 1553 byla pevnost od 1557 přestavěna Casparem Vischerem pro markraběte Georga Friedricha jako renesanční sídlo Hohenzollernů. Schöner Hof s arkádami, hrázděné historické jádro, rokoková radnice a Luitpoldbrunnen. Pivovarnická tradice, Mönchshof s Bavorským pivovarským a pekařským muzeem a Německým muzeem koření. Plassenburg hostí několik muzeí, včetně Deutsches Zinnfigurenmuseum, a výhledy na město. Mapový bod Marktplatz/Altstadt 50.1088,11.4558 zoom 16. Hero photo Plassenburg Kulmbach 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Kulmbach, Museen auf der Plassenburg, Bayerische Schlösserverwaltung, FrankenTourismus a Wikimedia Commons.",
+      "created_from": "city_landing_page",
+      "sources": [
+        "https://www.kulmbach.de/seite/818785/geschichte-der-stadt-kulmbach.html",
+        "https://www.kulmbach.de/seite/712479/kulmbach-entdecken.html",
+        "https://www.kulmbach.de/verzeichnis/visitenkarte.php?mandat=254459",
+        "https://plassenburg.de/en/plassenburg",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/kulmbach.htm",
+        "https://medienservice.frankentourismus.de/perfekte-tage/kulmbach/",
+        "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
+      ]
     }
   ],
   "version": 1274
