@@ -1501,7 +1501,7 @@ První společně potvrzené destinace v pořadí výroby:
 1493. Schloss Hohenstein – výrazný historický zámecký areál v obci Ahorn — PSČ
 1494. Schloss Ahorn – historické šlechtické sídlo v centru obce Ahorn — PSČ
 1495. Schloss Tambach – historický zámecký areál s klášterními kořeny v části Tambach u Weitramsdorfu — PSČ
-1496. Forchheim – okresní město s historickým centrem, hrázděnou radnicí, Kaiserpfalz a dochovaným městským opevněním
+1496. Forchheim – okresní město s historickým centrem, hrázděnou radnicí, Kaiserpfalz a dochovaným městským opevněním — HOTOVO
 1497. Ebermannstadt – historické město na řece Wiesent s tradičním centrem, hrázděnými domy a sakrálními památkami — PSČ
 1498. Gräfenberg – historické město s tradičním náměstím a dochovaným městským charakterem na okraji Fränkische Schweiz — PSČ
 1499. Eggolsheim – historická tržní obec v údolí Regnitz s tradiční zástavbou a sakrálními památkami — PSČ
