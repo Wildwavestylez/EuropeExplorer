@@ -1,5 +1,5 @@
 {
-  "registry_version": 1380,
+  "registry_version": 1381,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -58375,6 +58375,57 @@
         "https://commons.wikimedia.org/wiki/File:Martinskirche_%28Sindelfingen%29_Ostansicht.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, globální discovery scope. Římské sídliště pod Goldberg kolem 90 n. l.; kolem 1060 založen kanovnický klášter a zahájena románská Martinskirche, dokončená 1133. Město založil hrabě Rudolf z Tübingenu roku 1263 vedle klášterního okrsku. Kanovnický klášter byl přeložen do Tübingenu 1476/77. V 19. století centrum ručního tkalcovství; manufaktura 1835 a mechanické tkalcovny kolem 1880. Roku 1915 se usadila Daimler-Motoren-Gesellschaft a město se rozvíjelo jako průmyslové centrum. Hero fotografie Martinskirche (Sindelfingen) Ostansicht.jpg, autor Moleskine, Wikimedia Commons, CC BY-SA 4.0. Mapový bod u historického centra/Martinskirche 48.7130,9.0030, zoom 17. Zdroje: Stadt Sindelfingen Stadtgeschichte; Visit Sindelfingen; Stadtgeschichtlicher Weg; Wikimedia Commons."
+    },
+    {
+      "id": "de-esslingen-am-neckar",
+      "name": "Esslingen am Neckar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/esslingen-am-neckar",
+      "source_file": "seo-pages/places/germany/esslingen-am-neckar.js",
+      "coordinates": {
+        "lat": 48.741,
+        "lon": 9.304
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Esslingen am Neckar",
+        "de": "Esslingen am Neckar",
+        "en": "Esslingen am Neckar",
+        "es": "Esslingen am Neckar",
+        "fr": "Esslingen am Neckar",
+        "it": "Esslingen am Neckar",
+        "nl": "Esslingen am Neckar"
+      },
+      "aliases": [
+        "Esslingen, Baden-Württemberg",
+        "Esslingen am Neckar, Germany",
+        "Stadt Esslingen am Neckar",
+        "Esslingen Altstadt"
+      ],
+      "sources": [
+        "https://www.esslingen.de/stadt-und-politik/presse-und-oeffentlichkeitsarbeit/pressebereich",
+        "https://www.stuttgart-tourist.de/en/a-esslingen-am-neckar",
+        "https://www.esslingen-info.com/en/discover/sights/exceptional-half-timbering",
+        "https://www.esslingen-info.com/en/discover/sights/top-10-of-the-sights",
+        "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_-_Stadtkirche_St._Dionys_-_20190822143841.jpg"
+      ],
+      "editorial_notes": "Standalone global city destination. First documented in 777; prospered as a trading town on the Neckar and became a Free Imperial City under Frederick Barbarossa. Old Town has more than 200 half-timbered buildings; Hafenmarkt continuous row dates 1328-1331. Old Town Hall built 1422, north facade redesigned by Heinrich Schickhardt in 1586-1589; St Dionysius Church construction c.1220-1315; Inner Bridge built 1286. Map centre at St Dionysius/market square, 48.7410,9.3040 zoom 17. Hero photo: Esslingen am Neckar - Stadtkirche St. Dionys - 20190822143841.jpg, author Ghareeb.falazi, Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1287
