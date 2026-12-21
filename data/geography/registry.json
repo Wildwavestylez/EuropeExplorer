@@ -1,5 +1,5 @@
 {
-  "registry_version": 1365,
+  "registry_version": 1366,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57083,6 +57083,56 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-aichach",
+      "name": "Aichach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/aichach",
+      "source_file": "seo-pages/places/germany/aichach.js",
+      "coordinates": {
+        "lat": 48.459687,
+        "lon": 11.131483
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aichach",
+        "de": "Aichach",
+        "en": "Aichach",
+        "es": "Aichach",
+        "fr": "Aichach",
+        "it": "Aichach",
+        "nl": "Aichach"
+      },
+      "aliases": [
+        "Aichach",
+        "Aichach, Bavaria",
+        "Aichach-Friedberg",
+        "Aichach, Germany"
+      ],
+      "sources": [
+        "https://www.aichach.de/Rathaus/Stadt-Aichach/Geschichte/",
+        "https://www.aichach.de/Freizeit-G%C3%A4ste/Aichach-erleben/Sehensw%C3%BCrdigkeiten-und-Museen",
+        "https://www.aichach.de/Freizeit-G%C3%A4ste/Info-Service/Stadtf%C3%BChrungen-und-Audioguides/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Aichach_%2723.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Landkreis Aichach-Friedberg v Bavorsku. Aichach je úzce spojeno s Wittelsbachy: jejich rodová pevnost Wittelsbach byla poprvé zmíněna 1115, město se rozvíjelo od počátku 13. století a Ludvík Bavorský mu udělil městská privilegia 1347. Stadtplatz sleduje starou obchodní cestu Augsburg–Regensburg, barokní radnice byla postavena 1705–1706, městské brány připomínají opevnění a Untere Tor hostí Wittelsbacher Museum. Nedaleký vodní zámek Unterwittelsbach (Sisi-Schloss) byl loveckým zámkem vévody Maxe v Bavorsku. Reprezentativní mapový bod: historická radnice, 48.459687,11.131483, zoom 16. Hero fotografie Rathaus Aichach '23.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Aichach – Geschichte, Sehenswürdigkeiten und Museen, Stadtführungen; Wikimedia Commons – Rathaus Aichach '23.jpg."
     }
   ],
   "version": 1281
