@@ -1,5 +1,5 @@
 {
-  "registry_version": 1320,
+  "registry_version": 1321,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54730,6 +54730,59 @@
         "https://plassenburg.de/en/plassenburg",
         "https://www.schloesser.bayern.de/englisch/palace/objects/kulmbach.htm",
         "https://medienservice.frankentourismus.de/perfekte-tage/kulmbach/",
+        "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
+      ]
+    },
+    {
+      "id": "de-plassenburg-kulmbach",
+      "name": "Plassenburg Kulmbach",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/plassenburg-kulmbach",
+      "source_file": "seo-pages/places/germany/plassenburg-kulmbach.js",
+      "coordinates": {
+        "lat": 50.1057,
+        "lon": 11.4508
+      },
+      "parent_id": "de-kulmbach",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plassenburg u Kulmbachu",
+        "de": "Plassenburg Kulmbach",
+        "en": "Plassenburg Castle, Kulmbach",
+        "es": "Castillo de Plassenburg, Kulmbach",
+        "fr": "Château de Plassenburg, Kulmbach",
+        "it": "Castello di Plassenburg, Kulmbach",
+        "nl": "Plassenburg bij Kulmbach"
+      },
+      "aliases": [
+        "Plassenburg",
+        "Plassenburg Castle",
+        "Festung Plassenburg",
+        "Schloss Plassenburg"
+      ],
+      "editorial_notes": "Významná renesanční pevnost a bývalá rezidence franckých Hohenzollernů nad Kulmbachem. Poprvé doložena 1135, původní hrad spojován s hrabaty z Andechsu; od 1338/40 do 1791 mocenské centrum Hohenzollernů. Ve druhé markraběcí válce stará pevnost zničena 1554, od 1557 přestavěna markrabětem Georgem Friedrichem architektem Casparem Vischerem na reprezentativní čtyřkřídlou renesanční rezidenci s bastiony. Schöner Hof s arkádami. Po vojenské a vězeňské historii od 1929 muzejní využití; čtyři muzea. Mapový bod Plassenburg 50.1057,11.4508 zoom 17. Hero image Plassenburg_Kulmbach_02.jpg by H.Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Sources Bayerische Schlösserverwaltung, Museen auf der Plassenburg, FrankenTourismus, Museen in Bayern, Wikimedia Commons.",
+      "sources": [
+        "https://www.schloss.bayern.de/deutsch/schloss/objekte/kulmbach.htm",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/kulmbach.htm",
+        "https://plassenburg.de/de/plassenburg",
+        "https://plassenburg.de/en/plassenburg",
+        "https://www.frankentourismus.de/poi/plassenburg-22167/",
+        "https://museen-in-bayern.de/museen/detailseite-museum/plassenburg-kulmbach",
         "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
       ]
     }
