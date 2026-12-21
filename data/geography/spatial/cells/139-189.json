@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-karlstadt",
+      "name": "Karlstadt",
+      "route": "/places/germany/karlstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.96145,
+        "lon": 9.76463
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlstadt",
+        "de": "Karlstadt",
+        "en": "Karlstadt",
+        "es": "Karlstadt",
+        "fr": "Karlstadt",
+        "it": "Karlstadt",
+        "nl": "Karlstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
