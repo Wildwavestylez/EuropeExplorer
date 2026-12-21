@@ -1,5 +1,5 @@
 {
-  "registry_version": 1338,
+  "registry_version": 1339,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55511,7 +55511,60 @@
       ],
       "editorial_notes": "Historische Kreisstadt des Landkreises Fürth nahe Nürnberg; bedeutender Schauplatz der Schlacht an der Alten Veste 1632, Altstadt mit St. Rochus, Museum zur Blechspielzeugindustrie und Playmobil-FunPark. Eigene Stadt-Landingpage mit globaler Nearest-8-Einbindung.",
       "created_from": "city landing page task"
+    },
+    {
+      "id": "de-oberasbach",
+      "name": "Oberasbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberasbach",
+      "source_file": "seo-pages/places/germany/oberasbach.js",
+      "coordinates": {
+        "lat": 49.4218,
+        "lon": 10.9583
+      },
+      "parent_id": "de-mittelfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberasbach",
+        "de": "Oberasbach",
+        "en": "Oberasbach",
+        "es": "Oberasbach",
+        "fr": "Oberasbach",
+        "it": "Oberasbach",
+        "nl": "Oberasbach"
+      },
+      "aliases": [
+        "Oberasbach",
+        "Oberasbach, Mittelfranken",
+        "Oberasbach, Bavaria",
+        "Oberasbach, Germany"
+      ],
+      "sources": [
+        "https://www.oberasbach.de/unsere-stadt/entdecken/historisches",
+        "https://www.oberasbach.de/unsere-stadt/herzlich-willkommen/zahlen-daten-fakten",
+        "https://www.oberasbach.de/leben-erleben/freizeit-sport-naherholung/sehenswuerdigkeiten",
+        "https://www.oberasbach.de/unsere-stadt/entdecken/portraet-rundgang",
+        "https://www.oberasbach.de/leben-erleben/freizeit-sport-naherholung/rad-wanderwege",
+        "https://commons.wikimedia.org/wiki/File:Evang.-Luth._Pfarrkirche_St._Lorenz_Oberasbach_2015-04-29_17.47.26.jpg"
+      ],
+      "editorial_notes": "Stadt im Landkreis Fürth am Rand der Metropolregion Nürnberg, 1994 zur Stadt erhoben und aus sechs historischen Dörfern plus der späteren Linder Siedlung gewachsen. Alt-Oberasbach bewahrt die St.-Lorenz-Kirche mit Kirchenschiff aus dem 13. Jahrhundert. Altenberg war Standort einer mittelalterlichen Turmhügelburg; das Gebiet wurde 1632 Teil von Wallensteins Lager während des Dreißigjährigen Kriegs. Hainberg-Naturschutzgebiet, Asbachgrund und drei markierte Rundwanderwege (4,4 / 7,9 / 14,3 km) bilden die grüne Freizeitseite. Eigene Stadt-Landingpage mit globaler Nearest-8-Einbindung. Kartenfokus St. Lorenz im historischen Ortskern, 49.4218,10.9583, Zoom 16. Foto: Evang.-Luth. Pfarrkirche St. Lorenz Oberasbach 2015-04-29 17.47.26.jpg, RicardoKnows, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Oberasbach Historisches, Zahlen-Daten-Fakten, Sehenswürdigkeiten, Porträt & Rundgang, Rad- und Wanderwege; Wikimedia Commons Foto.",
+      "created_from": "SEO_SEQUENCE item 1584; seven-language city landing page"
     }
   ],
-  "version": 1275
+  "version": 1276
 }
