@@ -1593,7 +1593,7 @@ První společně potvrzené destinace v pořadí výroby:
 1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem — HOTOVO
 1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu — PSČ
 1588. Lauf an der Pegnitz – okresní město Landkreis Nürnberger Land, historické centrum na řece Pegnitz a správní sídlo regionu — HOTOVO
-1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem
+1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem — HOTOVO
 1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí — PSČ
 1591. Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií
 1592. Kaiserburg Nürnberg – mimořádně významný císařský hrad a jedna z nejdůležitějších historických pevností Svaté říše římské, dominantní památka Norimberku
