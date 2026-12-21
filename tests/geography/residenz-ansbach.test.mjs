@@ -17,5 +17,5 @@ test("Residenz Ansbach local nearest-eight shard is isolated and loads for all l
  assert.equal(shard.destination_id,"de-residenz-ansbach");assert.deepEqual(Object.keys(shard.locales),locales);for(const lang of locales)assert.deepEqual(shard.locales[lang],[],lang+" no other local landmark peers currently registered");assert.deepEqual(await getLocalLandmarkRelations("de-residenz-ansbach"),shard.locales);
 });
 test("Ansbach hub renders localized link to its residence landmark page",async()=>{
- for(const lang of locales){const section=await localLandmarkDiscoveryHtml(lang,"de-ansbach");assert.ok(section.includes("/"+lang+route),lang+" parent link to residence");assert.ok(section.includes("Residenz Ansbach"),lang+" residence card title");}
+ for(const lang of locales){const section=await localLandmarkDiscoveryHtml(lang,"de-ansbach");assert.ok(section.includes("/"+lang+route),lang+" parent link to residence");const names={cs:"Residenz Ansbach",de:"Residenz Ansbach",en:"Ansbach Residence",es:"Residencia de Ansbach",fr:"Résidence d’Ansbach",it:"Residenza di Ansbach",nl:"Residenz Ansbach"};assert.ok(section.includes(names[lang]),lang+" localized residence card title");}
 });
