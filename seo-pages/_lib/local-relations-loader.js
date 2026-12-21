@@ -93,6 +93,7 @@ const loaders = {
   "de-kloster-andechs": () => import("../../data/geography/local-relations/de-kloster-andechs.json", { with: { type: "json" } }),
   "de-kz-gedenkstaette-dachau": () => import("../../data/geography/local-relations/de-kz-gedenkstaette-dachau.json", { with: { type: "json" } }),
   "de-marienplatz-neues-rathaus": () => import("../../data/geography/local-relations/de-marienplatz-neues-rathaus.json", { with: { type: "json" } }),
+  "de-markgraefliches-opernhaus-bayreuth": () => import("../../data/geography/local-relations/de-markgraefliches-opernhaus-bayreuth.json", { with: { type: "json" } }),
   "de-munich-deutsches-museum": () => import("../../data/geography/local-relations/de-munich-deutsches-museum.json", { with: { type: "json" } }),
   "de-munich-odeonsplatz": () => import("../../data/geography/local-relations/de-munich-odeonsplatz.json", { with: { type: "json" } }),
   "de-munich-residenz": () => import("../../data/geography/local-relations/de-munich-residenz.json", { with: { type: "json" } }),

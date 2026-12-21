@@ -19,14 +19,6 @@
         "distance_km": 12
       },
       {
-        "id": "cz-hrad-bitov",
-        "name": "Hrad Bítov",
-        "route": "/places/czechia/hrad-bitov",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
-      },
-      {
         "id": "at-raabs-an-der-thaya",
         "name": "Raabs an der Thaya",
         "route": "/places/austria/raabs-an-der-thaya",
@@ -65,6 +57,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "de": [
@@ -83,14 +83,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-hrad-bitov",
-        "name": "Burg Bítov",
-        "route": "/places/czechia/hrad-bitov",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
       },
       {
         "id": "at-raabs-an-der-thaya",
@@ -131,6 +123,14 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "en": [
@@ -149,14 +149,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-hrad-bitov",
-        "name": "Bítov Castle",
-        "route": "/places/czechia/hrad-bitov",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
       },
       {
         "id": "at-raabs-an-der-thaya",
@@ -194,6 +186,14 @@
         "id": "at-gross-siegharts",
         "name": "Groß-Siegharts",
         "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
         "country_code": "AT",
         "type": "city",
         "distance_km": 32
@@ -217,14 +217,6 @@
         "distance_km": 12
       },
       {
-        "id": "cz-hrad-bitov",
-        "name": "Castillo de Bítov",
-        "route": "/places/czechia/hrad-bitov",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
-      },
-      {
         "id": "at-raabs-an-der-thaya",
         "name": "Raabs an der Thaya",
         "route": "/places/austria/raabs-an-der-thaya",
@@ -260,6 +252,14 @@
         "id": "at-gross-siegharts",
         "name": "Groß-Siegharts",
         "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
         "country_code": "AT",
         "type": "city",
         "distance_km": 32
@@ -283,14 +283,6 @@
         "distance_km": 12
       },
       {
-        "id": "cz-hrad-bitov",
-        "name": "Château de Bítov",
-        "route": "/places/czechia/hrad-bitov",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
-      },
-      {
         "id": "at-raabs-an-der-thaya",
         "name": "Raabs an der Thaya",
         "route": "/places/austria/raabs-an-der-thaya",
@@ -326,6 +318,14 @@
         "id": "at-gross-siegharts",
         "name": "Groß-Siegharts",
         "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
         "country_code": "AT",
         "type": "city",
         "distance_km": 32
@@ -349,12 +349,70 @@
         "distance_km": 12
       },
       {
-        "id": "cz-hrad-bitov",
-        "name": "Castello di Bítov",
-        "route": "/places/czechia/hrad-bitov",
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
       },
       {
         "id": "at-raabs-an-der-thaya",
@@ -395,69 +453,11 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 32
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-slavonice",
-        "name": "Slavonice",
-        "route": "/places/czechia/slavonice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 11
       },
       {
-        "id": "cz-telc",
-        "name": "Telč",
-        "route": "/places/czechia/telc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "cz-hrad-bitov",
-        "name": "Kasteel Bítov",
-        "route": "/places/czechia/hrad-bitov",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-moravske-budejovice",
-        "name": "Moravské Budějovice",
-        "route": "/places/czechia/moravske-budejovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "at-waidhofen-an-der-thaya",
-        "name": "Waidhofen an der Thaya",
-        "route": "/places/austria/waidhofen-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
         "country_code": "AT",
         "type": "city",
         "distance_km": 32
