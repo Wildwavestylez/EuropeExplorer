@@ -1,5 +1,5 @@
 {
-  "registry_version": 1352,
+  "registry_version": 1353,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56348,6 +56348,56 @@
         "https://commons.wikimedia.org/wiki/File:Hassfurt-Rathaus-06-2012-gje.jpg"
       ],
       "editorial_notes": "Kreisstadt des Landkreises Haßberge in Unterfranken, historisches Mainuferstädtchen zwischen Naturparks Haßberge und Steigerwald. Erste urkundliche Erwähnung 1230, Stadtrechte 1235 durch Fürstbischof Hermann von Lobdeburg. Langgestreckte historische Altstadt mit breiter Hauptstraße und zwei Stadttürmen. Spätgotische Ritterkapelle: Baubeginn 1431, Weihe 1465; dreireihiger Wappenfries am Chor mit 230 heraldischen Schilden fränkischer und schwäbischer Adelsfamilien. Historisches Rathaus aus dem 16. Jahrhundert am Marktplatz, Stadtpfarrkirche mit Holzfiguren von Tilman Riemenschneider, ehemalige fürstbischöfliche Zehntscheune seit 1988 Stadthalle; Mainpromenade. Map center Altstadt/Marktplatz 50.03156, 10.50709 zoom 17. Hero photo Altes Rathaus Haßfurt by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Haßfurt Chronik, Stadtrundgang, Ritterkapelle documentation; Haßberge Tourism; FrankenTourismus; Bayerischer geodätischer Referenzpunkt; Wikimedia Commons image file."
+    },
+    {
+      "id": "de-ebern",
+      "name": "Ebern",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ebern",
+      "source_file": "seo-pages/places/germany/ebern.js",
+      "coordinates": {
+        "lat": 50.09374,
+        "lon": 10.79338
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ebern",
+        "de": "Ebern",
+        "en": "Ebern",
+        "es": "Ebern",
+        "fr": "Ebern",
+        "it": "Ebern",
+        "nl": "Ebern"
+      },
+      "aliases": [
+        "Ebern",
+        "Ebern, Bayern",
+        "Ebern, Unterfranken",
+        "Ebern, Landkreis Haßberge"
+      ],
+      "sources": [
+        "https://www.ebern.de/unsere-stadt/geschichte-und-traditionen/unsere-geschichte",
+        "https://www.ebern.de/freizeit-tourismus/fuehrungen-und-rundgaenge/stadtrundgang",
+        "https://www.ebern.de/unsere-stadt/kennenlernen/stadtportraet",
+        "https://commons.wikimedia.org/wiki/File:Ebern_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Ebern v Dolních Frankách (Bavorsko), historické centrum u přírodního parku Haßberge. Ebern je poprvé písemně doložen 1151; roku 1230 označen jako opevněná civitas a městská práva získal 1335 od Ludvíka Bavora. Městská fortifikace měla 8 věží, zachováno 5 (Grauturm, Gänseturm, Diebsturm, Storchenturm, Pfarrgartenturm), spolu s kostelní věží St. Laurentius tvoří Eberner Kegelspiel. Kostel utrpěl při požáru 1430, pozdně gotická přestavba dokončena 1491. Historická hrázděná radnice; Anlagenring zelený okruh kolem starého města. Souřadnice mapového bodu historické radnice 50.09374,10.79338, zoom 17. Hero photo Ebern Rathaus.jpg, Dark Avenger, public domain (Wikimedia Commons). Ověřené zdroje: https://www.ebern.de/unsere-stadt/geschichte-und-traditionen/unsere-geschichte ; https://www.ebern.de/freizeit-tourismus/fuehrungen-und-rundgaenge/stadtrundgang ; https://www.ebern.de/unsere-stadt/kennenlernen/stadtportraet ; https://commons.wikimedia.org/wiki/File:Ebern_Rathaus.jpg"
     }
   ],
   "version": 1279
