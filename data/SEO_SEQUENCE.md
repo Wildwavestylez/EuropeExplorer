@@ -1551,7 +1551,7 @@ První společně potvrzené destinace v pořadí výroby:
 1543. Weismain – historické městečko na okraji franského Jury s tradičním centrem a vazbou na krajinu Kleinziegenfelder Tal — PSČ
 1544. Burgkunstadt – historické město na Mohanu s tradičním centrem, radnicí a dlouhou obchodní a řemeslnou minulostí — PSČ
 1545. Wallfahrtsbasilika Vierzehnheiligen – významná barokní poutní bazilika navržená Balthasarem Neumannem, jedna z nejvýznamnějších církevních staveb Frank — HOTOVO
-1546. Kloster Banz – bývalé benediktinské opatství nad údolím Mohanu, mimořádný barokní klášterní komplex
+1546. Kloster Banz – bývalé benediktinské opatství nad údolím Mohanu, mimořádný barokní klášterní komplex — HOTOVO
 1547. Staffelberg – výrazná stolová hora nad Bad Staffelsteinem, významné keltské archeologické naleziště a přírodní vyhlídková dominanta — PSČ
 1548. Kleinziegenfelder Tal – malebné vápencové údolí s výraznými skalními útvary, loukami a přírodními scenériemi franského Jury — PSČ
 1549. Wunsiedel – historické okresní město s klasicistním centrem, stopami středověkého opevnění a kulturním odkazem Jeana Paula
