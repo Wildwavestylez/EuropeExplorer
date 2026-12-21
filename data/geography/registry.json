@@ -1,5 +1,5 @@
 {
-  "registry_version": 1329,
+  "registry_version": 1330,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55196,6 +55196,63 @@
         "https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_M%C3%BCnster_St._Georg_Chor.JPG"
       ],
       "editorial_notes": "Významné středověké město v bavorských Frankách, globální scope. Osídlení spojováno s franským královským dvorem kolem 8. století, první písemná zmínka 1188. Ve středověku svobodné říšské město s obchodem a výrobou sukna; 1323 právo používat vlastní míru sukna. Münster St. Georg vznikal 1448–1499. Současné městské opevnění se budovalo od cca 1372, dochovaný okruh asi 2,5 km, čtyři městské brány a 20 věží. Bavorský král Ludwig I. v roce 1826 zakázal bourání hradeb a věží. Reprezentativní mapový bod historického centra/Weinmarkt, 49.0694,10.3197, zoom 16. Hero photo: Dinkelsbühl Münster St. Georg Chor.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský historický přehled a sights, turistický servis Dinkelsbühl, FrankenTourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-roemerpark-ruffenhofen",
+      "name": "Römerpark Ruffenhofen",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/roemerpark-ruffenhofen",
+      "source_file": "seo-pages/places/germany/roemerpark-ruffenhofen.js",
+      "coordinates": {
+        "lat": 49.051231,
+        "lon": 10.482144
+      },
+      "parent_id": "de-dinkelsbuehl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Römerpark Ruffenhofen",
+        "de": "Römerpark Ruffenhofen",
+        "en": "Ruffenhofen Roman Park",
+        "es": "Parque romano de Ruffenhofen",
+        "fr": "Parc romain de Ruffenhofen",
+        "it": "Parco romano di Ruffenhofen",
+        "nl": "Romeins park Ruffenhofen"
+      },
+      "aliases": [
+        "Römerpark Ruffenhofen",
+        "Roman Park Ruffenhofen",
+        "Kastell Ruffenhofen",
+        "Ruffenhofen Roman Fort",
+        "LIMESEUM Ruffenhofen"
+      ],
+      "sources": [
+        "https://limeseum.de/de/der-roemerpark",
+        "https://limeseum.de/en/the-roman-park",
+        "https://limeseum.de/en/the-roman-park/cavalry-fort-and-vicus",
+        "https://limeseum.de/en/the-limes",
+        "https://www.frankentourismus.de/poi/roemerpark_ruffenhofen-1341/",
+        "https://www.denkmalschutz.de/denkmal/roemerpark.html",
+        "https://commons.wikimedia.org/wiki/File:Kastell-ruffenhofen1.jpg"
+      ],
+      "editorial_notes": "Samostatná archeologická landmark landing page Römerpark Ruffenhofen, lokální památkový cluster pod navigačním parentem Dinkelsbühl (nejbližší implementovaný městský průvodce; areál leží u Wittelshofen/Weiltingen/Gerolfingen). Římské jezdecké kastelové sídlo a civilní vicus na rätickém Limesu, antický název neznámý; výzkum naznačuje cohors VIIII Batavorum kolem poloviny 2. století. Kastel cca 190×197 m pro přibližně 500 jezdců, civilní osada do cca 260 n. l. Areál asi 40 ha nebyl moderně zastavěn; od 2002 chráněn jako louky, od 15. 7. 2005 součást UNESCO Limes. V parku jsou vegetací vyznačené půdorysy, vyhlídkový pahorek, mini-kastel v měřítku 1:10 a římský dům; LIMESEUM otevřeno 2012. Reprezentativní bod 49.051231,10.482144 podle GPS fotografie Kastell-ruffenhofen1.jpg, mapový zoom 16. Hero photo: Kastell-ruffenhofen1.jpg, Archaecopteryx, Wikimedia Commons, CC BY-SA 4.0. Zdroje: LIMESEUM, FrankenTourismus, Deutsche Stiftung Denkmalschutz, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1565; seven-language landmark landing page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1275
