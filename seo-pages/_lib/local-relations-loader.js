@@ -92,6 +92,7 @@ const loaders = {
   "de-hofgarten-eremitage": () => import("../../data/geography/local-relations/de-hofgarten-eremitage.json", { with: { type: "json" } }),
   "de-klein-venedig-bamberg": () => import("../../data/geography/local-relations/de-klein-venedig-bamberg.json", { with: { type: "json" } }),
   "de-kloster-andechs": () => import("../../data/geography/local-relations/de-kloster-andechs.json", { with: { type: "json" } }),
+  "de-kloster-banz": () => import("../../data/geography/local-relations/de-kloster-banz.json", { with: { type: "json" } }),
   "de-kz-gedenkstaette-dachau": () => import("../../data/geography/local-relations/de-kz-gedenkstaette-dachau.json", { with: { type: "json" } }),
   "de-marienplatz-neues-rathaus": () => import("../../data/geography/local-relations/de-marienplatz-neues-rathaus.json", { with: { type: "json" } }),
   "de-markgraefliches-opernhaus-bayreuth": () => import("../../data/geography/local-relations/de-markgraefliches-opernhaus-bayreuth.json", { with: { type: "json" } }),
