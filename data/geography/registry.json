@@ -1,5 +1,5 @@
 {
-  "registry_version": 1372,
+  "registry_version": 1373,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57670,14 +57670,93 @@
       "indexing_status": "unknown",
       "route": "/places/germany/neu-ulm",
       "source_file": "seo-pages/places/germany/neu-ulm.js",
-      "coordinates": { "lat": 48.3931, "lon": 10.0044 },
+      "coordinates": {
+        "lat": 48.3931,
+        "lon": 10.0044
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": { "cs": "Neu-Ulm", "de": "Neu-Ulm", "en": "Neu-Ulm", "es": "Neu-Ulm", "fr": "Neu-Ulm", "it": "Neu-Ulm", "nl": "Neu-Ulm" },
-      "aliases": ["Neu-Ulm", "Neu Ulm", "Große Kreisstadt Neu-Ulm", "Neu-Ulm, Bavaria, Germany"],
-      "sources": ["https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie", "https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert", "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/wasserturm-neu-ulm", "https://commons.wikimedia.org/wiki/File:Neu-Ulmer_Wasserturm.jpg"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neu-Ulm",
+        "de": "Neu-Ulm",
+        "en": "Neu-Ulm",
+        "es": "Neu-Ulm",
+        "fr": "Neu-Ulm",
+        "it": "Neu-Ulm",
+        "nl": "Neu-Ulm"
+      },
+      "aliases": [
+        "Neu-Ulm",
+        "Neu Ulm",
+        "Große Kreisstadt Neu-Ulm",
+        "Neu-Ulm, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie",
+        "https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert",
+        "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/wasserturm-neu-ulm",
+        "https://commons.wikimedia.org/wiki/File:Neu-Ulmer_Wasserturm.jpg"
+      ],
       "editorial_notes": "Samostatná městská destinace Neu-Ulm na bavorském břehu Dunaje naproti Ulmu, Große Kreisstadt a sídlo Landkreis Neu-Ulm. Hranice mezi Bavorskem a Württemberskem byla roku 1810 stanovena středem Dunaje; obec založena 1811, název Neu-Ulm doložen 1814, městská práva 29. 9. 1869. Charakteristickou dominantou je 47m Wasserturm v Kollmannsparku, dokončený kolem 1900 na bývalém pevnostním prachárenském objektu; park od 1910. Důležité téma: Bundesfestung, zelené Glacis, kostel St. Johann Baptist (vysvěcen 1860, přestavba podle Dominika Böhma do 1927), kulturní instituce a dunajské nábřeží. Reprezentativní mapový bod v centru u Wasserturm/Kollmannpark: 48.3931,10.0044, zoom 16. Hero fotografie Neu-Ulmer Wasserturm.jpg, autor Roland Puskaric, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Neu-Ulm Historie a Sehenswert; Tourism Ulm/Neu-Ulm Wasserturm; Wikimedia Commons soubor Neu-Ulmer Wasserturm.jpg. Sedmijazyčná landing page, globální scope."
+    },
+    {
+      "id": "de-illertissen",
+      "name": "Illertissen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/illertissen",
+      "source_file": "seo-pages/places/germany/illertissen.js",
+      "coordinates": {
+        "lat": 48.2228,
+        "lon": 10.107
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Illertissen",
+        "de": "Illertissen",
+        "en": "Illertissen",
+        "es": "Illertissen",
+        "fr": "Illertissen",
+        "it": "Illertissen",
+        "nl": "Illertissen"
+      },
+      "aliases": [
+        "Illertissen",
+        "Illertissen, Bavaria, Germany",
+        "Vöhlinstadt Illertissen"
+      ],
+      "sources": [
+        "https://www.bayerisch-schwaben.de/staedte/illertissen",
+        "https://www.landkreis.neu-ulm-tourismus.de/poi/voehlinschloss-in-illertissen",
+        "https://www.landkreis.neu-ulm-tourismus.de/tour/erlebnisrunde-illertissen",
+        "https://www.bayerisch-schwaben.de/staedte/illertissen/stadthupfel-tipp-illertissen",
+        "https://commons.wikimedia.org/wiki/File:Illertissen,_Schlo%C3%9F,_001.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Illertissen v bavorském Švábsku, regionální středisko v údolí Illeru mezi Ulmem a Memmingenem. První písemná zmínka 954. Vöhlinschloss nad městem je poprvé doložen 1339; rodina Vöhlinů zde vládla 236 let do 1756. Dnes zámek hostí Museum Illertissen a Bayerisches Bienenmuseum. Farní kostel St. Martin má od roku 2006 v věži carillon s 51 zvony. Dalšími charakteristickými prvky jsou Illerauen, Stadtweiher, Museum der Gartenkultur a městské centrum. Reprezentativní mapový bod v historickém centru: 48.2228,10.1070, zoom 16. Hero fotografie Illertissen, Schloß, 001.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Bayerisch-Schwaben tourism; Landkreis Neu-Ulm Tourismus Vöhlinschloss a Erlebnisrunde; Wikimedia Commons. Sedmijazyčná landing page, globální scope."
     }
   ],
   "version": 1284
