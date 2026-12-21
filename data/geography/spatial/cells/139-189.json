@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wuerzburg",
+      "name": "Würzburg",
+      "route": "/places/germany/wuerzburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7939,
+        "lon": 9.9293
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Würzburg",
+        "de": "Würzburg",
+        "en": "Würzburg",
+        "es": "Würzburg",
+        "fr": "Würzburg",
+        "it": "Würzburg",
+        "nl": "Würzburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
