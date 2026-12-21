@@ -1554,7 +1554,7 @@ První společně potvrzené destinace v pořadí výroby:
 1546. Kloster Banz – bývalé benediktinské opatství nad údolím Mohanu, mimořádný barokní klášterní komplex — HOTOVO
 1547. Staffelberg – výrazná stolová hora nad Bad Staffelsteinem, významné keltské archeologické naleziště a přírodní vyhlídková dominanta — PSČ
 1548. Kleinziegenfelder Tal – malebné vápencové údolí s výraznými skalními útvary, loukami a přírodními scenériemi franského Jury — PSČ
-1549. Wunsiedel – historické okresní město s klasicistním centrem, stopami středověkého opevnění a kulturním odkazem Jeana Paula
+1549. Wunsiedel – historické okresní město s klasicistním centrem, stopami středověkého opevnění a kulturním odkazem Jeana Paula — HOTOVO
 1550. Marktredwitz – historické město Egerlandu s výrazným náměstím, starou radnicí a tradicí obchodního pohraničního sídla — PSČ
 1551. Selb – město porcelánu s osobitou průmyslovou architekturou, porcelánovým uměním ve veřejném prostoru a designovým dědictvím — PSČ
 1552. Arzberg – historické město s pozoruhodnou opevněnou Kirchenburg a kulturní krajinou údolí Röslau — PSČ
