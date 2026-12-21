@@ -108,6 +108,7 @@ const loaders = {
   "de-schloss-herrenchiemsee-herreninsel": () => import("../../data/geography/local-relations/de-schloss-herrenchiemsee-herreninsel.json", { with: { type: "json" } }),
   "de-schloss-nymphenburg": () => import("../../data/geography/local-relations/de-schloss-nymphenburg.json", { with: { type: "json" } }),
   "de-schloss-weissenstein-pommersfelden": () => import("../../data/geography/local-relations/de-schloss-weissenstein-pommersfelden.json", { with: { type: "json" } }),
+  "de-veste-coburg": () => import("../../data/geography/local-relations/de-veste-coburg.json", { with: { type: "json" } }),
   "de-weihenstephan": () => import("../../data/geography/local-relations/de-weihenstephan.json", { with: { type: "json" } }),
   "it-castel-sant-angelo": () => import("../../data/geography/local-relations/it-castel-sant-angelo.json", { with: { type: "json" } }),
   "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { with: { type: "json" } }),

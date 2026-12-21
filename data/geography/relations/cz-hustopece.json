@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 10
-      },
-      {
         "id": "cz-zidlochovice",
         "name": "Židlochovice",
         "route": "/places/czechia/zidlochovice",
@@ -65,17 +57,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "de": [
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 10
-      },
       {
         "id": "cz-zidlochovice",
         "name": "Seelowitz",
@@ -131,17 +123,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "en": [
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 10
-      },
       {
         "id": "cz-zidlochovice",
         "name": "Židlochovice",
@@ -197,17 +189,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "es": [
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 10
-      },
       {
         "id": "cz-zidlochovice",
         "name": "Židlochovice",
@@ -263,17 +255,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "fr": [
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 10
-      },
       {
         "id": "cz-zidlochovice",
         "name": "Židlochovice",
@@ -329,17 +321,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "it": [
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 10
-      },
       {
         "id": "cz-zidlochovice",
         "name": "Židlochovice",
@@ -395,17 +387,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "nl": [
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 10
-      },
       {
         "id": "cz-zidlochovice",
         "name": "Židlochovice",
@@ -461,6 +453,14 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ]
   }

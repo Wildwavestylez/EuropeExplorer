@@ -27,14 +27,6 @@
         "distance_km": 22
       },
       {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 25
-      },
-      {
         "id": "at-hollabrunn",
         "name": "Hollabrunn",
         "route": "/places/austria/hollabrunn",
@@ -65,6 +57,14 @@
         "country_code": "CZ",
         "type": "destination_cluster",
         "distance_km": 32
+      },
+      {
+        "id": "at-retz",
+        "name": "Retz",
+        "route": "/places/austria/retz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "de": [
@@ -91,14 +91,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 25
       },
       {
         "id": "at-hollabrunn",
@@ -131,6 +123,14 @@
         "country_code": "CZ",
         "type": "destination_cluster",
         "distance_km": 32
+      },
+      {
+        "id": "at-retz",
+        "name": "Retz",
+        "route": "/places/austria/retz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "en": [
@@ -157,14 +157,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 25
       },
       {
         "id": "at-hollabrunn",
@@ -197,6 +189,14 @@
         "country_code": "CZ",
         "type": "destination_cluster",
         "distance_km": 32
+      },
+      {
+        "id": "at-retz",
+        "name": "Retz",
+        "route": "/places/austria/retz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "es": [
@@ -223,14 +223,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 25
       },
       {
         "id": "at-hollabrunn",
@@ -263,6 +255,14 @@
         "country_code": "CZ",
         "type": "destination_cluster",
         "distance_km": 32
+      },
+      {
+        "id": "at-retz",
+        "name": "Retz",
+        "route": "/places/austria/retz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "fr": [
@@ -289,14 +289,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 25
       },
       {
         "id": "at-hollabrunn",
@@ -329,6 +321,14 @@
         "country_code": "CZ",
         "type": "destination_cluster",
         "distance_km": 32
+      },
+      {
+        "id": "at-retz",
+        "name": "Retz",
+        "route": "/places/austria/retz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "it": [
@@ -355,14 +355,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 25
       },
       {
         "id": "at-hollabrunn",
@@ -395,6 +387,14 @@
         "country_code": "CZ",
         "type": "destination_cluster",
         "distance_km": 32
+      },
+      {
+        "id": "at-retz",
+        "name": "Retz",
+        "route": "/places/austria/retz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "nl": [
@@ -421,14 +421,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "cz-palava",
-        "name": "Pálava",
-        "route": "/places/czechia/palava",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 25
       },
       {
         "id": "at-hollabrunn",
@@ -460,6 +452,14 @@
         "route": "/places/czechia/lednicko-valticky-areal",
         "country_code": "CZ",
         "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "at-retz",
+        "name": "Retz",
+        "route": "/places/austria/retz",
+        "country_code": "AT",
+        "type": "city",
         "distance_km": 32
       }
     ]
