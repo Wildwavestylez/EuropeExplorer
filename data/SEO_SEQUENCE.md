@@ -1635,7 +1635,7 @@ První společně potvrzené destinace v pořadí výroby:
 1628. Aichach – Kreisstadt Landkreis Aichach-Friedberg, historické město a správní centrum severovýchodní části Augsburgu — HOTOVO
 1629. Friedberg – největší město okresu, historické bavorské město s hradem a starým centrem — HOTOVO
 1630. Mering – významné a populačně třetí město okresu, rychle rostoucí sídlo v augsburské aglomeraci — PSČ
-1631. Augsburg – samostatné statutární město, správní a kulturní centrum Schwaben, historické město s římskými kořeny a památkami UNESCO
+1631. Augsburg – samostatné statutární město, správní a kulturní centrum Schwaben, historické město s římskými kořeny a památkami UNESCO — HOTOVO
 1632. Königsbrunn – největší město Landkreis Augsburg, významné sídlo jižně od Augsburgu v metropolitní oblasti
 1633. Gersthofen – druhé největší město okresu, průmyslové a regionální centrum severozápadně od Augsburgu
 1634. Dillingen an der Donau – Kreisstadt Landkreis Dillingen, historické město na Dunaji a správní centrum regionu
