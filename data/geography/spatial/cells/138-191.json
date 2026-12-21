@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-aichach",
+      "name": "Aichach",
+      "route": "/places/germany/aichach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.459687,
+        "lon": 11.131483
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aichach",
+        "de": "Aichach",
+        "en": "Aichach",
+        "es": "Aichach",
+        "fr": "Aichach",
+        "it": "Aichach",
+        "nl": "Aichach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-dachau",
       "name": "Dachau",
       "route": "/places/germany/dachau",

@@ -8,6 +8,161 @@
   },
   "destinations": [
     {
+      "id": "de-augsburg",
+      "name": "Augsburg",
+      "route": "/places/germany/augsburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3686,
+        "lon": 10.897
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Augsburg",
+        "de": "Augsburg",
+        "en": "Augsburg",
+        "es": "Augsburg",
+        "fr": "Augsburg",
+        "it": "Augsburg",
+        "nl": "Augsburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-dillingen-an-der-donau",
+      "name": "Dillingen an der Donau",
+      "route": "/places/germany/dillingen-an-der-donau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5816,
+        "lon": 10.4952
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dillingen an der Donau",
+        "de": "Dillingen an der Donau",
+        "en": "Dillingen an der Donau",
+        "es": "Dillingen an der Donau",
+        "fr": "Dillingen an der Donau",
+        "it": "Dillingen an der Donau",
+        "nl": "Dillingen an der Donau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-friedberg",
+      "name": "Friedberg",
+      "route": "/places/germany/friedberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3552,
+        "lon": 10.9784
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedberg",
+        "de": "Friedberg",
+        "en": "Friedberg",
+        "es": "Friedberg",
+        "fr": "Friedberg",
+        "it": "Friedberg",
+        "nl": "Friedberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-gersthofen",
+      "name": "Gersthofen",
+      "route": "/places/germany/gersthofen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.417,
+        "lon": 10.8792
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gersthofen",
+        "de": "Gersthofen",
+        "en": "Gersthofen",
+        "es": "Gersthofen",
+        "fr": "Gersthofen",
+        "it": "Gersthofen",
+        "nl": "Gersthofen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-koenigsbrunn",
+      "name": "Königsbrunn",
+      "route": "/places/germany/koenigsbrunn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2697,
+        "lon": 10.891
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Königsbrunn",
+        "de": "Königsbrunn",
+        "en": "Königsbrunn",
+        "es": "Königsbrunn",
+        "fr": "Königsbrunn",
+        "it": "Königsbrunn",
+        "nl": "Königsbrunn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-landsberg-am-lech",
       "name": "Landsberg am Lech",
       "route": "/places/germany/landsberg-am-lech",
