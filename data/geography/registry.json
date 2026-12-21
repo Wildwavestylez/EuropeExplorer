@@ -1,5 +1,5 @@
 {
-  "registry_version": 1347,
+  "registry_version": 1348,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -38565,6 +38565,45 @@
         "https://commons.wikimedia.org/wiki/File:Ansbach,_Residenz-003.jpg"
       ],
       "editorial_notes": "Historische Residenzstadt Mittelfrankens und ehemalige Hauptstadt des Markgraftums Brandenburg-Ansbach, Sitz der Hohenzollern-Markgrafen ab dem 14. Jahrhundert. Über 1.250 Jahre Stadtgeschichte, früher Onolzbach. Residenz aus mittelalterlichem Kern, Umbau zur Barockresidenz 1705–1730, repräsentative Innenräume überwiegend 1734–1745 unter Leopoldo Retti, 27 Prunkräume. St. Gumbertus mit Klostertradition ab 748, gotischen Teilen, barockem Saalbau Retti 1736–1738, Fürstengruft. Hofgarten mit Orangerie, durch Karl Friedrich von Zocha errichtet und französisch inspiriert. Ansbach verbunden mit Simon Marius und Kaspar Hauser; kulturelle Veranstaltungen Rokoko-Festspiele und Bachwoche. Map center 49.3009,10.5717 zoom 16. Hero photo Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Quellen: offizieller Tourismus Ansbach, Wikimedia Commons."
+    },
+    {
+      "id": "de-aschaffenburg",
+      "name": "Aschaffenburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/aschaffenburg",
+      "source_file": "seo-pages/places/germany/aschaffenburg.js",
+      "coordinates": {
+        "lat": 49.9778,
+        "lon": 9.1528
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aschaffenburg",
+        "de": "Aschaffenburg",
+        "en": "Aschaffenburg",
+        "es": "Aschaffenburg",
+        "fr": "Aschaffenburg",
+        "it": "Aschaffenburg",
+        "nl": "Aschaffenburg"
+      },
+      "editorial_summary": "Historische Mainstadt in Unterfranken mit Schloss Johannisburg aus rotem Sandstein, dem Pompejanum und einer Altstadt zwischen Residenzgeschichte und Flussufer.",
+      "source_notes": "Bayerische Schlösserverwaltung, Schloss Johannisburg history and official Aschaffenburg city portrait; Wikimedia Commons image File:Schloss Johannisburg Aschaffenburg 2025-02-23 02.jpg by Leonhard Lenz, CC0 1.0."
     },
     {
       "id": "de-asamkirche",
