@@ -1645,7 +1645,7 @@ První společně potvrzené destinace v pořadí výroby:
 1638. Krumbach (Schwaben) – druhé největší město okresu, významné obchodní a kulturní centrum v údolí Kammel — HOTOVO
 1639. Burgau – třetí největší město okresu, historické centrum na řece Mindel s regionálním významem — PSČ
 1640. Lindau (Bodensee) – Kreisstadt Landkreis Lindau, ostrovní historické město u Bodamského jezera s přístavem a významnou turistickou tradicí — HOTOVO
-1641. Lindenberg im Allgäu – největší město okresu na pevnině, horské a regionální centrum Westallgäu
+1641. Lindenberg im Allgäu – největší město okresu na pevnině, horské a regionální centrum Westallgäu — HOTOVO
 1642. Wasserburg (Bodensee) – malebné jezerní městečko na poloostrově, významná turistická destinace Bodamského jezera — PSČ
 1643. Neu-Ulm – Große Kreisstadt a správní sídlo Landkreis Neu-Ulm, město na Dunaji naproti Ulmu a významné hospodářské centrum
 1644. Illertissen – druhé největší město okresu, historické centrum na Illeru a významné regionální sídlo
