@@ -1,7 +1,7 @@
 {
-  "registry_version": 1383,
+  "registry_version": 1384,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "supported_languages": [
     "cs",
     "de",
@@ -58529,6 +58529,57 @@
         "https://commons.wikimedia.org/wiki/File:Landappbw_406827_1818_Schloss_G%C3%B6ppingen.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Göppingen and independent city landing page, global discovery scope. City in Filstal with a distinct regular Neoclassical old-town plan rebuilt after the 1782 fire. Renaissance palace built 1550–1568 for Duke Christoph of Württemberg. Hohenstaufen above the city: ancestral Staufer castle built c.1070 and destroyed in 1525; Barbarossa stay documented 1181. Official historic walk has 12 stations including Rathaus, Adelberger Kornhaus, Oberhofenkirche, Synagogenplatz, Marstall, palace, Stadtkirche and Museum im Storchen. Industrial heritage includes Märklin and Schuler. Map centre at Renaissance palace, 48.705524,9.651435, zoom 17. Hero photo: Landappbw 406827 1818 Schloss Göppingen.jpg by wkrauth, CC0."
+    },
+    {
+      "id": "de-geislingen-an-der-steige",
+      "name": "Geislingen an der Steige",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/geislingen-an-der-steige",
+      "source_file": "seo-pages/places/germany/geislingen-an-der-steige.js",
+      "coordinates": {
+        "lat": 48.61438,
+        "lon": 9.84348
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geislingen an der Steige",
+        "de": "Geislingen an der Steige",
+        "en": "Geislingen an der Steige",
+        "es": "Geislingen an der Steige",
+        "fr": "Geislingen an der Steige",
+        "it": "Geislingen an der Steige",
+        "nl": "Geislingen an der Steige"
+      },
+      "aliases": [
+        "Geislingen an der Steige, Baden-Württemberg",
+        "Geislingen an der Steige, Germany",
+        "Geislingen/Steige",
+        "Fünftälerstadt"
+      ],
+      "sources": [
+        "https://www.geislingen.de/de/gaeste/stadtportrait/geschichte/gruendung-bis-1300/",
+        "https://www.geislingen.de/de/gaeste/tourismus-freizeit/sehenswertes",
+        "https://www.geislingen.de/de/gaeste/stadtportrait/geschichte/1300-bis-neuzeit/",
+        "https://www.geislingen.de/de/gaeste/stadtportrait/fuenftaelerstadt/urspruenglich",
+        "https://commons.wikimedia.org/wiki/File:Burgruine_Helfenstein.jpg"
+      ],
+      "editorial_notes": "Second-largest city in Landkreis Göppingen and independent city destination in the global discovery network. The Counts of Helfenstein built Castle Helfenstein around 1100 and laid out the town below it in the first half of the 13th century. Historic centre retains the street market, medieval town layout, timber-framed houses, Old Town Hall and Stadtschloss; Alte Bau granary dates from c.1445, Alte Zoll from 1495. Geislingen belonged to the Imperial City of Ulm from 1396 to 1802. Railway across the Geislinger Steige was built 1847–1850 and drove industrialization from 1850; Daniel Straub established a plaque factory in 1853, later Straub & Schweizer and WMF in 1880. The city is known as Fünftälerstadt (Upper/Middle Fils, Rohrach, Eyb and Längen valleys). Map point at Altes Rathaus / historic street market: 48.61438,9.84348, zoom 16. Hero photo: Burgruine Helfenstein.jpg by Ödenturm, CC BY-SA 4.0."
     }
   ],
   "version": 1287
