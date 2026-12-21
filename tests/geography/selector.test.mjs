@@ -434,3 +434,23 @@ test('static SEO generation changes run focused nearest-eight tests and producti
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
 })
+
+test('legacy Germany landing pages use focused route checks without unrelated local discovery smoke tests', () => {
+  const page = selectTestPlan(['seo-pages/places/germany/sindelfingen.js'])
+  assert.deepEqual(page.contractSlugs, ['/places/germany/sindelfingen'])
+  assert.ok(page.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(page.tests.includes('destination-discovery.test.mjs'), false)
+  assert.equal(page.tests.includes('pages-functions-relations.test.mjs'), false)
+
+  const localShard = selectTestPlan(['data/geography/local-relations/de-burg-zu-burghausen.json'])
+  assert.equal(localShard.tests.includes('destination-discovery.test.mjs'), false)
+  assert.equal(localShard.tests.includes('pages-functions-relations.test.mjs'), false)
+})
+
+test('global relation loader changes select relation runtime checks without local-only renderer tests', () => {
+  const plan = selectTestPlan(['functions/_lib/relations-loader.js'])
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), false)
+  assert.equal(plan.runBuild, true)
+})
