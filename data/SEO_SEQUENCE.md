@@ -1639,7 +1639,7 @@ První společně potvrzené destinace v pořadí výroby:
 1632. Königsbrunn – největší město Landkreis Augsburg, významné sídlo jižně od Augsburgu v metropolitní oblasti — HOTOVO
 1633. Gersthofen – druhé největší město okresu, průmyslové a regionální centrum severozápadně od Augsburgu — HOTOVO
 1634. Dillingen an der Donau – Kreisstadt Landkreis Dillingen, historické město na Dunaji a správní centrum regionu — HOTOVO
-1635. Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu
+1635. Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu — HOTOVO
 1636. Höchstädt an der Donau – historické město na Dunaji, významné regionální centrum s dědictvím bitvy u Höchstädtu — PSČ
 1637. Günzburg – Große Kreisstadt a správní sídlo Landkreis Günzburg, historické město na Dunaji a známé rodinnou atrakcí Legoland Deutschland v okolí
 1638. Krumbach (Schwaben) – druhé největší město okresu, významné obchodní a kulturní centrum v údolí Kammel
