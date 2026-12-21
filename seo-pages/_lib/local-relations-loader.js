@@ -153,6 +153,7 @@ const loaders = {
   "sk-premonstratsky-klaster-jasov": () => import("../../data/geography/local-relations/sk-premonstratsky-klaster-jasov.json", { with: { type: "json" } }),
   "sk-turniansky-hrad": () => import("../../data/geography/local-relations/sk-turniansky-hrad.json", { with: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { with: { type: "json" } }),
+  "de-luisenburg-felsenlabyrinth": () => import("../../data/geography/local-relations/de-luisenburg-felsenlabyrinth.json", { with: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {
