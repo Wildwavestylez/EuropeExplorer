@@ -1539,7 +1539,7 @@ První společně potvrzené destinace v pořadí výroby:
 1531. Thurnau – historický tržní městys s dochovaným centrem, zámeckým areálem a významným sakrálním dědictvím — PSČ
 1532. Stadtsteinach – historické město v údolí Steinach s městským dědictvím a vazbou na okolní přírodní krajinu — PSČ
 1533. Neudrossenfeld – historická obec s markraběcím zámeckým areálem a barokní zahradní architekturou — PSČ
-1534. Plassenburg Kulmbach – mohutná renesanční pevnost Hohenzollernů nad městem Kulmbach, významná památka německých dějin
+1534. Plassenburg Kulmbach – mohutná renesanční pevnost Hohenzollernů nad městem Kulmbach, významná památka německých dějin — HOTOVO
 1535. Schloss Thurnau – rozsáhlý historický zámecký komplex s nádvořími a unikátním krytým mostem ke kostelu — PSČ
 1536. Burg Zwernitz – středověký hrad na dolomitové skále u Wonsees, písemně doložený již v roce 1156 — PSČ
 1537. Wallfahrtsbasilika Marienweiher – významný mariánský poutní kostel a historické poutní místo v Marktleugastu — PSČ
