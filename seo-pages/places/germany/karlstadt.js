@@ -131,7 +131,6 @@ const T={
     "story": "Karlstadt werd rond 1200 door de Würzburgse bisschop Konrad von Querfurt gesticht als versterkte stad aan de Main. Het schaakbordachtige stratenplan, vanaf het begin ontworpen, is in de historische binnenstad nog herkenbaar. De stadsmuur was in 1304 voltooid en herinnert eraan hoe Karlstadt handelsroutes en zijn regionale positie beschermde. Aan het marktplein staat het gotische stadhuis uit 1422 met trapgevels en een buitentrap naar het plein. Vlakbij ligt de parochiekerk St. Andreas met romaanse westtoren en gotische hallenkerk. Tijdens de Duitse Boerenoorlog van 1525 werd de Karlsburg aan de overkant van de Main verwoest. De ruïne biedt een uitzicht over de oude stad en het rivierdal. Karlstadt verenigt middeleeuwse stadsplanning, wijnbouwtraditie en het landschap van Neder-Franken."
   }
 }
-}
 export async function onRequest({request}) {
  const url=new URL(request.url),lang=url.pathname.split('/')[1]
  if(!SUPPORTED.includes(lang))return new Response('Not found',{status:404})
