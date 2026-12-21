@@ -1,5 +1,5 @@
 {
-  "registry_version": 1366,
+  "registry_version": 1367,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57133,6 +57133,58 @@
         "https://commons.wikimedia.org/wiki/File:Rathaus_Aichach_%2723.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Landkreis Aichach-Friedberg v Bavorsku. Aichach je úzce spojeno s Wittelsbachy: jejich rodová pevnost Wittelsbach byla poprvé zmíněna 1115, město se rozvíjelo od počátku 13. století a Ludvík Bavorský mu udělil městská privilegia 1347. Stadtplatz sleduje starou obchodní cestu Augsburg–Regensburg, barokní radnice byla postavena 1705–1706, městské brány připomínají opevnění a Untere Tor hostí Wittelsbacher Museum. Nedaleký vodní zámek Unterwittelsbach (Sisi-Schloss) byl loveckým zámkem vévody Maxe v Bavorsku. Reprezentativní mapový bod: historická radnice, 48.459687,11.131483, zoom 16. Hero fotografie Rathaus Aichach '23.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Aichach – Geschichte, Sehenswürdigkeiten und Museen, Stadtführungen; Wikimedia Commons – Rathaus Aichach '23.jpg."
+    },
+    {
+      "id": "de-friedberg",
+      "name": "Friedberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/friedberg",
+      "source_file": "seo-pages/places/germany/friedberg.js",
+      "coordinates": {
+        "lat": 48.3552,
+        "lon": 10.9784
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedberg",
+        "de": "Friedberg",
+        "en": "Friedberg",
+        "es": "Friedberg",
+        "fr": "Friedberg",
+        "it": "Friedberg",
+        "nl": "Friedberg"
+      },
+      "aliases": [
+        "Friedberg",
+        "Friedberg (Bayern)",
+        "Friedberg, Bavaria",
+        "Friedberg, Swabia",
+        "Friedberg, Germany"
+      ],
+      "sources": [
+        "https://www.friedberg.de/kultur-tourismus/",
+        "https://www.friedberg.de/kultur-tourismus/wittelsbacher-schloss-friedberg/",
+        "https://www.friedberg.de/kultur-tourismus/tourismus/friedberg-entdecken/sehenswuerdigkeiten/",
+        "https://wittelsbacherland.de/startseite/staedte-kultur/friedberg/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Friedberg_(Bayern).jpg"
+      ],
+      "editorial_notes": "Historická Kreisstadt Landkreis Aichach-Friedberg v bavorské Švábsko. Město založili 1264 vévoda Ludvík II. Bavorský a jeho synovec Konradin jako opevněnou plánovanou osadu vůči Augsburgu a u solné cesty. Dochované hradby, Wittelsbacher Schloss (hradní počátky kolem 1257; renesanční přestavba po požáru 1541), muzeum s hodinami a friedbergskou fajánsí, radnice 1673/74 a Marienbrunnen s Mariensäule připomínající mor 1599. V 17.–18. století významné centrum hodinářství a exportu. Festival Friedberger Zeit každé tři roky připomíná tuto éru. Hero Rathaus Friedberg (Bayern).jpg, Henri97, CC0 1.0. Zdroje: Stadt Friedberg, Wittelsbacher Land, Wikimedia Commons."
     }
   ],
   "version": 1281
