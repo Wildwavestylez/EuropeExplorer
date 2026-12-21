@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-oberasbach",
+      "name": "Oberasbach",
+      "route": "/places/germany/oberasbach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4218,
+        "lon": 10.9583
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberasbach",
+        "de": "Oberasbach",
+        "en": "Oberasbach",
+        "es": "Oberasbach",
+        "fr": "Oberasbach",
+        "it": "Oberasbach",
+        "nl": "Oberasbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rothenburg-ob-der-tauber",
       "name": "Rothenburg ob der Tauber",
       "route": "/places/germany/rothenburg-ob-der-tauber",
