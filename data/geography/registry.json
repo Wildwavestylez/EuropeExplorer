@@ -1,5 +1,5 @@
 {
-  "registry_version": 1324,
+  "registry_version": 1325,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54886,6 +54886,59 @@
         "https://commons.wikimedia.org/wiki/File:Rathaus_Bad_Staffelstein.JPG"
       ],
       "editorial_notes": "Historické město v Horních Frankách u Mohanu a lázeňské středisko. První písemná zmínka kolem roku 800; tržní práva 1130. Radnice na Marktplatz byla po požáru 1684 přestavěna 1685–1687, přízemí zachovává středověké zdivo. Matematik Adam Riese se narodil ve Staffelsteinu roku 1492. Vrt z roku 1975 objevil horkou minerální solanku; Obermain Therme otevřely 1986 a status Heilbad město získalo 15. 11. 2001. Regionální krajina Gottesgarten am Obermain zahrnuje baziliku Vierzehnheiligen, klášter Banz a keltské sídliště na Staffelbergu. Reprezentativní mapový bod: historická radnice Marktplatz 1, 50.1013423,11.0002714, zoom 17. Hero photo: Rathaus Bad Staffelstein.JPG, Aarp65, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie města, oficiální tourism portal, Frankenweg, Wikimedia Commons."
+    },
+    {
+      "id": "de-vierzehnheiligen",
+      "name": "Wallfahrtsbasilika Vierzehnheiligen",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/vierzehnheiligen",
+      "source_file": "seo-pages/places/germany/vierzehnheiligen.js",
+      "coordinates": {
+        "lat": 50.115667,
+        "lon": 11.054072
+      },
+      "parent_id": "de-bad-staffelstein",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wallfahrtsbasilika Vierzehnheiligen",
+        "de": "Wallfahrtsbasilika Vierzehnheiligen",
+        "en": "Wallfahrtsbasilika Vierzehnheiligen",
+        "es": "Wallfahrtsbasilika Vierzehnheiligen",
+        "fr": "Wallfahrtsbasilika Vierzehnheiligen",
+        "it": "Wallfahrtsbasilika Vierzehnheiligen",
+        "nl": "Wallfahrtsbasilika Vierzehnheiligen"
+      },
+      "aliases": [
+        "Basilika Vierzehnheiligen",
+        "Vierzehnheiligen Basilica",
+        "Wallfahrtskirche Vierzehnheiligen",
+        "Pilgrimage Basilica of Vierzehnheiligen",
+        "Vierzehnheiligen bei Bad Staffelstein"
+      ],
+      "sources": [
+        "https://vierzehnheiligen.de/basilika/geschichte/",
+        "https://glauben.erzbistum-bamberg.de/wallfahrtsorte/wallfahrtsorte/vierzehnheiligen",
+        "https://marienwallfahrtsorte.erzbistum-bamberg.de/oberes-maintal/grundfeld-wallfahrtsbasilika-vierzehnheiligen/index.html",
+        "https://commons.wikimedia.org/wiki/File:Basilika_Vierzehnheiligen,_Meisterwerk_des_fr%C3%A4nkischen_Barocks.jpg"
+      ],
+      "editorial_notes": "Samostatná poutní bazilika u Bad Staffelsteinu, součást místního landmark clusteru, nikoli globální městská destinace. Poutní tradice vychází z vidění langheimského pastýře Hermanna Leichta v letech 1445–1446; kaple na místě vznikla 1448. Základní kámen dnešní baziliky položen 23. 4. 1743 podle projektu Balthasara Neumanna; vysvěcena 14. 9. 1772 po 29 letech stavby. Gnadenaltar na místě údajného zjevení vytvořil Michael Küchel, výzdobu a štuky Johann Michael Feichtmayr, fresky Giuseppe Appiani. Titul Basilica minor získala roku 1897. Reprezentativní bod 50.115667,11.054072, zoom 17. Hero photo: Basilika Vierzehnheiligen, Meisterwerk des fränkischen Barocks.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie baziliky; Arcidiecéze Bamberg; Wikimedia Commons."
     }
   ],
   "version": 1274
