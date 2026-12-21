@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-nuernberg",
+      "name": "Nürnberg",
+      "route": "/places/germany/nuernberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4521,
+        "lon": 11.0767
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Norimberk",
+        "de": "Nürnberg",
+        "en": "Nuremberg",
+        "es": "Núremberg",
+        "fr": "Nuremberg",
+        "it": "Norimberga",
+        "nl": "Neurenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-sulzbach-rosenberg",
       "name": "Sulzbach-Rosenberg",
       "route": "/places/germany/sulzbach-rosenberg",
