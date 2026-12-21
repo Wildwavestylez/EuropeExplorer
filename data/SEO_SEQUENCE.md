@@ -1525,7 +1525,7 @@ První společně potvrzené destinace v pořadí výroby:
 1517. St. Lorenzkirche Hof – nejstarší kostel města, písemně doložený již ve 13. století — PSČ
 1518. Theater Hof – významná divadelní a kulturní instituce města s vlastním historickým příběhem — PSČ
 1519. Bürgerpark Theresienstein Hof – rozsáhlý historický městský park s krajinářskou a zahradní hodnotou — PSČ
-1520. Kronach – historické okresní město s mimořádně zachovalým centrem, rodiště malíře Lucase Cranacha staršího — BLOKOVÁNO (čeká na cílené CI a kontrolu geografického shardu)
+1520. Kronach – historické okresní město s mimořádně zachovalým centrem, rodiště malíře Lucase Cranacha staršího — HOTOVO
 1521. Ludwigsstadt – historické pohraniční město na severu Frankenwaldu s tradičním centrem a železniční historií — PSČ
 1522. Mitwitz – historický tržní městys s výraznou šlechtickou historií a vodním zámkem — PSČ
 1523. Küps – historický tržní městys s pozoruhodným souborem šlechtických sídel a zámků — PSČ
