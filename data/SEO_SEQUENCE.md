@@ -1546,7 +1546,7 @@ První společně potvrzené destinace v pořadí výroby:
 1538. Ehemaliges Zisterzienserkloster Himmelkron – bývalý cisterciácký klášter s pozdně gotickým chórem a mimořádnou sochařskou výzdobou — PSČ
 1539. Schloss und Terrassengärten Neudrossenfeld – historický zámecký areál s barokními terasovými zahradami a markraběcí historií — PSČ
 1540. Steinachklamm – výrazná přírodní soutěska řeky Steinach a geologicky cenná přírodní památka u Stadtsteinachu — PSČ
-1541. Lichtenfels – historické okresní město Horních Frank, známé košíkářskou tradicí, zachovalým centrem a barokní radnicí
+1541. Lichtenfels – historické okresní město Horních Frank, známé košíkářskou tradicí, zachovalým centrem a barokní radnicí — HOTOVO
 1542. Bad Staffelstein – historické lázeňské město v údolí Mohanu, obklopené významnými poutními, klášterními a přírodními památkami
 1543. Weismain – historické městečko na okraji franského Jury s tradičním centrem a vazbou na krajinu Kleinziegenfelder Tal — PSČ
 1544. Burgkunstadt – historické město na Mohanu s tradičním centrem, radnicí a dlouhou obchodní a řemeslnou minulostí — PSČ
