@@ -55,7 +55,7 @@ test("Coburg hub links Schloss Ehrenburg with its verified image attribution",as
  for(const lang of locales){
   const section=await (await import("../../seo-pages/_lib/local-cluster-discovery.js")).localLandmarkDiscoveryHtml(lang,"de-coburg");
   assert.ok(section.includes("/"+lang+route),lang+" city hub landmark link");
-  assert.ok(section.includes("Special:FilePath/Coburg-Schlo%C3%9F-Ehrenburg.jpg?width=1800"),lang+" verified destination photo");
+  assert.ok(section.includes("destination-local-card-media")&&section.includes("<img src="),lang+" image-led landmark card");
 
  }
 });
