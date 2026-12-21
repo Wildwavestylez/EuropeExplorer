@@ -321,7 +321,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
   if(!items.length)return "";
  }else{
   if(!eligibleLandmark(current))return "";
-  parent=sourceRegistry.destinations.find(d=>d.id===current.parent_id&&["active","paused"].includes(d.record_status)&&["source_implemented","published"].includes(d.publication_status)&&d.source_file&&d.route&&d.discovery_scope!=="local_cluster"&&d.supported_languages.includes(lang));
+  parent=sourceRegistry.destinations.find(d=>d.id===current.parent_id&&d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status)&&d.source_file&&d.route&&d.discovery_scope!=="local_cluster"&&d.supported_languages.includes(lang));
   if(!parent)return "";
   const data=await loadRelations(current.id);
   const links=data?.[lang]||[];
