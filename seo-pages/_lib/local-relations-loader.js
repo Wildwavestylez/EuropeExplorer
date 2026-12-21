@@ -66,7 +66,6 @@ const loaders = {
   "ch-verkehrshaus": () => import("../../data/geography/local-relations/ch-verkehrshaus.json", { with: { type: "json" } }),
   "ch-vierwaldstaettersee": () => import("../../data/geography/local-relations/ch-vierwaldstaettersee.json", { with: { type: "json" } }),
   "ch-zytglogge": () => import("../../data/geography/local-relations/ch-zytglogge.json", { with: { type: "json" } }),
-  "cz-jaromerice-zamek": () => import("../../data/geography/local-relations/cz-jaromerice-zamek.json", { with: { type: "json" } }),
   "cz-prague-castle": () => import("../../data/geography/local-relations/cz-prague-castle.json", { with: { type: "json" } }),
   "cz-prague-charles-bridge": () => import("../../data/geography/local-relations/cz-prague-charles-bridge.json", { with: { type: "json" } }),
   "cz-prague-klementinum": () => import("../../data/geography/local-relations/cz-prague-klementinum.json", { with: { type: "json" } }),
