@@ -29,7 +29,7 @@ test("Bad Staffelstein is registered as a global city destination with seven loc
 });
 
 test("Bad Staffelstein photo source and editorial references are present in registry",()=>{
- assert.ok(destination.sources.includes("https://commons.wikimedia.org/wiki/File:Bad Staffelstein_Ofr_-_Marktplatz_1_-_Rathaus.jpg"));
+ assert.ok(destination.sources.includes("https://commons.wikimedia.org/wiki/File:Rathaus_Bad_Staffelstein.JPG"));
  assert.match(destination.editorial_notes,/Aarp65/);
  assert.match(destination.editorial_notes,/CC BY-SA 3\.0/);
 });
