@@ -1602,7 +1602,7 @@ První společně potvrzené destinace v pořadí výroby:
 1595. Hilpoltstein – druhé největší další město okresu, historické město s hradem a dochovaným centrem — PSČ
 1596. Schwabach – samostatné statutární město jižně od Norimberku, historické centrum s tradicí zpracování zlata a významnou městskou historií — HOTOVO
 1597. Weißenburg in Bayern – Kreisstadt Landkreis Weißenburg-Gunzenhausen, historické centrum s římským dědictvím, městskými hradbami a významnou regionální rolí — HOTOVO
-1598. Gunzenhausen – druhé největší město okresu, historické centrum na okraji Fränkisches Seenland a významná turistická základna
+1598. Gunzenhausen – druhé největší město okresu, historické centrum na okraji Fränkisches Seenland a významná turistická základna — HOTOVO
 1599. Treuchtlingen – třetí největší město okresu, historické sídlo v údolí Altmühl a důležitý železniční i turistický uzel — PSČ
 1600. Aschaffenburg – Kreisstadt Landkreis Aschaffenburg, historické město na Mohanu a významné centrum Bayerischer Untermain
 1601. Alzenau – největší další město Landkreis Aschaffenburg, historické centrum pod pohořím Spessart a významné sídlo v oblasti Kahlgrund
