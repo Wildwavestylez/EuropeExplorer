@@ -1481,7 +1481,7 @@ První společně potvrzené destinace v pořadí výroby:
 1472. Weidenberg – tržní obec se zachovalou historickou horní částí, tradičními domy a markraběcími stopami — PSČ
 1473. Burg Pottenstein – středověký hrad nad městem, spojený také s pobytem svaté Alžběty Durynské — PSČ
 1474. Burg Rabenstein – výrazný hradní areál nad údolím Ailsbachu s dlouhou šlechtickou historií — PSČ
-1475. Coburg – hlavní městská landing page samostatného statutárního města Horních Frank, s vévodskou historií, historickým centrem a mimořádným souborem památek
+1475. Coburg – hlavní městská landing page samostatného statutárního města Horních Frank, s vévodskou historií, historickým centrem a mimořádným souborem památek — HOTOVO
 1476. Veste Coburg – samostatná SEO podstránka Coburgu; monumentální středověká pevnost a jedna z nejvýznamnějších hradních dominant Frank
 1477. Schloss Ehrenburg – samostatná SEO podstránka Coburgu; bývalá vévodská rezidence s výraznou novogotickou fasádou a bohatou panovnickou historií
 1478. Schloss Callenberg – samostatná SEO podstránka Coburgu; historické vévodské sídlo spojené s rodem Sachsen-Coburg und Gotha — PSČ
