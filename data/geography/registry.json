@@ -1,5 +1,5 @@
 {
-  "registry_version": 1368,
+  "registry_version": 1369,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57393,6 +57393,61 @@
         "https://commons.wikimedia.org/wiki/File:Dillingen_a.d._Donau_Mitteltor_01.jpg"
       ],
       "editorial_notes": "Große Kreisstadt a správní sídlo Landkreis Dillingen v Bayerisch-Schwaben, na Dunaji. Místo „Dilinga“ je poprvé písemně doloženo 973; 1258 připadlo Hochstift Augsburg a do sekularizace 1802 bylo rezidencí knížecích biskupů. Historické centrum: zámek na středověkých základech, Königstraße, radnice kolem 1500, poslední dochovaná městská brána Mitteltorturm (cca 1230; 32 m; dnešní podoba po požáru 1753), Basilika St. Peter dokončená 1628, bývalá jezuitská univerzita a Goldener Saal s rokoko freskami a štukem kolem 1740. Dillingen souvisí se Sebastianem Kneippem, který zde studoval, a Wilhelmem Bauerem, zdejším rodákem a průkopníkem ponorky. Centrum/map point 48.5816,10.4952; map zoom 16. Hero Mitteltorturm, Harald Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Dillingen, Dillinger Land, Bayerisch-Schwaben, Erlebe Bayern a Wikimedia Commons. Editorialní příběh zdůrazňuje rezidenční univerzitní dědictví a historickou bránu."
+    },
+    {
+      "id": "de-lauingen-donau",
+      "name": "Lauingen (Donau)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lauingen-donau",
+      "source_file": "seo-pages/places/germany/lauingen-donau.js",
+      "coordinates": {
+        "lat": 48.5676,
+        "lon": 10.4286
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lauingen (Donau)",
+        "de": "Lauingen (Donau)",
+        "en": "Lauingen (Donau)",
+        "es": "Lauingen (Donau)",
+        "fr": "Lauingen (Donau)",
+        "it": "Lauingen (Donau)",
+        "nl": "Lauingen (Donau)"
+      },
+      "aliases": [
+        "Lauingen",
+        "Lauingen (Donau)",
+        "Lauingen an der Donau",
+        "Lauingen, Bavaria",
+        "Lauingen, Swabia",
+        "Lauingen, Germany"
+      ],
+      "sources": [
+        "https://www.lauingen.de/stadt/unsere-stadt/geschichte/allgemein",
+        "https://www.lauingen.de/kultur/lauingen-entdecken/rathaus",
+        "https://www.lauingen.de/kultur/lauingen-entdecken/schimmelturm",
+        "https://www.lauingen.de/kultur/lauingen-entdecken/albertus-weg",
+        "https://www.bayerisch-schwaben.de/staedte/lauingen",
+        "https://www.dillingerland.de/region-und-kultur/unsere-orte/lauingen/",
+        "https://commons.wikimedia.org/wiki/File:Lauingen_Schimmelturm.jpg"
+      ],
+      "editorial_notes": "Druhé největší město Landkreis Dillingen, na Dunaji v Bayerisch-Schwaben. Vzniklo z alamanské osady 6./7. století, Staufové je povýšili na město kolem 1150 a podle tradice opevnili za Friedricha Barbarossy. Později druhá rezidence bavorských vévodů, prosperita díky dálkovému obchodu a řemeslům. Historické tržiště s klasistickou radnicí, Albertus-Magnus-Denkmal a 54m Schimmelturm/Hofturm; stavba zahájena 1457, dokončena 1478, malované legendy o bílém koni a užití římských kvádrů z Faimingenu ve spodní stavbě. Albertus Magnus, narozen kolem 1200, významný středověký teolog, filozof a přírodovědec; spojoval Aristotela s křesťanským učením. V městské části Faimingen částečně rekonstruovaný římský Apollo-Grannus-Tempel, známý jako velké římské svatyně severně od Alp. Map center Marktplatz/Rathaus 48.5676,10.4286, zoom 16. Hero Schimmelturm am Marktplatz, Dr. Eugen Lehle, Wikimedia Commons, GFDL 1.2 or later and CC BY-SA 3.0. Zdroje město Lauingen, Bayerisch-Schwaben, Dillinger Land, Wikimedia Commons."
     }
   ],
   "version": 1282
