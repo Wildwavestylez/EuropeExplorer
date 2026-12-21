@@ -1,5 +1,5 @@
 {
-  "registry_version": 1349,
+  "registry_version": 1350,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56216,6 +56216,45 @@
       },
       "editorial_summary": "Nordwestlichste Stadt Bayerns mit spätgotischer Burg der Mainzer Kurfürsten, Weinorten, Kahlgrund und Aussicht vom Hahnenkamm mit Ludwigsturm zwischen Spessart und Mainebene.",
       "source_notes": "Stadt Alzenau official Stadtgeschichte, Stadtportrait and Burg Alzenau pages; Wikimedia Commons File:Alzenau - Burg Alzenau - 2360.jpg by Sven Teschke, CC BY-SA 3.0 DE. Official city portrait also documents the Hahnenkamm and Ludwigsturm viewpoint."
+    },
+    {
+      "id": "de-bad-kissingen",
+      "name": "Bad Kissingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-kissingen",
+      "source_file": "seo-pages/places/germany/bad-kissingen.js",
+      "coordinates": {
+        "lat": 50.1986,
+        "lon": 10.0772
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kissingen",
+        "de": "Bad Kissingen",
+        "en": "Bad Kissingen",
+        "es": "Bad Kissingen",
+        "fr": "Bad Kissingen",
+        "it": "Bad Kissingen",
+        "nl": "Bad Kissingen"
+      },
+      "editorial_summary": "UNESCO Great Spa Towns of Europe: historischer Kurort mit Kurgarten von 1738, Regentenbau, Wandelhalle, Heilquellen, Salinen und Bismarck-Erinnerung.",
+      "source_notes": "Official Great Spa Towns of Europe and Bad Kissingen UNESCO heritage site pages document the Kurgarten (1738), Wandelhalle, Regentenbau, spa history and Bismarck connection; official tourism site confirms UNESCO inscription in 2021. Wikimedia Commons File:Der Regentenbau in Bad Kissingen. 05.jpg by Holger Uwe Schmitt, CC BY-SA 4.0."
     }
   ],
   "version": 1279
