@@ -1,5 +1,5 @@
 {
-  "registry_version": 1327,
+  "registry_version": 1328,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55044,6 +55044,58 @@
         "https://commons.wikimedia.org/wiki/File:Wunsiedel,_Markt_1-001.jpg"
       ],
       "editorial_notes": "Historische Kreisstadt im Fichtelgebirge am Rösla-Tal, unterhalb der Kösseine. Erstnennung 1163, Stadtrecht 1326 und Hohenzollern-Verwaltungs- und Bergbauzentrum. Stadtbrände 1607 und 1731; letzter Großbrand 1834, danach geplanter Wiederaufbau mit breiten geraden Straßen und klassizistischem Marktplatz. Überreste: Koppetentor, Stadtmauerfragmente, Spitalhof, Katharinenberg-Ruine. Jean Paul (Johann Paul Friedrich Richter) wurde 1763 in Wunsiedel geboren; Geburtshaus am Jean-Paul-Platz bei Stadtkirche St. Veit. Luisenburg-Felsenlabyrinth wurde um 1800 erschlossen; Luisenburg-Festspiele seit 1914 professionelle Naturbühne. Map focus: Rathaus/Marktplatz, coordinates 50.03800,12.00423, zoom 17. Hero photo: Wunsiedel, Markt 1-001.jpg by Tilman2007, Wikimedia Commons CC BY-SA 3.0. Sources: Stadt Wunsiedel history, historic tour and Jean Paul pages; Franken Tourismus; Literaturportal Bayern; Wikimedia Commons."
+    },
+    {
+      "id": "de-luisenburg-felsenlabyrinth",
+      "name": "Luisenburg-Felsenlabyrinth",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/luisenburg-felsenlabyrinth",
+      "source_file": "seo-pages/places/germany/luisenburg-felsenlabyrinth.js",
+      "coordinates": {
+        "lat": 50.010528,
+        "lon": 11.994479
+      },
+      "parent_id": "de-wunsiedel",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luisenburg-Felsenlabyrint",
+        "de": "Luisenburg-Felsenlabyrinth",
+        "en": "Luisenburg Rock Labyrinth",
+        "es": "Laberinto rocoso de Luisenburg",
+        "fr": "Labyrinthe rocheux de Luisenburg",
+        "it": "Labirinto roccioso di Luisenburg",
+        "nl": "Rotslabyrint Luisenburg"
+      },
+      "aliases": [
+        "Felsenlabyrinth Luisenburg",
+        "Luisenburg Rock Labyrinth",
+        "Luisenburg",
+        "Luisenburg-Felsenlabyrinth bei Wunsiedel"
+      ],
+      "sources": [
+        "https://www.wunsiedel.de/seite/847734/felsenlabyrinth-luisenburg.html",
+        "https://www.lfu.bayern.de/geologie/bayerns_schoenste_geotope/27/index.htm",
+        "https://www.dggv.de/gotm/das-nationale-geotop-felsenlabyrinth-luisenburg-bei-wunsiedel/",
+        "https://commons.wikimedia.org/wiki/File:1997-05-15-22_Im_Felsenlabyrinth_Luisenburg.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark landing page v lokálním clusteru Wunsiedel, nikoli globální destinace. Luisenburg-Felsenlabyrinth je rozsáhlé žulové blokové moře na severovýchodním svahu Kösseine ve Fichtelgebirge; reprezentativní bod přesně u geotopu 50.010528, 11.994479, zoom 16. Granit vznikl přibližně před 300 miliony let; krajinu formovalo zvětrávání a gravitační svahové procesy. Goethe navštívil Luisenburg roku 1785 a 1820, používal označení labyrint a rozpoznal zvětrávání jako příčinu tvarů. Oblast byla zpřístupňována od konce 18. století jako krajinářská zahrada a je spojena s historickou tradicí open-air divadla. Od 1. února 2026 je podle Bayerisches Landesamt für Umwelt národním přírodním monumentem. Hero fotografie: 1997-05-15-22 Im Felsenlabyrinth Luisenburg.jpg, Stephan van Helden, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Wunsiedel, Bayerisches Landesamt für Umwelt, DGGV, Wikimedia Commons."
     }
   ],
   "version": 1274
