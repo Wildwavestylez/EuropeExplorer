@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-staffelstein",
+      "name": "Bad Staffelstein",
+      "route": "/places/germany/bad-staffelstein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1013423,
+        "lon": 11.0002714
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Staffelstein",
+        "de": "Bad Staffelstein",
+        "en": "Bad Staffelstein",
+        "es": "Bad Staffelstein",
+        "fr": "Bad Staffelstein",
+        "it": "Bad Staffelstein",
+        "nl": "Bad Staffelstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-hof",
       "name": "Hof",
       "route": "/places/germany/hof",
@@ -96,6 +127,37 @@
         "fr": "Kulmbach",
         "it": "Kulmbach",
         "nl": "Kulmbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lichtenfels",
+      "name": "Lichtenfels",
+      "route": "/places/germany/lichtenfels",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.145799,
+        "lon": 11.063377
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lichtenfels",
+        "de": "Lichtenfels",
+        "en": "Lichtenfels",
+        "es": "Lichtenfels",
+        "fr": "Lichtenfels",
+        "it": "Lichtenfels",
+        "nl": "Lichtenfels"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

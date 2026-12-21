@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-ansbach",
+      "name": "Ansbach",
+      "route": "/places/germany/ansbach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3009,
+        "lon": 10.5717
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ansbach",
+        "de": "Ansbach",
+        "en": "Ansbach",
+        "es": "Ansbach",
+        "fr": "Ansbach",
+        "it": "Ansbach",
+        "nl": "Ansbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bamberg",
       "name": "Bamberg",
       "route": "/places/germany/bamberg",
@@ -34,6 +65,99 @@
         "fr": "Bamberg",
         "it": "Bamberg",
         "nl": "Bamberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-dinkelsbuehl",
+      "name": "Dinkelsbühl",
+      "route": "/places/germany/dinkelsbuehl",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.0694,
+        "lon": 10.3197
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dinkelsbühl",
+        "de": "Dinkelsbühl",
+        "en": "Dinkelsbühl",
+        "es": "Dinkelsbühl",
+        "fr": "Dinkelsbühl",
+        "it": "Dinkelsbühl",
+        "nl": "Dinkelsbühl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-herzogenaurach",
+      "name": "Herzogenaurach",
+      "route": "/places/germany/herzogenaurach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5688,
+        "lon": 10.8818
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herzogenaurach",
+        "de": "Herzogenaurach",
+        "en": "Herzogenaurach",
+        "es": "Herzogenaurach",
+        "fr": "Herzogenaurach",
+        "it": "Herzogenaurach",
+        "nl": "Herzogenaurach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rothenburg-ob-der-tauber",
+      "name": "Rothenburg ob der Tauber",
+      "route": "/places/germany/rothenburg-ob-der-tauber",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3772,
+        "lon": 10.1796
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rothenburg ob der Tauber",
+        "de": "Rothenburg ob der Tauber",
+        "en": "Rothenburg ob der Tauber",
+        "es": "Rothenburg ob der Tauber",
+        "fr": "Rothenburg ob der Tauber",
+        "it": "Rothenburg ob der Tauber",
+        "nl": "Rothenburg ob der Tauber"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

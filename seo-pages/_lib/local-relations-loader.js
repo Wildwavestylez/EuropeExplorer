@@ -93,8 +93,8 @@ const loaders = {
   "de-klein-venedig-bamberg": () => import("../../data/geography/local-relations/de-klein-venedig-bamberg.json", { with: { type: "json" } }),
   "de-kloster-andechs": () => import("../../data/geography/local-relations/de-kloster-andechs.json", { with: { type: "json" } }),
   "de-kloster-banz": () => import("../../data/geography/local-relations/de-kloster-banz.json", { with: { type: "json" } }),
-  "de-residenz-ansbach": () => import("../../data/geography/local-relations/de-residenz-ansbach.json", { with: { type: "json" } }),
   "de-kz-gedenkstaette-dachau": () => import("../../data/geography/local-relations/de-kz-gedenkstaette-dachau.json", { with: { type: "json" } }),
+  "de-luisenburg-felsenlabyrinth": () => import("../../data/geography/local-relations/de-luisenburg-felsenlabyrinth.json", { with: { type: "json" } }),
   "de-marienplatz-neues-rathaus": () => import("../../data/geography/local-relations/de-marienplatz-neues-rathaus.json", { with: { type: "json" } }),
   "de-markgraefliches-opernhaus-bayreuth": () => import("../../data/geography/local-relations/de-markgraefliches-opernhaus-bayreuth.json", { with: { type: "json" } }),
   "de-munich-deutsches-museum": () => import("../../data/geography/local-relations/de-munich-deutsches-museum.json", { with: { type: "json" } }),
@@ -108,13 +108,14 @@ const loaders = {
   "de-regensburg-dom-st-peter": () => import("../../data/geography/local-relations/de-regensburg-dom-st-peter.json", { with: { type: "json" } }),
   "de-regensburg-schloss-st-emmeram": () => import("../../data/geography/local-relations/de-regensburg-schloss-st-emmeram.json", { with: { type: "json" } }),
   "de-regensburg-steinerne-bruecke": () => import("../../data/geography/local-relations/de-regensburg-steinerne-bruecke.json", { with: { type: "json" } }),
+  "de-residenz-ansbach": () => import("../../data/geography/local-relations/de-residenz-ansbach.json", { with: { type: "json" } }),
   "de-roemerpark-ruffenhofen": () => import("../../data/geography/local-relations/de-roemerpark-ruffenhofen.json", { with: { type: "json" } }),
   "de-schloss-ehrenburg": () => import("../../data/geography/local-relations/de-schloss-ehrenburg.json", { with: { type: "json" } }),
   "de-schloss-herrenchiemsee-herreninsel": () => import("../../data/geography/local-relations/de-schloss-herrenchiemsee-herreninsel.json", { with: { type: "json" } }),
   "de-schloss-nymphenburg": () => import("../../data/geography/local-relations/de-schloss-nymphenburg.json", { with: { type: "json" } }),
   "de-schloss-weissenstein-pommersfelden": () => import("../../data/geography/local-relations/de-schloss-weissenstein-pommersfelden.json", { with: { type: "json" } }),
-  "de-vierzehnheiligen": () => import("../../data/geography/local-relations/de-vierzehnheiligen.json", { with: { type: "json" } }),
   "de-veste-coburg": () => import("../../data/geography/local-relations/de-veste-coburg.json", { with: { type: "json" } }),
+  "de-vierzehnheiligen": () => import("../../data/geography/local-relations/de-vierzehnheiligen.json", { with: { type: "json" } }),
   "de-weihenstephan": () => import("../../data/geography/local-relations/de-weihenstephan.json", { with: { type: "json" } }),
   "it-castel-sant-angelo": () => import("../../data/geography/local-relations/it-castel-sant-angelo.json", { with: { type: "json" } }),
   "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { with: { type: "json" } }),
@@ -155,7 +156,6 @@ const loaders = {
   "sk-premonstratsky-klaster-jasov": () => import("../../data/geography/local-relations/sk-premonstratsky-klaster-jasov.json", { with: { type: "json" } }),
   "sk-turniansky-hrad": () => import("../../data/geography/local-relations/sk-turniansky-hrad.json", { with: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { with: { type: "json" } }),
-  "de-luisenburg-felsenlabyrinth": () => import("../../data/geography/local-relations/de-luisenburg-felsenlabyrinth.json", { with: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {

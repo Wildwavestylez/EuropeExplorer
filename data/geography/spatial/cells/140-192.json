@@ -207,6 +207,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wunsiedel",
+      "name": "Wunsiedel",
+      "route": "/places/germany/wunsiedel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.038,
+        "lon": 12.00423
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wunsiedel",
+        "de": "Wunsiedel",
+        "en": "Wunsiedel",
+        "es": "Wunsiedel",
+        "fr": "Wunsiedel",
+        "it": "Wunsiedel",
+        "nl": "Wunsiedel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
