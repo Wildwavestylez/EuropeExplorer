@@ -341,6 +341,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-marktoberdorf",
+      "name": "Marktoberdorf",
+      "route": "/places/germany/marktoberdorf",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7784,
+        "lon": 10.6176
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marktoberdorf",
+        "de": "Marktoberdorf",
+        "en": "Marktoberdorf",
+        "es": "Marktoberdorf",
+        "fr": "Marktoberdorf",
+        "it": "Marktoberdorf",
+        "nl": "Marktoberdorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-schloss-linderhof",
       "name": "Schloss Linderhof",
       "route": "/places/germany/schloss-linderhof",
