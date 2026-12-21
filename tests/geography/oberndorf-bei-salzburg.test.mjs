@@ -27,7 +27,7 @@ test('Oberndorf has a unique registry entry, seven localized SSR pages, licensed
   assert.deepEqual(destination.coordinates, { lat: 47.94555, lon: 12.93655 })
   assert.deepEqual(destination.supported_languages, languages)
   assert.equal(registry.destinations.filter(item => item.id === 'at-oberndorf-bei-salzburg' || item.route === page.slug).length, 1)
-  assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.src, 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Oberndorf_Stille_Nacht_Kapelle.JPG/960px-Oberndorf_Stille_Nacht_Kapelle.JPG')
+  assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.src, 'https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf%20bei%20Salzburg.JPG?width=1280')
   assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.author, 'Peter g at szg')
   assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.license, 'CC BY-SA 3.0 AT')
   for (const locale of languages) {
