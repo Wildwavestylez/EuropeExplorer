@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import test from "node:test";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import { buildLocalLandmarkRelations } from "../../scripts/geography/generate-local-relations.mjs";
 import { onRequestGet } from "../../seo-pages/places/germany/schloss-ehrenburg.js";
