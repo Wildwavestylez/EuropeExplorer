@@ -21,7 +21,7 @@ nl:{locale:"nl_DE",title:"Rotslabyrint Luisenburg – Graniet en natuur in het F
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function mapUrl(lang){return "/?view=map&country=DE&lang="+lang+"&lat="+CENTER.lat+"&lon="+CENTER.lon+"&zoom="+CENTER.zoom}
 export async function onRequestGet({params}) {
- const url=new URL(request.url);const match=url.pathname.match(/^\/(cs|de|en|es|fr|it|nl)\/places\/germany\/luisenburg-felsenlabyrinth\/?$/);if(!match)return new Response("Not found",{status:404});const lang=match[1],t=LANGS[lang],canonical=SITE+"/"+lang+SLUG;
+ const lang=String(params.lang||"").toLowerCase();if(!SUPPORTED.includes(lang))return new Response("Not found",{status:404,headers:{"content-type":"text/plain; charset=utf-8"}});const t=LANGS[lang],canonical=SITE+"/"+lang+SLUG;
  const alternates=SUPPORTED.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+"/"+l+SLUG+'">').join("");
  const links=SUPPORTED.map(l=>'<a href="/'+l+SLUG+'"'+(l===lang?' aria-current="page"':'')+'>'+l.toUpperCase()+'</a>').join("");
  const jsonLd={"@context":"https://schema.org","@type":"TouristAttraction","name":CITY[lang],"description":t.description,"url":canonical,"image":PHOTO.src,"geo":{"@type":"GeoCoordinates","latitude":CENTER.lat,"longitude":CENTER.lon},"containedInPlace":{"@type":"Place","name":"Wunsiedel, Bavaria, Germany"}};
