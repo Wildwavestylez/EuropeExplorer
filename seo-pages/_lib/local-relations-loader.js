@@ -105,6 +105,7 @@ const loaders = {
   "de-regensburg-dom-st-peter": () => import("../../data/geography/local-relations/de-regensburg-dom-st-peter.json", { with: { type: "json" } }),
   "de-regensburg-schloss-st-emmeram": () => import("../../data/geography/local-relations/de-regensburg-schloss-st-emmeram.json", { with: { type: "json" } }),
   "de-regensburg-steinerne-bruecke": () => import("../../data/geography/local-relations/de-regensburg-steinerne-bruecke.json", { with: { type: "json" } }),
+  "de-schloss-ehrenburg": () => import("../../data/geography/local-relations/de-schloss-ehrenburg.json", { with: { type: "json" } }),
   "de-schloss-herrenchiemsee-herreninsel": () => import("../../data/geography/local-relations/de-schloss-herrenchiemsee-herreninsel.json", { with: { type: "json" } }),
   "de-schloss-nymphenburg": () => import("../../data/geography/local-relations/de-schloss-nymphenburg.json", { with: { type: "json" } }),
   "de-schloss-weissenstein-pommersfelden": () => import("../../data/geography/local-relations/de-schloss-weissenstein-pommersfelden.json", { with: { type: "json" } }),
