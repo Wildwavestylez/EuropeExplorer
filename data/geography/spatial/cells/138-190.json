@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-illertissen",
+      "name": "Illertissen",
+      "route": "/places/germany/illertissen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2228,
+        "lon": 10.107
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Illertissen",
+        "de": "Illertissen",
+        "en": "Illertissen",
+        "es": "Illertissen",
+        "fr": "Illertissen",
+        "it": "Illertissen",
+        "nl": "Illertissen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-koenigsbrunn",
       "name": "Königsbrunn",
       "route": "/places/germany/koenigsbrunn",
