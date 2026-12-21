@@ -1,5 +1,5 @@
 {
-  "registry_version": 1375,
+  "registry_version": 1376,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57962,6 +57962,60 @@
         "https://commons.wikimedia.org/wiki/File:F%C3%BCssen_-_Altstadt.JPG"
       ],
       "editorial_notes": "Samostatná městská destinace Füssen v Landkreis Ostallgäu, historické město na Lechu a severním konci Via Claudia Augusta. Reprezentativní mapový bod starého města u Hohes Schloss/St. Mang: 47.5676,10.7004, zoom 16. Římská Via Claudia Augusta vedla přes Lech a na Schlossbergu stála pozdně římská pevnost. Misionář Magnus zde působil v 8. století; benediktinský klášter St. Mang vznikl v 9. století. Městská práva nejpozději kolem 1286, od 1313 pod augsburskými biskupy; Hohes Schloss jako rezidence a letní sídlo. Staré město s pozdně gotickým hradem, barokním klášterem, Reichenstraße a iluzivními fasádními malbami. Hero fotografie Füssen - Altstadt.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Füssen Historisches; Füssen Tourismus official old town/culture pages; Wikimedia Commons. Sedmijazyčná landing page, globální scope."
+    },
+    {
+      "id": "de-schloss-neuschwanstein",
+      "name": "Schloss Neuschwanstein",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-neuschwanstein",
+      "source_file": "seo-pages/places/germany/schloss-neuschwanstein.js",
+      "coordinates": {
+        "lat": 47.5576,
+        "lon": 10.7498
+      },
+      "parent_id": "de-fuessen",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Neuschwanstein",
+        "de": "Schloss Neuschwanstein",
+        "en": "Neuschwanstein Castle",
+        "es": "Castillo de Neuschwanstein",
+        "fr": "Château de Neuschwanstein",
+        "it": "Castello di Neuschwanstein",
+        "nl": "Slot Neuschwanstein"
+      },
+      "aliases": [
+        "Neuschwanstein Castle",
+        "Schloss Neuschwanstein",
+        "Neuschwanstein",
+        "New Hohenschwangau Castle",
+        "Castillo de Neuschwanstein"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/englisch/palace/objects/neuschw.htm",
+        "https://www.neuschwanstein.de/englisch/palace/history.htm",
+        "https://www.fuessen.de/en/culture/castles-museums/neuschwanstein-castle/",
+        "https://whc.unesco.org/en/list/1726",
+        "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark destinace Schloss Neuschwanstein u Schwangau v Ostallgäu, lokálně zařazená pod globální městský hub Füssen do skupiny landmarks (local_cluster, nearest_eight), mimo evropskou globální nearest-eight síť. Král Ludvík II. položil základní kámen 5. 9. 1869; první Torbau dokončen v 1873, první obytné místnosti připraveny 1884, stavba nebyla dokončena. Romantická historizující architektura, inspirace Wartburgem a středověkými ságami/Wagnerem, moderní konstrukční techniky 19. století. Otevřeno veřejnosti po králově smrti roku 1886; součást UNESCO serial property The Palaces of King Ludwig II of Bavaria od 2025. Mapový bod zámku 47.5576,10.7498, zoom 16. Hero fotografie Neuschwanstein Castle.jpg, Cezary Piwowarski, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, official Neuschwanstein.de, Füssen Tourism, UNESCO WHC, Wikimedia Commons. Sedmijazyčná landmark landing page; parent_id de-fuessen; local nearest-eight group landmarks."
     }
   ],
   "version": 1285
