@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schweinfurt",
+      "name": "Schweinfurt",
+      "route": "/places/germany/schweinfurt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.045,
+        "lon": 10.234
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schweinfurt",
+        "de": "Schweinfurt",
+        "en": "Schweinfurt",
+        "es": "Schweinfurt",
+        "fr": "Schweinfurt",
+        "it": "Schweinfurt",
+        "nl": "Schweinfurt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
