@@ -113,6 +113,7 @@ const loaders = {
   "de-roemerpark-ruffenhofen": () => import("../../data/geography/local-relations/de-roemerpark-ruffenhofen.json", { with: { type: "json" } }),
   "de-schloss-ehrenburg": () => import("../../data/geography/local-relations/de-schloss-ehrenburg.json", { with: { type: "json" } }),
   "de-schloss-herrenchiemsee-herreninsel": () => import("../../data/geography/local-relations/de-schloss-herrenchiemsee-herreninsel.json", { with: { type: "json" } }),
+  "de-schloss-neuschwanstein": () => import("../../data/geography/local-relations/de-schloss-neuschwanstein.json", { with: { type: "json" } }),
   "de-schloss-nymphenburg": () => import("../../data/geography/local-relations/de-schloss-nymphenburg.json", { with: { type: "json" } }),
   "de-schloss-weissenstein-pommersfelden": () => import("../../data/geography/local-relations/de-schloss-weissenstein-pommersfelden.json", { with: { type: "json" } }),
   "de-veste-coburg": () => import("../../data/geography/local-relations/de-veste-coburg.json", { with: { type: "json" } }),

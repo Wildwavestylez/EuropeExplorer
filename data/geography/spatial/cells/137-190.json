@@ -403,6 +403,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-memmingen",
+      "name": "Memmingen",
+      "route": "/places/germany/memmingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.9878,
+        "lon": 10.1817
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Memmingen",
+        "de": "Memmingen",
+        "en": "Memmingen",
+        "es": "Memmingen",
+        "fr": "Memmingen",
+        "it": "Memmingen",
+        "nl": "Memmingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-schloss-linderhof",
       "name": "Schloss Linderhof",
       "route": "/places/germany/schloss-linderhof",
