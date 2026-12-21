@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js"
 const SITE="https://europe-explorer.org",SLUG="/places/germany/furth",DESTINATION_ID="de-furth",CENTER={lat:"49.477154",lon:"10.989042",zoom:"16"},SUPPORTED=["cs","de","en","es","fr","it","nl"];
 const COUNTRY={cs:"Německo",de:"Deutschland",en:"Germany",es:"Alemania",fr:"Allemagne",it:"Germania",nl:"Duitsland"};
 const REGION={cs:"Střední Franky",de:"Mittelfranken",en:"Middle Franconia",es:"Franconia Media",fr:"Franconie moyenne",it:"Franconia Media",nl:"Middel-Franken"};
-const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%BCrth%20-%20F%C3%BCrther%20Rathaus%20%2829575390477%29.jpg?width=1800",filePage:"https://commons.wikimedia.org/wiki/File:Fürth_-_Fürther_Rathaus_(29575390477).jpg",author:"Fred Romero",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"};
+const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%BCrth%20-%20F%C3%BCrther%20Rathaus%20%2829575390477%29.jpg?width=1800",filePage:"https://commons.wikimedia.org/wiki/File:F%C3%BCrth_-_Fürther_Rathaus_%2829575390477%29.jpg",author:"Fred Romero",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"};
 const LANGS={
   "cs": {
     "locale": "cs_CZ",
