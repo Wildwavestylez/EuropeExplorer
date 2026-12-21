@@ -28,8 +28,8 @@ test('Oberndorf has a unique registry entry, seven localized SSR pages, licensed
   assert.deepEqual(destination.supported_languages, languages)
   assert.equal(registry.destinations.filter(item => item.id === 'at-oberndorf-bei-salzburg' || item.route === page.slug).length, 1)
   assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.src, 'https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf%20bei%20Salzburg.JPG?width=1280')
-  assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.author, 'Peter g at szg')
-  assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.license, 'CC BY-SA 3.0 AT')
+  assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.author, 'Werner100359')
+  assert.equal(destinationPhotos.photos?.['at-oberndorf-bei-salzburg']?.license, 'CC BY-SA 3.0')
   for (const locale of languages) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + page.slug), locale + ' sitemap route')
     const response = await onRequestGet({ params: { lang: locale } })
@@ -38,7 +38,7 @@ test('Oberndorf has a unique registry entry, seven localized SSR pages, licensed
     assert.deepEqual(inspectDestinationHtml(html, { locale, ...page }), [], locale + ' shared page contract')
     assert.ok(html.includes('view=map') && html.includes('country=AT') && html.includes('lat=47.94555') && html.includes('lon=12.93655') && html.includes('zoom=16.5'), locale + ' map deep link')
     assert.ok(html.includes('Stille-Nacht-Kapelle-Oberndorf%20bei%20Salzburg.JPG'), locale + ' chapel photo')
-    assert.ok(html.includes('Peter g at szg') && html.includes('CC BY-SA 3.0 AT'), locale + ' photo attribution and licence')
+    assert.ok(html.includes('Werner100359') && html.includes('CC BY-SA 3.0'), locale + ' photo attribution and licence')
     assert.ok(html.includes('1818') && html.includes('1937') && html.includes('Joseph Mohr') && html.includes('Franz Xaver Gruber'), locale + ' Silent Night history')
     const storyStart = html.indexOf('<p class="story-text">') + '<p class="story-text">'.length
     const storyEnd = html.indexOf('</p>', storyStart)
