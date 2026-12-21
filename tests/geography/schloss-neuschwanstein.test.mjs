@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { test } from "node:test";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import { onRequestGet } from "../../seo-pages/places/germany/schloss-neuschwanstein.js";
 import { onRequest } from "../../seo-pages/places/_middleware.js";
