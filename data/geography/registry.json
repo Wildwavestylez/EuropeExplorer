@@ -1,5 +1,5 @@
 {
-  "registry_version": 1331,
+  "registry_version": 1332,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55304,6 +55304,57 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-residenz-ansbach",
+      "name": "Residenz Ansbach",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/residenz-ansbach",
+      "source_file": "seo-pages/places/germany/residenz-ansbach.js",
+      "coordinates": {
+        "lat": 49.30065,
+        "lon": 10.57135
+      },
+      "parent_id": "de-ansbach",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Residenz Ansbach",
+        "de": "Residenz Ansbach",
+        "en": "Ansbach Residence",
+        "es": "Residencia de Ansbach",
+        "fr": "Résidence d’Ansbach",
+        "it": "Residenza di Ansbach",
+        "nl": "Residenz Ansbach"
+      },
+      "aliases": [
+        "Markgräfliche Residenz Ansbach",
+        "Ansbach Residence",
+        "Ansbach Palace"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/ansbach.htm",
+        "https://www.tourismus-ansbach.de/detail/id=61a6292e4c3fdc681074e74f",
+        "https://www.tourismus-ansbach.de/ansbach-erleben/geschichte/rokoko-hohenzollern",
+        "https://commons.wikimedia.org/wiki/File:Ansbach,_Residenz-003.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark podstránka města Ansbach, nikoli nová city page. Rezidence vyrostla ze středověkého komplexu, přestavba 1705–1730, interiéry převážně 1734–1745 pod Leopoldo Retti. 27 Prunkräume; hlavní patro se třemi oddělenými apartmány markraběte, markraběnky a hostů pro dvorské ceremonie. Festsaal s freskou Carla Carloneho, rokoko galerie, Spiegelkabinett s míšeňským porcelánem a gotická síň z 2. poloviny 16. století s ansbašskou fajánsí a porcelánem. Poslední markrabě abdikoval 1791, palác přestal být panovnickým sídlem, což přispělo k zachování interiérů. Adresa Promenade 27, 91522 Ansbach. Map center 49.30065,10.57135 zoom 17. Hero photo reused from city Ansbach: Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Sources: Bavarian Palace Administration, Ansbach tourism, Wikimedia Commons."
     }
   ],
   "version": 1275
