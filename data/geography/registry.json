@@ -54628,6 +54628,58 @@
         "https://www.frankentourismus.de/orte/kronach-274/",
         "https://commons.wikimedia.org/wiki/File:Kronach_Festung_Rosenberg_Luftbild-20230819-RM-165603.jpg"
       ]
+    },
+    {
+      "id": "de-festung-rosenberg",
+      "name": "Festung Rosenberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/festung-rosenberg",
+      "source_file": "seo-pages/places/germany/festung-rosenberg.js",
+      "coordinates": {
+        "lat": 50.244138,
+        "lon": 11.326475
+      },
+      "parent_id": "de-kronach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Festung Rosenberg",
+        "de": "Festung Rosenberg",
+        "en": "Rosenberg Fortress",
+        "es": "Fortaleza Rosenberg",
+        "fr": "Forteresse de Rosenberg",
+        "it": "Fortezza Rosenberg",
+        "nl": "Festung Rosenberg"
+      },
+      "aliases": [
+        "Festung Rosenberg",
+        "Rosenberg Fortress",
+        "Fortress Rosenberg",
+        "Festung Kronach"
+      ],
+      "sources": [
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/209.Festung-Rosenberg.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html",
+        "https://www.kronach.de/tourismus-kultur/fuehrungen/festung-museum/394.Festungsfuehrung.html",
+        "https://commons.wikimedia.org/wiki/File:Festung_Rosenberg.JPG"
+      ],
+      "editorial_notes": "Samostatná památková destinace Kronachu, rozsáhlá pevnost někdejšího bamberského knížecího biskupství; první dochovaná písemná zmínka 1249. Středověké jádro, renesanční rozšíření, mohutné barokní bastiony a pentagonální opevnění dokončené 1699. Výstavba spojená s Maximilianem von Welschem a Balthasarem Neumannem. Kronach a pevnost nebyly nikdy dobyty; švédské pokusy 1632–1634 selhaly. Město koupilo areál roku 1888, dnes muzeum, kulturní centrum a prohlídky. Souřadnice 50.244138,11.326475, zoom 17. Hero photo Festung Rosenberg.JPG, Heuni., Wikimedia Commons, public domain. Zdroje oficiální Stadt Kronach a Wikimedia Commons.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1274
