@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ochsenfurt",
+      "name": "Ochsenfurt",
+      "route": "/places/germany/ochsenfurt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6647,
+        "lon": 10.0623
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ochsenfurt",
+        "de": "Ochsenfurt",
+        "en": "Ochsenfurt",
+        "es": "Ochsenfurt",
+        "fr": "Ochsenfurt",
+        "it": "Ochsenfurt",
+        "nl": "Ochsenfurt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rothenburg-ob-der-tauber",
       "name": "Rothenburg ob der Tauber",
       "route": "/places/germany/rothenburg-ob-der-tauber",
