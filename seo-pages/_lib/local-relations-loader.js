@@ -90,6 +90,7 @@ const loaders = {
   "de-festung-rosenberg": () => import("../../data/geography/local-relations/de-festung-rosenberg.json", { with: { type: "json" } }),
   "de-fraueninsel-frauenwoerth": () => import("../../data/geography/local-relations/de-fraueninsel-frauenwoerth.json", { with: { type: "json" } }),
   "de-hofgarten-eremitage": () => import("../../data/geography/local-relations/de-hofgarten-eremitage.json", { with: { type: "json" } }),
+  "de-kaiserburg-nuernberg": () => import("../../data/geography/local-relations/de-kaiserburg-nuernberg.json", { with: { type: "json" } }),
   "de-klein-venedig-bamberg": () => import("../../data/geography/local-relations/de-klein-venedig-bamberg.json", { with: { type: "json" } }),
   "de-kloster-andechs": () => import("../../data/geography/local-relations/de-kloster-andechs.json", { with: { type: "json" } }),
   "de-kloster-banz": () => import("../../data/geography/local-relations/de-kloster-banz.json", { with: { type: "json" } }),

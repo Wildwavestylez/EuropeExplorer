@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-roth",
+      "name": "Roth",
+      "route": "/places/germany/roth",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2476,
+        "lon": 11.0916
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roth",
+        "de": "Roth",
+        "en": "Roth",
+        "es": "Roth",
+        "fr": "Roth",
+        "it": "Roth",
+        "nl": "Roth"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-sulzbach-rosenberg",
       "name": "Sulzbach-Rosenberg",
       "route": "/places/germany/sulzbach-rosenberg",
