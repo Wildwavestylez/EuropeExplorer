@@ -1,5 +1,5 @@
 {
-  "registry_version": 1362,
+  "registry_version": 1363,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56826,6 +56826,57 @@
         "https://commons.wikimedia.org/wiki/File:Bad_K%C3%B6nigshofen_im_Grabfeld%2C_Marktplatz%2C_Rathaus-001.jpg"
       ],
       "editorial_notes": "Bad Königshofen im Grabfeld is a historic spa town in Landkreis Rhön-Grabfeld, Lower Franconia; item in SEO sequence describes it as second-largest town in district. Official municipal tourism: Marktplatz with fountains and medieval Kornstein, Schlundhaus formerly Ratsschenke, Rathaus, Stadtpfarrkirche, Brauhaus and Schranne; Fachwerk and sandstone facades, narrow lanes in regular right-angle grid; natural healing-water lake. Official town profile: Grabfeld ancient settlement area; royal manor named Chuningshaoba; foundation possibly late 7th/early 8th c. but exact date unknown; Rathaus rebuilt in 16th c after fire; tower approx 65m. Hassberge Tourism: first written mention 741, historic square, Rathaus, remnants of old wall, protected Mariä Himmelfahrt church, late Gothic tower around 62m, local mineral springs Urbani and Regius, FrankenTherme lake, Kurpark, Wandelhalle, Gradierwerk, Kneipp. Municipal historic fortification tour mentions Pulverturm, Kasematten, old arsenal, gate and historic wells. Hero photo Marktplatz and Rathaus, Tilman2007, CC BY-SA 3.0. Map focus historical market square 50.3000,10.4680 zoom 16. Editorial story focuses early mention, fortified layout, market square, late Gothic church tower, preserved fortifications and modern spa tradition."
+    },
+    {
+      "id": "de-schweinfurt",
+      "name": "Schweinfurt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schweinfurt",
+      "source_file": "seo-pages/places/germany/schweinfurt.js",
+      "coordinates": {
+        "lat": 50.045,
+        "lon": 10.234
+      },
+      "parent_id": "de-unterfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schweinfurt",
+        "de": "Schweinfurt",
+        "en": "Schweinfurt",
+        "es": "Schweinfurt",
+        "fr": "Schweinfurt",
+        "it": "Schweinfurt",
+        "nl": "Schweinfurt"
+      },
+      "aliases": [
+        "Schweinfurt",
+        "Schweinfurt am Main",
+        "Schweinfurt, Bavaria",
+        "Schweinfurt, Germany"
+      ],
+      "sources": [
+        "https://tourismus.schweinfurt.de/einfach-urlaub/staedtetrip/12277.Sehenswertes-Schweinfurt.html",
+        "https://www.frankentourismus.de/orte/schweinfurt-415/",
+        "https://www.schweinfurt.de/media/www.schweinfurt.de/org/med_5120/29984_ist-standbeschreibung_bildungsregion_stadt_und_landkreis_schweinfurt.pdf",
+        "https://tourismus.schweinfurt.de/einfach-urlaub/staedtetrip/12277.Sehenswertes-Schweinfurt.html?detID=10572",
+        "https://commons.wikimedia.org/wiki/File:Schweinfurt,_Markt,_Rathaus,_025.jpg"
+      ],
+      "editorial_notes": "Významná samostatná městská destinace a průmyslové, kulturní i správní centrum Dolních Frank. Schweinfurt leží na Mohanu; historické kořeny jako svobodné říšské město, městská obnova po zkáze roku 1554. Renesanční radnice Nikolaus Hofmann, dokončena 1570–1572; staré čtvrti Zürch a Fischerrain, Schrotturm spojený s výrobou broků. Friedrich Fischer od roku 1883 používal vlastní kuličkovou brusku k sériové výrobě přesných kalených ocelových kuliček, klíčová inovace pro ložiskový průmysl. Museum Georg Schäfer s významnou sbírkou německého malířství 1760–1930 a Kunsthalle se současným uměním. Mapa: historické centrum/Marktplatz, 50.0450,10.2340, zoom 16. Hero fotografie renesanční radnice na Marktplatz: Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Schweinfurt Tourism, FrankenTourismus, městská Standortbeschreibung, Wikimedia Commons."
     }
   ],
   "version": 1279
