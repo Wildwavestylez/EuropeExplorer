@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-altdorf-bei-nuernberg",
+      "name": "Altdorf bei Nürnberg",
+      "route": "/places/germany/altdorf-bei-nuernberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3858,
+        "lon": 11.3558
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altdorf bei Nürnberg",
+        "de": "Altdorf bei Nürnberg",
+        "en": "Altdorf bei Nürnberg",
+        "es": "Altdorf bei Nürnberg",
+        "fr": "Altdorf bei Nürnberg",
+        "it": "Altdorf bei Nürnberg",
+        "nl": "Altdorf bei Nürnberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-amberg",
       "name": "Amberg",
       "route": "/places/germany/amberg",
