@@ -1611,7 +1611,7 @@ První společně potvrzené destinace v pořadí výroby:
 1604. Hammelburg – největší další město okresu, historické vinařské město na Frankách Saale s dlouhou vojenskou a klášterní historií — HOTOVO
 1605. Bad Brückenau – významné lázeňské město v jižní části okresu, s historickým lázeňským areálem a zámeckou architekturou — PSČ
 1606. Haßfurt – Kreisstadt Landkreis Haßberge, historické město na Mohanu a správní i hospodářské centrum regionu — HOTOVO
-1607. Ebern – druhé největší město okresu, zachovalé historické centrum a středověká městská struktura
+1607. Ebern – druhé největší město okresu, zachovalé historické centrum a středověká městská struktura — HOTOVO
 1608. Knetzgau – třetí největší obec okresu, významné sídlo v oblasti Main a Haßberge — PSČ
 1609. Kitzingen – Kreisstadt Landkreis Kitzingen, historické vinařské město na Mohanu s dochovaným centrem a významnou regionální rolí
 1610. Volkach – největší další město okresu, známé vinařskou krajinou, historickým centrem a poutním kostelem Maria im Weingarten
