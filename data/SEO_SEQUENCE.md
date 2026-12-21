@@ -1650,7 +1650,7 @@ První společně potvrzené destinace v pořadí výroby:
 1643. Neu-Ulm – Große Kreisstadt a správní sídlo Landkreis Neu-Ulm, město na Dunaji naproti Ulmu a významné hospodářské centrum — HOTOVO
 1644. Illertissen – druhé největší město okresu, historické centrum na Illeru a významné regionální sídlo — HOTOVO
 1645. Vöhringen – třetí největší město okresu, průmyslové a regionální centrum v údolí Illeru — PSČ
-1646. Sonthofen – Kreisstadt Landkreis Oberallgäu, alpské město a správní centrum jižního Allgäu
+1646. Sonthofen – Kreisstadt Landkreis Oberallgäu, alpské město a správní centrum jižního Allgäu — HOTOVO
 1647. Immenstadt im Allgäu – druhé největší město okresu, historické centrum u jezera Großer Alpsee a brána do alpské krajiny
 1648. Oberstdorf – významná alpská turistická destinace, horské středisko a centrum pěší turistiky i zimních sportů — PSČ
 1649. Marktoberdorf – Kreisstadt Landkreis Ostallgäu a největší město regionu, správní a hospodářské centrum podhůří Allgäu
