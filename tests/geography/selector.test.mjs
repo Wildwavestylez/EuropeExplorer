@@ -50,6 +50,18 @@ test('test-selection logic changes validate the selector and production build on
   assert.equal(plan.runFullGeography, false)
 })
 
+test('adding a destination contract entry alongside its new route checks only that city', () => {
+  const plan = selectTestPlan([
+    'tests/geography/destination-page-contract.mjs',
+    'seo-pages/places/germany/gersthofen.js',
+  ])
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.deepEqual(plan.contractSlugs, ['/places/germany/gersthofen'])
+  assert.equal(plan.contractSlugs.includes('*'), false)
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
+
 test('selector test changes validate only the selector and production build', () => {
   const plan = selectTestPlan(['tests/geography/selector.test.mjs'])
   assert.deepEqual(plan.tests, ['selector.test.mjs'])
