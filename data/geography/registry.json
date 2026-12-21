@@ -1,5 +1,5 @@
 {
-  "registry_version": 1348,
+  "registry_version": 1349,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56177,6 +56177,45 @@
       },
       "editorial_summary": "Historische fränkische Stadt am Raetischen Limes mit Fachwerkaltstadt, Blasturm und nahegelegenem Altmühlsee als Zentrum des Fränkischen Seenlands.",
       "source_notes": "Stadt Gunzenhausen official city history and guided tours; Fränkisches Seenland tourism; Deutsche Limesstraße; Wikimedia Commons image file Gunzenhausen, Rathausstraße und Blasturm by Dguendel, CC BY 3.0."
+    },
+    {
+      "id": "de-alzenau",
+      "name": "Alzenau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/alzenau",
+      "source_file": "seo-pages/places/germany/alzenau.js",
+      "coordinates": {
+        "lat": 50.0871,
+        "lon": 9.0747
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alzenau",
+        "de": "Alzenau",
+        "en": "Alzenau",
+        "es": "Alzenau",
+        "fr": "Alzenau",
+        "it": "Alzenau",
+        "nl": "Alzenau"
+      },
+      "editorial_summary": "Nordwestlichste Stadt Bayerns mit spätgotischer Burg der Mainzer Kurfürsten, Weinorten, Kahlgrund und Landschaft zwischen Spessart und Mainebene.",
+      "source_notes": "Stadt Alzenau official Stadtgeschichte, Stadtportrait and Burg Alzenau pages; Wikimedia Commons File:Alzenau - Burg Alzenau - 2360.jpg by Sven Teschke, CC BY-SA 3.0 DE."
     }
   ],
   "version": 1279
