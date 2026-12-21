@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-sonthofen",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "de": [
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "en": [
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau on Lake Constance",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "es": [
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago de Constanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lac de Constance)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "it": [
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago di Costanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-lech-am-arlberg",
+        "name": "Lech am Arlberg",
+        "route": "/places/austria/lech-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      }
+    ]
+  }
+}
