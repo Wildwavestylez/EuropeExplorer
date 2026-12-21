@@ -1,5 +1,5 @@
 {
-  "registry_version": 1332,
+  "registry_version": 1333,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -40300,6 +40300,57 @@
       "editorial_notes": "Samostatná přírodní horská destinace na bavorsko-české hranici, 1 456 m, nejvyšší hora Bavorského lesa i Bavorského a Českého hraničního masivu. Výrazné skalní bloky na otevřené vrcholové plošině, panorama Bavorského lesa, Šumavy a při dobré viditelnosti Alp. Vrcholová stanoviště s postglaciálními reliktními druhy, součást Natura 2000; návštěvníci mají zůstat na značených cestách. Pěší trasy i lanovka, v zimě lyžařské středisko; okolní přírodní prvky zahrnují Velké a Malé Javorské jezero, mokřady, lesy a vodopády Rißloch. Reprezentativní bod 49.1120,13.1370, zoom 15. Hero fotografie: Gipfel-Plateau Großer Arber.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerischer Wald, Naturpark Bayerischer Wald, Arberland, Wikimedia Commons."
     },
     {
+      "id": "de-herzogenaurach",
+      "name": "Herzogenaurach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/herzogenaurach",
+      "source_file": "seo-pages/places/germany/herzogenaurach.js",
+      "coordinates": {
+        "lat": 49.5688,
+        "lon": 10.8818
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herzogenaurach",
+        "de": "Herzogenaurach",
+        "en": "Herzogenaurach",
+        "es": "Herzogenaurach",
+        "fr": "Herzogenaurach",
+        "it": "Herzogenaurach",
+        "nl": "Herzogenaurach"
+      },
+      "aliases": [
+        "Herzogenaurach",
+        "Herzogenaurach, Mittelfranken",
+        "Herzogenaurach, Bavaria",
+        "Herzogenaurach, Germany"
+      ],
+      "sources": [
+        "https://www.herzogenaurach.de/en/townhall/town-history",
+        "https://www.herzogenaurach.de/en/urban-space/economy/economic-history",
+        "https://www.herzogenaurach.de/en/discover/experience-the-town-center",
+        "https://www.herzogenaurach.de/en/discover/experience-the-town-center/half-timbered-road/half-timbered-in-herzogenaurach",
+        "https://commons.wikimedia.org/wiki/File:Herzogenaurach_Altes_Rathaus_Marktplatz.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Mittelfrankách (Erlangen-Höchstadt), globální scope. Herzogenaurach je poprvé písemně doložen 1002; roku 1021 císař Jindřich II. daroval královský dvorec Aurach bamberskému biskupství. Historické centrum tvoří původně oddělené části Schloss, Bürgerstadt a Kirchenbezirk; hrázděné domy, Altes Rathaus, kostel St. Magdalena a věže Fehnturm a Türmersturm. Soukenictví je doloženo 1348 a od 19. století dominovalo ševcovství a průmyslová výroba pantoflí. Bratři Adolf a Rudolf Dasslerovi vyráběli sportovní obuv společně od 1924, roku 1948 se rozdělili a založili adidas a PUMA; obě firmy mají globální sídla ve městě. Reprezentativní bod historického centra/Altes Rathaus: 49.5688,10.8818, map zoom 16. Hero fotografie: Herzogenaurach Altes Rathaus Marktplatz.jpg, Tilman AB, Wikimedia Commons, Public domain. Zdroje: oficiální Stadt Herzogenaurach history, economic history, town centre guide, Wikimedia Commons."
+    },
+    {
       "id": "de-hof",
       "name": "Hof",
       "country_code": "DE",
@@ -43038,6 +43089,57 @@
         "https://commons.wikimedia.org/wiki/File:Reit_im_Winkl_%E2%80%93_Kirche.jpg"
       ],
       "editorial_notes": "Chiemgau alpine village in Landkreis Traunstein, Bavaria, Germany. First documented in 1160; name relates to forest clearing and settlement in a mountain corner. Local Schellunter playing-card legend links its allocation to Bavaria in 1806; King Maximilian II visit in 1858 marks tourism beginning. Parish St Pankratius mentioned 1393, current church consecrated 1913. Village centre representative coordinates 47.6769,12.4648; map zoom 16. Main image St Pankratius church, Wikimedia Commons file by Simon Scharfenberger, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-residenz-ansbach",
+      "name": "Residenz Ansbach",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/residenz-ansbach",
+      "source_file": "seo-pages/places/germany/residenz-ansbach.js",
+      "coordinates": {
+        "lat": 49.30065,
+        "lon": 10.57135
+      },
+      "parent_id": "de-ansbach",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Residenz Ansbach",
+        "de": "Residenz Ansbach",
+        "en": "Ansbach Residence",
+        "es": "Residencia de Ansbach",
+        "fr": "Résidence d’Ansbach",
+        "it": "Residenza di Ansbach",
+        "nl": "Residenz Ansbach"
+      },
+      "aliases": [
+        "Markgräfliche Residenz Ansbach",
+        "Ansbach Residence",
+        "Ansbach Palace"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/ansbach.htm",
+        "https://www.tourismus-ansbach.de/detail/id=61a6292e4c3fdc681074e74f",
+        "https://www.tourismus-ansbach.de/ansbach-erleben/geschichte/rokoko-hohenzollern",
+        "https://commons.wikimedia.org/wiki/File:Ansbach,_Residenz-003.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark podstránka města Ansbach, nikoli nová city page. Rezidence vyrostla ze středověkého komplexu, přestavba 1705–1730, interiéry převážně 1734–1745 pod Leopoldo Retti. 27 Prunkräume; hlavní patro se třemi oddělenými apartmány markraběte, markraběnky a hostů pro dvorské ceremonie. Festsaal s freskou Carla Carloneho, rokoko galerie, Spiegelkabinett s míšeňským porcelánem a gotická síň z 2. poloviny 16. století s ansbašskou fajánsí a porcelánem. Poslední markrabě abdikoval 1791, palác přestal být panovnickým sídlem, což přispělo k zachování interiérů. Adresa Promenade 27, 91522 Ansbach. Map center 49.30065,10.57135 zoom 17. Hero photo reused from city Ansbach: Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Sources: Bavarian Palace Administration, Ansbach tourism, Wikimedia Commons."
     },
     {
       "id": "de-roemerpark-ruffenhofen",
@@ -55304,57 +55406,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-residenz-ansbach",
-      "name": "Residenz Ansbach",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/residenz-ansbach",
-      "source_file": "seo-pages/places/germany/residenz-ansbach.js",
-      "coordinates": {
-        "lat": 49.30065,
-        "lon": 10.57135
-      },
-      "parent_id": "de-ansbach",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Residenz Ansbach",
-        "de": "Residenz Ansbach",
-        "en": "Ansbach Residence",
-        "es": "Residencia de Ansbach",
-        "fr": "Résidence d’Ansbach",
-        "it": "Residenza di Ansbach",
-        "nl": "Residenz Ansbach"
-      },
-      "aliases": [
-        "Markgräfliche Residenz Ansbach",
-        "Ansbach Residence",
-        "Ansbach Palace"
-      ],
-      "sources": [
-        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/ansbach.htm",
-        "https://www.tourismus-ansbach.de/detail/id=61a6292e4c3fdc681074e74f",
-        "https://www.tourismus-ansbach.de/ansbach-erleben/geschichte/rokoko-hohenzollern",
-        "https://commons.wikimedia.org/wiki/File:Ansbach,_Residenz-003.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark podstránka města Ansbach, nikoli nová city page. Rezidence vyrostla ze středověkého komplexu, přestavba 1705–1730, interiéry převážně 1734–1745 pod Leopoldo Retti. 27 Prunkräume; hlavní patro se třemi oddělenými apartmány markraběte, markraběnky a hostů pro dvorské ceremonie. Festsaal s freskou Carla Carloneho, rokoko galerie, Spiegelkabinett s míšeňským porcelánem a gotická síň z 2. poloviny 16. století s ansbašskou fajánsí a porcelánem. Poslední markrabě abdikoval 1791, palác přestal být panovnickým sídlem, což přispělo k zachování interiérů. Adresa Promenade 27, 91522 Ansbach. Map center 49.30065,10.57135 zoom 17. Hero photo reused from city Ansbach: Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Sources: Bavarian Palace Administration, Ansbach tourism, Wikimedia Commons."
     }
   ],
   "version": 1275
