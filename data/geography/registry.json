@@ -1,5 +1,5 @@
 {
-  "registry_version": 1334,
+  "registry_version": 1335,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55406,6 +55406,59 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-furth",
+      "name": "Fürth",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/furth",
+      "source_file": "seo-pages/places/germany/furth.js",
+      "coordinates": {
+        "lat": 49.477154,
+        "lon": 10.989042
+      },
+      "parent_id": "de-mittelfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fürth",
+        "de": "Fürth",
+        "en": "Fürth",
+        "es": "Fürth",
+        "fr": "Fürth",
+        "it": "Fürth",
+        "nl": "Fürth"
+      },
+      "aliases": [
+        "Fuerth",
+        "Fürth, Middle Franconia",
+        "Fürth, Bavaria",
+        "Kleeblattstadt"
+      ],
+      "sources": [
+        "https://www.fuerth.de/bauen-mobilitaet/stadtplanung-und-stadterneuerung/staedtebaufoerderung/sanierungsgebiete/altstadt/",
+        "https://www.tourismus-fuerth.de/entdecken-staunen/geschichtliches/",
+        "https://www.tourismus-fuerth.de/entdecken-staunen/geschichtliches/juedische-geschichte/",
+        "https://www.tourismus-fuerth.de/poi/rathaus-100036958/",
+        "https://www.tourismus-fuerth.de/poi/kirche-st-michael-100036844/",
+        "https://www.vgn.de/en/activities/city-guides/fuerth/",
+        "https://commons.wikimedia.org/wiki/File:Fürth_-_Fürther_Rathaus_(29575390477).jpg"
+      ],
+      "editorial_notes": "Samostatné město a hlavní městské centrum Landkreis Fürth ve Středních Francích, geograficky obklopené územím okresu, administrativně nezávislé. První písemná zmínka 1007; historické centrum kolem Marktplatz/Gustavstraße s urbanistickými vrstvami po požáru 1634. Od středověku proměnlivá trojvláda bamberského biskupství, markrabat z Ansbachu a říšského Norimberku; rozvoj židovské komunity, Fürth jako „Fränkisches Jerusalem“, starý židovský hřbitov od 1607. St. Michael (počátky kolem 1100) nejstarší dochovaná stavba a přeživší požáru/ války. Adler 1835 na první německé železnici Nürnberg–Fürth. Rathaus 1840–1850 podle Friedricha Bürkleina, věž inspirovaná Palazzo Vecchio, výška 52–55 m. Map focus: Fürther Rathaus/Königstraße and historic centre, 49.477154,10.989042, zoom 16. Hero photo: Fürth - Fürther Rathaus (29575390477).jpg, Fred Romero, Wikimedia Commons, CC BY 2.0. Sources: Stadt Fürth Altstadt and history pages; Fürth Tourism Rathaus, St. Michael and Jewish history pages; VGN Fürth guide; Wikimedia Commons image page."
     }
   ],
   "version": 1275
