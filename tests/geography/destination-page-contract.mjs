@@ -10,6 +10,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/schweinfurt.js', slug: '/places/germany/schweinfurt', name: 'Schweinfurt', lat: '50.0450', lon: '10.2340', mapLat: '50.0450', mapLon: '10.2340', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/gersthofen.js', slug: '/places/germany/gersthofen', name: 'Gersthofen', lat: '48.4170', lon: '10.8792', mapLat: '48.4170', mapLon: '10.8792', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'switzerland/solothurn.js', slug: '/places/switzerland/solothurn', name: 'Solothurn', lat: '47.2088', lon: '7.5370', mapLat: '47.2088', mapLon: '7.5370', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'switzerland/olten.js', slug: '/places/switzerland/olten', name: 'Olten', lat: '47.3519', lon: '7.9062', mapLat: '47.3519', mapLon: '7.9062', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
