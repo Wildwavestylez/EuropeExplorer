@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lohr-am-main",
+      "name": "Lohr am Main",
+      "route": "/places/germany/lohr-am-main",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9957,
+        "lon": 9.57334
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lohr am Main",
+        "de": "Lohr am Main",
+        "en": "Lohr am Main",
+        "es": "Lohr am Main",
+        "fr": "Lohr am Main",
+        "it": "Lohr am Main",
+        "nl": "Lohr am Main"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
