@@ -1668,7 +1668,7 @@ První společně potvrzené destinace v pořadí výroby:
 1661. Böblingen – Kreisstadt Landkreis Böblingen, správní centrum a historické město v metropolitní oblasti Stuttgartu — HOTOVO
 1662. Sindelfingen – největší město okresu, významné průmyslové a hospodářské centrum s historickým jádrem — HOTOVO
 1663. Herrenberg – významné historické město s malebným starým centrem, kolegiátním kostelem a branou do oblasti Schönbuch — PSČ
-1664. Esslingen am Neckar – Kreisstadt Landkreis Esslingen, zachovalé středověké město s hrázděnými domy, hradem a historickým centrem na Neckaru
+1664. Esslingen am Neckar – Kreisstadt Landkreis Esslingen, zachovalé středověké město s hrázděnými domy, hradem a historickým centrem na Neckaru — HOTOVO
 1665. Filderstadt – největší město okresu, významné regionální centrum jižně od Stuttgartu u letiště a výstaviště
 1666. Nürtingen – významné historické město na Neckaru s malebným centrem a regionální funkcí v předalpské oblasti — PSČ
 1667. Göppingen – Kreisstadt Landkreis Göppingen, významné město v údolí Fils s historickým centrem, zámkem a regionální kulturní i hospodářskou funkcí
