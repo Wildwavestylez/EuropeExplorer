@@ -23,6 +23,7 @@ test("Kulmbach has seven localized SSR pages as a global city destination",async
   assert.ok(html.includes("H.Helmlechner"),lang+" verified photo author");
   assert.ok(html.includes("CC BY-SA 3.0"),lang+" photo license");
   assert.ok(html.includes("50.1088")&&html.includes("11.4558")&&html.includes("zoom=16"),lang+" map deep link");
+  assert.ok(html.includes("Kulmbach"),lang+" localized city identity");
   assert.ok(html.includes("Plassenburg"),lang+" town landmark");
   assert.ok(html.includes("Mönchshof"),lang+" brewery and museum district");
   assert.ok(html.includes("Marktplatz"),lang+" old town");
