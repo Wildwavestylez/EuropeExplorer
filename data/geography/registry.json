@@ -1,5 +1,5 @@
 {
-  "registry_version": 1316,
+  "registry_version": 1317,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -38365,6 +38365,57 @@
       "editorial_notes": "Historische Stadt in Niederbayern am Rand der Hallertau, mit mittelalterlicher Geschichte der Babonen und Stadtrechten 1348; erhaltene Maderturm und weitere Spuren der Stadtbefestigung, historischer Stadtplatz mit Bürgerhäusern und gotischem Rathaus mit Renaissancegiebel; Geburtsstadt des bayerischen Chronisten Johannes Aventinus. Kuchlbauer Turm als Hundertwasser-inspiriertes Architekturprojekt, 2007–2010 in angepasster Planung von Peter Pelikan umgesetzt, goldene Kuppel und organische Formen; benachbartes KunstHaus. Map centre 48.8167,11.8494, zoom 16. Hero photo Abensberg Kuchlbauer-Turm 2010 01.jpg, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Sources Stadt Abensberg Touristik, Kuchlbauer, Herzstück Bayern, Commons."
     },
     {
+      "id": "de-altes-rathaus-bamberg",
+      "name": "Altes Rathaus Bamberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/altes-rathaus-bamberg",
+      "source_file": "seo-pages/places/germany/altes-rathaus-bamberg.js",
+      "coordinates": {
+        "lat": 49.89105,
+        "lon": 10.88677
+      },
+      "parent_id": "de-bamberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stará radnice v Bamberku",
+        "de": "Altes Rathaus Bamberg",
+        "en": "Bamberg Old Town Hall",
+        "es": "Antiguo Ayuntamiento de Bamberg",
+        "fr": "Ancien hôtel de ville de Bamberg",
+        "it": "Antico Municipio di Bamberga",
+        "nl": "Oud stadhuis van Bamberg"
+      },
+      "aliases": [
+        "Altes Rathaus Bamberg",
+        "Bamberg Old Town Hall",
+        "Bamberger Rathaus"
+      ],
+      "sources": [
+        "https://www.visitbamberg.com/en/poi/old-town-hall/",
+        "https://www.stadt.bamberg.de/buergerinformationssystem/wicket/resource/org.apache.wicket.Application/doc227909.pdf",
+        "https://media.bamberg.info/timm_docs/pdf/downloads/imagebroschuere/bamberg-magazin.pdf",
+        "https://commons.wikimedia.org/wiki/File:00_3560_Bamberg_-_Altes_Rathaus.jpg"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "editorial_notes": "Samostatná památková landing page pro Altes Rathaus Bamberg, lokální landmark cluster města Bamberg, nikoli globální síť měst. Radnice je v Regnitz na umělém ostrově, místo doloženo od 14. století; propojení dvěma mosty; legenda o odmítnutém pozemku; stavební soubor s věží a Rottmeisterhäuschen; Johann Anwander vytvořil roku 1755 barokní fasádní fresky včetně iluzivní plastiky; sídlí zde Sammlung Ludwig s porcelánem a fajánsí. Souřadnice 49.89105,10.88677 zoom 17. Hero photo 00 3560 Bamberg - Altes Rathaus.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bamberg Tourismus, městská památková dokumentace, bamberg.info a Wikimedia Commons."
+    },
+    {
       "id": "de-altotting",
       "name": "Altötting",
       "country_code": "DE",
@@ -38412,6 +38463,57 @@
         "https://commons.wikimedia.org/wiki/File:Alt%C3%B6tting_Gnadenkapelle.jpg"
       ],
       "editorial_notes": "Významné poutní město v Horním Bavorsku; v roce 748 doloženo jako Autingas, karolinské sídlo krále Karlmanna od roku 865. Historické Kapellplatz s osmibokou Gnadenkapelle, gotickou Černou Madonou (přišla kolem 1330), kolegiátním kostelem sv. Filipa a Jakuba a barokními sakrálními stavbami. Poutní centrum od 1489; Schatzkammer uchovává Goldene Rössl z roku 1404; kapucínský kostel sv. Konráda a jeho hrob jako druhé poutní místo. Reprezentativní mapový bod 48.2264, 12.6764, zoom 16. Hero fotografie Altötting Gnadenkapelle.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský turistický portál a Wikimedia Commons."
+    },
+    {
+      "id": "de-amberg",
+      "name": "Amberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/amberg",
+      "source_file": "seo-pages/places/germany/amberg.js",
+      "coordinates": {
+        "lat": 49.4428,
+        "lon": 11.8572
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Amberg",
+        "de": "Amberg",
+        "en": "Amberg",
+        "es": "Amberg",
+        "fr": "Amberg",
+        "it": "Amberg",
+        "nl": "Amberg"
+      },
+      "aliases": [
+        "Amberg in der Oberpfalz",
+        "Amberg, Bavaria",
+        "Amberg, Germany"
+      ],
+      "sources": [
+        "https://amberg.de/kultourismus/heimat-geschichte/zeittafel-wappen",
+        "https://amberg.de/kultourismus/heimat-tradition/bauten-denkmaeler/stadttore/stadtbrille",
+        "https://amberg.de/kultourismus/heimat-tradition/bauten-denkmaeler/stadttore/stadtbefestigung",
+        "https://tourismus.amberg.de/wp-content/uploads/2022/01/20261012_Tourist-Information-Amberg-Pocketguide_web.pdf",
+        "https://commons.wikimedia.org/wiki/File:Stadtbrille_Amberg_01.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Horní Falci na řece Vils, správní centrum Amberg-Sulzbach. První písemná zmínka 1034, roku 1242 doloženo jako civitas a 1269 přechod pod Wittelsbachy. Historické centrum je obepnuto zachovalým oválným opevněním, jehož budování začalo roku 1326; místní mu říkají Amberger Ei. Charakteristická Stadtbrille je vodní brána nad Vils, doložená 1454, upravovaná 1580 a 1698; délka cca 46 m. Další dominanty: gotický kostel St. Martin, stavba od 1421, historická radnice doložená 1348, Neues Schloss od 1417. Reprezentativní mapový bod 49.4428,11.8572 zoom 16, historické centrum a Stadtbrille. Hero fotografie Stadtbrille Amberg 01.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Zdroje: městská časová osa, oficiální Stadtbrille a opevnění, turistický pocket guide a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1323; seven-language Amberg city landing page"
     },
     {
       "id": "de-asamkirche",
@@ -38609,6 +38711,157 @@
       "editorial_notes": "Historické město v Horním Bavorsku na řece Isar, správní centrum okresu Bad Tölz-Wolfratshausen. Osada Reginried vznikla kolem roku 1000 na křižovatce říční cesty a Salzstraße; jméno Tölz je doloženo kolem 1180. Rozšířená tržní práva roku 1331 vedla ke vzniku Marktstraße. Tradiční řemesla: voroplavba, truhláři vyrábějící Tölzer Kästen a pivovarnictví. V 19. století město přešlo od řemesel k lázeňství: Caspar Riesch objevil jodový pramen roku 1845; první lázeňská zařízení se rozvíjela od 1850. Architekt Gabriel von Seidl na přelomu století formoval dnešní alpské štítové domy a Lüftlmalerei v Marktstraße. Titul Bad získalo Tölz 22. června 1899, městská práva 14. října 1906; od 1969 heilklimatický lázeňský status a od 2005 Moorheilbad. Kalvarienberg s Heilig-Kreuz-Kirche a Leonhardikapelle z roku 1718; tradiční Leonhardifahrt. Reprezentativní mapový bod 47.760878, 11.558411 v historické Marktstraße, zoom 16. Hero fotografie Bad Tölz Marktstraße 04.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Bad Tölz, Tölzer Stadtgeschichte, Munich Travel, Wikimedia Commons. Bad Tölzer Knabenchor založený roku 1956 je významným kulturním fenoménem města a byl zařazen na seznam nehmotného kulturního dědictví UNESCO v roce 2024."
     },
     {
+      "id": "de-bamberg",
+      "name": "Bamberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bamberg",
+      "source_file": "seo-pages/places/germany/bamberg.js",
+      "coordinates": {
+        "lat": 49.8917,
+        "lon": 10.8863
+      },
+      "parent_id": "de-oberfranken",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bamberg",
+        "de": "Bamberg",
+        "en": "Bamberg",
+        "es": "Bamberg",
+        "fr": "Bamberg",
+        "it": "Bamberg",
+        "nl": "Bamberg"
+      },
+      "aliases": [
+        "Bamberg",
+        "Bamberg, Bavaria, Germany",
+        "Bamberg UNESCO World Heritage"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/624/",
+        "https://en.bamberg.info/",
+        "https://www.visitbamberg.com/en/pois/",
+        "https://commons.wikimedia.org/wiki/File:Altes_Rathaus,_Bamberg.jpg"
+      ],
+      "editorial_notes": "Významná městská destinace Horních Frank; Bamberg jako příklad středoevropského raně středověkého městského půdorysu. Jindřich II. založil biskupství 1007; historické město UNESCO od 1993 tvoří Bergstadt, Inselstadt a Gärtnerstadt. Císařský dóm sv. Petra a Jiřího se čtyřmi věžemi, hrob Jindřicha II. a Kunhuty, hrob papeže Klementa II.; slavný Altes Rathaus na umělém ostrově Regnitz; Malé Benátky, barokní Nová rezidence a růžová zahrada, zahradnická tradice, E. T. A. Hoffmann a francká pivní kultura. Reprezentativní mapový bod 49.8917,10.8863, zoom 17. Hero photo Altes Rathaus, Bamberg.jpg, Chhelp, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, Bamberg Tourismus, visit Bamberg, Wikimedia Commons."
+    },
+    {
+      "id": "de-bamberg-dom",
+      "name": "Bamberger Dom St. Peter und St. Georg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bamberg-dom",
+      "source_file": "seo-pages/places/germany/bamberg-dom.js",
+      "coordinates": {
+        "lat": 49.89092,
+        "lon": 10.88265
+      },
+      "parent_id": "de-bamberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bamberger Dom sv. Petra a Jiřího",
+        "de": "Bamberger Dom St. Peter und St. Georg",
+        "en": "Bamberg Cathedral of St Peter and St George",
+        "es": "Catedral de Bamberg de San Pedro y San Jorge",
+        "fr": "Cathédrale de Bamberg Saints-Pierre-et-Georges",
+        "it": "Cattedrale di Bamberga dei Santi Pietro e Giorgio",
+        "nl": "Dom van Bamberg: Sint-Pieter en Sint-Joris"
+      },
+      "aliases": [
+        "Bamberger Dom",
+        "Bamberg Cathedral",
+        "Kaiserdom Bamberg"
+      ],
+      "sources": [
+        "https://www.domberg-bamberg.de/highlights/dom-st-peter-und-st-georg/",
+        "https://bamberger-dom.de/architektur/Romanik-und-Gotik/",
+        "https://whc.unesco.org/en/list/624/",
+        "https://www.unesco.de/staette/altstadt-von-bamberg/",
+        "https://commons.wikimedia.org/wiki/File:Bamberg-Dom-106-2013-gje.jpg"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "editorial_notes": "Samostatná památková landing page pro bamberský císařský dóm; lokální landmark cluster města Bamberg, nikoli globální síť měst. První dóm Jindřicha II. vysvěcen 1012, dnešní chrám vznikal po požáru 1185 přibližně 1200–1237; čtyři věže, Bamberský jezdec, císařská hrobka Jindřicha II. a Kunhuty od Tilmana Riemenschneidera, jediný zachovaný papežský hrob severně od Alp – Klement II. Reprezentativní bod 49.89092,10.88265, map zoom 17. Hero photo Bamberg-Dom-106-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje Domberg Bamberg, oficiální Dom Bamberg, UNESCO a Wikimedia Commons."
+    },
+    {
+      "id": "de-bayreuth",
+      "name": "Bayreuth",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bayreuth",
+      "source_file": "seo-pages/places/germany/bayreuth.js",
+      "coordinates": {
+        "lat": 49.9444,
+        "lon": 11.578
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bayreuth",
+        "de": "Bayreuth",
+        "en": "Bayreuth",
+        "es": "Bayreuth",
+        "fr": "Bayreuth",
+        "it": "Bayreuth",
+        "nl": "Bayreuth"
+      },
+      "aliases": [
+        "Bayreuth",
+        "Bayreuth, Bavaria, Germany",
+        "Bayreuth, Upper Franconia"
+      ],
+      "sources": [
+        "https://www.bayreuth-tourismus.de/en/",
+        "https://www.bayreuth-tourismus.de/en/the-margravial-opera-house/",
+        "https://whc.unesco.org/en/list/1379",
+        "https://www.bayreuth-tourismus.de/en/places-of-interest/stage-set-for-margravine-wilhelmine/margravine-wilhelmine/",
+        "https://www.schloesser.bayern.de/englisch/palace/objects/bay_oper.htm",
+        "https://commons.wikimedia.org/wiki/File:Bayreuth,_Markgr%C3%A4fliches_Opernhaus_(1).jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page Bayreuth, hlavní městská destinace statutárního města Horních Frank (Bavorsko), globální evropská síť, nikoli lokální památková stránka. Město má markraběcí kulturní dědictví Wilhelminy Pruské (1709–1758), sestry Fridricha Velikého; Markgräfliches Opernhaus vznikl 1744–1748 podle Giuseppe a Carla Galli Bibienových pro svatební slavnosti její dcery a byl roku 2012 zapsán na UNESCO. Vnitřní dřevěné lóže, malované plátno a iluzivní výzdoba představují mimořádně zachovaný příklad barokního dvorského divadla. Nový zámek a zahrady připomínají rezidenční centrum; později si Bayreuth zvolil Richard Wagner pro Festspielhaus na Grüner Hügel. Mapa zaměřena na operní dům / historické centrum, reprezentativní souřadnice 49.9444,11.5780, zoom 16. Hero fotografie Markgräfliches Opernhaus (1).jpg, Palickap, Wikimedia Commons, CC BY 4.0. Zdroje Bayreuth Tourismus, UNESCO World Heritage Centre, Bayerische Schlösserverwaltung, Wikimedia Commons."
+    },
+    {
       "id": "de-befreiungshalle-kelheim",
       "name": "Befreiungshalle Kelheim",
       "country_code": "DE",
@@ -38660,6 +38913,59 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-berching",
+      "name": "Berching",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/berching",
+      "source_file": "seo-pages/places/germany/berching.js",
+      "coordinates": {
+        "lat": 49.1061,
+        "lon": 11.4417
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Berching",
+        "de": "Berching",
+        "en": "Berching",
+        "es": "Berching",
+        "fr": "Berching",
+        "it": "Berching",
+        "nl": "Berching"
+      },
+      "aliases": [
+        "Berching",
+        "Berching in der Oberpfalz",
+        "Berching, Bavaria",
+        "Berching, Bayern",
+        "Berching, Germany"
+      ],
+      "sources": [
+        "https://www.berching.de/geschichte/",
+        "https://www.berching.de/sehenswertes/historische_altstadt-1132/",
+        "https://www.berching.de/sehenswertes/begehbare_mittelalterliche_sta-43379/",
+        "https://www.berching.de/tourismus/",
+        "https://www.naturpark-altmuehltal.de/orte/berching/",
+        "https://commons.wikimedia.org/wiki/File:Berching_-_Blick_%C3%BCber_die_Altstadt.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Berching v okrese Neumarkt, Horní Falc, na řece Sulz v oblasti Naturpark Altmühltal. První písemná zmínka 883 jako Pirihinga; 912 připadlo eichstättským biskupům; 1296 doloženo jako oppidum a 1314 jako civitas. Městská hradba byla v roce 1465 obnovena a rozšířena; zachovala se téměř celá s 13 věžemi a čtyřmi branami, obvod cca 1,4 km. Historické centrum s měšťanskými a hrázděnými domy, kostel Nanebevzetí Panny Marie a předměstský kostel sv. Vavřince vysvěcený kolem 1060. Ludwigův kanál procházel od 1846; Main-Donau-Kanal od 1992. Reprezentativní bod: 49.1061,11.4417, centrum historického města/Marktplatz, zoom 16. Hero fotografie: Berching - Blick über die Altstadt.jpg, autor LordMP, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městská historie, oficiální historická Altstadt a městské hradby, oficiální turistika, Naturpark Altmühltal, Wikimedia Commons. Samostatná městská landing page v sedmi jazycích, global discovery scope."
     },
     {
       "id": "de-berchtesgaden",
@@ -38865,6 +39171,56 @@
       "editorial_notes": "Historické město na Salzachu přímo na rakouské hranici v okrese Altötting, Horní Bavorsko. Hlavní dominanta Burg zu Burghausen má 1 051 m délky a šest nádvoří; často uváděna jako nejdelší hradní komplex světa, Guinness Book of Records ji označil za nejdelší hrad. Raný kamenný hrad vznikl od 11. století, 1180 přešel k Wittelsbachům; v letech 1255–1503 druhá rezidence dolnobavorských vévodů. Městská práva získala Burghausen roku 1235. Historické město se Salzach, Inn-Salzach architekturou, Stadtplatz, Wöhrsee pod hradem; řeka tvoří hranici s Rakouskem. Reprezentativní mapový bod 48.1561, 12.8289, zoom 15, centrum města/Salzach a hradní areál. Hero fotografie Aerial image of Burghausen Castle.jpg, Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Burghausen, Bavarian Palace Administration, Visit Burghausen, Wikimedia Commons."
     },
     {
+      "id": "de-cham",
+      "name": "Cham",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/cham",
+      "source_file": "seo-pages/places/germany/cham.js",
+      "coordinates": {
+        "lat": 49.2179,
+        "lon": 12.6661
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cham",
+        "de": "Cham",
+        "en": "Cham",
+        "es": "Cham",
+        "fr": "Cham",
+        "it": "Cham",
+        "nl": "Cham"
+      },
+      "aliases": [
+        "Cham, Bavaria",
+        "Cham, Upper Palatinate, Germany"
+      ],
+      "sources": [
+        "https://www.cham.de/die-stadt/sehenswuerdigkeiten/gebaeude-und-brunnen/biertor",
+        "https://www.cham.de/die-stadt/sehenswuerdigkeiten/kirchen-und-kapellen/st-jakob",
+        "https://www.cham.de/kultur-freizeit/tourismus/reise-blog-5-highlights-cham",
+        "https://www.ostbayern-tourismus.de/attraktionen/biertor-in-cham-7218f04406",
+        "https://commons.wikimedia.org/wiki/File:Biertor,_Cham.jpg"
+      ],
+      "editorial_notes": "Historické okresní město Horní Falce v krajině Bavorského lesa; centrum tvoří Marktplatz, pozdně gotická radnice, kostel sv. Jakuba a kašna. Biertor je jediná dochovaná ze čtyř původních městských bran; pravděpodobně ze 14. století, od roku 1642 v něm sídlil kurfiřtský pivovar na Weißbier. Hlavní obrazová licence CC BY-SA 4.0, autor Rosa-Maria Rinkl. Verified official city and regional tourism sources.",
+      "created_from": "SEO_SEQUENCE item 1333; seven-language Cham city landing page"
+    },
+    {
       "id": "de-chiemsee",
       "name": "Chiemsee",
       "country_code": "DE",
@@ -38915,6 +39271,57 @@
       ],
       "editorial_notes": "Největší jezero Bavorska, přibližně 80 km², označované jako Bayerisches Meer; ledovcového původu (vznik před cca 10 000 lety). Důležitá destinace Horního Bavorska, s Herreninsel (Schloss Herrenchiemsee, od 2025 součást UNESCO zámků Ludvíka II.) a Fraueninsel (benediktinský klášter Frauenwörth a rybářská vesnice); také neobydlená Krautinsel a Schalch. Lodní spoje z Prien/Stock a Gstadt. Hero fotografie Fraueninsel Chiemsee Panorama.jpg, SimonWaldherr, CC BY-SA 4.0, 3840×1920. Mapa: střed jezera 47.866, 12.405, zoom 12. Zdroje: Chiemsee-Chiemgau Tourism, Gstadt tourism, Chiemsee-Alpenland Tourism, Wikimedia Commons.",
       "created_from": "Seven-language destination landing page; Chiemsee lake"
+    },
+    {
+      "id": "de-coburg",
+      "name": "Coburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/coburg",
+      "source_file": "seo-pages/places/germany/coburg.js",
+      "coordinates": {
+        "lat": 50.2597,
+        "lon": 10.9639
+      },
+      "parent_id": "de-oberfranken",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Coburg",
+        "de": "Coburg",
+        "en": "Coburg",
+        "es": "Coburg",
+        "fr": "Cobourg",
+        "it": "Coburgo",
+        "nl": "Coburg"
+      },
+      "aliases": [
+        "Coburg",
+        "Coburg, Bavaria, Germany",
+        "Veste Coburg",
+        "Coburg Castle"
+      ],
+      "sources": [
+        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/schloesser-veste/inhaltsseiten/veste.php",
+        "https://www.schloesser-coburg.de/deutsch/veste/index.htm",
+        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/marktplatz/marktplatz.php",
+        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/schlossplatz/schlossplatz.php",
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/co_veste.htm",
+        "https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg"
+      ],
+      "editorial_notes": "Významná městská destinace Horních Frank; historické vévodské město pod dominantou Veste Coburg, poprvé písemně doloženou roku 1056. Pevnostní areál patří k nejrozsáhlejším v Německu; Martin Luther zde pobýval roku 1530 během říšského sněmu v Augsburgu. Historické centrum s Marktplatz, renesanční radnicí, vévodskou rezidencí Schloss Ehrenburg a Hofgarten. Coburg byl sídlem rodu Sachsen-Coburg und Gotha, jehož dynastické vazby zasáhly evropské panovnické domy; nedaleký Schloss Rosenau je rodištěm prince Alberta, manžela královny Viktorie. Reprezentativní bod 50.2597,10.9639, Marktplatz; mapový výřez zoom 17. Hero photo Coburg-Veste-20-2018-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Coburg, Bayerische Schlösserverwaltung, Veste Coburg a Wikimedia Commons."
     },
     {
       "id": "de-dachau",
@@ -39275,6 +39682,57 @@
         "https://commons.wikimedia.org/wiki/File:Schrannenplatz_Erding_02.jpg"
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na trase mezi Mnichovem a Landshutem. V roce 1228 udělil vévoda Ludvík Kelheimský Erdingu městská práva; město vzniklo jako opevněné tržiště kolem Schrannenplatz. Historická Schranne patřila k významným altbavorským obilným trhům. Schöner Turm (Landshuter Tor) je poslední dochovanou městskou bránou, postavenou roku 1408 v pozdně gotickém stylu. Městský kostel sv. Jana má samostatně stojící zvonici, výraznou dominantu historického centra. V roce 1632 město vyplenili Švédové; roku 1648 bylo během bojů a požáru téměř celé zničeno, zachovalo se jen několik domů a kostely. Schrannenhalle je novogotická tržní budova z roku 1866. Museum Erding bylo založeno roku 1856 a patří mezi nejstarší městská muzea v Bavorsku. Erding získal statut Große Kreisstadt roku 2013. Reprezentativní mapový bod Schrannenplatz 48.3064, 11.9069, zoom 16. Hero foto Schrannenplatz Erding 02.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Erding Stadtgeschichte, Museum Erding, Stadt(turm)führungen, Oberbayern Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-forchheim",
+      "name": "Forchheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/forchheim",
+      "source_file": "seo-pages/places/germany/forchheim.js",
+      "coordinates": {
+        "lat": 49.7199,
+        "lon": 11.0585
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Forchheim",
+        "de": "Forchheim",
+        "en": "Forchheim",
+        "es": "Forchheim",
+        "fr": "Forchheim",
+        "it": "Forchheim",
+        "nl": "Forchheim"
+      },
+      "aliases": [
+        "Forchheim",
+        "Forchheim, Bavaria, Germany",
+        "Forchheim, Upper Franconia",
+        "Große Kreisstadt Forchheim"
+      ],
+      "sources": [
+        "https://www.forchheim.de/leben-wohnen/stadtinformationen/stadtportrait-forchheim",
+        "https://www.forchheim.de/kultur-freizeit/freizeit-tourismus/historische-altstadt/historische-gebaeude/rathaus",
+        "https://www.forchheim.de/kultur-freizeit/geschichte-brauchtum/sehenswuerdigkeiten/kaiserpfalz",
+        "https://kaiserpfalz.forchheim.de/en/pfalzmuseum/kaiserpfalz/",
+        "https://commons.wikimedia.org/wiki/File:Forchheim_Rathaus_2012.jpg"
+      ],
+      "editorial_notes": "Významné okresní město Horních Frank; historické centrum s hrázděnou starou radnicí, Kaiserpfalz, městským opevněním a barokními fasádami. Forchheim má kořeny v karolinském královském dvorci a falci, písemně doložené roku 805 v kapituláři Karla Velikého. V raném středověku tu probíhala královská shromáždění. Kaiserpfalz byla ve 14. století postavena bamberskými knížecími biskupy jako rezidence; dnes sídlí v ní Pfalzmuseum s archeologickými, městskými a krojovými sbírkami. Starou radnici charakterizují bohaté řezby a hrázděné patro z 15.–16. století. Živou tradici představuje Annafest a francká pivovarská kultura, město leží u brány do Fränkische Schweiz. Reprezentativní bod historického Rathausplatz: 49.7199,11.0585, zoom 17. Hero photo Forchheim Rathaus 2012.jpg, Benreis, Wikimedia Commons, CC BY-SA 3.0. Zdroj: oficiální Stadtportrait Forchheim, městský portál a Kaiserpfalz/Pfalzmuseum; foto licence doložena na Commons."
     },
     {
       "id": "de-fraueninsel-frauenwoerth",
@@ -39638,6 +40096,61 @@
       "editorial_notes": "Samostatná přírodní horská destinace na bavorsko-české hranici, 1 456 m, nejvyšší hora Bavorského lesa i Bavorského a Českého hraničního masivu. Výrazné skalní bloky na otevřené vrcholové plošině, panorama Bavorského lesa, Šumavy a při dobré viditelnosti Alp. Vrcholová stanoviště s postglaciálními reliktními druhy, součást Natura 2000; návštěvníci mají zůstat na značených cestách. Pěší trasy i lanovka, v zimě lyžařské středisko; okolní přírodní prvky zahrnují Velké a Malé Javorské jezero, mokřady, lesy a vodopády Rißloch. Reprezentativní bod 49.1120,13.1370, zoom 15. Hero fotografie: Gipfel-Plateau Großer Arber.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerischer Wald, Naturpark Bayerischer Wald, Arberland, Wikimedia Commons."
     },
     {
+      "id": "de-hofgarten-eremitage",
+      "name": "Hofgarten Eremitage",
+      "country_code": "DE",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hofgarten-eremitage",
+      "source_file": "seo-pages/places/germany/hofgarten-eremitage.js",
+      "coordinates": {
+        "lat": 49.9574,
+        "lon": 11.6314
+      },
+      "parent_id": "de-bayreuth",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hofgarten Eremitage",
+        "de": "Hofgarten Eremitage",
+        "en": "Hermitage Court Garden",
+        "es": "Jardín de la Eremitage",
+        "fr": "Jardin de l’Eremitage",
+        "it": "Giardino dell’Eremitage",
+        "nl": "Eremitage Hofgarten"
+      },
+      "aliases": [
+        "Eremitage Bayreuth",
+        "Hofgarten Eremitage",
+        "Hermitage Bayreuth",
+        "Bayreuth Hermitage",
+        "Hermitage Court Garden"
+      ],
+      "sources": [
+        "https://www.schloss.bayern.de/deutsch/garten/objekte/bay_as.htm",
+        "https://www.bayreuth-tourismus.de/en/places-of-interest/stage-set-for-gardens-and-parks/hermitage/",
+        "https://www.bayreuth.de/markgraefliche-sehenswuerdigkeiten/eremitage-altes-schloss/",
+        "https://www.frankentourismus.de/poi/hofgarten_eremitage-2997/",
+        "https://commons.wikimedia.org/wiki/File:0690_Bayreuth_Eremitage_2016-09-03.jpg"
+      ],
+      "editorial_notes": "Lokální památková landing page pro Hofgarten Eremitage / Hermitage Bayreuth, historický zámecký park u Bayreuthu. Není samostatným městem a nesmí vstupovat do globální evropské nearest-eight sítě. Lokální cluster pod de-bayreuth, group bayreuth-landmarks, lokální památkový nearest-eight. Park začal jako dvorská poustevna roku 1715 kolem Starého zámku markraběte Georga Wilhelma; od 1735 jej markraběnka Wilhelmine rozšířila o boskety, aleje, grotty, vodní hry a romantické zahradní architektury. Ruinové divadlo a Dolní grotta 1743–1745; Nový zámek a Horní grotta 1749–1753; oranžerie a Sluneční chrám 1751. Konec 18. století přinesl krajinářskou úpravu, Wilhelmininy prvky zachovány. Park volně přístupný celý rok, vodní hry sezónně, Starý zámek s průvodcem. Souřadnice 49.9574,11.6314, zoom 16, orientační bod areálu. Fotografie 0690 Bayreuth Eremitage 2016-09-03.jpg, Albgoess, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bayerische Schlösserverwaltung, Bayreuth Tourismus, Stadt Bayreuth, FrankenTourismus a Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1455",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "bayreuth-landmarks"
+    },
+    {
       "id": "de-ingolstadt",
       "name": "Ingolstadt",
       "country_code": "DE",
@@ -39837,6 +40350,59 @@
         "https://commons.wikimedia.org/wiki/File:Befreiungshalle_Kelheim_Aussenansicht.jpg"
       ],
       "editorial_notes": "Historische Kreisstadt in Niederbayern am Zusammenfluss von Donau und Altmühl bzw. Main-Donau-Kanal; im Mittelalter eng mit den Wittelsbachern verbunden. Altstadt mit Donautor, Mittertor, historischen Häusern und Ludwigsplatz mit Altem Rathaus. Befreiungshalle auf dem Michelsberg: von König Ludwig I. als Denkmal für die Befreiungskriege gegen Napoleon 1813–1815 beauftragt, von Friedrich Gärtner begonnen und 1863 von Leo von Klenze nach geänderten Plänen vollendet; innen 34 Siegesgöttinnen, außen 18 Kolossalstatuen. Kelheim ist Ausgangspunkt zum Donaudurchbruch/Weltenburger Enge und Kloster Weltenburg. Map center Ludwigsplatz 48.91858,11.87268 zoom 16. Hero photo: Befreiungshalle Kelheim Aussenansicht.jpg, KW2506, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Kelheim, Kelheim Tourismus, Naturpark Altmühltal, Wikimedia Commons."
+    },
+    {
+      "id": "de-klein-venedig-bamberg",
+      "name": "Klein Venedig Bamberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/klein-venedig-bamberg",
+      "source_file": "seo-pages/places/germany/klein-venedig-bamberg.js",
+      "coordinates": {
+        "lat": 49.8936,
+        "lon": 10.8824
+      },
+      "parent_id": "de-bamberg",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klein Venedig Bamberg",
+        "de": "Klein Venedig Bamberg",
+        "en": "Little Venice Bamberg",
+        "es": "Pequeña Venecia de Bamberg",
+        "fr": "Petite Venise de Bamberg",
+        "it": "Piccola Venezia di Bamberga",
+        "nl": "Klein Venetië Bamberg"
+      },
+      "aliases": [
+        "Klein Venedig",
+        "Klein-Venedig Bamberg",
+        "Little Venice Bamberg",
+        "Bamberger Fischersiedlung",
+        "Fischerhäuser Klein Venedig"
+      ],
+      "sources": [
+        "https://www.bamberg.info/poi/little_venice-4650/",
+        "https://www.visitbamberg.com/en/poi/little-venice/",
+        "https://www.stadt.bamberg.de/buergerinformationssystem/wicket/resource/org.apache.wicket.Application/doc1093946.pdf",
+        "https://commons.wikimedia.org/wiki/File:Bamberg_klein_Venedig-20200421-RM-160802.jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Klein Venedig, bývalou rybářskou osadu v bamberské Inselstadt, lokální landmark cluster města Bamberg a mimo globální evropskou síť měst. Důmřadí na Regnitz tvoří převážně historické hrázděné domy s drobnými zahradami a přístupy k řece; nejstarší části sahají do 15. století. Označení Klein Venedig se podle Bamberg Tourismus objevilo poprvé v tisku roku 1842. Nejlepší výhled je z protějšího nábřeží Am Leinritt, odkud míjejí domy také vyhlídkové lodě. Souřadnice reprezentativního bodu 49.8936,10.8824, zoom 17. Hero photo Bamberg klein Venedig-20200421-RM-160802.jpg, Reinhold Möller (Ermell), Wikimedia Commons, CC BY-SA 4.0. Zdroje Bamberg Tourismus, visit Bamberg, městská památková dokumentace a Wikimedia Commons."
     },
     {
       "id": "de-kloster-andechs",
@@ -40043,6 +40609,58 @@
         "https://www.tourismus.dachau.de/en/kz-gedenkstaette/"
       ],
       "editorial_notes": "Samostatná památková a vzdělávací destinace v lokálním clusteru města Dachau, nikoli globální městská destinace. Nacistický režim otevřel tábor 22. 3. 1933 v areálu bývalé muniční továrny; přes 200 000 vězňů v táboře a pobočných táborech, nejméně 41 500 obětí. Osvobození 29. 4. 1945. Památník vznikl z iniciativy přeživších a otevřel se v květnu 1965; současná expozice sleduje „cestu vězňů“. Souřadnice návštěvnického areálu 48.2678,11.4677, zoom 16. Oficiální web potvrzuje denní otevírací dobu 9–17 a bezplatný vstup, uzavřeno 24. 12. Hero fotografii zatím vynechat, dokud nebude ověřený licenční asset."
+    },
+    {
+      "id": "de-kz-gedenkstaette-flossenbuerg",
+      "name": "KZ-Gedenkstätte Flossenbürg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+      "source_file": "seo-pages/places/germany/kz-gedenkstaette-flossenbuerg.js",
+      "coordinates": {
+        "lat": 49.7349,
+        "lon": 12.3591
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "KZ-Gedenkstätte Flossenbürg",
+        "de": "KZ-Gedenkstätte Flossenbürg",
+        "en": "Flossenbürg Concentration Camp Memorial",
+        "es": "Memorial de Flossenbürg",
+        "fr": "Mémorial de Flossenbürg",
+        "it": "Memoriale di Flossenbürg",
+        "nl": "Herdenkingsplaats Flossenbürg"
+      },
+      "aliases": [
+        "Flossenbürg Memorial",
+        "Flossenbürg Concentration Camp Memorial",
+        "KZ Flossenbürg",
+        "Concentration Camp Flossenbürg"
+      ],
+      "sources": [
+        "https://www.gedenkstaette-flossenbuerg.de/en/history/flossenbuerg",
+        "https://www.stiftung-bayerische-gedenkstaetten.de/en/flossenbuerg_concentration_camp_memorial_site",
+        "https://www.gedenkstaette-flossenbuerg.de/en/visit/information",
+        "https://encyclopedia.ushmm.org/content/en/article/flossenbuerg",
+        "https://commons.wikimedia.org/wiki/File:Tal_des_Todes_Flossenb%C3%BCrg_01.jpg"
+      ],
+      "editorial_notes": "Samostatná památková a historická destinace, nikoli městský hub. Koncentrační tábor založený nacistickým režimem v roce 1938 poblíž žulových lomů; vězni byli nuceni pracovat v nelidských podmínkách, od roku 1943 také v produkci pro zbrojní průmysl. Přibližně 100 000 vězňů prošlo komplexem, nejméně 30 000 nepřežilo. Rozsáhlý komplex zahrnoval mnoho pobočných táborů. Památník založený přeživšími v letech 1946–47 uchovává apelplatz, strážní věže, krematorium a další pozůstatky. Historické expozice představují dějiny tábora i jeho následky. Mapový bod: memorial grounds 49.7349,12.3591, zoom 16. Hero image Tal des Todes Flossenbürg 01.jpg, Kritzolina, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální KZ-Gedenkstätte Flossenbürg, Stiftung Bayerische Gedenkstätten, US Holocaust Memorial Museum.",
+      "created_from": "SEO_SEQUENCE.md item 1371; seven-language memorial landing page"
     },
     {
       "id": "de-landau-an-der-isar",
@@ -40252,6 +40870,58 @@
         "https://commons.wikimedia.org/wiki/File:Neues_Rathaus,_Marienplatz,_Munich,_Bavaria.jpg"
       ],
       "editorial_notes": "Samostatná památková landing page pro Marienplatz a Neues Rathaus, v lokálním landmark clusteru města München. Náměstí je centrem města od roku 1158; jméno Marienplatz přijalo roku 1854 podle Mariensäule. Nová radnice Georga von Hauberrissera byla postavena 1867–1909 v neogotickém historismu. Glockenspiel v radniční věži od roku 1908 vyobrazuje svatbu vévody Viléma V. s Renatou Lotrinskou (1568) a Schäfflertanz. Souřadnice náměstí 48.1377, 11.5755, zoom 17. Hero photo: Neues Rathaus, Marienplatz, Munich, Bavaria.jpg, Saptarshi Pal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský portál München, Deutsche Stiftung Denkmalschutz, Wikimedia Commons. Lokální nearest-eight síť památkových stránek Mnichova; landmark scope zůstává oddělený od globální městské sítě."
+    },
+    {
+      "id": "de-markgraefliches-opernhaus-bayreuth",
+      "name": "Markgräfliches Opernhaus Bayreuth",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/markgraefliches-opernhaus-bayreuth",
+      "source_file": "seo-pages/places/germany/markgraefliches-opernhaus-bayreuth.js",
+      "coordinates": {
+        "lat": 49.944267,
+        "lon": 11.578863
+      },
+      "parent_id": "de-bayreuth",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Markgräfliches Opernhaus Bayreuth",
+        "de": "Markgräfliches Opernhaus Bayreuth",
+        "en": "Bayreuth Margravial Opera House",
+        "es": "Ópera de los Margraves de Bayreuth",
+        "fr": "Opéra des Margraves de Bayreuth",
+        "it": "Teatro dell’Opera dei Margravi di Bayreuth",
+        "nl": "Markgrafelijk Operahuis Bayreuth"
+      },
+      "aliases": [
+        "Markgräfliches Opernhaus",
+        "Margravial Opera House Bayreuth",
+        "Bayreuth Opera House"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1379",
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/bay_oper.htm",
+        "https://www.unesco.de/staette/markgraefliches-opernhaus-bayreuth/",
+        "https://commons.wikimedia.org/wiki/File:Bayreuth,_Markgr%C3%A4fliches_Opernhaus_(1).jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Markgräfliches Opernhaus v Bayreuthu. Lokální cluster pod městem de-bayreuth, discovery_scope local_cluster; nesmí vstupovat do globální evropské nearest-eight sítě. Souřadnice 49.944267, 11.578863 odpovídají poloze operního domu, mapový deep link zoom 17. Bavorské památkové stránky uvádějí stavbu 1744–1748 podle Giuseppe Galli Bibieny, pod vedením jeho syna Carla; zachované dřevěné lóže, malované plátno a iluzivní výzdoba, restaurace 2013–2018. UNESCO zápis 2012. Hero fotografie Bayreuth, Markgräfliches Opernhaus (1).jpg, Palickap, Wikimedia Commons, CC BY 4.0. Zdroje UNESCO World Heritage Centre, Bayerische Schlösserverwaltung, Deutsche UNESCO-Kommission, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1460",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "bayreuth-landmarks"
     },
     {
       "id": "de-miesbach",
@@ -40721,6 +41391,57 @@
       "editorial_notes": "Historická tržní obec v Horním Bavorsku, poprvé písemně doložená kolem roku 1150 na cestě mezi Weilheimem a Mittenwaldem. Roku 1332 ji Ludvík Bavorský předal klášteru Ettal; klášterní vrchnost zde trvala do sekularizace 1803. Mezi lety 1619 a 1851 městečko téměř celé čtyřikrát vyhořelo. Architekt Emanuel von Seidl kolem roku 1900 vtiskl Obermarkt a okolí barevné fasády a vilovou podobu. Gabriele Münterová koupila dům v roce 1909 a často zde pobývala s Wassilym Kandinským; dům se stal místem setkávání umělců Der Blaue Reiter. Dnes připomíná tuto historii Münter-Haus a Schlossmuseum. Staffelsee má sedm ostrovů; okolní Murnauer Moos je rozsáhlou mokřadní krajinou. Mapový bod Obermarkt 47.6807, 11.2019, zoom 16. Hero fotografie Obermarkt 8 Murnau.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY 4.0. Zdroje: Tourismus Murnau – Geschichte, Münter-Haus, Staffelsee; Das Blaue Land; Wikimedia Commons."
     },
     {
+      "id": "de-nabburg",
+      "name": "Nabburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/nabburg",
+      "source_file": "seo-pages/places/germany/nabburg.js",
+      "coordinates": {
+        "lat": 49.454,
+        "lon": 12.18
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nabburg",
+        "de": "Nabburg",
+        "en": "Nabburg",
+        "es": "Nabburg",
+        "fr": "Nabburg",
+        "it": "Nabburg",
+        "nl": "Nabburg"
+      },
+      "aliases": [
+        "Nabburg",
+        "Marca Napurch",
+        "Nab-Burg"
+      ],
+      "sources": [
+        "https://www.nabburg.de/tourismus-kultur/geschichte/wappen/",
+        "https://www.nabburg.de/tourismus-kultur/auf-einen-blick/sehenswuerdigkeiten/",
+        "https://www.nabburg.de/tourismus-kultur/auf-einen-blick/herzlich-willkommen-in-nabburg/",
+        "https://www.oberpfaelzerwald.de/geschichten/nabburg-altstadt-mit-flair",
+        "https://hdbg.eu/gemeinden/index.php/detail?rschl=09376144",
+        "https://commons.wikimedia.org/wiki/File:Altstadt_Nabburg.jpg"
+      ],
+      "editorial_notes": "Historische Stadt in der Oberpfalz, urkundlich erstmals 929 erwähnt. Mittelalterliche Altstadt auf schmalem Höhenrücken über der Naab; weitgehend erhaltene Stadtmauer mit Mähntor und Obertor, Rathaus 1417, gotische Stadtpfarrkirche St. Johannes Baptist. Zwingerrundweg verläuft zwischen innerer und äußerer Befestigung und bietet Ausblicke auf das Naabtal. Repräsentative Map-Koordinaten 49.4540, 12.1800, Zoom 17. Hero-Foto Altstadt Nabburg.jpg, eigener Upload Heigeheige, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Nabburg, Tourismusverband Oberpfälzer Wald, Haus der Bayerischen Geschichte."
+    },
+    {
       "id": "de-nationalpark-berchtesgaden",
       "name": "Nationalpark Berchtesgaden",
       "country_code": "DE",
@@ -40820,6 +41541,162 @@
         "https://neuburg-donau.info/"
       ],
       "editorial_notes": "Historické rezidenční město v Horním Bavorsku nad Dunajem; od roku 1505 hlavní město knížectví Pfalz-Neuburg. Falckrabě Ottheinrich nechal v letech 1530–1545 vybudovat renesanční rezidenční zámek; nádvoří zdobí sgrafita s biblickými scénami, zámeckou kapli roku 1543 vymaloval Hans Bocksberger luteránským obrazovým programem. Barokní východní křídlo, Hofkirche a historický Karlsplatz tvoří výrazné jádro zachovalého starého města. Neuburger Schloßfest se koná každé dva roky. Reprezentativní mapový bod rezidenčního zámku a historického centra: 48.73750, 11.18500; zoom 16. Hero fotografie nádvoří Neuburg Schlosshof.jpg, autor Gerhard Salomon, Wikimedia Commons CC BY-SA 3.0. Zdroje ověřené na oficiálním městském turistickém portálu, městských dějinách a Bayerische Schlösserverwaltung. Městské památky zahrnují také Hofkirche, Provinzialbibliothek a Karlsplatz."
+    },
+    {
+      "id": "de-neue-residenz-bamberg",
+      "name": "Neue Residenz Bamberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neue-residenz-bamberg",
+      "source_file": "seo-pages/places/germany/neue-residenz-bamberg.js",
+      "coordinates": {
+        "lat": 49.89115,
+        "lon": 10.88335
+      },
+      "parent_id": "de-bamberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neue Residenz Bamberg",
+        "de": "Neue Residenz Bamberg",
+        "en": "Bamberg New Residence",
+        "es": "Nueva Residencia de Bamberg",
+        "fr": "Nouvelle Résidence de Bamberg",
+        "it": "Nuova Residenza di Bamberga",
+        "nl": "Nieuwe Residentie van Bamberg"
+      },
+      "aliases": [
+        "Neue Residenz Bamberg",
+        "New Residence Bamberg",
+        "Residenzmuseum Bamberg"
+      ],
+      "sources": [
+        "https://residenz-bamberg.de/englisch/residenz/index.htm",
+        "https://residenz-bamberg.de/englisch/tourist/index.htm",
+        "https://www.bamberg.info/poi/neue_residenz_bamberg-4663/",
+        "https://commons.wikimedia.org/wiki/File:2018_Bamberg_Neue_Residenz_1.jpg"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "editorial_notes": "Samostatná památková landing page pro Neue Residenz Bamberg, součást lokálního landmark clusteru města Bamberg, mimo globální evropskou síť měst. Barokní rezidence knížecích biskupů vznikala na přelomu 17. a 18. století; dnes zahrnuje přes 40 reprezentačních místností, Kaisersaal, knížecí apartmány, Staatsgalerie a Staatsbibliothek. Vnitřní nádvoří tvoří růžová zahrada s více než 4 000 růžemi, pavilonem a výhledem na historické město. Reprezentativní bod 49.89115,10.88335, map zoom 17. Hero photo 2018 Bamberg Neue Residenz 1.jpg, Klaus Bärwinkel, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bavarian Palace Administration, Bamberg Tourismus, Bamberg.info a Wikimedia Commons."
+    },
+    {
+      "id": "de-neumarkt-in-der-oberpfalz",
+      "name": "Neumarkt in der Oberpfalz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neumarkt-in-der-oberpfalz",
+      "source_file": "seo-pages/places/germany/neumarkt-in-der-oberpfalz.js",
+      "coordinates": {
+        "lat": 49.2798,
+        "lon": 11.4579
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neumarkt in der Oberpfalz",
+        "de": "Neumarkt in der Oberpfalz",
+        "en": "Neumarkt in der Oberpfalz",
+        "es": "Neumarkt in der Oberpfalz",
+        "fr": "Neumarkt in der Oberpfalz",
+        "it": "Neumarkt in der Oberpfalz",
+        "nl": "Neumarkt in der Oberpfalz"
+      },
+      "aliases": [
+        "Neumarkt in der Oberpfalz",
+        "Neumarkt i.d.OPf.",
+        "Neumarkt/Oberpfalz",
+        "Neumarkt in der Oberpfalz, Bavaria, Germany"
+      ],
+      "editorial_notes": "Historické město Horní Falce vzniklé na obchodních cestách; roku 1410 rezidence falckraběte Jana. Hlavními motivy jsou historické tržiště a radnice (zničena 1945, znovu vystavěna 1956–57), Münster St. Johannes z let 1404–1434 s 72m věží, románskou křtitelnicí a kopií Isenheimského oltáře, renesanční rezidenční čtvrť s Hofkirche a Reitstadelem a nad městem hrad Wolfstein doložený 1120. Městská landing page; scope global.",
+      "sources": [
+        "https://www.neumarkt.de/kultur-stadtinfo/stadtgeschichte/",
+        "https://www.tourismus-neumarkt.de/stadtgeschichte/",
+        "https://www.tourismus-neumarkt.de/sehenswertes/muenster_st_johannes-27811/",
+        "https://www.ostbayern-tourismus.de/region/die-staedte-in-ostbayern/tipps-fuer-geschichtsinteressierte/historische-handelsstaedte/traditionsreicher-marktplatz-des-mittelalters",
+        "https://www.vgn.de/staedtetouren/neumarkt/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Neumarkt_in_der_Oberpfalz_001.JPG"
+      ]
+    },
+    {
+      "id": "de-neustadt-an-der-waldnaab",
+      "name": "Neustadt an der Waldnaab",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neustadt-an-der-waldnaab",
+      "source_file": "seo-pages/places/germany/neustadt-an-der-waldnaab.js",
+      "coordinates": {
+        "lat": 49.7309,
+        "lon": 12.1726
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neustadt an der Waldnaab",
+        "de": "Neustadt an der Waldnaab",
+        "en": "Neustadt an der Waldnaab",
+        "es": "Neustadt an der Waldnaab",
+        "fr": "Neustadt an der Waldnaab",
+        "it": "Neustadt an der Waldnaab",
+        "nl": "Neustadt an der Waldnaab"
+      },
+      "aliases": [
+        "Neustadt an der Waldnaab",
+        "Neustadt a.d. Waldnaab",
+        "Neustadt an der Waldnaab, Bavaria",
+        "Neustadt an der Waldnaab, Oberpfalz",
+        "Neustadt an der Waldnaab, Germany"
+      ],
+      "sources": [
+        "https://www.neustadt-waldnaab.de/neustadt-erleben/sehenswertesinneustadt",
+        "https://www.neustadt-waldnaab.de/neustadt-erleben",
+        "https://www.oberpfaelzerwald.de/information/orte-und-regionen/landkreis-neustadt-an-der-waldnaab/neustadt-an-der-waldnaab",
+        "https://www.literaturportal-bayern.de/staedteportraets?id=445&task=lpbplace.default",
+        "https://www.ostbayern-tourismus.de/attraktionen/altes-und-neues-lobkowitzschloss-mit-barockgarten-97cb2c8d54",
+        "https://commons.wikimedia.org/wiki/File:Neustadt_a_d_Waldnaab_(Stadtpanorama).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, okresní město v Horní Falci na okraji přírodního parku Nördlicher Oberpfälzer Wald. První písemná zmínka 1218; osídlení je doloženo už kolem 1150. Od 16. století rezidenční sídlo Lobkowiczů; v letech 1641–1808 rezidenční město. Starý pozdně gotický zámek a nedokončený Nový zámek zahájený roku 1698/1700 tvoří oválný Stadtplatz; oba dnes slouží okresní správě. Barokní kostel sv. Jiří, městské muzeum s historií sklářství; tři sklárny založené 1890–1905 a významné evropské centrum sklářské výroby ve 20. století. Bockl-Radweg 52 km po bývalé železniční trati; Goldsteig a vstup do Nördlicher Oberpfälzer Wald. Reprezentativní bod 49.73090,12.17260, historický Stadtplatz, zoom 16. Hero fotografie panorama Neustadt an der Waldnaab, Richard Huber, Wikimedia Commons CC BY-SA 3.0. Zdroje: městský oficiální portál, Oberpfälzer Wald, Literaturportal Bayern, Ostbayern Tourismus, Wikimedia Commons. Samostatná městská landing page v sedmi jazycích, global discovery scope."
     },
     {
       "id": "de-oberammergau",
@@ -41335,6 +42212,213 @@
       "editorial_notes": "Historische Kreisstadt im Bayerischen Wald am Schwarzen Regen. Stadtplatz mit Rathaus und Mariensäule; Stadtpfarrkirche St. Michael mit markantem Turm; Regeninsel mit Kurpark und Spazierwegen; lokale Wanderwege und Sehenswürdigkeiten bei Weißenstein, Pfahl und Gläserner Wald. Kirche urkundlich erstmals 1148 erwähnt; Brücke über den Regen 1207 belegt; Markt erhielt 1448 Wappen und Siegel. Repräsentative Koordinaten Zentrum/Stadtplatz 48.9707,13.1277, zoom 16. Hero image Stadtplatz Regen.jpg, Erwin, Wikimedia Commons, CC0 1.0. Quellen: Stadt Regen Ortsgeschichte, Stadt Regen Terrainkurwanderwege, Arberland Stadtpfarrkirche St. Michael, Bayerischer Wald Regen."
     },
     {
+      "id": "de-regensburg",
+      "name": "Regensburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/regensburg",
+      "source_file": "seo-pages/places/germany/regensburg.js",
+      "coordinates": {
+        "lat": 49.022,
+        "lon": 12.096
+      },
+      "parent_id": "de-oberpfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Řezno",
+        "de": "Regensburg",
+        "en": "Regensburg",
+        "es": "Ratisbona",
+        "fr": "Ratisbonne",
+        "it": "Ratisbona",
+        "nl": "Regensburg"
+      },
+      "aliases": [
+        "Regensburg",
+        "Ratisbona",
+        "Ratisbonne",
+        "Řezno",
+        "Regensburg, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1155/",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/st-peters-cathedral",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/unesco-world-heritage"
+      ],
+      "editorial_notes": "Významná městská destinace Horní Falce; římské Castra Regina založené roku 179 n. l., zachovaná Porta Praetoria, středověké obchodní centrum, kamenný most z let 1135–1146, gotický dóm sv. Petra a dvě UNESCO vrstvy: historické centrum se Stadtamhof (2006) a římský Dunajský limes (2021). Městská stránka; samostatné landmark podstránky se přidávají podle SEO_SEQUENCE."
+    },
+    {
+      "id": "de-regensburg-dom-st-peter",
+      "name": "Regensburg – Dom St. Peter",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "major",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dom-st-peter",
+      "source_file": "seo-pages/places/germany/dom-st-peter.js",
+      "coordinates": {
+        "lat": 49.01963,
+        "lon": 12.09708
+      },
+      "parent_id": "de-regensburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dóm sv. Petra v Řezně",
+        "de": "Dom St. Peter",
+        "en": "St Peter’s Cathedral",
+        "es": "Catedral de San Pedro",
+        "fr": "Cathédrale Saint-Pierre",
+        "it": "Cattedrale di San Pietro",
+        "nl": "Dom van Sint-Pieter"
+      },
+      "aliases": [
+        "Dom St. Peter Regensburg",
+        "Regensburg Cathedral",
+        "St Peter's Cathedral Regensburg",
+        "Řezenský dóm"
+      ],
+      "sources": [
+        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/dom-st-peter",
+        "https://bistum-regensburg.de/bistum/dom-st-peter/der-bau",
+        "https://commons.wikimedia.org/wiki/File:Regensburg_Cathedral_and_Stone_Bridge,_Germany,_20250430_1809_8237.jpg"
+      ],
+      "editorial_notes": "Samostatná památková SEO stránka v lokálním landmark clusteru Regensburgu. Gotická katedrála budovaná od 1275/76 po požáru 1273, zachované středověké vitráže, stavební práce přerušené kolem 1520, věže dostavěné 1859–1869. Souřadnice konkrétní katedrály 49.01963,12.09708. Hero image Regensburg_Cathedral_and_Stone_Bridge, Jakub Hałun, Wikimedia Commons, CC BY 4.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-regensburg-schloss-st-emmeram",
+      "name": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-st-emmeram",
+      "source_file": "seo-pages/places/germany/schloss-st-emmeram.js",
+      "coordinates": {
+        "lat": 49.01572,
+        "lon": 12.09583
+      },
+      "parent_id": "de-regensburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+        "de": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+        "en": "St. Emmeram Palace / Thurn and Taxis Palace",
+        "es": "Palacio de San Emmeram / Palacio Thurn y Taxis",
+        "fr": "Palais Saint-Emmeram / Palais Thurn et Taxis",
+        "it": "Palazzo Sant’Emmeram / Palazzo Thurn und Taxis",
+        "nl": "Slot St. Emmeram / Slot Thurn und Taxis"
+      },
+      "aliases": [
+        "Schloss St. Emmeram",
+        "Schloss Thurn und Taxis",
+        "St. Emmeram Palace",
+        "Thurn and Taxis Palace",
+        "Regensburg palace"
+      ],
+      "sources": [
+        "https://www.thurnundtaxis.de/informieren/schloss-st-emmeram",
+        "https://www.thurnundtaxis.de/entdecken/besuch-schloss-st-emmeram",
+        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/fuerstliches-schloss-thurn-und-taxis",
+        "https://commons.wikimedia.org/wiki/File:Schloss_St._Emmeram_Regensburg_01.JPG"
+      ],
+      "editorial_notes": "Samostatná landmark SEO stránka v lokálním landmark clusteru Regensburgu, parent de-regensburg. Bývalá říšská benediktinská abbey založená kolem 800 u hrobu sv. Emmerama; nejstarší dochované části z počátku 12. století. Sekularizace 1810, Thurn und Taxis získali areál v 1812 jako kompenzaci za znárodněnou poštovní službu. Přibližně sto let přestaveb na rezidenci s 500+ pokoji. Klášterní ambit, bazilika, krypta, reprezentativní sály, marstall a pokladnice; jižní křídlo dokončeno 1883. Mapový bod 49.01572,12.09583, zoom 17. Hero photo Schloss St. Emmeram Regensburg 01.JPG, Dr. Bernd Gross, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Thurn und Taxis, Regensburg Tourismus, Wikimedia. Sedm lokalizací, discovery_scope local_cluster, local_discovery_mode nearest_eight, local_discovery_group landmarks.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-regensburg-steinerne-bruecke",
+      "name": "Regensburg – Steinerne Brücke",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/steinerne-bruecke",
+      "source_file": "seo-pages/places/germany/steinerne-bruecke.js",
+      "coordinates": {
+        "lat": 49.02105,
+        "lon": 12.0985
+      },
+      "parent_id": "de-regensburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kamenný most v Řezně",
+        "de": "Steinerne Brücke",
+        "en": "Stone Bridge",
+        "es": "Puente de Piedra",
+        "fr": "Pont de pierre",
+        "it": "Ponte di pietra",
+        "nl": "Stenen Brug"
+      },
+      "aliases": [
+        "Steinerne Brücke Regensburg",
+        "Stone Bridge Regensburg",
+        "Kamenný most v Řezně",
+        "Regensburger Donaubrücke"
+      ],
+      "sources": [
+        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/steinerne-bruecke",
+        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge",
+        "https://www.tag-des-offenen-denkmals.de/denkmal/69688c65-c696-11ea-ab68-960000611c47/steinerne-brucke",
+        "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke,_Regensburg.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark SEO stránka Regensburgu, lokální cluster landmarks (parent de-regensburg), mimo globální evropský nearest-eight. Kamenný most přes Dunaj budovaný 1135–1146; románská oblouková konstrukce, zásadní dunajský přechod téměř 800 let do 1935, původní tři obranné věže, dochovaný Brückturm a socha Bruckmandl. Souřadnice z reprezentativního bodu mostu 49.02105,12.0985, mapový zoom 17. Hero foto Steinerne Brücke, Regensburg.jpg, Renate Hano, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Regensburg Tourismus, Tag des offenen Denkmals, Wikimedia Commons.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "de-reit-im-winkl",
       "name": "Reit im Winkl",
       "country_code": "DE",
@@ -41591,6 +42675,59 @@
       "created_from": "SEO_SEQUENCE.md item 1121; seven-language city landing page"
     },
     {
+      "id": "de-schloss-ehrenburg",
+      "name": "Schloss Ehrenburg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-ehrenburg",
+      "source_file": "seo-pages/places/germany/schloss-ehrenburg.js",
+      "coordinates": {
+        "lat": 50.259038,
+        "lon": 10.96844
+      },
+      "parent_id": "de-coburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Ehrenburg",
+        "de": "Schloss Ehrenburg",
+        "en": "Ehrenburg Palace",
+        "es": "Palacio Ehrenburg",
+        "fr": "Palais Ehrenburg",
+        "it": "Palazzo Ehrenburg",
+        "nl": "Schloss Ehrenburg"
+      },
+      "aliases": [
+        "Schloss Ehrenburg",
+        "Ehrenburg Palace",
+        "Ehrenburg Castle",
+        "Palais Ehrenburg"
+      ],
+      "sources": [
+        "https://www.schloesser-coburg.de/deutsch/ehrenburg/index.htm",
+        "https://www.schloesser-coburg.de/englisch/ehrenburg/index.htm",
+        "https://schloesser.bayern.de/deutsch/schloss/objekte/co_ehren.htm",
+        "https://commons.wikimedia.org/wiki/File:Coburg-Schlo%C3%9F-Ehrenburg.jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page Coburgu, bývalá vévodská městská rezidence postavená na místě zrušeného františkánského kláštera od roku 1543, dokončená 1547; podle tradice ji císař Karel V. pojmenoval Ehrenburg kvůli stavbě bez robotních povinností. Po požáru následovala od 1690 barokní přestavba s bohatými štuky, Hofkirche a Riesensaal. V letech 1810–1841 získala novogotickou fasádu spojovanou s Karlem Friedrichem Schinkelem a klasicistní interiéry. Dynastická historie Sachsen-Coburg und Gotha a vazby na evropské královské dvory, návštěvy královny Viktorie. Lokální landmark nearest-eight group pod městem de-coburg; nesmí být zařazena do globální evropské nearest-eight sítě. Souřadnice 50.259038,10.968440, map zoom 17. Hero photo Coburg-Schloß-Ehrenburg.jpg; local nearest-eight relation includes Veste Coburg, Störfix, Wikimedia Commons CC BY-SA 3.0 DE. Zdroje Bayerische Schlösserverwaltung, Schloss Ehrenburg official site, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1477",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "de-schloss-herrenchiemsee-herreninsel",
       "name": "Schloss Herrenchiemsee und Herreninsel",
       "country_code": "DE",
@@ -41745,6 +42882,57 @@
       "editorial_notes": "Samostatná památková landing page v lokálním landmark clusteru města München; nepatří do globální evropské městské sítě. Nymphenburg vznikal od 1664 jako letní rezidence kurfiřta Ferdinanda Maria a Henriette Adélaïde k oslavě narození následníka Maxe Emanuela; postupně se rozšířil na rozsáhlý palácový komplex Wittelsbachů. Park původně francouzsky barokní byl později přetvořen v anglický krajinářský park, s hlavní vodní osou a kanály. Zahrnuje pavilony Amalienburg, Badenburg, Pagodenburg a Magdalenenklause. Reprezentativní bod 48.1584,11.5038, zoom 16. Foto metadata vyžadují kontrolu souboru/licence před CI. Zdroje: Bayerische Schlösserverwaltung, Schloss Nymphenburg official, Wikimedia Commons. "
     },
     {
+      "id": "de-schloss-weissenstein-pommersfelden",
+      "name": "Schloss Weißenstein Pommersfelden",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-weissenstein-pommersfelden",
+      "source_file": "seo-pages/places/germany/schloss-weissenstein-pommersfelden.js",
+      "coordinates": {
+        "lat": 49.76274,
+        "lon": 10.82049
+      },
+      "parent_id": "de-bamberg",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Weißenstein Pommersfelden",
+        "de": "Schloss Weißenstein Pommersfelden",
+        "en": "Weißenstein Palace Pommersfelden",
+        "es": "Palacio Weißenstein de Pommersfelden",
+        "fr": "Château de Weißenstein à Pommersfelden",
+        "it": "Palazzo Weißenstein a Pommersfelden",
+        "nl": "Schloss Weißenstein Pommersfelden"
+      },
+      "aliases": [
+        "Schloss Weißenstein",
+        "Schloss Weissenstein",
+        "Weißenstein Palace",
+        "Schloss Pommersfelden"
+      ],
+      "official_sources": [
+        "https://www.pommersfelden.de/schloss-weissenstein/",
+        "https://www.schoenborn.de/schloss-weissenstein/geschichte/",
+        "https://www.denkmalschutz.de/denkmal/Schloss-Pommersfelden.html"
+      ],
+      "editorial_notes": "Barokní tříkřídlý zámecký komplex s čestným dvorem a protilehlým Marstallem, vybudovaný v letech 1711–1718 pro Lothara Franze von Schönborn jako soukromá letní rezidence. Architektonický návrh spojil Johanna Dientzenhofera, Johanna Lukase von Hildebrandta a Maximiliana von Welsche. Reprezentativní bod 49.76274, 10.82049, map zoom 16. Hlavní fotografie 2017SchlossWeissensteinPommersfelden.jpg, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Zdroje obec Pommersfelden, rodina Schönborn a Deutsche Stiftung Denkmalschutz."
+    },
+    {
       "id": "de-schongau",
       "name": "Schongau",
       "country_code": "DE",
@@ -41843,6 +43031,56 @@
       ],
       "editorial_notes": "Historické město v Horním Bavorsku; první zmínka kolem 790 jako scropinhusun. Po zničení v roce 1388 bylo na počátku 15. století znovu opevněno kamennými hradbami, věžemi a dvojitým příkopem. Zachovaný Stadtwall byl roku 1825 osázen stromy a obklopuje centrum zeleným okruhem. Město je rodištěm portrétisty Franze von Lenbacha a známé chřestem; Evropské muzeum chřestu sídlí v historické obranné věži. Centrum 48.5634, 11.2607, zoom 16. Hero photo: Schrobenhausen - Rathaus und Stadtplatz - Panorama.jpg, Helmlechner, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 1161; seven-language destination landing page"
+    },
+    {
+      "id": "de-schwandorf",
+      "name": "Schwandorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwandorf",
+      "source_file": "seo-pages/places/germany/schwandorf.js",
+      "coordinates": {
+        "lat": 49.3264,
+        "lon": 12.1095
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwandorf",
+        "de": "Schwandorf",
+        "en": "Schwandorf",
+        "es": "Schwandorf",
+        "fr": "Schwandorf",
+        "it": "Schwandorf",
+        "nl": "Schwandorf"
+      },
+      "aliases": [
+        "Schwandorf",
+        "Schwandorf, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.schwandorf.de/Blasturm/",
+        "https://www.schwandorf.de/Kultur-Tourismus/Tourismus/Sehenswertes/Sehensw%C3%BCrdigkeit/",
+        "https://www.oberpfaelzer-seenland.de/urlaubsorte/schwandorf",
+        "https://www.oberpfaelzer-seenland.de/de/region/schwandorf",
+        "https://www.schwandorf.de/Kultur-Tourismus/Stadtmuseum/Dauerausstellung.php",
+        "https://commons.wikimedia.org/wiki/File:Schwandorf_Marktplatz_2011.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Horní Falci, okresní město a centrum Oberpfälzer Seenland. Historické centrum s protáhlým trojúhelníkovým Marktplatzem, Blasturm jako posledním plně zachovaným strážním věžovým pozůstatkem někdejšího opevnění; roku 1812 se zde narodil Konrad Max Kunz, skladatel melodie bavorské hymny. Pod městem rozsáhlé historické Felsenkellerlabyrinth s více než 60 místnostmi a chodbami, část vytesaná před více než 500 lety. Dalšími motivy jsou Stadtmuseum, Naab, Kreuzberg a regionální jezera. Reprezentativní mapový bod 49.3264,12.1095, Marktplatz, zoom 17. Hero fotografie Schwandorf Marktplatz 2011.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schwandorf, Oberpfälzer Seenland, Wikimedia Commons. Sedm jazyků, global discovery scope."
     },
     {
       "id": "de-starnberg",
@@ -42003,6 +43241,55 @@
       "editorial_notes": "Samostatná historická městská destinace na Dunaji v Dolním Bavorsku, centrum úrodného Gäubodenu. Keltské Sorviodurum, římský kastel/přístav a první písemná zmínka Strupinga z roku 897; nová městská osada založena bavorským vévodou Ludvíkem I. roku 1218. Historický Stadtplatz s gotickou věží, stavba od 1316, výška 68 m, pět špic; rozděluje Ludwigsplatz a Theresienplatz. Významná bazilika sv. Jakuba, Gäubodenmuseum a slavný římský poklad. Reprezentativní mapový bod: historické centrum/Stadtplatz 48.8819,12.5739, zoom 16. Hero fotografie Basilika Sankt Jakob Straubing total.jpg, Umanyar79, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Stadt Straubing a Ostbayern Tourismus; Commons souborová stránka."
     },
     {
+      "id": "de-sulzbach-rosenberg",
+      "name": "Sulzbach-Rosenberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sulzbach-rosenberg",
+      "source_file": "seo-pages/places/germany/sulzbach-rosenberg.js",
+      "coordinates": {
+        "lat": 49.5046,
+        "lon": 11.7355
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sulzbach-Rosenberg",
+        "de": "Sulzbach-Rosenberg",
+        "en": "Sulzbach-Rosenberg",
+        "es": "Sulzbach-Rosenberg",
+        "fr": "Sulzbach-Rosenberg",
+        "it": "Sulzbach-Rosenberg",
+        "nl": "Sulzbach-Rosenberg"
+      },
+      "aliases": [
+        "Sulzbach-Rosenberg, Bavaria",
+        "Sulzbach-Rosenberg, Germany"
+      ],
+      "sources": [
+        "https://tourismus.suro.city/sulzbach-selbst-entdecken/",
+        "https://www.ostbayern-tourismus.de/orte/sulzbach-rosenberg-a8e266be8a",
+        "https://www.ostbayern-tourismus.de/attraktionen/schloss-sulzbach-10e09a1d7d",
+        "https://commons.wikimedia.org/wiki/File:Sulzbach-Rosenberg_Stadtpfarrkirche_St.Marien.jpg"
+      ],
+      "editorial_notes": "Historické hornické a správní město Horní Falce. Zámecký kopec s doloženým osídlením kolem roku 800; Sulzbacher Schloss bylo významným raně středověkým centrem Nordgau a později rezidencí hrabat ze Sulzbachu a falckých Wittelsbachů. Staré město: gotická radnice, Stadtpfarrkirche St. Marien, Klosterkirche St. Hedwig, dochované úseky městské zdi, Weißbeckhaus a bývalá synagoga. Regionální prosperita souvisela s těžbou železné rudy a hutnictvím; Maxhütte ovlivňovala místní průmysl přes sto let. Souřadnice 49.5046,11.7355 reprezentují historické centrum a zámek; mapový zoom 16. Hero fotografie Sulzbach-Rosenberg Stadtpfarrkirche St. Marien, Schloss und Krankenhaus, Wikiklaard, Wikimedia Commons, CC0 1.0. Zdroje: oficiální turistická trasa starým městem, Ostbayern Tourism a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1324; seven-language Sulzbach-Rosenberg city landing page"
+    },
+    {
       "id": "de-tegernsee",
       "name": "Tegernsee",
       "country_code": "DE",
@@ -42107,6 +43394,58 @@
       "editorial_notes": "Samostatná přírodní destinace – jezero Tegernsee (nikoli již existující městská stránka Tegernsee). Alpské ledovcové jezero v Horním Bavorsku, přibližně 50 km jižně od Mnichova, 726 m n. m., rozloha cca 8,9 km², maximální hloubka 72,6 m, obvod cca 21 km. Břehy sdílí Gmund am Tegernsee, město Tegernsee, Rottach-Egern, Bad Wiessee a Kreuth. Ledovcová kotlina vznikla v poslední době ledové; jediným odtokem je Mangfall. Jezero má význam pro zásobování Mnichova vodou; kruhová kanalizace vybudovaná v 60. letech chrání kvalitu vody. Ringseeinsel na jižním břehu je neobydlená chráněná přírodní rezervace. Wallberg (1 722 m) poskytuje panoramatický pohled na jezero. Mapový bod střední jezerní oblasti 47.7200, 11.7450, zoom 12. Hero fotografie: Tegernsee from above.jpg, Fatemeh Deyhim, Wikimedia Commons, CC0 1.0. Zdroje: Tegernsee Tourismus (geografie, facts, swimming), Bayerische Schlösserverwaltung, Wikimedia Commons."
     },
     {
+      "id": "de-tirschenreuth",
+      "name": "Tirschenreuth",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tirschenreuth",
+      "source_file": "seo-pages/places/germany/tirschenreuth.js",
+      "coordinates": {
+        "lat": 49.8802,
+        "lon": 12.342
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tirschenreuth",
+        "de": "Tirschenreuth",
+        "en": "Tirschenreuth",
+        "es": "Tirschenreuth",
+        "fr": "Tirschenreuth",
+        "it": "Tirschenreuth",
+        "nl": "Tirschenreuth"
+      },
+      "aliases": [
+        "Tirschenreuth",
+        "Stadt Tirschenreuth",
+        "Tirschenreuth, Bavaria",
+        "Tirschenreuth, Oberpfalz",
+        "Tirschenreuth, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-tirschenreuth.de/sprachseiten/en/",
+        "https://tourismus.stadt-tirschenreuth.de/sehenswertes/stadtrundgang",
+        "https://tourismus.stadt-tirschenreuth.de/sehenswertes/architektur-in-der-natur",
+        "https://tourismus.stadt-tirschenreuth.de/museumsquartier/ausstellungen-abteilungen/dauerausstellung-abteilungen",
+        "https://commons.wikimedia.org/wiki/File:Tirschenreuth_011.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Tirschenreuth ve Stiftlandu/Horní Falci, globální discovery scope. Město vzniklo v 10. století na ostrově mezi dvěma rybníky; od 1217 spojené s cisterciáckým klášterem Waldsassen a rybníkářstvím. Fischhof byl klášterní hospodářský dvůr na ostrově v horním městském rybníku; městský rybník obnoven částečně v rámci Natur in Tirschenreuth 2013. Historické centrum: renesanční Rathaus 1582/83, farní kostel s počátky ve 13. století, Klettnersturm 1330; MuseumsQuartier s rybářstvím, porcelánem, dějinami a Johann Andreas Schmeller. Reprezentativní mapový bod Fischhof/Fischhofbrücke: 49.8802,12.3420, zoom 17. Hero fotografie Tirschenreuth 011.jpg, Heinrich Becher, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský turistický web, Fischhofpark, Wikimedia Commons."
+    },
+    {
       "id": "de-traunstein",
       "name": "Traunstein",
       "country_code": "DE",
@@ -42156,6 +43495,59 @@
       ],
       "editorial_notes": "Samostatná okresní a velká kruhová obec v Horním Bavorsku, centrum Chiemgau mezi Chiemsee, Waginger See a Chiemgauskými Alpami. První písemná zmínka 1245, definitivní začlenění do Bavorska 1275; středověké bohatství díky obchodu se solí. Historické náměstí s farním kostelem St. Oswald, Lindlbrunnen a Jacklturm (obnoven 1999). Bývalá salina v Au: Salinenhäuser, Salinenkapelle St. Rupert und Maximilian a Salinenpark; expozice popisuje první dálkovou solnou/solankovou pipeline. Dnes tři pivovary, trhy a kulturní akce včetně Georgiritt a Schwerttanz. Reprezentativní mapový bod Stadtplatz 47.8682, 12.6435, zoom 16. Hero fotografie: Traunstein Stadtplatz Jacklturm 412.jpg, GFreihalter, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Traunstein, Chiemsee-Chiemgau Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1205; seven-language city landing page"
+    },
+    {
+      "id": "de-veste-coburg",
+      "name": "Veste Coburg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/veste-coburg",
+      "source_file": "seo-pages/places/germany/veste-coburg.js",
+      "coordinates": {
+        "lat": 50.263889,
+        "lon": 10.981389
+      },
+      "parent_id": "de-coburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veste Coburg",
+        "de": "Veste Coburg",
+        "en": "Veste Coburg",
+        "es": "Veste Coburg",
+        "fr": "Veste Coburg",
+        "it": "Veste Coburg",
+        "nl": "Veste Coburg"
+      },
+      "aliases": [
+        "Veste Coburg",
+        "Coburg Fortress",
+        "Festung Coburg",
+        "Fränkische Krone"
+      ],
+      "sources": [
+        "https://www.schloesser-coburg.de/deutsch/veste/index.htm",
+        "https://www.schloesser.bayern.de/deutsch/schloss/Objekte/co_veste.htm",
+        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/schloesser-veste/inhaltsseiten/veste.php",
+        "https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg",
+        "https://www.schloesser-coburg.de/englisch/veste/index.htm"
+      ],
+      "editorial_notes": "Samostatná památková destinace Coburgu; pevnost poprvé písemně doložená 1056, od 1353 Wettinové, významná reformace: pobyt Martina Luthera roku 1530 během Augšpurského říšského sněmu a práce na překladu Bible; rozšířená opevnění v dalších stoletích; romantická novogotická úprava v 19. století; od 1906 úpravy Bodo Ebhardta; dnes umělecké a kulturněhistorické sbírky coburských vévodů. Lokální landmark nearest-eight group pod městem de-coburg. Souřadnice 50.263889,10.981389, map zoom 17. Hero photo Coburg-Veste-20-2018-gje.jpg od Gerda Eichmanna, Wikimedia Commons CC BY-SA 4.0. Official English source added for multilingual fact verification.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "de-vilshofen-an-der-donau",
@@ -42256,6 +43648,57 @@
         "https://commons.wikimedia.org/wiki/File:Walchensee.png"
       ],
       "editorial_notes": "Alpské jezero v Horním Bavorsku na území obce Kochel am See, přibližně 75–80 km jižně od Mnichova. Hladina kolem 799,5 m n. m., plocha přibližně 16,1–16,4 km², maximální hloubka asi 189,5–190 m. Je jedním z nejhlubších alpských jezer Německa; průzračná tyrkysová voda mu vynesla přezdívku Bavorský Karibik. Nad severním břehem Herzogstand a Jochberg, na jihu panorama Karwendelu. Oblíbený pro koupání, plachtění, windsurfing, potápění a horskou turistiku; bez motorových člunů, přírodní břehy a omezená parkovací kapacita. Od roku 1924 slouží jako zásobárna pro Walchenseekraftwerk; elektrárna leží zhruba 200 m níže u Kochelsee. Reprezentativní mapový bod 47.595,11.3194 zoom 13. Hero fotografie Walchensee.png, Joe MiGo, Wikimedia Commons, CC0 1.0. Zdroje: Munich Travel, město Mnichov, Tölzer Land, okres Bad Tölz-Wolfratshausen, Wikimedia Commons."
+    },
+    {
+      "id": "de-walhalla",
+      "name": "Walhalla",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/walhalla",
+      "source_file": "seo-pages/places/germany/walhalla.js",
+      "coordinates": {
+        "lat": 49.0301,
+        "lon": 12.2237
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Walhalla",
+        "de": "Walhalla",
+        "en": "Walhalla",
+        "es": "Walhalla",
+        "fr": "Walhalla",
+        "it": "Walhalla",
+        "nl": "Walhalla"
+      },
+      "aliases": [
+        "Walhalla Donaustauf",
+        "Walhalla Regensburg",
+        "Walhalla memorial",
+        "Walhalla Ruhmeshalle",
+        "Walhalla Bavaria"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/walhalla.htm",
+        "https://www.stmwk.bayern.de/kunst-und-kultur/museen/andere-museen/walhalla.html",
+        "https://museen-in-bayern.de/museen/detailseite-museum/walhalla",
+        "https://commons.wikimedia.org/wiki/File:Walhalla_bei_Donaustauf.jpg"
+      ],
+      "editorial_notes": "Samostatná významná landmark destinace nad Dunajem u Donaustaufu, bez mateřské landing page obce; parent_id null a discovery_scope global. Bavorský král Ludvík I. prosazoval památník významným osobnostem německého jazyka po napoleonských válkách; architekt Leo von Klenze položil základní kámen 1830, slavnostní otevření 18. 10. 1842. Inspirace Parthenónem, ale vlastní klasicistní řešení; v interiéru mramorové busty a pamětní desky, původních 96 bust doplňováno od 1962. Reprezentativní bod 49.0301,12.2237, zoom 17. Hero fotografie Walhalla bei Donaustauf.jpg, Freak-Line-Community, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, Bayerisches Staatsministerium für Wissenschaft und Kunst, Museen in Bayern, Wikimedia Commons."
     },
     {
       "id": "de-wasserburg-am-inn",
@@ -42359,6 +43802,57 @@
         "https://commons.wikimedia.org/wiki/File:Der_Watzmann.jpg"
       ],
       "editorial_notes": "Výrazný vápencový masiv Berchtesgadenských Alp, dominanta regionu. Mittelspitze 2 713 m je druhý nejvyšší vrchol Německa; hlavní hřeben tvoří Hocheck (2 651 m), Mittelspitze (2 713 m) a Südspitze (2 712 m). Východní stěna se zvedá přibližně 1 800 m od Königssee a je nejdelší souvislou skalní stěnou Východních Alp; výstup je dlouhý, orientačně náročný a velmi nebezpečný, vhodný jen pro zkušené horolezce s horským průvodcem. Watzmannhaus v 1 930 m je samostatný náročný turistický cíl, ne summit. Regionální pověst vypráví o králi Watzovi a jeho rodině proměněných v kámen; jde o legendu, nikoli vědeckou etymologii. Caspar David Friedrich maloval Watzmann kolem 1824–25, aniž Berchtesgaden navštívil. Mapový bod masivu 47.5550,12.9230, zoom 12. Hero fotografie Der Watzmann.jpg, autor Bergknappe, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Berchtesgaden Tourismus, Munich Travel, Wikimedia Commons."
+    },
+    {
+      "id": "de-weiden",
+      "name": "Weiden in der Oberpfalz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weiden",
+      "source_file": "seo-pages/places/germany/weiden.js",
+      "coordinates": {
+        "lat": 49.67528,
+        "lon": 12.16316
+      },
+      "parent_id": "de-oberpfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weiden in der Oberpfalz",
+        "de": "Weiden in der Oberpfalz",
+        "en": "Weiden in the Upper Palatinate",
+        "es": "Weiden in el Alto Palatinado",
+        "fr": "Weiden dans le Haut-Palatinat",
+        "it": "Weiden nell'Alto Palatinato",
+        "nl": "Weiden in Opper-Palts"
+      },
+      "aliases": [
+        "Weiden",
+        "Weiden i.d.OPf.",
+        "Weiden in der Oberpfalz",
+        "Weiden, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.tourismus-weiden.de/sehen-erleben/altstadt-an-der-goldenen-strasse",
+        "https://www.oberpfaelzerwald.de/information/orte-und-regionen/weiden-idopf",
+        "https://www.weiden.de/kultur/kultur/museen/stadtmuseum",
+        "https://www.wir-entdecken-bayern.de/portraets/weiden-in-der-oberpfalz",
+        "https://commons.wikimedia.org/wiki/File:Oberer_Markt_Weiden_in_der_Oberpfalz_2021.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace severní Horní Falce, centrum na řece Waldnaab a křižovatce historických obchodních tras včetně Goldene Straße mezi Prahou a Norimberkem. První písemná zmínka 1241. Historické centrum: Oberer a Unterer Markt, barevné renesanční měšťanské domy, Altes Rathaus z let 1539–1545 se zvonkohrou; městská věž a části hradeb. Max Reger zde prožil část dětství a později se vrátil; městské muzeum a Max-Reger-Sammlung. Stadtpfarrkirche St. Josef má neorománský exteriér a secesní interiér; St. Michael a její Max-Reger-Gedächtnisorgel. Významná tradice výroby skla a porcelánu (Bauscher, Seltmann, Nachtmann), dnes kulturní, obchodní a regionální centrum. Reprezentativní bod 49.67528,12.16316, Oberer Markt/Altes Rathaus, zoom 17. Hero photo Oberer Markt Weiden in der Oberpfalz 2021.jpg, HaSt, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tourismus Stadt Weiden, Oberpfälzer Wald, Stadt Weiden, Bayern Tourismus."
     },
     {
       "id": "de-weihenstephan",
@@ -53029,1449 +54523,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-amberg",
-      "name": "Amberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/amberg",
-      "source_file": "seo-pages/places/germany/amberg.js",
-      "coordinates": {
-        "lat": 49.4428,
-        "lon": 11.8572
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Amberg",
-        "de": "Amberg",
-        "en": "Amberg",
-        "es": "Amberg",
-        "fr": "Amberg",
-        "it": "Amberg",
-        "nl": "Amberg"
-      },
-      "aliases": [
-        "Amberg in der Oberpfalz",
-        "Amberg, Bavaria",
-        "Amberg, Germany"
-      ],
-      "sources": [
-        "https://amberg.de/kultourismus/heimat-geschichte/zeittafel-wappen",
-        "https://amberg.de/kultourismus/heimat-tradition/bauten-denkmaeler/stadttore/stadtbrille",
-        "https://amberg.de/kultourismus/heimat-tradition/bauten-denkmaeler/stadttore/stadtbefestigung",
-        "https://tourismus.amberg.de/wp-content/uploads/2022/01/20261012_Tourist-Information-Amberg-Pocketguide_web.pdf",
-        "https://commons.wikimedia.org/wiki/File:Stadtbrille_Amberg_01.jpg"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace v Horní Falci na řece Vils, správní centrum Amberg-Sulzbach. První písemná zmínka 1034, roku 1242 doloženo jako civitas a 1269 přechod pod Wittelsbachy. Historické centrum je obepnuto zachovalým oválným opevněním, jehož budování začalo roku 1326; místní mu říkají Amberger Ei. Charakteristická Stadtbrille je vodní brána nad Vils, doložená 1454, upravovaná 1580 a 1698; délka cca 46 m. Další dominanty: gotický kostel St. Martin, stavba od 1421, historická radnice doložená 1348, Neues Schloss od 1417. Reprezentativní mapový bod 49.4428,11.8572 zoom 16, historické centrum a Stadtbrille. Hero fotografie Stadtbrille Amberg 01.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Zdroje: městská časová osa, oficiální Stadtbrille a opevnění, turistický pocket guide a Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE item 1323; seven-language Amberg city landing page"
-    },
-    {
-      "id": "de-sulzbach-rosenberg",
-      "name": "Sulzbach-Rosenberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/sulzbach-rosenberg",
-      "source_file": "seo-pages/places/germany/sulzbach-rosenberg.js",
-      "coordinates": {
-        "lat": 49.5046,
-        "lon": 11.7355
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sulzbach-Rosenberg",
-        "de": "Sulzbach-Rosenberg",
-        "en": "Sulzbach-Rosenberg",
-        "es": "Sulzbach-Rosenberg",
-        "fr": "Sulzbach-Rosenberg",
-        "it": "Sulzbach-Rosenberg",
-        "nl": "Sulzbach-Rosenberg"
-      },
-      "aliases": [
-        "Sulzbach-Rosenberg, Bavaria",
-        "Sulzbach-Rosenberg, Germany"
-      ],
-      "sources": [
-        "https://tourismus.suro.city/sulzbach-selbst-entdecken/",
-        "https://www.ostbayern-tourismus.de/orte/sulzbach-rosenberg-a8e266be8a",
-        "https://www.ostbayern-tourismus.de/attraktionen/schloss-sulzbach-10e09a1d7d",
-        "https://commons.wikimedia.org/wiki/File:Sulzbach-Rosenberg_Stadtpfarrkirche_St.Marien.jpg"
-      ],
-      "editorial_notes": "Historické hornické a správní město Horní Falce. Zámecký kopec s doloženým osídlením kolem roku 800; Sulzbacher Schloss bylo významným raně středověkým centrem Nordgau a později rezidencí hrabat ze Sulzbachu a falckých Wittelsbachů. Staré město: gotická radnice, Stadtpfarrkirche St. Marien, Klosterkirche St. Hedwig, dochované úseky městské zdi, Weißbeckhaus a bývalá synagoga. Regionální prosperita souvisela s těžbou železné rudy a hutnictvím; Maxhütte ovlivňovala místní průmysl přes sto let. Souřadnice 49.5046,11.7355 reprezentují historické centrum a zámek; mapový zoom 16. Hero fotografie Sulzbach-Rosenberg Stadtpfarrkirche St. Marien, Schloss und Krankenhaus, Wikiklaard, Wikimedia Commons, CC0 1.0. Zdroje: oficiální turistická trasa starým městem, Ostbayern Tourism a Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE item 1324; seven-language Sulzbach-Rosenberg city landing page"
-    },
-    {
-      "id": "de-cham",
-      "name": "Cham",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/cham",
-      "source_file": "seo-pages/places/germany/cham.js",
-      "coordinates": {
-        "lat": 49.2179,
-        "lon": 12.6661
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Cham",
-        "de": "Cham",
-        "en": "Cham",
-        "es": "Cham",
-        "fr": "Cham",
-        "it": "Cham",
-        "nl": "Cham"
-      },
-      "aliases": [
-        "Cham, Bavaria",
-        "Cham, Upper Palatinate, Germany"
-      ],
-      "sources": [
-        "https://www.cham.de/die-stadt/sehenswuerdigkeiten/gebaeude-und-brunnen/biertor",
-        "https://www.cham.de/die-stadt/sehenswuerdigkeiten/kirchen-und-kapellen/st-jakob",
-        "https://www.cham.de/kultur-freizeit/tourismus/reise-blog-5-highlights-cham",
-        "https://www.ostbayern-tourismus.de/attraktionen/biertor-in-cham-7218f04406",
-        "https://commons.wikimedia.org/wiki/File:Biertor,_Cham.jpg"
-      ],
-      "editorial_notes": "Historické okresní město Horní Falce v krajině Bavorského lesa; centrum tvoří Marktplatz, pozdně gotická radnice, kostel sv. Jakuba a kašna. Biertor je jediná dochovaná ze čtyř původních městských bran; pravděpodobně ze 14. století, od roku 1642 v něm sídlil kurfiřtský pivovar na Weißbier. Hlavní obrazová licence CC BY-SA 4.0, autor Rosa-Maria Rinkl. Verified official city and regional tourism sources.",
-      "created_from": "SEO_SEQUENCE item 1333; seven-language Cham city landing page"
-    },
-    {
-      "id": "de-neumarkt-in-der-oberpfalz",
-      "name": "Neumarkt in der Oberpfalz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neumarkt-in-der-oberpfalz",
-      "source_file": "seo-pages/places/germany/neumarkt-in-der-oberpfalz.js",
-      "coordinates": {
-        "lat": 49.2798,
-        "lon": 11.4579
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neumarkt in der Oberpfalz",
-        "de": "Neumarkt in der Oberpfalz",
-        "en": "Neumarkt in der Oberpfalz",
-        "es": "Neumarkt in der Oberpfalz",
-        "fr": "Neumarkt in der Oberpfalz",
-        "it": "Neumarkt in der Oberpfalz",
-        "nl": "Neumarkt in der Oberpfalz"
-      },
-      "aliases": [
-        "Neumarkt in der Oberpfalz",
-        "Neumarkt i.d.OPf.",
-        "Neumarkt/Oberpfalz",
-        "Neumarkt in der Oberpfalz, Bavaria, Germany"
-      ],
-      "editorial_notes": "Historické město Horní Falce vzniklé na obchodních cestách; roku 1410 rezidence falckraběte Jana. Hlavními motivy jsou historické tržiště a radnice (zničena 1945, znovu vystavěna 1956–57), Münster St. Johannes z let 1404–1434 s 72m věží, románskou křtitelnicí a kopií Isenheimského oltáře, renesanční rezidenční čtvrť s Hofkirche a Reitstadelem a nad městem hrad Wolfstein doložený 1120. Městská landing page; scope global.",
-      "sources": [
-        "https://www.neumarkt.de/kultur-stadtinfo/stadtgeschichte/",
-        "https://www.tourismus-neumarkt.de/stadtgeschichte/",
-        "https://www.tourismus-neumarkt.de/sehenswertes/muenster_st_johannes-27811/",
-        "https://www.ostbayern-tourismus.de/region/die-staedte-in-ostbayern/tipps-fuer-geschichtsinteressierte/historische-handelsstaedte/traditionsreicher-marktplatz-des-mittelalters",
-        "https://www.vgn.de/staedtetouren/neumarkt/",
-        "https://commons.wikimedia.org/wiki/File:Rathaus_Neumarkt_in_der_Oberpfalz_001.JPG"
-      ]
-    },
-    {
-      "id": "de-berching",
-      "name": "Berching",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/berching",
-      "source_file": "seo-pages/places/germany/berching.js",
-      "coordinates": {
-        "lat": 49.1061,
-        "lon": 11.4417
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Berching",
-        "de": "Berching",
-        "en": "Berching",
-        "es": "Berching",
-        "fr": "Berching",
-        "it": "Berching",
-        "nl": "Berching"
-      },
-      "aliases": [
-        "Berching",
-        "Berching in der Oberpfalz",
-        "Berching, Bavaria",
-        "Berching, Bayern",
-        "Berching, Germany"
-      ],
-      "sources": [
-        "https://www.berching.de/geschichte/",
-        "https://www.berching.de/sehenswertes/historische_altstadt-1132/",
-        "https://www.berching.de/sehenswertes/begehbare_mittelalterliche_sta-43379/",
-        "https://www.berching.de/tourismus/",
-        "https://www.naturpark-altmuehltal.de/orte/berching/",
-        "https://commons.wikimedia.org/wiki/File:Berching_-_Blick_%C3%BCber_die_Altstadt.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Berching v okrese Neumarkt, Horní Falc, na řece Sulz v oblasti Naturpark Altmühltal. První písemná zmínka 883 jako Pirihinga; 912 připadlo eichstättským biskupům; 1296 doloženo jako oppidum a 1314 jako civitas. Městská hradba byla v roce 1465 obnovena a rozšířena; zachovala se téměř celá s 13 věžemi a čtyřmi branami, obvod cca 1,4 km. Historické centrum s měšťanskými a hrázděnými domy, kostel Nanebevzetí Panny Marie a předměstský kostel sv. Vavřince vysvěcený kolem 1060. Ludwigův kanál procházel od 1846; Main-Donau-Kanal od 1992. Reprezentativní bod: 49.1061,11.4417, centrum historického města/Marktplatz, zoom 16. Hero fotografie: Berching - Blick über die Altstadt.jpg, autor LordMP, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městská historie, oficiální historická Altstadt a městské hradby, oficiální turistika, Naturpark Altmühltal, Wikimedia Commons. Samostatná městská landing page v sedmi jazycích, global discovery scope."
-    },
-    {
-      "id": "de-neustadt-an-der-waldnaab",
-      "name": "Neustadt an der Waldnaab",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neustadt-an-der-waldnaab",
-      "source_file": "seo-pages/places/germany/neustadt-an-der-waldnaab.js",
-      "coordinates": {
-        "lat": 49.7309,
-        "lon": 12.1726
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neustadt an der Waldnaab",
-        "de": "Neustadt an der Waldnaab",
-        "en": "Neustadt an der Waldnaab",
-        "es": "Neustadt an der Waldnaab",
-        "fr": "Neustadt an der Waldnaab",
-        "it": "Neustadt an der Waldnaab",
-        "nl": "Neustadt an der Waldnaab"
-      },
-      "aliases": [
-        "Neustadt an der Waldnaab",
-        "Neustadt a.d. Waldnaab",
-        "Neustadt an der Waldnaab, Bavaria",
-        "Neustadt an der Waldnaab, Oberpfalz",
-        "Neustadt an der Waldnaab, Germany"
-      ],
-      "sources": [
-        "https://www.neustadt-waldnaab.de/neustadt-erleben/sehenswertesinneustadt",
-        "https://www.neustadt-waldnaab.de/neustadt-erleben",
-        "https://www.oberpfaelzerwald.de/information/orte-und-regionen/landkreis-neustadt-an-der-waldnaab/neustadt-an-der-waldnaab",
-        "https://www.literaturportal-bayern.de/staedteportraets?id=445&task=lpbplace.default",
-        "https://www.ostbayern-tourismus.de/attraktionen/altes-und-neues-lobkowitzschloss-mit-barockgarten-97cb2c8d54",
-        "https://commons.wikimedia.org/wiki/File:Neustadt_a_d_Waldnaab_(Stadtpanorama).jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, okresní město v Horní Falci na okraji přírodního parku Nördlicher Oberpfälzer Wald. První písemná zmínka 1218; osídlení je doloženo už kolem 1150. Od 16. století rezidenční sídlo Lobkowiczů; v letech 1641–1808 rezidenční město. Starý pozdně gotický zámek a nedokončený Nový zámek zahájený roku 1698/1700 tvoří oválný Stadtplatz; oba dnes slouží okresní správě. Barokní kostel sv. Jiří, městské muzeum s historií sklářství; tři sklárny založené 1890–1905 a významné evropské centrum sklářské výroby ve 20. století. Bockl-Radweg 52 km po bývalé železniční trati; Goldsteig a vstup do Nördlicher Oberpfälzer Wald. Reprezentativní bod 49.73090,12.17260, historický Stadtplatz, zoom 16. Hero fotografie panorama Neustadt an der Waldnaab, Richard Huber, Wikimedia Commons CC BY-SA 3.0. Zdroje: městský oficiální portál, Oberpfälzer Wald, Literaturportal Bayern, Ostbayern Tourismus, Wikimedia Commons. Samostatná městská landing page v sedmi jazycích, global discovery scope."
-    },
-    {
-      "id": "de-kz-gedenkstaette-flossenbuerg",
-      "name": "KZ-Gedenkstätte Flossenbürg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
-      "source_file": "seo-pages/places/germany/kz-gedenkstaette-flossenbuerg.js",
-      "coordinates": {
-        "lat": 49.7349,
-        "lon": 12.3591
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "KZ-Gedenkstätte Flossenbürg",
-        "de": "KZ-Gedenkstätte Flossenbürg",
-        "en": "Flossenbürg Concentration Camp Memorial",
-        "es": "Memorial de Flossenbürg",
-        "fr": "Mémorial de Flossenbürg",
-        "it": "Memoriale di Flossenbürg",
-        "nl": "Herdenkingsplaats Flossenbürg"
-      },
-      "aliases": [
-        "Flossenbürg Memorial",
-        "Flossenbürg Concentration Camp Memorial",
-        "KZ Flossenbürg",
-        "Concentration Camp Flossenbürg"
-      ],
-      "sources": [
-        "https://www.gedenkstaette-flossenbuerg.de/en/history/flossenbuerg",
-        "https://www.stiftung-bayerische-gedenkstaetten.de/en/flossenbuerg_concentration_camp_memorial_site",
-        "https://www.gedenkstaette-flossenbuerg.de/en/visit/information",
-        "https://encyclopedia.ushmm.org/content/en/article/flossenbuerg",
-        "https://commons.wikimedia.org/wiki/File:Tal_des_Todes_Flossenb%C3%BCrg_01.jpg"
-      ],
-      "editorial_notes": "Samostatná památková a historická destinace, nikoli městský hub. Koncentrační tábor založený nacistickým režimem v roce 1938 poblíž žulových lomů; vězni byli nuceni pracovat v nelidských podmínkách, od roku 1943 také v produkci pro zbrojní průmysl. Přibližně 100 000 vězňů prošlo komplexem, nejméně 30 000 nepřežilo. Rozsáhlý komplex zahrnoval mnoho pobočných táborů. Památník založený přeživšími v letech 1946–47 uchovává apelplatz, strážní věže, krematorium a další pozůstatky. Historické expozice představují dějiny tábora i jeho následky. Mapový bod: memorial grounds 49.7349,12.3591, zoom 16. Hero image Tal des Todes Flossenbürg 01.jpg, Kritzolina, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální KZ-Gedenkstätte Flossenbürg, Stiftung Bayerische Gedenkstätten, US Holocaust Memorial Museum.",
-      "created_from": "SEO_SEQUENCE.md item 1371; seven-language memorial landing page"
-    },
-    {
-      "id": "de-regensburg",
-      "name": "Regensburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/regensburg",
-      "source_file": "seo-pages/places/germany/regensburg.js",
-      "coordinates": {
-        "lat": 49.022,
-        "lon": 12.096
-      },
-      "parent_id": "de-oberpfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Řezno",
-        "de": "Regensburg",
-        "en": "Regensburg",
-        "es": "Ratisbona",
-        "fr": "Ratisbonne",
-        "it": "Ratisbona",
-        "nl": "Regensburg"
-      },
-      "aliases": [
-        "Regensburg",
-        "Ratisbona",
-        "Ratisbonne",
-        "Řezno",
-        "Regensburg, Bavaria, Germany"
-      ],
-      "sources": [
-        "https://whc.unesco.org/en/list/1155/",
-        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge",
-        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/st-peters-cathedral",
-        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/unesco-world-heritage"
-      ],
-      "editorial_notes": "Významná městská destinace Horní Falce; římské Castra Regina založené roku 179 n. l., zachovaná Porta Praetoria, středověké obchodní centrum, kamenný most z let 1135–1146, gotický dóm sv. Petra a dvě UNESCO vrstvy: historické centrum se Stadtamhof (2006) a římský Dunajský limes (2021). Městská stránka; samostatné landmark podstránky se přidávají podle SEO_SEQUENCE."
-    },
-    {
-      "id": "de-regensburg-dom-st-peter",
-      "name": "Regensburg – Dom St. Peter",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "major",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dom-st-peter",
-      "source_file": "seo-pages/places/germany/dom-st-peter.js",
-      "coordinates": {
-        "lat": 49.01963,
-        "lon": 12.09708
-      },
-      "parent_id": "de-regensburg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dóm sv. Petra v Řezně",
-        "de": "Dom St. Peter",
-        "en": "St Peter’s Cathedral",
-        "es": "Catedral de San Pedro",
-        "fr": "Cathédrale Saint-Pierre",
-        "it": "Cattedrale di San Pietro",
-        "nl": "Dom van Sint-Pieter"
-      },
-      "aliases": [
-        "Dom St. Peter Regensburg",
-        "Regensburg Cathedral",
-        "St Peter's Cathedral Regensburg",
-        "Řezenský dóm"
-      ],
-      "sources": [
-        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/dom-st-peter",
-        "https://bistum-regensburg.de/bistum/dom-st-peter/der-bau",
-        "https://commons.wikimedia.org/wiki/File:Regensburg_Cathedral_and_Stone_Bridge,_Germany,_20250430_1809_8237.jpg"
-      ],
-      "editorial_notes": "Samostatná památková SEO stránka v lokálním landmark clusteru Regensburgu. Gotická katedrála budovaná od 1275/76 po požáru 1273, zachované středověké vitráže, stavební práce přerušené kolem 1520, věže dostavěné 1859–1869. Souřadnice konkrétní katedrály 49.01963,12.09708. Hero image Regensburg_Cathedral_and_Stone_Bridge, Jakub Hałun, Wikimedia Commons, CC BY 4.0.",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "de-regensburg-steinerne-bruecke",
-      "name": "Regensburg – Steinerne Brücke",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/steinerne-bruecke",
-      "source_file": "seo-pages/places/germany/steinerne-bruecke.js",
-      "coordinates": {
-        "lat": 49.02105,
-        "lon": 12.0985
-      },
-      "parent_id": "de-regensburg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kamenný most v Řezně",
-        "de": "Steinerne Brücke",
-        "en": "Stone Bridge",
-        "es": "Puente de Piedra",
-        "fr": "Pont de pierre",
-        "it": "Ponte di pietra",
-        "nl": "Stenen Brug"
-      },
-      "aliases": [
-        "Steinerne Brücke Regensburg",
-        "Stone Bridge Regensburg",
-        "Kamenný most v Řezně",
-        "Regensburger Donaubrücke"
-      ],
-      "sources": [
-        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/steinerne-bruecke",
-        "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge",
-        "https://www.tag-des-offenen-denkmals.de/denkmal/69688c65-c696-11ea-ab68-960000611c47/steinerne-brucke",
-        "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke,_Regensburg.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark SEO stránka Regensburgu, lokální cluster landmarks (parent de-regensburg), mimo globální evropský nearest-eight. Kamenný most přes Dunaj budovaný 1135–1146; románská oblouková konstrukce, zásadní dunajský přechod téměř 800 let do 1935, původní tři obranné věže, dochovaný Brückturm a socha Bruckmandl. Souřadnice z reprezentativního bodu mostu 49.02105,12.0985, mapový zoom 17. Hero foto Steinerne Brücke, Regensburg.jpg, Renate Hano, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Regensburg Tourismus, Tag des offenen Denkmals, Wikimedia Commons.",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "de-regensburg-schloss-st-emmeram",
-      "name": "Schloss St. Emmeram / Schloss Thurn und Taxis",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schloss-st-emmeram",
-      "source_file": "seo-pages/places/germany/schloss-st-emmeram.js",
-      "coordinates": {
-        "lat": 49.01572,
-        "lon": 12.09583
-      },
-      "parent_id": "de-regensburg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schloss St. Emmeram / Schloss Thurn und Taxis",
-        "de": "Schloss St. Emmeram / Schloss Thurn und Taxis",
-        "en": "St. Emmeram Palace / Thurn and Taxis Palace",
-        "es": "Palacio de San Emmeram / Palacio Thurn y Taxis",
-        "fr": "Palais Saint-Emmeram / Palais Thurn et Taxis",
-        "it": "Palazzo Sant’Emmeram / Palazzo Thurn und Taxis",
-        "nl": "Slot St. Emmeram / Slot Thurn und Taxis"
-      },
-      "aliases": [
-        "Schloss St. Emmeram",
-        "Schloss Thurn und Taxis",
-        "St. Emmeram Palace",
-        "Thurn and Taxis Palace",
-        "Regensburg palace"
-      ],
-      "sources": [
-        "https://www.thurnundtaxis.de/informieren/schloss-st-emmeram",
-        "https://www.thurnundtaxis.de/entdecken/besuch-schloss-st-emmeram",
-        "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/fuerstliches-schloss-thurn-und-taxis",
-        "https://commons.wikimedia.org/wiki/File:Schloss_St._Emmeram_Regensburg_01.JPG"
-      ],
-      "editorial_notes": "Samostatná landmark SEO stránka v lokálním landmark clusteru Regensburgu, parent de-regensburg. Bývalá říšská benediktinská abbey založená kolem 800 u hrobu sv. Emmerama; nejstarší dochované části z počátku 12. století. Sekularizace 1810, Thurn und Taxis získali areál v 1812 jako kompenzaci za znárodněnou poštovní službu. Přibližně sto let přestaveb na rezidenci s 500+ pokoji. Klášterní ambit, bazilika, krypta, reprezentativní sály, marstall a pokladnice; jižní křídlo dokončeno 1883. Mapový bod 49.01572,12.09583, zoom 17. Hero photo Schloss St. Emmeram Regensburg 01.JPG, Dr. Bernd Gross, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Thurn und Taxis, Regensburg Tourismus, Wikimedia. Sedm lokalizací, discovery_scope local_cluster, local_discovery_mode nearest_eight, local_discovery_group landmarks.",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "de-walhalla",
-      "name": "Walhalla",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/walhalla",
-      "source_file": "seo-pages/places/germany/walhalla.js",
-      "coordinates": {
-        "lat": 49.0301,
-        "lon": 12.2237
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Walhalla",
-        "de": "Walhalla",
-        "en": "Walhalla",
-        "es": "Walhalla",
-        "fr": "Walhalla",
-        "it": "Walhalla",
-        "nl": "Walhalla"
-      },
-      "aliases": [
-        "Walhalla Donaustauf",
-        "Walhalla Regensburg",
-        "Walhalla memorial",
-        "Walhalla Ruhmeshalle",
-        "Walhalla Bavaria"
-      ],
-      "sources": [
-        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/walhalla.htm",
-        "https://www.stmwk.bayern.de/kunst-und-kultur/museen/andere-museen/walhalla.html",
-        "https://museen-in-bayern.de/museen/detailseite-museum/walhalla",
-        "https://commons.wikimedia.org/wiki/File:Walhalla_bei_Donaustauf.jpg"
-      ],
-      "editorial_notes": "Samostatná významná landmark destinace nad Dunajem u Donaustaufu, bez mateřské landing page obce; parent_id null a discovery_scope global. Bavorský král Ludvík I. prosazoval památník významným osobnostem německého jazyka po napoleonských válkách; architekt Leo von Klenze položil základní kámen 1830, slavnostní otevření 18. 10. 1842. Inspirace Parthenónem, ale vlastní klasicistní řešení; v interiéru mramorové busty a pamětní desky, původních 96 bust doplňováno od 1962. Reprezentativní bod 49.0301,12.2237, zoom 17. Hero fotografie Walhalla bei Donaustauf.jpg, Freak-Line-Community, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, Bayerisches Staatsministerium für Wissenschaft und Kunst, Museen in Bayern, Wikimedia Commons."
-    },
-    {
-      "id": "de-nabburg",
-      "name": "Nabburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/nabburg",
-      "source_file": "seo-pages/places/germany/nabburg.js",
-      "coordinates": {
-        "lat": 49.454,
-        "lon": 12.18
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nabburg",
-        "de": "Nabburg",
-        "en": "Nabburg",
-        "es": "Nabburg",
-        "fr": "Nabburg",
-        "it": "Nabburg",
-        "nl": "Nabburg"
-      },
-      "aliases": [
-        "Nabburg",
-        "Marca Napurch",
-        "Nab-Burg"
-      ],
-      "sources": [
-        "https://www.nabburg.de/tourismus-kultur/geschichte/wappen/",
-        "https://www.nabburg.de/tourismus-kultur/auf-einen-blick/sehenswuerdigkeiten/",
-        "https://www.nabburg.de/tourismus-kultur/auf-einen-blick/herzlich-willkommen-in-nabburg/",
-        "https://www.oberpfaelzerwald.de/geschichten/nabburg-altstadt-mit-flair",
-        "https://hdbg.eu/gemeinden/index.php/detail?rschl=09376144",
-        "https://commons.wikimedia.org/wiki/File:Altstadt_Nabburg.jpg"
-      ],
-      "editorial_notes": "Historische Stadt in der Oberpfalz, urkundlich erstmals 929 erwähnt. Mittelalterliche Altstadt auf schmalem Höhenrücken über der Naab; weitgehend erhaltene Stadtmauer mit Mähntor und Obertor, Rathaus 1417, gotische Stadtpfarrkirche St. Johannes Baptist. Zwingerrundweg verläuft zwischen innerer und äußerer Befestigung und bietet Ausblicke auf das Naabtal. Repräsentative Map-Koordinaten 49.4540, 12.1800, Zoom 17. Hero-Foto Altstadt Nabburg.jpg, eigener Upload Heigeheige, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Nabburg, Tourismusverband Oberpfälzer Wald, Haus der Bayerischen Geschichte."
-    },
-    {
-      "id": "de-schwandorf",
-      "name": "Schwandorf",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schwandorf",
-      "source_file": "seo-pages/places/germany/schwandorf.js",
-      "coordinates": {
-        "lat": 49.3264,
-        "lon": 12.1095
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schwandorf",
-        "de": "Schwandorf",
-        "en": "Schwandorf",
-        "es": "Schwandorf",
-        "fr": "Schwandorf",
-        "it": "Schwandorf",
-        "nl": "Schwandorf"
-      },
-      "aliases": [
-        "Schwandorf",
-        "Schwandorf, Bavaria, Germany"
-      ],
-      "sources": [
-        "https://www.schwandorf.de/Blasturm/",
-        "https://www.schwandorf.de/Kultur-Tourismus/Tourismus/Sehenswertes/Sehensw%C3%BCrdigkeit/",
-        "https://www.oberpfaelzer-seenland.de/urlaubsorte/schwandorf",
-        "https://www.oberpfaelzer-seenland.de/de/region/schwandorf",
-        "https://www.schwandorf.de/Kultur-Tourismus/Stadtmuseum/Dauerausstellung.php",
-        "https://commons.wikimedia.org/wiki/File:Schwandorf_Marktplatz_2011.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Horní Falci, okresní město a centrum Oberpfälzer Seenland. Historické centrum s protáhlým trojúhelníkovým Marktplatzem, Blasturm jako posledním plně zachovaným strážním věžovým pozůstatkem někdejšího opevnění; roku 1812 se zde narodil Konrad Max Kunz, skladatel melodie bavorské hymny. Pod městem rozsáhlé historické Felsenkellerlabyrinth s více než 60 místnostmi a chodbami, část vytesaná před více než 500 lety. Dalšími motivy jsou Stadtmuseum, Naab, Kreuzberg a regionální jezera. Reprezentativní mapový bod 49.3264,12.1095, Marktplatz, zoom 17. Hero fotografie Schwandorf Marktplatz 2011.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schwandorf, Oberpfälzer Seenland, Wikimedia Commons. Sedm jazyků, global discovery scope."
-    },
-    {
-      "id": "de-tirschenreuth",
-      "name": "Tirschenreuth",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/tirschenreuth",
-      "source_file": "seo-pages/places/germany/tirschenreuth.js",
-      "coordinates": {
-        "lat": 49.8802,
-        "lon": 12.342
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tirschenreuth",
-        "de": "Tirschenreuth",
-        "en": "Tirschenreuth",
-        "es": "Tirschenreuth",
-        "fr": "Tirschenreuth",
-        "it": "Tirschenreuth",
-        "nl": "Tirschenreuth"
-      },
-      "aliases": [
-        "Tirschenreuth",
-        "Stadt Tirschenreuth",
-        "Tirschenreuth, Bavaria",
-        "Tirschenreuth, Oberpfalz",
-        "Tirschenreuth, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-tirschenreuth.de/sprachseiten/en/",
-        "https://tourismus.stadt-tirschenreuth.de/sehenswertes/stadtrundgang",
-        "https://tourismus.stadt-tirschenreuth.de/sehenswertes/architektur-in-der-natur",
-        "https://tourismus.stadt-tirschenreuth.de/museumsquartier/ausstellungen-abteilungen/dauerausstellung-abteilungen",
-        "https://commons.wikimedia.org/wiki/File:Tirschenreuth_011.jpg"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Tirschenreuth ve Stiftlandu/Horní Falci, globální discovery scope. Město vzniklo v 10. století na ostrově mezi dvěma rybníky; od 1217 spojené s cisterciáckým klášterem Waldsassen a rybníkářstvím. Fischhof byl klášterní hospodářský dvůr na ostrově v horním městském rybníku; městský rybník obnoven částečně v rámci Natur in Tirschenreuth 2013. Historické centrum: renesanční Rathaus 1582/83, farní kostel s počátky ve 13. století, Klettnersturm 1330; MuseumsQuartier s rybářstvím, porcelánem, dějinami a Johann Andreas Schmeller. Reprezentativní mapový bod Fischhof/Fischhofbrücke: 49.8802,12.3420, zoom 17. Hero fotografie Tirschenreuth 011.jpg, Heinrich Becher, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský turistický web, Fischhofpark, Wikimedia Commons."
-    },
-    {
-      "id": "de-weiden",
-      "name": "Weiden in der Oberpfalz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/weiden",
-      "source_file": "seo-pages/places/germany/weiden.js",
-      "coordinates": {
-        "lat": 49.67528,
-        "lon": 12.16316
-      },
-      "parent_id": "de-oberpfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weiden in der Oberpfalz",
-        "de": "Weiden in der Oberpfalz",
-        "en": "Weiden in the Upper Palatinate",
-        "es": "Weiden in el Alto Palatinado",
-        "fr": "Weiden dans le Haut-Palatinat",
-        "it": "Weiden nell'Alto Palatinato",
-        "nl": "Weiden in Opper-Palts"
-      },
-      "aliases": [
-        "Weiden",
-        "Weiden i.d.OPf.",
-        "Weiden in der Oberpfalz",
-        "Weiden, Bavaria, Germany"
-      ],
-      "sources": [
-        "https://www.tourismus-weiden.de/sehen-erleben/altstadt-an-der-goldenen-strasse",
-        "https://www.oberpfaelzerwald.de/information/orte-und-regionen/weiden-idopf",
-        "https://www.weiden.de/kultur/kultur/museen/stadtmuseum",
-        "https://www.wir-entdecken-bayern.de/portraets/weiden-in-der-oberpfalz",
-        "https://commons.wikimedia.org/wiki/File:Oberer_Markt_Weiden_in_der_Oberpfalz_2021.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace severní Horní Falce, centrum na řece Waldnaab a křižovatce historických obchodních tras včetně Goldene Straße mezi Prahou a Norimberkem. První písemná zmínka 1241. Historické centrum: Oberer a Unterer Markt, barevné renesanční měšťanské domy, Altes Rathaus z let 1539–1545 se zvonkohrou; městská věž a části hradeb. Max Reger zde prožil část dětství a později se vrátil; městské muzeum a Max-Reger-Sammlung. Stadtpfarrkirche St. Josef má neorománský exteriér a secesní interiér; St. Michael a její Max-Reger-Gedächtnisorgel. Významná tradice výroby skla a porcelánu (Bauscher, Seltmann, Nachtmann), dnes kulturní, obchodní a regionální centrum. Reprezentativní bod 49.67528,12.16316, Oberer Markt/Altes Rathaus, zoom 17. Hero photo Oberer Markt Weiden in der Oberpfalz 2021.jpg, HaSt, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tourismus Stadt Weiden, Oberpfälzer Wald, Stadt Weiden, Bayern Tourismus."
-    },
-    {
-      "id": "de-coburg",
-      "name": "Coburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/coburg",
-      "source_file": "seo-pages/places/germany/coburg.js",
-      "coordinates": {
-        "lat": 50.2597,
-        "lon": 10.9639
-      },
-      "parent_id": "de-oberfranken",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Coburg",
-        "de": "Coburg",
-        "en": "Coburg",
-        "es": "Coburg",
-        "fr": "Cobourg",
-        "it": "Coburgo",
-        "nl": "Coburg"
-      },
-      "aliases": [
-        "Coburg",
-        "Coburg, Bavaria, Germany",
-        "Veste Coburg",
-        "Coburg Castle"
-      ],
-      "sources": [
-        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/schloesser-veste/inhaltsseiten/veste.php",
-        "https://www.schloesser-coburg.de/deutsch/veste/index.htm",
-        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/marktplatz/marktplatz.php",
-        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/schlossplatz/schlossplatz.php",
-        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/co_veste.htm",
-        "https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg"
-      ],
-      "editorial_notes": "Významná městská destinace Horních Frank; historické vévodské město pod dominantou Veste Coburg, poprvé písemně doloženou roku 1056. Pevnostní areál patří k nejrozsáhlejším v Německu; Martin Luther zde pobýval roku 1530 během říšského sněmu v Augsburgu. Historické centrum s Marktplatz, renesanční radnicí, vévodskou rezidencí Schloss Ehrenburg a Hofgarten. Coburg byl sídlem rodu Sachsen-Coburg und Gotha, jehož dynastické vazby zasáhly evropské panovnické domy; nedaleký Schloss Rosenau je rodištěm prince Alberta, manžela královny Viktorie. Reprezentativní bod 50.2597,10.9639, Marktplatz; mapový výřez zoom 17. Hero photo Coburg-Veste-20-2018-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Coburg, Bayerische Schlösserverwaltung, Veste Coburg a Wikimedia Commons."
-    },
-    {
-      "id": "de-bamberg",
-      "name": "Bamberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bamberg",
-      "source_file": "seo-pages/places/germany/bamberg.js",
-      "coordinates": {
-        "lat": 49.8917,
-        "lon": 10.8863
-      },
-      "parent_id": "de-oberfranken",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bamberg",
-        "de": "Bamberg",
-        "en": "Bamberg",
-        "es": "Bamberg",
-        "fr": "Bamberg",
-        "it": "Bamberg",
-        "nl": "Bamberg"
-      },
-      "aliases": [
-        "Bamberg",
-        "Bamberg, Bavaria, Germany",
-        "Bamberg UNESCO World Heritage"
-      ],
-      "sources": [
-        "https://whc.unesco.org/en/list/624/",
-        "https://en.bamberg.info/",
-        "https://www.visitbamberg.com/en/pois/",
-        "https://commons.wikimedia.org/wiki/File:Altes_Rathaus,_Bamberg.jpg"
-      ],
-      "editorial_notes": "Významná městská destinace Horních Frank; Bamberg jako příklad středoevropského raně středověkého městského půdorysu. Jindřich II. založil biskupství 1007; historické město UNESCO od 1993 tvoří Bergstadt, Inselstadt a Gärtnerstadt. Císařský dóm sv. Petra a Jiřího se čtyřmi věžemi, hrob Jindřicha II. a Kunhuty, hrob papeže Klementa II.; slavný Altes Rathaus na umělém ostrově Regnitz; Malé Benátky, barokní Nová rezidence a růžová zahrada, zahradnická tradice, E. T. A. Hoffmann a francká pivní kultura. Reprezentativní mapový bod 49.8917,10.8863, zoom 17. Hero photo Altes Rathaus, Bamberg.jpg, Chhelp, Wikimedia Commons, CC BY-SA 4.0. Zdroje UNESCO World Heritage Centre, Bamberg Tourismus, visit Bamberg, Wikimedia Commons."
-    },
-    {
-      "id": "de-bamberg-dom",
-      "name": "Bamberger Dom St. Peter und St. Georg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bamberg-dom",
-      "source_file": "seo-pages/places/germany/bamberg-dom.js",
-      "coordinates": {
-        "lat": 49.89092,
-        "lon": 10.88265
-      },
-      "parent_id": "de-bamberg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bamberger Dom sv. Petra a Jiřího",
-        "de": "Bamberger Dom St. Peter und St. Georg",
-        "en": "Bamberg Cathedral of St Peter and St George",
-        "es": "Catedral de Bamberg de San Pedro y San Jorge",
-        "fr": "Cathédrale de Bamberg Saints-Pierre-et-Georges",
-        "it": "Cattedrale di Bamberga dei Santi Pietro e Giorgio",
-        "nl": "Dom van Bamberg: Sint-Pieter en Sint-Joris"
-      },
-      "aliases": [
-        "Bamberger Dom",
-        "Bamberg Cathedral",
-        "Kaiserdom Bamberg"
-      ],
-      "sources": [
-        "https://www.domberg-bamberg.de/highlights/dom-st-peter-und-st-georg/",
-        "https://bamberger-dom.de/architektur/Romanik-und-Gotik/",
-        "https://whc.unesco.org/en/list/624/",
-        "https://www.unesco.de/staette/altstadt-von-bamberg/",
-        "https://commons.wikimedia.org/wiki/File:Bamberg-Dom-106-2013-gje.jpg"
-      ],
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "editorial_notes": "Samostatná památková landing page pro bamberský císařský dóm; lokální landmark cluster města Bamberg, nikoli globální síť měst. První dóm Jindřicha II. vysvěcen 1012, dnešní chrám vznikal po požáru 1185 přibližně 1200–1237; čtyři věže, Bamberský jezdec, císařská hrobka Jindřicha II. a Kunhuty od Tilmana Riemenschneidera, jediný zachovaný papežský hrob severně od Alp – Klement II. Reprezentativní bod 49.89092,10.88265, map zoom 17. Hero photo Bamberg-Dom-106-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje Domberg Bamberg, oficiální Dom Bamberg, UNESCO a Wikimedia Commons."
-    },
-    {
-      "id": "de-altes-rathaus-bamberg",
-      "name": "Altes Rathaus Bamberg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/altes-rathaus-bamberg",
-      "source_file": "seo-pages/places/germany/altes-rathaus-bamberg.js",
-      "coordinates": {
-        "lat": 49.89105,
-        "lon": 10.88677
-      },
-      "parent_id": "de-bamberg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stará radnice v Bamberku",
-        "de": "Altes Rathaus Bamberg",
-        "en": "Bamberg Old Town Hall",
-        "es": "Antiguo Ayuntamiento de Bamberg",
-        "fr": "Ancien hôtel de ville de Bamberg",
-        "it": "Antico Municipio di Bamberga",
-        "nl": "Oud stadhuis van Bamberg"
-      },
-      "aliases": [
-        "Altes Rathaus Bamberg",
-        "Bamberg Old Town Hall",
-        "Bamberger Rathaus"
-      ],
-      "sources": [
-        "https://www.visitbamberg.com/en/poi/old-town-hall/",
-        "https://www.stadt.bamberg.de/buergerinformationssystem/wicket/resource/org.apache.wicket.Application/doc227909.pdf",
-        "https://media.bamberg.info/timm_docs/pdf/downloads/imagebroschuere/bamberg-magazin.pdf",
-        "https://commons.wikimedia.org/wiki/File:00_3560_Bamberg_-_Altes_Rathaus.jpg"
-      ],
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "editorial_notes": "Samostatná památková landing page pro Altes Rathaus Bamberg, lokální landmark cluster města Bamberg, nikoli globální síť měst. Radnice je v Regnitz na umělém ostrově, místo doloženo od 14. století; propojení dvěma mosty; legenda o odmítnutém pozemku; stavební soubor s věží a Rottmeisterhäuschen; Johann Anwander vytvořil roku 1755 barokní fasádní fresky včetně iluzivní plastiky; sídlí zde Sammlung Ludwig s porcelánem a fajánsí. Souřadnice 49.89105,10.88677 zoom 17. Hero photo 00 3560 Bamberg - Altes Rathaus.jpg, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bamberg Tourismus, městská památková dokumentace, bamberg.info a Wikimedia Commons."
-    },
-    {
-      "id": "de-neue-residenz-bamberg",
-      "name": "Neue Residenz Bamberg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neue-residenz-bamberg",
-      "source_file": "seo-pages/places/germany/neue-residenz-bamberg.js",
-      "coordinates": {
-        "lat": 49.89115,
-        "lon": 10.88335
-      },
-      "parent_id": "de-bamberg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neue Residenz Bamberg",
-        "de": "Neue Residenz Bamberg",
-        "en": "Bamberg New Residence",
-        "es": "Nueva Residencia de Bamberg",
-        "fr": "Nouvelle Résidence de Bamberg",
-        "it": "Nuova Residenza di Bamberga",
-        "nl": "Nieuwe Residentie van Bamberg"
-      },
-      "aliases": [
-        "Neue Residenz Bamberg",
-        "New Residence Bamberg",
-        "Residenzmuseum Bamberg"
-      ],
-      "sources": [
-        "https://residenz-bamberg.de/englisch/residenz/index.htm",
-        "https://residenz-bamberg.de/englisch/tourist/index.htm",
-        "https://www.bamberg.info/poi/neue_residenz_bamberg-4663/",
-        "https://commons.wikimedia.org/wiki/File:2018_Bamberg_Neue_Residenz_1.jpg"
-      ],
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "editorial_notes": "Samostatná památková landing page pro Neue Residenz Bamberg, součást lokálního landmark clusteru města Bamberg, mimo globální evropskou síť měst. Barokní rezidence knížecích biskupů vznikala na přelomu 17. a 18. století; dnes zahrnuje přes 40 reprezentačních místností, Kaisersaal, knížecí apartmány, Staatsgalerie a Staatsbibliothek. Vnitřní nádvoří tvoří růžová zahrada s více než 4 000 růžemi, pavilonem a výhledem na historické město. Reprezentativní bod 49.89115,10.88335, map zoom 17. Hero photo 2018 Bamberg Neue Residenz 1.jpg, Klaus Bärwinkel, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bavarian Palace Administration, Bamberg Tourismus, Bamberg.info a Wikimedia Commons."
-    },
-    {
-      "id": "de-klein-venedig-bamberg",
-      "name": "Klein Venedig Bamberg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/klein-venedig-bamberg",
-      "source_file": "seo-pages/places/germany/klein-venedig-bamberg.js",
-      "coordinates": {
-        "lat": 49.8936,
-        "lon": 10.8824
-      },
-      "parent_id": "de-bamberg",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Klein Venedig Bamberg",
-        "de": "Klein Venedig Bamberg",
-        "en": "Little Venice Bamberg",
-        "es": "Pequeña Venecia de Bamberg",
-        "fr": "Petite Venise de Bamberg",
-        "it": "Piccola Venezia di Bamberga",
-        "nl": "Klein Venetië Bamberg"
-      },
-      "aliases": [
-        "Klein Venedig",
-        "Klein-Venedig Bamberg",
-        "Little Venice Bamberg",
-        "Bamberger Fischersiedlung",
-        "Fischerhäuser Klein Venedig"
-      ],
-      "sources": [
-        "https://www.bamberg.info/poi/little_venice-4650/",
-        "https://www.visitbamberg.com/en/poi/little-venice/",
-        "https://www.stadt.bamberg.de/buergerinformationssystem/wicket/resource/org.apache.wicket.Application/doc1093946.pdf",
-        "https://commons.wikimedia.org/wiki/File:Bamberg_klein_Venedig-20200421-RM-160802.jpg"
-      ],
-      "editorial_notes": "Samostatná památková landing page pro Klein Venedig, bývalou rybářskou osadu v bamberské Inselstadt, lokální landmark cluster města Bamberg a mimo globální evropskou síť měst. Důmřadí na Regnitz tvoří převážně historické hrázděné domy s drobnými zahradami a přístupy k řece; nejstarší části sahají do 15. století. Označení Klein Venedig se podle Bamberg Tourismus objevilo poprvé v tisku roku 1842. Nejlepší výhled je z protějšího nábřeží Am Leinritt, odkud míjejí domy také vyhlídkové lodě. Souřadnice reprezentativního bodu 49.8936,10.8824, zoom 17. Hero photo Bamberg klein Venedig-20200421-RM-160802.jpg, Reinhold Möller (Ermell), Wikimedia Commons, CC BY-SA 4.0. Zdroje Bamberg Tourismus, visit Bamberg, městská památková dokumentace a Wikimedia Commons."
-    },
-    {
-      "id": "de-schloss-weissenstein-pommersfelden",
-      "name": "Schloss Weißenstein Pommersfelden",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schloss-weissenstein-pommersfelden",
-      "source_file": "seo-pages/places/germany/schloss-weissenstein-pommersfelden.js",
-      "coordinates": {
-        "lat": 49.76274,
-        "lon": 10.82049
-      },
-      "parent_id": "de-bamberg",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schloss Weißenstein Pommersfelden",
-        "de": "Schloss Weißenstein Pommersfelden",
-        "en": "Weißenstein Palace Pommersfelden",
-        "es": "Palacio Weißenstein de Pommersfelden",
-        "fr": "Château de Weißenstein à Pommersfelden",
-        "it": "Palazzo Weißenstein a Pommersfelden",
-        "nl": "Schloss Weißenstein Pommersfelden"
-      },
-      "aliases": [
-        "Schloss Weißenstein",
-        "Schloss Weissenstein",
-        "Weißenstein Palace",
-        "Schloss Pommersfelden"
-      ],
-      "official_sources": [
-        "https://www.pommersfelden.de/schloss-weissenstein/",
-        "https://www.schoenborn.de/schloss-weissenstein/geschichte/",
-        "https://www.denkmalschutz.de/denkmal/Schloss-Pommersfelden.html"
-      ],
-      "editorial_notes": "Barokní tříkřídlý zámecký komplex s čestným dvorem a protilehlým Marstallem, vybudovaný v letech 1711–1718 pro Lothara Franze von Schönborn jako soukromá letní rezidence. Architektonický návrh spojil Johanna Dientzenhofera, Johanna Lukase von Hildebrandta a Maximiliana von Welsche. Reprezentativní bod 49.76274, 10.82049, map zoom 16. Hlavní fotografie 2017SchlossWeissensteinPommersfelden.jpg, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Zdroje obec Pommersfelden, rodina Schönborn a Deutsche Stiftung Denkmalschutz."
-    },
-    {
-      "id": "de-bayreuth",
-      "name": "Bayreuth",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bayreuth",
-      "source_file": "seo-pages/places/germany/bayreuth.js",
-      "coordinates": {
-        "lat": 49.9444,
-        "lon": 11.578
-      },
-      "parent_id": "de-oberfranken",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bayreuth",
-        "de": "Bayreuth",
-        "en": "Bayreuth",
-        "es": "Bayreuth",
-        "fr": "Bayreuth",
-        "it": "Bayreuth",
-        "nl": "Bayreuth"
-      },
-      "aliases": [
-        "Bayreuth",
-        "Bayreuth, Bavaria, Germany",
-        "Bayreuth, Upper Franconia"
-      ],
-      "sources": [
-        "https://www.bayreuth-tourismus.de/en/",
-        "https://www.bayreuth-tourismus.de/en/the-margravial-opera-house/",
-        "https://whc.unesco.org/en/list/1379",
-        "https://www.bayreuth-tourismus.de/en/places-of-interest/stage-set-for-margravine-wilhelmine/margravine-wilhelmine/",
-        "https://www.schloesser.bayern.de/englisch/palace/objects/bay_oper.htm",
-        "https://commons.wikimedia.org/wiki/File:Bayreuth,_Markgr%C3%A4fliches_Opernhaus_(1).jpg"
-      ],
-      "editorial_notes": "Samostatná městská landing page Bayreuth, hlavní městská destinace statutárního města Horních Frank (Bavorsko), globální evropská síť, nikoli lokální památková stránka. Město má markraběcí kulturní dědictví Wilhelminy Pruské (1709–1758), sestry Fridricha Velikého; Markgräfliches Opernhaus vznikl 1744–1748 podle Giuseppe a Carla Galli Bibienových pro svatební slavnosti její dcery a byl roku 2012 zapsán na UNESCO. Vnitřní dřevěné lóže, malované plátno a iluzivní výzdoba představují mimořádně zachovaný příklad barokního dvorského divadla. Nový zámek a zahrady připomínají rezidenční centrum; později si Bayreuth zvolil Richard Wagner pro Festspielhaus na Grüner Hügel. Mapa zaměřena na operní dům / historické centrum, reprezentativní souřadnice 49.9444,11.5780, zoom 16. Hero fotografie Markgräfliches Opernhaus (1).jpg, Palickap, Wikimedia Commons, CC BY 4.0. Zdroje Bayreuth Tourismus, UNESCO World Heritage Centre, Bayerische Schlösserverwaltung, Wikimedia Commons."
-    },
-    {
-      "id": "de-hofgarten-eremitage",
-      "name": "Hofgarten Eremitage",
-      "country_code": "DE",
-      "type": "historic_area",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/hofgarten-eremitage",
-      "source_file": "seo-pages/places/germany/hofgarten-eremitage.js",
-      "coordinates": {
-        "lat": 49.9574,
-        "lon": 11.6314
-      },
-      "parent_id": "de-bayreuth",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hofgarten Eremitage",
-        "de": "Hofgarten Eremitage",
-        "en": "Hermitage Court Garden",
-        "es": "Jardín de la Eremitage",
-        "fr": "Jardin de l’Eremitage",
-        "it": "Giardino dell’Eremitage",
-        "nl": "Eremitage Hofgarten"
-      },
-      "aliases": [
-        "Eremitage Bayreuth",
-        "Hofgarten Eremitage",
-        "Hermitage Bayreuth",
-        "Bayreuth Hermitage",
-        "Hermitage Court Garden"
-      ],
-      "sources": [
-        "https://www.schloss.bayern.de/deutsch/garten/objekte/bay_as.htm",
-        "https://www.bayreuth-tourismus.de/en/places-of-interest/stage-set-for-gardens-and-parks/hermitage/",
-        "https://www.bayreuth.de/markgraefliche-sehenswuerdigkeiten/eremitage-altes-schloss/",
-        "https://www.frankentourismus.de/poi/hofgarten_eremitage-2997/",
-        "https://commons.wikimedia.org/wiki/File:0690_Bayreuth_Eremitage_2016-09-03.jpg"
-      ],
-      "editorial_notes": "Lokální památková landing page pro Hofgarten Eremitage / Hermitage Bayreuth, historický zámecký park u Bayreuthu. Není samostatným městem a nesmí vstupovat do globální evropské nearest-eight sítě. Lokální cluster pod de-bayreuth, group bayreuth-landmarks, lokální památkový nearest-eight. Park začal jako dvorská poustevna roku 1715 kolem Starého zámku markraběte Georga Wilhelma; od 1735 jej markraběnka Wilhelmine rozšířila o boskety, aleje, grotty, vodní hry a romantické zahradní architektury. Ruinové divadlo a Dolní grotta 1743–1745; Nový zámek a Horní grotta 1749–1753; oranžerie a Sluneční chrám 1751. Konec 18. století přinesl krajinářskou úpravu, Wilhelmininy prvky zachovány. Park volně přístupný celý rok, vodní hry sezónně, Starý zámek s průvodcem. Souřadnice 49.9574,11.6314, zoom 16, orientační bod areálu. Fotografie 0690 Bayreuth Eremitage 2016-09-03.jpg, Albgoess, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bayerische Schlösserverwaltung, Bayreuth Tourismus, Stadt Bayreuth, FrankenTourismus a Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1455",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "bayreuth-landmarks"
-    },
-    {
-      "id": "de-markgraefliches-opernhaus-bayreuth",
-      "name": "Markgräfliches Opernhaus Bayreuth",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/markgraefliches-opernhaus-bayreuth",
-      "source_file": "seo-pages/places/germany/markgraefliches-opernhaus-bayreuth.js",
-      "coordinates": {
-        "lat": 49.944267,
-        "lon": 11.578863
-      },
-      "parent_id": "de-bayreuth",
-      "discovery_scope": "local_cluster",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Markgräfliches Opernhaus Bayreuth",
-        "de": "Markgräfliches Opernhaus Bayreuth",
-        "en": "Bayreuth Margravial Opera House",
-        "es": "Ópera de los Margraves de Bayreuth",
-        "fr": "Opéra des Margraves de Bayreuth",
-        "it": "Teatro dell’Opera dei Margravi di Bayreuth",
-        "nl": "Markgrafelijk Operahuis Bayreuth"
-      },
-      "aliases": [
-        "Markgräfliches Opernhaus",
-        "Margravial Opera House Bayreuth",
-        "Bayreuth Opera House"
-      ],
-      "sources": [
-        "https://whc.unesco.org/en/list/1379",
-        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/bay_oper.htm",
-        "https://www.unesco.de/staette/markgraefliches-opernhaus-bayreuth/",
-        "https://commons.wikimedia.org/wiki/File:Bayreuth,_Markgr%C3%A4fliches_Opernhaus_(1).jpg"
-      ],
-      "editorial_notes": "Samostatná památková landing page pro Markgräfliches Opernhaus v Bayreuthu. Lokální cluster pod městem de-bayreuth, discovery_scope local_cluster; nesmí vstupovat do globální evropské nearest-eight sítě. Souřadnice 49.944267, 11.578863 odpovídají poloze operního domu, mapový deep link zoom 17. Bavorské památkové stránky uvádějí stavbu 1744–1748 podle Giuseppe Galli Bibieny, pod vedením jeho syna Carla; zachované dřevěné lóže, malované plátno a iluzivní výzdoba, restaurace 2013–2018. UNESCO zápis 2012. Hero fotografie Bayreuth, Markgräfliches Opernhaus (1).jpg, Palickap, Wikimedia Commons, CC BY 4.0. Zdroje UNESCO World Heritage Centre, Bayerische Schlösserverwaltung, Deutsche UNESCO-Kommission, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1460",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "bayreuth-landmarks"
-    },
-    {
-      "id": "de-veste-coburg",
-      "name": "Veste Coburg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/veste-coburg",
-      "source_file": "seo-pages/places/germany/veste-coburg.js",
-      "coordinates": {
-        "lat": 50.263889,
-        "lon": 10.981389
-      },
-      "parent_id": "de-coburg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Veste Coburg",
-        "de": "Veste Coburg",
-        "en": "Veste Coburg",
-        "es": "Veste Coburg",
-        "fr": "Veste Coburg",
-        "it": "Veste Coburg",
-        "nl": "Veste Coburg"
-      },
-      "aliases": [
-        "Veste Coburg",
-        "Coburg Fortress",
-        "Festung Coburg",
-        "Fränkische Krone"
-      ],
-      "sources": [
-        "https://www.schloesser-coburg.de/deutsch/veste/index.htm",
-        "https://www.schloesser.bayern.de/deutsch/schloss/Objekte/co_veste.htm",
-        "https://www.coburg.de/coburg-erleben/sehenswuerdigkeiten/schloesser-veste/inhaltsseiten/veste.php",
-        "https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg",
-        "https://www.schloesser-coburg.de/englisch/veste/index.htm"
-      ],
-      "editorial_notes": "Samostatná památková destinace Coburgu; pevnost poprvé písemně doložená 1056, od 1353 Wettinové, významná reformace: pobyt Martina Luthera roku 1530 během Augšpurského říšského sněmu a práce na překladu Bible; rozšířená opevnění v dalších stoletích; romantická novogotická úprava v 19. století; od 1906 úpravy Bodo Ebhardta; dnes umělecké a kulturněhistorické sbírky coburských vévodů. Lokální landmark nearest-eight group pod městem de-coburg. Souřadnice 50.263889,10.981389, map zoom 17. Hero photo Coburg-Veste-20-2018-gje.jpg od Gerda Eichmanna, Wikimedia Commons CC BY-SA 4.0. Official English source added for multilingual fact verification.",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "de-schloss-ehrenburg",
-      "name": "Schloss Ehrenburg",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schloss-ehrenburg",
-      "source_file": "seo-pages/places/germany/schloss-ehrenburg.js",
-      "coordinates": {
-        "lat": 50.259038,
-        "lon": 10.96844
-      },
-      "parent_id": "de-coburg",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schloss Ehrenburg",
-        "de": "Schloss Ehrenburg",
-        "en": "Ehrenburg Palace",
-        "es": "Palacio Ehrenburg",
-        "fr": "Palais Ehrenburg",
-        "it": "Palazzo Ehrenburg",
-        "nl": "Schloss Ehrenburg"
-      },
-      "aliases": [
-        "Schloss Ehrenburg",
-        "Ehrenburg Palace",
-        "Ehrenburg Castle",
-        "Palais Ehrenburg"
-      ],
-      "sources": [
-        "https://www.schloesser-coburg.de/deutsch/ehrenburg/index.htm",
-        "https://www.schloesser-coburg.de/englisch/ehrenburg/index.htm",
-        "https://schloesser.bayern.de/deutsch/schloss/objekte/co_ehren.htm",
-        "https://commons.wikimedia.org/wiki/File:Coburg-Schlo%C3%9F-Ehrenburg.jpg"
-      ],
-      "editorial_notes": "Samostatná památková landing page Coburgu, bývalá vévodská městská rezidence postavená na místě zrušeného františkánského kláštera od roku 1543, dokončená 1547; podle tradice ji císař Karel V. pojmenoval Ehrenburg kvůli stavbě bez robotních povinností. Po požáru následovala od 1690 barokní přestavba s bohatými štuky, Hofkirche a Riesensaal. V letech 1810–1841 získala novogotickou fasádu spojovanou s Karlem Friedrichem Schinkelem a klasicistní interiéry. Dynastická historie Sachsen-Coburg und Gotha a vazby na evropské královské dvory, návštěvy královny Viktorie. Lokální landmark nearest-eight group pod městem de-coburg; nesmí být zařazena do globální evropské nearest-eight sítě. Souřadnice 50.259038,10.968440, map zoom 17. Hero photo Coburg-Schloß-Ehrenburg.jpg; local nearest-eight relation includes Veste Coburg, Störfix, Wikimedia Commons CC BY-SA 3.0 DE. Zdroje Bayerische Schlösserverwaltung, Schloss Ehrenburg official site, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1477",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ],
   "version": 1274
