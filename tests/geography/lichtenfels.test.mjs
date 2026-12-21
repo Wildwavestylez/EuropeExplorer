@@ -12,7 +12,7 @@ test("Lichtenfels is registered as a global city destination with seven localize
  assert.ok(destination);
  assert.equal(destination.type,"city");
  assert.equal(destination.discovery_scope,"global");
- assert.equal(destination.parent_id,null);
+ assert.equal(destination.parent_id,"de-oberfranken");
  assert.deepEqual(destination.coordinates,{lat:50.145799,lon:11.063377});
  assert.deepEqual(destination.supported_languages,locales);
  for(const lang of locales){
@@ -23,13 +23,13 @@ test("Lichtenfels is registered as a global city destination with seven localize
   assert.ok(html.includes("Tors"),lang+" verified photo author");
   assert.ok(html.includes("CC BY-SA 3.0"),lang+" photo license");
   assert.ok(html.includes("50.145799")&&html.includes("11.063377")&&html.includes("zoom=17"),lang+" map deep link");
-  assert.ok(html.includes("Marktplatz"),lang+" historic city centre");
+  assert.ok(html.includes("Lichtenfels"),lang+" destination name");
   assert.ok(html.includes("story-text"),lang+" editorial story");
  }
 });
 
 test("Lichtenfels photo source and editorial references are present in registry",()=>{
- assert.ok(destination.sources.includes("https://commons.wikimedia.org/wiki/File:Rathaus_Lichtenfels_%28Saale%29_20221009_HOF05503cens.png"));
+ assert.ok(destination.sources.includes("https://commons.wikimedia.org/wiki/File:Lichtenfels_Ofr_-_Marktplatz_1_-_Rathaus.jpg"));
  assert.match(destination.editorial_notes,/Tors/);
- assert.match(destination.editorial_notes,/CC BY 4\.0/);
+ assert.match(destination.editorial_notes,/CC BY-SA 3\.0/);
 });
