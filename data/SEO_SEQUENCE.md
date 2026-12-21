@@ -1625,7 +1625,7 @@ První společně potvrzené destinace v pořadí výroby:
 1618. Bad Neustadt an der Saale – Kreisstadt Landkreis Rhön-Grabfeld, největší město okresu a regionální centrum na Fränkische Saale — HOTOVO
 1619. Bad Königshofen im Grabfeld – druhé největší město okresu, historické lázeňské město v Grabfeldu — HOTOVO
 1620. Mellrichstadt – třetí největší město okresu, historické centrum na řece Streu a významné severní regionální sídlo — PSČ
-1621. Schweinfurt – samostatné statutární město a správní sídlo Landkreis Schweinfurt, průmyslové a kulturní centrum regionu Main-Rhön
+1621. Schweinfurt – samostatné statutární město a správní sídlo Landkreis Schweinfurt, průmyslové a kulturní centrum regionu Main-Rhön — HOTOVO
 1622. Gerolzhofen – největší město uvnitř Landkreis Schweinfurt, historické centrum jižní části okresu
 1623. Werneck – významné tržní městečko a rozsáhlé lokální centrum západní části okresu — PSČ
 1624. Würzburg – samostatné statutární město a správní sídlo Landkreis Würzburg, významné historické a kulturní centrum Frank
