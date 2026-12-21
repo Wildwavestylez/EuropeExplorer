@@ -1,5 +1,5 @@
 {
-  "registry_version": 1356,
+  "registry_version": 1357,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56503,6 +56503,58 @@
         "https://commons.wikimedia.org/wiki/File:Volkach-06-Marktplatz-2007-gje.jpg"
       ],
       "editorial_notes": "Volkach, Stadt im Landkreis Kitzingen in Unterfranken, historisches Zentrum der fränkischen Weinregion Mainschleife. Erster urkundlicher Nachweis 906, 1258 als Stadt erwähnt; 1406 Marktrecht, 1432 Blutgerichtsbarkeit. Historisches Rathaus am Marktplatz 1544 errichtet, Renaissancegiebel und Fachwerk-Verkünd-Erker; Marktbrunnen mittelalterliche Wurzeln, heutige Madonnenfigur um 1720. Volkacher Salbuch von Niklas Brobst 1504, reich illustrierte Rechts- und Alltagschronik. Wallfahrtskirche Maria im Weingarten erstmals 1158 erwähnt; berühmte Rosenkranzmadonna Tilman Riemenschneider 1524. Main loop vineyard landscape, historic old town and wine heritage. Representative historic center coordinates near Rathaus/Marktplatz 49.8657,10.2257 zoom 17. Hero photo Volkach-06-Marktplatz-2007-gje.jpg by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Volkach Stadtbummel and ISEK chronology; FrankenTourismus Volkach; Museum Barockscheune history; official Volkach Maria im Weingarten page; Commons image page."
+    },
+    {
+      "id": "de-karlstadt",
+      "name": "Karlstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/karlstadt",
+      "source_file": "seo-pages/places/germany/karlstadt.js",
+      "coordinates": {
+        "lat": 49.96145,
+        "lon": 9.76463
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlstadt",
+        "de": "Karlstadt",
+        "en": "Karlstadt",
+        "es": "Karlstadt",
+        "fr": "Karlstadt",
+        "it": "Karlstadt",
+        "nl": "Karlstadt"
+      },
+      "aliases": [
+        "Karlstadt",
+        "Karlstadt am Main",
+        "Karlstadt, Main-Spessart",
+        "Karlstadt, Unterfranken",
+        "Karlstadt, Bayern"
+      ],
+      "sources": [
+        "https://www.karlstadt.de/seite/de/kreisstadt/162/-/Stadtgeschichte.html",
+        "https://www.karlstadt.de/seite/de/kreisstadt/163/-/Stadtgruendung.html",
+        "https://www.main-spessart.de/landkreis/staedte-maerkte--gemeinden/10320.Stadt-Karlstadt.html",
+        "https://www.wir-entdecken-bayern.de/touren/historisches-karlstadt-204824",
+        "https://commons.wikimedia.org/wiki/File:Karlstadt,_Marktplatz_1,_Rathaus_20170312_001.jpg"
+      ],
+      "editorial_notes": "Karlstadt am Main, Kreisstadt im Landkreis Main-Spessart in Unterfranken. Gründung durch Würzburger Bischof Konrad von Querfurt um 1198–1202 als befestigte Stadt. Regelmäßiger schachbrettartiger Staufer-Grundriss bis heute in Altstadt erhalten; Stadtbefestigung 1304 fertig. Gotisches Rathaus am Marktplatz von 1422, St. Andreas mit romanischem Westturm und gotischem Hallenbau. Im Bauernkrieg 1525 Karlsburg am gegenüberliegenden Mainufer zerstört; Burgruine heute Aussicht über Altstadt und Maintal. Weinbau, historischer Ortskern und Mainlandschaft. Zentrum am Rathaus/Marktplatz 49.96145,9.76463 zoom 17. Hero photo Karlstadt, Marktplatz 1, Rathaus 20170312 001.jpg by Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Karlstadt Stadtgeschichte/Stadtgründung; Landkreis Main-Spessart city profile; DB Regio Bayern tour; Commons image page."
     }
   ],
   "version": 1279
