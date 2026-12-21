@@ -145,7 +145,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
         }
         // Adding a new page's shared-contract record should test that page only.
         // A shared contract edit without an identifiable destination remains a full audit.
-        if (!focusedContractFound) contractSlugs.add('*')
+        if (!focusedContractFound && destinationRouteChanges.length === 0) contractSlugs.add('*')
       } else if (name === 'selector.test.mjs') {
         add(name)
         runBuild = true
