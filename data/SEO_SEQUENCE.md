@@ -1466,7 +1466,7 @@ První společně potvrzené destinace v pořadí výroby:
 1457. St. Georgen Bayreuth – samostatná SEO podstránka barokní městské čtvrti s Ordenskirche, Matrosengasse a dochovanou urbanistickou strukturou — PSČ
 1458. Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou — PSČ
 1459. Felsengarten Sanspareil – celoročně volně přístupná historická skalní zahrada s bizarními skalními útvary, jeskyněmi a romantickým zahradním divadlem — PSČ
-1460. Markgräfliches Opernhaus Bayreuth – samostatná SEO podstránka města Bayreuth; mimořádně zachovalé barokní dvorní divadlo zapsané na seznam UNESCO World Heritage v roce 2012
+1460. Markgräfliches Opernhaus Bayreuth – samostatná SEO podstránka města Bayreuth; mimořádně zachovalé barokní dvorní divadlo zapsané na seznam UNESCO World Heritage v roce 2012 — HOTOVO
 1461. Bad Berneck im Fichtelgebirge – historické lázeňské město s kolonádami, lázeňskými parky a hradními zříceninami — PSČ
 1462. Betzenstein – malé historické město s městskou branou, věžemi a pozůstatky středověkého opevnění — PSČ
 1463. Creußen – historické město proslulé tradiční kameninou a dochovaným městským jádrem — PSČ
