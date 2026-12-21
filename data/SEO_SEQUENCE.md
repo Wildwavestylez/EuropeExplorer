@@ -1653,7 +1653,7 @@ První společně potvrzené destinace v pořadí výroby:
 1646. Sonthofen – Kreisstadt Landkreis Oberallgäu, alpské město a správní centrum jižního Allgäu — HOTOVO
 1647. Immenstadt im Allgäu – druhé největší město okresu, historické centrum u jezera Großer Alpsee a brána do alpské krajiny — HOTOVO
 1648. Oberstdorf – významná alpská turistická destinace, horské středisko a centrum pěší turistiky i zimních sportů — PSČ
-1649. Marktoberdorf – Kreisstadt Landkreis Ostallgäu a největší město regionu, správní a hospodářské centrum podhůří Allgäu
+1649. Marktoberdorf – Kreisstadt Landkreis Ostallgäu a největší město regionu, správní a hospodářské centrum podhůří Allgäu — HOTOVO
 1650. Füssen – historické město na Lechu, turistické centrum Königswinkelu u Alp a významná destinace s historickým jádrem
 1651. Buchloe – třetí největší město okresu, významný železniční uzel a regionální centrum severního Ostallgäu — PSČ
 1652. Schloss Neuschwanstein – světově proslulý pohádkový zámek u Schwangau, ikonická bavorská památka a hlavní turistický cíl Ostallgäu
