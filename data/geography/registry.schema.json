@@ -255,6 +255,15 @@
             },
             "uniqueItems": true,
             "description": "Optional legacy language list retained in some destination records; supported_languages remains the canonical required field."
+          },
+          "official_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "uniqueItems": true,
+            "description": "Optional authoritative URLs specifically identified as official destination sources."
           }
         },
         "allOf": [
