@@ -289,19 +289,26 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
 
     if (file === 'seo-pages/_lib/local-relations-loader.js') {
       add('local-landmark-discovery.test.mjs')
-      add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
       continue
     }
 
-    if (file === 'seo-pages/_lib/local-cluster-discovery.js' || file === 'seo-pages/places/_middleware.js') {
+    if (file === 'seo-pages/_lib/local-cluster-discovery.js') {
+      add('local-landmark-discovery.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('local landmark renderer changed; validate isolated local navigation and production build')
+      continue
+    }
+
+    if (file === 'seo-pages/places/_middleware.js') {
       add('local-landmark-discovery.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
-      reasons.push('local city-cluster renderer changed; validating global/local navigation and production build')
+      reasons.push('shared Pages middleware changed; validate global and local discovery integration')
       continue
     }
 

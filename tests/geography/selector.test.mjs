@@ -213,8 +213,9 @@ test("Pantheon route selects its focused localized landing-page test", () => {
 
 test("local-cluster renderer and Rome hub use targeted navigation tests", () => {
   const localRenderer = selectTestPlan(['seo-pages/_lib/local-cluster-discovery.js'])
-  assert.ok(localRenderer.tests.includes('destination-discovery.test.mjs'))
-  assert.ok(localRenderer.tests.includes('pages-functions-relations.test.mjs'))
+  assert.ok(localRenderer.tests.includes('local-landmark-discovery.test.mjs'))
+  assert.equal(localRenderer.tests.includes('destination-discovery.test.mjs'), false)
+  assert.equal(localRenderer.tests.includes('pages-functions-relations.test.mjs'), false)
   assert.equal(localRenderer.runFullGeography, false)
   assert.equal(localRenderer.runBuild, true)
 
