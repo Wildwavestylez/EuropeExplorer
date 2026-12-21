@@ -3,12 +3,44 @@
   "locales": {
     "cs": [
       {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg u Kulmbachu",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       },
       {
         "id": "de-neustadt-an-der-waldnaab",
@@ -33,48 +65,48 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 50
-      },
-      {
-        "id": "de-weiden",
-        "name": "Weiden in der Oberpfalz",
-        "route": "/places/germany/weiden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-tirschenreuth",
-        "name": "Tirschenreuth",
-        "route": "/places/germany/tirschenreuth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 56
       }
     ],
     "de": [
       {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       },
       {
         "id": "de-neustadt-an-der-waldnaab",
@@ -99,48 +131,48 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 50
-      },
-      {
-        "id": "de-weiden",
-        "name": "Weiden in der Oberpfalz",
-        "route": "/places/germany/weiden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "cz-as",
-        "name": "Asch",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-tirschenreuth",
-        "name": "Tirschenreuth",
-        "route": "/places/germany/tirschenreuth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 56
       }
     ],
     "en": [
       {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg Castle, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       },
       {
         "id": "de-neustadt-an-der-waldnaab",
@@ -165,48 +197,48 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 50
-      },
-      {
-        "id": "de-weiden",
-        "name": "Weiden in the Upper Palatinate",
-        "route": "/places/germany/weiden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-tirschenreuth",
-        "name": "Tirschenreuth",
-        "route": "/places/germany/tirschenreuth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 56
       }
     ],
     "es": [
       {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Castillo de Plassenburg, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       },
       {
         "id": "de-neustadt-an-der-waldnaab",
@@ -231,48 +263,48 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 50
-      },
-      {
-        "id": "de-weiden",
-        "name": "Weiden in el Alto Palatinado",
-        "route": "/places/germany/weiden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-tirschenreuth",
-        "name": "Tirschenreuth",
-        "route": "/places/germany/tirschenreuth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 56
       }
     ],
     "fr": [
       {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Château de Plassenburg, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       },
       {
         "id": "de-neustadt-an-der-waldnaab",
@@ -297,48 +329,48 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 50
-      },
-      {
-        "id": "de-weiden",
-        "name": "Weiden dans le Haut-Palatinat",
-        "route": "/places/germany/weiden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-tirschenreuth",
-        "name": "Tirschenreuth",
-        "route": "/places/germany/tirschenreuth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "de-coburg",
-        "name": "Cobourg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 56
       }
     ],
     "it": [
       {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Castello di Plassenburg, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       },
       {
         "id": "de-neustadt-an-der-waldnaab",
@@ -363,48 +395,48 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 50
-      },
-      {
-        "id": "de-weiden",
-        "name": "Weiden nell'Alto Palatinato",
-        "route": "/places/germany/weiden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-tirschenreuth",
-        "name": "Tirschenreuth",
-        "route": "/places/germany/tirschenreuth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburgo",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 56
       }
     ],
     "nl": [
       {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg bij Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       },
       {
         "id": "de-neustadt-an-der-waldnaab",
@@ -429,38 +461,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 50
-      },
-      {
-        "id": "de-weiden",
-        "name": "Weiden in Opper-Palts",
-        "route": "/places/germany/weiden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "cz-as",
-        "name": "Aš",
-        "route": "/places/czechia/as",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 54
-      },
-      {
-        "id": "de-tirschenreuth",
-        "name": "Tirschenreuth",
-        "route": "/places/germany/tirschenreuth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 55
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 56
       }
     ]
   }

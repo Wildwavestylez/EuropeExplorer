@@ -1,0 +1,135 @@
+{
+  "cell_id": "140-191",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-hof",
+      "name": "Hof",
+      "route": "/places/germany/hof",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3218,
+        "lon": 11.9184
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hof",
+        "de": "Hof",
+        "en": "Hof",
+        "es": "Hof",
+        "fr": "Hof",
+        "it": "Hof",
+        "nl": "Hof"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-kronach",
+      "name": "Kronach",
+      "route": "/places/germany/kronach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.239,
+        "lon": 11.326
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kronach",
+        "de": "Kronach",
+        "en": "Kronach",
+        "es": "Kronach",
+        "fr": "Kronach",
+        "it": "Kronach",
+        "nl": "Kronach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-kulmbach",
+      "name": "Kulmbach",
+      "route": "/places/germany/kulmbach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1088,
+        "lon": 11.4558
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kulmbach",
+        "de": "Kulmbach",
+        "en": "Kulmbach",
+        "es": "Kulmbach",
+        "fr": "Kulmbach",
+        "it": "Kulmbach",
+        "nl": "Kulmbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-plassenburg-kulmbach",
+      "name": "Plassenburg Kulmbach",
+      "route": "/places/germany/plassenburg-kulmbach",
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.1057,
+        "lon": 11.4508
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plassenburg u Kulmbachu",
+        "de": "Plassenburg Kulmbach",
+        "en": "Plassenburg Castle, Kulmbach",
+        "es": "Castillo de Plassenburg, Kulmbach",
+        "fr": "Château de Plassenburg, Kulmbach",
+        "it": "Castello di Plassenburg, Kulmbach",
+        "nl": "Plassenburg bij Kulmbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

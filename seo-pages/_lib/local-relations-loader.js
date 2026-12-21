@@ -87,6 +87,7 @@ const loaders = {
   "de-bamberg-dom": () => import("../../data/geography/local-relations/de-bamberg-dom.json", { with: { type: "json" } }),
   "de-befreiungshalle-kelheim": () => import("../../data/geography/local-relations/de-befreiungshalle-kelheim.json", { with: { type: "json" } }),
   "de-burg-zu-burghausen": () => import("../../data/geography/local-relations/de-burg-zu-burghausen.json", { with: { type: "json" } }),
+  "de-festung-rosenberg": () => import("../../data/geography/local-relations/de-festung-rosenberg.json", { with: { type: "json" } }),
   "de-fraueninsel-frauenwoerth": () => import("../../data/geography/local-relations/de-fraueninsel-frauenwoerth.json", { with: { type: "json" } }),
   "de-hofgarten-eremitage": () => import("../../data/geography/local-relations/de-hofgarten-eremitage.json", { with: { type: "json" } }),
   "de-klein-venedig-bamberg": () => import("../../data/geography/local-relations/de-klein-venedig-bamberg.json", { with: { type: "json" } }),

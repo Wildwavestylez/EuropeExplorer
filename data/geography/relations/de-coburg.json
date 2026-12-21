@@ -3,6 +3,30 @@
   "locales": {
     "cs": [
       {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg u Kulmbachu",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-bamberg",
         "name": "Bamberg",
         "route": "/places/germany/bamberg",
@@ -25,6 +49,14 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 60
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
       },
       {
         "id": "cz-as",
@@ -33,41 +65,33 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 88
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 100
-      },
-      {
-        "id": "de-sulzbach-rosenberg",
-        "name": "Sulzbach-Rosenberg",
-        "route": "/places/germany/sulzbach-rosenberg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 101
-      },
-      {
-        "id": "cz-cheb",
-        "name": "Cheb",
-        "route": "/places/czechia/cheb",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 102
-      },
-      {
-        "id": "de-neustadt-an-der-waldnaab",
-        "name": "Neustadt an der Waldnaab",
-        "route": "/places/germany/neustadt-an-der-waldnaab",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 105
       }
     ],
     "de": [
+      {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
       {
         "id": "de-bamberg",
         "name": "Bamberg",
@@ -91,6 +115,14 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 60
+      },
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
       },
       {
         "id": "cz-as",
@@ -99,42 +131,34 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 88
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Franzensbad",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 100
-      },
-      {
-        "id": "de-sulzbach-rosenberg",
-        "name": "Sulzbach-Rosenberg",
-        "route": "/places/germany/sulzbach-rosenberg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 101
-      },
-      {
-        "id": "cz-cheb",
-        "name": "Cheb",
-        "route": "/places/czechia/cheb",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 102
-      },
-      {
-        "id": "de-neustadt-an-der-waldnaab",
-        "name": "Neustadt an der Waldnaab",
-        "route": "/places/germany/neustadt-an-der-waldnaab",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 105
       }
     ],
     "en": [
       {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg Castle, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-bamberg",
         "name": "Bamberg",
         "route": "/places/germany/bamberg",
@@ -159,48 +183,48 @@
         "distance_km": 60
       },
       {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
         "id": "cz-as",
         "name": "Aš",
         "route": "/places/czechia/as",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 88
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 100
-      },
-      {
-        "id": "de-sulzbach-rosenberg",
-        "name": "Sulzbach-Rosenberg",
-        "route": "/places/germany/sulzbach-rosenberg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 101
-      },
-      {
-        "id": "cz-cheb",
-        "name": "Cheb",
-        "route": "/places/czechia/cheb",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 102
-      },
-      {
-        "id": "de-neustadt-an-der-waldnaab",
-        "name": "Neustadt an der Waldnaab",
-        "route": "/places/germany/neustadt-an-der-waldnaab",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 105
       }
     ],
     "es": [
       {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Castillo de Plassenburg, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-bamberg",
         "name": "Bamberg",
         "route": "/places/germany/bamberg",
@@ -225,48 +249,48 @@
         "distance_km": 60
       },
       {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
         "id": "cz-as",
         "name": "Aš",
         "route": "/places/czechia/as",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 88
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 100
-      },
-      {
-        "id": "de-sulzbach-rosenberg",
-        "name": "Sulzbach-Rosenberg",
-        "route": "/places/germany/sulzbach-rosenberg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 101
-      },
-      {
-        "id": "cz-cheb",
-        "name": "Cheb",
-        "route": "/places/czechia/cheb",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 102
-      },
-      {
-        "id": "de-neustadt-an-der-waldnaab",
-        "name": "Neustadt an der Waldnaab",
-        "route": "/places/germany/neustadt-an-der-waldnaab",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 105
       }
     ],
     "fr": [
       {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Château de Plassenburg, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-bamberg",
         "name": "Bamberg",
         "route": "/places/germany/bamberg",
@@ -291,48 +315,48 @@
         "distance_km": 60
       },
       {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
         "id": "cz-as",
         "name": "Aš",
         "route": "/places/czechia/as",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 88
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 100
-      },
-      {
-        "id": "de-sulzbach-rosenberg",
-        "name": "Sulzbach-Rosenberg",
-        "route": "/places/germany/sulzbach-rosenberg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 101
-      },
-      {
-        "id": "cz-cheb",
-        "name": "Cheb",
-        "route": "/places/czechia/cheb",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 102
-      },
-      {
-        "id": "de-neustadt-an-der-waldnaab",
-        "name": "Neustadt an der Waldnaab",
-        "route": "/places/germany/neustadt-an-der-waldnaab",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 105
       }
     ],
     "it": [
       {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Castello di Plassenburg, Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-bamberg",
         "name": "Bamberg",
         "route": "/places/germany/bamberg",
@@ -357,48 +381,48 @@
         "distance_km": 60
       },
       {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
         "id": "cz-as",
         "name": "Aš",
         "route": "/places/czechia/as",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 88
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 100
-      },
-      {
-        "id": "de-sulzbach-rosenberg",
-        "name": "Sulzbach-Rosenberg",
-        "route": "/places/germany/sulzbach-rosenberg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 101
-      },
-      {
-        "id": "cz-cheb",
-        "name": "Cheb",
-        "route": "/places/czechia/cheb",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 102
-      },
-      {
-        "id": "de-neustadt-an-der-waldnaab",
-        "name": "Neustadt an der Waldnaab",
-        "route": "/places/germany/neustadt-an-der-waldnaab",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 105
       }
     ],
     "nl": [
       {
+        "id": "de-kronach",
+        "name": "Kronach",
+        "route": "/places/germany/kronach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-plassenburg-kulmbach",
+        "name": "Plassenburg bij Kulmbach",
+        "route": "/places/germany/plassenburg-kulmbach",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "de-kulmbach",
+        "name": "Kulmbach",
+        "route": "/places/germany/kulmbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
         "id": "de-bamberg",
         "name": "Bamberg",
         "route": "/places/germany/bamberg",
@@ -423,44 +447,20 @@
         "distance_km": 60
       },
       {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
         "id": "cz-as",
         "name": "Aš",
         "route": "/places/czechia/as",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 88
-      },
-      {
-        "id": "cz-frantiskovy-lazne",
-        "name": "Františkovy Lázně",
-        "route": "/places/czechia/frantiskovy-lazne",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 100
-      },
-      {
-        "id": "de-sulzbach-rosenberg",
-        "name": "Sulzbach-Rosenberg",
-        "route": "/places/germany/sulzbach-rosenberg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 101
-      },
-      {
-        "id": "cz-cheb",
-        "name": "Cheb",
-        "route": "/places/czechia/cheb",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 102
-      },
-      {
-        "id": "de-neustadt-an-der-waldnaab",
-        "name": "Neustadt an der Waldnaab",
-        "route": "/places/germany/neustadt-an-der-waldnaab",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 105
       }
     ]
   }
