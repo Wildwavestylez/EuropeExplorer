@@ -71,7 +71,9 @@ function validateHtml(html, destination, lang, route) {
     } else {
       validationWarnings.push('STATIC SEO: local nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
     }
-  } else {
+  } else if (destination.discovery_scope !== 'local_cluster') {
+    // Local-cluster pages intentionally render their local discovery cards only;
+    // don't require the global nearest-eight section for their unrelated shard.
     const relationFile = path.join(RELATIONS, destination.id + '.json')
     if (fs.existsSync(relationFile)) {
       const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
