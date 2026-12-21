@@ -1,5 +1,5 @@
 {
-  "registry_version": 1342,
+  "registry_version": 1343,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55778,6 +55778,62 @@
         "https://commons.wikimedia.org/wiki/File:Lauf_an_der_Pegnitz-Wenzelschloss_DSC2657.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, okresní město Nürnberger Land v Mittelfranken, globální scope. Pegnitz rychlým proudem poháněla mlýny, hamry a řemesla; město leželo na Zlaté cestě z Norimberku do Prahy. Lauf získal městská práva 1355; území 1353 připadlo Karlu IV., který na říčním ostrově nechal 1356–1360 postavit Wenzelburg. Wappensaal obsahuje více než 100 kolorovaných reliéfních erbů českého království, významný doklad středověké heraldiky. Historický Marktplatz z 13. století s volně stojící starou radnicí, Hersbruck a Nürnberger Tor, domy 16.–17. století, podzemní Felsenkeller, Industriemuseum a Reichel'sche Schleifermühle/Hammermühle. Mapa: reprezentativní střed historického Marktplatz/Wenzelburg, 49.5100,11.2823 zoom 16. Hero fotografie Wenzelburg od Rainer Halama, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Lauf, Stadtführer, Kultourpfad Franken, Wikimedia Commons."
+    },
+    {
+      "id": "de-nuernberg",
+      "name": "Nürnberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/nuernberg",
+      "source_file": "seo-pages/places/germany/nuernberg.js",
+      "coordinates": {
+        "lat": 49.4521,
+        "lon": 11.0767
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Norimberk",
+        "de": "Nürnberg",
+        "en": "Nuremberg",
+        "es": "Núremberg",
+        "fr": "Nuremberg",
+        "it": "Norimberga",
+        "nl": "Neurenberg"
+      },
+      "aliases": [
+        "Nürnberg",
+        "Nuremberg",
+        "Norimberk",
+        "Núremberg",
+        "Norimberga",
+        "Neurenberg",
+        "Nuremberg, Bavaria",
+        "Nuremberg, Germany"
+      ],
+      "sources": [
+        "https://www.nuernberg.de/internet/stadtarchiv/stadtgeschichte.html",
+        "https://www.nuernberg.de/internet/stadtportal/stadtgeschichte.html",
+        "https://tourismus.nuernberg.de/en/discover/places-of-interest/kaiserburg-imperial-castle/",
+        "https://tourismus.nuernberg.de/en/discover/",
+        "https://tourismus.nuernberg.de/en/guidedtours/tour-on-your-own-walk-through-the-old-town/",
+        "https://commons.wikimedia.org/wiki/File:Nuremberg,_Hauptmarkt_and_Frauenkirche_4670.jpg"
+      ],
+      "editorial_notes": "Významná samostatná městská destinace a metropole Středních Frank, globální scope, tier 1. První písemná zmínka 1050; císařský hrad a význam ve Svaté říši římské, Zlatá bula 1356 určovala první Reichstag nově zvoleného krále v Norimberku; říšské insignie zde 1424–1796. Kulturní a obchodní rozkvět 15.–16. století, Albrecht Dürer, Veit Stoß, Adam Kraft; první německá železnice Adler Nürnberg–Fürth 1835. Nacistické sjezdy a rasové zákony; Norimberské procesy po WWII, zničení a citlivá rekonstrukce starého města. Kaiserburg, Hauptmarkt/Frauenkirche, St. Lorenz, Dürerhaus, Germanisches Nationalmuseum, Pegnitz. Map focus Hauptmarkt/Frauenkirche, 49.4521,11.0767, zoom 16. Hero photo Hauptmarkt and Frauenkirche by Hubertl, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadtarchiv Nürnberg Stadtgeschichte, official tourism Nuremberg Kaiserburg/Old Town/Discover, Wikimedia Commons photo."
     }
   ],
   "version": 1277
