@@ -8,11 +8,11 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/salzburg'
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Oberndorf_Stille_Nacht_Kapelle.JPG/960px-Oberndorf_Stille_Nacht_Kapelle.JPG",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Oberndorf_Stille_Nacht_Kapelle.JPG",
-  "author": "Peter g at szg",
-  "license": "CC BY-SA 3.0 AT",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf%20bei%20Salzburg.JPG?width=1280",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG",
+  "author": "Werner100359",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
   "width": 960,
   "height": 1280
 }
