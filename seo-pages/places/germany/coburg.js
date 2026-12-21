@@ -5,7 +5,7 @@ const SLUG='/places/germany/coburg'
 const DESTINATION_ID='de-coburg'
 const CENTER={lat:'50.2597',lon:'10.9639',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Altes%20Rathaus%2C%20Bamberg.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Altes_Rathaus%2C_Bamberg.jpg","author":"Chhelp","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Coburg-Veste-20-2018-gje.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg","author":"Gerd Eichmann","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION_PATH='/places/germany/oberfranken'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
