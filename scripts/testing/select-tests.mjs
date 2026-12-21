@@ -458,7 +458,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     }
 
     if (file.startsWith('seo-pages/places/') && file.endsWith('.js')) {
-      const route = file.match(/^seo-pages\\/places\\/([^/]+)\\/(.+)\\.js$/)
+      const route = file.match(/^seo-pages\/places\/([^/]+)\/(.+)\.js$/)
       if (route) {
         const [, country, routeSlug] = route
         const candidates = [
