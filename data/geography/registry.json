@@ -1,5 +1,5 @@
 {
-  "registry_version": 1326,
+  "registry_version": 1327,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54993,6 +54993,57 @@
         "https://commons.wikimedia.org/wiki/File:KlosterBanz.jpg"
       ],
       "editorial_notes": "Samostatná historická památka a bývalé benediktinské opatství nad údolím Mohanu, lokální landmark cluster Bad Staffelstein, nikoli globální městská destinace. Původně hrad, kolem 1070 převeden na benediktinské opatství. Barokní přestavba spojena s Leonhardem a Johannem Dientzenhoferovými a Balthasarem Neumannem; klášterní kostel, reprezentativní prostory a výrazné schodiště. Po sekularizaci 1814 majetek bavorského vévody Wilhelma, přeměna na sídlo a sbírky historické, paleontologické a orientální. Od 1978 vlastnictví Hanns-Seidel-Stiftung, vzdělávací a konferenční centrum, muzeum. Reprezentativní bod 50.13345,11.00010, zoom 16. Hero photo: KlosterBanz.jpg, MaxEmanuel, Wikimedia Commons, CC0 1.0. Zdroje: Hanns-Seidel-Stiftung, Frankenweg, Film Commission Bayern, Wikimedia Commons."
+    },
+    {
+      "id": "de-wunsiedel",
+      "name": "Wunsiedel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wunsiedel",
+      "source_file": "seo-pages/places/germany/wunsiedel.js",
+      "coordinates": {
+        "lat": 50.038,
+        "lon": 12.00423
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wunsiedel",
+        "de": "Wunsiedel",
+        "en": "Wunsiedel",
+        "es": "Wunsiedel",
+        "fr": "Wunsiedel",
+        "it": "Wunsiedel",
+        "nl": "Wunsiedel"
+      },
+      "aliases": [
+        "Wunsiedel im Fichtelgebirge",
+        "Wunsiedel, Bavaria",
+        "Wunsiedel, Upper Franconia"
+      ],
+      "sources": [
+        "https://www.wunsiedel.de/seite/827410/historie-der-stadt",
+        "https://www.wunsiedel.de/seite/828274/historischer-stadtrundgang.html",
+        "https://www.wunsiedel.de/seite/828276/wunsiedel-und-jean-paul.html",
+        "https://www.frankentourismus.de/orte/wunsiedel-511/karte/",
+        "https://www.literaturportal-bayern.de/themen?id=1288&task=lpbtheme.default",
+        "https://commons.wikimedia.org/wiki/File:Wunsiedel,_Markt_1-001.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt im Fichtelgebirge am Rösla-Tal, unterhalb der Kösseine. Erstnennung 1163, Stadtrecht 1326 und Hohenzollern-Verwaltungs- und Bergbauzentrum. Stadtbrände 1607 und 1731; letzter Großbrand 1834, danach geplanter Wiederaufbau mit breiten geraden Straßen und klassizistischem Marktplatz. Überreste: Koppetentor, Stadtmauerfragmente, Spitalhof, Katharinenberg-Ruine. Jean Paul (Johann Paul Friedrich Richter) wurde 1763 in Wunsiedel geboren; Geburtshaus am Jean-Paul-Platz bei Stadtkirche St. Veit. Luisenburg-Felsenlabyrinth wurde um 1800 erschlossen; Luisenburg-Festspiele seit 1914 professionelle Naturbühne. Map focus: Rathaus/Marktplatz, coordinates 50.03800,12.00423, zoom 17. Hero photo: Wunsiedel, Markt 1-001.jpg by Tilman2007, Wikimedia Commons CC BY-SA 3.0. Sources: Stadt Wunsiedel history, historic tour and Jean Paul pages; Franken Tourismus; Literaturportal Bayern; Wikimedia Commons."
     }
   ],
   "version": 1274
