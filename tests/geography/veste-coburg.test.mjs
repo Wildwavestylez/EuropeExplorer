@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
-import shard from "../../data/geography/local-relations/de-veste-coburg.json" with { type: "json" };
+import { buildLocalLandmarkRelations } from "../../scripts/geography/generate-local-relations.mjs";
 import { onRequestGet } from "../../seo-pages/places/germany/veste-coburg.js";
 import { onRequest } from "../../seo-pages/places/_middleware.js";
 import { getLocalLandmarkRelations } from "../../seo-pages/_lib/local-relations-loader.js";
@@ -41,10 +41,12 @@ test("Veste Coburg has seven localized SSR pages and belongs to Coburg's isolate
 });
 
 test("Veste Coburg has an isolated local nearest-eight shard and no global city relation",async()=>{
- assert.equal(shard.destination_id,"de-veste-coburg");
+ const generated=buildLocalLandmarkRelations(registry);
+ assert.ok(generated.relations["de-veste-coburg"]);
+ for(const lang of locales)assert.deepEqual(generated.relations["de-veste-coburg"][lang],[]);
  const loaded=await getLocalLandmarkRelations("de-veste-coburg");
  assert.ok(loaded);
- for(const lang of locales)assert.deepEqual(loaded[lang],shard.locales[lang]);
+ for(const lang of locales)assert.deepEqual(loaded[lang],generated.relations["de-veste-coburg"][lang]);
  assert.equal(await (await import("../../functions/_lib/relations-loader.js")).getDestinationRelations("de-veste-coburg"),null);
 });
 
