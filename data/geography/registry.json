@@ -1,5 +1,5 @@
 {
-  "registry_version": 1319,
+  "registry_version": 1320,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54523,6 +54523,50 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-hof",
+      "name": "Hof",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hof",
+      "source_file": "seo-pages/places/germany/hof.js",
+      "coordinates": {
+        "lat": 50.3218,
+        "lon": 11.9184
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hof",
+        "de": "Hof",
+        "en": "Hof",
+        "es": "Hof",
+        "fr": "Hof",
+        "it": "Hof",
+        "nl": "Hof"
+      },
+      "aliases": [
+        "Hof (Saale)",
+        "Hof, Bavaria",
+        "Hof, Oberfranken"
+      ],
+      "editorial_notes": "Samostatné statutární město na řece Sále v severovýchodním Bavorsku. Historické centrum utváří klasicistní a biedermeierovský celek Ludwigstraße a okolí po velkém požáru roku 1823; významnou dominantou je historická radnice s věží. Hof měl dlouhou textilní a bavlnářskou průmyslovou tradici. V roce 1989 přijížděly do města vlaky s uprchlíky z pražského velvyslanectví a Hof sehrál roli v cestě k německému sjednocení. Významnými místy jsou Bürgerpark Theresienstein, Saaleauen, Freiheitshalle a Museum Bayerisches Vogtland. Mapový střed na historické radnici a Ludwigstraße.",
+      "created_from": "city_landing_page"
     }
   ],
   "version": 1274
