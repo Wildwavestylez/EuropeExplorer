@@ -733,6 +733,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/gerolzhofen.js', slug: '/places/germany/gerolzhofen', name: 'Gerolzhofen', lat: '49.900917', lon: '10.349833', mapLat: '49.900917', mapLon: '10.349833', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/sindelfingen.js', slug: '/places/germany/sindelfingen', name: 'Sindelfingen', lat: '48.7130', lon: '9.0030', mapLat: '48.7130', mapLon: '9.0030', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/esslingen-am-neckar.js', slug: '/places/germany/esslingen-am-neckar', name: 'Esslingen am Neckar', lat: '48.7410', lon: '9.3040', mapLat: '48.7410', mapLon: '9.3040', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/goeppingen.js', slug: '/places/germany/goeppingen', name: 'Göppingen', lat: '48.705524', lon: '9.651435', mapLat: '48.705524', mapLon: '9.651435', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/filderstadt.js', slug: '/places/germany/filderstadt', name: 'Filderstadt', lat: '48.680261', lon: '9.218619', mapLat: '48.680261', mapLon: '9.218619', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
