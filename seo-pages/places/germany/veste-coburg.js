@@ -51,7 +51,7 @@ const LANGS={
     "fact": "Martin Luther stayed at Veste Coburg in 1530 and worked there on his Bible translation.",
     "imageAlt": "The extensive historic Veste Coburg fortress with towers and defensive walls above the town",
     "back": "Back to the Coburg guide",
-    "story": "Veste Coburg was first recorded in 1056. In 1353 it passed to the House of Wettin, and its strategic position prompted major fortification. The result was one of Germany’s largest castle complexes, with walls and bastions that still dominate the landscape. In 1530 Martin Luther stayed here during the Diet of Augsburg and worked on his Bible translation. In the nineteenth century Duke Ernst I supported renewed building work, while architect Karl Alexander von Heideloff reshaped the fortress in a romantic Neo-Gothic style. Today the Veste houses the Coburg dukes’ art and cultural-history collections, including prints, hunting weapons, glass, carriages and works by major Old German masters."
+    "story": "Veste Coburg was first recorded in 1056. In 1353 it passed to the House of Wettin, and its strategic position prompted major fortification. The result was one of Germany’s largest castle complexes, with walls and bastions that still dominate the landscape. In 1530 Martin Luther stayed here during the Diet of Augsburg and worked on his Bible translation. In the nineteenth century Duke Ernst I supported renewed building work, while architect Karl Alexander von Heideloff reshaped the fortress in a romantic Neo-Gothic style. Today the Veste houses the Coburg dukes’ art and cultural-history collections, including prints, hunting weapons, glass, carriages and works by major Old German masters. Its high position also offers wide views across Upper Franconia."
   },
   "es": {
     "locale": "es_DE",
@@ -118,6 +118,7 @@ const LANGS={
     "story": "Veste Coburg wordt voor het eerst schriftelijk vermeld in 1056. In 1353 kwam zij in handen van het huis Wettin; haar strategische ligging leidde tot omvangrijke uitbreidingen. Zo ontstond een van de grootste burchtcomplexen van Duitsland, met muren en bastions die nog altijd het landschap beheersen. In 1530 verbleef Martin Luther er tijdens de Rijksdag van Augsburg en werkte hij aan zijn Bijbelvertaling. In de negentiende eeuw stimuleerde hertog Ernst I nieuwe bouwactiviteiten en gaf Karl Alexander von Heideloff de vesting een romantisch neogotisch karakter. Tegenwoordig herbergt de Veste de kunst- en cultuurhistorische collecties van de hertogen van Coburg, waaronder prenten, jachtwapens, glas, koetsen en werken van oude Duitse meesters."
   }
 }
+
 
 
 function esc(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
