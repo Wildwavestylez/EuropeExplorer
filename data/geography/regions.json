@@ -3913,6 +3913,57 @@
       "indexing_status": "unknown",
       "route": "/places/germany/schwaben",
       "source_file": "seo-pages/places/germany/schwaben.js"
+    },
+    {
+      "id": "de-baden-wuerttemberg",
+      "name": "Baden-Württemberg",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bádensko-Württembersko",
+        "de": "Baden-Württemberg",
+        "en": "Baden-Württemberg",
+        "es": "Baden-Württemberg",
+        "fr": "Bade-Wurtemberg",
+        "it": "Baden-Württemberg",
+        "nl": "Baden-Württemberg"
+      },
+      "aliases": [
+        "Baden-Württemberg",
+        "Baden-Wuerttemberg"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          7.5,
+          47.5,
+          10.5,
+          49.8
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země jihozápadního Německa, zahrnující metropolitní Stuttgart a Karlsruhe, historická města Heidelberg a Freiburg, Schwarzwald, Švábskou Albu, údolí Neckaru, Hohenlohe, Oberschwaben a Bodamské jezero. Stránka používá geografické a kulturní oblasti jako orientační rámec, nikoli jako správní členění.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/baden-wuerttemberg",
+      "source_file": "seo-pages/places/germany/baden-wuerttemberg.js"
     }
   ]
 }
