@@ -54576,6 +54576,58 @@
         "https://www.frankentourismus.de/orte/hof-243/",
         "https://commons.wikimedia.org/wiki/File:Rathaus_Hof_%28Saale%29_20221009_HOF05503cens.png"
       ]
+    },
+    {
+      "id": "de-kronach",
+      "name": "Kronach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kronach",
+      "source_file": "seo-pages/places/germany/kronach.js",
+      "coordinates": {
+        "lat": 50.239,
+        "lon": 11.326
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kronach",
+        "de": "Kronach",
+        "en": "Kronach",
+        "es": "Kronach",
+        "fr": "Kronach",
+        "it": "Kronach",
+        "nl": "Kronach"
+      },
+      "aliases": [
+        "Kronach, Bavaria",
+        "Kronach, Oberfranken"
+      ],
+      "editorial_notes": "Historické okresní město v Horních Frankách a Frankenwaldu na soutoku řek Haßlach, Kronach a Rodach. Písemně doložené od roku 1003; opevněná Horní část s hrázděnými domy, branami a věžemi. Nad městem Festung Rosenberg, doložená od roku 1249, nikdy nebyla dobyta. Rodiště malíře Lucase Cranacha staršího (1472–1553). Mapový střed na pevnost Rosenberg a historické jádro. Hero photo: Kronach Festung Rosenberg Luftbild-20230819-RM-165603.jpg, Ralf M, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "sources": [
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/stadtgeschichte/index.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/209.Festung-Rosenberg.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten/festung-rosenberg/198.Geschichte.html",
+        "https://www.kronach.de/tourismus-kultur/sehenswuerdigkeiten",
+        "https://www.landkreis-kronach.de/landkreis-und-gemeinden/staedte-maerkte-und-gemeinden/stadt-kronach/",
+        "https://www.frankentourismus.de/orte/kronach-274/",
+        "https://commons.wikimedia.org/wiki/File:Kronach_Festung_Rosenberg_Luftbild-20230819-RM-165603.jpg"
+      ]
     }
   ],
   "version": 1274
