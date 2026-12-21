@@ -1570,7 +1570,7 @@ První společně potvrzené destinace v pořadí výroby:
 1562. Wolframs-Eschenbach – opevněné středověké město s historickými branami a kulturním odkazem básníka Wolframa von Eschenbach — PSČ
 1563. Herrieden – historické město s klášterními kořeny, kolegiátním kostelem a dochovaným historickým jádrem v údolí Altmühl — PSČ
 1564. Festung Lichtenau – mohutná renesanční pevnost spojená s dějinami svobodného říšského města Norimberku — PSČ
-1565. Römerpark Ruffenhofen – archeologická lokalita římského vojenského tábora na hranici římského Limes, součást světového dědictví UNESCO
+1565. Römerpark Ruffenhofen – archeologická lokalita římského vojenského tábora na hranici římského Limes, součást světového dědictví UNESCO — HOTOVO
 1566. Ansbach – historické rezidenční město markrabat z rodu Hohenzollernů s barokním centrem a významným kulturním dědictvím
 1567. Residenz Ansbach – barokní markraběcí rezidence s reprezentativními sály, slavnostními interiéry a výzdobou Carla Carloneho
 1568. St. Gumbertus Ansbach – významný kolegiátní kostel s kořeny v raně středověkém klášteře, knížecí hrobkou a bohatou stavební historií — PSČ
