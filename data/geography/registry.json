@@ -54263,7 +54263,59 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "bayreuth-landmarks"
+    },
+    {
+      "id": "de-markgraefliches-opernhaus-bayreuth",
+      "name": "Markgräfliches Opernhaus Bayreuth",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/markgraefliches-opernhaus-bayreuth",
+      "source_file": "seo-pages/places/germany/markgraefliches-opernhaus-bayreuth.js",
+      "coordinates": {
+        "lat": 49.944267,
+        "lon": 11.578863
+      },
+      "parent_id": "de-bayreuth",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Markgräfliches Opernhaus Bayreuth",
+        "de": "Markgräfliches Opernhaus Bayreuth",
+        "en": "Bayreuth Margravial Opera House",
+        "es": "Ópera de los Margraves de Bayreuth",
+        "fr": "Opéra des Margraves de Bayreuth",
+        "it": "Teatro dell’Opera dei Margravi di Bayreuth",
+        "nl": "Markgrafelijk Operahuis Bayreuth"
+      },
+      "aliases": [
+        "Markgräfliches Opernhaus",
+        "Margravial Opera House Bayreuth",
+        "Bayreuth Opera House"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1379",
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/bay_oper.htm",
+        "https://www.unesco.de/staette/markgraefliches-opernhaus-bayreuth/",
+        "https://commons.wikimedia.org/wiki/File:Bayreuth,_Markgr%C3%A4fliches_Opernhaus_(1).jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Markgräfliches Opernhaus v Bayreuthu. Lokální cluster pod městem de-bayreuth, discovery_scope local_cluster; nesmí vstupovat do globální evropské nearest-eight sítě. Souřadnice 49.944267, 11.578863 odpovídají poloze operního domu, mapový deep link zoom 17. Bavorské památkové stránky uvádějí stavbu 1744–1748 podle Giuseppe Galli Bibieny, pod vedením jeho syna Carla; zachované dřevěné lóže, malované plátno a iluzivní výzdoba, restaurace 2013–2018. UNESCO zápis 2012. Hero fotografie Bayreuth, Markgräfliches Opernhaus (1).jpg, Palickap, Wikimedia Commons, CC BY 4.0. Zdroje UNESCO World Heritage Centre, Bayerische Schlösserverwaltung, Deutsche UNESCO-Kommission, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1460",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "bayreuth-landmarks"
     }
   ],
-  "version": 1271
+  "version": 1272
 }
