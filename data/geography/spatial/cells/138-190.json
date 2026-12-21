@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-guenzburg",
+      "name": "Günzburg",
+      "route": "/places/germany/guenzburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.4558,
+        "lon": 10.2767
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Günzburg",
+        "de": "Günzburg",
+        "en": "Günzburg",
+        "es": "Günzburg",
+        "fr": "Günzburg",
+        "it": "Günzburg",
+        "nl": "Günzburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-koenigsbrunn",
       "name": "Königsbrunn",
       "route": "/places/germany/koenigsbrunn",
@@ -158,6 +189,37 @@
         "fr": "Königsbrunn",
         "it": "Königsbrunn",
         "nl": "Königsbrunn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-krumbach-schwaben",
+      "name": "Krumbach (Schwaben)",
+      "route": "/places/germany/krumbach-schwaben",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2445,
+        "lon": 10.3633
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krumbach (Schwaben)",
+        "de": "Krumbach (Schwaben)",
+        "en": "Krumbach (Swabia)",
+        "es": "Krumbach (Suabia)",
+        "fr": "Krumbach (Souabe)",
+        "it": "Krumbach (Svevia)",
+        "nl": "Krumbach (Zwaben)"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

@@ -442,6 +442,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-lindau-bodensee",
+      "name": "Lindau (Bodensee)",
+      "route": "/places/germany/lindau-bodensee",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.546,
+        "lon": 9.684
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lindau (Bodensee)",
+        "de": "Lindau (Bodensee)",
+        "en": "Lindau on Lake Constance",
+        "es": "Lindau (lago de Constanza)",
+        "fr": "Lindau (lac de Constance)",
+        "it": "Lindau (lago di Costanza)",
+        "nl": "Lindau (Bodensee)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "li-burg-gutenberg",
       "name": "Burg Gutenberg",
       "route": "/places/liechtenstein/burg-gutenberg",
