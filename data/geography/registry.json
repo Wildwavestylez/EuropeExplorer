@@ -1,5 +1,5 @@
 {
-  "registry_version": 1323,
+  "registry_version": 1324,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54835,6 +54835,57 @@
         "https://commons.wikimedia.org/wiki/File:Lichtenfels_Ofr_-_Marktplatz_1_-_Rathaus.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace v Horních Frankách na Horním Mohanu, globální scope. Lichtenfels pojmenován po hradě na světlé skále doloženém kolem roku 1000; v historickém území biskupství Bamberg. Barokní Rathaus na Marktplatz vznikl v letech 1740–45 podle Justuse Heinricha Dientzenhofera (dokončovací práce Michael Küchel). Stadtschloss postavil Caspar von Sternberg roku 1555 proti obavám obyvatel z opevněné tvrze; město jej získalo 1970 a po obnově otevřelo 1991, městské sbírky zde od 2023. Lichtenfels proslul košíkářstvím; po připojení k železnici 1846 se rozvinul mezinárodní obchod s pleteným zbožím; mezinárodní Korbmarkt. Reprezentativní bod Rathaus/Marktplatz 50.145799,11.063377, zoom 17. Hero foto Rathaus Marktplatz 1, Tors, Wikimedia Commons, CC BY-SA 3.0. Zdroje viz registry."
+    },
+    {
+      "id": "de-bad-staffelstein",
+      "name": "Bad Staffelstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-staffelstein",
+      "source_file": "seo-pages/places/germany/bad-staffelstein.js",
+      "coordinates": {
+        "lat": 50.1013423,
+        "lon": 11.0002714
+      },
+      "parent_id": "de-oberfranken",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Staffelstein",
+        "de": "Bad Staffelstein",
+        "en": "Bad Staffelstein",
+        "es": "Bad Staffelstein",
+        "fr": "Bad Staffelstein",
+        "it": "Bad Staffelstein",
+        "nl": "Bad Staffelstein"
+      },
+      "aliases": [
+        "Staffelstein",
+        "Bad Staffelstein",
+        "Bad Staffelstein, Bavaria",
+        "Bad Staffelstein, Upper Franconia"
+      ],
+      "sources": [
+        "https://bad-staffelstein.de/de/tourismus/bad-staffelstein/geschichte/",
+        "https://bad-staffelstein.de/en/tourismus/bad-staffelstein/history/",
+        "https://bad-staffelstein.de/de/tourismus/bad-staffelstein/",
+        "https://www.frankenweg.de/poi/rathaus-32954/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Bad_Staffelstein.JPG"
+      ],
+      "editorial_notes": "Historische město v Horních Frankách u Mohanu a lázeňské středisko. První písemná zmínka kolem roku 800; tržní práva 1130. Radnice na Marktplatz byla po požáru 1684 přestavěna 1685–1687, přízemí zachovává středověké zdivo. Matematik Adam Riese se narodil ve Staffelsteinu roku 1492. Vrt z roku 1975 objevil horkou minerální solanku; Obermain Therme otevřely 1986 a status Heilbad město získalo 15. 11. 2001. Regionální krajina Gottesgarten am Obermain zahrnuje baziliku Vierzehnheiligen, klášter Banz a keltské sídliště na Staffelbergu. Reprezentativní mapový bod: historická radnice Marktplatz 1, 50.1013423,11.0002714, zoom 17. Hero photo: Rathaus Bad Staffelstein.JPG, Aarp65, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie města, oficiální tourism portal, Frankenweg, Wikimedia Commons."
     }
   ],
   "version": 1274
