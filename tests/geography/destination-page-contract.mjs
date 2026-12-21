@@ -731,6 +731,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/alzenau.js', slug: '/places/germany/alzenau', name: 'Alzenau', lat: '50.0871', lon: '9.0747', mapLat: '50.0871', mapLon: '9.0747', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/weissenburg-in-bayern.js', slug: '/places/germany/weissenburg-in-bayern', name: 'Weißenburg in Bayern', lat: '49.0311', lon: '10.9714', mapLat: '49.0311', mapLon: '10.9714', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/gerolzhofen.js', slug: '/places/germany/gerolzhofen', name: 'Gerolzhofen', lat: '49.900917', lon: '10.349833', mapLat: '49.900917', mapLon: '10.349833', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/sindelfingen.js', slug: '/places/germany/sindelfingen', name: 'Sindelfingen', lat: '48.7130', lon: '9.0030', mapLat: '48.7130', mapLon: '9.0030', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
 

@@ -464,7 +464,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
         const candidates = [
           routeSlug.replaceAll('/', '-') + '.test.mjs',
           routeSlug.split('/').at(-1) + '.test.mjs',
-          routeSlug.replaceAll('/', '/') + '-page.test.mjs',
+          routeSlug.replaceAll('/', '-') + '-page.test.mjs',
           routeSlug.replaceAll('/', '-') + '-release-contract.test.mjs',
         ]
         candidates.forEach(add)

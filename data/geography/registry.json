@@ -1,5 +1,5 @@
 {
-  "registry_version": 1379,
+  "registry_version": 1380,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -58325,6 +58325,56 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-sindelfingen",
+      "name": "Sindelfingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sindelfingen",
+      "source_file": "seo-pages/places/germany/sindelfingen.js",
+      "coordinates": {
+        "lat": 48.713,
+        "lon": 9.003
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sindelfingen",
+        "de": "Sindelfingen",
+        "en": "Sindelfingen",
+        "es": "Sindelfingen",
+        "fr": "Sindelfingen",
+        "it": "Sindelfingen",
+        "nl": "Sindelfingen"
+      },
+      "aliases": [
+        "Sindelfingen, Baden-Württemberg",
+        "Sindelfingen, Germany",
+        "Stadt Sindelfingen",
+        "Landkreis Böblingen"
+      ],
+      "sources": [
+        "https://www.sindelfingen.de/stadt-sindelfingen/stadtportrait/stadtgeschichte",
+        "https://visit-sindelfingen.de/en/visit-and-experience/city-history/",
+        "https://www.sindelfingen.de/stadt-sindelfingen/stadtportrait/stadtgeschichtlicher-weg",
+        "https://commons.wikimedia.org/wiki/File:Martinskirche_%28Sindelfingen%29_Ostansicht.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, globální discovery scope. Římské sídliště pod Goldberg kolem 90 n. l.; kolem 1060 založen kanovnický klášter a zahájena románská Martinskirche, dokončená 1133. Město založil hrabě Rudolf z Tübingenu roku 1263 vedle klášterního okrsku. Kanovnický klášter byl přeložen do Tübingenu 1476/77. V 19. století centrum ručního tkalcovství; manufaktura 1835 a mechanické tkalcovny kolem 1880. Roku 1915 se usadila Daimler-Motoren-Gesellschaft a město se rozvíjelo jako průmyslové centrum. Hero fotografie Martinskirche (Sindelfingen) Ostansicht.jpg, autor Moleskine, Wikimedia Commons, CC BY-SA 4.0. Mapový bod u historického centra/Martinskirche 48.7130,9.0030, zoom 17. Zdroje: Stadt Sindelfingen Stadtgeschichte; Visit Sindelfingen; Stadtgeschichtlicher Weg; Wikimedia Commons."
     }
   ],
   "version": 1287
