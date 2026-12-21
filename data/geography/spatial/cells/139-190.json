@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kitzingen",
+      "name": "Kitzingen",
+      "route": "/places/germany/kitzingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7394,
+        "lon": 10.1611
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kitzingen",
+        "de": "Kitzingen",
+        "en": "Kitzingen",
+        "es": "Kitzingen",
+        "fr": "Kitzingen",
+        "it": "Kitzingen",
+        "nl": "Kitzingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-neustadt-an-der-aisch",
       "name": "Neustadt an der Aisch",
       "route": "/places/germany/neustadt-an-der-aisch",

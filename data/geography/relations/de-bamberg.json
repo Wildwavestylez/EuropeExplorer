@@ -11,6 +11,14 @@
         "distance_km": 23
       },
       {
+        "id": "de-ebern",
+        "name": "Ebern",
+        "route": "/places/germany/ebern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-bad-staffelstein",
         "name": "Bad Staffelstein",
         "route": "/places/germany/bad-staffelstein",
@@ -57,14 +65,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "de": [
@@ -77,6 +77,14 @@
         "distance_km": 23
       },
       {
+        "id": "de-ebern",
+        "name": "Ebern",
+        "route": "/places/germany/ebern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
         "id": "de-bad-staffelstein",
         "name": "Bad Staffelstein",
         "route": "/places/germany/bad-staffelstein",
@@ -123,14 +131,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "en": [
@@ -143,67 +143,9 @@
         "distance_km": 23
       },
       {
-        "id": "de-bad-staffelstein",
-        "name": "Bad Staffelstein",
-        "route": "/places/germany/bad-staffelstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "de-lichtenfels",
-        "name": "Lichtenfels",
-        "route": "/places/germany/lichtenfels",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "de-hassfurt",
-        "name": "Haßfurt",
-        "route": "/places/germany/hassfurt",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "de-herzogenaurach",
-        "name": "Herzogenaurach",
-        "route": "/places/germany/herzogenaurach",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-neustadt-an-der-aisch",
-        "name": "Neustadt an der Aisch",
-        "route": "/places/germany/neustadt-an-der-aisch",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      }
-    ],
-    "es": [
-      {
-        "id": "de-forchheim",
-        "name": "Forchheim",
-        "route": "/places/germany/forchheim",
+        "id": "de-ebern",
+        "name": "Ebern",
+        "route": "/places/germany/ebern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -255,14 +197,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
+      }
+    ],
+    "es": [
       {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 47
+        "distance_km": 23
+      },
+      {
+        "id": "de-ebern",
+        "name": "Ebern",
+        "route": "/places/germany/ebern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-bad-staffelstein",
+        "name": "Bad Staffelstein",
+        "route": "/places/germany/bad-staffelstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-lichtenfels",
+        "name": "Lichtenfels",
+        "route": "/places/germany/lichtenfels",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-neustadt-an-der-aisch",
+        "name": "Neustadt an der Aisch",
+        "route": "/places/germany/neustadt-an-der-aisch",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-coburg",
+        "name": "Coburg",
+        "route": "/places/germany/coburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "fr": [
@@ -270,6 +270,14 @@
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-ebern",
+        "name": "Ebern",
+        "route": "/places/germany/ebern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "it": [
@@ -336,6 +336,14 @@
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-ebern",
+        "name": "Ebern",
+        "route": "/places/germany/ebern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -387,14 +395,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "nl": [
@@ -402,6 +402,14 @@
         "id": "de-forchheim",
         "name": "Forchheim",
         "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-ebern",
+        "name": "Ebern",
+        "route": "/places/germany/ebern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -453,14 +461,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
       }
     ]
   }
