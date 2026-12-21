@@ -1,5 +1,5 @@
 {
-  "registry_version": 1355,
+  "registry_version": 1356,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56450,6 +56450,59 @@
         "https://commons.wikimedia.org/wiki/File:Alte_Mainbr%C3%BCcke_in_Kitzingen.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Kitzingen, Große Kreisstadt v Dolních Frankách na Mohanu, franské vinařské město. Městská historie navazuje na klášter tradičně založený Hadelogou kolem roku 745 a poprvé doložený 748; sídlo je 1040 zmíněno jako villa Kitzingen. Alte Mainbrücke je doložená 1300 a měšťané ji vybudovali sami; je součástí městského znaku. Renesanční Rathaus vznikl 1561–1563, Marktturm je 39 m vysoký, Falterturm má výrazně šikmou střechu. Další důležité prvky: Fachwerkhäuser, St. Johannes, Kreuzkapelle Balthasara Neumanna. Souřadnice historického centra/Most 49.7394,10.1611 zoom 17. Hero image Alte Mainbrücke in Kitzingen.jpg, Anne Daemon, CC0 1.0, Wikimedia Commons. Sources: visit-kitzingen.de Mittelalter/Bauwerke; stadt-kitzingen.de Stadt; Commons file page."
+    },
+    {
+      "id": "de-volkach",
+      "name": "Volkach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/volkach",
+      "source_file": "seo-pages/places/germany/volkach.js",
+      "coordinates": {
+        "lat": 49.8657,
+        "lon": 10.2257
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Volkach",
+        "de": "Volkach",
+        "en": "Volkach",
+        "es": "Volkach",
+        "fr": "Volkach",
+        "it": "Volkach",
+        "nl": "Volkach"
+      },
+      "aliases": [
+        "Volkach",
+        "Volkach an der Mainschleife",
+        "Volkach, Unterfranken",
+        "Volkach, Bayern",
+        "Volkach, Landkreis Kitzingen"
+      ],
+      "sources": [
+        "https://www.volkach.de/volkach-mainschleife/stadtbummel-volkach/",
+        "https://www.frankentourismus.com/orte/volkach-469/",
+        "https://www.museum-barockscheune.de/ausstellungen/dauerausstellung/stadt",
+        "https://www.volkach.de/angebote/gruppenangebote-volkach/wallfahrtskirche-maria-im-weingarten",
+        "https://www.stadt-volkach.de/fileadmin/Bauamt/ISEK/Fortschreibung-ISEK_Stand-26.06.2025-ergaenzt_verkleinert.pdf",
+        "https://commons.wikimedia.org/wiki/File:Volkach-06-Marktplatz-2007-gje.jpg"
+      ],
+      "editorial_notes": "Volkach, Stadt im Landkreis Kitzingen in Unterfranken, historisches Zentrum der fränkischen Weinregion Mainschleife. Erster urkundlicher Nachweis 906, 1258 als Stadt erwähnt; 1406 Marktrecht, 1432 Blutgerichtsbarkeit. Historisches Rathaus am Marktplatz 1544 errichtet, Renaissancegiebel und Fachwerk-Verkünd-Erker; Marktbrunnen mittelalterliche Wurzeln, heutige Madonnenfigur um 1720. Volkacher Salbuch von Niklas Brobst 1504, reich illustrierte Rechts- und Alltagschronik. Wallfahrtskirche Maria im Weingarten erstmals 1158 erwähnt; berühmte Rosenkranzmadonna Tilman Riemenschneider 1524. Main loop vineyard landscape, historic old town and wine heritage. Representative historic center coordinates near Rathaus/Marktplatz 49.8657,10.2257 zoom 17. Hero photo Volkach-06-Marktplatz-2007-gje.jpg by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Volkach Stadtbummel and ISEK chronology; FrankenTourismus Volkach; Museum Barockscheune history; official Volkach Maria im Weingarten page; Commons image page."
     }
   ],
   "version": 1279
