@@ -1,5 +1,5 @@
 {
-  "registry_version": 1358,
+  "registry_version": 1359,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56607,6 +56607,60 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Lohr_am_Main_2024.jpg"
       ],
       "editorial_notes": "Lohr am Main, významné město v Landkreis Main-Spessart v Dolních Frankách, historické centrum u Mohanu a regionální hospodářské i kulturní středisko. Zachovalé hrázděné domy, úzké uličky, Fischerviertel, zbytky městských hradeb a Bayersturm. Kurmainzer Schloss: základní kámen položen hrabaty z Rienecku roku 1340, později přestavováno za mohučských kurfiřtů; Spessartmuseum zde sídlí od 1972 a představuje les, řemesla, sklářství, zpracování dřeva i místní příběhy. Lohr je spojováno s legendou o Sněhurce a historickým „Sněhurčiným zrcadlem“; místní tradice uvádí Marii Sophii von Erthal, ale původ pohádky není doložen jako jednoznačný historický fakt. Bayersturm je poslední zachovaný městský obranný věžový prvek, měří asi 40 m a nabízí pohled na Altstadt, Main a Spessart. Hero: Schloss Lohr am Main 2024.jpg, Benreis, Wikimedia Commons, CC BY-SA 4.0. Representative historic centre / castle coordinates 49.9957,9.57334, zoom 17. Sources: Stadt Lohr Sehenswürdigkeiten and Schloss/Schlossplatz; Landkreis Main-Spessart town profile; Spessartmuseum official website; Commons image page."
+    },
+    {
+      "id": "de-miltenberg",
+      "name": "Miltenberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/miltenberg",
+      "source_file": "seo-pages/places/germany/miltenberg.js",
+      "coordinates": {
+        "lat": 49.7041,
+        "lon": 9.2591
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Miltenberg",
+        "de": "Miltenberg",
+        "en": "Miltenberg",
+        "es": "Miltenberg",
+        "fr": "Miltenberg",
+        "it": "Miltenberg",
+        "nl": "Miltenberg"
+      },
+      "aliases": [
+        "Miltenberg",
+        "Miltenberg am Main",
+        "Miltenberg, Unterfranken",
+        "Miltenberg, Bayern",
+        "Miltenberg, Landkreis Miltenberg"
+      ],
+      "sources": [
+        "https://www.miltenberg.de/freizeit-tourismus/tourismus/",
+        "https://miltenberg.info/en/miltenberg-history/",
+        "https://miltenberg.info/wp-content/uploads/2026/03/Drei-am-Main_Stadtplan2026_web.pdf",
+        "https://www.miltenberg.de/kultur/museen-in-miltenberg/",
+        "https://museum-miltenberg.de/en/museums-of-miltenberg/museum-burg-miltenberg",
+        "https://www.visitspessart.de/detail/id=6ae4ca3887ec6888988f0300",
+        "https://commons.wikimedia.org/wiki/File:Miltenberg-Marktplatz.jpg"
+      ],
+      "editorial_notes": "Miltenberg, Kreisstadt des Landkreises Miltenberg in Unterfranken, historisches Fachwerkstädtchen am Main im engen Tal zwischen Spessart und Odenwald. Bekanntes Altstadt-Ensemble um den Marktplatz Schnatterloch mit Renaissance-Marktbrunnen, von Michael Juncker 1583–1589 geschaffen. Gasthaus zum Riesen gilt als Deutschlands älteste Fürstenherberge. Altes Rathaus, historische Gassen, Stadtmauer/Tore, Mainufer. Mildenburg von Mainzer Erzbischöfen am Ende des 12. Jahrhunderts als Macht- und Zollstützpunkt errichtet; Bergfried erste belegte Erwähnung 1226; seit 1979 städtisches Eigentum, Burgmuseum 2011 eröffnet und zeigt mittelalterliche Geschichte plus moderne Kunst. Stadtmuseum präsentiert Alltagsgeschichte und regionale Kultur, museum site documents ca. 1450 sqm. Miltenberg official tourist portal notes Bavarian Genussort and picturesque location; careful avoid unsupported oldest-superlatives except official Gasthaus claim. Hero photo Miltenberg-Marktplatz.jpg by Wivoelke, Wikimedia Commons, CC BY-SA 3.0 Unported. Map framing historic Schnatterloch / market square 49.7041,9.2591 zoom 17. Sources: Stadt Miltenberg tourism and museums; Drei am Main official history; museum Mildenburg official page; Visit Spessart market square entry; Commons file page."
     }
   ],
   "version": 1279
