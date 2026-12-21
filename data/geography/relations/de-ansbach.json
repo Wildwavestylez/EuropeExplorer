@@ -19,6 +19,14 @@
         "distance_km": 32
       },
       {
+        "id": "de-zirndorf",
+        "name": "Zirndorf",
+        "route": "/places/germany/zirndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-furth",
         "name": "Fürth",
         "route": "/places/germany/furth",
@@ -57,14 +65,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 64
-      },
-      {
-        "id": "de-berching",
-        "name": "Berching",
-        "route": "/places/germany/berching",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
       }
     ],
     "de": [
@@ -85,6 +85,14 @@
         "distance_km": 32
       },
       {
+        "id": "de-zirndorf",
+        "name": "Zirndorf",
+        "route": "/places/germany/zirndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-furth",
         "name": "Fürth",
         "route": "/places/germany/furth",
@@ -123,14 +131,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 64
-      },
-      {
-        "id": "de-berching",
-        "name": "Berching",
-        "route": "/places/germany/berching",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 32
       },
       {
+        "id": "de-zirndorf",
+        "name": "Zirndorf",
+        "route": "/places/germany/zirndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-furth",
         "name": "Fürth",
         "route": "/places/germany/furth",
@@ -189,14 +197,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 64
-      },
-      {
-        "id": "de-berching",
-        "name": "Berching",
-        "route": "/places/germany/berching",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 32
       },
       {
+        "id": "de-zirndorf",
+        "name": "Zirndorf",
+        "route": "/places/germany/zirndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-furth",
         "name": "Fürth",
         "route": "/places/germany/furth",
@@ -255,14 +263,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 64
-      },
-      {
-        "id": "de-berching",
-        "name": "Berching",
-        "route": "/places/germany/berching",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 32
       },
       {
+        "id": "de-zirndorf",
+        "name": "Zirndorf",
+        "route": "/places/germany/zirndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-furth",
         "name": "Fürth",
         "route": "/places/germany/furth",
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 64
-      },
-      {
-        "id": "de-berching",
-        "name": "Berching",
-        "route": "/places/germany/berching",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
       }
     ],
     "it": [
@@ -349,67 +349,9 @@
         "distance_km": 32
       },
       {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-herzogenaurach",
-        "name": "Herzogenaurach",
-        "route": "/places/germany/herzogenaurach",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 37
-      },
-      {
-        "id": "de-forchheim",
-        "name": "Forchheim",
-        "route": "/places/germany/forchheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-eichstaett",
-        "name": "Eichstätt",
-        "route": "/places/germany/eichstaett",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
-        "id": "de-neumarkt-in-der-oberpfalz",
-        "name": "Neumarkt in der Oberpfalz",
-        "route": "/places/germany/neumarkt-in-der-oberpfalz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
-        "id": "de-berching",
-        "name": "Berching",
-        "route": "/places/germany/berching",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      }
-    ],
-    "nl": [
-      {
-        "id": "de-rothenburg-ob-der-tauber",
-        "name": "Rothenburg ob der Tauber",
-        "route": "/places/germany/rothenburg-ob-der-tauber",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "de-dinkelsbuehl",
-        "name": "Dinkelsbühl",
-        "route": "/places/germany/dinkelsbuehl",
+        "id": "de-zirndorf",
+        "name": "Zirndorf",
+        "route": "/places/germany/zirndorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -453,14 +395,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 64
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "de-berching",
-        "name": "Berching",
-        "route": "/places/germany/berching",
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
+        "distance_km": 30
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-zirndorf",
+        "name": "Zirndorf",
+        "route": "/places/germany/zirndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-eichstaett",
+        "name": "Eichstätt",
+        "route": "/places/germany/eichstaett",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 64
       }
     ]
   }

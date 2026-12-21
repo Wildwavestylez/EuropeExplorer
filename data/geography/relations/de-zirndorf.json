@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-zirndorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ansbach",
+        "name": "Ansbach",
+        "route": "/places/germany/ansbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-bamberg",
+        "name": "Bamberg",
+        "route": "/places/germany/bamberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berching",
+        "name": "Berching",
+        "route": "/places/germany/berching",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "de": [
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ansbach",
+        "name": "Ansbach",
+        "route": "/places/germany/ansbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-bamberg",
+        "name": "Bamberg",
+        "route": "/places/germany/bamberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berching",
+        "name": "Berching",
+        "route": "/places/germany/berching",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "en": [
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ansbach",
+        "name": "Ansbach",
+        "route": "/places/germany/ansbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-bamberg",
+        "name": "Bamberg",
+        "route": "/places/germany/bamberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berching",
+        "name": "Berching",
+        "route": "/places/germany/berching",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "es": [
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ansbach",
+        "name": "Ansbach",
+        "route": "/places/germany/ansbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-bamberg",
+        "name": "Bamberg",
+        "route": "/places/germany/bamberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berching",
+        "name": "Berching",
+        "route": "/places/germany/berching",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ansbach",
+        "name": "Ansbach",
+        "route": "/places/germany/ansbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-bamberg",
+        "name": "Bamberg",
+        "route": "/places/germany/bamberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berching",
+        "name": "Berching",
+        "route": "/places/germany/berching",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "it": [
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ansbach",
+        "name": "Ansbach",
+        "route": "/places/germany/ansbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-bamberg",
+        "name": "Bamberg",
+        "route": "/places/germany/bamberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berching",
+        "name": "Berching",
+        "route": "/places/germany/berching",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ansbach",
+        "name": "Ansbach",
+        "route": "/places/germany/ansbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-neumarkt-in-der-oberpfalz",
+        "name": "Neumarkt in der Oberpfalz",
+        "route": "/places/germany/neumarkt-in-der-oberpfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-bamberg",
+        "name": "Bamberg",
+        "route": "/places/germany/bamberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berching",
+        "name": "Berching",
+        "route": "/places/germany/berching",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-rothenburg-ob-der-tauber",
+        "name": "Rothenburg ob der Tauber",
+        "route": "/places/germany/rothenburg-ob-der-tauber",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ]
+  }
+}
