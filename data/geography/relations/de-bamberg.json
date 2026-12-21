@@ -27,6 +27,14 @@
         "distance_km": 31
       },
       {
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
         "id": "de-herzogenaurach",
         "name": "Herzogenaurach",
         "route": "/places/germany/herzogenaurach",
@@ -56,14 +64,6 @@
         "route": "/places/germany/furth",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-plassenburg-kulmbach",
-        "name": "Plassenburg u Kulmbachu",
-        "route": "/places/germany/plassenburg-kulmbach",
-        "country_code": "DE",
-        "type": "landmark",
         "distance_km": 47
       }
     ],
@@ -93,6 +93,14 @@
         "distance_km": 31
       },
       {
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
         "id": "de-herzogenaurach",
         "name": "Herzogenaurach",
         "route": "/places/germany/herzogenaurach",
@@ -122,14 +130,6 @@
         "route": "/places/germany/furth",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-plassenburg-kulmbach",
-        "name": "Plassenburg Kulmbach",
-        "route": "/places/germany/plassenburg-kulmbach",
-        "country_code": "DE",
-        "type": "landmark",
         "distance_km": 47
       }
     ],
@@ -159,67 +159,9 @@
         "distance_km": 31
       },
       {
-        "id": "de-herzogenaurach",
-        "name": "Herzogenaurach",
-        "route": "/places/germany/herzogenaurach",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-neustadt-an-der-aisch",
-        "name": "Neustadt an der Aisch",
-        "route": "/places/germany/neustadt-an-der-aisch",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "de-coburg",
-        "name": "Coburg",
-        "route": "/places/germany/coburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 41
-      },
-      {
-        "id": "de-furth",
-        "name": "Fürth",
-        "route": "/places/germany/furth",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-plassenburg-kulmbach",
-        "name": "Plassenburg Castle, Kulmbach",
-        "route": "/places/germany/plassenburg-kulmbach",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 47
-      }
-    ],
-    "es": [
-      {
-        "id": "de-forchheim",
-        "name": "Forchheim",
-        "route": "/places/germany/forchheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "de-bad-staffelstein",
-        "name": "Bad Staffelstein",
-        "route": "/places/germany/bad-staffelstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "de-lichtenfels",
-        "name": "Lichtenfels",
-        "route": "/places/germany/lichtenfels",
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -255,13 +197,71 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 47
+      }
+    ],
+    "es": [
+      {
+        "id": "de-forchheim",
+        "name": "Forchheim",
+        "route": "/places/germany/forchheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
       },
       {
-        "id": "de-plassenburg-kulmbach",
-        "name": "Castillo de Plassenburg, Kulmbach",
-        "route": "/places/germany/plassenburg-kulmbach",
+        "id": "de-bad-staffelstein",
+        "name": "Bad Staffelstein",
+        "route": "/places/germany/bad-staffelstein",
         "country_code": "DE",
-        "type": "landmark",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-lichtenfels",
+        "name": "Lichtenfels",
+        "route": "/places/germany/lichtenfels",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-herzogenaurach",
+        "name": "Herzogenaurach",
+        "route": "/places/germany/herzogenaurach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-neustadt-an-der-aisch",
+        "name": "Neustadt an der Aisch",
+        "route": "/places/germany/neustadt-an-der-aisch",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-coburg",
+        "name": "Coburg",
+        "route": "/places/germany/coburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-furth",
+        "name": "Fürth",
+        "route": "/places/germany/furth",
+        "country_code": "DE",
+        "type": "city",
         "distance_km": 47
       }
     ],
@@ -286,6 +286,14 @@
         "id": "de-lichtenfels",
         "name": "Lichtenfels",
         "route": "/places/germany/lichtenfels",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 47
-      },
-      {
-        "id": "de-plassenburg-kulmbach",
-        "name": "Château de Plassenburg, Kulmbach",
-        "route": "/places/germany/plassenburg-kulmbach",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 47
       }
     ],
     "it": [
@@ -352,6 +352,14 @@
         "id": "de-lichtenfels",
         "name": "Lichtenfels",
         "route": "/places/germany/lichtenfels",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -387,14 +395,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 47
-      },
-      {
-        "id": "de-plassenburg-kulmbach",
-        "name": "Castello di Plassenburg, Kulmbach",
-        "route": "/places/germany/plassenburg-kulmbach",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 47
       }
     ],
     "nl": [
@@ -418,6 +418,14 @@
         "id": "de-lichtenfels",
         "name": "Lichtenfels",
         "route": "/places/germany/lichtenfels",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-hassfurt",
+        "name": "Haßfurt",
+        "route": "/places/germany/hassfurt",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -452,14 +460,6 @@
         "route": "/places/germany/furth",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-plassenburg-kulmbach",
-        "name": "Plassenburg bij Kulmbach",
-        "route": "/places/germany/plassenburg-kulmbach",
-        "country_code": "DE",
-        "type": "landmark",
         "distance_km": 47
       }
     ]

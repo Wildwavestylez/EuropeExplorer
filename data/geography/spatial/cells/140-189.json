@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-hammelburg",
+      "name": "Hammelburg",
+      "route": "/places/germany/hammelburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1188,
+        "lon": 9.8915
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hammelburg",
+        "de": "Hammelburg",
+        "en": "Hammelburg",
+        "es": "Hammelburg",
+        "fr": "Hammelburg",
+        "it": "Hammelburg",
+        "nl": "Hammelburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

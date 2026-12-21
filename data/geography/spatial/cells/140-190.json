@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-kissingen",
+      "name": "Bad Kissingen",
+      "route": "/places/germany/bad-kissingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1986,
+        "lon": 10.0772
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kissingen",
+        "de": "Bad Kissingen",
+        "en": "Bad Kissingen",
+        "es": "Bad Kissingen",
+        "fr": "Bad Kissingen",
+        "it": "Bad Kissingen",
+        "nl": "Bad Kissingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-coburg",
       "name": "Coburg",
       "route": "/places/germany/coburg",
@@ -34,6 +65,37 @@
         "fr": "Cobourg",
         "it": "Coburgo",
         "nl": "Coburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-hassfurt",
+      "name": "Haßfurt",
+      "route": "/places/germany/hassfurt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.03156,
+        "lon": 10.50709
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haßfurt",
+        "de": "Haßfurt",
+        "en": "Haßfurt",
+        "es": "Haßfurt",
+        "fr": "Haßfurt",
+        "it": "Haßfurt",
+        "nl": "Haßfurt"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
