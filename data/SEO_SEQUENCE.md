@@ -1586,7 +1586,7 @@ První společně potvrzené destinace v pořadí výroby:
 1578. Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou — PSČ
 1579. Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu — PSČ
 1580. St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem — PSČ
-1582. Fürth – samostatné statutární město a hlavní městské centrum oblasti Landkreis Fürth, který jej geograficky obklopuje
+1582. Fürth – samostatné statutární město a hlavní městské centrum oblasti Landkreis Fürth, který jej geograficky obklopuje — HOTOVO
 1583. Zirndorf – okresní město Landkreis Fürth, historické centrum a nejvýznamnější sídlo mimo samostatné město Fürth
 1584. Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti
 1585. Neustadt an der Aisch – okresní město Landkreis Neustadt an der Aisch-Bad Windsheim a historické centrum regionu Aischgrund
