@@ -458,13 +458,13 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     }
 
     if (file.startsWith('seo-pages/places/') && file.endsWith('.js')) {
-      const route = file.match(/^seo-pages\/places\/([^/]+)\/(.+)\.js$/)
+      const route = file.match(/^seo-pages\\/places\\/([^/]+)\\/(.+)\\.js$/)
       if (route) {
         const [, country, routeSlug] = route
         const candidates = [
           routeSlug.replaceAll('/', '-') + '.test.mjs',
           routeSlug.split('/').at(-1) + '.test.mjs',
-          routeSlug.replaceAll('/', '/') + '-page.test.mjs',
+          routeSlug.replaceAll('/', '-') + '-page.test.mjs',
           routeSlug.replaceAll('/', '-') + '-release-contract.test.mjs',
         ]
         candidates.forEach(add)
