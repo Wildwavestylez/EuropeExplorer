@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-sindelfingen",
+      "name": "Sindelfingen",
+      "route": "/places/germany/sindelfingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.713,
+        "lon": 9.003
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sindelfingen",
+        "de": "Sindelfingen",
+        "en": "Sindelfingen",
+        "es": "Sindelfingen",
+        "fr": "Sindelfingen",
+        "it": "Sindelfingen",
+        "nl": "Sindelfingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
