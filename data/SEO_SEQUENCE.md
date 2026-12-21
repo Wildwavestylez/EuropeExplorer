@@ -1619,7 +1619,7 @@ První společně potvrzené destinace v pořadí výroby:
 1612. Karlstadt – Kreisstadt Landkreis Main-Spessart, historické město na Mohanu s dochovaným centrem a významnou správní rolí — HOTOVO
 1613. Lohr am Main – největší město okresu, malebné historické centrum na Mohanu a významné regionální hospodářské i kulturní středisko — HOTOVO
 1614. Marktheidenfeld – třetí největší město okresu, historické město na Mohanu a důležité regionální centrum — PSČ
-1615. Miltenberg – Kreisstadt Landkreis Miltenberg, mimořádně zachovalé historické město na Mohanu s hrázděnými domy
+1615. Miltenberg – Kreisstadt Landkreis Miltenberg, mimořádně zachovalé historické město na Mohanu s hrázděnými domy — HOTOVO
 1616. Erlenbach am Main – největší město okresu, významné regionální centrum na Mohanu
 1617. Obernburg am Main – historické město s římskými kořeny a důležitým centrem dolního údolí Mohanu — PSČ
 1618. Bad Neustadt an der Saale – Kreisstadt Landkreis Rhön-Grabfeld, největší město okresu a regionální centrum na Fränkische Saale
