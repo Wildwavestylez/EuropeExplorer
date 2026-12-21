@@ -1,5 +1,5 @@
 {
-  "registry_version": 1325,
+  "registry_version": 1326,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54939,6 +54939,60 @@
         "https://commons.wikimedia.org/wiki/File:Basilika_Vierzehnheiligen,_Meisterwerk_des_fr%C3%A4nkischen_Barocks.jpg"
       ],
       "editorial_notes": "Samostatná poutní bazilika u Bad Staffelsteinu, součást místního landmark clusteru, nikoli globální městská destinace. Poutní tradice vychází z vidění langheimského pastýře Hermanna Leichta v letech 1445–1446; kaple na místě vznikla 1448. Základní kámen dnešní baziliky položen 23. 4. 1743 podle projektu Balthasara Neumanna; vysvěcena 14. 9. 1772 po 29 letech stavby. Gnadenaltar na místě údajného zjevení vytvořil Michael Küchel, výzdobu a štuky Johann Michael Feichtmayr, fresky Giuseppe Appiani. Titul Basilica minor získala roku 1897. Reprezentativní bod 50.115667,11.054072, zoom 17. Hero photo: Basilika Vierzehnheiligen, Meisterwerk des fränkischen Barocks.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie baziliky; Arcidiecéze Bamberg; Wikimedia Commons."
+    },
+    {
+      "id": "de-kloster-banz",
+      "name": "Kloster Banz",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kloster-banz",
+      "source_file": "seo-pages/places/germany/kloster-banz.js",
+      "coordinates": {
+        "lat": 50.13345,
+        "lon": 11.0001
+      },
+      "parent_id": "de-bad-staffelstein",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kloster Banz",
+        "de": "Kloster Banz",
+        "en": "Kloster Banz",
+        "es": "Kloster Banz",
+        "fr": "Kloster Banz",
+        "it": "Kloster Banz",
+        "nl": "Kloster Banz"
+      },
+      "aliases": [
+        "Banz Abbey",
+        "Banz Monastery",
+        "Abtei Banz",
+        "Benediktinerabtei Banz",
+        "Banzberg Monastery",
+        "Former Benedictine Abbey of Banz"
+      ],
+      "sources": [
+        "https://www.hss.de/bildungszentren/kloster-banz",
+        "https://www.frankenweg.de/poi/kloster_banz-6967/",
+        "https://www.filmbayern.de/de/public/locations/kloster-banz",
+        "https://commons.wikimedia.org/wiki/File:KlosterBanz.jpg"
+      ],
+      "editorial_notes": "Samostatná historická památka a bývalé benediktinské opatství nad údolím Mohanu, lokální landmark cluster Bad Staffelstein, nikoli globální městská destinace. Původně hrad, kolem 1070 převeden na benediktinské opatství. Barokní přestavba spojena s Leonhardem a Johannem Dientzenhoferovými a Balthasarem Neumannem; klášterní kostel, reprezentativní prostory a výrazné schodiště. Po sekularizaci 1814 majetek bavorského vévody Wilhelma, přeměna na sídlo a sbírky historické, paleontologické a orientální. Od 1978 vlastnictví Hanns-Seidel-Stiftung, vzdělávací a konferenční centrum, muzeum. Reprezentativní bod 50.13345,11.00010, zoom 16. Hero photo: KlosterBanz.jpg, MaxEmanuel, Wikimedia Commons, CC0 1.0. Zdroje: Hanns-Seidel-Stiftung, Frankenweg, Film Commission Bayern, Wikimedia Commons."
     }
   ],
   "version": 1274
