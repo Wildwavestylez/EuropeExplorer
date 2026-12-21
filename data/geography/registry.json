@@ -1,5 +1,5 @@
 {
-  "registry_version": 1378,
+  "registry_version": 1379,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -38365,6 +38365,56 @@
       "editorial_notes": "Historische Stadt in Niederbayern am Rand der Hallertau, mit mittelalterlicher Geschichte der Babonen und Stadtrechten 1348; erhaltene Maderturm und weitere Spuren der Stadtbefestigung, historischer Stadtplatz mit Bürgerhäusern und gotischem Rathaus mit Renaissancegiebel; Geburtsstadt des bayerischen Chronisten Johannes Aventinus. Kuchlbauer Turm als Hundertwasser-inspiriertes Architekturprojekt, 2007–2010 in angepasster Planung von Peter Pelikan umgesetzt, goldene Kuppel und organische Formen; benachbartes KunstHaus. Map centre 48.8167,11.8494, zoom 16. Hero photo Abensberg Kuchlbauer-Turm 2010 01.jpg, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Sources Stadt Abensberg Touristik, Kuchlbauer, Herzstück Bayern, Commons."
     },
     {
+      "id": "de-aichach",
+      "name": "Aichach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/aichach",
+      "source_file": "seo-pages/places/germany/aichach.js",
+      "coordinates": {
+        "lat": 48.459687,
+        "lon": 11.131483
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aichach",
+        "de": "Aichach",
+        "en": "Aichach",
+        "es": "Aichach",
+        "fr": "Aichach",
+        "it": "Aichach",
+        "nl": "Aichach"
+      },
+      "aliases": [
+        "Aichach",
+        "Aichach, Bavaria",
+        "Aichach-Friedberg",
+        "Aichach, Germany"
+      ],
+      "sources": [
+        "https://www.aichach.de/Rathaus/Stadt-Aichach/Geschichte/",
+        "https://www.aichach.de/Freizeit-G%C3%A4ste/Aichach-erleben/Sehensw%C3%BCrdigkeiten-und-Museen",
+        "https://www.aichach.de/Freizeit-G%C3%A4ste/Info-Service/Stadtf%C3%BChrungen-und-Audioguides/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Aichach_%2723.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Landkreis Aichach-Friedberg v Bavorsku. Aichach je úzce spojeno s Wittelsbachy: jejich rodová pevnost Wittelsbach byla poprvé zmíněna 1115, město se rozvíjelo od počátku 13. století a Ludvík Bavorský mu udělil městská privilegia 1347. Stadtplatz sleduje starou obchodní cestu Augsburg–Regensburg, barokní radnice byla postavena 1705–1706, městské brány připomínají opevnění a Untere Tor hostí Wittelsbacher Museum. Nedaleký vodní zámek Unterwittelsbach (Sisi-Schloss) byl loveckým zámkem vévody Maxe v Bavorsku. Reprezentativní mapový bod: historická radnice, 48.459687,11.131483, zoom 16. Hero fotografie Rathaus Aichach '23.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Aichach – Geschichte, Sehenswürdigkeiten und Museen, Stadtführungen; Wikimedia Commons – Rathaus Aichach '23.jpg."
+    },
+    {
       "id": "de-altdorf-bei-nuernberg",
       "name": "Altdorf bei Nürnberg",
       "country_code": "DE",
@@ -38749,6 +38799,58 @@
       },
       "editorial_summary": "Historische Mainstadt in Unterfranken mit Schloss Johannisburg aus rotem Sandstein, dem Pompejanum und einer Altstadt zwischen Residenzgeschichte und Flussufer.",
       "source_notes": "Bayerische Schlösserverwaltung, Schloss Johannisburg history and official Aschaffenburg city portrait; Wikimedia Commons image File:Schloss Johannisburg Aschaffenburg 2025-02-23 02.jpg by Leonhard Lenz, CC0 1.0."
+    },
+    {
+      "id": "de-augsburg",
+      "name": "Augsburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/augsburg",
+      "source_file": "seo-pages/places/germany/augsburg.js",
+      "coordinates": {
+        "lat": 48.3686,
+        "lon": 10.897
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Augsburg",
+        "de": "Augsburg",
+        "en": "Augsburg",
+        "es": "Augsburg",
+        "fr": "Augsburg",
+        "it": "Augsburg",
+        "nl": "Augsburg"
+      },
+      "aliases": [
+        "Augsburg",
+        "Augsburg, Bavaria",
+        "Augsburg, Swabia",
+        "Augsburg, Germany",
+        "Augusta Vindelicorum"
+      ],
+      "sources": [
+        "https://www.augsburg.de/kultur/sehenswuerdigkeiten/",
+        "https://www.augsburg-tourismus.de/en/sights/highlights",
+        "https://whc.unesco.org/en/list/1580",
+        "https://www.unesco.de/staette/augsburger-wassermanagement-system/",
+        "https://commons.wikimedia.org/wiki/File:Augsburger_Rathausplatz.jpg"
+      ],
+      "editorial_notes": "Významné samostatné statutární město a historické centrum bavorského Švábska. Římská Augusta Vindelicorum vznikla kolem roku 15 př. n. l. na strategickém místě mezi Lechem a Wertachem. Augsburg byl středověkým obchodním městem a v 15.–16. století finančním centrem Fuggerů. Fuggerei založena Jakobem Fuggerem roku 1521; dodnes fungující sociální sídliště. Renesanční radnice Eliase Holla postavena 1615–1620, Zlatý sál dokončen 1624. Vodohospodářský systém s kanály, věžemi, kašnami a vodními elektrárnami vznikal po staletí; UNESCO 2019. Reprezentativní mapový bod Rathausplatz 48.3686,10.8970, zoom 16. Hero fotografie Augsburger Rathausplatz.jpg, Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Augsburg, Regio Augsburg Tourismus, UNESCO a Wikimedia Commons."
     },
     {
       "id": "de-bad-fuessing",
@@ -39146,6 +39248,59 @@
       "editorial_notes": "Samostatná městská destinace, historické svobodné říšské město a lázně v Landkreis Neustadt an der Aisch-Bad Windsheim, Mittelfranken, globální scope. Windsheim poprvé písemně doložen 741 jako Uuinidesheim; roku 1284 poprvé jako město, 1295 král Adolf potvrdil Reichsstadt a vlastní jurisdikci. Reformace 1525; požár centra 3. 12. 1730, barokní radnice přestavěna 1731–1733. Astronomická Rathausuhr pochází z mechanismu 1717 a zobrazuje čas, měsíc, fázi Měsíce a zodiac. Heilquellen objeveny 1891, status Bad 1961. Fränkisches Freilandmuseum otevřeno 1982, 45 ha, cca 125 historických staveb, 700 let franckého každodenního života. Město hostí Bayerische Landesgartenschau 29. 4.–3. 10. 2027. Reprezentativní mapový bod historického Marktplatz/Rathaus: 49.5023,10.4167, zoom 16. Hero fotografie Rathaus detailaufnahme, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Stadt Bad Windsheim, Fränkisches Freilandmuseum, Landesgartenschau 2027 a Wikimedia Commons."
     },
     {
+      "id": "de-bad-woerishofen",
+      "name": "Bad Wörishofen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-woerishofen",
+      "source_file": "seo-pages/places/germany/bad-woerishofen.js",
+      "coordinates": {
+        "lat": 48.0068,
+        "lon": 10.5927
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Wörishofen",
+        "de": "Bad Wörishofen",
+        "en": "Bad Wörishofen",
+        "es": "Bad Wörishofen",
+        "fr": "Bad Wörishofen",
+        "it": "Bad Wörishofen",
+        "nl": "Bad Wörishofen"
+      },
+      "aliases": [
+        "Bad Wörishofen",
+        "Bad Woerishofen",
+        "Bad Wörishofen, Bayern, Germany",
+        "Bad Wörishofen, Unterallgäu"
+      ],
+      "sources": [
+        "https://www.bad-woerishofen.de/kneipp-gesundheit-wellness/kneipp-leben-stadt-wissenswertes/stadtgeschichte-von-bad-woerishofen",
+        "https://www.bad-woerishofen.de/entdecken-entspannen-bewegen/fuehrungen/audioguide-hearonymus",
+        "https://www.bad-woerishofen.de/poi/wandelhalle",
+        "https://www.bad-woerishofen.de/poi/stadtgarten",
+        "https://www.bad-woerishofen.de/poi/kneippdenkmal-bad-woerishofen",
+        "https://www.germany.travel/en/experience-enjoy/bad-woerishofen.html",
+        "https://commons.wikimedia.org/wiki/File:Bad_W%C3%B6rishofen,_Luitpold-Leusser-Platz_mit_Kurhaus_(2012-07-24).JPG"
+      ],
+      "editorial_notes": "Bad Wörishofen, město a Kneipp-Heilbad v bavorském Švábsku, Landkreis Unterallgäu. První listinná zmínka Werenshova 1067. Dominikánský klášter, barokní kostel 1718–1721 pod vedením Dominika Zimmermanna. Sebastian Kneipp byl od 1855 zpovědníkem kláštera a od 1881 farářem St. Justina, zde rozvíjel holistickou metodu zdraví. Obec rozhodla o lázeňském statusu 1890, Kurpark započal 1894, titul Bad 1920, městská práva a Kneipp-Heilbad 1994. Historická Wandelhalle byla postavena 1890, uchovává kazatelnu, z níž Kneipp přednášel. Kurhaus / Luitpold-Leusser-Platz mapový střed 48.0068,10.5927 zoom 16. Hlavní foto Luitpold-Leusser-Platz mit Kurhaus (2012-07-24), Lothar Spurzem, Wikimedia Commons, CC BY-SA 2.0 Germany. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
+    },
+    {
       "id": "de-bamberg",
       "name": "Bamberg",
       "country_code": "DE",
@@ -39502,6 +39657,57 @@
         "https://commons.wikimedia.org/wiki/File:Bodenmais_(Bavorsko)_Silberberg_(1).jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace pod Silberbergem v Bavorském lese. První písemný doklad o těžbě zlata kolem roku 1300; od 15. století těžba stříbra, svobodná hornická obec s privilegii 1522. Po poklesu drahých kovů výroba vitriolu a potée/Polierrot, oxid železa pro leštění skla a zrcadel; produkt se exportoval. Poslední směna v dole 27. 5. 1962, historické návštěvnické důlní muzeum. Sklářská tradice v regionu od 15. století, JOSKA Waldglashütte/Glasparadies. Silberberg 955 m, dvojvrchol Bischofshaube; tradiční centrum s kostelem Mariä Himmelfahrt, Rißlochfälle, lesní krajina a Großer Arber v okolí. Reprezentativní mapový bod 49.0667,13.1000, zoom 15. Hero foto: Bodenmais (Bavorsko) Silberberg (1).jpg, Lubor Ferenc, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Markt Bodenmais Ortsgeschichte a Silberberg, Bayerisches Landesamt für Umwelt, Wikimedia Commons."
+    },
+    {
+      "id": "de-boeblingen",
+      "name": "Böblingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/boeblingen",
+      "source_file": "seo-pages/places/germany/boeblingen.js",
+      "coordinates": {
+        "lat": 48.6833,
+        "lon": 9.0117
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Böblingen",
+        "de": "Böblingen",
+        "en": "Böblingen",
+        "es": "Böblingen",
+        "fr": "Böblingen",
+        "it": "Böblingen",
+        "nl": "Böblingen"
+      },
+      "aliases": [
+        "Boeblingen",
+        "Böblingen, Baden-Württemberg",
+        "Böblingen, Germany",
+        "Landkreis Böblingen",
+        "Böblingen Stuttgart"
+      ],
+      "sources": [
+        "https://www.boeblingen.de/,Lde/stadt--wirtschaft/stadtportrait/stadtteile-und-stadttreffs/altstad",
+        "https://www.stuttgart-tourist.de/en/a-boeblingen",
+        "https://www.boeblingen.de/freizeit--kultur/kultur/museen-und-galerie",
+        "https://commons.wikimedia.org/wiki/File:St._Dionysius_B%C3%B6blingen_02.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Böblingen und eigenständige Stadtlandingpage, globaler Discovery-Scope. Altstadt auf Schlossberg mit Marktstraße; erste schriftliche Erwähnung um 1100, planmäßige Stadtgründung in der zweiten Hälfte des 13. Jh. unter den Pfalzgrafen von Tübingen. Stadtkirche St. Dionysius am Marktplatz ist Wahrzeichen, gotischer Chor aus dem 15. Jh. blieb trotz Zerstörung im Zweiten Weltkrieg erhalten; Wiederaufbau 1949–50. Böblingen war Schauplatz einer entscheidenden Bauernkriegsschlacht am 12. Mai 1525. Eisenbahnanschluss 1879, danach industrieller Aufschwung; heute Museumsstadt, Kongresszentrum, zwei Seen und Naherholung Schönbuch. Hero-Bild St. Dionysius Böblingen 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Map point Altstadt/Marktplatz 48.6833,9.0117, zoom 17. Quellen: Stadt Böblingen Altstadt; Stuttgart Tourismus; Stadt Böblingen Museen; Wikimedia Commons Bilddatei."
     },
     {
       "id": "de-burg-zu-burghausen",
@@ -39865,6 +40071,60 @@
       "editorial_notes": "Historické okresní město v Dolním Bavorsku na Dunaji, označované jako brána Bavorského lesa. První písemná zmínka 1002, městská práva ve 13. století. Tržní ulice a historický Stadtplatz; jižní část Altes Rathaus datována 1535, gotická věž a heraldické kamenické detaily. Grabkirche St. Peter und Paul vznikla kolem 1360–1390, barokní věž od Michaela Fischera dokončena 1727. Stadtmauer ze 14. století původně obepínala město, zůstal asi 30 m úsek s dřevěným Wehrgangem; na počátku 19. století se části prodávaly pro stavební využití. Stadtpfarrkirche Mariä Himmelfahrt na starším sídelním místě má pozdně gotický chór a věž, barokní loď 1655–57 a baldachýnový hlavní oltář Matthiase Seybolda z roku 1749, původně pro Eichstätt. Město mezi Dunajem a zalesněnými svahy Bavorského lesa, výškový rozdíl v rámci městského území uváděn kolem 800 m. Mapový bod Altes Rathaus/Stadtplatz 48.8329,12.9619, zoom 16. Hero foto Deggendorf Altes Rathaus 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Deggendorf, Deggendorf Travel, Stadtpfarrei, Ostbayern Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-dillingen-an-der-donau",
+      "name": "Dillingen an der Donau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dillingen-an-der-donau",
+      "source_file": "seo-pages/places/germany/dillingen-an-der-donau.js",
+      "coordinates": {
+        "lat": 48.5816,
+        "lon": 10.4952
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dillingen an der Donau",
+        "de": "Dillingen an der Donau",
+        "en": "Dillingen an der Donau",
+        "es": "Dillingen an der Donau",
+        "fr": "Dillingen an der Donau",
+        "it": "Dillingen an der Donau",
+        "nl": "Dillingen an der Donau"
+      },
+      "aliases": [
+        "Dillingen",
+        "Dillingen an der Donau",
+        "Dillingen a.d. Donau",
+        "Dillingen, Bavaria",
+        "Dillingen, Swabia",
+        "Dillingen, Germany"
+      ],
+      "sources": [
+        "https://www.dillingen-donau.de/tourismus/sehenswertes/sehenswuerdigkeiten",
+        "https://www.dillingen-donau.de/tourismus/stadt-hochstiftmuseum/das-museum",
+        "https://www.dillingerland.de/region-und-kultur/unsere-orte/dillingen/",
+        "https://erlebe.bayern/storys/dillingen-an-der-donau/",
+        "https://www.bayerisch-schwaben.de/staedte/dillingen",
+        "https://commons.wikimedia.org/wiki/File:Dillingen_a.d._Donau_Mitteltor_01.jpg"
+      ],
+      "editorial_notes": "Große Kreisstadt a správní sídlo Landkreis Dillingen v Bayerisch-Schwaben, na Dunaji. Místo „Dilinga“ je poprvé písemně doloženo 973; 1258 připadlo Hochstift Augsburg a do sekularizace 1802 bylo rezidencí knížecích biskupů. Historické centrum: zámek na středověkých základech, Königstraße, radnice kolem 1500, poslední dochovaná městská brána Mitteltorturm (cca 1230; 32 m; dnešní podoba po požáru 1753), Basilika St. Peter dokončená 1628, bývalá jezuitská univerzita a Goldener Saal s rokoko freskami a štukem kolem 1740. Dillingen souvisí se Sebastianem Kneippem, který zde studoval, a Wilhelmem Bauerem, zdejším rodákem a průkopníkem ponorky. Centrum/map point 48.5816,10.4952; map zoom 16. Hero Mitteltorturm, Harald Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Dillingen, Dillinger Land, Bayerisch-Schwaben, Erlebe Bayern a Wikimedia Commons. Editorialní příběh zdůrazňuje rezidenční univerzitní dědictví a historickou bránu."
+    },
+    {
       "id": "de-dinkelsbuehl",
       "name": "Dinkelsbühl",
       "country_code": "DE",
@@ -39913,6 +40173,58 @@
         "https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_M%C3%BCnster_St._Georg_Chor.JPG"
       ],
       "editorial_notes": "Významné středověké město v bavorských Frankách, globální scope. Osídlení spojováno s franským královským dvorem kolem 8. století, první písemná zmínka 1188. Ve středověku svobodné říšské město s obchodem a výrobou sukna; 1323 právo používat vlastní míru sukna. Münster St. Georg vznikal 1448–1499. Současné městské opevnění se budovalo od cca 1372, dochovaný okruh asi 2,5 km, čtyři městské brány a 20 věží. Bavorský král Ludwig I. v roce 1826 zakázal bourání hradeb a věží. Reprezentativní mapový bod historického centra/Weinmarkt, 49.0694,10.3197, zoom 16. Hero photo: Dinkelsbühl Münster St. Georg Chor.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský historický přehled a sights, turistický servis Dinkelsbühl, FrankenTourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-donauwoerth",
+      "name": "Donauwörth",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/donauwoerth",
+      "source_file": "seo-pages/places/germany/donauwoerth.js",
+      "coordinates": {
+        "lat": 48.7182,
+        "lon": 10.78089
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Donauwörth",
+        "de": "Donauwörth",
+        "en": "Donauwörth",
+        "es": "Donauwörth",
+        "fr": "Donauwörth",
+        "it": "Donauwörth",
+        "nl": "Donauwörth"
+      },
+      "aliases": [
+        "Donauwörth",
+        "Donauwoerth",
+        "Donauwörth, Bavaria",
+        "Donauwörth, Bayern",
+        "Donauwörth, Germany"
+      ],
+      "sources": [
+        "https://www.donauwoerth.de/sehenswertes/reichsstrasse-209/",
+        "https://www.donauwoerth.de/museen/haus-der-stadtgeschichte/",
+        "https://www.donauwoerth.de/fuehrungen/historische-stadtfuehrung/",
+        "https://www.bayerisch-schwaben.de/staedte/donauwoerth",
+        "https://commons.wikimedia.org/wiki/File:Donauw%C3%B6rth_-_Reichsstra%C3%9Fe.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Donauwörth, bývalé Freie Reichsstadt na soutoku Dunaje a Wörnitz. Reprezentativní mapový bod Reichsstraße/historického centra: 48.7182,10.78089, zoom 16. Historie přes 1000 let; původní Werd; Reichsstraße byla součástí říšské cesty mezi Nürnberg a Augsburg, dnes Romantische Straße. Hlavní místa: Reichsstraße, Rathaus, Tanzhaus, Fuggerhaus, Reichsstadtbrunnen, Altstadtinsel Ried, gotisches Liebfrauenmünster, Wallfahrtskirche Heilig Kreuz s Kreuzpartikel, Rieder Tor/Haus der Stadtgeschichte. Bombardování 11. a 19. dubna 1945 silně zničilo město, následoval obnovný rebuild Reichsstraße. Hero photo: Donauwörth - Reichsstraße.jpg, Franzfoto, Wikimedia Commons, GFDL 1.2+ / CC BY-SA 3.0; explicit attribution/licensing metadata. Zdroje: Stadt Donauwörth Reichsstraße, Haus der Stadtgeschichte, Historische Stadtführung; Bayerisch-Schwaben tourism; Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
     },
     {
       "id": "de-ebern",
@@ -40587,6 +40899,58 @@
       "editorial_notes": "Kreisstadt Freyung-Grafenau, Niederbayern, am Rand des Bayerischen Waldes und nahe der tschechischen Grenze. Ort entwickelte sich im Schatten von Schloss Wolfstein (um 1200, Bischof Wolfger von Erla) und am oberen Goldenen Steig, historische Handelsroute nach Böhmen. Name Freyung erinnert an eine Abgabenbefreiung zur Förderung der Besiedlung. Stadtbrand 1872 zerstörte Kirche und 42 Anwesen; neugotische Stadtpfarrkirche Mariä Himmelfahrt neu eingeweiht 1877. Schramlhaus um 1700 überstand den Brand, heute Wolfsteiner Heimatmuseum mit Handwerk, Hinterglasbildern und regionaler Lebensweise. Schloss Wolfstein beherbergt Museum Jagd-Land-Fluss und Galerie. Freyung erhielt Stadtrecht 1953. Karte Zentrum Stadtplatz 48.8077,13.5460, zoom 16. Hero photo Stadtplatz Nr 1 bis 7 von Nordwesten, Flodur63, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Freyung Geschichte, Schramlhaus/Heimatmuseum, Kirchen, Stadttour und Commons."
     },
     {
+      "id": "de-friedberg",
+      "name": "Friedberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/friedberg",
+      "source_file": "seo-pages/places/germany/friedberg.js",
+      "coordinates": {
+        "lat": 48.3552,
+        "lon": 10.9784
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedberg",
+        "de": "Friedberg",
+        "en": "Friedberg",
+        "es": "Friedberg",
+        "fr": "Friedberg",
+        "it": "Friedberg",
+        "nl": "Friedberg"
+      },
+      "aliases": [
+        "Friedberg",
+        "Friedberg (Bayern)",
+        "Friedberg, Bavaria",
+        "Friedberg, Swabia",
+        "Friedberg, Germany"
+      ],
+      "sources": [
+        "https://www.friedberg.de/kultur-tourismus/",
+        "https://www.friedberg.de/kultur-tourismus/wittelsbacher-schloss-friedberg/",
+        "https://www.friedberg.de/kultur-tourismus/tourismus/friedberg-entdecken/sehenswuerdigkeiten/",
+        "https://wittelsbacherland.de/startseite/staedte-kultur/friedberg/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Friedberg_(Bayern).jpg"
+      ],
+      "editorial_notes": "Historická Kreisstadt Landkreis Aichach-Friedberg v bavorské Švábsko. Město založili 1264 vévoda Ludvík II. Bavorský a jeho synovec Konradin jako opevněnou plánovanou osadu vůči Augsburgu a u solné cesty. Dochované hradby, Wittelsbacher Schloss (hradní počátky kolem 1257; renesanční přestavba po požáru 1541), muzeum s hodinami a friedbergskou fajánsí, radnice 1673/74 a Marienbrunnen s Mariensäule připomínající mor 1599. V 17.–18. století významné centrum hodinářství a exportu. Festival Friedberger Zeit každé tři roky připomíná tuto éru. Hero Rathaus Friedberg (Bayern).jpg, Henri97, CC0 1.0. Zdroje: Stadt Friedberg, Wittelsbacher Land, Wikimedia Commons."
+    },
+    {
       "id": "de-fuerstenfeldbruck",
       "name": "Fürstenfeldbruck",
       "country_code": "DE",
@@ -40637,6 +41001,57 @@
       ],
       "editorial_notes": "Historische Große Kreisstadt westlich von München an der Amper. Zwei Ortskerne: Markt Bruck am Flussübergang und Zisterzienserkloster Fürstenfeld. Markt Bruck erstmals 1306 urkundlich; Kloster 1263 von Herzog Ludwig II. als Bußstiftung gegründet. Barockanlage ab 1691, Klosterkirche Mariä Himmelfahrt ab 1700; heute Kultur- und Veranstaltungsareal, Museum und Konzertforum. Stadtname Fürstenfeldbruck seit 1908, Stadterhebung 1935, Große Kreisstadt seit 2006. Map center Altstadt/Amper/kloster connection 48.1797, 11.2554, zoom 16. Hero photo file to verify before release. Sources: Stadt Fürstenfeldbruck, Oberbayern Tourism, Munich Tourism, Wikimedia Commons.",
       "created_from": "SEO landing-page implementation; seven-language city page"
+    },
+    {
+      "id": "de-fuessen",
+      "name": "Füssen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/fuessen",
+      "source_file": "seo-pages/places/germany/fuessen.js",
+      "coordinates": {
+        "lat": 47.5676,
+        "lon": 10.7004
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Füssen",
+        "de": "Füssen",
+        "en": "Füssen",
+        "es": "Füssen",
+        "fr": "Füssen",
+        "it": "Füssen",
+        "nl": "Füssen"
+      },
+      "aliases": [
+        "Füssen",
+        "Fuessen",
+        "Füssen, Bavaria",
+        "Füssen, Ostallgäu",
+        "Füssen, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-fuessen.de/Das-ist-Fuessen/Historisches",
+        "https://www.fuessen.de/en/old-town/",
+        "https://www.fuessen.de/en/culture/old-town/",
+        "https://commons.wikimedia.org/wiki/File:F%C3%BCssen_-_Altstadt.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace Füssen v Landkreis Ostallgäu, historické město na Lechu a severním konci Via Claudia Augusta. Reprezentativní mapový bod starého města u Hohes Schloss/St. Mang: 47.5676,10.7004, zoom 16. Římská Via Claudia Augusta vedla přes Lech a na Schlossbergu stála pozdně římská pevnost. Misionář Magnus zde působil v 8. století; benediktinský klášter St. Mang vznikl v 9. století. Městská práva nejpozději kolem 1286, od 1313 pod augsburskými biskupy; Hohes Schloss jako rezidence a letní sídlo. Staré město s pozdně gotickým hradem, barokním klášterem, Reichenstraße a iluzivními fasádními malbami. Hero fotografie Füssen - Altstadt.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Füssen Historisches; Füssen Tourismus official old town/culture pages; Wikimedia Commons. Sedmijazyčná landing page, globální scope."
     },
     {
       "id": "de-furth",
@@ -40794,6 +41209,57 @@
       "editorial_notes": "Historické město na severním okraji Steigerwaldu v jižních Dolních Frankách. Jméno odvozeno od „Hof des Gerold“; osídlení 750–779 spojované s Ilbincsche Schenkung klášteru Fulda; roku 1350 městem a sídlem archidiakonátu. Historické centrum se dvěma prstenci hradeb, středověká vnitřní linie od 14. století, Weißer Turm, Hexenturm, historické hrázděné domy a renesanční radnice. Steigerwalddom (Stadtpfarrkirche Maria de Rosario und St. Regiswindis) dominantou. Městská muzea: Welterfolg Nähmaschine a Bayerisches Schulmuseum; Johanniskapelle z 1497 a expozice Kunst und Geist der Gotik. Steigerwald, vinice, pěší/cyklo trasy a 2Franken-Radweg v okolí. Mapové centrum Marktplatz: 49.900917, 10.349833, zoom 17. Hero photo: Dguendel, Wikimedia Commons, CC BY 3.0. Zdroje: městský turistický portál, městská historie, muzea, FrankenTourismus, Wikimedia Commons."
     },
     {
+      "id": "de-gersthofen",
+      "name": "Gersthofen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gersthofen",
+      "source_file": "seo-pages/places/germany/gersthofen.js",
+      "coordinates": {
+        "lat": 48.417,
+        "lon": 10.8792
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gersthofen",
+        "de": "Gersthofen",
+        "en": "Gersthofen",
+        "es": "Gersthofen",
+        "fr": "Gersthofen",
+        "it": "Gersthofen",
+        "nl": "Gersthofen"
+      },
+      "aliases": [
+        "Gersthofen",
+        "Gersthofen, Bavaria",
+        "Gersthofen, Swabia",
+        "Gersthofen, Germany"
+      ],
+      "sources": [
+        "https://gersthofen.de/stadt/unsere-stadt/stadtportrait/",
+        "https://www.pg-gersthofen.de/kirchen-und-raume/st-jakobus-maj/",
+        "https://www.ballonmuseum-gersthofen.de/",
+        "https://www.ballonmuseum-gersthofen.de/seite/footer/anfahrt.php",
+        "https://commons.wikimedia.org/wiki/File:Gersthofen_-_Bahnhofstr_v_O,_Ballonmuseum.jpg"
+      ],
+      "editorial_notes": "Gersthofen, severní soused Augsburgu v Landkreis Augsburg, leží mezi Lechem a Schmutter. Osada Gerfredshova je doložena roku 969. U dnešního kostela sv. Jakuba stála římská svatyně Merkura; její zbytky byly odkryty při přestavbě 1854. Kamenný románský kostel z 12. století byl nahrazen novorománským chrámem vysvěceným 1864. Římská Via Claudia Augusta procházela zdejším širším regionem. Město má Ballonmuseum věnované historii a technice balónového létání; oficiální museum jej označuje za jedno z největších a nejstarších muzeí svého oboru. Centrum/Rathausplatz, souřadnice 48.4170,10.8792, zoom 16. Hero fotografie Bahnhofstraße s Ballonmuseum, Flodur63, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Gersthofen, farnost St. Jakobus, Ballonmuseum a Wikimedia Commons."
+    },
+    {
       "id": "de-grafenau",
       "name": "Grafenau",
       "country_code": "DE",
@@ -40894,6 +41360,58 @@
         "https://commons.wikimedia.org/wiki/File:Gipfel-Plateau_Gro%C3%9Fer_Arber.jpg"
       ],
       "editorial_notes": "Samostatná přírodní horská destinace na bavorsko-české hranici, 1 456 m, nejvyšší hora Bavorského lesa i Bavorského a Českého hraničního masivu. Výrazné skalní bloky na otevřené vrcholové plošině, panorama Bavorského lesa, Šumavy a při dobré viditelnosti Alp. Vrcholová stanoviště s postglaciálními reliktními druhy, součást Natura 2000; návštěvníci mají zůstat na značených cestách. Pěší trasy i lanovka, v zimě lyžařské středisko; okolní přírodní prvky zahrnují Velké a Malé Javorské jezero, mokřady, lesy a vodopády Rißloch. Reprezentativní bod 49.1120,13.1370, zoom 15. Hero fotografie: Gipfel-Plateau Großer Arber.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerischer Wald, Naturpark Bayerischer Wald, Arberland, Wikimedia Commons."
+    },
+    {
+      "id": "de-guenzburg",
+      "name": "Günzburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/guenzburg",
+      "source_file": "seo-pages/places/germany/guenzburg.js",
+      "coordinates": {
+        "lat": 48.4558,
+        "lon": 10.2767
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Günzburg",
+        "de": "Günzburg",
+        "en": "Günzburg",
+        "es": "Günzburg",
+        "fr": "Günzburg",
+        "it": "Günzburg",
+        "nl": "Günzburg"
+      },
+      "aliases": [
+        "Günzburg",
+        "Guenzburg",
+        "Günzburg, Bavaria",
+        "Günzburg, Swabia",
+        "Günzburg, Germany"
+      ],
+      "sources": [
+        "https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/",
+        "https://www.guenzburg.de/geschichte-zukunft/stadtportraet/",
+        "https://www.guenzburg-tourismus.de/en/explore/attractions/favorite-places/",
+        "https://www.guenzburg-tourismus.de/fileadmin/user_upload/tourismus/guenzburg_stadtplan_2022_final.pdf",
+        "https://commons.wikimedia.org/wiki/File:G%C3%BCnzburg_Marktplatz_2014.jpg"
+      ],
+      "editorial_notes": "Große Kreisstadt a správní centrum Landkreis Günzburg v Bayerisch-Schwaben. Římské kastell u dunajského přechodu a křižovatky cest nejpozději 77/78 n. l., osada Gontia, prosperující do první poloviny 5. století; archeologické nálezy a rozsáhlé pohřebiště. V pramenech znovu 1065; více než 500 let habsburské vlády v Předním Rakousku, správní a obchodní centrum a habsburská mincovna. Staré město s Marktplatz, Unteres Tor, Kuhturm, Schloss/Hofkirche, bývalým Piaristenkollegem a Frauenkirche (1736–1741), rokokovým dílem Dominika Zimmermanna, předchůdcem Wieskirche. LEGOLAND otevřen 17. 5. 2002; město rodinný turistický hub, Donauried a Dunajská cyklostezka. Map center historické tržiště/Unteres Tor 48.4558,10.2767 zoom 16. Hero Marktplatz, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Günzburg, Günzburg Tourismus, city map 2022, Wikimedia Commons."
     },
     {
       "id": "de-gunzenhausen",
@@ -41185,6 +41703,105 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "bayreuth-landmarks"
+    },
+    {
+      "id": "de-illertissen",
+      "name": "Illertissen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/illertissen",
+      "source_file": "seo-pages/places/germany/illertissen.js",
+      "coordinates": {
+        "lat": 48.2228,
+        "lon": 10.107
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Illertissen",
+        "de": "Illertissen",
+        "en": "Illertissen",
+        "es": "Illertissen",
+        "fr": "Illertissen",
+        "it": "Illertissen",
+        "nl": "Illertissen"
+      },
+      "aliases": [
+        "Illertissen",
+        "Illertissen, Bavaria, Germany",
+        "Vöhlinstadt Illertissen"
+      ],
+      "sources": [
+        "https://www.bayerisch-schwaben.de/staedte/illertissen",
+        "https://www.landkreis.neu-ulm-tourismus.de/poi/voehlinschloss-in-illertissen",
+        "https://www.landkreis.neu-ulm-tourismus.de/tour/erlebnisrunde-illertissen",
+        "https://www.bayerisch-schwaben.de/staedte/illertissen/stadthupfel-tipp-illertissen",
+        "https://commons.wikimedia.org/wiki/File:Illertissen,_Schlo%C3%9F,_001.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Illertissen v bavorském Švábsku, regionální středisko v údolí Illeru mezi Ulmem a Memmingenem. První písemná zmínka 954. Vöhlinschloss nad městem je poprvé doložen 1339; rodina Vöhlinů zde vládla 236 let do 1756. Dnes zámek hostí Museum Illertissen a Bayerisches Bienenmuseum. Farní kostel St. Martin má od roku 2006 v věži carillon s 51 zvony. Dalšími charakteristickými prvky jsou Illerauen, Stadtweiher, Museum der Gartenkultur a městské centrum. Reprezentativní mapový bod v historickém centru: 48.2228,10.1070, zoom 16. Hero fotografie Illertissen, Schloß, 001.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Bayerisch-Schwaben tourism; Landkreis Neu-Ulm Tourismus Vöhlinschloss a Erlebnisrunde; Wikimedia Commons. Sedmijazyčná landing page, globální scope."
+    },
+    {
+      "id": "de-immenstadt-im-allgaeu",
+      "name": "Immenstadt im Allgäu",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/immenstadt-im-allgaeu",
+      "source_file": "seo-pages/places/germany/immenstadt-im-allgaeu.js",
+      "coordinates": {
+        "lat": 47.5597,
+        "lon": 10.2192
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Immenstadt im Allgäu",
+        "de": "Immenstadt im Allgäu",
+        "en": "Immenstadt im Allgäu",
+        "es": "Immenstadt im Allgäu",
+        "fr": "Immenstadt im Allgäu",
+        "it": "Immenstadt im Allgäu",
+        "nl": "Immenstadt im Allgäu"
+      },
+      "aliases": [
+        "Immenstadt im Allgäu",
+        "Immenstadt",
+        "Immenstadt, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-immenstadt.de/leben-soziales/stadtgeschichte/",
+        "https://www.alpsee-gruenten.de/immenstadt",
+        "https://www.allgaeu.de/touren/stadtrundgang-durch-die-residenzstadt-immenstadt",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Immenstadt_i._Allg%C3%A4u.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Immenstadt im Allgäu v Landkreis Oberallgäu, historická rezidenční a tržní městská obec pod Allgäuskými Alpami. První písemná zmínka 1275, městská práva a tržní privilegia 22. 7. 1360; tradičně uváděna jako nejstarší město Oberallgäu. Marienplatz s historickou radnicí, bývalým hraběcím úřadem a městským zámkem; význam obchodu na solné cestě Tyrolsko–Bodamské jezero, v 16. století také plátenictví. Obec zahrnuje Bühl am Großen Alpsee s poutní tradicí od 17. století; Großer Alpsee, Kleiner Alpsee, Mittag a Naturpark Nagelfluhkette jsou klíčovým přírodním zázemím. Mapový bod Marienplatz 47.5597,10.2192 zoom 16. Hero fotografie historické radnice Rathaus Immenstadt i. Allgäu.jpg, autor Stephan Möller, Wikimedia Commons, Public domain. Sedmijazyčná landing page, globální scope."
     },
     {
       "id": "de-ingolstadt",
@@ -41754,6 +42371,57 @@
       "created_from": "SEO_SEQUENCE.md item 1103; seven-language landmark landing page"
     },
     {
+      "id": "de-koenigsbrunn",
+      "name": "Königsbrunn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/koenigsbrunn",
+      "source_file": "seo-pages/places/germany/koenigsbrunn.js",
+      "coordinates": {
+        "lat": 48.2697,
+        "lon": 10.891
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Königsbrunn",
+        "de": "Königsbrunn",
+        "en": "Königsbrunn",
+        "es": "Königsbrunn",
+        "fr": "Königsbrunn",
+        "it": "Königsbrunn",
+        "nl": "Königsbrunn"
+      },
+      "aliases": [
+        "Königsbrunn, Bavaria",
+        "Königsbrunn, Swabia",
+        "Königsbrunn, Germany"
+      ],
+      "sources": [
+        "https://www.koenigsbrunn.de/meine-stadt/stadt-auf-dem-lechfeld",
+        "https://www.koenigsbrunn.de/meine-stadt/geschichte/stadtgeschichte",
+        "https://www.koenigsbrunn.de/kultur/museen/mercateum/",
+        "https://www.koenigsbrunn.de/meine-stadt/stadt-auf-dem-lechfeld/stadtrundgang",
+        "https://www.augsburg-tourismus.de/de/poi/mercateum-k%C3%B6nigsbrunn",
+        "https://commons.wikimedia.org/wiki/File:Mercateum.jpg"
+      ],
+      "editorial_notes": "Königsbrunn, největší město Landkreis Augsburg, leží na Lechfeldu jižně od Augsburgu. Archeologické nálezy zahrnují pozůstatky kultury zvoncovitých pohárů, halštatské osady, římských villae rusticae a Mithrovy svatyně. Krajinou procházela Via Claudia Augusta. Roku 1833 byly na královský příkaz vykopány studny pro cestující a poutníky; „Königsbrunnen“ daly jméno osadě. Samostatnou obcí od 7. 1. 1842, městská práva 1967. Lechfeldská bitva roku 955 proběhla v širší oblasti; přesné místní dějiště se nepřisuzuje jako jistota. Hlavní charakteristická dominanta: Mercateum, monumentální globus s historickou mapou odvozenou od Diega Ribera (1529), městský zdroj a Regio Augsburg jej označují za největší globus na světě. Mapový bod na Marktplatz/Rathaus, 48.2697,10.8910, zoom 16. Hero fotografie Mercateum.jpg, Neitram, Wikimedia Commons, CC BY-SA 3.0. Zdroje město Königsbrunn, Regio Augsburg Tourismus a Wikimedia Commons."
+    },
+    {
       "id": "de-koenigssee-st-bartholomae",
       "name": "Königssee and St. Bartholomä",
       "country_code": "DE",
@@ -41854,6 +42522,58 @@
         "https://www.frankentourismus.de/orte/kronach-274/",
         "https://commons.wikimedia.org/wiki/File:Kronach_Festung_Rosenberg_Luftbild-20230819-RM-165603.jpg"
       ]
+    },
+    {
+      "id": "de-krumbach-schwaben",
+      "name": "Krumbach (Schwaben)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/krumbach-schwaben",
+      "source_file": "seo-pages/places/germany/krumbach-schwaben.js",
+      "coordinates": {
+        "lat": 48.2445,
+        "lon": 10.3633
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krumbach (Schwaben)",
+        "de": "Krumbach (Schwaben)",
+        "en": "Krumbach (Swabia)",
+        "es": "Krumbach (Suabia)",
+        "fr": "Krumbach (Souabe)",
+        "it": "Krumbach (Svevia)",
+        "nl": "Krumbach (Zwaben)"
+      },
+      "aliases": [
+        "Krumbach (Schwaben)",
+        "Krumbach/Schwaben",
+        "Krumbach in Schwaben",
+        "Krumbach, Bavaria",
+        "Krumbach, Swabia, Germany"
+      ],
+      "sources": [
+        "https://www.krumbach.de/",
+        "https://www.bayerisch-schwaben.de/staedte/krumbach",
+        "https://mein.krumbach.de/de/krumbach/streaming/detail/Tour/t_100291164/der-kirchen-schloss-und-kapellenrundgang-durch-krumbach-und-niederraunau",
+        "https://www.krumbach.de/_Resources/Persistent/7/1/8/e/718e3a0526714cac4a5c37bd7918b62c3cf3a782/Schwabenst%C3%A4dte%20in%20Bayern%20-%20Brosch%C3%BCre%202023.pdf",
+        "https://commons.wikimedia.org/wiki/File:Krumbach_(Schwaben),_Partie_an_der_Kammel_mit_Blick_auf_die_Stadtkirche.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace Krumbach (Schwaben), druhé největší město Landkreis Günzburg, významné obchodní a kulturní centrum v údolí Kammel, střední Švábsko. Reprezentativní mapový bod St. Michael a centrum města: 48.2445,10.3633, zoom 16. Historická radnice na tržišti z roku 1679; Lichtensteinisches Schloss, renesanční stavba cca 1530–1535, později správní a soudní využití; Stadtpfarrkirche St. Michael 1751–1753, rokoková stavba s malbami Franze Martina Kuena; Hürbener Wasserschloss a židovské dědictví Hürbenu, místo někdejší synagogy a židovský hřbitov; Krumbad, švábské Heilbad s tradicí přes 600 let. Hero fotografie zachycuje Kammel a St. Michael, Manfred Kunz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Krumbach, Bayerisch-Schwaben tourism, municipal church/castle tour, official municipal brochure, Wikimedia Commons."
     },
     {
       "id": "de-kulmbach",
@@ -42221,6 +42941,61 @@
       "editorial_notes": "Samostatná městská destinace, okresní město Nürnberger Land v Mittelfranken, globální scope. Pegnitz rychlým proudem poháněla mlýny, hamry a řemesla; město leželo na Zlaté cestě z Norimberku do Prahy. Lauf získal městská práva 1355; území 1353 připadlo Karlu IV., který na říčním ostrově nechal 1356–1360 postavit Wenzelburg. Wappensaal obsahuje více než 100 kolorovaných reliéfních erbů českého království, významný doklad středověké heraldiky. Historický Marktplatz z 13. století s volně stojící starou radnicí, Hersbruck a Nürnberger Tor, domy 16.–17. století, podzemní Felsenkeller, Industriemuseum a Reichel'sche Schleifermühle/Hammermühle. Mapa: reprezentativní střed historického Marktplatz/Wenzelburg, 49.5100,11.2823 zoom 16. Hero fotografie Wenzelburg od Rainer Halama, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Lauf, Stadtführer, Kultourpfad Franken, Wikimedia Commons."
     },
     {
+      "id": "de-lauingen-donau",
+      "name": "Lauingen (Donau)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lauingen-donau",
+      "source_file": "seo-pages/places/germany/lauingen-donau.js",
+      "coordinates": {
+        "lat": 48.5676,
+        "lon": 10.4286
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lauingen (Donau)",
+        "de": "Lauingen (Donau)",
+        "en": "Lauingen (Donau)",
+        "es": "Lauingen (Donau)",
+        "fr": "Lauingen (Donau)",
+        "it": "Lauingen (Donau)",
+        "nl": "Lauingen (Donau)"
+      },
+      "aliases": [
+        "Lauingen",
+        "Lauingen (Donau)",
+        "Lauingen an der Donau",
+        "Lauingen, Bavaria",
+        "Lauingen, Swabia",
+        "Lauingen, Germany"
+      ],
+      "sources": [
+        "https://www.lauingen.de/stadt/unsere-stadt/geschichte/allgemein",
+        "https://www.lauingen.de/kultur/lauingen-entdecken/rathaus",
+        "https://www.lauingen.de/kultur/lauingen-entdecken/schimmelturm",
+        "https://www.lauingen.de/kultur/lauingen-entdecken/albertus-weg",
+        "https://www.bayerisch-schwaben.de/staedte/lauingen",
+        "https://www.dillingerland.de/region-und-kultur/unsere-orte/lauingen/",
+        "https://commons.wikimedia.org/wiki/File:Lauingen_Schimmelturm.jpg"
+      ],
+      "editorial_notes": "Druhé největší město Landkreis Dillingen, na Dunaji v Bayerisch-Schwaben. Vzniklo z alamanské osady 6./7. století, Staufové je povýšili na město kolem 1150 a podle tradice opevnili za Friedricha Barbarossy. Později druhá rezidence bavorských vévodů, prosperita díky dálkovému obchodu a řemeslům. Historické tržiště s klasistickou radnicí, Albertus-Magnus-Denkmal a 54m Schimmelturm/Hofturm; stavba zahájena 1457, dokončena 1478, malované legendy o bílém koni a užití římských kvádrů z Faimingenu ve spodní stavbě. Albertus Magnus, narozen kolem 1200, významný středověký teolog, filozof a přírodovědec; spojoval Aristotela s křesťanským učením. V městské části Faimingen částečně rekonstruovaný římský Apollo-Grannus-Tempel, známý jako velké římské svatyně severně od Alp. Map center Marktplatz/Rathaus 48.5676,10.4286, zoom 16. Hero Schimmelturm am Marktplatz, Dr. Eugen Lehle, Wikimedia Commons, GFDL 1.2 or later and CC BY-SA 3.0. Zdroje město Lauingen, Bayerisch-Schwaben, Dillinger Land, Wikimedia Commons."
+    },
+    {
       "id": "de-lichtenfels",
       "name": "Lichtenfels",
       "country_code": "DE",
@@ -42269,6 +43044,111 @@
         "https://commons.wikimedia.org/wiki/File:Lichtenfels_Ofr_-_Marktplatz_1_-_Rathaus.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace v Horních Frankách na Horním Mohanu, globální scope. Lichtenfels pojmenován po hradě na světlé skále doloženém kolem roku 1000; v historickém území biskupství Bamberg. Barokní Rathaus na Marktplatz vznikl v letech 1740–45 podle Justuse Heinricha Dientzenhofera (dokončovací práce Michael Küchel). Stadtschloss postavil Caspar von Sternberg roku 1555 proti obavám obyvatel z opevněné tvrze; město jej získalo 1970 a po obnově otevřelo 1991, městské sbírky zde od 2023. Lichtenfels proslul košíkářstvím; po připojení k železnici 1846 se rozvinul mezinárodní obchod s pleteným zbožím; mezinárodní Korbmarkt. Reprezentativní bod Rathaus/Marktplatz 50.145799,11.063377, zoom 17. Hero foto Rathaus Marktplatz 1, Tors, Wikimedia Commons, CC BY-SA 3.0. Zdroje viz registry."
+    },
+    {
+      "id": "de-lindau-bodensee",
+      "name": "Lindau (Bodensee)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lindau-bodensee",
+      "source_file": "seo-pages/places/germany/lindau-bodensee.js",
+      "coordinates": {
+        "lat": 47.546,
+        "lon": 9.684
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lindau (Bodensee)",
+        "de": "Lindau (Bodensee)",
+        "en": "Lindau on Lake Constance",
+        "es": "Lindau (lago de Constanza)",
+        "fr": "Lindau (lac de Constance)",
+        "it": "Lindau (lago di Costanza)",
+        "nl": "Lindau (Bodensee)"
+      },
+      "aliases": [
+        "Lindau",
+        "Lindau am Bodensee",
+        "Lindau (Bodensee)",
+        "Lindau, Bavaria",
+        "Lindau, Lake Constance",
+        "Lindau, Germany"
+      ],
+      "sources": [
+        "https://www.lindau.de/en/experience-lindau/",
+        "https://www.lindau.de/en/discover-lindau/history-lindau/",
+        "https://www.lindau.de/en/discover-lindau/attractions/",
+        "https://www.lindau.de/en/press-releases/facts-and-figures/",
+        "https://www.itb.bodensee.eu/en/where-to-travel/lake-constance-cities/lindau_topcity245",
+        "https://commons.wikimedia.org/wiki/File:Hafeneinfahrt_Lindau_(Bodensee).jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Lindau, historické ostrovní město na východním břehu Bodamského jezera v Bayerisch-Schwaben. Reprezentativní mapový bod historického přístavu/ostrova: 47.5460,9.6840, zoom 16. Ostrov cca 70 ha, druhý největší v Bodamském jezeře; pojmenování „ostrov, kde rostou lípy“ doloženo 882. Staré město s historickými domy, klikatými uličkami a živými náměstími. Dominantní přístavní vstup: šestimetrový Bavorský lev, dílo Johanna von Halbiga z roku 1856, a Nový maják postavený 1853–1856; turistické zdroje uvádějí 33/36 m a 139 schodů. Výhled na Bodamské jezero, rakouské a švýcarské břehy a Alpy. Lindau má také zahrady, Stadtgarten a na pevnině historické parky a promenády. Hero fotografie Hafeneinfahrt Lindau s majákem, Bavorským lvem a Mangturm, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Lindau Tourismus, Lake Constance Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-lindenberg-im-allgaeu",
+      "name": "Lindenberg im Allgäu",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lindenberg-im-allgaeu",
+      "source_file": "seo-pages/places/germany/lindenberg-im-allgaeu.js",
+      "coordinates": {
+        "lat": 47.6035,
+        "lon": 9.8997
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lindenberg im Allgäu",
+        "de": "Lindenberg im Allgäu",
+        "en": "Lindenberg im Allgäu",
+        "es": "Lindenberg im Allgäu",
+        "fr": "Lindenberg im Allgäu",
+        "it": "Lindenberg im Allgäu",
+        "nl": "Lindenberg im Allgäu"
+      },
+      "aliases": [
+        "Lindenberg im Allgäu",
+        "Lindenberg",
+        "Lindenberg i.Allgäu",
+        "Lindenberg, Landkreis Lindau, Bayern"
+      ],
+      "sources": [
+        "https://www.lindenberg.de/",
+        "https://www.lindenberg.de/fileadmin/Dokumente/Prospekte/prospekt-lindenberg-im-allgaeu-stadtfuehrer.pdf",
+        "https://www.westallgaeu.de/deutsches-hutmuseum-lindenberg",
+        "https://www.allgaeu.de/touren/lauschtour-lindenberg",
+        "https://commons.wikimedia.org/wiki/File:Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Westallgäu, okres Lindau, Bavorsko. Lindenberg leží na slunné výšině mezi Bodamským jezerem a Alpami, je státem uznaným Luftkurortem a regionálním centrem. Kloboučnická výroba z něj v 19. a na počátku 20. století učinila známé „Klein-Paris der Hutmode“; kolem 1900 zde fungovalo přibližně 30 továren s produkcí asi 4 milionů slaměných klobouků. Německé muzeum klobouků otevřelo v prosinci 2014 v bývalé továrně Ottmar Reich. Dominantou města je neobarokní Stadtpfarrkirche St. Peter und Paul, vysvěcená 1914, zvaná Dom des Westallgäus; starší Aureliuskirche a historický Friedhofspark připomínají předchozí centrum. Waldsee je místní rekreační moor-bathing lake, uváděný jako nejvýše položený Moorbadesee v Německu (765 m). Reprezentativní mapový bod: centrum / Stadtpfarrkirche 47.6035,9.8997, zoom 16. Hero fotografie detailu hlavního oltáře Stadtpfarrkirche St. Peter und Paul: Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg, Andreas Praefcke, Wikimedia Commons, CC BY 3.0. Zdroje: město Lindenberg, turistický prospekt, Westallgäu Tourism, Allgäu GmbH, Wikimedia Commons."
     },
     {
       "id": "de-lohr-am-main",
@@ -42534,6 +43414,109 @@
       "editorial_notes": "Marktgemeinde südlich von Nürnberg im Landkreis Roth, Mittelfranken; klar von der gleichnamigen Alpenberg-Destination zu unterscheiden. Historische Besiedlung seit der Steinzeit, Königshof an der Schwarzach ab dem 11. Jahrhundert, erste urkundliche Erwähnung 1259. Ortskern auf Sandsteinsporn über dem Schwarzachtal. Gotische befestigte St.-Georgs-Kirche ältestes Bauwerk, mit Verehrung der seligen Achahildis und dem Dreikönigsaltar von Hans Süß von Kulmbach (1510); Reformation 1524. Seit dem Mittelalter Hammerwerke, Schleifmühlen, Messermacher und Klingenschmiede entlang der Schwarzach, vor allem für Nürnberg. Wendenbrunnen als Ludwigsbrunnen nach Entwurf Friedrich Wanderers 1878; Altes Rathaus in Neurenaissance 1886/87 von Max Lange. 1978 Zusammenschluss von Großschwarzenlohe, Kleinschwarzenlohe, Röthenbach bei St. Wolfgang und Wendelstein zur heutigen Gemeinde. Repräsentativer Map center Altort / Marktplatz: 49.3536, 11.1483, zoom 16. Hero photo Altes Rathaus und Wendenbrunnen by Aarp65, Wikimedia Commons, CC BY-SA 3.0. Sources: Markt Wendelstein Gemeindeportrait and history; Evangelisch-Lutherische Kirchengemeinde St. Georg; VGN; Landratsamt Roth; Wikimedia Commons."
     },
     {
+      "id": "de-marktoberdorf",
+      "name": "Marktoberdorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/marktoberdorf",
+      "source_file": "seo-pages/places/germany/marktoberdorf.js",
+      "coordinates": {
+        "lat": 47.7784,
+        "lon": 10.6176
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marktoberdorf",
+        "de": "Marktoberdorf",
+        "en": "Marktoberdorf",
+        "es": "Marktoberdorf",
+        "fr": "Marktoberdorf",
+        "it": "Marktoberdorf",
+        "nl": "Marktoberdorf"
+      },
+      "aliases": [
+        "Marktoberdorf",
+        "Markt Oberdorf",
+        "Kreisstadt Marktoberdorf",
+        "Marktoberdorf, Ostallgäu",
+        "Marktoberdorf, Bavaria",
+        "Marktoberdorf, Bayern",
+        "Marktoberdorf, Germany"
+      ],
+      "sources": [
+        "https://www.touristik-marktoberdorf.de/stadtleben/stadtgeschichte",
+        "https://www.marktoberdorf.de/rathaus/bgm-stadtrat",
+        "https://www.schlosspark.de/das-ostallgaeu/orte-des-ostallgaeus/marktoberdorf",
+        "https://commons.wikimedia.org/wiki/File:Panorama_Allee_2011.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Ostallgäu. Reprezentativní bod historického centra u bývalého knížecího biskupského zámku a St. Martin: 47.7784,10.6176, map zoom 16. Město vzniklo ze staršího Oberdorfu; Marktrecht 1453. Zámek přestavěn barokně 1722 jako letní rezidence a lovecký zámek augsburských knížecích biskupů. Stavba St. Martin zahájena 1732. Kurfürstenallee založena posledním knížecím biskupem Clemensem Wenzeslausem kolem 1780, téměř 2 km lipová alej. Železnice 1876; Fendt první traktory 1930; městský status 1953. Hero photo: Panorama Allee 2011.jpg, BreTho, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Touristik Marktoberdorf Stadtgeschichte; Marktoberdorf Stadtportal; Schlosspark Ostallgäu; Wikimedia Commons. Global nearest-eight scope."
+    },
+    {
+      "id": "de-memmingen",
+      "name": "Memmingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/memmingen",
+      "source_file": "seo-pages/places/germany/memmingen.js",
+      "coordinates": {
+        "lat": 47.9878,
+        "lon": 10.1817
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Memmingen",
+        "de": "Memmingen",
+        "en": "Memmingen",
+        "es": "Memmingen",
+        "fr": "Memmingen",
+        "it": "Memmingen",
+        "nl": "Memmingen"
+      },
+      "aliases": [
+        "Memmingen",
+        "Memmingen, Bavaria, Germany",
+        "Memmingen, Bayern",
+        "Memmingen, Schwaben"
+      ],
+      "sources": [
+        "https://www.tourismus-memmingen.de/erleben/sehenswuerdigkeiten/historische-gebaeude-und-plaetze.html",
+        "https://www.tourismus-memmingen.de/fileadmin/Allgemeine_Dateiverwaltung/Webseite_Tourismus/Informationen/Prospektbestellung/Imagebroschuere_EN.pdf",
+        "https://www.memmingen.de/hier-leben/kultur/denkmal-und-heimatpflege/staedtische-gebaeude.html",
+        "https://commons.wikimedia.org/wiki/File:Marktplatz_1_Memmingen_20190517_002.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page Memmingen, bývalé svobodné říšské město v bavorském Švábsku. První zmínka 1128; rozvoj říšského města od 1268, cechovní ústava 1347. Historické centrum s Marktplatz, Rathaus (pozdně středověké jádro 1488, rokoková fasáda 1765), Steuerhaus (1495), Großzunft, Hermansbau/Stadtmuseum (1766), Antonierhaus s muzei, Siebendächerhaus hrázděný dům koželuhů z 1601 (poškozen 1945 a obnoven), Weinmarkt s cechovními domy a Freiheitsbrunnen. V Kramerzunft se roku 1525 setkali zástupci sedláků a Sebastian Lotzer sepsal Dvanáct článků, důležitý raný text evropských dějin svobody a práv. Reprezentativní mapový bod historického Marktplatz 47.9878,10.1817, zoom 16. Hero fotografie Marktplatz 1 Memmingen 20190517 002.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Memmingen Tourismus (historické budovy a městská brožura), městský portál Denkmalpflege, Wikimedia Commons. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
+    },
+    {
       "id": "de-miesbach",
       "name": "Miesbach",
       "country_code": "DE",
@@ -42636,6 +43619,58 @@
         "https://commons.wikimedia.org/wiki/File:Miltenberg-Marktplatz.jpg"
       ],
       "editorial_notes": "Miltenberg, Kreisstadt des Landkreises Miltenberg in Unterfranken, historisches Fachwerkstädtchen am Main im engen Tal zwischen Spessart und Odenwald. Bekanntes Altstadt-Ensemble um den Marktplatz Schnatterloch mit Renaissance-Marktbrunnen, von Michael Juncker 1583–1589 geschaffen. Gasthaus zum Riesen gilt als Deutschlands älteste Fürstenherberge. Altes Rathaus, historische Gassen, Stadtmauer/Tore, Mainufer. Mildenburg von Mainzer Erzbischöfen am Ende des 12. Jahrhunderts als Macht- und Zollstützpunkt errichtet; Bergfried erste belegte Erwähnung 1226; seit 1979 städtisches Eigentum, Burgmuseum 2011 eröffnet und zeigt mittelalterliche Geschichte plus moderne Kunst. Stadtmuseum präsentiert Alltagsgeschichte und regionale Kultur, museum site documents ca. 1450 sqm. Miltenberg official tourist portal notes Bavarian Genussort and picturesque location; careful avoid unsupported oldest-superlatives except official Gasthaus claim. Hero photo Miltenberg-Marktplatz.jpg by Wivoelke, Wikimedia Commons, CC BY-SA 3.0 Unported. Map framing historic Schnatterloch / market square 49.7041,9.2591 zoom 17. Sources: Stadt Miltenberg tourism and museums; Drei am Main official history; museum Mildenburg official page; Visit Spessart market square entry; Commons file page."
+    },
+    {
+      "id": "de-mindelheim",
+      "name": "Mindelheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mindelheim",
+      "source_file": "seo-pages/places/germany/mindelheim.js",
+      "coordinates": {
+        "lat": 48.0458,
+        "lon": 10.4922
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mindelheim",
+        "de": "Mindelheim",
+        "en": "Mindelheim",
+        "es": "Mindelheim",
+        "fr": "Mindelheim",
+        "it": "Mindelheim",
+        "nl": "Mindelheim"
+      },
+      "aliases": [
+        "Mindelheim",
+        "Mindelheim, Bavaria, Germany",
+        "Mindelheim, Bayern",
+        "Mindelheim, Unterallgäu"
+      ],
+      "sources": [
+        "https://mindelheim.de/unsere-stadt/mindelheim/kreisstadt-mindelheim",
+        "https://www.mindelheim.eu/tourismus/entdecken/stadtgeschichte",
+        "https://www.stadt-mindelheim.eu/tourismus/entdecken/altstadt",
+        "https://www.stadt-mindelheim.de/tourismus/entdecken/mindelburg",
+        "https://www.burgenregion.de/gemeinden/mindelheim",
+        "https://commons.wikimedia.org/wiki/File:Mindelheim,_Marktplatz-001.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Mindelheim, Kreisstadt Landkreis Unterallgäu v bavorské Švábsku, na řece Mindel. První písemná zmínka 1046, městská práva kolem 1250. Zachovalé historické centrum s částmi městského opevnění z 15.–16. století, branami a věžemi, Marienplatz a radnicí, Stadtpfarrkirche St. Stephan a pozdně barokní Jesuitenkirche Mariä Verkündigung. Mindelburg na návrší nad Mindeltalem: počátky kolem 1160/12. století, románský palas, 27m hluboká studna, od 2021 národně významná památka; Georg von Frundsberg se zde narodil 1473 a zemřel 1528, známý jako otec landsknechtů. Frundsbergfest se koná každé tři roky. Mapový bod historického centra/Marienplatz 48.0458,10.4922 zoom 16. Hero fotografie Mindelheim, Marktplatz-001.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: městský portál Mindelheim/Kreisstadt, oficiální Stadtgeschichte, Altstadt, Mindelburg; Burgenregion Allgäu; Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
     },
     {
       "id": "de-mittenwald",
@@ -43157,6 +44192,56 @@
       "editorial_notes": "Jediný německý národní park v Alpách, vyhlášen 1. 8. 1978, rozloha přibližně 210 km²; chrání horskou krajinu Königssee, Watzmannu a Hochkalteru, jádrovou zónu a druhovou pestrost. Část území chráněna již od roku 1910, přírodní rezervace Königssee od roku 1921; od roku 1991 součást UNESCO biosférické rezervace Berchtesgadener Land. Reprezentativní bod 47.5460,12.9650, zoom 12. Hero foto Wikimedia Commons Watzmann 1 Nationalpark Berchtesgaden.jpg, autor Jürgen Hamann, CC BY-SA 4.0. Zdroje: Nationalparkverwaltung Berchtesgaden, Berchtesgaden Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-neu-ulm",
+      "name": "Neu-Ulm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neu-ulm",
+      "source_file": "seo-pages/places/germany/neu-ulm.js",
+      "coordinates": {
+        "lat": 48.3931,
+        "lon": 10.0044
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neu-Ulm",
+        "de": "Neu-Ulm",
+        "en": "Neu-Ulm",
+        "es": "Neu-Ulm",
+        "fr": "Neu-Ulm",
+        "it": "Neu-Ulm",
+        "nl": "Neu-Ulm"
+      },
+      "aliases": [
+        "Neu-Ulm",
+        "Neu Ulm",
+        "Große Kreisstadt Neu-Ulm",
+        "Neu-Ulm, Bavaria, Germany"
+      ],
+      "sources": [
+        "https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie",
+        "https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert",
+        "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/wasserturm-neu-ulm",
+        "https://commons.wikimedia.org/wiki/File:Neu-Ulmer_Wasserturm.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Neu-Ulm na bavorském břehu Dunaje naproti Ulmu, Große Kreisstadt a sídlo Landkreis Neu-Ulm. Hranice mezi Bavorskem a Württemberskem byla roku 1810 stanovena středem Dunaje; obec založena 1811, název Neu-Ulm doložen 1814, městská práva 29. 9. 1869. Charakteristickou dominantou je 47m Wasserturm v Kollmannsparku, dokončený kolem 1900 na bývalém pevnostním prachárenském objektu; park od 1910. Důležité téma: Bundesfestung, zelené Glacis, kostel St. Johann Baptist (vysvěcen 1860, přestavba podle Dominika Böhma do 1927), kulturní instituce a dunajské nábřeží. Reprezentativní mapový bod v centru u Wasserturm/Kollmannpark: 48.3931,10.0044, zoom 16. Hero fotografie Neu-Ulmer Wasserturm.jpg, autor Roland Puskaric, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Neu-Ulm Historie a Sehenswert; Tourism Ulm/Neu-Ulm Wasserturm; Wikimedia Commons soubor Neu-Ulmer Wasserturm.jpg. Sedmijazyčná landing page, globální scope."
+    },
+    {
       "id": "de-neuburg-an-der-donau",
       "name": "Neuburg an der Donau",
       "country_code": "DE",
@@ -43414,6 +44499,57 @@
         "https://commons.wikimedia.org/wiki/File:Neustadt_a_d_Waldnaab_(Stadtpanorama).jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, okresní město v Horní Falci na okraji přírodního parku Nördlicher Oberpfälzer Wald. První písemná zmínka 1218; osídlení je doloženo už kolem 1150. Od 16. století rezidenční sídlo Lobkowiczů; v letech 1641–1808 rezidenční město. Starý pozdně gotický zámek a nedokončený Nový zámek zahájený roku 1698/1700 tvoří oválný Stadtplatz; oba dnes slouží okresní správě. Barokní kostel sv. Jiří, městské muzeum s historií sklářství; tři sklárny založené 1890–1905 a významné evropské centrum sklářské výroby ve 20. století. Bockl-Radweg 52 km po bývalé železniční trati; Goldsteig a vstup do Nördlicher Oberpfälzer Wald. Reprezentativní bod 49.73090,12.17260, historický Stadtplatz, zoom 16. Hero fotografie panorama Neustadt an der Waldnaab, Richard Huber, Wikimedia Commons CC BY-SA 3.0. Zdroje: městský oficiální portál, Oberpfälzer Wald, Literaturportal Bayern, Ostbayern Tourismus, Wikimedia Commons. Samostatná městská landing page v sedmi jazycích, global discovery scope."
+    },
+    {
+      "id": "de-noerdlingen",
+      "name": "Nördlingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/noerdlingen",
+      "source_file": "seo-pages/places/germany/noerdlingen.js",
+      "coordinates": {
+        "lat": 48.8516,
+        "lon": 10.4945
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nördlingen",
+        "de": "Nördlingen",
+        "en": "Nördlingen",
+        "es": "Nördlingen",
+        "fr": "Nördlingen",
+        "it": "Nördlingen",
+        "nl": "Nördlingen"
+      },
+      "aliases": [
+        "Nördlingen",
+        "Noerdlingen",
+        "Nördlingen, Bavaria, Germany",
+        "Nördlingen, Bayern"
+      ],
+      "sources": [
+        "https://www.noerdlingen.de/fileadmin/noerdlingen/prospekte/pdf/2024-01_Ortsprospekt_deutsch.pdf",
+        "https://www.noerdlingen.de/kultur-und-freizeit/museen",
+        "https://www.lfu.bayern.de/geologie/meteorite/ries/daniel/index.htm",
+        "https://www.munich.travel/en/pois/lakes-mountains/noerdlingen",
+        "https://commons.wikimedia.org/wiki/File:Historische_Stadtmauer.jpg"
+      ],
+      "editorial_notes": "Městská landing page Nördlingen, Kreisstadt Landkreis Donau-Ries, globální městská destinace. Historické centrum s kruhovým půdorysem v impaktní kotlině Nördlinger Ries, asteroidní impakt asi před 15 miliony let. První písemná zmínka 898 jako Nordilinga; 1215 svobodné říšské město a městská práva; 1219 slavná Pfingstmesse; současná městská zeď nařízena Ludvíkem Bavorským 1327, téměř úplně zachovaná, průchozí okruh cca 2,7 km s pěti branami a 12 věžemi. Dominanta pozdně gotický St. Georg a 90m věž Daniel; tradiční večerní hlášení „So, G’sell, so!“. Map focus historické centrum/Weinmarkt 48.8516,10.4945 zoom 16. Hero fotografie Historische Stadtmauer.jpg, Waldemar L, Wikimedia Commons, CC BY-SA 4.0. Zdroje městský Ortsprospekt a muzeální info, LfU Bayern, Munich Travel, Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
     },
     {
       "id": "de-nuernberg",
@@ -44969,6 +46105,60 @@
       "created_from": "SEO_SEQUENCE.md item 1098; seven-language landmark landing page"
     },
     {
+      "id": "de-schloss-neuschwanstein",
+      "name": "Schloss Neuschwanstein",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-neuschwanstein",
+      "source_file": "seo-pages/places/germany/schloss-neuschwanstein.js",
+      "coordinates": {
+        "lat": 47.5576,
+        "lon": 10.7498
+      },
+      "parent_id": "de-fuessen",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Neuschwanstein",
+        "de": "Schloss Neuschwanstein",
+        "en": "Neuschwanstein Castle",
+        "es": "Castillo de Neuschwanstein",
+        "fr": "Château de Neuschwanstein",
+        "it": "Castello di Neuschwanstein",
+        "nl": "Slot Neuschwanstein"
+      },
+      "aliases": [
+        "Neuschwanstein Castle",
+        "Schloss Neuschwanstein",
+        "Neuschwanstein",
+        "New Hohenschwangau Castle",
+        "Castillo de Neuschwanstein"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/englisch/palace/objects/neuschw.htm",
+        "https://www.neuschwanstein.de/englisch/palace/history.htm",
+        "https://www.fuessen.de/en/culture/castles-museums/neuschwanstein-castle/",
+        "https://whc.unesco.org/en/list/1726",
+        "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle.jpg"
+      ],
+      "editorial_notes": "Samostatná landmark destinace Schloss Neuschwanstein u Schwangau v Ostallgäu, lokálně zařazená pod globální městský hub Füssen do skupiny landmarks (local_cluster, nearest_eight), mimo evropskou globální nearest-eight síť. Král Ludvík II. položil základní kámen 5. 9. 1869; první Torbau dokončen v 1873, první obytné místnosti připraveny 1884, stavba nebyla dokončena. Romantická historizující architektura, inspirace Wartburgem a středověkými ságami/Wagnerem, moderní konstrukční techniky 19. století. Otevřeno veřejnosti po králově smrti roku 1886; součást UNESCO serial property The Palaces of King Ludwig II of Bavaria od 2025. Mapový bod zámku 47.5576,10.7498, zoom 16. Hero fotografie Neuschwanstein Castle.jpg, Cezary Piwowarski, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, official Neuschwanstein.de, Füssen Tourism, UNESCO WHC, Wikimedia Commons. Sedmijazyčná landmark landing page; parent_id de-fuessen; local nearest-eight group landmarks."
+    },
+    {
       "id": "de-schloss-nymphenburg",
       "name": "Schloss Nymphenburg und Schlosspark",
       "country_code": "DE",
@@ -45325,6 +46515,58 @@
         "https://commons.wikimedia.org/wiki/File:Schweinfurt,_Markt,_Rathaus,_025.jpg"
       ],
       "editorial_notes": "Významná samostatná městská destinace a průmyslové, kulturní i správní centrum Dolních Frank. Schweinfurt leží na Mohanu; historické kořeny jako svobodné říšské město, městská obnova po zkáze roku 1554. Renesanční radnice Nikolaus Hofmann, dokončena 1570–1572; staré čtvrti Zürch a Fischerrain, Schrotturm spojený s výrobou broků. Friedrich Fischer od roku 1883 používal vlastní kuličkovou brusku k sériové výrobě přesných kalených ocelových kuliček, klíčová inovace pro ložiskový průmysl. Museum Georg Schäfer s významnou sbírkou německého malířství 1760–1930 a Kunsthalle se současným uměním. Mapa: historické centrum/Marktplatz, 50.0450,10.2340, zoom 16. Hero fotografie renesanční radnice na Marktplatz: Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Schweinfurt Tourism, FrankenTourismus, městská Standortbeschreibung, Wikimedia Commons."
+    },
+    {
+      "id": "de-sonthofen",
+      "name": "Sonthofen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sonthofen",
+      "source_file": "seo-pages/places/germany/sonthofen.js",
+      "coordinates": {
+        "lat": 47.511,
+        "lon": 10.2805
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sonthofen",
+        "de": "Sonthofen",
+        "en": "Sonthofen",
+        "es": "Sonthofen",
+        "fr": "Sonthofen",
+        "it": "Sonthofen",
+        "nl": "Sonthofen"
+      },
+      "aliases": [
+        "Sonthofen",
+        "Sonthofen, Bavaria, Germany",
+        "Alpenstadt Sonthofen"
+      ],
+      "sources": [
+        "https://www.stadt-sonthofen.de/unsere-stadt/daten-fakten",
+        "https://www.stadt-sonthofen.de/unsere-stadt/stadtportrait",
+        "https://www.stadt-sonthofen.de/unsere-stadt/stadtgeschichte",
+        "https://www.stadt-sonthofen.de/unsere-stadt/inforundgang",
+        "https://www.stadt-sonthofen.de/kultur-freizeit/kulturviertel/alpenstadtmuseum",
+        "https://commons.wikimedia.org/wiki/File:SonthofenKirche.jpg",
+        "https://www.alpsee-gruenten.de/sonthofen"
+      ],
+      "editorial_notes": "Samostatná městská destinace Sonthofen, Kreisstadt Oberallgäu a nejjižnější město Německa, leží v horním Illertalu mezi Illerem a Ostrach. Město 21,641 obyvatel (2025), 17 částí, nadmořská výška sídel 730–1050 m. Farnost St. Michael sahá do 9. století, kostel ve starém jádru byl po škodách 1945 rekonstruován do 1954. Městský status 1963, Kreisstadt nového Landkreis Oberallgäu od 1972. Rathaus z 1985 čtvrtou radnicí v historii. AlpenStadtMuseum v historickém selském domě s jádrem ze 16. století, nové otevření 2023. Mapový bod historického centra u St. Michael 47.5110,10.2805 zoom 16. Hero fotografie SonthofenKirche.jpg, autor Lokilech, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Sonthofen official pages and Wikimedia Commons. Sedmijazyčná landing page, globální scope."
     },
     {
       "id": "de-starnberg",
@@ -57083,1197 +58325,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-aichach",
-      "name": "Aichach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/aichach",
-      "source_file": "seo-pages/places/germany/aichach.js",
-      "coordinates": {
-        "lat": 48.459687,
-        "lon": 11.131483
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Aichach",
-        "de": "Aichach",
-        "en": "Aichach",
-        "es": "Aichach",
-        "fr": "Aichach",
-        "it": "Aichach",
-        "nl": "Aichach"
-      },
-      "aliases": [
-        "Aichach",
-        "Aichach, Bavaria",
-        "Aichach-Friedberg",
-        "Aichach, Germany"
-      ],
-      "sources": [
-        "https://www.aichach.de/Rathaus/Stadt-Aichach/Geschichte/",
-        "https://www.aichach.de/Freizeit-G%C3%A4ste/Aichach-erleben/Sehensw%C3%BCrdigkeiten-und-Museen",
-        "https://www.aichach.de/Freizeit-G%C3%A4ste/Info-Service/Stadtf%C3%BChrungen-und-Audioguides/",
-        "https://commons.wikimedia.org/wiki/File:Rathaus_Aichach_%2723.jpg"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Landkreis Aichach-Friedberg v Bavorsku. Aichach je úzce spojeno s Wittelsbachy: jejich rodová pevnost Wittelsbach byla poprvé zmíněna 1115, město se rozvíjelo od počátku 13. století a Ludvík Bavorský mu udělil městská privilegia 1347. Stadtplatz sleduje starou obchodní cestu Augsburg–Regensburg, barokní radnice byla postavena 1705–1706, městské brány připomínají opevnění a Untere Tor hostí Wittelsbacher Museum. Nedaleký vodní zámek Unterwittelsbach (Sisi-Schloss) byl loveckým zámkem vévody Maxe v Bavorsku. Reprezentativní mapový bod: historická radnice, 48.459687,11.131483, zoom 16. Hero fotografie Rathaus Aichach '23.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Aichach – Geschichte, Sehenswürdigkeiten und Museen, Stadtführungen; Wikimedia Commons – Rathaus Aichach '23.jpg."
-    },
-    {
-      "id": "de-augsburg",
-      "name": "Augsburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/augsburg",
-      "source_file": "seo-pages/places/germany/augsburg.js",
-      "coordinates": {
-        "lat": 48.3686,
-        "lon": 10.897
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Augsburg",
-        "de": "Augsburg",
-        "en": "Augsburg",
-        "es": "Augsburg",
-        "fr": "Augsburg",
-        "it": "Augsburg",
-        "nl": "Augsburg"
-      },
-      "aliases": [
-        "Augsburg",
-        "Augsburg, Bavaria",
-        "Augsburg, Swabia",
-        "Augsburg, Germany",
-        "Augusta Vindelicorum"
-      ],
-      "sources": [
-        "https://www.augsburg.de/kultur/sehenswuerdigkeiten/",
-        "https://www.augsburg-tourismus.de/en/sights/highlights",
-        "https://whc.unesco.org/en/list/1580",
-        "https://www.unesco.de/staette/augsburger-wassermanagement-system/",
-        "https://commons.wikimedia.org/wiki/File:Augsburger_Rathausplatz.jpg"
-      ],
-      "editorial_notes": "Významné samostatné statutární město a historické centrum bavorského Švábska. Římská Augusta Vindelicorum vznikla kolem roku 15 př. n. l. na strategickém místě mezi Lechem a Wertachem. Augsburg byl středověkým obchodním městem a v 15.–16. století finančním centrem Fuggerů. Fuggerei založena Jakobem Fuggerem roku 1521; dodnes fungující sociální sídliště. Renesanční radnice Eliase Holla postavena 1615–1620, Zlatý sál dokončen 1624. Vodohospodářský systém s kanály, věžemi, kašnami a vodními elektrárnami vznikal po staletí; UNESCO 2019. Reprezentativní mapový bod Rathausplatz 48.3686,10.8970, zoom 16. Hero fotografie Augsburger Rathausplatz.jpg, Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Augsburg, Regio Augsburg Tourismus, UNESCO a Wikimedia Commons."
-    },
-    {
-      "id": "de-friedberg",
-      "name": "Friedberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/friedberg",
-      "source_file": "seo-pages/places/germany/friedberg.js",
-      "coordinates": {
-        "lat": 48.3552,
-        "lon": 10.9784
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Friedberg",
-        "de": "Friedberg",
-        "en": "Friedberg",
-        "es": "Friedberg",
-        "fr": "Friedberg",
-        "it": "Friedberg",
-        "nl": "Friedberg"
-      },
-      "aliases": [
-        "Friedberg",
-        "Friedberg (Bayern)",
-        "Friedberg, Bavaria",
-        "Friedberg, Swabia",
-        "Friedberg, Germany"
-      ],
-      "sources": [
-        "https://www.friedberg.de/kultur-tourismus/",
-        "https://www.friedberg.de/kultur-tourismus/wittelsbacher-schloss-friedberg/",
-        "https://www.friedberg.de/kultur-tourismus/tourismus/friedberg-entdecken/sehenswuerdigkeiten/",
-        "https://wittelsbacherland.de/startseite/staedte-kultur/friedberg/",
-        "https://commons.wikimedia.org/wiki/File:Rathaus_Friedberg_(Bayern).jpg"
-      ],
-      "editorial_notes": "Historická Kreisstadt Landkreis Aichach-Friedberg v bavorské Švábsko. Město založili 1264 vévoda Ludvík II. Bavorský a jeho synovec Konradin jako opevněnou plánovanou osadu vůči Augsburgu a u solné cesty. Dochované hradby, Wittelsbacher Schloss (hradní počátky kolem 1257; renesanční přestavba po požáru 1541), muzeum s hodinami a friedbergskou fajánsí, radnice 1673/74 a Marienbrunnen s Mariensäule připomínající mor 1599. V 17.–18. století významné centrum hodinářství a exportu. Festival Friedberger Zeit každé tři roky připomíná tuto éru. Hero Rathaus Friedberg (Bayern).jpg, Henri97, CC0 1.0. Zdroje: Stadt Friedberg, Wittelsbacher Land, Wikimedia Commons."
-    },
-    {
-      "id": "de-koenigsbrunn",
-      "name": "Königsbrunn",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/koenigsbrunn",
-      "source_file": "seo-pages/places/germany/koenigsbrunn.js",
-      "coordinates": {
-        "lat": 48.2697,
-        "lon": 10.891
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Königsbrunn",
-        "de": "Königsbrunn",
-        "en": "Königsbrunn",
-        "es": "Königsbrunn",
-        "fr": "Königsbrunn",
-        "it": "Königsbrunn",
-        "nl": "Königsbrunn"
-      },
-      "aliases": [
-        "Königsbrunn, Bavaria",
-        "Königsbrunn, Swabia",
-        "Königsbrunn, Germany"
-      ],
-      "sources": [
-        "https://www.koenigsbrunn.de/meine-stadt/stadt-auf-dem-lechfeld",
-        "https://www.koenigsbrunn.de/meine-stadt/geschichte/stadtgeschichte",
-        "https://www.koenigsbrunn.de/kultur/museen/mercateum/",
-        "https://www.koenigsbrunn.de/meine-stadt/stadt-auf-dem-lechfeld/stadtrundgang",
-        "https://www.augsburg-tourismus.de/de/poi/mercateum-k%C3%B6nigsbrunn",
-        "https://commons.wikimedia.org/wiki/File:Mercateum.jpg"
-      ],
-      "editorial_notes": "Königsbrunn, největší město Landkreis Augsburg, leží na Lechfeldu jižně od Augsburgu. Archeologické nálezy zahrnují pozůstatky kultury zvoncovitých pohárů, halštatské osady, římských villae rusticae a Mithrovy svatyně. Krajinou procházela Via Claudia Augusta. Roku 1833 byly na královský příkaz vykopány studny pro cestující a poutníky; „Königsbrunnen“ daly jméno osadě. Samostatnou obcí od 7. 1. 1842, městská práva 1967. Lechfeldská bitva roku 955 proběhla v širší oblasti; přesné místní dějiště se nepřisuzuje jako jistota. Hlavní charakteristická dominanta: Mercateum, monumentální globus s historickou mapou odvozenou od Diega Ribera (1529), městský zdroj a Regio Augsburg jej označují za největší globus na světě. Mapový bod na Marktplatz/Rathaus, 48.2697,10.8910, zoom 16. Hero fotografie Mercateum.jpg, Neitram, Wikimedia Commons, CC BY-SA 3.0. Zdroje město Königsbrunn, Regio Augsburg Tourismus a Wikimedia Commons."
-    },
-    {
-      "id": "de-gersthofen",
-      "name": "Gersthofen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/gersthofen",
-      "source_file": "seo-pages/places/germany/gersthofen.js",
-      "coordinates": {
-        "lat": 48.417,
-        "lon": 10.8792
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gersthofen",
-        "de": "Gersthofen",
-        "en": "Gersthofen",
-        "es": "Gersthofen",
-        "fr": "Gersthofen",
-        "it": "Gersthofen",
-        "nl": "Gersthofen"
-      },
-      "aliases": [
-        "Gersthofen",
-        "Gersthofen, Bavaria",
-        "Gersthofen, Swabia",
-        "Gersthofen, Germany"
-      ],
-      "sources": [
-        "https://gersthofen.de/stadt/unsere-stadt/stadtportrait/",
-        "https://www.pg-gersthofen.de/kirchen-und-raume/st-jakobus-maj/",
-        "https://www.ballonmuseum-gersthofen.de/",
-        "https://www.ballonmuseum-gersthofen.de/seite/footer/anfahrt.php",
-        "https://commons.wikimedia.org/wiki/File:Gersthofen_-_Bahnhofstr_v_O,_Ballonmuseum.jpg"
-      ],
-      "editorial_notes": "Gersthofen, severní soused Augsburgu v Landkreis Augsburg, leží mezi Lechem a Schmutter. Osada Gerfredshova je doložena roku 969. U dnešního kostela sv. Jakuba stála římská svatyně Merkura; její zbytky byly odkryty při přestavbě 1854. Kamenný románský kostel z 12. století byl nahrazen novorománským chrámem vysvěceným 1864. Římská Via Claudia Augusta procházela zdejším širším regionem. Město má Ballonmuseum věnované historii a technice balónového létání; oficiální museum jej označuje za jedno z největších a nejstarších muzeí svého oboru. Centrum/Rathausplatz, souřadnice 48.4170,10.8792, zoom 16. Hero fotografie Bahnhofstraße s Ballonmuseum, Flodur63, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Gersthofen, farnost St. Jakobus, Ballonmuseum a Wikimedia Commons."
-    },
-    {
-      "id": "de-dillingen-an-der-donau",
-      "name": "Dillingen an der Donau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dillingen-an-der-donau",
-      "source_file": "seo-pages/places/germany/dillingen-an-der-donau.js",
-      "coordinates": {
-        "lat": 48.5816,
-        "lon": 10.4952
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dillingen an der Donau",
-        "de": "Dillingen an der Donau",
-        "en": "Dillingen an der Donau",
-        "es": "Dillingen an der Donau",
-        "fr": "Dillingen an der Donau",
-        "it": "Dillingen an der Donau",
-        "nl": "Dillingen an der Donau"
-      },
-      "aliases": [
-        "Dillingen",
-        "Dillingen an der Donau",
-        "Dillingen a.d. Donau",
-        "Dillingen, Bavaria",
-        "Dillingen, Swabia",
-        "Dillingen, Germany"
-      ],
-      "sources": [
-        "https://www.dillingen-donau.de/tourismus/sehenswertes/sehenswuerdigkeiten",
-        "https://www.dillingen-donau.de/tourismus/stadt-hochstiftmuseum/das-museum",
-        "https://www.dillingerland.de/region-und-kultur/unsere-orte/dillingen/",
-        "https://erlebe.bayern/storys/dillingen-an-der-donau/",
-        "https://www.bayerisch-schwaben.de/staedte/dillingen",
-        "https://commons.wikimedia.org/wiki/File:Dillingen_a.d._Donau_Mitteltor_01.jpg"
-      ],
-      "editorial_notes": "Große Kreisstadt a správní sídlo Landkreis Dillingen v Bayerisch-Schwaben, na Dunaji. Místo „Dilinga“ je poprvé písemně doloženo 973; 1258 připadlo Hochstift Augsburg a do sekularizace 1802 bylo rezidencí knížecích biskupů. Historické centrum: zámek na středověkých základech, Königstraße, radnice kolem 1500, poslední dochovaná městská brána Mitteltorturm (cca 1230; 32 m; dnešní podoba po požáru 1753), Basilika St. Peter dokončená 1628, bývalá jezuitská univerzita a Goldener Saal s rokoko freskami a štukem kolem 1740. Dillingen souvisí se Sebastianem Kneippem, který zde studoval, a Wilhelmem Bauerem, zdejším rodákem a průkopníkem ponorky. Centrum/map point 48.5816,10.4952; map zoom 16. Hero Mitteltorturm, Harald Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Dillingen, Dillinger Land, Bayerisch-Schwaben, Erlebe Bayern a Wikimedia Commons. Editorialní příběh zdůrazňuje rezidenční univerzitní dědictví a historickou bránu."
-    },
-    {
-      "id": "de-lauingen-donau",
-      "name": "Lauingen (Donau)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lauingen-donau",
-      "source_file": "seo-pages/places/germany/lauingen-donau.js",
-      "coordinates": {
-        "lat": 48.5676,
-        "lon": 10.4286
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lauingen (Donau)",
-        "de": "Lauingen (Donau)",
-        "en": "Lauingen (Donau)",
-        "es": "Lauingen (Donau)",
-        "fr": "Lauingen (Donau)",
-        "it": "Lauingen (Donau)",
-        "nl": "Lauingen (Donau)"
-      },
-      "aliases": [
-        "Lauingen",
-        "Lauingen (Donau)",
-        "Lauingen an der Donau",
-        "Lauingen, Bavaria",
-        "Lauingen, Swabia",
-        "Lauingen, Germany"
-      ],
-      "sources": [
-        "https://www.lauingen.de/stadt/unsere-stadt/geschichte/allgemein",
-        "https://www.lauingen.de/kultur/lauingen-entdecken/rathaus",
-        "https://www.lauingen.de/kultur/lauingen-entdecken/schimmelturm",
-        "https://www.lauingen.de/kultur/lauingen-entdecken/albertus-weg",
-        "https://www.bayerisch-schwaben.de/staedte/lauingen",
-        "https://www.dillingerland.de/region-und-kultur/unsere-orte/lauingen/",
-        "https://commons.wikimedia.org/wiki/File:Lauingen_Schimmelturm.jpg"
-      ],
-      "editorial_notes": "Druhé největší město Landkreis Dillingen, na Dunaji v Bayerisch-Schwaben. Vzniklo z alamanské osady 6./7. století, Staufové je povýšili na město kolem 1150 a podle tradice opevnili za Friedricha Barbarossy. Později druhá rezidence bavorských vévodů, prosperita díky dálkovému obchodu a řemeslům. Historické tržiště s klasistickou radnicí, Albertus-Magnus-Denkmal a 54m Schimmelturm/Hofturm; stavba zahájena 1457, dokončena 1478, malované legendy o bílém koni a užití římských kvádrů z Faimingenu ve spodní stavbě. Albertus Magnus, narozen kolem 1200, významný středověký teolog, filozof a přírodovědec; spojoval Aristotela s křesťanským učením. V městské části Faimingen částečně rekonstruovaný římský Apollo-Grannus-Tempel, známý jako velké římské svatyně severně od Alp. Map center Marktplatz/Rathaus 48.5676,10.4286, zoom 16. Hero Schimmelturm am Marktplatz, Dr. Eugen Lehle, Wikimedia Commons, GFDL 1.2 or later and CC BY-SA 3.0. Zdroje město Lauingen, Bayerisch-Schwaben, Dillinger Land, Wikimedia Commons."
-    },
-    {
-      "id": "de-guenzburg",
-      "name": "Günzburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/guenzburg",
-      "source_file": "seo-pages/places/germany/guenzburg.js",
-      "coordinates": {
-        "lat": 48.4558,
-        "lon": 10.2767
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Günzburg",
-        "de": "Günzburg",
-        "en": "Günzburg",
-        "es": "Günzburg",
-        "fr": "Günzburg",
-        "it": "Günzburg",
-        "nl": "Günzburg"
-      },
-      "aliases": [
-        "Günzburg",
-        "Guenzburg",
-        "Günzburg, Bavaria",
-        "Günzburg, Swabia",
-        "Günzburg, Germany"
-      ],
-      "sources": [
-        "https://www.guenzburg.de/geschichte-zukunft/stadtgeschichte/",
-        "https://www.guenzburg.de/geschichte-zukunft/stadtportraet/",
-        "https://www.guenzburg-tourismus.de/en/explore/attractions/favorite-places/",
-        "https://www.guenzburg-tourismus.de/fileadmin/user_upload/tourismus/guenzburg_stadtplan_2022_final.pdf",
-        "https://commons.wikimedia.org/wiki/File:G%C3%BCnzburg_Marktplatz_2014.jpg"
-      ],
-      "editorial_notes": "Große Kreisstadt a správní centrum Landkreis Günzburg v Bayerisch-Schwaben. Římské kastell u dunajského přechodu a křižovatky cest nejpozději 77/78 n. l., osada Gontia, prosperující do první poloviny 5. století; archeologické nálezy a rozsáhlé pohřebiště. V pramenech znovu 1065; více než 500 let habsburské vlády v Předním Rakousku, správní a obchodní centrum a habsburská mincovna. Staré město s Marktplatz, Unteres Tor, Kuhturm, Schloss/Hofkirche, bývalým Piaristenkollegem a Frauenkirche (1736–1741), rokokovým dílem Dominika Zimmermanna, předchůdcem Wieskirche. LEGOLAND otevřen 17. 5. 2002; město rodinný turistický hub, Donauried a Dunajská cyklostezka. Map center historické tržiště/Unteres Tor 48.4558,10.2767 zoom 16. Hero Marktplatz, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Günzburg, Günzburg Tourismus, city map 2022, Wikimedia Commons."
-    },
-    {
-      "id": "de-krumbach-schwaben",
-      "name": "Krumbach (Schwaben)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/krumbach-schwaben",
-      "source_file": "seo-pages/places/germany/krumbach-schwaben.js",
-      "coordinates": {
-        "lat": 48.2445,
-        "lon": 10.3633
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Krumbach (Schwaben)",
-        "de": "Krumbach (Schwaben)",
-        "en": "Krumbach (Swabia)",
-        "es": "Krumbach (Suabia)",
-        "fr": "Krumbach (Souabe)",
-        "it": "Krumbach (Svevia)",
-        "nl": "Krumbach (Zwaben)"
-      },
-      "aliases": [
-        "Krumbach (Schwaben)",
-        "Krumbach/Schwaben",
-        "Krumbach in Schwaben",
-        "Krumbach, Bavaria",
-        "Krumbach, Swabia, Germany"
-      ],
-      "sources": [
-        "https://www.krumbach.de/",
-        "https://www.bayerisch-schwaben.de/staedte/krumbach",
-        "https://mein.krumbach.de/de/krumbach/streaming/detail/Tour/t_100291164/der-kirchen-schloss-und-kapellenrundgang-durch-krumbach-und-niederraunau",
-        "https://www.krumbach.de/_Resources/Persistent/7/1/8/e/718e3a0526714cac4a5c37bd7918b62c3cf3a782/Schwabenst%C3%A4dte%20in%20Bayern%20-%20Brosch%C3%BCre%202023.pdf",
-        "https://commons.wikimedia.org/wiki/File:Krumbach_(Schwaben),_Partie_an_der_Kammel_mit_Blick_auf_die_Stadtkirche.jpg"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace Krumbach (Schwaben), druhé největší město Landkreis Günzburg, významné obchodní a kulturní centrum v údolí Kammel, střední Švábsko. Reprezentativní mapový bod St. Michael a centrum města: 48.2445,10.3633, zoom 16. Historická radnice na tržišti z roku 1679; Lichtensteinisches Schloss, renesanční stavba cca 1530–1535, později správní a soudní využití; Stadtpfarrkirche St. Michael 1751–1753, rokoková stavba s malbami Franze Martina Kuena; Hürbener Wasserschloss a židovské dědictví Hürbenu, místo někdejší synagogy a židovský hřbitov; Krumbad, švábské Heilbad s tradicí přes 600 let. Hero fotografie zachycuje Kammel a St. Michael, Manfred Kunz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Krumbach, Bayerisch-Schwaben tourism, municipal church/castle tour, official municipal brochure, Wikimedia Commons."
-    },
-    {
-      "id": "de-lindau-bodensee",
-      "name": "Lindau (Bodensee)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lindau-bodensee",
-      "source_file": "seo-pages/places/germany/lindau-bodensee.js",
-      "coordinates": {
-        "lat": 47.546,
-        "lon": 9.684
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lindau (Bodensee)",
-        "de": "Lindau (Bodensee)",
-        "en": "Lindau on Lake Constance",
-        "es": "Lindau (lago de Constanza)",
-        "fr": "Lindau (lac de Constance)",
-        "it": "Lindau (lago di Costanza)",
-        "nl": "Lindau (Bodensee)"
-      },
-      "aliases": [
-        "Lindau",
-        "Lindau am Bodensee",
-        "Lindau (Bodensee)",
-        "Lindau, Bavaria",
-        "Lindau, Lake Constance",
-        "Lindau, Germany"
-      ],
-      "sources": [
-        "https://www.lindau.de/en/experience-lindau/",
-        "https://www.lindau.de/en/discover-lindau/history-lindau/",
-        "https://www.lindau.de/en/discover-lindau/attractions/",
-        "https://www.lindau.de/en/press-releases/facts-and-figures/",
-        "https://www.itb.bodensee.eu/en/where-to-travel/lake-constance-cities/lindau_topcity245",
-        "https://commons.wikimedia.org/wiki/File:Hafeneinfahrt_Lindau_(Bodensee).jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Lindau, historické ostrovní město na východním břehu Bodamského jezera v Bayerisch-Schwaben. Reprezentativní mapový bod historického přístavu/ostrova: 47.5460,9.6840, zoom 16. Ostrov cca 70 ha, druhý největší v Bodamském jezeře; pojmenování „ostrov, kde rostou lípy“ doloženo 882. Staré město s historickými domy, klikatými uličkami a živými náměstími. Dominantní přístavní vstup: šestimetrový Bavorský lev, dílo Johanna von Halbiga z roku 1856, a Nový maják postavený 1853–1856; turistické zdroje uvádějí 33/36 m a 139 schodů. Výhled na Bodamské jezero, rakouské a švýcarské břehy a Alpy. Lindau má také zahrady, Stadtgarten a na pevnině historické parky a promenády. Hero fotografie Hafeneinfahrt Lindau s majákem, Bavorským lvem a Mangturm, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Lindau Tourismus, Lake Constance Tourism, Wikimedia Commons."
-    },
-    {
-      "id": "de-lindenberg-im-allgaeu",
-      "name": "Lindenberg im Allgäu",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lindenberg-im-allgaeu",
-      "source_file": "seo-pages/places/germany/lindenberg-im-allgaeu.js",
-      "coordinates": {
-        "lat": 47.6035,
-        "lon": 9.8997
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lindenberg im Allgäu",
-        "de": "Lindenberg im Allgäu",
-        "en": "Lindenberg im Allgäu",
-        "es": "Lindenberg im Allgäu",
-        "fr": "Lindenberg im Allgäu",
-        "it": "Lindenberg im Allgäu",
-        "nl": "Lindenberg im Allgäu"
-      },
-      "aliases": [
-        "Lindenberg im Allgäu",
-        "Lindenberg",
-        "Lindenberg i.Allgäu",
-        "Lindenberg, Landkreis Lindau, Bayern"
-      ],
-      "sources": [
-        "https://www.lindenberg.de/",
-        "https://www.lindenberg.de/fileadmin/Dokumente/Prospekte/prospekt-lindenberg-im-allgaeu-stadtfuehrer.pdf",
-        "https://www.westallgaeu.de/deutsches-hutmuseum-lindenberg",
-        "https://www.allgaeu.de/touren/lauschtour-lindenberg",
-        "https://commons.wikimedia.org/wiki/File:Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace ve Westallgäu, okres Lindau, Bavorsko. Lindenberg leží na slunné výšině mezi Bodamským jezerem a Alpami, je státem uznaným Luftkurortem a regionálním centrem. Kloboučnická výroba z něj v 19. a na počátku 20. století učinila známé „Klein-Paris der Hutmode“; kolem 1900 zde fungovalo přibližně 30 továren s produkcí asi 4 milionů slaměných klobouků. Německé muzeum klobouků otevřelo v prosinci 2014 v bývalé továrně Ottmar Reich. Dominantou města je neobarokní Stadtpfarrkirche St. Peter und Paul, vysvěcená 1914, zvaná Dom des Westallgäus; starší Aureliuskirche a historický Friedhofspark připomínají předchozí centrum. Waldsee je místní rekreační moor-bathing lake, uváděný jako nejvýše položený Moorbadesee v Německu (765 m). Reprezentativní mapový bod: centrum / Stadtpfarrkirche 47.6035,9.8997, zoom 16. Hero fotografie detailu hlavního oltáře Stadtpfarrkirche St. Peter und Paul: Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg, Andreas Praefcke, Wikimedia Commons, CC BY 3.0. Zdroje: město Lindenberg, turistický prospekt, Westallgäu Tourism, Allgäu GmbH, Wikimedia Commons."
-    },
-    {
-      "id": "de-neu-ulm",
-      "name": "Neu-Ulm",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neu-ulm",
-      "source_file": "seo-pages/places/germany/neu-ulm.js",
-      "coordinates": {
-        "lat": 48.3931,
-        "lon": 10.0044
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neu-Ulm",
-        "de": "Neu-Ulm",
-        "en": "Neu-Ulm",
-        "es": "Neu-Ulm",
-        "fr": "Neu-Ulm",
-        "it": "Neu-Ulm",
-        "nl": "Neu-Ulm"
-      },
-      "aliases": [
-        "Neu-Ulm",
-        "Neu Ulm",
-        "Große Kreisstadt Neu-Ulm",
-        "Neu-Ulm, Bavaria, Germany"
-      ],
-      "sources": [
-        "https://nu.neu-ulm.de/stadt-politik/stadtinfo/historie",
-        "https://nu.neu-ulm.de/neu-ulm-erleben/tourismus/sehenswert",
-        "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/wasserturm-neu-ulm",
-        "https://commons.wikimedia.org/wiki/File:Neu-Ulmer_Wasserturm.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Neu-Ulm na bavorském břehu Dunaje naproti Ulmu, Große Kreisstadt a sídlo Landkreis Neu-Ulm. Hranice mezi Bavorskem a Württemberskem byla roku 1810 stanovena středem Dunaje; obec založena 1811, název Neu-Ulm doložen 1814, městská práva 29. 9. 1869. Charakteristickou dominantou je 47m Wasserturm v Kollmannsparku, dokončený kolem 1900 na bývalém pevnostním prachárenském objektu; park od 1910. Důležité téma: Bundesfestung, zelené Glacis, kostel St. Johann Baptist (vysvěcen 1860, přestavba podle Dominika Böhma do 1927), kulturní instituce a dunajské nábřeží. Reprezentativní mapový bod v centru u Wasserturm/Kollmannpark: 48.3931,10.0044, zoom 16. Hero fotografie Neu-Ulmer Wasserturm.jpg, autor Roland Puskaric, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Neu-Ulm Historie a Sehenswert; Tourism Ulm/Neu-Ulm Wasserturm; Wikimedia Commons soubor Neu-Ulmer Wasserturm.jpg. Sedmijazyčná landing page, globální scope."
-    },
-    {
-      "id": "de-illertissen",
-      "name": "Illertissen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/illertissen",
-      "source_file": "seo-pages/places/germany/illertissen.js",
-      "coordinates": {
-        "lat": 48.2228,
-        "lon": 10.107
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Illertissen",
-        "de": "Illertissen",
-        "en": "Illertissen",
-        "es": "Illertissen",
-        "fr": "Illertissen",
-        "it": "Illertissen",
-        "nl": "Illertissen"
-      },
-      "aliases": [
-        "Illertissen",
-        "Illertissen, Bavaria, Germany",
-        "Vöhlinstadt Illertissen"
-      ],
-      "sources": [
-        "https://www.bayerisch-schwaben.de/staedte/illertissen",
-        "https://www.landkreis.neu-ulm-tourismus.de/poi/voehlinschloss-in-illertissen",
-        "https://www.landkreis.neu-ulm-tourismus.de/tour/erlebnisrunde-illertissen",
-        "https://www.bayerisch-schwaben.de/staedte/illertissen/stadthupfel-tipp-illertissen",
-        "https://commons.wikimedia.org/wiki/File:Illertissen,_Schlo%C3%9F,_001.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Illertissen v bavorském Švábsku, regionální středisko v údolí Illeru mezi Ulmem a Memmingenem. První písemná zmínka 954. Vöhlinschloss nad městem je poprvé doložen 1339; rodina Vöhlinů zde vládla 236 let do 1756. Dnes zámek hostí Museum Illertissen a Bayerisches Bienenmuseum. Farní kostel St. Martin má od roku 2006 v věži carillon s 51 zvony. Dalšími charakteristickými prvky jsou Illerauen, Stadtweiher, Museum der Gartenkultur a městské centrum. Reprezentativní mapový bod v historickém centru: 48.2228,10.1070, zoom 16. Hero fotografie Illertissen, Schloß, 001.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Bayerisch-Schwaben tourism; Landkreis Neu-Ulm Tourismus Vöhlinschloss a Erlebnisrunde; Wikimedia Commons. Sedmijazyčná landing page, globální scope."
-    },
-    {
-      "id": "de-sonthofen",
-      "name": "Sonthofen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/sonthofen",
-      "source_file": "seo-pages/places/germany/sonthofen.js",
-      "coordinates": {
-        "lat": 47.511,
-        "lon": 10.2805
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sonthofen",
-        "de": "Sonthofen",
-        "en": "Sonthofen",
-        "es": "Sonthofen",
-        "fr": "Sonthofen",
-        "it": "Sonthofen",
-        "nl": "Sonthofen"
-      },
-      "aliases": [
-        "Sonthofen",
-        "Sonthofen, Bavaria, Germany",
-        "Alpenstadt Sonthofen"
-      ],
-      "sources": [
-        "https://www.stadt-sonthofen.de/unsere-stadt/daten-fakten",
-        "https://www.stadt-sonthofen.de/unsere-stadt/stadtportrait",
-        "https://www.stadt-sonthofen.de/unsere-stadt/stadtgeschichte",
-        "https://www.stadt-sonthofen.de/unsere-stadt/inforundgang",
-        "https://www.stadt-sonthofen.de/kultur-freizeit/kulturviertel/alpenstadtmuseum",
-        "https://commons.wikimedia.org/wiki/File:SonthofenKirche.jpg",
-        "https://www.alpsee-gruenten.de/sonthofen"
-      ],
-      "editorial_notes": "Samostatná městská destinace Sonthofen, Kreisstadt Oberallgäu a nejjižnější město Německa, leží v horním Illertalu mezi Illerem a Ostrach. Město 21,641 obyvatel (2025), 17 částí, nadmořská výška sídel 730–1050 m. Farnost St. Michael sahá do 9. století, kostel ve starém jádru byl po škodách 1945 rekonstruován do 1954. Městský status 1963, Kreisstadt nového Landkreis Oberallgäu od 1972. Rathaus z 1985 čtvrtou radnicí v historii. AlpenStadtMuseum v historickém selském domě s jádrem ze 16. století, nové otevření 2023. Mapový bod historického centra u St. Michael 47.5110,10.2805 zoom 16. Hero fotografie SonthofenKirche.jpg, autor Lokilech, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Sonthofen official pages and Wikimedia Commons. Sedmijazyčná landing page, globální scope."
-    },
-    {
-      "id": "de-immenstadt-im-allgaeu",
-      "name": "Immenstadt im Allgäu",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/immenstadt-im-allgaeu",
-      "source_file": "seo-pages/places/germany/immenstadt-im-allgaeu.js",
-      "coordinates": {
-        "lat": 47.5597,
-        "lon": 10.2192
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Immenstadt im Allgäu",
-        "de": "Immenstadt im Allgäu",
-        "en": "Immenstadt im Allgäu",
-        "es": "Immenstadt im Allgäu",
-        "fr": "Immenstadt im Allgäu",
-        "it": "Immenstadt im Allgäu",
-        "nl": "Immenstadt im Allgäu"
-      },
-      "aliases": [
-        "Immenstadt im Allgäu",
-        "Immenstadt",
-        "Immenstadt, Bavaria, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-immenstadt.de/leben-soziales/stadtgeschichte/",
-        "https://www.alpsee-gruenten.de/immenstadt",
-        "https://www.allgaeu.de/touren/stadtrundgang-durch-die-residenzstadt-immenstadt",
-        "https://commons.wikimedia.org/wiki/File:Rathaus_Immenstadt_i._Allg%C3%A4u.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Immenstadt im Allgäu v Landkreis Oberallgäu, historická rezidenční a tržní městská obec pod Allgäuskými Alpami. První písemná zmínka 1275, městská práva a tržní privilegia 22. 7. 1360; tradičně uváděna jako nejstarší město Oberallgäu. Marienplatz s historickou radnicí, bývalým hraběcím úřadem a městským zámkem; význam obchodu na solné cestě Tyrolsko–Bodamské jezero, v 16. století také plátenictví. Obec zahrnuje Bühl am Großen Alpsee s poutní tradicí od 17. století; Großer Alpsee, Kleiner Alpsee, Mittag a Naturpark Nagelfluhkette jsou klíčovým přírodním zázemím. Mapový bod Marienplatz 47.5597,10.2192 zoom 16. Hero fotografie historické radnice Rathaus Immenstadt i. Allgäu.jpg, autor Stephan Möller, Wikimedia Commons, Public domain. Sedmijazyčná landing page, globální scope."
-    },
-    {
-      "id": "de-marktoberdorf",
-      "name": "Marktoberdorf",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/marktoberdorf",
-      "source_file": "seo-pages/places/germany/marktoberdorf.js",
-      "coordinates": {
-        "lat": 47.7784,
-        "lon": 10.6176
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Marktoberdorf",
-        "de": "Marktoberdorf",
-        "en": "Marktoberdorf",
-        "es": "Marktoberdorf",
-        "fr": "Marktoberdorf",
-        "it": "Marktoberdorf",
-        "nl": "Marktoberdorf"
-      },
-      "aliases": [
-        "Marktoberdorf",
-        "Markt Oberdorf",
-        "Kreisstadt Marktoberdorf",
-        "Marktoberdorf, Ostallgäu",
-        "Marktoberdorf, Bavaria",
-        "Marktoberdorf, Bayern",
-        "Marktoberdorf, Germany"
-      ],
-      "sources": [
-        "https://www.touristik-marktoberdorf.de/stadtleben/stadtgeschichte",
-        "https://www.marktoberdorf.de/rathaus/bgm-stadtrat",
-        "https://www.schlosspark.de/das-ostallgaeu/orte-des-ostallgaeus/marktoberdorf",
-        "https://commons.wikimedia.org/wiki/File:Panorama_Allee_2011.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Ostallgäu. Reprezentativní bod historického centra u bývalého knížecího biskupského zámku a St. Martin: 47.7784,10.6176, map zoom 16. Město vzniklo ze staršího Oberdorfu; Marktrecht 1453. Zámek přestavěn barokně 1722 jako letní rezidence a lovecký zámek augsburských knížecích biskupů. Stavba St. Martin zahájena 1732. Kurfürstenallee založena posledním knížecím biskupem Clemensem Wenzeslausem kolem 1780, téměř 2 km lipová alej. Železnice 1876; Fendt první traktory 1930; městský status 1953. Hero photo: Panorama Allee 2011.jpg, BreTho, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Touristik Marktoberdorf Stadtgeschichte; Marktoberdorf Stadtportal; Schlosspark Ostallgäu; Wikimedia Commons. Global nearest-eight scope."
-    },
-    {
-      "id": "de-fuessen",
-      "name": "Füssen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/fuessen",
-      "source_file": "seo-pages/places/germany/fuessen.js",
-      "coordinates": {
-        "lat": 47.5676,
-        "lon": 10.7004
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Füssen",
-        "de": "Füssen",
-        "en": "Füssen",
-        "es": "Füssen",
-        "fr": "Füssen",
-        "it": "Füssen",
-        "nl": "Füssen"
-      },
-      "aliases": [
-        "Füssen",
-        "Fuessen",
-        "Füssen, Bavaria",
-        "Füssen, Ostallgäu",
-        "Füssen, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-fuessen.de/Das-ist-Fuessen/Historisches",
-        "https://www.fuessen.de/en/old-town/",
-        "https://www.fuessen.de/en/culture/old-town/",
-        "https://commons.wikimedia.org/wiki/File:F%C3%BCssen_-_Altstadt.JPG"
-      ],
-      "editorial_notes": "Samostatná městská destinace Füssen v Landkreis Ostallgäu, historické město na Lechu a severním konci Via Claudia Augusta. Reprezentativní mapový bod starého města u Hohes Schloss/St. Mang: 47.5676,10.7004, zoom 16. Římská Via Claudia Augusta vedla přes Lech a na Schlossbergu stála pozdně římská pevnost. Misionář Magnus zde působil v 8. století; benediktinský klášter St. Mang vznikl v 9. století. Městská práva nejpozději kolem 1286, od 1313 pod augsburskými biskupy; Hohes Schloss jako rezidence a letní sídlo. Staré město s pozdně gotickým hradem, barokním klášterem, Reichenstraße a iluzivními fasádními malbami. Hero fotografie Füssen - Altstadt.JPG, C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Füssen Historisches; Füssen Tourismus official old town/culture pages; Wikimedia Commons. Sedmijazyčná landing page, globální scope."
-    },
-    {
-      "id": "de-schloss-neuschwanstein",
-      "name": "Schloss Neuschwanstein",
-      "country_code": "DE",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schloss-neuschwanstein",
-      "source_file": "seo-pages/places/germany/schloss-neuschwanstein.js",
-      "coordinates": {
-        "lat": 47.5576,
-        "lon": 10.7498
-      },
-      "parent_id": "de-fuessen",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schloss Neuschwanstein",
-        "de": "Schloss Neuschwanstein",
-        "en": "Neuschwanstein Castle",
-        "es": "Castillo de Neuschwanstein",
-        "fr": "Château de Neuschwanstein",
-        "it": "Castello di Neuschwanstein",
-        "nl": "Slot Neuschwanstein"
-      },
-      "aliases": [
-        "Neuschwanstein Castle",
-        "Schloss Neuschwanstein",
-        "Neuschwanstein",
-        "New Hohenschwangau Castle",
-        "Castillo de Neuschwanstein"
-      ],
-      "sources": [
-        "https://www.schloesser.bayern.de/englisch/palace/objects/neuschw.htm",
-        "https://www.neuschwanstein.de/englisch/palace/history.htm",
-        "https://www.fuessen.de/en/culture/castles-museums/neuschwanstein-castle/",
-        "https://whc.unesco.org/en/list/1726",
-        "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle.jpg"
-      ],
-      "editorial_notes": "Samostatná landmark destinace Schloss Neuschwanstein u Schwangau v Ostallgäu, lokálně zařazená pod globální městský hub Füssen do skupiny landmarks (local_cluster, nearest_eight), mimo evropskou globální nearest-eight síť. Král Ludvík II. položil základní kámen 5. 9. 1869; první Torbau dokončen v 1873, první obytné místnosti připraveny 1884, stavba nebyla dokončena. Romantická historizující architektura, inspirace Wartburgem a středověkými ságami/Wagnerem, moderní konstrukční techniky 19. století. Otevřeno veřejnosti po králově smrti roku 1886; součást UNESCO serial property The Palaces of King Ludwig II of Bavaria od 2025. Mapový bod zámku 47.5576,10.7498, zoom 16. Hero fotografie Neuschwanstein Castle.jpg, Cezary Piwowarski, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, official Neuschwanstein.de, Füssen Tourism, UNESCO WHC, Wikimedia Commons. Sedmijazyčná landmark landing page; parent_id de-fuessen; local nearest-eight group landmarks."
-    },
-    {
-      "id": "de-donauwoerth",
-      "name": "Donauwörth",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/donauwoerth",
-      "source_file": "seo-pages/places/germany/donauwoerth.js",
-      "coordinates": {
-        "lat": 48.7182,
-        "lon": 10.78089
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Donauwörth",
-        "de": "Donauwörth",
-        "en": "Donauwörth",
-        "es": "Donauwörth",
-        "fr": "Donauwörth",
-        "it": "Donauwörth",
-        "nl": "Donauwörth"
-      },
-      "aliases": [
-        "Donauwörth",
-        "Donauwoerth",
-        "Donauwörth, Bavaria",
-        "Donauwörth, Bayern",
-        "Donauwörth, Germany"
-      ],
-      "sources": [
-        "https://www.donauwoerth.de/sehenswertes/reichsstrasse-209/",
-        "https://www.donauwoerth.de/museen/haus-der-stadtgeschichte/",
-        "https://www.donauwoerth.de/fuehrungen/historische-stadtfuehrung/",
-        "https://www.bayerisch-schwaben.de/staedte/donauwoerth",
-        "https://commons.wikimedia.org/wiki/File:Donauw%C3%B6rth_-_Reichsstra%C3%9Fe.jpg"
-      ],
-      "editorial_notes": "Samostatná městská landing page pro Donauwörth, bývalé Freie Reichsstadt na soutoku Dunaje a Wörnitz. Reprezentativní mapový bod Reichsstraße/historického centra: 48.7182,10.78089, zoom 16. Historie přes 1000 let; původní Werd; Reichsstraße byla součástí říšské cesty mezi Nürnberg a Augsburg, dnes Romantische Straße. Hlavní místa: Reichsstraße, Rathaus, Tanzhaus, Fuggerhaus, Reichsstadtbrunnen, Altstadtinsel Ried, gotisches Liebfrauenmünster, Wallfahrtskirche Heilig Kreuz s Kreuzpartikel, Rieder Tor/Haus der Stadtgeschichte. Bombardování 11. a 19. dubna 1945 silně zničilo město, následoval obnovný rebuild Reichsstraße. Hero photo: Donauwörth - Reichsstraße.jpg, Franzfoto, Wikimedia Commons, GFDL 1.2+ / CC BY-SA 3.0; explicit attribution/licensing metadata. Zdroje: Stadt Donauwörth Reichsstraße, Haus der Stadtgeschichte, Historische Stadtführung; Bayerisch-Schwaben tourism; Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
-    },
-    {
-      "id": "de-noerdlingen",
-      "name": "Nördlingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/noerdlingen",
-      "source_file": "seo-pages/places/germany/noerdlingen.js",
-      "coordinates": {
-        "lat": 48.8516,
-        "lon": 10.4945
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nördlingen",
-        "de": "Nördlingen",
-        "en": "Nördlingen",
-        "es": "Nördlingen",
-        "fr": "Nördlingen",
-        "it": "Nördlingen",
-        "nl": "Nördlingen"
-      },
-      "aliases": [
-        "Nördlingen",
-        "Noerdlingen",
-        "Nördlingen, Bavaria, Germany",
-        "Nördlingen, Bayern"
-      ],
-      "sources": [
-        "https://www.noerdlingen.de/fileadmin/noerdlingen/prospekte/pdf/2024-01_Ortsprospekt_deutsch.pdf",
-        "https://www.noerdlingen.de/kultur-und-freizeit/museen",
-        "https://www.lfu.bayern.de/geologie/meteorite/ries/daniel/index.htm",
-        "https://www.munich.travel/en/pois/lakes-mountains/noerdlingen",
-        "https://commons.wikimedia.org/wiki/File:Historische_Stadtmauer.jpg"
-      ],
-      "editorial_notes": "Městská landing page Nördlingen, Kreisstadt Landkreis Donau-Ries, globální městská destinace. Historické centrum s kruhovým půdorysem v impaktní kotlině Nördlinger Ries, asteroidní impakt asi před 15 miliony let. První písemná zmínka 898 jako Nordilinga; 1215 svobodné říšské město a městská práva; 1219 slavná Pfingstmesse; současná městská zeď nařízena Ludvíkem Bavorským 1327, téměř úplně zachovaná, průchozí okruh cca 2,7 km s pěti branami a 12 věžemi. Dominanta pozdně gotický St. Georg a 90m věž Daniel; tradiční večerní hlášení „So, G’sell, so!“. Map focus historické centrum/Weinmarkt 48.8516,10.4945 zoom 16. Hero fotografie Historische Stadtmauer.jpg, Waldemar L, Wikimedia Commons, CC BY-SA 4.0. Zdroje městský Ortsprospekt a muzeální info, LfU Bayern, Munich Travel, Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
-    },
-    {
-      "id": "de-mindelheim",
-      "name": "Mindelheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/mindelheim",
-      "source_file": "seo-pages/places/germany/mindelheim.js",
-      "coordinates": {
-        "lat": 48.0458,
-        "lon": 10.4922
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mindelheim",
-        "de": "Mindelheim",
-        "en": "Mindelheim",
-        "es": "Mindelheim",
-        "fr": "Mindelheim",
-        "it": "Mindelheim",
-        "nl": "Mindelheim"
-      },
-      "aliases": [
-        "Mindelheim",
-        "Mindelheim, Bavaria, Germany",
-        "Mindelheim, Bayern",
-        "Mindelheim, Unterallgäu"
-      ],
-      "sources": [
-        "https://mindelheim.de/unsere-stadt/mindelheim/kreisstadt-mindelheim",
-        "https://www.mindelheim.eu/tourismus/entdecken/stadtgeschichte",
-        "https://www.stadt-mindelheim.eu/tourismus/entdecken/altstadt",
-        "https://www.stadt-mindelheim.de/tourismus/entdecken/mindelburg",
-        "https://www.burgenregion.de/gemeinden/mindelheim",
-        "https://commons.wikimedia.org/wiki/File:Mindelheim,_Marktplatz-001.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Mindelheim, Kreisstadt Landkreis Unterallgäu v bavorské Švábsku, na řece Mindel. První písemná zmínka 1046, městská práva kolem 1250. Zachovalé historické centrum s částmi městského opevnění z 15.–16. století, branami a věžemi, Marienplatz a radnicí, Stadtpfarrkirche St. Stephan a pozdně barokní Jesuitenkirche Mariä Verkündigung. Mindelburg na návrší nad Mindeltalem: počátky kolem 1160/12. století, románský palas, 27m hluboká studna, od 2021 národně významná památka; Georg von Frundsberg se zde narodil 1473 a zemřel 1528, známý jako otec landsknechtů. Frundsbergfest se koná každé tři roky. Mapový bod historického centra/Marienplatz 48.0458,10.4922 zoom 16. Hero fotografie Mindelheim, Marktplatz-001.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: městský portál Mindelheim/Kreisstadt, oficiální Stadtgeschichte, Altstadt, Mindelburg; Burgenregion Allgäu; Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
-    },
-    {
-      "id": "de-bad-woerishofen",
-      "name": "Bad Wörishofen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-woerishofen",
-      "source_file": "seo-pages/places/germany/bad-woerishofen.js",
-      "coordinates": {
-        "lat": 48.0068,
-        "lon": 10.5927
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Wörishofen",
-        "de": "Bad Wörishofen",
-        "en": "Bad Wörishofen",
-        "es": "Bad Wörishofen",
-        "fr": "Bad Wörishofen",
-        "it": "Bad Wörishofen",
-        "nl": "Bad Wörishofen"
-      },
-      "aliases": [
-        "Bad Wörishofen",
-        "Bad Woerishofen",
-        "Bad Wörishofen, Bayern, Germany",
-        "Bad Wörishofen, Unterallgäu"
-      ],
-      "sources": [
-        "https://www.bad-woerishofen.de/kneipp-gesundheit-wellness/kneipp-leben-stadt-wissenswertes/stadtgeschichte-von-bad-woerishofen",
-        "https://www.bad-woerishofen.de/entdecken-entspannen-bewegen/fuehrungen/audioguide-hearonymus",
-        "https://www.bad-woerishofen.de/poi/wandelhalle",
-        "https://www.bad-woerishofen.de/poi/stadtgarten",
-        "https://www.bad-woerishofen.de/poi/kneippdenkmal-bad-woerishofen",
-        "https://www.germany.travel/en/experience-enjoy/bad-woerishofen.html",
-        "https://commons.wikimedia.org/wiki/File:Bad_W%C3%B6rishofen,_Luitpold-Leusser-Platz_mit_Kurhaus_(2012-07-24).JPG"
-      ],
-      "editorial_notes": "Bad Wörishofen, město a Kneipp-Heilbad v bavorském Švábsku, Landkreis Unterallgäu. První listinná zmínka Werenshova 1067. Dominikánský klášter, barokní kostel 1718–1721 pod vedením Dominika Zimmermanna. Sebastian Kneipp byl od 1855 zpovědníkem kláštera a od 1881 farářem St. Justina, zde rozvíjel holistickou metodu zdraví. Obec rozhodla o lázeňském statusu 1890, Kurpark započal 1894, titul Bad 1920, městská práva a Kneipp-Heilbad 1994. Historická Wandelhalle byla postavena 1890, uchovává kazatelnu, z níž Kneipp přednášel. Kurhaus / Luitpold-Leusser-Platz mapový střed 48.0068,10.5927 zoom 16. Hlavní foto Luitpold-Leusser-Platz mit Kurhaus (2012-07-24), Lothar Spurzem, Wikimedia Commons, CC BY-SA 2.0 Germany. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
-    },
-    {
-      "id": "de-memmingen",
-      "name": "Memmingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/memmingen",
-      "source_file": "seo-pages/places/germany/memmingen.js",
-      "coordinates": {
-        "lat": 47.9878,
-        "lon": 10.1817
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Memmingen",
-        "de": "Memmingen",
-        "en": "Memmingen",
-        "es": "Memmingen",
-        "fr": "Memmingen",
-        "it": "Memmingen",
-        "nl": "Memmingen"
-      },
-      "aliases": [
-        "Memmingen",
-        "Memmingen, Bavaria, Germany",
-        "Memmingen, Bayern",
-        "Memmingen, Schwaben"
-      ],
-      "sources": [
-        "https://www.tourismus-memmingen.de/erleben/sehenswuerdigkeiten/historische-gebaeude-und-plaetze.html",
-        "https://www.tourismus-memmingen.de/fileadmin/Allgemeine_Dateiverwaltung/Webseite_Tourismus/Informationen/Prospektbestellung/Imagebroschuere_EN.pdf",
-        "https://www.memmingen.de/hier-leben/kultur/denkmal-und-heimatpflege/staedtische-gebaeude.html",
-        "https://commons.wikimedia.org/wiki/File:Marktplatz_1_Memmingen_20190517_002.jpg"
-      ],
-      "editorial_notes": "Samostatná městská landing page Memmingen, bývalé svobodné říšské město v bavorském Švábsku. První zmínka 1128; rozvoj říšského města od 1268, cechovní ústava 1347. Historické centrum s Marktplatz, Rathaus (pozdně středověké jádro 1488, rokoková fasáda 1765), Steuerhaus (1495), Großzunft, Hermansbau/Stadtmuseum (1766), Antonierhaus s muzei, Siebendächerhaus hrázděný dům koželuhů z 1601 (poškozen 1945 a obnoven), Weinmarkt s cechovními domy a Freiheitsbrunnen. V Kramerzunft se roku 1525 setkali zástupci sedláků a Sebastian Lotzer sepsal Dvanáct článků, důležitý raný text evropských dějin svobody a práv. Reprezentativní mapový bod historického Marktplatz 47.9878,10.1817, zoom 16. Hero fotografie Marktplatz 1 Memmingen 20190517 002.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Memmingen Tourismus (historické budovy a městská brožura), městský portál Denkmalpflege, Wikimedia Commons. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
     }
   ],
   "version": 1287
