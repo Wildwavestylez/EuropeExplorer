@@ -1535,7 +1535,7 @@ První společně potvrzené destinace v pořadí výroby:
 1527. Burg Lauenstein – středověký hrad nad údolím Loquitz u Ludwigsstadtu, s výraznou pohraniční a šlechtickou historií — PSČ
 1528. Wasserschloss Mitwitz – významný vodní zámek spojený s rodem von Würtzburg a dějinami šlechty v Horních Frankách — PSČ
 1529. Heunischenburg – archeologické opevnění z pozdní doby bronzové u Gehülz, mimořádná památka evropského pravěku — PSČ
-1530. Kulmbach – historické okresní město na soutoku Červeného a Bílého Mohanu s dochovaným centrem a markraběcí historií
+1530. Kulmbach – historické okresní město na soutoku Červeného a Bílého Mohanu s dochovaným centrem a markraběcí historií — HOTOVO
 1531. Thurnau – historický tržní městys s dochovaným centrem, zámeckým areálem a významným sakrálním dědictvím — PSČ
 1532. Stadtsteinach – historické město v údolí Steinach s městským dědictvím a vazbou na okolní přírodní krajinu — PSČ
 1533. Neudrossenfeld – historická obec s markraběcím zámeckým areálem a barokní zahradní architekturou — PSČ
