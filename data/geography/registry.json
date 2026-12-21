@@ -1,5 +1,5 @@
 {
-  "registry_version": 1384,
+  "registry_version": 1385,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -58580,6 +58580,58 @@
         "https://commons.wikimedia.org/wiki/File:Burgruine_Helfenstein.jpg"
       ],
       "editorial_notes": "Second-largest city in Landkreis Göppingen and independent city destination in the global discovery network. The Counts of Helfenstein built Castle Helfenstein around 1100 and laid out the town below it in the first half of the 13th century. Historic centre retains the street market, medieval town layout, timber-framed houses, Old Town Hall and Stadtschloss; Alte Bau granary dates from c.1445, Alte Zoll from 1495. Geislingen belonged to the Imperial City of Ulm from 1396 to 1802. Railway across the Geislinger Steige was built 1847–1850 and drove industrialization from 1850; Daniel Straub established a plaque factory in 1853, later Straub & Schweizer and WMF in 1880. The city is known as Fünftälerstadt (Upper/Middle Fils, Rohrach, Eyb and Längen valleys). Map point at Altes Rathaus / historic street market: 48.61438,9.84348, zoom 16. Hero photo: Burgruine Helfenstein.jpg by Ödenturm, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-neckarsulm",
+      "name": "Neckarsulm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neckarsulm",
+      "source_file": "seo-pages/places/germany/neckarsulm.js",
+      "coordinates": {
+        "lat": 49.1916,
+        "lon": 9.225
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neckarsulm",
+        "de": "Neckarsulm",
+        "en": "Neckarsulm",
+        "es": "Neckarsulm",
+        "fr": "Neckarsulm",
+        "it": "Neckarsulm",
+        "nl": "Neckarsulm"
+      },
+      "aliases": [
+        "Neckarsulm, Baden-Württemberg",
+        "Neckarsulm, Germany",
+        "Stadt Neckarsulm",
+        "Deutschordensstadt Neckarsulm",
+        "Neckar-Sulm"
+      ],
+      "sources": [
+        "https://www.neckarsulm.de/unser-neckarsulm/geschichte.html",
+        "https://www.neckarsulm.de/startseite/willkommen/freizeit%2Bgeniessen.html",
+        "https://www1.bwegt.de/land-und-leute/das-land-erleben/ausflugsziele/detail/stadt-neckarsulm/neckarsulm/72c4a1a9-ca61-474c-8560-f9d8f667e502/",
+        "https://www.audi.de/audi-forum-neckarsulm/de/besucherservice/",
+        "https://commons.wikimedia.org/wiki/File:Neckarsulm_DtOrdensSchloss01.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. První písemná zmínka 771 jako villa sulmana v darovací listině kláštera Lorsch. Z někdejšího sídla pánů z Weinsbergu (hrad na Scheuerbergu) se stalo město s právy na počátku 14. století. Od 1484 do 1805 pod správou Řádu německých rytířů; městský Deutschordensschloss připomíná tuto epochu. Roku 1855 založeno vinařské družstvo, 1866 napojení na železnici, od 1880 továrna Christiana Schmidta na pletací stroje; pod značkou NSU jízdní kola, motocykly i automobily; dnes pokračování průmyslového příběhu prostřednictvím Audi. Městská dominanta pro hero: Deutschordensschloss; doložená fotografie z Wikimedia Commons, Joachim Köhler, GFDL 1.2+. Reprezentativní mapový bod v historickém centru u Deutschordensschloss 49.1916,9.2250, zoom 17. Zdroje: Stadt Neckarsulm Geschichte/Freizeit; bwegt; Audi Forum; Wikimedia Commons."
     }
   ],
   "version": 1287
