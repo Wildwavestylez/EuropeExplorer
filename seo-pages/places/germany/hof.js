@@ -5,7 +5,7 @@ const SLUG='/places/germany/hof'
 const DESTINATION_ID='de-hof'
 const CENTER={lat:'50.3218',lon:'11.9184',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus_Hof_%28Saale%29_20221009_HOF05503cens.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Rathaus_Hof_%28Saale%29_20221009_HOF05503cens.jpg","author":"PantheraLeo1359531","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0/"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus_Hof_%28Saale%29_20221009_HOF05503cens.png?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Rathaus_Hof_%28Saale%29_20221009_HOF05503cens.png","author":"PantheraLeo1359531","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0/"}
 const REGION_PATH='/places/germany/oberfranken'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
