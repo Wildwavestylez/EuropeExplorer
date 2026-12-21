@@ -1657,7 +1657,7 @@ První společně potvrzené destinace v pořadí výroby:
 1650. Füssen – historické město na Lechu, turistické centrum Königswinkelu u Alp a významná destinace s historickým jádrem — HOTOVO
 1651. Buchloe – třetí největší město okresu, významný železniční uzel a regionální centrum severního Ostallgäu — PSČ
 1652. Schloss Neuschwanstein – světově proslulý pohádkový zámek u Schwangau, ikonická bavorská památka a hlavní turistický cíl Ostallgäu — HOTOVO
-1653. Donauwörth – Kreisstadt Landkreis Donau-Ries, historické město na soutoku Dunaje a Wörnitz a správní centrum regionu
+1653. Donauwörth – Kreisstadt Landkreis Donau-Ries, historické město na soutoku Dunaje a Wörnitz a správní centrum regionu — HOTOVO
 1654. Nördlingen – největší město okresu, zachovalé středověké opevněné centrum v kráteru Nördlinger Ries a významná turistická destinace
 1655. Rain – třetí největší město okresu, historické centrum na soutoku Lechu a Dunaje a regionální hospodářské centrum — PSČ
 1656. Mindelheim – Kreisstadt Landkreis Unterallgäu, historické správní a hospodářské centrum regionu na řece Mindel
