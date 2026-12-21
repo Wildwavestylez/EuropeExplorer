@@ -1531,7 +1531,7 @@ První společně potvrzené destinace v pořadí výroby:
 1523. Küps – historický tržní městys s pozoruhodným souborem šlechtických sídel a zámků — PSČ
 1524. Wallenfels – historické město ve Frankenwaldu s tradicí voroplavby a dřevařského hospodářství — PSČ
 1525. Teuschnitz – historické městečko ve Frankenwaldu s vlastní správní a církevní minulostí — PSČ
-1526. Festung Rosenberg – rozsáhlá raně novověká pevnost nad Kronachem, významná obranná stavba někdejšího bamberského knížecího biskupství
+1526. Festung Rosenberg – rozsáhlá raně novověká pevnost nad Kronachem, významná obranná stavba někdejšího bamberského knížecího biskupství — HOTOVO
 1527. Burg Lauenstein – středověký hrad nad údolím Loquitz u Ludwigsstadtu, s výraznou pohraniční a šlechtickou historií — PSČ
 1528. Wasserschloss Mitwitz – významný vodní zámek spojený s rodem von Würtzburg a dějinami šlechty v Horních Frankách — PSČ
 1529. Heunischenburg – archeologické opevnění z pozdní doby bronzové u Gehülz, mimořádná památka evropského pravěku — PSČ
