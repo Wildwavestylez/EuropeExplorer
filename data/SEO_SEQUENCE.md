@@ -1616,7 +1616,7 @@ První společně potvrzené destinace v pořadí výroby:
 1609. Kitzingen – Kreisstadt Landkreis Kitzingen, historické vinařské město na Mohanu s dochovaným centrem a významnou regionální rolí — HOTOVO
 1610. Volkach – největší další město okresu, známé vinařskou krajinou, historickým centrem a poutním kostelem Maria im Weingarten — HOTOVO
 1611. Iphofen – významné historické vinařské město s dochovanými hradbami, branami a středověkým jádrem — PSČ
-1612. Karlstadt – Kreisstadt Landkreis Main-Spessart, historické město na Mohanu s dochovaným centrem a významnou správní rolí
+1612. Karlstadt – Kreisstadt Landkreis Main-Spessart, historické město na Mohanu s dochovaným centrem a významnou správní rolí — HOTOVO
 1613. Lohr am Main – největší město okresu, malebné historické centrum na Mohanu a významné regionální hospodářské i kulturní středisko
 1614. Marktheidenfeld – třetí největší město okresu, historické město na Mohanu a důležité regionální centrum — PSČ
 1615. Miltenberg – Kreisstadt Landkreis Miltenberg, mimořádně zachovalé historické město na Mohanu s hrázděnými domy
