@@ -1590,7 +1590,8 @@ První společně potvrzené destinace v pořadí výroby:
 1583. Zirndorf – okresní město Landkreis Fürth, historické centrum a nejvýznamnější sídlo mimo samostatné město Fürth — HOTOVO
 1584. Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti — HOTOVO
 1585. Neustadt an der Aisch – okresní město Landkreis Neustadt an der Aisch-Bad Windsheim a historické centrum regionu Aischgrund — HOTOVO
-1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem — HOTOVO1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu — PSČ
+1586. Bad Windsheim – druhé největší město okresu, známé historickým centrem, lázeňskou tradicí a franským skanzenem — HOTOVO
+1587. Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu — PSČ
 1588. Lauf an der Pegnitz – okresní město Landkreis Nürnberger Land, historické centrum na řece Pegnitz a správní sídlo regionu
 1589. Altdorf bei Nürnberg – druhé největší město okresu, historické univerzitní město s dochovaným starým centrem
 1590. Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí — PSČ
