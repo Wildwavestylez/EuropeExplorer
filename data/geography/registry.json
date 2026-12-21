@@ -54420,6 +54420,60 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
     }
+    ,
+    {
+      "id": "de-schloss-ehrenburg",
+      "name": "Schloss Ehrenburg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schloss-ehrenburg",
+      "source_file": "seo-pages/places/germany/schloss-ehrenburg.js",
+      "coordinates": {
+        "lat": 50.259038,
+        "lon": 10.968440
+      },
+      "parent_id": "de-coburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schloss Ehrenburg",
+        "de": "Schloss Ehrenburg",
+        "en": "Ehrenburg Palace",
+        "es": "Palacio Ehrenburg",
+        "fr": "Palais Ehrenburg",
+        "it": "Palazzo Ehrenburg",
+        "nl": "Schloss Ehrenburg"
+      },
+      "aliases": [
+        "Schloss Ehrenburg",
+        "Ehrenburg Palace",
+        "Ehrenburg Castle",
+        "Palais Ehrenburg"
+      ],
+      "sources": [
+        "https://www.schloesser-coburg.de/deutsch/ehrenburg/index.htm",
+        "https://www.schloesser-coburg.de/englisch/ehrenburg/index.htm",
+        "https://schloesser.bayern.de/deutsch/schloss/objekte/co_ehren.htm",
+        "https://commons.wikimedia.org/wiki/File:Coburg-Schlo%C3%9F-Ehrenburg.jpg"
+      ],
+      "editorial_notes": "Samostatná památková landing page Coburgu, bývalá vévodská městská rezidence postavená na místě zrušeného františkánského kláštera od roku 1543, dokončená 1547; podle tradice ji císař Karel V. pojmenoval Ehrenburg kvůli stavbě bez robotních povinností. Po požáru následovala od 1690 barokní přestavba s bohatými štuky, Hofkirche a Riesensaal. V letech 1810–1841 získala novogotickou fasádu spojovanou s Karlem Friedrichem Schinkelem a klasicistní interiéry. Dynastická historie Sachsen-Coburg und Gotha a vazby na evropské královské dvory, návštěvy královny Viktorie. Lokální landmark nearest-eight group pod městem de-coburg; nesmí být zařazena do globální evropské nearest-eight sítě. Souřadnice 50.259038,10.968440, map zoom 17. Hero photo Coburg-Schloß-Ehrenburg.jpg, Störfix, Wikimedia Commons CC BY-SA 3.0 DE. Zdroje Bayerische Schlösserverwaltung, Schloss Ehrenburg official site, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1477",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    }
   ],
-  "version": 1272
+  "version": 1273
 }
