@@ -1671,7 +1671,7 @@ První společně potvrzené destinace v pořadí výroby:
 1664. Esslingen am Neckar – Kreisstadt Landkreis Esslingen, zachovalé středověké město s hrázděnými domy, hradem a historickým centrem na Neckaru — HOTOVO
 1665. Filderstadt – největší město okresu, významné regionální centrum jižně od Stuttgartu u letiště a výstaviště — HOTOVO
 1666. Nürtingen – významné historické město na Neckaru s malebným centrem a regionální funkcí v předalpské oblasti — PSČ
-1667. Göppingen – Kreisstadt Landkreis Göppingen, významné město v údolí Fils s historickým centrem, zámkem a regionální kulturní i hospodářskou funkcí
+1667. Göppingen – Kreisstadt Landkreis Göppingen, významné město v údolí Fils s historickým centrem, zámkem a regionální kulturní i hospodářskou funkcí — HOTOVO
 1668. Geislingen an der Steige – druhé největší město okresu, historické centrum v údolí Fils a brána do krajiny Švábské Alby
 1669. Eislingen/Fils – třetí největší město okresu, významné sídlo a průmyslové centrum v údolí Fils — PSČ
 1670. Neckarsulm – největší město Landkreis Heilbronn, významné průmyslové a regionální centrum u soutoku Neckaru a Sulmu, s historickým centrem a Deutschordensschloss
