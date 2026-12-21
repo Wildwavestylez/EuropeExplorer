@@ -57135,6 +57135,58 @@
       "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Landkreis Aichach-Friedberg v Bavorsku. Aichach je úzce spojeno s Wittelsbachy: jejich rodová pevnost Wittelsbach byla poprvé zmíněna 1115, město se rozvíjelo od počátku 13. století a Ludvík Bavorský mu udělil městská privilegia 1347. Stadtplatz sleduje starou obchodní cestu Augsburg–Regensburg, barokní radnice byla postavena 1705–1706, městské brány připomínají opevnění a Untere Tor hostí Wittelsbacher Museum. Nedaleký vodní zámek Unterwittelsbach (Sisi-Schloss) byl loveckým zámkem vévody Maxe v Bavorsku. Reprezentativní mapový bod: historická radnice, 48.459687,11.131483, zoom 16. Hero fotografie Rathaus Aichach '23.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Aichach – Geschichte, Sehenswürdigkeiten und Museen, Stadtführungen; Wikimedia Commons – Rathaus Aichach '23.jpg."
     },
     {
+      "id": "de-augsburg",
+      "name": "Augsburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/augsburg",
+      "source_file": "seo-pages/places/germany/augsburg.js",
+      "coordinates": {
+        "lat": 48.3686,
+        "lon": 10.897
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Augsburg",
+        "de": "Augsburg",
+        "en": "Augsburg",
+        "es": "Augsburg",
+        "fr": "Augsburg",
+        "it": "Augsburg",
+        "nl": "Augsburg"
+      },
+      "aliases": [
+        "Augsburg",
+        "Augsburg, Bavaria",
+        "Augsburg, Swabia",
+        "Augsburg, Germany",
+        "Augusta Vindelicorum"
+      ],
+      "sources": [
+        "https://www.augsburg.de/kultur/sehenswuerdigkeiten/",
+        "https://www.augsburg-tourismus.de/en/sights/highlights",
+        "https://whc.unesco.org/en/list/1580",
+        "https://www.unesco.de/staette/augsburger-wassermanagement-system/",
+        "https://commons.wikimedia.org/wiki/File:Augsburger_Rathausplatz.jpg"
+      ],
+      "editorial_notes": "Významné samostatné statutární město a historické centrum bavorského Švábska. Římská Augusta Vindelicorum vznikla kolem roku 15 př. n. l. na strategickém místě mezi Lechem a Wertachem. Augsburg byl středověkým obchodním městem a v 15.–16. století finančním centrem Fuggerů. Fuggerei založena Jakobem Fuggerem roku 1521; dodnes fungující sociální sídliště. Renesanční radnice Eliase Holla postavena 1615–1620, Zlatý sál dokončen 1624. Vodohospodářský systém s kanály, věžemi, kašnami a vodními elektrárnami vznikal po staletí; UNESCO 2019. Reprezentativní mapový bod Rathausplatz 48.3686,10.8970, zoom 16. Hero fotografie Augsburger Rathausplatz.jpg, Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Augsburg, Regio Augsburg Tourismus, UNESCO a Wikimedia Commons."
+    },
+    {
       "id": "de-friedberg",
       "name": "Friedberg",
       "country_code": "DE",
