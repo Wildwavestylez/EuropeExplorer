@@ -23,7 +23,7 @@ test("Burg zu Burghausen has seven localized SSR landing pages and local landmar
   assert.ok(html.includes("SimonWaldherr"),lang+" verified photo author");
   assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo license");
   assert.ok(html.includes("48.155762")&&html.includes("12.824301")&&html.includes("zoom=16"),lang+" map deep link");
-  assert.ok(html.includes('href="/'+lang+'/places/germany"'),lang+" parent city link");
+  assert.ok(html.includes('href="/'+lang+'/places/germany/oberbayern"'),lang+" active Oberbayern region link");
   assert.ok(html.includes("Burg zu Burghausen")||html.includes("Burghausen Castle"),lang+" landmark content");
  }
 });
