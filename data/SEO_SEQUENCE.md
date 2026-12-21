@@ -1598,7 +1598,7 @@ První společně potvrzené destinace v pořadí výroby:
 1591. Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií — HOTOVO
 1592. Kaiserburg Nürnberg – mimořádně významný císařský hrad a jedna z nejdůležitějších historických pevností Svaté říše římské, dominantní památka Norimberku — HOTOVO
 1593. Roth – okresní město Landkreis Roth, historické centrum a správní sídlo regionu — HOTOVO
-1594. Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku
+1594. Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku — HOTOVO
 1595. Hilpoltstein – druhé největší další město okresu, historické město s hradem a dochovaným centrem — PSČ
 1596. Schwabach – samostatné statutární město jižně od Norimberku, historické centrum s tradicí zpracování zlata a významnou městskou historií
 1597. Weißenburg in Bayern – Kreisstadt Landkreis Weißenburg-Gunzenhausen, historické centrum s římským dědictvím, městskými hradbami a významnou regionální rolí
