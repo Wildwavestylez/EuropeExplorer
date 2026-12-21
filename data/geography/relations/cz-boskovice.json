@@ -11,14 +11,6 @@
         "distance_km": 14
       },
       {
-        "id": "cz-moravian-karst",
-        "name": "Moravský kras",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 14
-      },
-      {
         "id": "cz-konice",
         "name": "Konice",
         "route": "/places/czechia/konice",
@@ -65,6 +57,14 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "de": [
@@ -74,14 +74,6 @@
         "route": "/places/czechia/blansko",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Mährischer Karst",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
         "distance_km": 14
       },
       {
@@ -131,6 +123,14 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Zwittau",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "en": [
@@ -140,14 +140,6 @@
         "route": "/places/czechia/blansko",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Moravian Karst",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
         "distance_km": 14
       },
       {
@@ -194,6 +186,14 @@
         "id": "cz-prostejov",
         "name": "Prostějov",
         "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
@@ -209,14 +209,6 @@
         "distance_km": 14
       },
       {
-        "id": "cz-moravian-karst",
-        "name": "Karst de Moravia",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 14
-      },
-      {
         "id": "cz-konice",
         "name": "Konice",
         "route": "/places/czechia/konice",
@@ -260,6 +252,14 @@
         "id": "cz-prostejov",
         "name": "Prostějov",
         "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
@@ -275,14 +275,6 @@
         "distance_km": 14
       },
       {
-        "id": "cz-moravian-karst",
-        "name": "Karst morave",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 14
-      },
-      {
         "id": "cz-konice",
         "name": "Konice",
         "route": "/places/czechia/konice",
@@ -326,6 +318,14 @@
         "id": "cz-prostejov",
         "name": "Prostějov",
         "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
@@ -341,11 +341,69 @@
         "distance_km": 14
       },
       {
-        "id": "cz-moravian-karst",
-        "name": "Carso moravo",
-        "route": "/places/czechia/moravsky-kras",
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
         "country_code": "CZ",
-        "type": "destination_cluster",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kurim",
+        "name": "Kuřim",
+        "route": "/places/czechia/kurim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-bystrice-nad-pernstejnem",
+        "name": "Bystřice nad Pernštejnem",
+        "route": "/places/czechia/bystrice-nad-pernstejnem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
         "distance_km": 14
       },
       {
@@ -395,69 +453,11 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-blansko",
-        "name": "Blansko",
-        "route": "/places/czechia/blansko",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 14
       },
       {
-        "id": "cz-moravian-karst",
-        "name": "Moravische Karst",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 14
-      },
-      {
-        "id": "cz-konice",
-        "name": "Konice",
-        "route": "/places/czechia/konice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "cz-kurim",
-        "name": "Kuřim",
-        "route": "/places/czechia/kurim",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "cz-tisnov",
-        "name": "Tišnov",
-        "route": "/places/czechia/tisnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "cz-bystrice-nad-pernstejnem",
-        "name": "Bystřice nad Pernštejnem",
-        "route": "/places/czechia/bystrice-nad-pernstejnem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-moravska-trebova",
-        "name": "Moravská Třebová",
-        "route": "/places/czechia/moravska-trebova",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 33

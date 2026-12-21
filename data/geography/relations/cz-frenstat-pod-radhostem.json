@@ -3,36 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 6
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
       },
       {
         "id": "cz-roznov-pod-radhostem",
@@ -65,17 +41,33 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
       }
     ],
     "de": [
-      {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 6
-      },
       {
         "id": "cz-koprivnice",
         "name": "Nesselsdorf",
@@ -83,22 +75,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Stramberg",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
       },
       {
         "id": "cz-roznov-pod-radhostem",
@@ -131,40 +107,40 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Wsetin",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
       }
     ],
     "en": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 6
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Stramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
       },
       {
         "id": "cz-roznov-pod-radhostem",
@@ -197,40 +173,40 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
       }
     ],
     "es": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 6
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
       },
       {
         "id": "cz-roznov-pod-radhostem",
@@ -263,40 +239,40 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
       }
     ],
     "fr": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 6
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
       },
       {
         "id": "cz-roznov-pod-radhostem",
@@ -329,40 +305,40 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
       }
     ],
     "it": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 6
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
       },
       {
         "id": "cz-roznov-pod-radhostem",
@@ -395,40 +371,40 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
       }
     ],
     "nl": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 6
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
       },
       {
         "id": "cz-roznov-pod-radhostem",
@@ -461,6 +437,30 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
       }
     ]
   }

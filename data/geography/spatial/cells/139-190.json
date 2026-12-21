@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-furth",
+      "name": "Fürth",
+      "route": "/places/germany/furth",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.477154,
+        "lon": 10.989042
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fürth",
+        "de": "Fürth",
+        "en": "Fürth",
+        "es": "Fürth",
+        "fr": "Fürth",
+        "it": "Fürth",
+        "nl": "Fürth"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-herzogenaurach",
       "name": "Herzogenaurach",
       "route": "/places/germany/herzogenaurach",

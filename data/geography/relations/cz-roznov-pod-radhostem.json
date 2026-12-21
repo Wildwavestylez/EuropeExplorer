@@ -3,22 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-frenstat-pod-radhostem",
         "name": "Frenštát pod Radhoštěm",
         "route": "/places/czechia/frenstat-pod-radhostem",
@@ -33,14 +17,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
       },
       {
         "id": "cz-koprivnice",
@@ -65,25 +41,33 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "de": [
-      {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
       {
         "id": "cz-frenstat-pod-radhostem",
         "name": "Frenštát pod Radhoštěm",
@@ -99,14 +83,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Stramberg",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
       },
       {
         "id": "cz-koprivnice",
@@ -131,26 +107,34 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "en": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-frenstat-pod-radhostem",
         "name": "Frenštát pod Radhoštěm",
         "route": "/places/czechia/frenstat-pod-radhostem",
@@ -165,14 +149,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Stramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
       },
       {
         "id": "cz-koprivnice",
@@ -197,26 +173,34 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "es": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-frenstat-pod-radhostem",
         "name": "Frenštát pod Radhoštěm",
         "route": "/places/czechia/frenstat-pod-radhostem",
@@ -231,14 +215,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
       },
       {
         "id": "cz-koprivnice",
@@ -263,26 +239,34 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "fr": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-frenstat-pod-radhostem",
         "name": "Frenštát pod Radhoštěm",
         "route": "/places/czechia/frenstat-pod-radhostem",
@@ -297,14 +281,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
       },
       {
         "id": "cz-koprivnice",
@@ -329,26 +305,34 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "it": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-frenstat-pod-radhostem",
         "name": "Frenštát pod Radhoštěm",
         "route": "/places/czechia/frenstat-pod-radhostem",
@@ -363,14 +347,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
       },
       {
         "id": "cz-koprivnice",
@@ -395,26 +371,34 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "nl": [
       {
-        "id": "cz-radhost",
-        "name": "Radhošť",
-        "route": "/places/czechia/radhost",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-pustevny",
-        "name": "Pustevny",
-        "route": "/places/czechia/pustevny",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "cz-frenstat-pod-radhostem",
         "name": "Frenštát pod Radhoštěm",
         "route": "/places/czechia/frenstat-pod-radhostem",
@@ -429,14 +413,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
-      },
-      {
-        "id": "cz-stramberk",
-        "name": "Štramberk",
-        "route": "/places/czechia/stramberk",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
       },
       {
         "id": "cz-koprivnice",
@@ -461,6 +437,30 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ]
   }
