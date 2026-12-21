@@ -1,5 +1,5 @@
 {
-  "registry_version": 1370,
+  "registry_version": 1371,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57500,6 +57500,58 @@
         "https://commons.wikimedia.org/wiki/File:G%C3%BCnzburg_Marktplatz_2014.jpg"
       ],
       "editorial_notes": "Große Kreisstadt a správní centrum Landkreis Günzburg v Bayerisch-Schwaben. Římské kastell u dunajského přechodu a křižovatky cest nejpozději 77/78 n. l., osada Gontia, prosperující do první poloviny 5. století; archeologické nálezy a rozsáhlé pohřebiště. V pramenech znovu 1065; více než 500 let habsburské vlády v Předním Rakousku, správní a obchodní centrum a habsburská mincovna. Staré město s Marktplatz, Unteres Tor, Kuhturm, Schloss/Hofkirche, bývalým Piaristenkollegem a Frauenkirche (1736–1741), rokokovým dílem Dominika Zimmermanna, předchůdcem Wieskirche. LEGOLAND otevřen 17. 5. 2002; město rodinný turistický hub, Donauried a Dunajská cyklostezka. Map center historické tržiště/Unteres Tor 48.4558,10.2767 zoom 16. Hero Marktplatz, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Günzburg, Günzburg Tourismus, city map 2022, Wikimedia Commons."
+    },
+    {
+      "id": "de-krumbach-schwaben",
+      "name": "Krumbach (Schwaben)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/krumbach-schwaben",
+      "source_file": "seo-pages/places/germany/krumbach-schwaben.js",
+      "coordinates": {
+        "lat": 48.2445,
+        "lon": 10.3633
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krumbach (Schwaben)",
+        "de": "Krumbach (Schwaben)",
+        "en": "Krumbach (Swabia)",
+        "es": "Krumbach (Suabia)",
+        "fr": "Krumbach (Souabe)",
+        "it": "Krumbach (Svevia)",
+        "nl": "Krumbach (Zwaben)"
+      },
+      "aliases": [
+        "Krumbach (Schwaben)",
+        "Krumbach/Schwaben",
+        "Krumbach in Schwaben",
+        "Krumbach, Bavaria",
+        "Krumbach, Swabia, Germany"
+      ],
+      "sources": [
+        "https://www.krumbach.de/",
+        "https://www.bayerisch-schwaben.de/staedte/krumbach",
+        "https://mein.krumbach.de/de/krumbach/streaming/detail/Tour/t_100291164/der-kirchen-schloss-und-kapellenrundgang-durch-krumbach-und-niederraunau",
+        "https://www.krumbach.de/_Resources/Persistent/7/1/8/e/718e3a0526714cac4a5c37bd7918b62c3cf3a782/Schwabenst%C3%A4dte%20in%20Bayern%20-%20Brosch%C3%BCre%202023.pdf",
+        "https://commons.wikimedia.org/wiki/File:Krumbach_(Schwaben),_Partie_an_der_Kammel_mit_Blick_auf_die_Stadtkirche.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace Krumbach (Schwaben), druhé největší město Landkreis Günzburg, významné obchodní a kulturní centrum v údolí Kammel, střední Švábsko. Reprezentativní mapový bod St. Michael a centrum města: 48.2445,10.3633, zoom 16. Historická radnice na tržišti z roku 1679; Lichtensteinisches Schloss, renesanční stavba cca 1530–1535, později správní a soudní využití; Stadtpfarrkirche St. Michael 1751–1753, rokoková stavba s malbami Franze Martina Kuena; Hürbener Wasserschloss a židovské dědictví Hürbenu, místo někdejší synagogy a židovský hřbitov; Krumbad, švábské Heilbad s tradicí přes 600 let. Hero fotografie zachycuje Kammel a St. Michael, Manfred Kunz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Krumbach, Bayerisch-Schwaben tourism, municipal church/castle tour, official municipal brochure, Wikimedia Commons."
     }
   ],
   "version": 1282
