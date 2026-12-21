@@ -1,5 +1,5 @@
 {
-  "registry_version": 1351,
+  "registry_version": 1352,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56294,6 +56294,60 @@
       },
       "editorial_summary": "Historische fränkische Weinstadt an der Saale, erstmals 716 erwähnt, mit Schloss Saaleck aus dem 12. Jahrhundert, Renaissance-Marktbrunnen und barockem Kellereischloss.",
       "source_notes": "Official Stadt Hammelburg history, wine-town and tourism pages; Spessart tourism portal and city brochure document the 716/777 records, Schloss Saaleck, wine tradition, market fountain, Kellereischloss and 1854 fire. Wikimedia Commons File:Schloss Saaleck-01.jpg by Muck, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-hassfurt",
+      "name": "Haßfurt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hassfurt",
+      "source_file": "seo-pages/places/germany/hassfurt.js",
+      "coordinates": {
+        "lat": 50.03156,
+        "lon": 10.50709
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haßfurt",
+        "de": "Haßfurt",
+        "en": "Haßfurt",
+        "es": "Haßfurt",
+        "fr": "Haßfurt",
+        "it": "Haßfurt",
+        "nl": "Haßfurt"
+      },
+      "aliases": [
+        "Haßfurt",
+        "Hassfurt",
+        "Haßfurt am Main",
+        "Haßfurt, Bavaria",
+        "Haßfurt, Germany"
+      ],
+      "sources": [
+        "https://hassfurt.de/tourismus-freizeit-und-kultur/chronik-historie.html",
+        "https://hassfurt.de/tourismus-freizeit-und-kultur/tourismus/stadtrundgang.html",
+        "https://hassfurt.de/tourismus-freizeit-und-kultur/tourismus/dokumentationszentrum-historismus-und-ritterkapelle.html",
+        "https://www.hassberge-tourismus.de/detail/id=6170111bd7f080520e943fe7",
+        "https://www.frankentourismus.de/orte/hassfurt-226/",
+        "https://www.digitalisierung.bayern.de/produkte/weitere/standorte/grp_hassfurt.html",
+        "https://commons.wikimedia.org/wiki/File:Hassfurt-Rathaus-06-2012-gje.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Haßberge in Unterfranken, historisches Mainuferstädtchen zwischen Naturparks Haßberge und Steigerwald. Erste urkundliche Erwähnung 1230, Stadtrechte 1235 durch Fürstbischof Hermann von Lobdeburg. Langgestreckte historische Altstadt mit breiter Hauptstraße und zwei Stadttürmen. Spätgotische Ritterkapelle: Baubeginn 1431, Weihe 1465; dreireihiger Wappenfries am Chor mit 230 heraldischen Schilden fränkischer und schwäbischer Adelsfamilien. Historisches Rathaus aus dem 16. Jahrhundert am Marktplatz, Stadtpfarrkirche mit Holzfiguren von Tilman Riemenschneider, ehemalige fürstbischöfliche Zehntscheune seit 1988 Stadthalle; Mainpromenade. Map center Altstadt/Marktplatz 50.03156, 10.50709 zoom 17. Hero photo Altes Rathaus Haßfurt by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Haßfurt Chronik, Stadtrundgang, Ritterkapelle documentation; Haßberge Tourism; FrankenTourismus; Bayerischer geodätischer Referenzpunkt; Wikimedia Commons image file."
     }
   ],
   "version": 1279
