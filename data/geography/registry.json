@@ -1,5 +1,5 @@
 {
-  "registry_version": 1346,
+  "registry_version": 1347,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -56099,6 +56099,45 @@
         "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_Weissenburg_545_vd.jpg"
       ],
       "editorial_notes": "Kreisstadt des Landkreises Weißenburg-Gunzenhausen in Mittelfranken, am Rand des südlichen Fränkischen Jura. Repräsentativer Map-Punkt historische Altstadt/Marktplatz, 49.0311,10.9714, zoom 16. Römerlager Biriciana (Kastellstandort ab Ende des 1. Jahrhunderts, steinernes Kastell um 150 n. Chr., Nordtor rekonstruiert); römische Thermen und RömerMuseum mit Schatzfund von 1979 (Bronzefiguren, Votivobjekte und weitere Funde). Stadt als Freie Reichsstadt spätestens 1296 belegt, 1530 Confessio Augustana, 1802 Ende der Reichsfreiheit und Übergang an Bayern. Mittelalterliche Befestigung weitgehend erhalten mit 38 Türmen und Ellinger Tor als einzig erhaltenem Stadttor; Ellinger Tor Ursprung Teil der um 1200 entstandenen Stadtmauer, Turm 14. Jahrhundert, Vorwerk/Wehrgang um 1520. Reichsstädtisches Altes Rathaus am Marktplatz 1470–1480, Turmanbau 1567. Hero-Foto Altes Rathaus am Marktplatz, Pedelecs, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Weißenburg offizielle Seiten Altstadt, Römerstadt, RömerMuseum, Ellinger Tor und Stadtmauer-Rundweg; Deutsche Limeskommission; Wikimedia Commons Bilddatei."
+    },
+    {
+      "id": "de-gunzenhausen",
+      "name": "Gunzenhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gunzenhausen",
+      "source_file": "seo-pages/places/germany/gunzenhausen.js",
+      "coordinates": {
+        "lat": 49.11491,
+        "lon": 10.75528
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gunzenhausen",
+        "de": "Gunzenhausen",
+        "en": "Gunzenhausen",
+        "es": "Gunzenhausen",
+        "fr": "Gunzenhausen",
+        "it": "Gunzenhausen",
+        "nl": "Gunzenhausen"
+      },
+      "editorial_summary": "Historische fränkische Stadt am Raetischen Limes mit Fachwerkaltstadt, Blasturm und nahegelegenem Altmühlsee als Zentrum des Fränkischen Seenlands.",
+      "source_notes": "Stadt Gunzenhausen official city history and guided tours; Fränkisches Seenland tourism; Deutsche Limesstraße; Wikimedia Commons image file Gunzenhausen, Rathausstraße und Blasturm by Dguendel, CC BY 3.0."
     }
   ],
   "version": 1279
