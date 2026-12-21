@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/kronach'
 const DESTINATION_ID='de-kronach'
-const CENTER={lat:'50.2390',lon:'11.3260',zoom:'17'}
+const CENTER={lat:'50.239',lon:'11.326',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Kronach_Festung_Rosenberg_Luftbild-20230819-RM-165603.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Kronach_Festung_Rosenberg_Luftbild-20230819-RM-165603.jpg","author":"Reinhold Möller","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION_PATH='/places/germany/oberfranken'
