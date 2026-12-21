@@ -6,7 +6,7 @@ const DESTINATION_ID='de-bad-staffelstein'
 const CENTER={lat:'50.1013423',lon:'11.0002714',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus%20Bad%20Staffelstein.JPG?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Rathaus_Bad_Staffelstein.JPG","author":"Aarp65","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
-const REGION_PATH='/places/germany/oberfranken'='/places/germany/oberfranken'
+const REGION_PATH='/places/germany/oberfranken'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
