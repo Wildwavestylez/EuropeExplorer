@@ -25,7 +25,7 @@ test("Veste Coburg has seven localized SSR pages and belongs to Coburg's isolate
   assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:names[lang],lat:"50.263889",lon:"10.981389",entityType:"TouristAttraction"}),[],lang);
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" editorial story length "+(story?.length||0));
   assert.ok(html.includes("Gerd Eichmann"),lang+" verified photo author");
   assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo license");
