@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org'
-const SLUG='/places/germany/aschaffenburg'
+const SLUG='/places/germany/bad-kissingen'
 const DESTINATION_ID='de-bad-kissingen'
 const CENTER={lat:'50.1986',lon:'10.0772',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
