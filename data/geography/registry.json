@@ -1,5 +1,5 @@
 {
-  "registry_version": 1322,
+  "registry_version": 1323,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -54785,6 +54785,56 @@
         "https://museen-in-bayern.de/museen/detailseite-museum/plassenburg-kulmbach",
         "https://commons.wikimedia.org/wiki/File:Plassenburg_Kulmbach_02.jpg"
       ]
+    },
+    {
+      "id": "de-lichtenfels",
+      "name": "Lichtenfels",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lichtenfels",
+      "source_file": "seo-pages/places/germany/lichtenfels.js",
+      "coordinates": {
+        "lat": 50.145799,
+        "lon": 11.063377
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lichtenfels",
+        "de": "Lichtenfels",
+        "en": "Lichtenfels",
+        "es": "Lichtenfels",
+        "fr": "Lichtenfels",
+        "it": "Lichtenfels",
+        "nl": "Lichtenfels"
+      },
+      "aliases": [
+        "Lichtenfels, Oberfranken",
+        "Lichtenfels, Bavaria",
+        "Lichtenfels, Germany"
+      ],
+      "sources": [
+        "https://www.lichtenfels.de/kultur-und-tourismus/lichtenfels-entdecken/sehenswert/alstadt",
+        "https://www.lichtenfels.de/leben-und-wohnen/unser-lichtenfels/stadtportrait/die-geschichte-der-stadt-lichtenfels",
+        "https://www.lichtenfels.de/kultur-und-tourismus/lichtenfels-entdecken/museen-sammlungen/ausstellungen-im-stadtschloss",
+        "https://www.frankentourismus.de/orte/lichtenfels-290/",
+        "https://commons.wikimedia.org/wiki/File:Lichtenfels_Ofr_-_Marktplatz_1_-_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Horních Frankách na Horním Mohanu, globální scope. Lichtenfels pojmenován po hradě na světlé skále doloženém kolem roku 1000; v historickém území biskupství Bamberg. Barokní Rathaus na Marktplatz vznikl v letech 1740–45 podle Justuse Heinricha Dientzenhofera (dokončovací práce Michael Küchel). Stadtschloss postavil Caspar von Sternberg roku 1555 proti obavám obyvatel z opevněné tvrze; město jej získalo 1970 a po obnově otevřelo 1991, městské sbírky zde od 2023. Lichtenfels proslul košíkářstvím; po připojení k železnici 1846 se rozvinul mezinárodní obchod s pleteným zbožím; mezinárodní Korbmarkt. Reprezentativní bod Rathaus/Marktplatz 50.145799,11.063377, zoom 17. Hero foto Rathaus Marktplatz 1, Tors, Wikimedia Commons, CC BY-SA 3.0. Zdroje viz registry."
     }
   ],
   "version": 1274
