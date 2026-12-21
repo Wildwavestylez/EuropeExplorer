@@ -1,5 +1,5 @@
 {
-  "registry_version": 1377,
+  "registry_version": 1378,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -58171,6 +58171,59 @@
         "https://commons.wikimedia.org/wiki/File:Mindelheim,_Marktplatz-001.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Mindelheim, Kreisstadt Landkreis Unterallgäu v bavorské Švábsku, na řece Mindel. První písemná zmínka 1046, městská práva kolem 1250. Zachovalé historické centrum s částmi městského opevnění z 15.–16. století, branami a věžemi, Marienplatz a radnicí, Stadtpfarrkirche St. Stephan a pozdně barokní Jesuitenkirche Mariä Verkündigung. Mindelburg na návrší nad Mindeltalem: počátky kolem 1160/12. století, románský palas, 27m hluboká studna, od 2021 národně významná památka; Georg von Frundsberg se zde narodil 1473 a zemřel 1528, známý jako otec landsknechtů. Frundsbergfest se koná každé tři roky. Mapový bod historického centra/Marienplatz 48.0458,10.4922 zoom 16. Hero fotografie Mindelheim, Marktplatz-001.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: městský portál Mindelheim/Kreisstadt, oficiální Stadtgeschichte, Altstadt, Mindelburg; Burgenregion Allgäu; Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
+    },
+    {
+      "id": "de-bad-woerishofen",
+      "name": "Bad Wörishofen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-woerishofen",
+      "source_file": "seo-pages/places/germany/bad-woerishofen.js",
+      "coordinates": {
+        "lat": 48.0068,
+        "lon": 10.5927
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Wörishofen",
+        "de": "Bad Wörishofen",
+        "en": "Bad Wörishofen",
+        "es": "Bad Wörishofen",
+        "fr": "Bad Wörishofen",
+        "it": "Bad Wörishofen",
+        "nl": "Bad Wörishofen"
+      },
+      "aliases": [
+        "Bad Wörishofen",
+        "Bad Woerishofen",
+        "Bad Wörishofen, Bayern, Germany",
+        "Bad Wörishofen, Unterallgäu"
+      ],
+      "sources": [
+        "https://www.bad-woerishofen.de/kneipp-gesundheit-wellness/kneipp-leben-stadt-wissenswertes/stadtgeschichte-von-bad-woerishofen",
+        "https://www.bad-woerishofen.de/entdecken-entspannen-bewegen/fuehrungen/audioguide-hearonymus",
+        "https://www.bad-woerishofen.de/poi/wandelhalle",
+        "https://www.bad-woerishofen.de/poi/stadtgarten",
+        "https://www.bad-woerishofen.de/poi/kneippdenkmal-bad-woerishofen",
+        "https://www.germany.travel/en/experience-enjoy/bad-woerishofen.html",
+        "https://commons.wikimedia.org/wiki/File:Bad_W%C3%B6rishofen,_Luitpold-Leusser-Platz_mit_Kurhaus_(2012-07-24).JPG"
+      ],
+      "editorial_notes": "Bad Wörishofen, město a Kneipp-Heilbad v bavorském Švábsku, Landkreis Unterallgäu. První listinná zmínka Werenshova 1067. Dominikánský klášter, barokní kostel 1718–1721 pod vedením Dominika Zimmermanna. Sebastian Kneipp byl od 1855 zpovědníkem kláštera a od 1881 farářem St. Justina, zde rozvíjel holistickou metodu zdraví. Obec rozhodla o lázeňském statusu 1890, Kurpark započal 1894, titul Bad 1920, městská práva a Kneipp-Heilbad 1994. Historická Wandelhalle byla postavena 1890, uchovává kazatelnu, z níž Kneipp přednášel. Kurhaus / Luitpold-Leusser-Platz mapový střed 48.0068,10.5927 zoom 16. Hlavní foto Luitpold-Leusser-Platz mit Kurhaus (2012-07-24), Lothar Spurzem, Wikimedia Commons, CC BY-SA 2.0 Germany. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
     }
   ],
   "version": 1287
