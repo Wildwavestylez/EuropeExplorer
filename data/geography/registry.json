@@ -1,5 +1,5 @@
 {
-  "registry_version": 1344,
+  "registry_version": 1345,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -55937,6 +55937,59 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Ratbor_Rueckansicht.JPG"
       ],
       "editorial_notes": "Kreisstadt im Landkreis Roth in Mittelfranken, südlich von Nürnberg und im Umfeld des Fränkischen Seenlands. Erste urkundliche Erwähnung 1060; planmäßiger Markt im 12. Jahrhundert, 1363 erstmals ausdrücklich als Stadt genannt. Schloss Ratibor wurde 1535–1538 durch Markgraf Georg den Frommen als Jagdschloss und Verwaltungsresidenz errichtet; Namensbezug zu schlesischen Besitzungen Ratibor und Oppeln. Später Nutzung durch Familie Stieber für leonische Drahtindustrie, historistische Ausstattung der Prunksäle um 1900, 1942 Schenkung an Stadt. Altstadt mit Fachwerkhäusern, Marktplatz, Riffelmacherhaus, Stadtmauerresten und Fabrikmuseum. Eigenständige globale Stadt-Landingpage; map center Schloss Ratibor / Altstadt 49.2476, 11.0916 zoom 16. Hero photo Schloss Ratibor rear view by GZoST, Wikimedia Commons, public domain. Sources: Stadt Roth official history and historic walk; FrankenTourismus; Fränkisches Seenland; Wikimedia Commons."
+    },
+    {
+      "id": "de-markt-wendelstein",
+      "name": "Markt Wendelstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/markt-wendelstein",
+      "source_file": "seo-pages/places/germany/markt-wendelstein.js",
+      "coordinates": {
+        "lat": 49.3536,
+        "lon": 11.1483
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Markt Wendelstein",
+        "de": "Markt Wendelstein",
+        "en": "Markt Wendelstein",
+        "es": "Markt Wendelstein",
+        "fr": "Markt Wendelstein",
+        "it": "Markt Wendelstein",
+        "nl": "Markt Wendelstein"
+      },
+      "aliases": [
+        "Wendelstein",
+        "Markt Wendelstein",
+        "Wendelstein, Mittelfranken",
+        "Wendelstein, Landkreis Roth",
+        "Wendelstein, Bavaria",
+        "Wendelstein, Germany"
+      ],
+      "sources": [
+        "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Gemeindeportrait/_Grusswort/2209-Image2022-Webversion-1700696603.pdf",
+        "https://www.wendelstein-evangelisch.de/unsere-gemeinde-0/st-georg-wendelstein/die-st-georgskirche",
+        "https://wap.vgn.de/wandern/kornburg/",
+        "https://www.landratsamt-roth.de/themen/freizeit/tourismus/einlandkreis/gemeinden",
+        "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_und_Wendenbrunnen_Wendelstein.JPG"
+      ],
+      "editorial_notes": "Marktgemeinde südlich von Nürnberg im Landkreis Roth, Mittelfranken; klar von der gleichnamigen Alpenberg-Destination zu unterscheiden. Historische Besiedlung seit der Steinzeit, Königshof an der Schwarzach ab dem 11. Jahrhundert, erste urkundliche Erwähnung 1259. Ortskern auf Sandsteinsporn über dem Schwarzachtal. Gotische befestigte St.-Georgs-Kirche ältestes Bauwerk, mit Verehrung der seligen Achahildis und dem Dreikönigsaltar von Hans Süß von Kulmbach (1510); Reformation 1524. Seit dem Mittelalter Hammerwerke, Schleifmühlen, Messermacher und Klingenschmiede entlang der Schwarzach, vor allem für Nürnberg. Wendenbrunnen als Ludwigsbrunnen nach Entwurf Friedrich Wanderers 1878; Altes Rathaus in Neurenaissance 1886/87 von Max Lange. 1978 Zusammenschluss von Großschwarzenlohe, Kleinschwarzenlohe, Röthenbach bei St. Wolfgang und Wendelstein zur heutigen Gemeinde. Repräsentativer Map center Altort / Marktplatz: 49.3536, 11.1483, zoom 16. Hero photo Altes Rathaus und Wendenbrunnen by Aarp65, Wikimedia Commons, CC BY-SA 3.0. Sources: Markt Wendelstein Gemeindeportrait and history; Evangelisch-Lutherische Kirchengemeinde St. Georg; VGN; Landratsamt Roth; Wikimedia Commons."
     }
   ],
   "version": 1278
