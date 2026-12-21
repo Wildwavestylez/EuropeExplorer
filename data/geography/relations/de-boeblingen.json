@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-boeblingen",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-lauingen-donau",
+        "name": "Lauingen (Donau)",
+        "route": "/places/germany/lauingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-dillingen-an-der-donau",
+        "name": "Dillingen an der Donau",
+        "route": "/places/germany/dillingen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-noerdlingen",
+        "name": "Nördlingen",
+        "route": "/places/germany/noerdlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Schwaben)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "de": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-lauingen-donau",
+        "name": "Lauingen (Donau)",
+        "route": "/places/germany/lauingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-dillingen-an-der-donau",
+        "name": "Dillingen an der Donau",
+        "route": "/places/germany/dillingen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-noerdlingen",
+        "name": "Nördlingen",
+        "route": "/places/germany/noerdlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Schwaben)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "en": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-lauingen-donau",
+        "name": "Lauingen (Donau)",
+        "route": "/places/germany/lauingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-dillingen-an-der-donau",
+        "name": "Dillingen an der Donau",
+        "route": "/places/germany/dillingen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-noerdlingen",
+        "name": "Nördlingen",
+        "route": "/places/germany/noerdlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Swabia)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "es": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-lauingen-donau",
+        "name": "Lauingen (Donau)",
+        "route": "/places/germany/lauingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-dillingen-an-der-donau",
+        "name": "Dillingen an der Donau",
+        "route": "/places/germany/dillingen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-noerdlingen",
+        "name": "Nördlingen",
+        "route": "/places/germany/noerdlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Suabia)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-lauingen-donau",
+        "name": "Lauingen (Donau)",
+        "route": "/places/germany/lauingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-dillingen-an-der-donau",
+        "name": "Dillingen an der Donau",
+        "route": "/places/germany/dillingen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-noerdlingen",
+        "name": "Nördlingen",
+        "route": "/places/germany/noerdlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Souabe)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "it": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-lauingen-donau",
+        "name": "Lauingen (Donau)",
+        "route": "/places/germany/lauingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-dillingen-an-der-donau",
+        "name": "Dillingen an der Donau",
+        "route": "/places/germany/dillingen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-noerdlingen",
+        "name": "Nördlingen",
+        "route": "/places/germany/noerdlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Svevia)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-dinkelsbuehl",
+        "name": "Dinkelsbühl",
+        "route": "/places/germany/dinkelsbuehl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-lauingen-donau",
+        "name": "Lauingen (Donau)",
+        "route": "/places/germany/lauingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-dillingen-an-der-donau",
+        "name": "Dillingen an der Donau",
+        "route": "/places/germany/dillingen-an-der-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-noerdlingen",
+        "name": "Nördlingen",
+        "route": "/places/germany/noerdlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Zwaben)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 111
+      }
+    ]
+  }
+}
