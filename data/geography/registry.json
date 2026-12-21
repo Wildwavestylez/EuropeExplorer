@@ -1,5 +1,5 @@
 {
-  "registry_version": 1371,
+  "registry_version": 1372,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-21",
   "supported_languages": [
@@ -57606,6 +57606,57 @@
         "https://commons.wikimedia.org/wiki/File:Hafeneinfahrt_Lindau_(Bodensee).jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Lindau, historické ostrovní město na východním břehu Bodamského jezera v Bayerisch-Schwaben. Reprezentativní mapový bod historického přístavu/ostrova: 47.5460,9.6840, zoom 16. Ostrov cca 70 ha, druhý největší v Bodamském jezeře; pojmenování „ostrov, kde rostou lípy“ doloženo 882. Staré město s historickými domy, klikatými uličkami a živými náměstími. Dominantní přístavní vstup: šestimetrový Bavorský lev, dílo Johanna von Halbiga z roku 1856, a Nový maják postavený 1853–1856; turistické zdroje uvádějí 33/36 m a 139 schodů. Výhled na Bodamské jezero, rakouské a švýcarské břehy a Alpy. Lindau má také zahrady, Stadtgarten a na pevnině historické parky a promenády. Hero fotografie Hafeneinfahrt Lindau s majákem, Bavorským lvem a Mangturm, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Lindau Tourismus, Lake Constance Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-lindenberg-im-allgaeu",
+      "name": "Lindenberg im Allgäu",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lindenberg-im-allgaeu",
+      "source_file": "seo-pages/places/germany/lindenberg-im-allgaeu.js",
+      "coordinates": {
+        "lat": 47.6035,
+        "lon": 9.8997
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lindenberg im Allgäu",
+        "de": "Lindenberg im Allgäu",
+        "en": "Lindenberg im Allgäu",
+        "es": "Lindenberg im Allgäu",
+        "fr": "Lindenberg im Allgäu",
+        "it": "Lindenberg im Allgäu",
+        "nl": "Lindenberg im Allgäu"
+      },
+      "aliases": [
+        "Lindenberg im Allgäu",
+        "Lindenberg",
+        "Lindenberg i.Allgäu",
+        "Lindenberg, Landkreis Lindau, Bayern"
+      ],
+      "sources": [
+        "https://www.lindenberg.de/",
+        "https://www.lindenberg.de/fileadmin/Dokumente/Prospekte/prospekt-lindenberg-im-allgaeu-stadtfuehrer.pdf",
+        "https://www.westallgaeu.de/deutsches-hutmuseum-lindenberg",
+        "https://www.allgaeu.de/touren/lauschtour-lindenberg",
+        "https://commons.wikimedia.org/wiki/File:Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace ve Westallgäu, okres Lindau, Bavorsko. Lindenberg leží na slunné výšině mezi Bodamským jezerem a Alpami, je státem uznaným Luftkurortem a regionálním centrem. Kloboučnická výroba z něj v 19. a na počátku 20. století učinila známé „Klein-Paris der Hutmode“; kolem 1900 zde fungovalo přibližně 30 továren s produkcí asi 4 milionů slaměných klobouků. Německé muzeum klobouků otevřelo v prosinci 2014 v bývalé továrně Ottmar Reich. Dominantou města je neobarokní Stadtpfarrkirche St. Peter und Paul, vysvěcená 1914, zvaná Dom des Westallgäus; starší Aureliuskirche a historický Friedhofspark připomínají předchozí centrum. Waldsee je místní rekreační moor-bathing lake, uváděný jako nejvýše položený Moorbadesee v Německu (765 m). Reprezentativní mapový bod: centrum / Stadtpfarrkirche 47.6035,9.8997, zoom 16. Hero fotografie detailu hlavního oltáře Stadtpfarrkirche St. Peter und Paul: Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg, Andreas Praefcke, Wikimedia Commons, CC BY 3.0. Zdroje: město Lindenberg, turistický prospekt, Westallgäu Tourism, Allgäu GmbH, Wikimedia Commons."
     }
   ],
   "version": 1283
