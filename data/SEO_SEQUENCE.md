@@ -1614,7 +1614,7 @@ První společně potvrzené destinace v pořadí výroby:
 1607. Ebern – druhé největší město okresu, zachovalé historické centrum a středověká městská struktura — HOTOVO
 1608. Knetzgau – třetí největší obec okresu, významné sídlo v oblasti Main a Haßberge — PSČ
 1609. Kitzingen – Kreisstadt Landkreis Kitzingen, historické vinařské město na Mohanu s dochovaným centrem a významnou regionální rolí — HOTOVO
-1610. Volkach – největší další město okresu, známé vinařskou krajinou, historickým centrem a poutním kostelem Maria im Weingarten
+1610. Volkach – největší další město okresu, známé vinařskou krajinou, historickým centrem a poutním kostelem Maria im Weingarten — HOTOVO
 1611. Iphofen – významné historické vinařské město s dochovanými hradbami, branami a středověkým jádrem — PSČ
 1612. Karlstadt – Kreisstadt Landkreis Main-Spessart, historické město na Mohanu s dochovaným centrem a významnou správní rolí
 1613. Lohr am Main – největší město okresu, malebné historické centrum na Mohanu a významné regionální hospodářské i kulturní středisko
