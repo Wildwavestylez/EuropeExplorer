@@ -55834,7 +55834,59 @@
         "https://commons.wikimedia.org/wiki/File:Nuremberg,_Hauptmarkt_and_Frauenkirche_4670.jpg"
       ],
       "editorial_notes": "Významná samostatná městská destinace a metropole Středních Frank, globální scope, tier 1. První písemná zmínka 1050; císařský hrad a význam ve Svaté říši římské, Zlatá bula 1356 určovala první Reichstag nově zvoleného krále v Norimberku; říšské insignie zde 1424–1796. Kulturní a obchodní rozkvět 15.–16. století, Albrecht Dürer, Veit Stoß, Adam Kraft; první německá železnice Adler Nürnberg–Fürth 1835. Nacistické sjezdy a rasové zákony; Norimberské procesy po WWII, zničení a citlivá rekonstrukce starého města. Kaiserburg, Hauptmarkt/Frauenkirche, St. Lorenz, Dürerhaus, Germanisches Nationalmuseum, Pegnitz. Map focus Hauptmarkt/Frauenkirche, 49.4521,11.0767, zoom 16. Hero photo Hauptmarkt and Frauenkirche by Hubertl, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadtarchiv Nürnberg Stadtgeschichte, official tourism Nuremberg Kaiserburg/Old Town/Discover, Wikimedia Commons photo."
+    },
+    {
+      "id": "de-kaiserburg-nuernberg",
+      "name": "Kaiserburg Nürnberg",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kaiserburg-nuernberg",
+      "source_file": "seo-pages/places/germany/kaiserburg-nuernberg.js",
+      "coordinates": {
+        "lat": 49.4579,
+        "lon": 11.0753
+      },
+      "parent_id": "de-nuernberg",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaiserburg Nürnberg",
+        "de": "Kaiserburg Nürnberg",
+        "en": "Nuremberg Imperial Castle",
+        "es": "Castillo Imperial de Núremberg",
+        "fr": "Château impérial de Nuremberg",
+        "it": "Castello imperiale di Norimberga",
+        "nl": "Keizerlijk kasteel Neurenberg"
+      },
+      "aliases": [
+        "Kaiserburg Nürnberg",
+        "Nürnberg Imperial Castle",
+        "Nuremberg Castle",
+        "Norimberský císařský hrad"
+      ],
+      "sources": [
+        "https://www.schloesser.bayern.de/deutsch/schloss/objekte/nbg_burg.htm",
+        "https://www.kaiserburg-nuernberg.de/deutsch/burg/index.htm",
+        "https://tourismus.nuernberg.de/en/discover/places-of-interest/kaiserburg-imperial-castle/",
+        "https://commons.wikimedia.org/wiki/File:00_3965_Kaiserburg_N%C3%BCrnberg.jpg"
+      ],
+      "editorial_notes": "Samostatná památková destinace v lokálním clusteru Norimberku; parent_id de-nuernberg, local_discovery_mode nearest_eight, group landmarks, nikoli součást globální městské sítě. Kaiserburg je významná staufská císařská falc nad norimberským starým městem, vystavěná nad staršími stavbami. V období středověké putovní vlády sloužila panovníkům jako reprezentativní sídlo a základna; Nürnberg hostil říšská shromáždění. Zlatá bula Karla IV. z roku 1356 stanovila, že nově zvolený král zde uspořádá první říšský sněm. Komplex zahrnuje románskou dvojkapli, Palas, Sinwellturm a Tiefen Brunnen, jehož šachta je asi 47 m hluboká. Map focus hradní komplex, souřadnice 49.4579,11.0753, zoom 17. Hero photo 00 3965 Kaiserburg Nürnberg by Berthold Werner, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Bayerische Schlösserverwaltung, oficiální Kaiserburg Nürnberg, Tourism Nuremberg a Wikimedia Commons."
     }
   ],
-  "version": 1277
+  "version": 1278
 }
