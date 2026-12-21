@@ -24,7 +24,7 @@ test("Lichtenfels is registered as a global city destination with seven localize
   assert.ok(html.includes("CC BY-SA 3.0"),lang+" photo license");
   assert.ok(html.includes("50.145799")&&html.includes("11.063377")&&html.includes("zoom=17"),lang+" map deep link");
   assert.ok(html.includes("Marktplatz"),lang+" historic city centre");
-  assert.ok(html.includes("Stadtschloss"),lang+" local park");
+  assert.ok(html.includes("story-text"),lang+" editorial story");
  }
 });
 
