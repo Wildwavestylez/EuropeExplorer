@@ -1660,7 +1660,7 @@ První společně potvrzené destinace v pořadí výroby:
 1653. Donauwörth – Kreisstadt Landkreis Donau-Ries, historické město na soutoku Dunaje a Wörnitz a správní centrum regionu — HOTOVO
 1654. Nördlingen – největší město okresu, zachovalé středověké opevněné centrum v kráteru Nördlinger Ries a významná turistická destinace — HOTOVO
 1655. Rain – třetí největší město okresu, historické centrum na soutoku Lechu a Dunaje a regionální hospodářské centrum — PSČ
-1656. Mindelheim – Kreisstadt Landkreis Unterallgäu, historické správní a hospodářské centrum regionu na řece Mindel
+1656. Mindelheim – Kreisstadt Landkreis Unterallgäu, historické správní a hospodářské centrum regionu na řece Mindel — HOTOVO
 1657. Bad Wörishofen – největší město okresu, známé lázeňské a Kneippovo léčebné centrum s významnou turistickou tradicí
 1658. Ottobeuren – třetí největší sídlo okresu, proslulé benediktinské opatství a barokní bazilika tvoří výraznou kulturní dominantu Allgäu — PSČ
 1659. Memmingen – samostatné statutární město v Schwabenu, významné historické centrum Allgäu s zachovalým středověkým jádrem, městskými branami a dějinami reformace
