@@ -1,7 +1,7 @@
 {
-  "registry_version": 1339,
+  "registry_version": 1340,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T18:40:00.000Z",
+  "updated_at": "2026-12-22",
   "supported_languages": [
     "cs",
     "de",
@@ -62541,7 +62541,59 @@
         "https://commons.wikimedia.org/wiki/File:Gro%C3%9F-Umstadt,_town_hall.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace, nikoli rodičovská stránka pro 9 městských částí. Groß-Umstadt je označováno jako Odenwälder Weininsel, součást vinařské oblasti Hessische Bergstraße; vinařství doloženo od 775 n. l. Písemné dějiny sahají k darovací listině z roku 743 a pojmenování autmundisstat z roku 766. Historické centrum: Marktplatz, Vierröhrenbrunnen, renesanční Rathaus 1604–1605, evangelische Stadtkirche s gotickým jádrem 15. století, hrázděné domy, šlechtické dvory a menší zámky. Weinlehrpfad Herrnberg cca 2 km. Mapový bod 49.8686,8.9295 zoom 17. Hero photo: Groß-Umstadt, town hall.jpg, Schnobby, Wikimedia Commons, CC BY-SA 3.0. Zdroj oficiální Stadtprofil/Portrait, Geschichte, Stadtentwicklung & Wirtschaft, Darmstadt-Dieburg Entdecken a Wikimedia Commons."
+    },
+    {
+      "id": "de-frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/frankfurt-am-main",
+      "source_file": "seo-pages/places/germany/frankfurt-am-main.js",
+      "coordinates": {
+        "lat": 50.1106,
+        "lon": 8.6821
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankfurt nad Mohanem",
+        "de": "Frankfurt am Main",
+        "en": "Frankfurt am Main",
+        "es": "Fráncfort del Meno",
+        "fr": "Francfort-sur-le-Main",
+        "it": "Francoforte sul Meno",
+        "nl": "Frankfurt am Main"
+      },
+      "aliases": [
+        "Frankfurt",
+        "Frankfurt am Main",
+        "Frankfurt am Main, Hesse",
+        "Frankfurt am Main, Germany"
+      ],
+      "created_from": "seo_sequence_1778",
+      "sources": [
+        "https://frankfurt.de/english/discover-and-experience/about-frankfurt/history",
+        "https://frankfurt.de/english/discover-and-experience/sightseeing/historical-buildings/roemerberg",
+        "https://www.visitfrankfurt.travel/en/experience/attractions",
+        "https://www.visitfrankfurt.travel/en/experience/discover",
+        "https://commons.wikimedia.org/wiki/File:R%C3%B6merberg_in_Frankfurt.jpg"
+      ],
+      "editorial_notes": "Frankfurt am Main, größte Stadt Hessens und eigenständige kreisfreie Stadt, global discovery destination. Königshof Franconofurd urkundlich 794; Wahlort der römisch-deutschen Könige ab 1356, Kaiserkrönungen ab 1562. Römerberg mit Römer (Rathaus seit 1405), Kaisersaal, Gerechtigkeitsbrunnen; historische Fachwerk-Ostzeile nach historischen Plänen 1986 rekonstruiert. Kaiserdom St. Bartholomäus, Paulskirche Ort Nationalversammlung 1848, Museumsufer, Eiserner Steg, Main Tower skyline. Map focus Römerberg 50.1106,8.6821 zoom 17. Hero photo Römerberg in Frankfurt.jpg, Robert von Oliva (naruciakk), Wikimedia Commons CC0 1.0. Quellen Stadt Frankfurt Geschichte/Römerberg/Römer, Visit Frankfurt attractions/discover, Wikimedia Commons."
     }
   ],
-  "version": 1304
+  "version": 1305
 }
