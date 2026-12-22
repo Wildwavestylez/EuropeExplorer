@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lauterbach-hessen",
+      "name": "Lauterbach (Hessen)",
+      "route": "/places/germany/lauterbach-hessen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6367,
+        "lon": 9.3965
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lauterbach (Hessen)",
+        "de": "Lauterbach (Hessen)",
+        "en": "Lauterbach, Hesse",
+        "es": "Lauterbach (Hesse)",
+        "fr": "Lauterbach (Hesse)",
+        "it": "Lauterbach (Assia)",
+        "nl": "Lauterbach (Hessen)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
