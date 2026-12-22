@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-erbach",
+      "name": "Erbach",
+      "route": "/places/germany/erbach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6569,
+        "lon": 8.9931
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erbach",
+        "de": "Erbach",
+        "en": "Erbach",
+        "es": "Erbach",
+        "fr": "Erbach",
+        "it": "Erbach",
+        "nl": "Erbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-gross-gerau",
       "name": "Groß-Gerau",
       "route": "/places/germany/gross-gerau",
