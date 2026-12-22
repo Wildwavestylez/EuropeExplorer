@@ -125,3 +125,8 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Slanec (podstránka Trebišova; Trebišov samotný zůstává samostatnou SEO stránkou)
 - Poysdorf
 - Strasshof an der Nordbahn
+- Zistersdorf
+- Marchegg
+- Deutsch Wagram
+- Gerasdorf bei Wien
+- Groß Enzersdorf
