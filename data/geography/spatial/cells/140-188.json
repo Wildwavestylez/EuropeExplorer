@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-camberg",
+      "name": "Bad Camberg",
+      "route": "/places/germany/bad-camberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.298,
+        "lon": 8.266
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Camberg",
+        "de": "Bad Camberg",
+        "en": "Bad Camberg",
+        "es": "Bad Camberg",
+        "fr": "Bad Camberg",
+        "it": "Bad Camberg",
+        "nl": "Bad Camberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-homburg-vor-der-hoehe",
       "name": "Bad Homburg vor der Höhe",
       "route": "/places/germany/bad-homburg-vor-der-hoehe",
@@ -406,6 +437,37 @@
         "fr": "Kronberg im Taunus",
         "it": "Kronberg im Taunus",
         "nl": "Kronberg im Taunus"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-limburg-an-der-lahn",
+      "name": "Limburg an der Lahn",
+      "route": "/places/germany/limburg-an-der-lahn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.389,
+        "lon": 8.0645
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Limburg an der Lahn",
+        "de": "Limburg an der Lahn",
+        "en": "Limburg an der Lahn",
+        "es": "Limburg an der Lahn",
+        "fr": "Limburg an der Lahn",
+        "it": "Limburg an der Lahn",
+        "nl": "Limburg an der Lahn"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
