@@ -131,3 +131,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Gerasdorf bei Wien
 - Groß Enzersdorf
 - Schloss Hof (podstránka Marchegg; v PSČ vrstvě dostane podrobné turistické pokrytí)
+- Hainburg an der Donau
+- Fischamend
