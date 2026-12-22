@@ -32,3 +32,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Malý Dunaj a vodní mlýny (jedna SEO stránka)
 - Svätý Jur
 - Hrad Červený Kameň
+- Hrad Vršatín
