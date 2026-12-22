@@ -1678,7 +1678,7 @@ První společně potvrzené destinace v pořadí výroby:
 1671. Bad Rappenau – druhé největší město okresu, lázeňské a regionální centrum s historickými památkami a zámeckým areálem — HOTOVO
 1672. Eppingen – třetí největší město okresu, historické město s mimořádně zachovalými hrázděnými domy a středověkým centrem — PSČ
 1673. Heilbronn – samostatné statutární město na Neckaru, významné historické a hospodářské centrum vinařského regionu s gotickým kostelem Kilianskirche a historickou radnicí — HOTOVO
-1674. Ludwigsburg – Kreisstadt Landkreis Ludwigsburg, barokní rezidenční město se zámkem Residenzschloss a rozsáhlými zámeckými zahradami
+1674. Ludwigsburg – Kreisstadt Landkreis Ludwigsburg, barokní rezidenční město se zámkem Residenzschloss a rozsáhlými zámeckými zahradami — HOTOVO
 1675. Bietigheim-Bissingen – druhé největší město okresu, historické centrum na soutoku Enzu a Neckaru s hrázděnou architekturou
 1676. Kornwestheim – významné třetí město okresu, průmyslové a dopravní centrum v metropolitní oblasti Stuttgartu — PSČ
 1677. Künzelsau – Kreisstadt Hohenlohekreis, správní centrum regionu Hohenlohe s historickým jádrem a zámkem
