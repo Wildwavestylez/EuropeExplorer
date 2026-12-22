@@ -17,3 +17,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Adršpašské skály
 - Teplické skály
 - Kuks
+- Lysá hora
