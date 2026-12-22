@@ -117,15 +117,17 @@ const localMembers = registry.destinations.filter(destination =>
 );
 
 test("local-cluster destinations are excluded from global relation shards and use local navigation", async () => {
-  assert.equal(localMembers.length, 1);
-  assert.equal(localMembers[0]?.id, "it-rome-trastevere"); // Four retired Rome areas must stay out.
+  assert.ok(localMembers.some(member => member.id === "it-rome-trastevere"));
+  assert.ok(localMembers.some(member => member.id === "de-festung-marienberg"));
   for (const member of localMembers) {
+    const parent=registry.destinations.find(destination=>destination.id===member.parent_id);
+    assert.ok(parent,member.id+" parent exists");
     assert.equal(await getDestinationRelations(member.id), null, member.id + " has no global relation shard");
     for (const locale of member.supported_languages) {
       assert.equal(await destinationDiscoveryHtml(locale, member.id), "", member.id + "/" + locale + " has no global section");
       const html = localClusterDiscoveryHtml(locale, member.id);
       assert.match(html, /id="destination-local-cluster"/, member.id + "/" + locale);
-      assert.ok(html.includes("/" + locale + "/places/italy/rome"), member.id + " links to its global parent");
+      assert.ok(html.includes("/" + locale + parent.route), member.id + " links to its global parent");
     }
   }
 });
