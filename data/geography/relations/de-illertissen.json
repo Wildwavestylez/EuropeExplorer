@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "de-laupheim",
+        "name": "Laupheim",
+        "route": "/places/germany/laupheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
         "id": "de-krumbach-schwaben",
         "name": "Krumbach (Schwaben)",
         "route": "/places/germany/krumbach-schwaben",
@@ -27,9 +35,25 @@
         "distance_km": 21
       },
       {
+        "id": "de-blaustein",
+        "name": "Blaustein",
+        "route": "/places/germany/blaustein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "de-memmingen",
         "name": "Memmingen",
         "route": "/places/germany/memmingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -41,34 +65,18 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "de-ehingen-donau",
-        "name": "Ehingen (Donau)",
-        "route": "/places/germany/ehingen-donau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "de-mindelheim",
-        "name": "Mindelheim",
-        "route": "/places/germany/mindelheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-bad-woerishofen",
-        "name": "Bad Wörishofen",
-        "route": "/places/germany/bad-woerishofen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "de": [
       {
+        "id": "de-laupheim",
+        "name": "Laupheim",
+        "route": "/places/germany/laupheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
         "id": "de-krumbach-schwaben",
         "name": "Krumbach (Schwaben)",
         "route": "/places/germany/krumbach-schwaben",
@@ -93,9 +101,25 @@
         "distance_km": 21
       },
       {
+        "id": "de-blaustein",
+        "name": "Blaustein",
+        "route": "/places/germany/blaustein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "de-memmingen",
         "name": "Memmingen",
         "route": "/places/germany/memmingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -107,33 +131,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "de-ehingen-donau",
-        "name": "Ehingen (Donau)",
-        "route": "/places/germany/ehingen-donau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "de-mindelheim",
-        "name": "Mindelheim",
-        "route": "/places/germany/mindelheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-bad-woerishofen",
-        "name": "Bad Wörishofen",
-        "route": "/places/germany/bad-woerishofen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "en": [
+      {
+        "id": "de-laupheim",
+        "name": "Laupheim",
+        "route": "/places/germany/laupheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "de-krumbach-schwaben",
         "name": "Krumbach (Swabia)",
@@ -159,9 +167,25 @@
         "distance_km": 21
       },
       {
+        "id": "de-blaustein",
+        "name": "Blaustein",
+        "route": "/places/germany/blaustein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "de-memmingen",
         "name": "Memmingen",
         "route": "/places/germany/memmingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -173,33 +197,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "de-ehingen-donau",
-        "name": "Ehingen (Danube)",
-        "route": "/places/germany/ehingen-donau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "de-mindelheim",
-        "name": "Mindelheim",
-        "route": "/places/germany/mindelheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-bad-woerishofen",
-        "name": "Bad Wörishofen",
-        "route": "/places/germany/bad-woerishofen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "es": [
+      {
+        "id": "de-laupheim",
+        "name": "Laupheim",
+        "route": "/places/germany/laupheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "de-krumbach-schwaben",
         "name": "Krumbach (Suabia)",
@@ -225,9 +233,25 @@
         "distance_km": 21
       },
       {
+        "id": "de-blaustein",
+        "name": "Blaustein",
+        "route": "/places/germany/blaustein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "de-memmingen",
         "name": "Memmingen",
         "route": "/places/germany/memmingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -239,33 +263,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "de-ehingen-donau",
-        "name": "Ehingen (Danubio)",
-        "route": "/places/germany/ehingen-donau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "de-mindelheim",
-        "name": "Mindelheim",
-        "route": "/places/germany/mindelheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-bad-woerishofen",
-        "name": "Bad Wörishofen",
-        "route": "/places/germany/bad-woerishofen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "fr": [
+      {
+        "id": "de-laupheim",
+        "name": "Laupheim",
+        "route": "/places/germany/laupheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "de-krumbach-schwaben",
         "name": "Krumbach (Souabe)",
@@ -291,9 +299,25 @@
         "distance_km": 21
       },
       {
+        "id": "de-blaustein",
+        "name": "Blaustein",
+        "route": "/places/germany/blaustein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "de-memmingen",
         "name": "Memmingen",
         "route": "/places/germany/memmingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -305,33 +329,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "de-ehingen-donau",
-        "name": "Ehingen (Danube)",
-        "route": "/places/germany/ehingen-donau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "de-mindelheim",
-        "name": "Mindelheim",
-        "route": "/places/germany/mindelheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-bad-woerishofen",
-        "name": "Bad Wörishofen",
-        "route": "/places/germany/bad-woerishofen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "it": [
+      {
+        "id": "de-laupheim",
+        "name": "Laupheim",
+        "route": "/places/germany/laupheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "de-krumbach-schwaben",
         "name": "Krumbach (Svevia)",
@@ -357,9 +365,25 @@
         "distance_km": 21
       },
       {
+        "id": "de-blaustein",
+        "name": "Blaustein",
+        "route": "/places/germany/blaustein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "de-memmingen",
         "name": "Memmingen",
         "route": "/places/germany/memmingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -371,33 +395,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "de-ehingen-donau",
-        "name": "Ehingen (Danubio)",
-        "route": "/places/germany/ehingen-donau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "de-mindelheim",
-        "name": "Mindelheim",
-        "route": "/places/germany/mindelheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-bad-woerishofen",
-        "name": "Bad Wörishofen",
-        "route": "/places/germany/bad-woerishofen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "nl": [
+      {
+        "id": "de-laupheim",
+        "name": "Laupheim",
+        "route": "/places/germany/laupheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "de-krumbach-schwaben",
         "name": "Krumbach (Zwaben)",
@@ -423,9 +431,25 @@
         "distance_km": 21
       },
       {
+        "id": "de-blaustein",
+        "name": "Blaustein",
+        "route": "/places/germany/blaustein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "de-memmingen",
         "name": "Memmingen",
         "route": "/places/germany/memmingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -437,30 +461,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      },
-      {
-        "id": "de-ehingen-donau",
-        "name": "Ehingen (Donau)",
-        "route": "/places/germany/ehingen-donau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "de-mindelheim",
-        "name": "Mindelheim",
-        "route": "/places/germany/mindelheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-bad-woerishofen",
-        "name": "Bad Wörishofen",
-        "route": "/places/germany/bad-woerishofen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ]
   }
