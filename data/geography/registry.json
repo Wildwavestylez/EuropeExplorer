@@ -1,7 +1,7 @@
 {
-  "registry_version": 1338,
+  "registry_version": 1339,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T18:35:00.000Z",
+  "updated_at": "2026-12-22T18:40:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -62490,6 +62490,57 @@
         "https://commons.wikimedia.org/wiki/File:Altstadt_Dieburg.jpg"
       ],
       "editorial_notes": "Dieburg, Kreisstadt des Landkreises Darmstadt-Dieburg in Hessen, globale SEO-Destination. Historischer rechteckiger mittelalterlicher Stadtgrundriss, Marktplatz und Gassen seit dem 12. Jahrhundert; Fachwerkhäuser und Teil der Deutschen Fachwerkstraße; Spuren der Wasserburg, Stadt-/Schlossturm, Albinisches Schloss; Museum Schloss Fechenbach mit archäologischen und römischen Sammlungen; Wallfahrtskirche mit gotischer Madonna; Schlossgarten mit barocken Partien und englischem Landschaftspark; Goethe verbrachte Silvester 1779/80 im Garten der Familie von Groschlag. Zentrum 49.8984, 8.8433, zoom 17. Foto Altstadt Dieburg.jpg, Grimes2, Wikimedia Commons CC0 1.0."
+    },
+    {
+      "id": "de-gross-umstadt",
+      "name": "Groß-Umstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gross-umstadt",
+      "source_file": "seo-pages/places/germany/gross-umstadt.js",
+      "coordinates": {
+        "lat": 49.8686,
+        "lon": 8.9295
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß-Umstadt",
+        "de": "Groß-Umstadt",
+        "en": "Groß-Umstadt",
+        "es": "Groß-Umstadt",
+        "fr": "Groß-Umstadt",
+        "it": "Groß-Umstadt",
+        "nl": "Groß-Umstadt"
+      },
+      "aliases": [
+        "Gross-Umstadt",
+        "Groß-Umstadt, Hesse",
+        "Groß-Umstadt, Hessen",
+        "Groß-Umstadt, Germany"
+      ],
+      "sources": [
+        "https://www.gross-umstadt.de/leben-in-gross-umstadt/stadtprofil/portrait/",
+        "https://www.gross-umstadt.de/kultur-freizeit-tourismus/geschichte/",
+        "https://www.gross-umstadt.de/stadtentwicklung-wirtschaft/",
+        "https://www.darmstadt-dieburg-entdecken.de/detail/id=5f2be4892696b80f587bdb2f",
+        "https://commons.wikimedia.org/wiki/File:Gro%C3%9F-Umstadt,_town_hall.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, nikoli rodičovská stránka pro 9 městských částí. Groß-Umstadt je označováno jako Odenwälder Weininsel, součást vinařské oblasti Hessische Bergstraße; vinařství doloženo od 775 n. l. Písemné dějiny sahají k darovací listině z roku 743 a pojmenování autmundisstat z roku 766. Historické centrum: Marktplatz, Vierröhrenbrunnen, renesanční Rathaus 1604–1605, evangelische Stadtkirche s gotickým jádrem 15. století, hrázděné domy, šlechtické dvory a menší zámky. Weinlehrpfad Herrnberg cca 2 km. Mapový bod 49.8686,8.9295 zoom 17. Hero photo: Groß-Umstadt, town hall.jpg, Schnobby, Wikimedia Commons, CC BY-SA 3.0. Zdroj oficiální Stadtprofil/Portrait, Geschichte, Stadtentwicklung & Wirtschaft, Darmstadt-Dieburg Entdecken a Wikimedia Commons."
     }
   ],
   "version": 1304
