@@ -1,7 +1,7 @@
 {
-  "registry_version": 1350,
+  "registry_version": 1351,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T21:15:00Z",
+  "updated_at": "2026-12-22T22:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -63524,7 +63524,61 @@
       "created_from": "seo_sequence_1798",
       "editorial_summary": "Taunusstein is the largest town in Rheingau-Taunus-Kreis, Hesse, formed in 1971–72 by merging ten formerly independent communities in the upper Aar Valley. Bleidenstadt is documented from 812 and had a Benedictine monastery; Wehen received town rights in 1323 and a Nassau castle was built around 1330. Near Orlen are remains of the Roman fort Zugmantel, part of the Limes. The town combines distinct historic districts, wooded Taunus scenery and regional services.",
       "editorial_notes": "Taunusstein city landing page. Map point 50.14993,8.15206 zoom 15, using town/Wehen area framing; page hero depicts Wehen Castle. Ten constituent districts merged in stages in 1971 and 1972; Bleidenstadt documented 812 and Benedictine monastery; Wehen town rights 1323, castle around 1330; Roman fort Zugmantel near Orlen and Limes context. Sources: Taunusstein municipal history, IHK Wiesbaden, Deutsche Limes-Straße, Museum im Wehener Schloss, Hessian monument register. Global city destination, not a landmark child."
+    },
+    {
+      "id": "de-friedberg-hessen",
+      "name": "Friedberg (Hessen)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/friedberg-hessen",
+      "source_file": "seo-pages/places/germany/friedberg-hessen.js",
+      "coordinates": {
+        "lat": 50.3428,
+        "lon": 8.7528
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedberg (Hessen)",
+        "de": "Friedberg (Hessen)",
+        "en": "Friedberg (Hesse)",
+        "es": "Friedberg (Hesse)",
+        "fr": "Friedberg (Hesse)",
+        "it": "Friedberg (Assia)",
+        "nl": "Friedberg (Hessen)"
+      },
+      "aliases": [
+        "Friedberg Hessen",
+        "Friedberg (Hessen)",
+        "Friedberg Hesse",
+        "Friedberg, Wetterau",
+        "Friedberg, Germany"
+      ],
+      "sources": [
+        "https://www.friedberg-hessen.de/de/freizeit-tourismus/sehenswuerdigkeiten/burganlage/",
+        "https://www.friedberg-hessen.de/de/freizeit-tourismus/sehenswuerdigkeiten/altstadt/",
+        "https://www.friedberg-hessen.de/de/freizeit-tourismus/sehenswuerdigkeiten/mikwe/",
+        "https://www.friedberg-hessen.de/de/freizeit-tourismus/sehenswuerdigkeiten/burganlage/adolfsturm/",
+        "https://www.schloesser-hessen.de/de/adolfsturm",
+        "https://lagis.hessen.de/de/orte/burgen-schloesser-herrenhaeuser/alle-eintraege/14643",
+        "https://commons.wikimedia.org/wiki/File:Friedberg_Hessen_-_Burg_Friedberg_Adolfsturm.JPG"
+      ],
+      "editorial_notes": "Kreisstadt des Wetteraukreises in Hessen, distinct from Friedberg in Bavaria and Friedberg in Styria. Historic city and imperial castle complex on the Wetterau ridge. Representative centre/castle view: 50.3428, 8.7528, zoom 16. Castle complex established before 1180 to protect Wetterau; maintained distinct legal status as imperial castle and town until their merger in 1834. Adolfsturm, 58 m keep built mid-14th century, is landmark; the 3.9 ha castle grounds include Roman bath remains, medieval buildings and castle church. Old town contains Gothic Liebfrauenkirche, preserved walls and towers; Judengasse Mikwe dating around 1260 is about 25 m deep and an exceptional medieval Jewish ritual bath. Hero image: Friedberg Hessen - Burg Friedberg Adolfsturm.JPG, Harald Gärtner, Wikimedia Commons, CC BY-SA 3.0. Official city tourism and Hessian castle authority sources linked in record."
     }
   ],
-  "version": 1309
+  "version": 1310
 }
