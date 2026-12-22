@@ -89,3 +89,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Lomnický štít
 - Svit
 - Hrebienok
+- Podolínec
+- Belianska jaskyňa
