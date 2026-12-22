@@ -1,5 +1,5 @@
 {
-  "registry_version": 1388,
+  "registry_version": 1389,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -39658,6 +39658,58 @@
       "editorial_notes": "Historická alpská městská destinace v jihovýchodním Bavorsku pod masivem Watzmann, centrum oblasti Berchtesgadener Land. Augustiniánské klášterní kanonie založeno kolem 1102; z ní vznikla knížecí proboštství, které bylo samostatným církevním územím do sekularizace 1803. Místní historie úzce spjata s těžbou soli; Berchtesgaden definitivně připojeno k Bavorsku 1810. Historické centrum kolem kolegiátního kostela a bývalé rezidence; poblíž Königssee a Nationalpark Berchtesgaden. Reprezentativní mapový bod 47.6324,13.0019 zoom 16. Hero fotografie Berchtesgaden-Panorama.jpg, Bernd Thaller, Wikimedia Commons, licenční údaje ověřit na souborové stránce. Zdroje: Markt Berchtesgaden Ortsgeschichte, Berchtesgaden Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-bietigheim-bissingen",
+      "name": "Bietigheim-Bissingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bietigheim-bissingen",
+      "source_file": "seo-pages/places/germany/bietigheim-bissingen.js",
+      "coordinates": {
+        "lat": 48.95929,
+        "lon": 9.12567
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bietigheim-Bissingen",
+        "de": "Bietigheim-Bissingen",
+        "en": "Bietigheim-Bissingen",
+        "es": "Bietigheim-Bissingen",
+        "fr": "Bietigheim-Bissingen",
+        "it": "Bietigheim-Bissingen",
+        "nl": "Bietigheim-Bissingen"
+      },
+      "aliases": [
+        "Bietigheim-Bissingen, Baden-Württemberg",
+        "Bietigheim-Bissingen, Germany",
+        "Stadt Bietigheim-Bissingen",
+        "Bietigheim",
+        "Bissingen"
+      ],
+      "sources": [
+        "https://www.bietigheim-bissingen.de/stadt-tourismus/stadtgeschichte/",
+        "https://stadtarchiv.bietigheim-bissingen.de/stadtgeschichte/bibi-in-bildern-gestern-und-heute/detailansicht/die-rathaus-geschichte-8362/",
+        "https://stadtarchiv.bietigheim-bissingen.de/stadtgeschichte/geschichte-der-stadtteile/bietigheim/",
+        "https://www.stuttgart-tourist.de/en/a-bietigheim-bissingen",
+        "https://commons.wikimedia.org/wiki/File:Bietigheim-Bissingen_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace a druhé největší město Landkreis Ludwigsburg v Bádensko-Württembersku, tvořené historickými sídly Bietigheim a Bissingen. Bietigheim je poprvé doložen 13. 6. 789 jako Budinc-heim; Bissingen přibližně roku 870. Přírodní brod přes Enz a přítok Metter vytvořily strategický přechod. Bietigheim získal městská práva roku 1364. Staré město prosperovalo z obchodu a vinařství v 15.–16. století. Historická radnice je hrázděná stavba z roku 1507, potvrzená dendrochronologií; původně měla otevřenou přízemní halu, sál a arkýře, v 18. století byla omítnuta a později doplněna charakteristickou malbou. Kamenný most přes Enz byl stavěn 1456–1467; železniční napojení přišlo 1847 a viadukt přes Enz byl dokončen 1853. Moderní město vzniklo sloučením Bietigheimu a Bissingenu v roce 1975. Reprezentativní mapový bod: historická radnice/Marktplatz, 48.95929,9.12567, zoom 17. Hero fotografie: https://commons.wikimedia.org/wiki/File:Bietigheim-Bissingen_Rathaus.jpg, autor Heidas, CC BY-SA 3.0. Zdroje: Stadt Bietigheim-Bissingen Stadtgeschichte; Stadtarchiv – Rathaus-Geschichte a Bietigheim; Stuttgart Marketing; Wikimedia Commons."
+    },
+    {
       "id": "de-bodenmais",
       "name": "Bodenmais",
       "country_code": "DE",
@@ -58787,5 +58839,5 @@
       "discovery_scope": "global"
     }
   ],
-  "version": 1288
+  "version": 1289
 }
