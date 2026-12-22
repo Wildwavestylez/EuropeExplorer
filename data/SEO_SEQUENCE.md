@@ -1824,7 +1824,7 @@ První společně potvrzené destinace v pořadí výroby:
 1817. Biedenkopf – druhé významné město Landkreis Marburg-Biedenkopf, historické centrum s hrázděnými domy, hradem Biedenkopf a polohou v zalesněném údolí horní Lahny — HOTOVO
 1818. Kirchhain – další významné město Landkreis Marburg-Biedenkopf, historické tržiště, kostel sv. Michaela a poloha v úrodné oblasti Amöneburger Becken — PSČ
 1819. Lauterbach (Hessen) – Kreisstadt Vogelsbergkreis, historické centrum s hrázděnými domy, tržištěm a kostelem Stadtkirche, regionální kulturní a správní centrum v krajině Vogelsbergu — HOTOVO
-1820. Alsfeld – největší město Vogelsbergkreis, mimořádně zachovalé hrázděné staré město s historickou radnicí, tržištěm a památkovým centrem
+1820. Alsfeld – největší město Vogelsbergkreis, mimořádně zachovalé hrázděné staré město s historickou radnicí, tržištěm a památkovým centrem — HOTOVO
 1821. Schotten – třetí největší město Vogelsbergkreis, historické centrum s kostelem Liebfrauenkirche a přístupem k přírodním scenériím Vogelsbergu, Hoherodskopfu a jezeru Niddastausee — PSČ
 1822. Bad Hersfeld – Kreisstadt Landkreis Hersfeld-Rotenburg, historické centrum s románskou Stiftsruine, každoročními Hersfelder Festspielen a významnou polohou na dopravním uzlu středního Německa
 1823. Bebra – druhé největší město Landkreis Hersfeld-Rotenburg, železniční uzel s historickou železniční tradicí, muzeem a polohou v údolí řeky Fuldy
