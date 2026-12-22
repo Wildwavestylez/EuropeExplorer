@@ -61238,6 +61238,60 @@
         "https://www.waldshut-tiengen.de/unsere-stadt/stadtportrait",
         "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/geschichtliches"
       ]
+    },
+    {
+      "id": "de-bad-saeckingen",
+      "name": "Bad Säckingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-saeckingen",
+      "source_file": "seo-pages/places/germany/bad-saeckingen.js",
+      "coordinates": {
+        "lat": 47.553,
+        "lon": 7.95
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Säckingen",
+        "de": "Bad Säckingen",
+        "en": "Bad Säckingen",
+        "es": "Bad Säckingen",
+        "fr": "Bad Säckingen",
+        "it": "Bad Säckingen",
+        "nl": "Bad Säckingen"
+      },
+      "aliases": [
+        "Säckingen",
+        "Bad Saeckingen",
+        "Bad Säckingen, Baden-Württemberg"
+      ],
+      "sources": [
+        "https://www.badsaeckingen.de/unsere-stadt/stadt-bad-saeckingen/stadtgeschichte",
+        "https://www.badsaeckingen.de/bad-saeckingen-erleben/rundgang-durch-die-altstadt/tour-through-the-old-town/seite-1/",
+        "https://www.badsaeckingen.de/startseite/entdecken-sie-bad-saeckingen",
+        "https://commons.wikimedia.org/wiki/File:Bad_S%C3%A4ckingen_Fridolinsm%C3%BCnster_mit_Grenzfluss.JPG"
+      ],
+      "editorial_notes": "Historische Kurstadt am Hochrhein direkt an der Schweizer Grenze. Tradition verbindet den Ursprung des Klosters auf einer Rheininsel mit St. Fridolin; Fridolinsmünster mit karolingischer Krypta und barocker Ausstattung. Stadtbild umfasst Münsterplatz, historische Gassen, Schloss Schönau und Rheinpromenade. Literarisch bekannt durch Scheffels Trompeter von Säckingen. Markantes Wahrzeichen ist die gedeckte Holzbrücke über den Rhein nach Stein AG, heutige Gestalt 1785–1803, mehr als 200 m lang. Bergsee und Aqualon-Therme ergänzen die Stadt. Kartenmittelpunkt 47.5530,7.9500, Münster/Altstadt und Brückenbereich Zoom 16. Hero: Fridolinsmünster nahe Grenzfluss, Foto Memorino, Wikimedia Commons CC BY-SA 3.0; Bildseite und Lizenz geprüft. Offizielle Quellen Stadtgeschichte, Altstadtrundgang und Tourismus Bad Säckingen.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.badsaeckingen.de/unsere-stadt/stadt-bad-saeckingen/stadtgeschichte",
+        "https://www.badsaeckingen.de/bad-saeckingen-erleben/rundgang-durch-die-altstadt/tour-through-the-old-town/seite-1/"
+      ]
     }
   ],
   "version": 1300
