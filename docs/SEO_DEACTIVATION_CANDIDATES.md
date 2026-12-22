@@ -13,3 +13,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Bezděz
 - Prachovské skály
 - Krkonoše
+- Sněžka
+- Adršpašské skály
