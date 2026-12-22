@@ -62821,7 +62821,68 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    }
+    },
+{
+  "id": "de-oberursel-taunus",
+  "name": "Oberursel (Taunus)",
+  "country_code": "DE",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/germany/oberursel-taunus",
+  "source_file": "seo-pages/places/germany/oberursel-taunus.js",
+  "coordinates": {
+    "lat": 50.2031,
+    "lon": 8.5746
+  },
+  "parent_id": "de-hessen",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Oberursel (Taunus)",
+    "de": "Oberursel (Taunus)",
+    "en": "Oberursel (Taunus)",
+    "es": "Oberursel (Taunus)",
+    "fr": "Oberursel (Taunus)",
+    "it": "Oberursel (Taunus)",
+    "nl": "Oberursel (Taunus)"
+  },
+  "aliases": [
+    "Oberursel",
+    "Oberursel im Taunus",
+    "Oberursel (Taunus), Hessen",
+    "Oberursel, Germany"
+  ],
+  "created_from": "seo_sequence_1784",
+  "sources": [
+    "https://www.oberursel.de/de/rathaus/stadtportrait/oberursel-taunus/",
+    "https://www.oberursel.de/de/erleben-entdecken/oberursel-erleben/geschichte/",
+    "https://www.oberursel.de/de/erleben-entdecken/oberursel-erleben/vortaunusmuseum/",
+    "https://www.taunus.info/city/oberursel-taunus",
+    "https://www.taunus.info/poi/katholische-kirche-st-ursula",
+    "https://commons.wikimedia.org/wiki/File:Sankt_Ursula_Oberursel_2023-04-14_01.jpg"
+  ],
+  "official_sources": [
+    "https://www.oberursel.de/de/rathaus/stadtportrait/oberursel-taunus/",
+    "https://www.oberursel.de/de/erleben-entdecken/oberursel-erleben/geschichte/",
+    "https://www.oberursel.de/de/erleben-entdecken/oberursel-erleben/vortaunusmuseum/",
+    "https://www.taunus.info/city/oberursel-taunus"
+  ],
+  "editorial_summary": "Oberursel (Taunus): historisches Fachwerkzentrum am Südhang des Taunus mit St.-Ursula-Kirche, Brunnenfest, Vortaunusmuseum und mittelalterlicher Gewerbe- und Textiltradition; Ursella ist 791 erwähnt, Stadtrechte 1444.",
+  "editorial_notes": "Historische Fakten aus offiziellen Stadtseiten und Taunus Touristik: Ursella erstmals 791, Stadtrechte 1444, Urselbach als Namensgeber und frühere Mühlen, Gewerbe und Textiltradition, schwere Zerstörung im Dreißigjährigen Krieg und Wiederaufbau ab 1650; St.-Ursula-Kirche als markante Altstadtdominante. Kartenmittelpunkt 50.2031, 8.5746 nahe Kirche/Altstadt, Zoom 16. Hero-Foto Sankt Ursula Oberursel 2023-04-14 01.jpg, Leonhard Lenz, Wikimedia Commons, CC BY-SA 4.0.",
+  "source_notes": "Offizielle Quellen: Stadt Oberursel (Stadtportrait, Geschichte, Vortaunusmuseum) und Taunus Touristik Service (Stadtseite, St.-Ursula-Kirche, Altstadt). Foto: Leonhard Lenz, Wikimedia Commons, CC BY-SA 4.0."
+}
   ],
   "version": 1307
 }
