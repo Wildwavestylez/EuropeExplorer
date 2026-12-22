@@ -8,8 +8,8 @@ const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gr%C3%BCningen_Kirche_%281%29.jpg?width=1800',
   filePage: 'https://commons.wikimedia.org/wiki/File:Gr%C3%BCningen_Kirche_(1).jpg',
   author: 'Silke Koch',
-  license: 'CC BY 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
+  license: 'CC BY 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by/3.0/'
 }
 const REGION = { cs: 'Hesensko', de: 'Hessen', en: 'Hesse', es: 'Hesse', fr: 'Hesse', it: 'Assia', nl: 'Hessen' }
 const LANGS = {
