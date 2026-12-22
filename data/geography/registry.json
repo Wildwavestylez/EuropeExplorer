@@ -46782,6 +46782,56 @@
       "editorial_notes": "Samostatná landmark podstránka města Ansbach, nikoli nová city page. Rezidence vyrostla ze středověkého komplexu, přestavba 1705–1730, interiéry převážně 1734–1745 pod Leopoldo Retti. 27 Prunkräume; hlavní patro se třemi oddělenými apartmány markraběte, markraběnky a hostů pro dvorské ceremonie. Festsaal s freskou Carla Carloneho, rokoko galerie, Spiegelkabinett s míšeňským porcelánem a gotická síň z 2. poloviny 16. století s ansbašskou fajánsí a porcelánem. Poslední markrabě abdikoval 1791, palác přestal být panovnickým sídlem, což přispělo k zachování interiérů. Adresa Promenade 27, 91522 Ansbach. Map center 49.30065,10.57135 zoom 17. Hero photo reused from city Ansbach: Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Sources: Bavarian Palace Administration, Ansbach tourism, Wikimedia Commons."
     },
     {
+      "id": "de-sigmaringen",
+      "name": "Sigmaringen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sigmaringen",
+      "source_file": "seo-pages/places/germany/sigmaringen.js",
+      "coordinates": {
+        "lat": 48.085,
+        "lon": 9.2165
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sigmaringen",
+        "de": "Sigmaringen",
+        "en": "Sigmaringen",
+        "es": "Sigmaringen",
+        "fr": "Sigmaringen",
+        "it": "Sigmaringen",
+        "nl": "Sigmaringen"
+      },
+      "aliases": [
+        "Sigmaringen",
+        "Sigmaringen, Baden-Württemberg",
+        "Sigmaringen, Upper Danube",
+        "Sigmaringen, Germany"
+      ],
+      "sources": [
+        "https://www.sigmaringen.de/de/Kultur-Freizeit/Sigmaringen-entdecken/",
+        "https://hohenzollern-schloss.de/en/heritage",
+        "https://tourismus-sigmaringen.de/",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Sigmaringen_HH1.jpg"
+      ],
+      "editorial_notes": "City on the Upper Danube in Baden-Württemberg; historic castle above river developed from medieval fortress into princely residence. Official city history notes 1077 siege and liberation tied to Henry IV's return from Canossa; Hohenzollern seat from 1535. Schloss Sigmaringen includes richly furnished historic rooms and a major private arms collection. Town centre, Danube cycling route and hiking trails in the Swabian Jura / Danube valley. Map focus castle/old town, 48.0850,9.2165 zoom 17. Hero photo Schloss Sigmaringen HH1.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Sources Stadt Sigmaringen, official castle site, tourism Sigmaringen, Wikimedia Commons."
+    },
+    {
       "id": "de-reutlingen",
       "name": "Reutlingen",
       "country_code": "DE",
@@ -60037,5 +60087,5 @@
       "discovery_scope": "global"
     }
   ],
-  "version": 1297
+  "version": 1298
 }
