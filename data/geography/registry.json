@@ -1,5 +1,5 @@
 {
-  "registry_version": 1387,
+  "registry_version": 1388,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -39042,6 +39042,56 @@
       "editorial_notes": "Kreisstadt Landkreis Rhön-Grabfeld, Unterfranken, am nördlichen Rand Bayerns nahe Rhön. Offizielle Stadtgeschichte nennt Gründung als würzburgisch-bischöfliche nova civitas 1232, mittelalterliche Stadtmauer fast vollständig erhalten, Hohntor 1578/80. Stadt-Tourismus nennt Hohntor 34m, Herzform und Stadtmauer 1.5 km, Marktplatz, Mariä Himmelfahrt (klassizistisch, mehr als 40 Jahre Bauzeit, 28 korinthische Säulen), Karmelitenklosterkirche, Salzburg. Offizielle Tourismus-Salzburg-Seite: mittelalterliche Anlage über 1000 Jahre, Ringmauer 450m um ca. 1 ha, sieben Burg-/Wohnsitze mehrerer Adelsfamilien (Ganerbenburg), Würzburg Besitz 1000; Gründung Neustadt 1232. Weitere Quelle FrankenTourismus. Hero image Marktplatz mit Stadtpfarrkirche, MarcelBuehner, CC BY-SA 3.0. Map focus market square and parish church at 50.3224,10.2166 zoom 16. Focus editorial on heart-shaped medieval walls, Hohntor, Salzburg castle ensemble, and spa district Neuhaus."
     },
     {
+      "id": "de-bad-rappenau",
+      "name": "Bad Rappenau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-rappenau",
+      "source_file": "seo-pages/places/germany/bad-rappenau.js",
+      "coordinates": {
+        "lat": 49.2389,
+        "lon": 9.0968
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Rappenau",
+        "de": "Bad Rappenau",
+        "en": "Bad Rappenau",
+        "es": "Bad Rappenau",
+        "fr": "Bad Rappenau",
+        "it": "Bad Rappenau",
+        "nl": "Bad Rappenau"
+      },
+      "aliases": [
+        "Bad Rappenau, Baden-Württemberg",
+        "Bad Rappenau, Germany",
+        "Kurstadt Bad Rappenau",
+        "Stadt Bad Rappenau"
+      ],
+      "sources": [
+        "https://www.badrappenau.de/stadtleben/kultur/wasserschloss",
+        "https://www.badrappenau.de/gesundheit/kurort-bad-rappenau/kurgeschichte",
+        "https://www.badrappenau.de/zielgruppen/touristen",
+        "https://commons.wikimedia.org/wiki/File:Wasserschloss_Bad_Rappenau.jpg"
+      ],
+      "editorial_notes": "Samostatná lázeňská městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. Georg Christian Henrich Rosentritt objevil roku 1822 bohaté ložisko soli pod městem; následovala výstavba solivaru a rozvoj lázeňství. Sophie-Luisen-Bad otevřely roku 1834 jako první solné lázně v tehdejším velkovévodství Bádenském; titul Bad získalo město 1. října 1930. Solivar fungoval do roku 1972. Wasserschloss vznikl roku 1601 na místě staršího hradu z iniciativy Eberharda von Gemmingen; dnes slouží kultuře. Salinenpark, Kurpark a Schlosspark tvoří přibližně 29hektarové zelené lázeňské zázemí. Hero dominanta: Wasserschloss; fotografie Wikimedia Commons File:Wasserschloss Bad Rappenau.jpg, autor Triplec85, CC0 1.0. Mapový bod u zámku 49.2389,9.0968, zoom 17. Zdroje: Stadt Bad Rappenau – Wasserschloss, Kurgeschichte, Touristen; Wikimedia Commons."
+    },
+    {
       "id": "de-bad-reichenhall",
       "name": "Bad Reichenhall",
       "country_code": "DE",
@@ -40588,6 +40638,57 @@
       "editorial_notes": "Erlenbach am Main, größte Stadt im Landkreis Miltenberg in Unterfranken, Weinort am Main am Übergang von Spessart und Odenwald. Stadtportrait bestätigt rund 9.700 Einwohner (Zensus 2022), Fläche ca. 16 km² und größten Industriestandort im Landkreis; für Landingpage auf touristische Identität konzentrieren. Südwest-exponierte Steillagen tragen seit Jahrhunderten Wein; Buntsandstein und warmes Mikroklima prägen Terrassen. Tor zu den Weinbergen, Aussichtspavillon am Hohberg, Fränkischer Rotwein Wanderweg von Erlenbach nach Klingenberg, Main-Radweg, terroir f, Wengertstreppenfest und Weinfest. Wahrzeichen St. Peter und Paul: älteste gotische Baureste, Turminschrift 1499; heutige neugotische Kirche 1907/08, erweitert 1964. Albiez-Orgel 1984 als letztes Werk des Lindauer Meisters. Stadtteile Mechenhard und Streit wurden 1976/78 eingemeindet. Hero image Erlenbach St Peter Paul.jpg by E-W, CC BY-SA 3.0 DE, view from opposite Main bank. Map focus church / town center 49.8004,9.1587 zoom 16. Sources: Stadt Erlenbach official Stadtportrait, English About, sights, culture-tourism, Weinbau, history; Visit Spessart; FrankenTourismus; Commons image file page."
     },
     {
+      "id": "de-esslingen-am-neckar",
+      "name": "Esslingen am Neckar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/esslingen-am-neckar",
+      "source_file": "seo-pages/places/germany/esslingen-am-neckar.js",
+      "coordinates": {
+        "lat": 48.741,
+        "lon": 9.304
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Esslingen am Neckar",
+        "de": "Esslingen am Neckar",
+        "en": "Esslingen am Neckar",
+        "es": "Esslingen am Neckar",
+        "fr": "Esslingen am Neckar",
+        "it": "Esslingen am Neckar",
+        "nl": "Esslingen am Neckar"
+      },
+      "aliases": [
+        "Esslingen, Baden-Württemberg",
+        "Esslingen am Neckar, Germany",
+        "Stadt Esslingen am Neckar",
+        "Esslingen Altstadt"
+      ],
+      "sources": [
+        "https://www.esslingen.de/stadt-und-politik/presse-und-oeffentlichkeitsarbeit/pressebereich",
+        "https://www.stuttgart-tourist.de/en/a-esslingen-am-neckar",
+        "https://www.esslingen-info.com/en/discover/sights/exceptional-half-timbering",
+        "https://www.esslingen-info.com/en/discover/sights/top-10-of-the-sights",
+        "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_-_Stadtkirche_St._Dionys_-_20190822143841.jpg"
+      ],
+      "editorial_notes": "Standalone global city destination. First documented in 777; prospered as a trading town on the Neckar and became a Free Imperial City under Frederick Barbarossa. Old Town has more than 200 half-timbered buildings; Hafenmarkt continuous row dates 1328-1331. Old Town Hall built 1422, north facade redesigned by Heinrich Schickhardt in 1586-1589; St Dionysius Church construction c.1220-1315; Inner Bridge built 1286. Map centre at St Dionysius/market square, 48.7410,9.3040 zoom 17. Hero photo: Esslingen am Neckar - Stadtkirche St. Dionys - 20190822143841.jpg, author Ghareeb.falazi, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
       "id": "de-festung-marienberg",
       "name": "Festung Marienberg",
       "country_code": "DE",
@@ -40690,6 +40791,58 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-filderstadt",
+      "name": "Filderstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/filderstadt",
+      "source_file": "seo-pages/places/germany/filderstadt.js",
+      "coordinates": {
+        "lat": 48.680261,
+        "lon": 9.218619
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Filderstadt",
+        "de": "Filderstadt",
+        "en": "Filderstadt",
+        "es": "Filderstadt",
+        "fr": "Filderstadt",
+        "it": "Filderstadt",
+        "nl": "Filderstadt"
+      },
+      "aliases": [
+        "Filderstadt, Baden-Württemberg",
+        "Filderstadt, Germany",
+        "Bernhausen",
+        "Bonlanden"
+      ],
+      "sources": [
+        "https://www.filderstadt.de/home/tourismus/Stadtportraet.html",
+        "https://www.filderstadt.de/home/tourismus/Sehenswertes.html",
+        "https://www.filderstadt.de/home/tourismus/bernhausen.html",
+        "https://www.filderstadt.de/home/tourismus/Ortsgeschichte%2BBonlanden.html",
+        "https://www.stuttgart-tourist.de/en/a-filderstadt",
+        "https://commons.wikimedia.org/wiki/File:Bernhausen_Jakobuskirche_01.jpg"
+      ],
+      "editorial_notes": "City formed in 1975 from five municipalities on the Filder plain. Official city profile: 46,274 residents (31 Dec 2025), second-largest city in Landkreis Esslingen, close to Stuttgart Airport and Messe. Bernhausen first documented 1089; Jakobuskirche tower 1422, church completed 1475; Old Schoolhouse 1537; Sonne-Mond-und-Sterne-Haus 1611; Old Town Hall 1616. Bonlanden old town has half-timbered buildings; its Old Town Hall is 1563/65, former manor/medieval castle site under present parsonage. Historic trail across the five districts >85 stops. Map/hero centre at Jakobuskirche (48.680261,9.218619), zoom 16. Photo: Bernhausen Jakobuskirche 01.jpg by Schwäbin, CC BY-SA 3.0 de."
     },
     {
       "id": "de-forchheim",
@@ -41158,6 +41311,57 @@
       "editorial_notes": "Alpská dvojobec v Werdenfelser Land v Horním Bavorsku, ležící v široké kotlině na soutoku Loisach a Partnach mezi masivy Wetterstein, Ammergebirge a Estergebirge. Partenkirchen navazuje na římskou stanici Partanum na Via Raetia; Garmisch se rozvíjel jako samostatná obec. Sloučení obou míst bylo v roce 1935 vynuceno v souvislosti s přípravou zimních olympijských her 1936; dodnes mají odlišné historické jádro. Ludwigstraße v Partenkirchenu je známá tradičními domy s Lüftlmalerei. Místní olympijské areály a Novoroční skok připomínají sportovní dědictví. Reprezentativní okolní cíle: Zugspitze (2 962 m), Partnachklamm (přírodní památka od 1912), Eibsee. Mapa: centrum 47.4917, 11.0955, zoom 15. Hero panorama soubor Garmisch-Partenkirchen-Panorama.jpg, autor Octagon, Wikimedia Commons, CC BY 3.0. Zdroje: Markt Garmisch-Partenkirchen, Munich Travel, GaPa Tourismus, Partenkirchen erleben, Wikimedia Commons."
     },
     {
+      "id": "de-geislingen-an-der-steige",
+      "name": "Geislingen an der Steige",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/geislingen-an-der-steige",
+      "source_file": "seo-pages/places/germany/geislingen-an-der-steige.js",
+      "coordinates": {
+        "lat": 48.61438,
+        "lon": 9.84348
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geislingen an der Steige",
+        "de": "Geislingen an der Steige",
+        "en": "Geislingen an der Steige",
+        "es": "Geislingen an der Steige",
+        "fr": "Geislingen an der Steige",
+        "it": "Geislingen an der Steige",
+        "nl": "Geislingen an der Steige"
+      },
+      "aliases": [
+        "Geislingen an der Steige, Baden-Württemberg",
+        "Geislingen an der Steige, Germany",
+        "Geislingen/Steige",
+        "Fünftälerstadt"
+      ],
+      "sources": [
+        "https://www.geislingen.de/de/gaeste/stadtportrait/geschichte/gruendung-bis-1300/",
+        "https://www.geislingen.de/de/gaeste/tourismus-freizeit/sehenswertes",
+        "https://www.geislingen.de/de/gaeste/stadtportrait/geschichte/1300-bis-neuzeit/",
+        "https://www.geislingen.de/de/gaeste/stadtportrait/fuenftaelerstadt/urspruenglich",
+        "https://commons.wikimedia.org/wiki/File:Burgruine_Helfenstein.jpg"
+      ],
+      "editorial_notes": "Second-largest city in Landkreis Göppingen and independent city destination in the global discovery network. The Counts of Helfenstein built Castle Helfenstein around 1100 and laid out the town below it in the first half of the 13th century. Historic centre retains the street market, medieval town layout, timber-framed houses, Old Town Hall and Stadtschloss; Alte Bau granary dates from c.1445, Alte Zoll from 1495. Geislingen belonged to the Imperial City of Ulm from 1396 to 1802. Railway across the Geislinger Steige was built 1847–1850 and drove industrialization from 1850; Daniel Straub established a plaque factory in 1853, later Straub & Schweizer and WMF in 1880. The city is known as Fünftälerstadt (Upper/Middle Fils, Rohrach, Eyb and Längen valleys). Map point at Altes Rathaus / historic street market: 48.61438,9.84348, zoom 16. Hero photo: Burgruine Helfenstein.jpg by Ödenturm, CC BY-SA 4.0."
+    },
+    {
       "id": "de-gerolzhofen",
       "name": "Gerolzhofen",
       "country_code": "DE",
@@ -41258,6 +41462,57 @@
         "https://commons.wikimedia.org/wiki/File:Gersthofen_-_Bahnhofstr_v_O,_Ballonmuseum.jpg"
       ],
       "editorial_notes": "Gersthofen, severní soused Augsburgu v Landkreis Augsburg, leží mezi Lechem a Schmutter. Osada Gerfredshova je doložena roku 969. U dnešního kostela sv. Jakuba stála římská svatyně Merkura; její zbytky byly odkryty při přestavbě 1854. Kamenný románský kostel z 12. století byl nahrazen novorománským chrámem vysvěceným 1864. Římská Via Claudia Augusta procházela zdejším širším regionem. Město má Ballonmuseum věnované historii a technice balónového létání; oficiální museum jej označuje za jedno z největších a nejstarších muzeí svého oboru. Centrum/Rathausplatz, souřadnice 48.4170,10.8792, zoom 16. Hero fotografie Bahnhofstraße s Ballonmuseum, Flodur63, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Gersthofen, farnost St. Jakobus, Ballonmuseum a Wikimedia Commons."
+    },
+    {
+      "id": "de-goeppingen",
+      "name": "Göppingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/goeppingen",
+      "source_file": "seo-pages/places/germany/goeppingen.js",
+      "coordinates": {
+        "lat": 48.705524,
+        "lon": 9.651435
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Göppingen",
+        "de": "Göppingen",
+        "en": "Göppingen",
+        "es": "Göppingen",
+        "fr": "Göppingen",
+        "it": "Göppingen",
+        "nl": "Göppingen"
+      },
+      "aliases": [
+        "Göppingen, Baden-Württemberg",
+        "Göppingen, Germany",
+        "Hohenstaufenstadt",
+        "Landkreis Göppingen"
+      ],
+      "sources": [
+        "https://www.goeppingen.de/,Lfr/start/kennenlernen/portrait.html",
+        "https://www.goeppingen.de/start/kennenlernen/der%2Bhistorische%2Brundgang.html",
+        "https://www.goeppingen.de/start/kennenlernen/hohenstaufen.html",
+        "https://www.region-stuttgart.de/kommunen/goeppingen/",
+        "https://commons.wikimedia.org/wiki/File:Landappbw_406827_1818_Schloss_G%C3%B6ppingen.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Göppingen and independent city landing page, global discovery scope. City in Filstal with a distinct regular Neoclassical old-town plan rebuilt after the 1782 fire. Renaissance palace built 1550–1568 for Duke Christoph of Württemberg. Hohenstaufen above the city: ancestral Staufer castle built c.1070 and destroyed in 1525; Barbarossa stay documented 1181. Official historic walk has 12 stations including Rathaus, Adelberger Kornhaus, Oberhofenkirche, Synagogenplatz, Marstall, palace, Stadtkirche and Museum im Storchen. Industrial heritage includes Märklin and Schuler. Map centre at Renaissance palace, 48.705524,9.651435, zoom 17. Hero photo: Landappbw 406827 1818 Schloss Göppingen.jpg by wkrauth, CC0."
     },
     {
       "id": "de-grafenau",
@@ -41544,6 +41799,58 @@
         "https://commons.wikimedia.org/wiki/File:Hassfurt-Rathaus-06-2012-gje.jpg"
       ],
       "editorial_notes": "Kreisstadt des Landkreises Haßberge in Unterfranken, historisches Mainuferstädtchen zwischen Naturparks Haßberge und Steigerwald. Erste urkundliche Erwähnung 1230, Stadtrechte 1235 durch Fürstbischof Hermann von Lobdeburg. Langgestreckte historische Altstadt mit breiter Hauptstraße und zwei Stadttürmen. Spätgotische Ritterkapelle: Baubeginn 1431, Weihe 1465; dreireihiger Wappenfries am Chor mit 230 heraldischen Schilden fränkischer und schwäbischer Adelsfamilien. Historisches Rathaus aus dem 16. Jahrhundert am Marktplatz, Stadtpfarrkirche mit Holzfiguren von Tilman Riemenschneider, ehemalige fürstbischöfliche Zehntscheune seit 1988 Stadthalle; Mainpromenade. Map center Altstadt/Marktplatz 50.03156, 10.50709 zoom 17. Hero photo Altes Rathaus Haßfurt by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Haßfurt Chronik, Stadtrundgang, Ritterkapelle documentation; Haßberge Tourism; FrankenTourismus; Bayerischer geodätischer Referenzpunkt; Wikimedia Commons image file."
+    },
+    {
+      "id": "de-heilbronn",
+      "name": "Heilbronn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heilbronn",
+      "source_file": "seo-pages/places/germany/heilbronn.js",
+      "coordinates": {
+        "lat": 49.1402,
+        "lon": 9.2186
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heilbronn",
+        "de": "Heilbronn",
+        "en": "Heilbronn",
+        "es": "Heilbronn",
+        "fr": "Heilbronn",
+        "it": "Heilbronn",
+        "nl": "Heilbronn"
+      },
+      "aliases": [
+        "Heilbronn, Baden-Württemberg",
+        "Heilbronn, Germany",
+        "Stadt Heilbronn",
+        "Heilbronn am Neckar"
+      ],
+      "sources": [
+        "https://www.heilbronn.de/leben/heilbronn-entdecken/stadtgeschichte.html",
+        "https://www.heilbronn.de/leben/heilbronn-entdecken/sehenswuerdigkeiten/kilianskirche.html",
+        "https://www.heilbronn.de/tourismus/kultur/sehenswertes/rathaus-heilbronn-und-ehrenhalle.html",
+        "https://www.heilbronn.de/tourismus/kultur/sehenswertes/kaethchenhaus.html",
+        "https://www.germany.travel/en/cities-culture/heilbronn.html",
+        "https://commons.wikimedia.org/wiki/File:Heilbronn_Kilian_Church_01082010.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace a centrum Landkreis Heilbronn v Bádensku-Württembersku, globální discovery scope. Heilbronn je doložen roku 741; jméno odkazuje na pramen, kolem něhož vznikl franský královský dvorec. Rudolf I. udělil městu práva roku 1281; roku 1333 získalo privilegium upravovat tok Neckaru a zřídit přístav. Kilianskirche: nejstarší části ze 13. století, osmiboká věž Hanse Schweinera dokončena 1529, raně renesanční prvky; pozdně gotický oltář Hanse Seyfera. Rathaus: gotická stavba kolem 1417, renesanční fasáda z konce 16. století, astronomické hodiny z 1579/80; část radnice byla po zničení za druhé světové války obnovena 1950–1953. Käthchenhaus je gotický měšťanský dům ze 14. století, jméno získal podle dramatu Heinricha von Kleista. Město zničeno bombardováním 4. 12. 1944 a poválečně obnoveno. Reprezentativní bod: Marktplatz/Kilianskirche 49.1402,9.2186, zoom 17. Hero fotografie: Heilbronn Kilian Church 01082010.JPG, autor Zonk43, public domain dedication. Zdroje: Stadt Heilbronn Stadtgeschichte, Kilianskirche, Rathaus, Käthchenhaus; Germany Travel; Wikimedia Commons."
     },
     {
       "id": "de-herzogenaurach",
@@ -43203,6 +43510,57 @@
       "editorial_notes": "Lohr am Main, významné město v Landkreis Main-Spessart v Dolních Frankách, historické centrum u Mohanu a regionální hospodářské i kulturní středisko. Zachovalé hrázděné domy, úzké uličky, Fischerviertel, zbytky městských hradeb a Bayersturm. Kurmainzer Schloss: základní kámen položen hrabaty z Rienecku roku 1340, později přestavováno za mohučských kurfiřtů; Spessartmuseum zde sídlí od 1972 a představuje les, řemesla, sklářství, zpracování dřeva i místní příběhy. Lohr je spojováno s legendou o Sněhurce a historickým „Sněhurčiným zrcadlem“; místní tradice uvádí Marii Sophii von Erthal, ale původ pohádky není doložen jako jednoznačný historický fakt. Bayersturm je poslední zachovaný městský obranný věžový prvek, měří asi 40 m a nabízí pohled na Altstadt, Main a Spessart. Hero: Schloss Lohr am Main 2024.jpg, Benreis, Wikimedia Commons, CC BY-SA 4.0. Representative historic centre / castle coordinates 49.9957,9.57334, zoom 17. Sources: Stadt Lohr Sehenswürdigkeiten and Schloss/Schlossplatz; Landkreis Main-Spessart town profile; Spessartmuseum official website; Commons image page."
     },
     {
+      "id": "de-ludwigsburg",
+      "name": "Ludwigsburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ludwigsburg",
+      "source_file": "seo-pages/places/germany/ludwigsburg.js",
+      "coordinates": {
+        "lat": 48.8975,
+        "lon": 9.1919
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ludwigsburg",
+        "de": "Ludwigsburg",
+        "en": "Ludwigsburg",
+        "es": "Ludwigsburg",
+        "fr": "Ludwigsburg",
+        "it": "Ludwigsburg",
+        "nl": "Ludwigsburg"
+      },
+      "aliases": [
+        "Ludwigsburg, Baden-Württemberg",
+        "Ludwigsburg, Germany",
+        "Stadt Ludwigsburg",
+        "Residenzstadt Ludwigsburg"
+      ],
+      "sources": [
+        "https://www.ludwigsburg.de/start/rathaus%2Bund%2Bservice/geschichte.html",
+        "https://www.schloss-ludwigsburg.de/en/visitor-experience/palace-garden/buildings/",
+        "https://www.schloss-ludwigsburg.de/en/palace/",
+        "https://visit.ludwigsburg.de/start/entdecken/mitte.html",
+        "https://commons.wikimedia.org/wiki/File:Residenz_Schloss_Ludwigsburg.jpg"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace a Kreisstadt Landkreis Ludwigsburg v Bádensko-Württembersku. Město vznikalo jako plánovaná barokní rezidenční osada vévody Eberharda Ludwiga. Základní kámen loveckého zámku na Erlachhofu byl položen 7. 5. 1704; vévoda vyzval osadníky roku 1709, roku 1715 se rozhodl přenést dvůr ze Stuttgartu a Ludwigsburg získal městská práva roku 1718. Residenzschloss vznikal do roku 1733, zahrnuje 18 stavebních částí a více než 450 místností; dochoval vrstvy baroka, rokoka a klasicismu. Architekti: Johann Friedrich Nette a Donato Giuseppe Frisoni. Barokní městský plán je čitelný v širokých pravoúhlých ulicích a arkádovém Marktplatz; zahradní celek Blühendes Barock a menší Schloss Favorite doplňují rezidenční areál. Reprezentativní mapový bod: nádvoří Residenzschloss 48.8975,9.1919, zoom 17. Hero fotografie: Residenz Schloss Ludwigsburg.jpg, autor ArminBredel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Ludwigsburg Geschichte; Staatliche Schlösser und Gärten Baden-Württemberg – Palace/Buildings; Visit Ludwigsburg; Wikimedia Commons."
+    },
+    {
       "id": "de-luisenburg-felsenlabyrinth",
       "name": "Luisenburg-Felsenlabyrinth",
       "country_code": "DE",
@@ -44190,6 +44548,58 @@
         "https://commons.wikimedia.org/wiki/File:Watzmann_1_Nationalpark_Berchtesgaden.jpg"
       ],
       "editorial_notes": "Jediný německý národní park v Alpách, vyhlášen 1. 8. 1978, rozloha přibližně 210 km²; chrání horskou krajinu Königssee, Watzmannu a Hochkalteru, jádrovou zónu a druhovou pestrost. Část území chráněna již od roku 1910, přírodní rezervace Königssee od roku 1921; od roku 1991 součást UNESCO biosférické rezervace Berchtesgadener Land. Reprezentativní bod 47.5460,12.9650, zoom 12. Hero foto Wikimedia Commons Watzmann 1 Nationalpark Berchtesgaden.jpg, autor Jürgen Hamann, CC BY-SA 4.0. Zdroje: Nationalparkverwaltung Berchtesgaden, Berchtesgaden Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-neckarsulm",
+      "name": "Neckarsulm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neckarsulm",
+      "source_file": "seo-pages/places/germany/neckarsulm.js",
+      "coordinates": {
+        "lat": 49.1916,
+        "lon": 9.225
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neckarsulm",
+        "de": "Neckarsulm",
+        "en": "Neckarsulm",
+        "es": "Neckarsulm",
+        "fr": "Neckarsulm",
+        "it": "Neckarsulm",
+        "nl": "Neckarsulm"
+      },
+      "aliases": [
+        "Neckarsulm, Baden-Württemberg",
+        "Neckarsulm, Germany",
+        "Stadt Neckarsulm",
+        "Deutschordensstadt Neckarsulm",
+        "Neckar-Sulm"
+      ],
+      "sources": [
+        "https://www.neckarsulm.de/unser-neckarsulm/geschichte.html",
+        "https://www.neckarsulm.de/startseite/willkommen/freizeit%2Bgeniessen.html",
+        "https://www1.bwegt.de/land-und-leute/das-land-erleben/ausflugsziele/detail/stadt-neckarsulm/neckarsulm/72c4a1a9-ca61-474c-8560-f9d8f667e502/",
+        "https://www.audi.de/audi-forum-neckarsulm/de/besucherservice/",
+        "https://commons.wikimedia.org/wiki/File:Neckarsulm_DtOrdensSchloss01.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. První písemná zmínka 771 jako villa sulmana v darovací listině kláštera Lorsch. Z někdejšího sídla pánů z Weinsbergu (hrad na Scheuerbergu) se stalo město s právy na počátku 14. století. Od 1484 do 1805 pod správou Řádu německých rytířů; městský Deutschordensschloss připomíná tuto epochu. Roku 1855 založeno vinařské družstvo, 1866 napojení na železnici, od 1880 továrna Christiana Schmidta na pletací stroje; pod značkou NSU jízdní kola, motocykly i automobily; dnes pokračování průmyslového příběhu prostřednictvím Audi. Městská dominanta pro hero: Deutschordensschloss; doložená fotografie z Wikimedia Commons, Joachim Köhler, GFDL 1.2+. Reprezentativní mapový bod v historickém centru u Deutschordensschloss 49.1916,9.2250, zoom 17. Zdroje: Stadt Neckarsulm Geschichte/Freizeit; bwegt; Audi Forum; Wikimedia Commons."
     },
     {
       "id": "de-neu-ulm",
@@ -46515,6 +46925,56 @@
         "https://commons.wikimedia.org/wiki/File:Schweinfurt,_Markt,_Rathaus,_025.jpg"
       ],
       "editorial_notes": "Významná samostatná městská destinace a průmyslové, kulturní i správní centrum Dolních Frank. Schweinfurt leží na Mohanu; historické kořeny jako svobodné říšské město, městská obnova po zkáze roku 1554. Renesanční radnice Nikolaus Hofmann, dokončena 1570–1572; staré čtvrti Zürch a Fischerrain, Schrotturm spojený s výrobou broků. Friedrich Fischer od roku 1883 používal vlastní kuličkovou brusku k sériové výrobě přesných kalených ocelových kuliček, klíčová inovace pro ložiskový průmysl. Museum Georg Schäfer s významnou sbírkou německého malířství 1760–1930 a Kunsthalle se současným uměním. Mapa: historické centrum/Marktplatz, 50.0450,10.2340, zoom 16. Hero fotografie renesanční radnice na Marktplatz: Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Schweinfurt Tourism, FrankenTourismus, městská Standortbeschreibung, Wikimedia Commons."
+    },
+    {
+      "id": "de-sindelfingen",
+      "name": "Sindelfingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sindelfingen",
+      "source_file": "seo-pages/places/germany/sindelfingen.js",
+      "coordinates": {
+        "lat": 48.713,
+        "lon": 9.003
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sindelfingen",
+        "de": "Sindelfingen",
+        "en": "Sindelfingen",
+        "es": "Sindelfingen",
+        "fr": "Sindelfingen",
+        "it": "Sindelfingen",
+        "nl": "Sindelfingen"
+      },
+      "aliases": [
+        "Sindelfingen, Baden-Württemberg",
+        "Sindelfingen, Germany",
+        "Stadt Sindelfingen",
+        "Landkreis Böblingen"
+      ],
+      "sources": [
+        "https://www.sindelfingen.de/stadt-sindelfingen/stadtportrait/stadtgeschichte",
+        "https://visit-sindelfingen.de/en/visit-and-experience/city-history/",
+        "https://www.sindelfingen.de/stadt-sindelfingen/stadtportrait/stadtgeschichtlicher-weg",
+        "https://commons.wikimedia.org/wiki/File:Martinskirche_%28Sindelfingen%29_Ostansicht.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, globální discovery scope. Římské sídliště pod Goldberg kolem 90 n. l.; kolem 1060 založen kanovnický klášter a zahájena románská Martinskirche, dokončená 1133. Město založil hrabě Rudolf z Tübingenu roku 1263 vedle klášterního okrsku. Kanovnický klášter byl přeložen do Tübingenu 1476/77. V 19. století centrum ručního tkalcovství; manufaktura 1835 a mechanické tkalcovny kolem 1880. Roku 1915 se usadila Daimler-Motoren-Gesellschaft a město se rozvíjelo jako průmyslové centrum. Hero fotografie Martinskirche (Sindelfingen) Ostansicht.jpg, autor Moleskine, Wikimedia Commons, CC BY-SA 4.0. Mapový bod u historického centra/Martinskirche 48.7130,9.0030, zoom 17. Zdroje: Stadt Sindelfingen Stadtgeschichte; Visit Sindelfingen; Stadtgeschichtlicher Weg; Wikimedia Commons."
     },
     {
       "id": "de-sonthofen",
@@ -58325,416 +58785,7 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-sindelfingen",
-      "name": "Sindelfingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/sindelfingen",
-      "source_file": "seo-pages/places/germany/sindelfingen.js",
-      "coordinates": {
-        "lat": 48.713,
-        "lon": 9.003
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sindelfingen",
-        "de": "Sindelfingen",
-        "en": "Sindelfingen",
-        "es": "Sindelfingen",
-        "fr": "Sindelfingen",
-        "it": "Sindelfingen",
-        "nl": "Sindelfingen"
-      },
-      "aliases": [
-        "Sindelfingen, Baden-Württemberg",
-        "Sindelfingen, Germany",
-        "Stadt Sindelfingen",
-        "Landkreis Böblingen"
-      ],
-      "sources": [
-        "https://www.sindelfingen.de/stadt-sindelfingen/stadtportrait/stadtgeschichte",
-        "https://visit-sindelfingen.de/en/visit-and-experience/city-history/",
-        "https://www.sindelfingen.de/stadt-sindelfingen/stadtportrait/stadtgeschichtlicher-weg",
-        "https://commons.wikimedia.org/wiki/File:Martinskirche_%28Sindelfingen%29_Ostansicht.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, globální discovery scope. Římské sídliště pod Goldberg kolem 90 n. l.; kolem 1060 založen kanovnický klášter a zahájena románská Martinskirche, dokončená 1133. Město založil hrabě Rudolf z Tübingenu roku 1263 vedle klášterního okrsku. Kanovnický klášter byl přeložen do Tübingenu 1476/77. V 19. století centrum ručního tkalcovství; manufaktura 1835 a mechanické tkalcovny kolem 1880. Roku 1915 se usadila Daimler-Motoren-Gesellschaft a město se rozvíjelo jako průmyslové centrum. Hero fotografie Martinskirche (Sindelfingen) Ostansicht.jpg, autor Moleskine, Wikimedia Commons, CC BY-SA 4.0. Mapový bod u historického centra/Martinskirche 48.7130,9.0030, zoom 17. Zdroje: Stadt Sindelfingen Stadtgeschichte; Visit Sindelfingen; Stadtgeschichtlicher Weg; Wikimedia Commons."
-    },
-    {
-      "id": "de-esslingen-am-neckar",
-      "name": "Esslingen am Neckar",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/esslingen-am-neckar",
-      "source_file": "seo-pages/places/germany/esslingen-am-neckar.js",
-      "coordinates": {
-        "lat": 48.741,
-        "lon": 9.304
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Esslingen am Neckar",
-        "de": "Esslingen am Neckar",
-        "en": "Esslingen am Neckar",
-        "es": "Esslingen am Neckar",
-        "fr": "Esslingen am Neckar",
-        "it": "Esslingen am Neckar",
-        "nl": "Esslingen am Neckar"
-      },
-      "aliases": [
-        "Esslingen, Baden-Württemberg",
-        "Esslingen am Neckar, Germany",
-        "Stadt Esslingen am Neckar",
-        "Esslingen Altstadt"
-      ],
-      "sources": [
-        "https://www.esslingen.de/stadt-und-politik/presse-und-oeffentlichkeitsarbeit/pressebereich",
-        "https://www.stuttgart-tourist.de/en/a-esslingen-am-neckar",
-        "https://www.esslingen-info.com/en/discover/sights/exceptional-half-timbering",
-        "https://www.esslingen-info.com/en/discover/sights/top-10-of-the-sights",
-        "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_-_Stadtkirche_St._Dionys_-_20190822143841.jpg"
-      ],
-      "editorial_notes": "Standalone global city destination. First documented in 777; prospered as a trading town on the Neckar and became a Free Imperial City under Frederick Barbarossa. Old Town has more than 200 half-timbered buildings; Hafenmarkt continuous row dates 1328-1331. Old Town Hall built 1422, north facade redesigned by Heinrich Schickhardt in 1586-1589; St Dionysius Church construction c.1220-1315; Inner Bridge built 1286. Map centre at St Dionysius/market square, 48.7410,9.3040 zoom 17. Hero photo: Esslingen am Neckar - Stadtkirche St. Dionys - 20190822143841.jpg, author Ghareeb.falazi, Wikimedia Commons, CC BY-SA 3.0."
-    },
-    {
-      "id": "de-filderstadt",
-      "name": "Filderstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/filderstadt",
-      "source_file": "seo-pages/places/germany/filderstadt.js",
-      "coordinates": {
-        "lat": 48.680261,
-        "lon": 9.218619
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Filderstadt",
-        "de": "Filderstadt",
-        "en": "Filderstadt",
-        "es": "Filderstadt",
-        "fr": "Filderstadt",
-        "it": "Filderstadt",
-        "nl": "Filderstadt"
-      },
-      "aliases": [
-        "Filderstadt, Baden-Württemberg",
-        "Filderstadt, Germany",
-        "Bernhausen",
-        "Bonlanden"
-      ],
-      "sources": [
-        "https://www.filderstadt.de/home/tourismus/Stadtportraet.html",
-        "https://www.filderstadt.de/home/tourismus/Sehenswertes.html",
-        "https://www.filderstadt.de/home/tourismus/bernhausen.html",
-        "https://www.filderstadt.de/home/tourismus/Ortsgeschichte%2BBonlanden.html",
-        "https://www.stuttgart-tourist.de/en/a-filderstadt",
-        "https://commons.wikimedia.org/wiki/File:Bernhausen_Jakobuskirche_01.jpg"
-      ],
-      "editorial_notes": "City formed in 1975 from five municipalities on the Filder plain. Official city profile: 46,274 residents (31 Dec 2025), second-largest city in Landkreis Esslingen, close to Stuttgart Airport and Messe. Bernhausen first documented 1089; Jakobuskirche tower 1422, church completed 1475; Old Schoolhouse 1537; Sonne-Mond-und-Sterne-Haus 1611; Old Town Hall 1616. Bonlanden old town has half-timbered buildings; its Old Town Hall is 1563/65, former manor/medieval castle site under present parsonage. Historic trail across the five districts >85 stops. Map/hero centre at Jakobuskirche (48.680261,9.218619), zoom 16. Photo: Bernhausen Jakobuskirche 01.jpg by Schwäbin, CC BY-SA 3.0 de."
-    },
-    {
-      "id": "de-goeppingen",
-      "name": "Göppingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/goeppingen",
-      "source_file": "seo-pages/places/germany/goeppingen.js",
-      "coordinates": {
-        "lat": 48.705524,
-        "lon": 9.651435
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Göppingen",
-        "de": "Göppingen",
-        "en": "Göppingen",
-        "es": "Göppingen",
-        "fr": "Göppingen",
-        "it": "Göppingen",
-        "nl": "Göppingen"
-      },
-      "aliases": [
-        "Göppingen, Baden-Württemberg",
-        "Göppingen, Germany",
-        "Hohenstaufenstadt",
-        "Landkreis Göppingen"
-      ],
-      "sources": [
-        "https://www.goeppingen.de/,Lfr/start/kennenlernen/portrait.html",
-        "https://www.goeppingen.de/start/kennenlernen/der%2Bhistorische%2Brundgang.html",
-        "https://www.goeppingen.de/start/kennenlernen/hohenstaufen.html",
-        "https://www.region-stuttgart.de/kommunen/goeppingen/",
-        "https://commons.wikimedia.org/wiki/File:Landappbw_406827_1818_Schloss_G%C3%B6ppingen.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Göppingen and independent city landing page, global discovery scope. City in Filstal with a distinct regular Neoclassical old-town plan rebuilt after the 1782 fire. Renaissance palace built 1550–1568 for Duke Christoph of Württemberg. Hohenstaufen above the city: ancestral Staufer castle built c.1070 and destroyed in 1525; Barbarossa stay documented 1181. Official historic walk has 12 stations including Rathaus, Adelberger Kornhaus, Oberhofenkirche, Synagogenplatz, Marstall, palace, Stadtkirche and Museum im Storchen. Industrial heritage includes Märklin and Schuler. Map centre at Renaissance palace, 48.705524,9.651435, zoom 17. Hero photo: Landappbw 406827 1818 Schloss Göppingen.jpg by wkrauth, CC0."
-    },
-    {
-      "id": "de-geislingen-an-der-steige",
-      "name": "Geislingen an der Steige",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/geislingen-an-der-steige",
-      "source_file": "seo-pages/places/germany/geislingen-an-der-steige.js",
-      "coordinates": {
-        "lat": 48.61438,
-        "lon": 9.84348
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Geislingen an der Steige",
-        "de": "Geislingen an der Steige",
-        "en": "Geislingen an der Steige",
-        "es": "Geislingen an der Steige",
-        "fr": "Geislingen an der Steige",
-        "it": "Geislingen an der Steige",
-        "nl": "Geislingen an der Steige"
-      },
-      "aliases": [
-        "Geislingen an der Steige, Baden-Württemberg",
-        "Geislingen an der Steige, Germany",
-        "Geislingen/Steige",
-        "Fünftälerstadt"
-      ],
-      "sources": [
-        "https://www.geislingen.de/de/gaeste/stadtportrait/geschichte/gruendung-bis-1300/",
-        "https://www.geislingen.de/de/gaeste/tourismus-freizeit/sehenswertes",
-        "https://www.geislingen.de/de/gaeste/stadtportrait/geschichte/1300-bis-neuzeit/",
-        "https://www.geislingen.de/de/gaeste/stadtportrait/fuenftaelerstadt/urspruenglich",
-        "https://commons.wikimedia.org/wiki/File:Burgruine_Helfenstein.jpg"
-      ],
-      "editorial_notes": "Second-largest city in Landkreis Göppingen and independent city destination in the global discovery network. The Counts of Helfenstein built Castle Helfenstein around 1100 and laid out the town below it in the first half of the 13th century. Historic centre retains the street market, medieval town layout, timber-framed houses, Old Town Hall and Stadtschloss; Alte Bau granary dates from c.1445, Alte Zoll from 1495. Geislingen belonged to the Imperial City of Ulm from 1396 to 1802. Railway across the Geislinger Steige was built 1847–1850 and drove industrialization from 1850; Daniel Straub established a plaque factory in 1853, later Straub & Schweizer and WMF in 1880. The city is known as Fünftälerstadt (Upper/Middle Fils, Rohrach, Eyb and Längen valleys). Map point at Altes Rathaus / historic street market: 48.61438,9.84348, zoom 16. Hero photo: Burgruine Helfenstein.jpg by Ödenturm, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-neckarsulm",
-      "name": "Neckarsulm",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neckarsulm",
-      "source_file": "seo-pages/places/germany/neckarsulm.js",
-      "coordinates": {
-        "lat": 49.1916,
-        "lon": 9.225
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neckarsulm",
-        "de": "Neckarsulm",
-        "en": "Neckarsulm",
-        "es": "Neckarsulm",
-        "fr": "Neckarsulm",
-        "it": "Neckarsulm",
-        "nl": "Neckarsulm"
-      },
-      "aliases": [
-        "Neckarsulm, Baden-Württemberg",
-        "Neckarsulm, Germany",
-        "Stadt Neckarsulm",
-        "Deutschordensstadt Neckarsulm",
-        "Neckar-Sulm"
-      ],
-      "sources": [
-        "https://www.neckarsulm.de/unser-neckarsulm/geschichte.html",
-        "https://www.neckarsulm.de/startseite/willkommen/freizeit%2Bgeniessen.html",
-        "https://www1.bwegt.de/land-und-leute/das-land-erleben/ausflugsziele/detail/stadt-neckarsulm/neckarsulm/72c4a1a9-ca61-474c-8560-f9d8f667e502/",
-        "https://www.audi.de/audi-forum-neckarsulm/de/besucherservice/",
-        "https://commons.wikimedia.org/wiki/File:Neckarsulm_DtOrdensSchloss01.JPG"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. První písemná zmínka 771 jako villa sulmana v darovací listině kláštera Lorsch. Z někdejšího sídla pánů z Weinsbergu (hrad na Scheuerbergu) se stalo město s právy na počátku 14. století. Od 1484 do 1805 pod správou Řádu německých rytířů; městský Deutschordensschloss připomíná tuto epochu. Roku 1855 založeno vinařské družstvo, 1866 napojení na železnici, od 1880 továrna Christiana Schmidta na pletací stroje; pod značkou NSU jízdní kola, motocykly i automobily; dnes pokračování průmyslového příběhu prostřednictvím Audi. Městská dominanta pro hero: Deutschordensschloss; doložená fotografie z Wikimedia Commons, Joachim Köhler, GFDL 1.2+. Reprezentativní mapový bod v historickém centru u Deutschordensschloss 49.1916,9.2250, zoom 17. Zdroje: Stadt Neckarsulm Geschichte/Freizeit; bwegt; Audi Forum; Wikimedia Commons."
-    },
-    {
-      "id": "de-bad-rappenau",
-      "name": "Bad Rappenau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-rappenau",
-      "source_file": "seo-pages/places/germany/bad-rappenau.js",
-      "coordinates": {
-        "lat": 49.2389,
-        "lon": 9.0968
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Rappenau",
-        "de": "Bad Rappenau",
-        "en": "Bad Rappenau",
-        "es": "Bad Rappenau",
-        "fr": "Bad Rappenau",
-        "it": "Bad Rappenau",
-        "nl": "Bad Rappenau"
-      },
-      "aliases": [
-        "Bad Rappenau, Baden-Württemberg",
-        "Bad Rappenau, Germany",
-        "Kurstadt Bad Rappenau",
-        "Stadt Bad Rappenau"
-      ],
-      "sources": [
-        "https://www.badrappenau.de/stadtleben/kultur/wasserschloss",
-        "https://www.badrappenau.de/gesundheit/kurort-bad-rappenau/kurgeschichte",
-        "https://www.badrappenau.de/zielgruppen/touristen",
-        "https://commons.wikimedia.org/wiki/File:Wasserschloss_Bad_Rappenau.jpg"
-      ],
-      "editorial_notes": "Samostatná lázeňská městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. Georg Christian Henrich Rosentritt objevil roku 1822 bohaté ložisko soli pod městem; následovala výstavba solivaru a rozvoj lázeňství. Sophie-Luisen-Bad otevřely roku 1834 jako první solné lázně v tehdejším velkovévodství Bádenském; titul Bad získalo město 1. října 1930. Solivar fungoval do roku 1972. Wasserschloss vznikl roku 1601 na místě staršího hradu z iniciativy Eberharda von Gemmingen; dnes slouží kultuře. Salinenpark, Kurpark a Schlosspark tvoří přibližně 29hektarové zelené lázeňské zázemí. Hero dominanta: Wasserschloss; fotografie Wikimedia Commons File:Wasserschloss Bad Rappenau.jpg, autor Triplec85, CC0 1.0. Mapový bod u zámku 49.2389,9.0968, zoom 17. Zdroje: Stadt Bad Rappenau – Wasserschloss, Kurgeschichte, Touristen; Wikimedia Commons."
-    },
-    {
-      "id": "de-heilbronn",
-      "name": "Heilbronn",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/heilbronn",
-      "source_file": "seo-pages/places/germany/heilbronn.js",
-      "coordinates": {
-        "lat": 49.1402,
-        "lon": 9.2186
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Heilbronn",
-        "de": "Heilbronn",
-        "en": "Heilbronn",
-        "es": "Heilbronn",
-        "fr": "Heilbronn",
-        "it": "Heilbronn",
-        "nl": "Heilbronn"
-      },
-      "aliases": [
-        "Heilbronn, Baden-Württemberg",
-        "Heilbronn, Germany",
-        "Stadt Heilbronn",
-        "Heilbronn am Neckar"
-      ],
-      "sources": [
-        "https://www.heilbronn.de/leben/heilbronn-entdecken/stadtgeschichte.html",
-        "https://www.heilbronn.de/leben/heilbronn-entdecken/sehenswuerdigkeiten/kilianskirche.html",
-        "https://www.heilbronn.de/tourismus/kultur/sehenswertes/rathaus-heilbronn-und-ehrenhalle.html",
-        "https://www.heilbronn.de/tourismus/kultur/sehenswertes/kaethchenhaus.html",
-        "https://www.germany.travel/en/cities-culture/heilbronn.html",
-        "https://commons.wikimedia.org/wiki/File:Heilbronn_Kilian_Church_01082010.JPG"
-      ],
-      "editorial_notes": "Samostatná městská destinace a centrum Landkreis Heilbronn v Bádensku-Württembersku, globální discovery scope. Heilbronn je doložen roku 741; jméno odkazuje na pramen, kolem něhož vznikl franský královský dvorec. Rudolf I. udělil městu práva roku 1281; roku 1333 získalo privilegium upravovat tok Neckaru a zřídit přístav. Kilianskirche: nejstarší části ze 13. století, osmiboká věž Hanse Schweinera dokončena 1529, raně renesanční prvky; pozdně gotický oltář Hanse Seyfera. Rathaus: gotická stavba kolem 1417, renesanční fasáda z konce 16. století, astronomické hodiny z 1579/80; část radnice byla po zničení za druhé světové války obnovena 1950–1953. Käthchenhaus je gotický měšťanský dům ze 14. století, jméno získal podle dramatu Heinricha von Kleista. Město zničeno bombardováním 4. 12. 1944 a poválečně obnoveno. Reprezentativní bod: Marktplatz/Kilianskirche 49.1402,9.2186, zoom 17. Hero fotografie: Heilbronn Kilian Church 01082010.JPG, autor Zonk43, public domain dedication. Zdroje: Stadt Heilbronn Stadtgeschichte, Kilianskirche, Rathaus, Käthchenhaus; Germany Travel; Wikimedia Commons."
     }
   ],
-  "version": 1287
+  "version": 1288
 }
