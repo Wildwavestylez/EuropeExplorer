@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-neckarsulm",
+      "name": "Neckarsulm",
+      "route": "/places/germany/neckarsulm",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1916,
+        "lon": 9.225
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neckarsulm",
+        "de": "Neckarsulm",
+        "en": "Neckarsulm",
+        "es": "Neckarsulm",
+        "fr": "Neckarsulm",
+        "it": "Neckarsulm",
+        "nl": "Neckarsulm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wuerzburg",
       "name": "Würzburg",
       "route": "/places/germany/wuerzburg",
