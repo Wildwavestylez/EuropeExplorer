@@ -102,3 +102,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Drevený kostol v Hervartove
 - Kapusiansky hrad
 - Hrad Zborov
+- Dřevěný chrám v Ladomirové
