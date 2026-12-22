@@ -1,5 +1,5 @@
 {
-  "registry_version": 1397,
+  "registry_version": 1398,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59255,6 +59255,59 @@
         "https://commons.wikimedia.org/wiki/File:Hochwachtturm_Waiblingen.jpg"
       ],
       "editorial_notes": "Kreisstadt des Rems-Murr-Kreises, historischer Ort im Unteren Remstal nahe Stuttgart. Erste sichere urkundliche Erwähnung 885; lokal mit Staufern/Königspfalz verbunden. Stadtmauerbau begann um 1250, erhaltene Abschnitte entlang Erleninsel und Rems. Hochwachtturm 45 m, Sockel möglicherweise frühstaufisch; höheres Mauerwerk um 1500, Fachwerkgeschoss nach Brand 1863 neu gestaltet. Waiblingen wurde 1634 im Dreißigjährigen Krieg von spanisch-kaiserlichen Truppen niedergebrannt; die Altstadt entstand innerhalb der alten Mauern neu und gehört zur Deutschen Fachwerkstraße. Beinsteiner Tor ist einzig erhaltenes mittelalterliches Stadttor. Altes Rathaus 1476 erstmals genannt, nach Wappenstein 1597 erneuert. Haus der Stadtgeschichte im Fachwerkhaus um 1550, ältestes erhaltenes Profangebäude; überstand den Stadtbrand. Remsbahn 1861, Murrtalbahn 1876; Große Kreisstadt seit 1962, Landratsamtssitz seit 1973. Talaue, Rems, Michaelskirche und Altstadt prägen das Besuchsgebiet. Karte 48.8318,9.3143, zoom 17. Hauptbild Hochwachtturm Waiblingen, Mandes Rupp, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Waiblingen, Stadtgeschichte Waiblingen und Wikimedia Commons."
+    },
+    {
+      "id": "de-schwabisch-hall",
+      "name": "Schwäbisch Hall",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwabisch-hall",
+      "source_file": "seo-pages/places/germany/schwabisch-hall.js",
+      "coordinates": {
+        "lat": 49.1128,
+        "lon": 9.7391
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwäbisch Hall",
+        "de": "Schwäbisch Hall",
+        "en": "Schwäbisch Hall",
+        "es": "Schwäbisch Hall",
+        "fr": "Schwäbisch Hall",
+        "it": "Schwäbisch Hall",
+        "nl": "Schwäbisch Hall"
+      },
+      "aliases": [
+        "Hall",
+        "Schwäbisch Hall, Baden-Württemberg",
+        "Schwäbisch Hall, Germany",
+        "Schwaebisch Hall"
+      ],
+      "sources": [
+        "https://www.schwaebischhall.de/en/welcome/historical-overview/historical-overview",
+        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/historische-altstadt",
+        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/mittelalterliche-kirchen/st-michael",
+        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/historischer-marktplatz",
+        "https://www.schwaebischhall.de/de/unsere-stadt/stadt-schwaebisch-hall/lage",
+        "https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch-Hall-Rathaus.jpg"
+      ],
+      "editorial_notes": "Kreisstadt a největší město Landkreis Schwäbisch Hall v údolí Kocheru; historické město soli a bývalá Freie Reichsstadt. Solné prameny využívali již Keltové; město se stalo známým produkcí soli a ražbou helleru. Jako město doloženo 1204, status Freie Reichsstadt získalo kolem 1280. Kostel St. Michael byl vysvěcen 10. 2. 1156, gotická přestavba od 1427, chórové práce 1495–1525; jeho 53stupňové široké schodiště bylo vystavěno kolem 1507–1510 a od 1925 slouží letním Freilichtspiele. Historické centrum s hrázděnými, renesančními a barokními domy, věžemi, částečně dochovanou městskou hradbou, krytými dřevěnými mosty a úzkými uličkami. Velký požár roku 1728 vedl k rychlé obnově a baroknímu přetvoření radnice a okolí. Mapový bod historického Marktplatz/St. Michael: 49.1128,9.7391, zoom 17. Hero photo Schwäbisch-Hall-Rathaus.jpg, Pablogoethe, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Schwäbisch Hall historical overview, Altstadt, St. Michael, Marktplatz and location pages; Wikimedia Commons photo page.",
+      "created_from": "SEO_SEQUENCE item 1689; seven-language city landing page"
     }
   ],
   "version": 1291
