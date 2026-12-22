@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-albstadt",
+      "name": "Albstadt",
+      "route": "/places/germany/albstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2127,
+        "lon": 9.0265
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albstadt",
+        "de": "Albstadt",
+        "en": "Albstadt",
+        "es": "Albstadt",
+        "fr": "Albstadt",
+        "it": "Albstadt",
+        "nl": "Albstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-saulgau",
       "name": "Bad Saulgau",
       "route": "/places/germany/bad-saulgau",
