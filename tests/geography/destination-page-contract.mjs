@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'germany/sigmaringen.js', slug: '/places/germany/sigmaringen', name: 'Sigmaringen', lat: '48.0850', lon: '9.2165', mapLat: '48.0850', mapLon: '9.2165', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/friedrichshafen.js', slug: '/places/germany/friedrichshafen', name: 'Friedrichshafen', lat: '47.6513', lon: '9.4833', mapLat: '47.6513', mapLon: '9.4833', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/ueberlingen.js', slug: '/places/germany/ueberlingen', name: 'Überlingen', lat: '47.76735', lon: '9.16276', mapLat: '47.76735', mapLon: '9.16276', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/ravensburg.js', slug: '/places/germany/ravensburg', name: 'Ravensburg', lat: '47.7811', lon: '9.6125', mapLat: '47.7811', mapLon: '9.6125', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
@@ -758,7 +759,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'switzerland/stanserhorn.js', slug: '/places/switzerland/stanserhorn', name: 'Stanserhorn', lat: '46.9200', lon: '8.3400', mapLat: '46.9200', mapLon: '8.3400', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'switzerland/buergenstock-felsenweg-hammetschwand.js', slug: '/places/switzerland/buergenstock-felsenweg-hammetschwand', name: 'Bürgenstock, Felsenweg and Hammetschwand Lift', lat: '47.0010', lon: '8.3961', mapLat: '47.0010', mapLon: '8.3961', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 1200 },
   { file: 'switzerland/schaffhausen.js', slug: '/places/switzerland/schaffhausen', name: 'Schaffhausen', lat: '47.6965', lon: '8.6340', mapLat: '47.6965', mapLon: '8.6340', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
-  { file: 'germany/sigmaringen.js', slug: '/places/germany/sigmaringen', name: 'Sigmaringen', lat: '48.0850', lon: '9.2165', mapLat: '48.0850', mapLon: '9.2165', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/wieskirche.js', slug: '/places/germany/wieskirche', name: 'Wieskirche', lat: '47.6817', lon: '10.8985', mapLat: '47.6817', mapLon: '10.8985', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 1200 },
 ]).length
 
