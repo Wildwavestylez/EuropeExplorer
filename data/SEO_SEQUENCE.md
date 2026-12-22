@@ -1756,7 +1756,7 @@ První společně potvrzené destinace v pořadí výroby:
 1749. Ettlingen – druhé největší město Landkreis Karlsruhe, historické město jižně od Karlsruhe s barokním zámkem, zachovalým centrem a kulturní tradicí — HOTOVO
 1750. Bretten – třetí největší město Landkreis Karlsruhe, historické město s malebným starým centrem a vazbou na reformátora Philippa Melanchthona — PSČ
 1751. Pforzheim – Verwaltungssitz Enzkreis a samostatné město, historické centrum německého šperkařství na soutoku Enz, Nagold a Würm s muzeem šperků a významnou regionální kulturní funkcí — HOTOVO
-1752. Mühlacker – největší město Enzkreis, středisko v údolí Enz s historickými částmi Lienzingen a Dürrmenz, vinicemi a regionálním významem
+1752. Mühlacker – největší město Enzkreis, středisko v údolí Enz s historickými částmi Lienzingen a Dürrmenz, vinicemi a regionálním významem — HOTOVO
 1753. Freudenstadt – Kreisstadt Landkreis Freudenstadt a největší město okresu, známé rozlehlým historickým tržištěm, charakteristickou arkádovou zástavbou a turistickým zázemím v severním Černém lese
 1754. Horb am Neckar – druhé největší město Landkreis Freudenstadt, historické město na Neckaru s malebným starým centrem, kolegiátním kostelem a dominantou Schurkenturm
 1755. Baiersbronn – třetí největší obec Landkreis Freudenstadt, známé horské a turistické středisko v Černém lese s rozsáhlými pěšími trasami a vyhlášenou gastronomií — PSČ
