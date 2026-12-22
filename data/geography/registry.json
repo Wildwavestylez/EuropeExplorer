@@ -1,5 +1,5 @@
 {
-  "registry_version": 1304,
+  "registry_version": 1305,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60287,6 +60287,60 @@
         "https://commons.wikimedia.org/wiki/File:Wehrturm_und_Zollernschloss_(Balingen).jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, okresní město Zollernalbkreis na okraji Švábské Alby. Poprvé písemně doloženo 863/864, městská práva udělena hrabětem Friedrichem von Zollern roku 1255; město se stalo centrem panství Schalksburg. Opakované požáry, zejména velký požár roku 1809, vedly k přestavbě centra v klasicistním půdorysu s pravidelnými bloky. Charakteristické památky: Zollernschloss, Reiterhaus, zachovaná věž městského opevnění, evangelický pozdně gotický Stadtkirche na Marktplatz, jehož stavba probíhala 1443–1541, s osmibokou věží vysokou 62 m, Rathaus z roku 1811 a Marktbrunnen s figurou rytíře z roku 1550. Reprezentativní bod historického centra a Zollernschloss 48.2711,8.8514, zoom 17. Hero foto Wehrturm und Zollernschloss: Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Balingen Stadtgeschichte, Stadtrundgang, Stadtchronik, Wikimedia Commons.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-albstadt",
+      "name": "Albstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/albstadt",
+      "source_file": "seo-pages/places/germany/albstadt.js",
+      "coordinates": {
+        "lat": 48.2127,
+        "lon": 9.0265
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albstadt",
+        "de": "Albstadt",
+        "en": "Albstadt",
+        "es": "Albstadt",
+        "fr": "Albstadt",
+        "it": "Albstadt",
+        "nl": "Albstadt"
+      },
+      "aliases": [
+        "Albstadt",
+        "Albstadt-Ebingen",
+        "Albstadt, Baden-Württemberg",
+        "Albstadt, Germany"
+      ],
+      "sources": [
+        "https://www.albstadt.de/stadtportrait",
+        "https://www.albstadt.de/stadtgeschichte",
+        "https://www.albstadt-tourismus.de/tour/stadtspaziergang-albstadt-ebingen-78a065ab30",
+        "https://www.albstadt.de/museen",
+        "https://www.landesstelle.de/museen-in-baden-wuerttemberg/museum/maschenmuseum",
+        "https://www.albstadt-tourismus.de/attraktion/schlossfelsenturm-albstadt-ebingen-6c742e45e9",
+        "https://commons.wikimedia.org/wiki/File:Schlossfelsenturm,_Albstadt-Ebingen_(Zollernalbkreis).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Große Kreisstadt a největší město Zollernalbkreis na Švábské Albě, přibližně 47 tisíc obyvatel a 134 km². Albstadt vznikl 1. ledna 1975 sloučením Ebingen, Tailfingen, Onstmettingen, Pfeffingen a dalších městských částí (celkem 9). Ebingen a Tailfingen byly od 19. století významnými centry textilního a pletařského průmyslu; Maschenmuseum v bývalé textilní strojírně dokumentuje vývoj od roku 1750, včetně historických strojů a textilií. Historické Ebingen reprezentují Martinskirche, Jugendstil-Rathaus z let 1912–1913, Bürgerturm a městské umělecké sbírky. Schlossfelsenturm je 24 m vysoká rozhledna nad Ebingen, otevřená roku 1899, s výhledy na údolí Schmiecha a Švábskou Albu. Prémiové pěší trasy Traufgänge sledují Albtrauf přes lesy, skalní vyhlídky a otevřené krajiny; více než 70 % území města tvoří chráněná přírodní území podle městského portrétu. Reprezentativní mapový bod Ebingen / Rathaus 48.2127,9.0265, zoom 16. Hero fotografie Schlossfelsenturm nad Ebingen: Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Albstadt Stadtportrait, Stadtgeschichte, Albstadt Tourismus Stadtspaziergang, Museen, Maschenmuseum, Schlossfelsenturm, Wikimedia Commons.",
       "created_from": "city_landing_page"
     }
   ],
