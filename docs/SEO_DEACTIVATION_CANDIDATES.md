@@ -82,3 +82,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Dobšiná
 - Moldava nad Bodvou
 - Slovenský raj
+- Spišské Podhradie
+- Spišský hrad a Spišská Kapitula (jedna SEO stránka)
+- Spišská Belá
