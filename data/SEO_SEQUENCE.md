@@ -1792,7 +1792,7 @@ První společně potvrzené destinace v pořadí výroby:
 1785. Friedrichsdorf – třetí největší město Hochtaunuskreis, město spojené s Philippem Reisem a vývojem telefonu, s regionální historií a zeleným okolím — PSČ
 1786. Kronberg im Taunus – výjimečně zařazené malebné historické město s hradem Kronberg, hrázděným starým jádrem a panoramatickými výhledy na oblast Frankfurtu a Taunusu — HOTOVO
 1787. Gelnhausen – Kreisstadt Main-Kinzig-Kreis, Barbarossastadt s mimořádně zachovalým středověkým centrem, hrázděnými domy, císařským palácem a kostelem Marienkirche — HOTOVO
-1788. Maintal – největší město Main-Kinzig-Kreis, městské centrum na soutoku metropolitního zázemí Frankfurtu a Hanau, s polohou u řeky Mohan a zelenými říčními oblastmi
+1788. Maintal – největší město Main-Kinzig-Kreis, městské centrum na soutoku metropolitního zázemí Frankfurtu a Hanau, s polohou u řeky Mohan a zelenými říčními oblastmi — HOTOVO
 1789. Bruchköbel – třetí největší město Main-Kinzig-Kreis, historické centrum s hrázděnými domy, starou radnicí a příjemným městským prostředím v blízkosti Hanau — PSČ
 1790. Hanau – samostatné statutární město v Regierungsbezirk Darmstadt, město bratří Grimmů s historickým centrem, zámkem Philippsruhe, kulturními památkami a polohou na Mohanu
 1791. Offenbach am Main – samostatné statutární město v Regierungsbezirk Darmstadt, kreativní a průmyslové centrum s tradicí kožedělnictví, zámkem Isenburg, muzei a nábřežím Mohanu
