@@ -88,6 +88,7 @@ const loaders = {
   "de-befreiungshalle-kelheim": () => import("../../data/geography/local-relations/de-befreiungshalle-kelheim.json", { with: { type: "json" } }),
   "de-burg-zu-burghausen": () => import("../../data/geography/local-relations/de-burg-zu-burghausen.json", { with: { type: "json" } }),
   "de-festung-rosenberg": () => import("../../data/geography/local-relations/de-festung-rosenberg.json", { with: { type: "json" } }),
+  "de-frankfurt-altstadt": () => import("../../data/geography/local-relations/de-frankfurt-altstadt.json", { with: { type: "json" } }),
   "de-fraueninsel-frauenwoerth": () => import("../../data/geography/local-relations/de-fraueninsel-frauenwoerth.json", { with: { type: "json" } }),
   "de-hofgarten-eremitage": () => import("../../data/geography/local-relations/de-hofgarten-eremitage.json", { with: { type: "json" } }),
   "de-kaiserburg-nuernberg": () => import("../../data/geography/local-relations/de-kaiserburg-nuernberg.json", { with: { type: "json" } }),

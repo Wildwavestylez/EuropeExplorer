@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-gross-gerau",
+      "name": "Groß-Gerau",
+      "route": "/places/germany/gross-gerau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9218,
+        "lon": 8.4843
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß-Gerau",
+        "de": "Groß-Gerau",
+        "en": "Groß-Gerau",
+        "es": "Groß-Gerau",
+        "fr": "Groß-Gerau",
+        "it": "Groß-Gerau",
+        "nl": "Groß-Gerau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-gross-umstadt",
       "name": "Groß-Umstadt",
       "route": "/places/germany/gross-umstadt",
