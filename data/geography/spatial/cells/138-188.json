@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-muhlacker",
+      "name": "Mühlacker",
+      "route": "/places/germany/muhlacker",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.9472,
+        "lon": 8.8358
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mühlacker",
+        "de": "Mühlacker",
+        "en": "Mühlacker",
+        "es": "Mühlacker",
+        "fr": "Mühlacker",
+        "it": "Mühlacker",
+        "nl": "Mühlacker"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-pforzheim",
       "name": "Pforzheim",
       "route": "/places/germany/pforzheim",
