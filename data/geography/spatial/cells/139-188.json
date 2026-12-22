@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-heidelberg",
+      "name": "Heidelberg",
+      "route": "/places/germany/heidelberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4106,
+        "lon": 8.7063
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heidelberg",
+        "de": "Heidelberg",
+        "en": "Heidelberg",
+        "es": "Heidelberg",
+        "fr": "Heidelberg",
+        "it": "Heidelberg",
+        "nl": "Heidelberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-karlsruhe",
       "name": "Karlsruhe",
       "route": "/places/germany/karlsruhe",
@@ -65,6 +96,68 @@
         "fr": "Karlsruhe",
         "it": "Karlsruhe",
         "nl": "Karlsruhe"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-mannheim",
+      "name": "Mannheim",
+      "route": "/places/germany/mannheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4875,
+        "lon": 8.466
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mannheim",
+        "de": "Mannheim",
+        "en": "Mannheim",
+        "es": "Mannheim",
+        "fr": "Mannheim",
+        "it": "Mannheim",
+        "nl": "Mannheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-weinheim",
+      "name": "Weinheim",
+      "route": "/places/germany/weinheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5483,
+        "lon": 8.6686
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weinheim",
+        "de": "Weinheim",
+        "en": "Weinheim",
+        "es": "Weinheim",
+        "fr": "Weinheim",
+        "it": "Weinheim",
+        "nl": "Weinheim"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
