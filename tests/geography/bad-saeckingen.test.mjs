@@ -11,7 +11,7 @@ test('Bad Säckingen localized landing page, story lengths, map deep link and ph
     assert.match(html, /Bad Säckingen/)
     assert.match(html, /Fridolinsmünster/)
     assert.match(html, /1785/)
-    assert.match(html, /view=map&country=DE&lang=/)
+    assert.match(html, /view=map&amp;country=DE&amp;lang=/)
     assert.match(html, /rel="canonical"/)
     assert.match(html, /hreflang="nl"/)
     assert.match(html, /Bad_S%C3%A4ckingen_Fridolinsm%C3%BCnster_mit_Grenzfluss\.JPG/)
