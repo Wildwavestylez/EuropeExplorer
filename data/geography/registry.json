@@ -1,7 +1,7 @@
 {
-  "registry_version": 1349,
+  "registry_version": 1350,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T21:00:00Z",
+  "updated_at": "2026-12-22T21:15:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -63393,6 +63393,70 @@
       "created_from": "seo_sequence_1796",
       "editorial_summary": "Dreieich was formed in 1977 from five formerly independent communities: Buchschlag, Sprendlingen, Dreieichenhain, Götzenhain and Offenthal. The historic centre is Dreieichenhain, with Burg Hayn, half-timbered Fahrgasse, remnants of medieval town walls and the Ludwig-Erk-Haus. Burg Hayn originated as a royal forest administration and hunting seat; Eberhard von Hagen built a five-storey residential tower around 1080, and Hayn's town rights are documented from 1256. Buchschlag is known for its protected Art Nouveau villa colony.",
       "editorial_notes": "Dreieich city page, Landkreis Offenbach, Hesse. Map centre 50.00255,8.71751 zoom 17, focused on Burg Hayn and historic Dreieichenhain. Hero photo shows Burg Hayn from the pond, Manumerik, Wikimedia Commons CC BY-SA 3.0. City merger and five districts, castle origins/tower ca. 1080, town rights from 1256, half-timbered old town and Ludwig-Erk-Haus sourced from official city and Dreieich-Museum pages. Global destination discovery; not a local landmark page."
+    },
+    {
+      "id": "de-bad-schwalbach",
+      "name": "Bad Schwalbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-schwalbach",
+      "source_file": "seo-pages/places/germany/bad-schwalbach.js",
+      "coordinates": {
+        "lat": 50.1414,
+        "lon": 8.0718
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Schwalbach",
+        "de": "Bad Schwalbach",
+        "en": "Bad Schwalbach",
+        "es": "Bad Schwalbach",
+        "fr": "Bad Schwalbach",
+        "it": "Bad Schwalbach",
+        "nl": "Bad Schwalbach"
+      },
+      "aliases": [
+        "Bad Schwalbach, Hesse, Germany",
+        "Bad Schwalbach, Rheingau-Taunus-Kreis",
+        "Langenschwalbach"
+      ],
+      "sources": [
+        "https://www.bad-schwalbach.de/freizeit-tourismus/sehenswertes/kurpark/",
+        "https://www.bad-schwalbach.de/freizeit-tourismus/sehenswertes/historie/",
+        "https://www.bad-schwalbach.de/freizeit-tourismus/sehenswertes/heilquellen-trinkbrunnen/",
+        "https://www.bad-schwalbach.de/stadt-leben/stadtportrait/zahlen-daten-fakten/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Schwalbach_-_Kurhaus_-_panoramio.jpg"
+      ],
+      "official_sources": [
+        "https://www.bad-schwalbach.de/freizeit-tourismus/sehenswertes/kurpark/",
+        "https://www.bad-schwalbach.de/freizeit-tourismus/sehenswertes/historie/",
+        "https://www.bad-schwalbach.de/freizeit-tourismus/sehenswertes/heilquellen-trinkbrunnen/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Schwalbach_-_Kurhaus_-_panoramio.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bad_Schwalbach_-_Kurhaus_-_panoramio.jpg",
+        "author": "giggel",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "created_from": "seo_sequence_1797",
+      "editorial_summary": "Bad Schwalbach is a traditional mineral- and moor-spa town in the western Taunus and the county seat of Rheingau-Taunus-Kreis. Langinswalbach is first documented in 1352; its mineral springs were used for cures by 1568 and the physician Tabernaemontanus helped spread their reputation in the 16th century. The historic Kurpark links Menzebach and Röthelbach valleys, with the classical Stahlbadehaus from 1829, the Italian late-Renaissance Kurhaus built 1873–1879 by Philipp Hoffmann, the iron-rich Stahlbrunnen, and preserved half-timbered buildings. It has been a Kneipp spa resort since 2014.",
+      "editorial_notes": "Bad Schwalbach city landing page in Rheingau-Taunus-Kreis, Hesse. Map centre 50.1414,8.0718 zoom 16, framing Kurhaus, Kurpark and historic spa centre. Hero photo shows the Kurhaus, author giggel, Wikimedia Commons CC BY 3.0. Official city history: first written mention as Langinswalbach in 1352; mineral water used for spa purposes from 1568; physician Tabernaemontanus publicized its benefits in 1581; Kurpark in Menzebach and Röthelbach valleys; Stahlbadehaus built 1829; Kurhaus designed by Philipp Hoffmann and built 1873–1879; Kneipp resort designation since 2014. Global city destination; not a landmark child."
     }
   ],
   "version": 1309
