@@ -19,6 +19,14 @@
         "distance_km": 12
       },
       {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
         "id": "ch-schaffhausen",
         "name": "Schaffhausen",
         "route": "/places/switzerland/schaffhausen",
@@ -57,14 +65,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "de": [
@@ -85,69 +85,11 @@
         "distance_km": 12
       },
       {
-        "id": "ch-schaffhausen",
-        "name": "Schaffhausen",
-        "route": "/places/switzerland/schaffhausen",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "ch-winterthur",
-        "name": "Winterthur",
-        "route": "/places/switzerland/winterthur",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "de-konstanz",
-        "name": "Konstanz",
-        "route": "/places/germany/konstanz",
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "ch-zurich",
-        "name": "Zürich",
-        "route": "/places/switzerland/zurich",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "ch-herisau",
-        "name": "Herisau",
-        "route": "/places/switzerland/herisau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 46
-      }
-    ],
-    "en": [
-      {
-        "id": "de-singen-hohentwiel",
-        "name": "Singen (Hohentwiel)",
-        "route": "/places/germany/singen-hohentwiel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "ch-kanton-thurgau",
-        "name": "Canton of Thurgau",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
         "distance_km": 12
       },
       {
@@ -189,14 +131,72 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
       },
       {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 46
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "es": [
@@ -214,6 +214,14 @@
         "route": "/places/switzerland/kanton-thurgau",
         "country_code": "CH",
         "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -255,14 +263,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "fr": [
@@ -280,6 +280,14 @@
         "route": "/places/switzerland/kanton-thurgau",
         "country_code": "CH",
         "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -321,14 +329,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovie)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "it": [
@@ -346,6 +346,14 @@
         "route": "/places/switzerland/kanton-thurgau",
         "country_code": "CH",
         "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -387,14 +395,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 46
       }
     ],
     "nl": [
@@ -412,6 +412,14 @@
         "route": "/places/switzerland/kanton-thurgau",
         "country_code": "CH",
         "type": "region",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
         "distance_km": 12
       },
       {
@@ -453,14 +461,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 46
       }
     ]
   }

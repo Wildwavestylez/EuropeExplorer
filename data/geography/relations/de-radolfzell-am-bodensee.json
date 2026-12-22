@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-radolfzell-am-bodensee",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-sigmaringen",
+        "name": "Sigmaringen",
+        "route": "/places/germany/sigmaringen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "de": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-sigmaringen",
+        "name": "Sigmaringen",
+        "route": "/places/germany/sigmaringen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "en": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-sigmaringen",
+        "name": "Sigmaringen",
+        "route": "/places/germany/sigmaringen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "es": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-sigmaringen",
+        "name": "Sigmaringen",
+        "route": "/places/germany/sigmaringen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhouse",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthour",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-sigmaringen",
+        "name": "Sigmaringen",
+        "route": "/places/germany/sigmaringen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "it": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Sciaffusa",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-sigmaringen",
+        "name": "Sigmaringen",
+        "route": "/places/germany/sigmaringen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-sigmaringen",
+        "name": "Sigmaringen",
+        "route": "/places/germany/sigmaringen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      }
+    ]
+  }
+}
