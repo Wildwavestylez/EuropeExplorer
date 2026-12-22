@@ -1,5 +1,5 @@
 {
-  "registry_version": 1366,
+  "registry_version": 1367,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -64475,6 +64475,75 @@
         "https://commons.wikimedia.org/wiki/File:Bad_Hersfeld_-_Stiftsruine_9671.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Hersfeld-Rotenburg, historické centrum s románskou Stiftsruine, každoroční Hersfelder Festspielen a významnou polohou na dopravním uzlu středního Německa. Lullus založil benediktinský klášter roku 769; po požáru 1038 vznikla románská bazilika, kterou roku 1761 zničil požár při ústupu francouzských vojsk. Martin Luther zde kázal roku 1521. Stiftsruine je největší románskou kostelní ruinou na světě a od roku 1951 hostí Bad Hersfelder Festspiele. Historické centrum má přes 200 hrázděných domů, radnici ve stylu Weserrenaissance a Lullusglocke, uváděnou jako nejstarší bronzový zvon v Německu. Lullusfest je doložen od roku 852. Reprezentativní mapový bod Stiftsruine: 50.8680,9.7080, zoom 17. Hero foto Bad Hersfeld - Stiftsruine 9671.jpg, Sven Teschke, Wikimedia Commons, CC BY-SA 3.0 Germany. Zdroje: oficiální Bad Hersfeld Tourismus, Staatliche Schlösser und Gärten Hessen, Landkreis Hersfeld-Rotenburg, Lullusfest, Wikimedia Commons."
+    },
+    {
+      "id": "de-baunatal",
+      "name": "Baunatal",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/baunatal",
+      "source_file": "seo-pages/places/germany/baunatal.js",
+      "coordinates": {
+        "lat": 51.2518,
+        "lon": 9.4154
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baunatal",
+        "de": "Baunatal",
+        "en": "Baunatal",
+        "es": "Baunatal",
+        "fr": "Baunatal",
+        "it": "Baunatal",
+        "nl": "Baunatal"
+      },
+      "aliases": [
+        "Baunatal",
+        "Baunatal, Hessen",
+        "Baunatal, Germany",
+        "Volkswagenwerk Baunatal"
+      ],
+      "sources": [
+        "https://www.baunatal.de/de/rathaus/ihre-stadt/stadtgeschichte/historische-meilensteine.php",
+        "https://www.baunatal.de/de/rathaus/ihre-stadt/stadtteile/",
+        "https://www.baunatal.de/de/freizeit/sport-und-freizeit/freizeitangebote/skulpturenpfad.php",
+        "https://stadtmarketing-baunatal.de/baunatal-erleben/",
+        "https://www.baunatal.de/de/wirtschaft/wirtschaft/wirtschaftsregion/",
+        "https://www.volkswagen.de/de/marke-und-erlebnis/volkswagen-entdecken/werkbesichtigung.html",
+        "https://commons.wikimedia.org/wiki/File:Volkswagenwerk_Baunatal,_1,_Baunatal,_Landkreis_Kassel.jpg"
+      ],
+      "official_sources": [
+        "https://www.baunatal.de/de/rathaus/ihre-stadt/stadtgeschichte/historische-meilensteine.php",
+        "https://www.baunatal.de/de/rathaus/ihre-stadt/stadtteile/",
+        "https://www.baunatal.de/de/freizeit/sport-und-freizeit/freizeitangebote/skulpturenpfad.php",
+        "https://www.baunatal.de/de/wirtschaft/wirtschaft/wirtschaftsregion/",
+        "https://www.volkswagen.de/de/marke-und-erlebnis/volkswagen-entdecken/werkbesichtigung.html"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagenwerk_Baunatal%2C_1%2C_Baunatal%2C_Landkreis_Kassel.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Volkswagenwerk_Baunatal,_1,_Baunatal,_Landkreis_Kassel.jpg",
+        "author": "GeorgDerReisende",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_from": "seo_sequence_1826",
+      "editorial_summary": "Baunatal, a young city south of Kassel formed from seven historic villages in the 1960s, combines a major Volkswagen production and logistics site with old half-timbered village centres, the prehistoric Hünstein menhir at Großenritte, and a 50-hectare city park with a sculpture trail.",
+      "editorial_notes": "Baunatal, größte Kommune im Landkreis Kassel, etwa 3 km südlich von Kassel (Stadtmarketing nennt 8–10 km in touristischer Beschreibung). Die Stadt entstand 1966 durch Zusammenschluss von Baunatal und Großenritte; zuvor bildeten Altenbauna, Altenritte und Kirchbauna 1964 die Gemeinde Baunatal. Die sieben historischen Ortsteile sind Altenbauna, Altenritte, Kirchbauna, Großenritte, Hertingshausen, Rengershausen und Guntershausen. Volkswagen übernahm 1957 das Gelände der ehemaligen Henschel-Flugmotorenwerke und ist seit 1958 am Standort; das Werk ist heute bedeutender Produktions- und Logistikstandort (Volkswagen nennt über 16.500 Mitarbeitende, offizielle städtische Wirtschaftsdaten rund 17.000). Hünstein in Großenritte: ca. 2 m hoher Quarzit-Menhir, ältestes Kulturdenkmal Baunatals. Stadtpark ca. 50 ha, mit Sport-/Freizeitanlagen und Skulpturenpfad entlang der Bauna; Bildhauersymposion 1986, weitere Werke aus 1989 und Künstlerwerkstätten 1998–2000. 1848 entstand bei Guntershausen die damals größte Eisenbahnbrücke Deutschlands über die Fulda. Historische Dorfkerne und Fachwerkhäuser bleiben in mehreren Ortsteilen sichtbar. Map focal point: City/Marktplatz 51.2518, 9.4154, zoom 15. Hero photo: Volkswagenwerk Baunatal, 1, Baunatal, Landkreis Kassel.jpg, GeorgDerReisende, Wikimedia Commons, CC BY-SA 4.0; photo shows lit VW factory at dusk from Kassel documenta urbana area. Sources: Stadt Baunatal history, Stadtteile, Stadtpark sculpture trail and economic region; Stadtmarketing Baunatal city/tourism; Volkswagen Werkbesichtigung; Wikimedia Commons image license page."
     },
     {
       "id": "de-bebra",
