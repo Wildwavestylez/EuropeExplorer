@@ -60,3 +60,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Poľana
 - Hriňová
 - Muránska planina
+- Vigľašský zámok
+- Špania Dolina
