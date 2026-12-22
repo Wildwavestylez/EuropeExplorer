@@ -1,5 +1,5 @@
 {
-  "registry_version": 1311,
+  "registry_version": 1312,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60699,6 +60699,57 @@
         "https://commons.wikimedia.org/wiki/File:Radolfzell_M%C3%BCnster_Unserer_Lieben_Frau_Turm_1.JPG"
       ],
       "editorial_notes": "Samostatná globální městská destinace, třetí největší město u Bodamského jezera a město Landkreis Konstanz. Radolfzell am Bodensee založil roku 826 biskup Radolf z Verony jako Cella Ratoldi na pozemcích kláštera Reichenau; tržní místo kolem 1100, městská práva 1267. Münster Unserer Lieben Frau je pozdně gotický, věž vysoká 82 m. Hausherrenfest navazuje na poutní tradici spojenou s relikviemi Theoponta, Senesia a Zena. Poloostrov Mettnau s přírodní rezervací vyhlášenou 1938 (140 ha) chrání mokřady a vodní ptactvo; dlouhá jezerní promenáda, historické centrum a lázeňské zázemí METTNAU. Mapový bod u Münsteru: 47.7376,8.9692, zoom 17. Hero photo: Radolfzell Münster Unserer Lieben Frau Turm 1.JPG, author Zairon, CC BY-SA 3.0. Zdroje: Radolfzell Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-loerrach",
+      "name": "Lörrach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/loerrach",
+      "source_file": "seo-pages/places/germany/loerrach.js",
+      "coordinates": {
+        "lat": 47.6156,
+        "lon": 7.661
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lörrach",
+        "de": "Lörrach",
+        "en": "Lörrach",
+        "es": "Lörrach",
+        "fr": "Lörrach",
+        "it": "Lörrach",
+        "nl": "Lörrach"
+      },
+      "aliases": [
+        "Loerrach",
+        "Lörrach, Baden-Württemberg",
+        "Lörrach, Germany"
+      ],
+      "sources": [
+        "https://www.loerrach.de/de/Stadt-Buergerschaft/Loerrach-im-ueberblick/Stadtportraet",
+        "https://www.loerrach.de/de/Loerrach-Erleben/Tourismus/EntdeckensWert",
+        "https://www.loerrach.de/burg-roetteln",
+        "https://www.loerrach.de/de/Stadt-Buergerschaft/Loerrach-im-ueberblick/Stadtportraet/Geschichte",
+        "https://www.loerrach.de/de/Loerrach-Erleben/Tourismus/EntdeckensWert/Dreilaendermuseum",
+        "https://commons.wikimedia.org/wiki/File:L%C3%B6rrach_Burgruine_R%C3%B6tteln_01.JPG"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, Kreisstadt Landkreis Lörrach a významné kulturní i nákupní centrum trojzemí Německa, Francie a Švýcarska. Osada doložena jako Lorracho roku 1102; tržní právo 1403, městská práva 1682. Burg Rötteln, jedna z největších zřícenin jižního Badenska, postavena v 11. století, rozšířena Hachberg-Hochberg a zničena 1678 francouzskými vojsky. Dreiländermuseum věnuje hlavní expozici historii regionu tří zemí; město známé festivalem Stimmen, sochařskými trasami a street art v Open Bridge. Poloha na jižním Markgräflerlandu poblíž Basileje, Alsaska a Černého lesa. Reprezentativní mapový bod centrum Lörrach 47.6156,7.6610, zoom 16. Hero fotografie Burg Rötteln, Zairon, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Lörrach / turistika / historie / Dreiländermuseum a Wikimedia Commons."
     }
   ],
   "version": 1300
