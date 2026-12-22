@@ -1728,7 +1728,7 @@ První společně potvrzené destinace v pořadí výroby:
 1721. Bad Krozingen – největší město Landkreis Breisgau-Hochschwarzwald, významné lázeňské centrum s termálními prameny, Kurparkem a historickým jádrem v oblasti Breisgau — HOTOVO
 1722. Müllheim im Markgräflerland – druhé největší město Landkreis Breisgau-Hochschwarzwald, historické a vinařské centrum Markgräflerlandu s regionální kulturou a blízkostí lázeňského Badenweileru — PSČ
 1723. Emmendingen – Kreisstadt Landkreis Emmendingen a největší město okresu, historické centrum oblasti Breisgau s tržištěm, městským muzeem a regionální správní i kulturní funkcí — HOTOVO
-1724. Waldkirch – druhé největší město Landkreis Emmendingen, historické město v údolí Elz s tradicí výroby orchestrionů, starým centrem a přístupem do Černého lesa
+1724. Waldkirch – druhé největší město Landkreis Emmendingen, historické město v údolí Elz s tradicí výroby orchestrionů, starým centrem a přístupem do Černého lesa — HOTOVO
 1725. Denzlingen – třetí největší obec Landkreis Emmendingen, významné sídlo mezi Freiburgem a údolím Elz s historickými kořeny, zeleným okolím a regionální dopravní funkcí — PSČ
 1726. Konstanz – Kreisstadt Landkreis Konstanz a největší město okresu, historické jezerní centrum na Bodamském jezeře s římskými kořeny, katedrálou, starým městem a významnou rolí v dějinách Kostnického koncilu
 1727. Singen (Hohentwiel) – druhé největší město Landkreis Konstanz, významné hospodářské a dopravní centrum pod vulkanickým vrchem Hohentwiel s pevnostními ruinami a kulturním zázemím Hegau
