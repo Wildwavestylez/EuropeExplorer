@@ -100,3 +100,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Jaskyňa Zlá diera
 - Šarišský hrad
 - Drevený kostol v Hervartove
+- Kapusiansky hrad
+- Hrad Zborov
