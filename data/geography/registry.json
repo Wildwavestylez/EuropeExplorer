@@ -1,5 +1,5 @@
 {
-  "registry_version": 1385,
+  "registry_version": 1386,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -58632,6 +58632,56 @@
         "https://commons.wikimedia.org/wiki/File:Neckarsulm_DtOrdensSchloss01.JPG"
       ],
       "editorial_notes": "Samostatná městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. První písemná zmínka 771 jako villa sulmana v darovací listině kláštera Lorsch. Z někdejšího sídla pánů z Weinsbergu (hrad na Scheuerbergu) se stalo město s právy na počátku 14. století. Od 1484 do 1805 pod správou Řádu německých rytířů; městský Deutschordensschloss připomíná tuto epochu. Roku 1855 založeno vinařské družstvo, 1866 napojení na železnici, od 1880 továrna Christiana Schmidta na pletací stroje; pod značkou NSU jízdní kola, motocykly i automobily; dnes pokračování průmyslového příběhu prostřednictvím Audi. Městská dominanta pro hero: Deutschordensschloss; doložená fotografie z Wikimedia Commons, Joachim Köhler, GFDL 1.2+. Reprezentativní mapový bod v historickém centru u Deutschordensschloss 49.1916,9.2250, zoom 17. Zdroje: Stadt Neckarsulm Geschichte/Freizeit; bwegt; Audi Forum; Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-rappenau",
+      "name": "Bad Rappenau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-rappenau",
+      "source_file": "seo-pages/places/germany/bad-rappenau.js",
+      "coordinates": {
+        "lat": 49.2389,
+        "lon": 9.0968
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Rappenau",
+        "de": "Bad Rappenau",
+        "en": "Bad Rappenau",
+        "es": "Bad Rappenau",
+        "fr": "Bad Rappenau",
+        "it": "Bad Rappenau",
+        "nl": "Bad Rappenau"
+      },
+      "aliases": [
+        "Bad Rappenau, Baden-Württemberg",
+        "Bad Rappenau, Germany",
+        "Kurstadt Bad Rappenau",
+        "Stadt Bad Rappenau"
+      ],
+      "sources": [
+        "https://www.badrappenau.de/stadtleben/kultur/wasserschloss",
+        "https://www.badrappenau.de/gesundheit/kurort-bad-rappenau/kurgeschichte",
+        "https://www.badrappenau.de/zielgruppen/touristen",
+        "https://commons.wikimedia.org/wiki/File:Wasserschloss_Bad_Rappenau.jpg"
+      ],
+      "editorial_notes": "Samostatná lázeňská městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. Georg Christian Henrich Rosentritt objevil roku 1822 bohaté ložisko soli pod městem; následovala výstavba solivaru a rozvoj lázeňství. Sophie-Luisen-Bad otevřely roku 1834 jako první solné lázně v tehdejším velkovévodství Bádenském; titul Bad získalo město 1. října 1930. Solivar fungoval do roku 1972. Wasserschloss vznikl roku 1601 na místě staršího hradu z iniciativy Eberharda von Gemmingen; dnes slouží kultuře. Salinenpark, Kurpark a Schlosspark tvoří přibližně 29hektarové zelené lázeňské zázemí. Hero dominanta: Wasserschloss; fotografie Wikimedia Commons File:Wasserschloss Bad Rappenau.jpg, autor Triplec85, CC0 1.0. Mapový bod u zámku 49.2389,9.0968, zoom 17. Zdroje: Stadt Bad Rappenau – Wasserschloss, Kurgeschichte, Touristen; Wikimedia Commons."
     }
   ],
   "version": 1287
