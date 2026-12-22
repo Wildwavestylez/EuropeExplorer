@@ -1784,7 +1784,7 @@ První společně potvrzené destinace v pořadí výroby:
 1777. Groß-Umstadt – významné město východní části Landkreis Darmstadt-Dieburg, historické centrum s hrázděnými domy, renesanční radnicí a vinařskou tradicí Odenwaldské „Weininsel“ — HOTOVO
 1778. Frankfurt am Main – samostatné statutární město v Regierungsbezirk Darmstadt, významná finanční a evropská dopravní metropole s ikonickým skyline, Main Tower, mrakodrapovou čtvrtí a panoramatem řeky Mohan — HOTOVO
 1779. Frankfurt Altstadt – samostatná SEO stránka historického centra Frankfurtu, zaměřená na Römerberg, Römer, Kaiserdom, Paulskirche a nově obnovenou Neue Altstadt — HOTOVO
-1780. Groß-Gerau – Kreisstadt Landkreis Groß-Gerau, historické městské centrum a regionální správní i hospodářské zázemí v metropolitní oblasti Frankfurtu nad Mohanem
+1780. Groß-Gerau – Kreisstadt Landkreis Groß-Gerau, historické městské centrum a regionální správní i hospodářské zázemí v metropolitní oblasti Frankfurtu nad Mohanem — HOTOVO
 1781. Rüsselsheim am Main – největší město Landkreis Groß-Gerau se zvláštním statutem, automobilová metropole spojená se značkou Opel, s průmyslovou historií a polohou na řece Mohan
 1782. Mörfelden-Walldorf – druhé největší město Landkreis Groß-Gerau, dvojměstí v blízkosti frankfurtského letiště s městskými rekreačními možnostmi a přístupem do přírodní oblasti Mönchbruch — PSČ
 1783. Bad Homburg vor der Höhe – Kreisstadt a zároveň největší město Hochtaunuskreis, významné lázeňské centrum s historickým starým městem, zámkem a rozsáhlými lázeňskými parky
