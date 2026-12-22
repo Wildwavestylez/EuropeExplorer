@@ -25,3 +25,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Čachtice
 - Sĺňava
 - Holíč (není okresní město; v PSČ vrstvě dostane podrobné pokrytí všech památek a příběhů)
+- Hrad Beckov
+- Hrad Tematín
+- Trenčianske Teplice
