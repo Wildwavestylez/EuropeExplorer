@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-stuttgart",
+      "name": "Stuttgart",
+      "route": "/places/germany/stuttgart",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7785,
+        "lon": 9.1795
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stuttgart",
+        "de": "Stuttgart",
+        "en": "Stuttgart",
+        "es": "Stuttgart",
+        "fr": "Stuttgart",
+        "it": "Stoccarda",
+        "nl": "Stuttgart"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-waiblingen",
       "name": "Waiblingen",
       "route": "/places/germany/waiblingen",
