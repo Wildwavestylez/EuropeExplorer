@@ -5,7 +5,7 @@ const SLUG='/places/germany/weinheim'
 const DESTINATION_ID='de-weinheim'
 const CENTER={"lat":"49.5483","lon":"8.6686","zoom":"16"}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Weinheim%2C_Marktplatz_1%2C_Rathaus_20170601_002.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Weinheim,_Marktplatz_1,_Rathaus_20170601_002.jpg","author":"Gerd Eichmann","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Weinheim%2C_Marktplatz_1%2C_Rathaus_20170601_002.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Weinheim,_Marktplatz_1,_Rathaus_20170601_002.jpg","author":"Tilman2007","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
