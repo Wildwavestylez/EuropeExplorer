@@ -1722,7 +1722,7 @@ První společně potvrzené destinace v pořadí výroby:
 1715. Rottenburg am Neckar – druhé největší město Landkreis Tübingen, historická biskupská a římská osada Sumelocenna s dochovaným starým městem, dómem a kulturními památkami — HOTOVO
 1716. Mössingen – třetí největší město Landkreis Tübingen, centrum oblasti Früchtetrauf na úpatí Švábské Alby s přírodními stezkami, geologickým sesuvem a industriální památkou Pausa — PSČ
 1717. Balingen – Kreisstadt Zollernalbkreis, historické správní a hospodářské centrum na úpatí Švábské Alby s dochovaným starým městem, Zollernschloss a přístupem k přírodním trasám Zollernalb — HOTOVO
-1718. Albstadt – největší město Zollernalbkreis, rozlehlé městské centrum na Švábské Albě s textilní průmyslovou historií, muzei a rozsáhlou sítí turistických i cyklistických tras
+1718. Albstadt – největší město Zollernalbkreis, rozlehlé městské centrum na Švábské Albě s textilní průmyslovou historií, muzei a rozsáhlou sítí turistických i cyklistických tras — HOTOVO
 1719. Hechingen – třetí největší město Zollernalbkreis, historické sídlo Hohenzollernů s významnými památkami a výchozí bod k ikonickému hradu Burg Hohenzollern — PSČ
 1720. Freiburg im Breisgau – sídelní město Regierungsbezirk Freiburg a správní sídlo Landkreis Breisgau-Hochschwarzwald, univerzitní a historické centrum s katedrálou Münster, starým městem a charakteristickými městskými potůčky
 1721. Bad Krozingen – největší město Landkreis Breisgau-Hochschwarzwald, významné lázeňské centrum s termálními prameny, Kurparkem a historickým jádrem v oblasti Breisgau
