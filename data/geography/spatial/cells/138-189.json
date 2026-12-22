@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ehingen-donau",
+      "name": "Ehingen (Donau)",
+      "route": "/places/germany/ehingen-donau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2834,
+        "lon": 9.7275
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ehingen (Donau)",
+        "de": "Ehingen (Donau)",
+        "en": "Ehingen (Danube)",
+        "es": "Ehingen (Danubio)",
+        "fr": "Ehingen (Danube)",
+        "it": "Ehingen (Danubio)",
+        "nl": "Ehingen (Donau)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-esslingen-am-neckar",
       "name": "Esslingen am Neckar",
       "route": "/places/germany/esslingen-am-neckar",
@@ -344,6 +375,37 @@
         "fr": "Stuttgart",
         "it": "Stoccarda",
         "nl": "Stuttgart"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-ulm",
+      "name": "Ulm",
+      "route": "/places/germany/ulm",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3985,
+        "lon": 9.9915
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ulm",
+        "de": "Ulm",
+        "en": "Ulm",
+        "es": "Ulm",
+        "fr": "Ulm",
+        "it": "Ulm",
+        "nl": "Ulm"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

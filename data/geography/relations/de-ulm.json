@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-ulm",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 1
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-ehingen-donau",
+        "name": "Ehingen (Donau)",
+        "route": "/places/germany/ehingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-geislingen-an-der-steige",
+        "name": "Geislingen an der Steige",
+        "route": "/places/germany/geislingen-an-der-steige",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-giengen-an-der-brenz",
+        "name": "Giengen an der Brenz",
+        "route": "/places/germany/giengen-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Schwaben)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-heidenheim-an-der-brenz",
+        "name": "Heidenheim an der Brenz",
+        "route": "/places/germany/heidenheim-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 1
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-ehingen-donau",
+        "name": "Ehingen (Donau)",
+        "route": "/places/germany/ehingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-geislingen-an-der-steige",
+        "name": "Geislingen an der Steige",
+        "route": "/places/germany/geislingen-an-der-steige",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-giengen-an-der-brenz",
+        "name": "Giengen an der Brenz",
+        "route": "/places/germany/giengen-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Schwaben)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-heidenheim-an-der-brenz",
+        "name": "Heidenheim an der Brenz",
+        "route": "/places/germany/heidenheim-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 1
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-ehingen-donau",
+        "name": "Ehingen (Danube)",
+        "route": "/places/germany/ehingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-geislingen-an-der-steige",
+        "name": "Geislingen an der Steige",
+        "route": "/places/germany/geislingen-an-der-steige",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-giengen-an-der-brenz",
+        "name": "Giengen an der Brenz",
+        "route": "/places/germany/giengen-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Swabia)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-heidenheim-an-der-brenz",
+        "name": "Heidenheim an der Brenz",
+        "route": "/places/germany/heidenheim-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 1
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-ehingen-donau",
+        "name": "Ehingen (Danubio)",
+        "route": "/places/germany/ehingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-geislingen-an-der-steige",
+        "name": "Geislingen an der Steige",
+        "route": "/places/germany/geislingen-an-der-steige",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-giengen-an-der-brenz",
+        "name": "Giengen an der Brenz",
+        "route": "/places/germany/giengen-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Suabia)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-heidenheim-an-der-brenz",
+        "name": "Heidenheim an der Brenz",
+        "route": "/places/germany/heidenheim-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 1
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-ehingen-donau",
+        "name": "Ehingen (Danube)",
+        "route": "/places/germany/ehingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-geislingen-an-der-steige",
+        "name": "Geislingen an der Steige",
+        "route": "/places/germany/geislingen-an-der-steige",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-giengen-an-der-brenz",
+        "name": "Giengen an der Brenz",
+        "route": "/places/germany/giengen-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Souabe)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-heidenheim-an-der-brenz",
+        "name": "Heidenheim an der Brenz",
+        "route": "/places/germany/heidenheim-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 1
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-ehingen-donau",
+        "name": "Ehingen (Danubio)",
+        "route": "/places/germany/ehingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-geislingen-an-der-steige",
+        "name": "Geislingen an der Steige",
+        "route": "/places/germany/geislingen-an-der-steige",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-giengen-an-der-brenz",
+        "name": "Giengen an der Brenz",
+        "route": "/places/germany/giengen-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Svevia)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-heidenheim-an-der-brenz",
+        "name": "Heidenheim an der Brenz",
+        "route": "/places/germany/heidenheim-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-neu-ulm",
+        "name": "Neu-Ulm",
+        "route": "/places/germany/neu-ulm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 1
+      },
+      {
+        "id": "de-illertissen",
+        "name": "Illertissen",
+        "route": "/places/germany/illertissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-guenzburg",
+        "name": "Günzburg",
+        "route": "/places/germany/guenzburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-ehingen-donau",
+        "name": "Ehingen (Donau)",
+        "route": "/places/germany/ehingen-donau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-geislingen-an-der-steige",
+        "name": "Geislingen an der Steige",
+        "route": "/places/germany/geislingen-an-der-steige",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-giengen-an-der-brenz",
+        "name": "Giengen an der Brenz",
+        "route": "/places/germany/giengen-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-krumbach-schwaben",
+        "name": "Krumbach (Zwaben)",
+        "route": "/places/germany/krumbach-schwaben",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-heidenheim-an-der-brenz",
+        "name": "Heidenheim an der Brenz",
+        "route": "/places/germany/heidenheim-an-der-brenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}
