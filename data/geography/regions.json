@@ -1,7 +1,7 @@
 {
-  "registry_version": 977,
+  "registry_version": 978,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-22",
   "supported_languages": [
     "cs",
     "de",
@@ -3964,6 +3964,61 @@
       "indexing_status": "unknown",
       "route": "/places/germany/baden-wuerttemberg",
       "source_file": "seo-pages/places/germany/baden-wuerttemberg.js"
+    },
+    {
+      "id": "de-hessen",
+      "name": "Hessen",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hesensko",
+        "de": "Hessen",
+        "en": "Hesse",
+        "es": "Hesse",
+        "fr": "Hesse",
+        "it": "Assia",
+        "nl": "Hessen"
+      },
+      "aliases": [
+        "Hessen",
+        "Hesse",
+        "Hesensko",
+        "Assia",
+        "Land Hessen",
+        "Federal State of Hesse"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          7.8,
+          49.3,
+          10.2,
+          51.7
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země ve středozápadním Německu. Hlavním městem je Wiesbaden, největším městem Frankfurt nad Mohanem. Přibližně 21 116 km², 6,28 milionu obyvatel, tři vládní okrsky a 421 měst a obcí. Turistické a krajinné oblasti zahrnují FrankfurtRheinMain, Rheingau, Taunus, Lahntal, Westerwald, GrimmHeimat NordHessen, Rhön, Vogelsberg, Spessart, Bergstraße a Odenwald. Regionální landing page představuje široký geografický a kulturní přehled; jednotlivé městské průvodce se přidávají samostatně.",
+      "created_from": "SEO_SEQUENCE.md item 1771; seven-language regional landing page",
+      "route": "/places/germany/hessen",
+      "source_file": "seo-pages/places/germany/hessen.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     }
   ]
 }

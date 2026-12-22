@@ -617,24 +617,9 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
-        "names": {
-          "cs": "Hessen",
-          "de": "Hesensko",
-          "en": "Hesse",
-          "es": "Hesse",
-          "fr": "Hesse",
-          "it": "Assia",
-          "nl": "Hessen"
-        },
-        "descriptions": {
-          "cs": "Frankfurt, finanční centrum, Taunus a historická města.",
-          "de": "Frankfurt, finanční centrum, Taunus a historická města.",
-          "en": "Frankfurt, finanční centrum, Taunus a historická města.",
-          "es": "Frankfurt, finanční centrum, Taunus a historická města.",
-          "fr": "Frankfurt, finanční centrum, Taunus a historická města.",
-          "it": "Frankfurt, finanční centrum, Taunus a historická města.",
-          "nl": "Frankfurt, finanční centrum, Taunus a historická města."
-        }
+        "route": "/places/germany/hessen",
+        "names": {"cs":"Hesensko","de":"Hessen","en":"Hesse","es":"Hesse","fr":"Hesse","it":"Assia","nl":"Hessen"},
+        "descriptions": {"cs":"Frankfurt, Wiesbaden, Taunus, Rhön a historická města.","de":"Frankfurt, Wiesbaden, Taunus, Rhön und historische Städte.","en":"Frankfurt, Wiesbaden, the Taunus, Rhön and historic towns.","es":"Fráncfort, Wiesbaden, Taunus, Rhön y ciudades históricas.","fr":"Francfort, Wiesbaden, le Taunus, la Rhön et des villes historiques.","it":"Francoforte, Wiesbaden, Taunus, Rhön e città storiche.","nl":"Frankfurt, Wiesbaden, Taunus, Rhön en historische steden."}
       },
       {
         "names": {
