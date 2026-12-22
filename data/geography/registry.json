@@ -1,5 +1,5 @@
 {
-  "registry_version": 1351,
+  "registry_version": 1352,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22T22:00:00Z",
   "supported_languages": [
@@ -63578,7 +63578,72 @@
         "https://commons.wikimedia.org/wiki/File:Friedberg_Hessen_-_Burg_Friedberg_Adolfsturm.JPG"
       ],
       "editorial_notes": "Kreisstadt des Wetteraukreises in Hessen, distinct from Friedberg in Bavaria and Friedberg in Styria. Historic city and imperial castle complex on the Wetterau ridge. Representative centre/castle view: 50.3428, 8.7528, zoom 16. Castle complex established before 1180 to protect Wetterau; maintained distinct legal status as imperial castle and town until their merger in 1834. Adolfsturm, 58 m keep built mid-14th century, is landmark; the 3.9 ha castle grounds include Roman bath remains, medieval buildings and castle church. Old town contains Gothic Liebfrauenkirche, preserved walls and towers; Judengasse Mikwe dating around 1260 is about 25 m deep and an exceptional medieval Jewish ritual bath. Hero image: Friedberg Hessen - Burg Friedberg Adolfsturm.JPG, Harald Gärtner, Wikimedia Commons, CC BY-SA 3.0. Official city tourism and Hessian castle authority sources linked in record."
+    },
+    {
+      "id": "de-bad-nauheim",
+      "name": "Bad Nauheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-nauheim",
+      "source_file": "seo-pages/places/germany/bad-nauheim.js",
+      "coordinates": {
+        "lat": 50.3673,
+        "lon": 8.7448
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Nauheim",
+        "de": "Bad Nauheim",
+        "en": "Bad Nauheim",
+        "es": "Bad Nauheim",
+        "fr": "Bad Nauheim",
+        "it": "Bad Nauheim",
+        "nl": "Bad Nauheim"
+      },
+      "aliases": [
+        "Bad Nauheim, Hesse, Germany",
+        "Bad Nauheim, Wetteraukreis",
+        "Bad Nauheim spa town"
+      ],
+      "sources": [
+        "https://www.bad-nauheim.de/de/lebenswert/stadtinfo-geschichte/jugendstil",
+        "https://www.bad-nauheim.de/de/erlebnisreich/sehenswertes/sprudelhof-kuranlage-jugendstil",
+        "https://www.bad-nauheim.de/de/lebenswert/stadtinfo-geschichte/geschichte-bad-nauheim",
+        "https://www.bad-nauheim.de/en/discover/sights-and-special-places/market-square-and-old-town-hall",
+        "https://commons.wikimedia.org/wiki/File:Sprudelhof_Bad_Nauheim_(01).jpg"
+      ],
+      "official_sources": [
+        "https://www.bad-nauheim.de/de/lebenswert/stadtinfo-geschichte/jugendstil",
+        "https://www.bad-nauheim.de/de/erlebnisreich/sehenswertes/sprudelhof-kuranlage-jugendstil",
+        "https://www.bad-nauheim.de/de/lebenswert/stadtinfo-geschichte/geschichte-bad-nauheim",
+        "https://www.bad-nauheim.de/en/discover/sights-and-special-places/market-square-and-old-town-hall"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sprudelhof_Bad_Nauheim_%2801%29.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sprudelhof_Bad_Nauheim_(01).jpg",
+        "author": "Hydro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_from": "seo_sequence_1801",
+      "editorial_summary": "Bad Nauheim is a renowned Hessian spa town shaped by salt extraction and mineral springs. Celtic salt-making is attested in the 5th century BC and the Frankish settlement Niwiheim around 900 AD. It became a prestigious spa in the 19th century, receiving the prefix Bad in 1869. The Sprudelhof, built 1905–1911 under architect Wilhelm Jost, is a remarkable Art Nouveau ensemble of six bathhouses, decorated courtyards, fountains and original bathing cubicles; the historic spa quarter also includes the Kurpark and Trinkkuranlage.",
+      "editorial_notes": "Bad Nauheim city landing page in Wetteraukreis, Hesse; distinct from Friedberg, its county seat. Representative map focus Sprudelhof / historic spa district: 50.3673, 8.7448, zoom 17. Editorial highlights Celtic salt extraction in the 5th century BC, Niwiheim documented around 900, healing brine spa status and prefix Bad from 1869, and Sprudelhof Art Nouveau complex designed by Wilhelm Jost and built 1905–1911 with six bathhouses and 265 original bathing cubicles per official city pages. Hero photo: Sprudelhof Bad Nauheim (01).jpg, Hydro, Wikimedia Commons CC BY-SA 4.0. Global city destination; not a landmark child. Official sources linked."
     }
   ],
-  "version": 1310
+  "version": 1311
 }
