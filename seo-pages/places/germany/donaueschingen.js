@@ -10,7 +10,7 @@ const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_CZ",
     "region": "Bádensko-Württembersko",
@@ -111,7 +111,7 @@ const T=const T={
     "fact": "Eschingen è documentata nell’889; Donaueschingen ottenne i diritti di città nel 1810.",
     "imageAlt": "Storico castello dei Fürstenberg a Donaueschingen",
     "back": "Torna in Germania",
-    "story": "Donaueschingen è celebre come origine simbolica del Danubio, ma la sua storia è anche quella di una residenza principesca nel paesaggio della Baar. Eschingen compare nei documenti già nell’889; la sua importanza crebbe quando il principe Josef Wilhelm Ernst von Fürstenberg trasferì qui la residenza da Stühlingen nel 1723. Donaueschingen divenne il centro del principato Fürstenberg, ma ricevette i diritti cittadini soltanto nel 1810. Nel parco del castello, tra la chiesa di San Giovanni e il palazzo, si trova la famosa Donauquelle, una sorgente carsica elegantemente racchiusa. La sua atmosfera tranquilla invita a scoprire la città con calma."
+    "story": "Donaueschingen è celebre come origine simbolica del Danubio, ma la sua storia è anche quella di una residenza principesca nel paesaggio della Baar. Eschingen compare nei documenti già nell’889; la sua importanza crebbe quando il principe Josef Wilhelm Ernst von Fürstenberg trasferì qui la residenza da Stühlingen nel 1723. Donaueschingen divenne il centro del principato Fürstenberg, ma ricevette i diritti cittadini soltanto nel 1810. Nel parco del castello, tra la chiesa di San Giovanni e il palazzo, si trova la famosa Donauquelle, una sorgente carsica elegantemente racchiusa. La sua atmosfera tranquilla invita a scoprire la città con calma. La città conserva così un legame speciale con il grande fiume europeo."
   },
   "nl": {
     "locale": "nl_NL",
