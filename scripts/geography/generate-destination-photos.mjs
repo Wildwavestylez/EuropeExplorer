@@ -8,7 +8,15 @@ const OUTPUT_PATH=path.join(ROOT,"data/geography/destination-photos.json");
 const registry=JSON.parse(fs.readFileSync(REGISTRY_PATH,"utf8"));
 const photos={};
 
-function photoObject(source){
+function photoObject(source,sourcePath){
+ const jsonImport=/import\\s+page\\s+from\\s+["']([^"']+\\.json)["']\\s+with\\s+\\{\\s*type:\\s*["']json["']\\s*\\}/m.exec(source);
+ if(jsonImport){
+  const pagePath=path.resolve(path.dirname(sourcePath),jsonImport[1]);
+  if(pagePath.startsWith(ROOT+path.sep)&&fs.existsSync(pagePath)){
+   const page=JSON.parse(fs.readFileSync(pagePath,"utf8"));
+   if(page.photo)return page.photo;
+  }
+ }
  const marker=/(?:const|let)\s+PHOTO\s*=\s*\{/m.exec(source);
  if(!marker)return null;
  const start=marker.index+marker[0].lastIndexOf("{");
@@ -50,7 +58,7 @@ for(const destination of registry.destinations||[]){
  if(destination.record_status!=="active"||!["source_implemented","published"].includes(destination.publication_status)||!destination.source_file)continue;
  const sourcePath=path.resolve(ROOT,destination.source_file);
  if(!sourcePath.startsWith(ROOT+path.sep)||!fs.existsSync(sourcePath))continue;
- const photo=photoObject(fs.readFileSync(sourcePath,"utf8"));
+ const photo=photoObject(fs.readFileSync(sourcePath,"utf8"),sourcePath);
  if(isReusablePhoto(photo))photos[destination.id]=photo;
 }
 const output=JSON.stringify({photos},null,2)+"\n";
