@@ -765,6 +765,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/filderstadt.js', slug: '/places/germany/filderstadt', name: 'Filderstadt', lat: '48.680261', lon: '9.218619', mapLat: '48.680261', mapLon: '9.218619', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'germany/bad-schwalbach.js', slug: '/places/germany/bad-schwalbach', name: 'Bad Schwalbach', lat: '50.1414', lon: '8.0718', mapLat: '50.1414', mapLon: '8.0718', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/taunusstein.js', slug: '/places/germany/taunusstein', name: 'Taunusstein', lat: '50.14993', lon: '8.15206', mapLat: '50.14993', mapLon: '8.15206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
 
