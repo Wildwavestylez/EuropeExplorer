@@ -47,3 +47,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Jánošíkove diery
 - Oravský hrad
 - Drevený kostol Všetkých svätých
+- Roháče a Roháčske plesá (jedna SEO stránka)
+- Liptovská Mara
