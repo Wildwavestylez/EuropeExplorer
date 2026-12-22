@@ -1694,7 +1694,7 @@ První společně potvrzené destinace v pořadí výroby:
 1687. Schorndorf – největší město Rems-Murr-Kreis, historické město s hrázděným centrem a významnou regionální funkcí — HOTOVO
 1688. Backnang – druhé největší město Rems-Murr-Kreis, historické a průmyslové centrum v údolí Murr — PSČ
 1689. Schwäbisch Hall – Kreisstadt a největší město Landkreis Schwäbisch Hall, historické centrum na Kocheru s mimořádně zachovalým středověkým jádrem a gotickým kostelem sv. Michala — HOTOVO
-1690. Crailsheim – druhé největší město okresu, významné regionální a železniční centrum na Jagstu s historickým městským jádrem
+1690. Crailsheim – druhé největší město okresu, významné regionální a železniční centrum na Jagstu s historickým městským jádrem — HOTOVO
 1691. Gaildorf – třetí největší město okresu, historické centrum v údolí Kocheru a tradiční správní i kulturní středisko Limpurger Land — PSČ
 1692. Stuttgart – samostatný Stadtkreis a hlavní město Baden-Württembergu, významné kulturní, hospodářské a dopravní centrum s historickým jádrem, Schlossplatzem a státními muzei
 1693. Heidenheim an der Brenz – Kreisstadt Landkreis Heidenheim, největší město okresu a významné průmyslové, kulturní i správní centrum na východním okraji Švábské Alby
