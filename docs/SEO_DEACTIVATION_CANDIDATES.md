@@ -71,3 +71,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Římské město Carnuntum
 - Vodní dílo Gabčíkovo
 - Veľký Meder
+- Kolárovo
+- Štúrovo
