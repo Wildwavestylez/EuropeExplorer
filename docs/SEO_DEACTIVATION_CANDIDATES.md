@@ -36,3 +36,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Lednica
 - Manínska tiesňava
 - Rájec
+- Budatínsky hrad (v PSČ vrstvě dostane podrobný popis, otevírací dobu a případné informace o vstupenkách)
+- Hrad Lietava (v PSČ vrstvě dostane podrobný popis, otevírací dobu a případné informace o vstupenkách)
+- Rajecké Teplice (v PSČ vrstvě dostanou podrobný popis, otevírací dobu a případné informace o vstupenkách)
