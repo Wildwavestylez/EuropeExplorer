@@ -62,3 +62,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Muránska planina
 - Vigľašský zámok
 - Špania Dolina
+- Kláštor Bzovík
+- Nová Baňa
+- Kremnica (v PSČ vrstvě dostane každé muzeum vlastní PIN na mapě)
