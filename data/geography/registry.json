@@ -1,5 +1,5 @@
 {
-  "registry_version": 1310,
+  "registry_version": 1311,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60649,6 +60649,56 @@
         "https://commons.wikimedia.org/wiki/File:Hohentwiel_Baden-W..jpg"
       ],
       "editorial_notes": "Samostatná globální městská destinace, druhé největší město Landkreis Konstanz. Singen leží mezi Bodamským jezerem a vulkanickou krajinou Hegau pod Hohentwiel (686 m). Místní turistický portál uvádí historii pevnosti od roku 914; později byla rezidencí švábských vévodů a württemberskou zemskou pevností, dnes patří k největším německým pevnostním zříceninám. Výhled z vrcholu na Hegau, Bodamské jezero a Alpy. Město je regionálním hospodářským, kulturním a dopravním centrem. Reprezentativní mapový bod: centrum Singen 47.7596,8.8400, zoom 16. Hero fotografie Hohentwiel Baden-W..jpg, autor Kauk0r, CC BY-SA 3.0. Zdroje: oficiální Singen Tourismus; Wikimedia Commons."
+    },
+    {
+      "id": "de-radolfzell-am-bodensee",
+      "name": "Radolfzell am Bodensee",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/radolfzell-am-bodensee",
+      "source_file": "seo-pages/places/germany/radolfzell-am-bodensee.js",
+      "coordinates": {
+        "lat": 47.7376,
+        "lon": 8.9692
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radolfzell am Bodensee",
+        "de": "Radolfzell am Bodensee",
+        "en": "Radolfzell am Bodensee",
+        "es": "Radolfzell am Bodensee",
+        "fr": "Radolfzell am Bodensee",
+        "it": "Radolfzell am Bodensee",
+        "nl": "Radolfzell am Bodensee"
+      },
+      "aliases": [
+        "Radolfzell",
+        "Radolfzell am Bodensee",
+        "Radolfzell, Baden-Württemberg",
+        "Radolfzell, Germany"
+      ],
+      "sources": [
+        "https://www.radolfzell-tourismus.de/en/poi/detail/radolfzell-am-bodensee-c06d3d5662",
+        "https://www.radolfzell-tourismus.de/en/poi/detail/old-town-of-radolfzell-on-lake-constance-f9e4831040",
+        "https://www.radolfzell-tourismus.de/en/insights/the-mettnau",
+        "https://commons.wikimedia.org/wiki/File:Radolfzell_M%C3%BCnster_Unserer_Lieben_Frau_Turm_1.JPG"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, třetí největší město u Bodamského jezera a město Landkreis Konstanz. Radolfzell am Bodensee založil roku 826 biskup Radolf z Verony jako Cella Ratoldi na pozemcích kláštera Reichenau; tržní místo kolem 1100, městská práva 1267. Münster Unserer Lieben Frau je pozdně gotický, věž vysoká 82 m. Hausherrenfest navazuje na poutní tradici spojenou s relikviemi Theoponta, Senesia a Zena. Poloostrov Mettnau s přírodní rezervací vyhlášenou 1938 (140 ha) chrání mokřady a vodní ptactvo; dlouhá jezerní promenáda, historické centrum a lázeňské zázemí METTNAU. Mapový bod u Münsteru: 47.7376,8.9692, zoom 17. Hero photo: Radolfzell Münster Unserer Lieben Frau Turm 1.JPG, author Zairon, CC BY-SA 3.0. Zdroje: Radolfzell Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1300
