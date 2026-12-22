@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org',SLUG='/places/germany/hofheim-am-taunus',ID='de-hofheim-am-taunus'
 const CENTER={lat:'50.0906',lon:'8.4494',zoom:'17'},LANGS=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Hofheim_Taunus_Stadt_5857.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Hofheim_Taunus_Stadt_5857.jpg',author:'Jerry Fischer',license:'GFDL 1.2+',licenseUrl:'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Hofheim_Taunus_Stadt_5857.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Hofheim_Taunus_Stadt_5857.jpg',author:'Jerry Fischer',license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0/'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const T={
   "cs": {
