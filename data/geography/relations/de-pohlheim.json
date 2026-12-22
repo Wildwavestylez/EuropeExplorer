@@ -5,15 +5,23 @@
       {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/cs/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 8
       },
       {
+        "id": "de-wetzlar",
+        "name": "Wetzlar",
+        "route": "/places/germany/wetzlar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-nauheim",
         "name": "Bad Nauheim",
-        "route": "/cs/places/germany/bad-nauheim",
+        "route": "/places/germany/bad-nauheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 17
@@ -21,7 +29,7 @@
       {
         "id": "de-friedberg-hessen",
         "name": "Friedberg (Hessen)",
-        "route": "/cs/places/germany/friedberg-hessen",
+        "route": "/places/germany/friedberg-hessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -29,7 +37,7 @@
       {
         "id": "de-bad-homburg-vor-der-hoehe",
         "name": "Bad Homburg vor der Höhe",
-        "route": "/cs/places/germany/bad-homburg-vor-der-hoehe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 33
@@ -37,7 +45,7 @@
       {
         "id": "de-oberursel-taunus",
         "name": "Oberursel (Taunus)",
-        "route": "/cs/places/germany/oberursel-taunus",
+        "route": "/places/germany/oberursel-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 37
@@ -45,7 +53,7 @@
       {
         "id": "de-kronberg-im-taunus",
         "name": "Kronberg im Taunus",
-        "route": "/cs/places/germany/kronberg-im-taunus",
+        "route": "/places/germany/kronberg-im-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
@@ -53,33 +61,33 @@
       {
         "id": "de-maintal",
         "name": "Maintal",
-        "route": "/cs/places/germany/maintal",
+        "route": "/places/germany/maintal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "de-eschborn",
-        "name": "Eschborn",
-        "route": "/cs/places/germany/eschborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "de": [
       {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/de/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 8
       },
       {
+        "id": "de-wetzlar",
+        "name": "Wetzlar",
+        "route": "/places/germany/wetzlar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-nauheim",
         "name": "Bad Nauheim",
-        "route": "/de/places/germany/bad-nauheim",
+        "route": "/places/germany/bad-nauheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 17
@@ -87,7 +95,7 @@
       {
         "id": "de-friedberg-hessen",
         "name": "Friedberg (Hessen)",
-        "route": "/de/places/germany/friedberg-hessen",
+        "route": "/places/germany/friedberg-hessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -95,7 +103,7 @@
       {
         "id": "de-bad-homburg-vor-der-hoehe",
         "name": "Bad Homburg vor der Höhe",
-        "route": "/de/places/germany/bad-homburg-vor-der-hoehe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 33
@@ -103,7 +111,7 @@
       {
         "id": "de-oberursel-taunus",
         "name": "Oberursel (Taunus)",
-        "route": "/de/places/germany/oberursel-taunus",
+        "route": "/places/germany/oberursel-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 37
@@ -111,7 +119,7 @@
       {
         "id": "de-kronberg-im-taunus",
         "name": "Kronberg im Taunus",
-        "route": "/de/places/germany/kronberg-im-taunus",
+        "route": "/places/germany/kronberg-im-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
@@ -119,33 +127,33 @@
       {
         "id": "de-maintal",
         "name": "Maintal",
-        "route": "/de/places/germany/maintal",
+        "route": "/places/germany/maintal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "de-eschborn",
-        "name": "Eschborn",
-        "route": "/de/places/germany/eschborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "en": [
       {
         "id": "de-giessen",
         "name": "Giessen",
-        "route": "/en/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 8
       },
       {
+        "id": "de-wetzlar",
+        "name": "Wetzlar",
+        "route": "/places/germany/wetzlar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-nauheim",
         "name": "Bad Nauheim",
-        "route": "/en/places/germany/bad-nauheim",
+        "route": "/places/germany/bad-nauheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 17
@@ -153,7 +161,7 @@
       {
         "id": "de-friedberg-hessen",
         "name": "Friedberg (Hesse)",
-        "route": "/en/places/germany/friedberg-hessen",
+        "route": "/places/germany/friedberg-hessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -161,7 +169,7 @@
       {
         "id": "de-bad-homburg-vor-der-hoehe",
         "name": "Bad Homburg vor der Höhe",
-        "route": "/en/places/germany/bad-homburg-vor-der-hoehe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 33
@@ -169,7 +177,7 @@
       {
         "id": "de-oberursel-taunus",
         "name": "Oberursel (Taunus)",
-        "route": "/en/places/germany/oberursel-taunus",
+        "route": "/places/germany/oberursel-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 37
@@ -177,7 +185,7 @@
       {
         "id": "de-kronberg-im-taunus",
         "name": "Kronberg im Taunus",
-        "route": "/en/places/germany/kronberg-im-taunus",
+        "route": "/places/germany/kronberg-im-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
@@ -185,33 +193,33 @@
       {
         "id": "de-maintal",
         "name": "Maintal",
-        "route": "/en/places/germany/maintal",
+        "route": "/places/germany/maintal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "de-eschborn",
-        "name": "Eschborn",
-        "route": "/en/places/germany/eschborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "es": [
       {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/es/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 8
       },
       {
+        "id": "de-wetzlar",
+        "name": "Wetzlar",
+        "route": "/places/germany/wetzlar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-nauheim",
         "name": "Bad Nauheim",
-        "route": "/es/places/germany/bad-nauheim",
+        "route": "/places/germany/bad-nauheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 17
@@ -219,7 +227,7 @@
       {
         "id": "de-friedberg-hessen",
         "name": "Friedberg (Hesse)",
-        "route": "/es/places/germany/friedberg-hessen",
+        "route": "/places/germany/friedberg-hessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -227,7 +235,7 @@
       {
         "id": "de-bad-homburg-vor-der-hoehe",
         "name": "Bad Homburg vor der Höhe",
-        "route": "/es/places/germany/bad-homburg-vor-der-hoehe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 33
@@ -235,7 +243,7 @@
       {
         "id": "de-oberursel-taunus",
         "name": "Oberursel (Taunus)",
-        "route": "/es/places/germany/oberursel-taunus",
+        "route": "/places/germany/oberursel-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 37
@@ -243,7 +251,7 @@
       {
         "id": "de-kronberg-im-taunus",
         "name": "Kronberg im Taunus",
-        "route": "/es/places/germany/kronberg-im-taunus",
+        "route": "/places/germany/kronberg-im-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
@@ -251,33 +259,33 @@
       {
         "id": "de-maintal",
         "name": "Maintal",
-        "route": "/es/places/germany/maintal",
+        "route": "/places/germany/maintal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "de-eschborn",
-        "name": "Eschborn",
-        "route": "/es/places/germany/eschborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "fr": [
       {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/fr/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 8
       },
       {
+        "id": "de-wetzlar",
+        "name": "Wetzlar",
+        "route": "/places/germany/wetzlar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-nauheim",
         "name": "Bad Nauheim",
-        "route": "/fr/places/germany/bad-nauheim",
+        "route": "/places/germany/bad-nauheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 17
@@ -285,7 +293,7 @@
       {
         "id": "de-friedberg-hessen",
         "name": "Friedberg (Hesse)",
-        "route": "/fr/places/germany/friedberg-hessen",
+        "route": "/places/germany/friedberg-hessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -293,7 +301,7 @@
       {
         "id": "de-bad-homburg-vor-der-hoehe",
         "name": "Bad Homburg vor der Höhe",
-        "route": "/fr/places/germany/bad-homburg-vor-der-hoehe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 33
@@ -301,7 +309,7 @@
       {
         "id": "de-oberursel-taunus",
         "name": "Oberursel (Taunus)",
-        "route": "/fr/places/germany/oberursel-taunus",
+        "route": "/places/germany/oberursel-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 37
@@ -309,7 +317,7 @@
       {
         "id": "de-kronberg-im-taunus",
         "name": "Kronberg im Taunus",
-        "route": "/fr/places/germany/kronberg-im-taunus",
+        "route": "/places/germany/kronberg-im-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
@@ -317,33 +325,33 @@
       {
         "id": "de-maintal",
         "name": "Maintal",
-        "route": "/fr/places/germany/maintal",
+        "route": "/places/germany/maintal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "de-eschborn",
-        "name": "Eschborn",
-        "route": "/fr/places/germany/eschborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "it": [
       {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/it/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 8
       },
       {
+        "id": "de-wetzlar",
+        "name": "Wetzlar",
+        "route": "/places/germany/wetzlar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-nauheim",
         "name": "Bad Nauheim",
-        "route": "/it/places/germany/bad-nauheim",
+        "route": "/places/germany/bad-nauheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 17
@@ -351,7 +359,7 @@
       {
         "id": "de-friedberg-hessen",
         "name": "Friedberg (Assia)",
-        "route": "/it/places/germany/friedberg-hessen",
+        "route": "/places/germany/friedberg-hessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -359,7 +367,7 @@
       {
         "id": "de-bad-homburg-vor-der-hoehe",
         "name": "Bad Homburg vor der Höhe",
-        "route": "/it/places/germany/bad-homburg-vor-der-hoehe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 33
@@ -367,7 +375,7 @@
       {
         "id": "de-oberursel-taunus",
         "name": "Oberursel (Taunus)",
-        "route": "/it/places/germany/oberursel-taunus",
+        "route": "/places/germany/oberursel-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 37
@@ -375,7 +383,7 @@
       {
         "id": "de-kronberg-im-taunus",
         "name": "Kronberg im Taunus",
-        "route": "/it/places/germany/kronberg-im-taunus",
+        "route": "/places/germany/kronberg-im-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
@@ -383,33 +391,33 @@
       {
         "id": "de-maintal",
         "name": "Maintal",
-        "route": "/it/places/germany/maintal",
+        "route": "/places/germany/maintal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "de-eschborn",
-        "name": "Eschborn",
-        "route": "/it/places/germany/eschborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ],
     "nl": [
       {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/nl/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 8
       },
       {
+        "id": "de-wetzlar",
+        "name": "Wetzlar",
+        "route": "/places/germany/wetzlar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-nauheim",
         "name": "Bad Nauheim",
-        "route": "/nl/places/germany/bad-nauheim",
+        "route": "/places/germany/bad-nauheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 17
@@ -417,7 +425,7 @@
       {
         "id": "de-friedberg-hessen",
         "name": "Friedberg (Hessen)",
-        "route": "/nl/places/germany/friedberg-hessen",
+        "route": "/places/germany/friedberg-hessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -425,7 +433,7 @@
       {
         "id": "de-bad-homburg-vor-der-hoehe",
         "name": "Bad Homburg vor der Höhe",
-        "route": "/nl/places/germany/bad-homburg-vor-der-hoehe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 33
@@ -433,7 +441,7 @@
       {
         "id": "de-oberursel-taunus",
         "name": "Oberursel (Taunus)",
-        "route": "/nl/places/germany/oberursel-taunus",
+        "route": "/places/germany/oberursel-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 37
@@ -441,7 +449,7 @@
       {
         "id": "de-kronberg-im-taunus",
         "name": "Kronberg im Taunus",
-        "route": "/nl/places/germany/kronberg-im-taunus",
+        "route": "/places/germany/kronberg-im-taunus",
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
@@ -449,18 +457,10 @@
       {
         "id": "de-maintal",
         "name": "Maintal",
-        "route": "/nl/places/germany/maintal",
+        "route": "/places/germany/maintal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "de-eschborn",
-        "name": "Eschborn",
-        "route": "/nl/places/germany/eschborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
       }
     ]
   }
