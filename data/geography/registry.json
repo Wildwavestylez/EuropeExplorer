@@ -1,5 +1,5 @@
 {
-  "registry_version": 1316,
+  "registry_version": 1317,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61124,6 +61124,63 @@
         "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/",
         "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/willkommen-in-vs/highlights-in-vs/",
         "https://www.villingen-schwenningen.de/tourismus-erleben/vs-erleben/sehenswuerdigkeiten/stadtbezirk-villingen/"
+      ]
+    },
+    {
+      "id": "de-donaueschingen",
+      "name": "Donaueschingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/donaueschingen",
+      "source_file": "seo-pages/places/germany/donaueschingen.js",
+      "coordinates": {
+        "lat": 47.952,
+        "lon": 8.5032
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Donaueschingen",
+        "de": "Donaueschingen",
+        "en": "Donaueschingen",
+        "es": "Donaueschingen",
+        "fr": "Donaueschingen",
+        "it": "Donaueschingen",
+        "nl": "Donaueschingen"
+      },
+      "aliases": [
+        "Donaueschingen",
+        "Donaueschingen, Baden-Württemberg",
+        "Donaueschingen, Germany"
+      ],
+      "sources": [
+        "https://www.donaueschingen.de/historisches",
+        "https://www.donaueschingen.de/donauquelle",
+        "https://en.deutsche-donau.de/staedte-orte/donaueschingen/",
+        "https://lgrbwissen.lgrb-bw.de/geotourismus/quellen/karstquellen/donauquelle-donaueschingen",
+        "https://commons.wikimedia.org/wiki/File:Donaueschingen-Schloss-2003-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, druhé největší město Schwarzwald-Baar-Kreis, známé historickou Donauquelle jako symbolickým pramenem Dunaje a bývalou rezidencí Fürstenbergů. Eschingen doloženo roku 889; kníže Josef Wilhelm Ernst přesunul rezidenci ze Stühlingenu roku 1723; městská práva 1810. Donauquelle mezi kostelem St. Johann a zámkem, dnešní úprava 1875, socha Matky Baar od Adolfa Heera 1895. Breg a Brigach se spojují východně od města; Donauquelle je krasový pramen a historický symbol pramene Dunaje. Hero image Fürstenbergisches Schloss, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Mapové centrum 47.9520, 8.5032 zoom 16.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.donaueschingen.de/historisches",
+        "https://www.donaueschingen.de/donauquelle",
+        "https://en.deutsche-donau.de/staedte-orte/donaueschingen/",
+        "https://lgrbwissen.lgrb-bw.de/geotourismus/quellen/karstquellen/donauquelle-donaueschingen"
       ]
     }
   ],
