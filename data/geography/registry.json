@@ -1,5 +1,5 @@
 {
-  "registry_version": 1320,
+  "registry_version": 1321,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61530,6 +61530,51 @@
       ],
       "created_from": "seo_sequence_1749",
       "editorial_notes": "Druhé největší město Landkreis Karlsruhe, historické město na řece Alb jižně od Karlsruhe a severní vstup do Schwarzwaldu. Městská práva získalo pravděpodobně roku 1192; po převzetí města bádenskými markrabaty v roce 1219 vznikl hrad, jehož středověká věž se zachovala v dnešním zámku. Renesanční zámek kolem roku 1600 byl roku 1689 vypálen francouzskými vojsky. Markraběnka Sibylla Augusta zahájila v roce 1727 jeho barokní obnovu, kterou vedl dvorní architekt Johann Michael Ludwig Rohrer. Bývalá zámecká kaple s freskou Cosmy Damiana Asama je dnes Asamsaal, známý koncertní sál. Zámek přešel roku 1912 do vlastnictví města a hostí muzeum i kulturní program. Historické centrum zahrnuje hrázděné domy, kašny a kostel sv. Martina; 26 zastávek historické procházky. Reprezentativní mapový bod Schloss/Altstadt: 48.9404, 8.4058, zoom 16. Hero fotografie Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg. Zdroje: https://www.ettlingen.de/erleben ; https://www.ettlingen.de/erleben/kultur/museum/uebersicht+dauerausstellungen/schlossgeschichte ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten/rundgaenge/historischer+rundgang ; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg."
+    },
+    {
+      "id": "de-pforzheim",
+      "name": "Pforzheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pforzheim",
+      "source_file": "seo-pages/places/germany/pforzheim.js",
+      "coordinates": {
+        "lat": 48.8925,
+        "lon": 8.703
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pforzheim",
+        "de": "Pforzheim",
+        "en": "Pforzheim",
+        "es": "Pforzheim",
+        "fr": "Pforzheim",
+        "it": "Pforzheim",
+        "nl": "Pforzheim"
+      },
+      "aliases": [
+        "Pforzheim",
+        "Pforzheim, Baden-Württemberg",
+        "Pforzheim, Germany",
+        "Goldstadt Pforzheim"
+      ],
+      "created_from": "seo_sequence_1751",
+      "editorial_notes": "Samostatná významná městská destinace na soutoku Enz, Nagold a Würm, s římskou osadou Portus doloženou od 1. století n. l. Pforzheim se stal bádenskou rezidenční a obchodní lokalitou; šperkařská a hodinářská průmyslová tradice začala roku 1767 manufakturou markraběte Karla Fridricha. Město známé jako Goldstadt – Zlaté město – má Schmuckmuseum v Reuchlinhausu s přibližně 2 000 exponáty šperkařského umění z pěti tisíciletí. Spojeno s humanistou Johannesem Reuchlinem, obnovou po zničení v únoru 1945 a severním Schwarzwaldem; výchozí bod dálkových stezek Westweg, Mittelweg a Ostweg. Reprezentativní mapový bod historického centra/Schlosskirche St. Michael: 48.8925, 8.7030, zoom 16. Hero fotografie: Pforzheim church.jpg, Michael Hild, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg. Zdroje: https://www.visit-pforzheim.de/kultur-und-museen/geschichte ; https://www.visit-pforzheim.de/schmuck-und-design ; https://www.schmuckmuseum.de/en/index.html ; https://www.pforzheim.de/en/tourism.html ; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg."
     }
   ],
   "version": 1301
