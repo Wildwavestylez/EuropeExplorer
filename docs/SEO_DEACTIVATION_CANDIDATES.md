@@ -21,5 +21,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Dobrá Voda
 - Mohyla Milana Rastislava Štefánika
 - Šaštín-Stráže
-- Smolenice – zámek
-- Jeskyně Driny
+- Smolenice – zámek a jeskyně Driny (jedna SEO stránka; v PSČ vrstvě dostane každé místo vlastní prostor)
+- Hrad Čachtice
+- Sĺňava
