@@ -33,3 +33,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Svätý Jur
 - Hrad Červený Kameň
 - Hrad Vršatec
+- Hrad Lednica
