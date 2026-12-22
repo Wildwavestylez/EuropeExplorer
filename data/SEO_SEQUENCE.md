@@ -1796,7 +1796,7 @@ První společně potvrzené destinace v pořadí výroby:
 1789. Bruchköbel – třetí největší město Main-Kinzig-Kreis, historické centrum s hrázděnými domy, starou radnicí a příjemným městským prostředím v blízkosti Hanau — PSČ
 1790. Hanau – samostatné statutární město v Regierungsbezirk Darmstadt, město bratří Grimmů s historickým centrem, zámkem Philippsruhe, kulturními památkami a polohou na Mohanu — HOTOVO
 1791. Offenbach am Main – samostatné statutární město v Regierungsbezirk Darmstadt, kreativní a průmyslové centrum s tradicí kožedělnictví, zámkem Isenburg, muzei a nábřežím Mohanu — HOTOVO
-1792. Erbach – Kreisstadt Odenwaldkreis, historické město s barokním zámkem Erbach, zámeckým areálem a muzeem slonoviny v srdci Odenwaldu
+1792. Erbach – Kreisstadt Odenwaldkreis, historické město s barokním zámkem Erbach, zámeckým areálem a muzeem slonoviny v srdci Odenwaldu — HOTOVO
 1793. Michelstadt – největší město Odenwaldkreis, proslulé malebným hrázděným starým městem, historickou radnicí z 15. století a tradičním trhem
 1794. Bad König – třetí významné město Odenwaldkreis, lázeňské a rekreační centrum s termálními prameny, lázeňským parkem a zeleným okolím Odenwaldu — PSČ
 1795. Dietzenbach – Kreisstadt Landkreis Offenbach, moderní správní a regionální centrum s historickým jádrem, městskými parky a dobrou dostupností do frankfurtské metropolitní oblasti
