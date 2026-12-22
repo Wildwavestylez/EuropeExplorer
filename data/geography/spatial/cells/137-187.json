@@ -347,6 +347,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-bad-krozingen",
+      "name": "Bad Krozingen",
+      "route": "/places/germany/bad-krozingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.924,
+        "lon": 7.692
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Krozingen",
+        "de": "Bad Krozingen",
+        "en": "Bad Krozingen",
+        "es": "Bad Krozingen",
+        "fr": "Bad Krozingen",
+        "it": "Bad Krozingen",
+        "nl": "Bad Krozingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-freiburg-im-breisgau",
+      "name": "Freiburg im Breisgau",
+      "route": "/places/germany/freiburg-im-breisgau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.9957,
+        "lon": 7.8529
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freiburg im Breisgau",
+        "de": "Freiburg im Breisgau",
+        "en": "Freiburg im Breisgau",
+        "es": "Friburgo de Brisgovia",
+        "fr": "Fribourg-en-Brisgau",
+        "it": "Friburgo in Brisgovia",
+        "nl": "Freiburg im Breisgau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

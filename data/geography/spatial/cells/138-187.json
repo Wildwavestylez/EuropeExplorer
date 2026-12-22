@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-187",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "de-emmendingen",
+      "name": "Emmendingen",
+      "route": "/places/germany/emmendingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.12022,
+        "lon": 7.84983
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Emmendingen",
+        "de": "Emmendingen",
+        "en": "Emmendingen",
+        "es": "Emmendingen",
+        "fr": "Emmendingen",
+        "it": "Emmendingen",
+        "nl": "Emmendingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
