@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-homburg-vor-der-hoehe",
+      "name": "Bad Homburg vor der Höhe",
+      "route": "/places/germany/bad-homburg-vor-der-hoehe",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2277,
+        "lon": 8.61
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Homburg vor der Höhe",
+        "de": "Bad Homburg vor der Höhe",
+        "en": "Bad Homburg vor der Höhe",
+        "es": "Bad Homburg vor der Höhe",
+        "fr": "Bad Homburg vor der Höhe",
+        "it": "Bad Homburg vor der Höhe",
+        "nl": "Bad Homburg vor der Höhe"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-frankfurt-am-main",
       "name": "Frankfurt am Main",
       "route": "/places/germany/frankfurt-am-main",
@@ -34,6 +65,37 @@
         "fr": "Francfort-sur-le-Main",
         "it": "Francoforte sul Meno",
         "nl": "Frankfurt am Main"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-oberursel-taunus",
+      "name": "Oberursel (Taunus)",
+      "route": "/places/germany/oberursel-taunus",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2031,
+        "lon": 8.5746
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberursel (Taunus)",
+        "de": "Oberursel (Taunus)",
+        "en": "Oberursel (Taunus)",
+        "es": "Oberursel (Taunus)",
+        "fr": "Oberursel (Taunus)",
+        "it": "Oberursel (Taunus)",
+        "nl": "Oberursel (Taunus)"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
