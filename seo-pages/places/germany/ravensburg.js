@@ -94,7 +94,7 @@ const T={
     "fact": "Ravensburg devint ville libre d’Empire en 1276 et fut un centre commercial majeur de Souabe aux XIVe et XVe siècles.",
     "imageAlt": "Ravensburg historique et la tour Mehlsack dominant les toits de la vieille ville",
     "back": "Retour en Allemagne",
-    "story": "Ravensburg se développa à partir du XIe siècle au pied d’un château qui fut le siège ancestral de la famille des Welfs. Située au carrefour de grandes routes commerciales, la localité obtint tôt le droit de marché et devint ville libre d’Empire en 1276. Aux XIVe et XVe siècles, elle comptait parmi les principaux centres marchands de Souabe. Les négociants vendaient du lin, des textiles et du papier, et entretenaient des relations dans toute l’Europe, jusqu’en Espagne et aux Pays-Bas. Cette prospérité se lit encore dans les maisons bourgeoises et les édifices publics du centre ancien. Plus d’une douzaine de tours et de portes lui ont valu le surnom de ville des tours et des portes."
+    "story": "Ravensburg se développa à partir du XIe siècle au pied d’un château qui fut le siège ancestral de la famille des Welfs. Située au carrefour de grandes routes commerciales, la localité obtint tôt le droit de marché et devint ville libre d’Empire en 1276. Aux XIVe et XVe siècles, elle comptait parmi les principaux centres marchands de Souabe. Les négociants vendaient du lin, des textiles et du papier, et entretenaient des relations dans toute l’Europe, jusqu’en Espagne et aux Pays-Bas. Cette prospérité se lit encore dans les maisons bourgeoises et les édifices publics du centre ancien. Plus d’une douzaine de tours et de portes lui ont valu le surnom de ville des tours et des portes. Les tours restent les témoins du passé."
   },
   "it": {
     "locale": "it_IT",
