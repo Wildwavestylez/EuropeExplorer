@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-calw",
+      "name": "Calw",
+      "route": "/places/germany/calw",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7143,
+        "lon": 8.7385
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Calw",
+        "de": "Calw",
+        "en": "Calw",
+        "es": "Calw",
+        "fr": "Calw",
+        "it": "Calw",
+        "nl": "Calw"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-ettlingen",
       "name": "Ettlingen",
       "route": "/places/germany/ettlingen",
