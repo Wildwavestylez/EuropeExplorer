@@ -1,5 +1,5 @@
 {
-  "registry_version": 1309,
+  "registry_version": 1310,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60599,6 +60599,56 @@
       ],
       "editorial_notes": "Samostatná městská destinace Konstanz, Kreisstadt a největší město Landkreis Konstanz, global discovery scope. Mapový bod v historickém centru u Münsterplatz, 47.6603,9.1750, zoom 17. Římské opevněné sídlo na dnešním Münsterhügel; jméno Constantia. Od 6. století do 1827 biskupské sídlo. Kostnický koncil 1414–1418, volba Martina V. papežem 1417. Historické staré město a katedrála Münster. Přístavní socha Imperia od Petera Lenka z roku 1993, výška 9 m, významný symbol města. Hero photo Konstanz Münster.jpg, Wikimedia Commons, author Elektroll, CC0 1.0. Zdroje: Stadt Konstanz Stadtgeschichte, Imperia; Konstanz Info Geschichte; Wikimedia Commons file page.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-singen-hohentwiel",
+      "name": "Singen (Hohentwiel)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/singen-hohentwiel",
+      "source_file": "seo-pages/places/germany/singen-hohentwiel.js",
+      "coordinates": {
+        "lat": 47.7596,
+        "lon": 8.84
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Singen (Hohentwiel)",
+        "de": "Singen (Hohentwiel)",
+        "en": "Singen (Hohentwiel)",
+        "es": "Singen (Hohentwiel)",
+        "fr": "Singen (Hohentwiel)",
+        "it": "Singen (Hohentwiel)",
+        "nl": "Singen (Hohentwiel)"
+      },
+      "aliases": [
+        "Singen",
+        "Singen am Hohentwiel",
+        "Singen, Baden-Württemberg",
+        "Singen, Germany"
+      ],
+      "sources": [
+        "https://erlebe.singen.de/",
+        "https://erlebe.singen.de/entdecken-erleben/hohentwiel-erleben",
+        "https://erlebe.singen.de/entdecken-erleben/hohentwiel-erleben/unbezwingbare-festung",
+        "https://commons.wikimedia.org/wiki/File:Hohentwiel_Baden-W..jpg"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, druhé největší město Landkreis Konstanz. Singen leží mezi Bodamským jezerem a vulkanickou krajinou Hegau pod Hohentwiel (686 m). Místní turistický portál uvádí historii pevnosti od roku 914; později byla rezidencí švábských vévodů a württemberskou zemskou pevností, dnes patří k největším německým pevnostním zříceninám. Výhled z vrcholu na Hegau, Bodamské jezero a Alpy. Město je regionálním hospodářským, kulturním a dopravním centrem. Reprezentativní mapový bod: centrum Singen 47.7596,8.8400, zoom 16. Hero fotografie Hohentwiel Baden-W..jpg, autor Kauk0r, CC BY-SA 3.0. Zdroje: oficiální Singen Tourismus; Wikimedia Commons."
     }
   ],
   "version": 1300
