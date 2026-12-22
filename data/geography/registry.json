@@ -1,7 +1,7 @@
 {
-  "registry_version": 1353,
+  "registry_version": 1354,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T22:00:00Z",
+  "updated_at": "2026-12-22T23:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -63707,7 +63707,71 @@
       "created_from": "seo_sequence_1803",
       "editorial_summary": "Hofheim am Taunus, district capital of Main-Taunus-Kreis in Hesse, sits between Frankfurt and Wiesbaden on the southern Taunus slopes. Its historic centre features the former town hall built in 1529, later given a half-timbered gable porch around 1900, and St Peter and Paul church. The Kapellenberg's Meisterturm, completed in 1929, has a 32 m viewing platform reached by 173 steps. Archaeological traces around Hochfeld reach back to the Palaeolithic, while the wooded landscape and views towards Frankfurt define the town's Taunus character.",
       "editorial_notes": "Hofheim am Taunus city landing page. Map focus on historic centre and St Peter and Paul: 50.0906, 8.4494, zoom 17. Official city history describes Palaeolithic settlement traces on Hochfeld, town hall built in 1529, church works beginning 1481, and Meisterturm rebuilt in steel and completed in 1929. Official excursion page states 173 steps and viewing platform at 32 m. Town seat of Main-Taunus-Kreis; global city destination, not a landmark child. Hero photo: Hofheim Taunus Stadt 5857.jpg, Jerry Fischer, Wikimedia Commons CC BY 3.0."
+    },
+    {
+      "id": "de-eschborn",
+      "name": "Eschborn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eschborn",
+      "source_file": "seo-pages/places/germany/eschborn.js",
+      "coordinates": {
+        "lat": 50.1437,
+        "lon": 8.5688
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschborn",
+        "de": "Eschborn",
+        "en": "Eschborn",
+        "es": "Eschborn",
+        "fr": "Eschborn",
+        "it": "Eschborn",
+        "nl": "Eschborn"
+      },
+      "aliases": [
+        "Eschborn, Hesse, Germany",
+        "Eschborn, Main-Taunus-Kreis",
+        "Eschborn near Frankfurt"
+      ],
+      "sources": [
+        "https://www.eschborn.de/stadt-kultur-und-tourismusinformationen/stadtportraet/",
+        "https://www.eschborn.de/stadt-kultur-und-tourismusinformationen/historische-gebaeude",
+        "https://www.eschborn.de/stadt-kultur-und-tourismusinformationen/museum/",
+        "https://www.taunus.info/city/eschborn",
+        "https://commons.wikimedia.org/wiki/File:Eschborn,_Eschenplatz_1,_Museum.JPG"
+      ],
+      "official_sources": [
+        "https://www.eschborn.de/stadt-kultur-und-tourismusinformationen/stadtportraet/",
+        "https://www.eschborn.de/stadt-kultur-und-tourismusinformationen/historische-gebaeude",
+        "https://www.eschborn.de/stadt-kultur-und-tourismusinformationen/museum/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eschborn,_Eschenplatz_1,_Museum.JPG?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Eschborn,_Eschenplatz_1,_Museum.JPG",
+        "author": "Karsten Ratzke",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "created_from": "seo_sequence_1804",
+      "editorial_summary": "Eschborn, in the Main-Taunus district of Hesse beside Frankfurt, balances an old village core with a modern business skyline. Archaeological finds along the Westerbach point to settlement around 3,500 years ago; the place is first recorded as Aschebrunne on 12 June 770 in a deed involving Lorsch Abbey. The railway to Kronberg opened in 1874, Eschborn received town rights in 1970, and Niederhöchstadt joined in 1972. The historic Eschenplatz features half-timbered buildings and the city museum, while public art, Westerbach paths and the 76-hectare Arboretum Main-Taunus highlight its green cultural side.",
+      "editorial_notes": "Eschborn city landing page in Main-Taunus-Kreis, Hesse, directly bordering Frankfurt. Map centre 50.1437,8.5688 zoom 17, focused on historic Eschenplatz, the Protestant church and city museum. Official city portrait records early archaeological finds, first mention as Aschebrunne in 770, railway opening in 1874, city status in 1970 and merger with Niederhöchstadt in 1972. Official museum page documents the 1989 glass-and-steel extension to the neighbouring half-timbered former inn Zur Krone, with medieval finds and the 1389 battle in its collection. Hero image: Eschenplatz 1 museum and registry office, Karsten Ratzke, Wikimedia Commons CC0 1.0. Global city destination."
     }
   ],
-  "version": 1312
+  "version": 1313
 }
