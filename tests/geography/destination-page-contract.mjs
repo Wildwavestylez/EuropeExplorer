@@ -23,6 +23,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/ulm.js', slug: '/places/germany/ulm', name: 'Ulm', lat: '48.3985', lon: '9.9915', mapLat: '48.3985', mapLon: '9.9915', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/schweinfurt.js', slug: '/places/germany/schweinfurt', name: 'Schweinfurt', lat: '50.0450', lon: '10.2340', mapLat: '50.0450', mapLon: '10.2340', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/weil-am-rhein.js', slug: '/places/germany/weil-am-rhein', name: 'Weil am Rhein', lat: '47.5934', lon: '7.6200', mapLat: '47.5934', mapLon: '7.6200', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/offenburg.js', slug: '/places/germany/offenburg', name: 'Offenburg', lat: '48.4694', lon: '7.9430', mapLat: '48.4694', mapLon: '7.9430', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/gersthofen.js', slug: '/places/germany/gersthofen', name: 'Gersthofen', lat: '48.4170', lon: '10.8792', mapLat: '48.4170', mapLon: '10.8792', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'switzerland/solothurn.js', slug: '/places/switzerland/solothurn', name: 'Solothurn', lat: '47.2088', lon: '7.5370', mapLat: '47.2088', mapLon: '7.5370', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
