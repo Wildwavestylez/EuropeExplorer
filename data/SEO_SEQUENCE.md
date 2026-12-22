@@ -1684,7 +1684,7 @@ První společně potvrzené destinace v pořadí výroby:
 1677. Künzelsau – Kreisstadt Hohenlohekreis, správní centrum regionu Hohenlohe s historickým jádrem a zámkem — HOTOVO
 1678. Öhringen – největší město Hohenlohekreis, historické centrum s renesančním zámkem a branou do krajiny Hohenlohe — HOTOVO
 1679. Bretzfeld – významná a populačně třetí největší obec Hohenlohekreis, vinařské a regionální centrum v údolí Brettach — PSČ
-1680. Tauberbischofsheim – Kreisstadt Main-Tauber-Kreis, historické správní centrum na řece Tauber s hradem Kurmainzisches Schloss
+1680. Tauberbischofsheim – Kreisstadt Main-Tauber-Kreis, historické správní centrum na řece Tauber s hradem Kurmainzisches Schloss — HOTOVO
 1681. Bad Mergentheim – největší město Main-Tauber-Kreis, známé lázeňské město s historickým centrem a zámkem řádu německých rytířů
 1682. Wertheim – druhé největší město Main-Tauber-Kreis, historické centrum na soutoku Mohanu a Tauberu s výrazným hradem — PSČ
 1683. Aalen – Kreisstadt a největší město Ostalbkreis, správní a hospodářské centrum východního Württemberska s historickým jádrem a římským dědictvím
