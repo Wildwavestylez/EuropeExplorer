@@ -80,7 +80,7 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Jeskyně Aggteleckého krasu a Slovenského krasu (jedna SEO stránka)
 - Zádielska tiesňava
 - Dobšiná
-- Moldava nad Bodvou
+- Moldava nad Bodvou (podstránka Turniansky hrad se také zařazuje mezi kandidáty na deaktivaci)
 - Slovenský raj
 - Spišské Podhradie
 - Spišský hrad a Spišská Kapitula (jedna SEO stránka)
