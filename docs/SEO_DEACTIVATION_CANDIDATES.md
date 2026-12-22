@@ -115,3 +115,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Čierna nad Tisou
 - Slovenský Tokaj
 - Herliansky gejzír
+- Opálové bane Dubník
