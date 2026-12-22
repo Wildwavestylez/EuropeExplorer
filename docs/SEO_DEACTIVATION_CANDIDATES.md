@@ -75,3 +75,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Štúrovo
 - Gýmeš (v rámci Nitry; samotná Nitra zůstává samostatnou SEO stránkou)
 - Nitriansky hrad (v rámci Nitry; samotná Nitra zůstává samostatnou SEO stránkou)
+- Hrad Modrý Kameň
+- Hrad Fiľakovo
