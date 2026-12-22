@@ -138,3 +138,7 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Mannersdorf am Leithagebirge
 - Purbach am Neusiedler See
 - Frauenkirchen
+- Sankt Margareten in Burgenland
+- Mörbisch am See
+- Illmitz
+- Loreto
