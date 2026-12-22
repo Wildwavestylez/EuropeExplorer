@@ -146,3 +146,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Forchtenstein
 - Ebenfurth
 - Bad Fischau-Brunn
+- Přírodní park Hohe Wand
+- Bad Vöslau
