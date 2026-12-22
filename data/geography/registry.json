@@ -1,5 +1,5 @@
 {
-  "registry_version": 1346,
+  "registry_version": 1347,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62999,7 +62999,74 @@
         "https://commons.wikimedia.org/wiki/File:Die_Altstadt_von_Gelnhausen_.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Main-Kinzig-Kreis. Gelnhausen založil císař Friedrich I. Barbarossa roku 1170 jako říšské město na Via Regia mezi Frankfurtem a Lipskem; privilegia a trh podpořily středověký rozkvět. Kaiserpfalz, románská vodní hradní rezidence, stojí na ostrově v Kinzig; Barbarossa zde roku 1180 svolal říšský sněm a vedl řízení proti Jindřichu Lvovi. Historické centrum zahrnuje Obermarkt, Untermarkt, hrázděné domy, Marienkirche (významný přechod románského a gotického slohu), Hexenturm, Peterskirche, bývalou synagogu a Romanisches Haus. Město je rodištěm Grimmelshausena. Reprezentativní mapový bod historického centra: 50.2015, 9.1872, zoom 16. Hero fotografie: Die Altstadt von Gelnhausen .jpg, Geschichtsfanatiker, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský oficiální historický a turistický portál, Staatliche Schlösser und Gärten Hessen, Wikimedia Commons."
+    },
+    {
+      "id": "de-maintal",
+      "name": "Maintal",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/maintal",
+      "source_file": "seo-pages/places/germany/maintal.js",
+      "coordinates": {
+        "lat": 50.1508,
+        "lon": 8.8331
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maintal",
+        "de": "Maintal",
+        "en": "Maintal",
+        "es": "Maintal",
+        "fr": "Maintal",
+        "it": "Maintal",
+        "nl": "Maintal"
+      },
+      "aliases": [
+        "Maintal, Hessen",
+        "Maintal, Germany"
+      ],
+      "sources": [
+        "https://www.maintal.de/seite/236829/geschichte-der-stadt",
+        "https://www.maintal.de/seite/121046/informationen",
+        "https://www.maintal.de/seite/130191/stadtportrait.html",
+        "https://www.maintal.de/seite/664428",
+        "https://www.krfrm.de/community/maintal/",
+        "https://commons.wikimedia.org/wiki/File:Maintal-Hochstadt_Historisches_Rathaus_20101028.jpg"
+      ],
+      "official_sources": [
+        "https://www.maintal.de/seite/236829/geschichte-der-stadt",
+        "https://www.maintal.de/seite/121046/informationen",
+        "https://www.maintal.de/seite/130191/stadtportrait.html",
+        "https://www.maintal.de/seite/664428",
+        "https://www.krfrm.de/community/maintal/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maintal-Hochstadt_Historisches_Rathaus_20101028.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Maintal-Hochstadt_Historisches_Rathaus_20101028.jpg",
+        "author": "Rudolf Stricker",
+        "license": "Attribution only",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Maintal-Hochstadt_Historisches_Rathaus_20101028.jpg"
+      },
+      "created_from": "seo_sequence_1788",
+      "editorial_summary": "Maintal: 1974 formed from Dörnigheim, Bischofsheim, Hochstadt and Wachenbuchen; four historic districts with old Fachwerk cores, Main river greenbelt, orchards and woodland between Frankfurt and Hanau. Dörnigheim first documented in 793; Hochstadt in 846; Wachenbuchen in 798.",
+      "editorial_notes": "Stadt Maintal official sources describe formation on 1 July 1974 from Dörnigheim and the communities Bischofsheim, Hochstadt and Wachenbuchen; Dörnigheim recorded 793, Hochstadt 846, Wachenbuchen 798. Hochstadt has a preserved Fachwerk historic centre and former wine-growing tradition; Maintal lies north of the Main between Frankfurt and Hanau, with Main river recreation areas, orchards, fields and woodland. Representative point 50.1508,8.8331 near Hochstadt historic town centre, map zoom 14. Hero image: Maintal-Hochstadt Historisches Rathaus 20101028.jpg, Rudolf Stricker, Wikimedia Commons, Attribution-only reuse permission. Sources: Stadt Maintal history, information, Stadtportrait and 50th anniversary; KulturRegion FrankfurtRheinMain; Wikimedia Commons image page.",
+      "source_notes": "Official Stadt Maintal history, Stadtportrait, information and anniversary pages; KulturRegion FrankfurtRheinMain. Photograph Rudolf Stricker, Wikimedia Commons, attribution-only reuse permission."
     }
   ],
-  "version": 1307
+  "version": 1308
 }
