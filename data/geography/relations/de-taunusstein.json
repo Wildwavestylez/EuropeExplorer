@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-taunusstein",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bad-homburg-vor-der-hoehe",
+        "name": "Bad Homburg vor der Höhe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Frankfurt nad Mohanem",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-dreieich",
+        "name": "Dreieich",
+        "route": "/places/germany/dreieich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "de": [
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bad-homburg-vor-der-hoehe",
+        "name": "Bad Homburg vor der Höhe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Frankfurt am Main",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-dreieich",
+        "name": "Dreieich",
+        "route": "/places/germany/dreieich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bad-homburg-vor-der-hoehe",
+        "name": "Bad Homburg vor der Höhe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Frankfurt am Main",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-dreieich",
+        "name": "Dreieich",
+        "route": "/places/germany/dreieich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "es": [
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bad-homburg-vor-der-hoehe",
+        "name": "Bad Homburg vor der Höhe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Fráncfort del Meno",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-dreieich",
+        "name": "Dreieich",
+        "route": "/places/germany/dreieich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bad-homburg-vor-der-hoehe",
+        "name": "Bad Homburg vor der Höhe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Francfort-sur-le-Main",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-dreieich",
+        "name": "Dreieich",
+        "route": "/places/germany/dreieich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "it": [
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bad-homburg-vor-der-hoehe",
+        "name": "Bad Homburg vor der Höhe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Francoforte sul Meno",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-dreieich",
+        "name": "Dreieich",
+        "route": "/places/germany/dreieich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bad-homburg-vor-der-hoehe",
+        "name": "Bad Homburg vor der Höhe",
+        "route": "/places/germany/bad-homburg-vor-der-hoehe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Frankfurt am Main",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-dreieich",
+        "name": "Dreieich",
+        "route": "/places/germany/dreieich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ]
+  }
+}
