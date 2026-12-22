@@ -18,3 +18,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Teplické skály
 - Kuks
 - Lysá hora
+- Hrad Dobrá Voda
+- Mohyla Milana Rastislava Štefánika
