@@ -1681,7 +1681,7 @@ První společně potvrzené destinace v pořadí výroby:
 1674. Ludwigsburg – Kreisstadt Landkreis Ludwigsburg, barokní rezidenční město se zámkem Residenzschloss a rozsáhlými zámeckými zahradami — HOTOVO
 1675. Bietigheim-Bissingen – druhé největší město okresu, historické centrum na soutoku Enzu a Neckaru s hrázděnou architekturou — HOTOVO
 1676. Kornwestheim – významné třetí město okresu, průmyslové a dopravní centrum v metropolitní oblasti Stuttgartu — PSČ
-1677. Künzelsau – Kreisstadt Hohenlohekreis, správní centrum regionu Hohenlohe s historickým jádrem a zámkem
+1677. Künzelsau – Kreisstadt Hohenlohekreis, správní centrum regionu Hohenlohe s historickým jádrem a zámkem — HOTOVO
 1678. Öhringen – největší město Hohenlohekreis, historické centrum s renesančním zámkem a branou do krajiny Hohenlohe
 1679. Bretzfeld – významná a populačně třetí největší obec Hohenlohekreis, vinařské a regionální centrum v údolí Brettach — PSČ
 1680. Tauberbischofsheim – Kreisstadt Main-Tauber-Kreis, historické správní centrum na řece Tauber s hradem Kurmainzisches Schloss
