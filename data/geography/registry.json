@@ -1,7 +1,7 @@
 {
-  "registry_version": 1348,
+  "registry_version": 1349,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T20:20:00Z",
+  "updated_at": "2026-12-22T21:00:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -63329,6 +63329,70 @@
       "created_from": "seo_sequence_1795",
       "editorial_summary": "Dietzenbach, first mentioned around 1220, has archaeological evidence of a Neolithic settlement c. 8,000 years old. Its old centre retains half-timbered buildings and farmsteads; the Old Town Hall was completed in 1895. The Historical Museum occupies a half-timbered house from 1765. Medieval wine-growing on Wingertsberg was revived in 1964 with 180 vines. The 33-metre Ballett der Bewegung observation tower opened in 2001 on the 198-metre Wingertsberg; its 21-metre viewing platform offers views of town, surroundings and Frankfurt skyline.",
       "editorial_notes": "Dietzenbach city page, Landkreis Offenbach, Hesse. Map centre 50.0102,8.7770 zoom 17, focused on old town/Altes Rathaus. Main image is the listed Altes Rathaus, Frankfurter Straße 3, Luna Moonshine, Wikimedia Commons CC BY-SA 4.0. City history, old-town walk, Historical Museum, vineyard tradition and lookout tower sourced from official Dietzenbach city pages. Global destination discovery, not local landmark-only scope."
+    },
+    {
+      "id": "de-dreieich",
+      "name": "Dreieich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dreieich",
+      "source_file": "seo-pages/places/germany/dreieich.js",
+      "coordinates": {
+        "lat": 50.00255,
+        "lon": 8.71751
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dreieich",
+        "de": "Dreieich",
+        "en": "Dreieich",
+        "es": "Dreieich",
+        "fr": "Dreieich",
+        "it": "Dreieich",
+        "nl": "Dreieich"
+      },
+      "aliases": [
+        "Dreieich, Hesse, Germany",
+        "Dreieich, Landkreis Offenbach",
+        "Dreieichenhain, Dreieich"
+      ],
+      "sources": [
+        "https://www.dreieich.de/freizeit-entdecken/sehenswertes-besichtigen/stadtgeschichte/",
+        "https://www.dreieich.de/freizeit-entdecken/sehenswertes-besichtigen/sehenswuerdigkeiten/",
+        "https://dreieich-museum.de/de/burg-hayn/geschichte",
+        "https://www.frankfurt-rhein-main.de/poi/burg-und-altstadt-dreieichenhain",
+        "https://commons.wikimedia.org/wiki/File:Burg_Hayn,_Dreieichenhain,_Dreieich.jpg"
+      ],
+      "official_sources": [
+        "https://www.dreieich.de/freizeit-entdecken/sehenswertes-besichtigen/stadtgeschichte/",
+        "https://www.dreieich.de/freizeit-entdecken/sehenswertes-besichtigen/sehenswuerdigkeiten/",
+        "https://dreieich-museum.de/de/burg-hayn/geschichte"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Burg_Hayn%2C_Dreieichenhain%2C_Dreieich.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Burg_Hayn,_Dreieichenhain,_Dreieich.jpg",
+        "author": "Manumerik",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "created_from": "seo_sequence_1796",
+      "editorial_summary": "Dreieich was formed in 1977 from five formerly independent communities: Buchschlag, Sprendlingen, Dreieichenhain, Götzenhain and Offenthal. The historic centre is Dreieichenhain, with Burg Hayn, half-timbered Fahrgasse, remnants of medieval town walls and the Ludwig-Erk-Haus. Burg Hayn originated as a royal forest administration and hunting seat; Eberhard von Hagen built a five-storey residential tower around 1080, and Hayn's town rights are documented from 1256. Buchschlag is known for its protected Art Nouveau villa colony.",
+      "editorial_notes": "Dreieich city page, Landkreis Offenbach, Hesse. Map centre 50.00255,8.71751 zoom 17, focused on Burg Hayn and historic Dreieichenhain. Hero photo shows Burg Hayn from the pond, Manumerik, Wikimedia Commons CC BY-SA 3.0. City merger and five districts, castle origins/tower ca. 1080, town rights from 1256, half-timbered old town and Ludwig-Erk-Haus sourced from official city and Dreieich-Museum pages. Global destination discovery; not a local landmark page."
     }
   ],
   "version": 1309
