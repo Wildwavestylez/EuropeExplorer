@@ -55,3 +55,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Chopok
 - Štrbské pleso
 - Popradské pleso a Symbolický cintorín (jedna SEO stránka)
+- Bystrianska jeskyně (podstránka Brezna)
