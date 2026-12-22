@@ -1702,7 +1702,7 @@ První společně potvrzené destinace v pořadí výroby:
 1695. Herbrechtingen – třetí největší město Landkreis Heidenheim, regionální centrum v údolí Brenz s historickými kořeny a blízkostí krajiny Švábské Alby — PSČ
 1696. Ulm – samostatné statutární město a sídlo správy Alb-Donau-Kreis, významné historické a kulturní centrum na Dunaji s gotickým dómem a dochovaným starým městem — HOTOVO
 1697. Ehingen (Donau) – největší město Alb-Donau-Kreis, historické centrum na Dunaji a významné správní, hospodářské i kulturní středisko jižní části okresu — HOTOVO
-1698. Blaustein – druhé největší město Alb-Donau-Kreis, významné regionální sídlo v bezprostředním zázemí Ulmu s historickými kořeny a polohou na Dunaji
+1698. Blaustein – druhé největší město Alb-Donau-Kreis, významné regionální sídlo v bezprostředním zázemí Ulmu s historickými kořeny a polohou na Dunaji — HOTOVO
 1699. Biberach an der Riß – Kreisstadt a největší město Landkreis Biberach, historické centrum na řece Riß s gotickým kostelem sv. Martina, tržištěm a významnou regionální správní i kulturní funkcí
 1700. Laupheim – druhé největší město Landkreis Biberach, historické sídlo s významnou židovskou kulturní historií, zámkem Großlaupheim a regionální hospodářskou rolí
 1701. Riedlingen – třetí největší město Landkreis Biberach, historické město na Dunaji s malebným centrem, městskými branami a významnou funkcí v západní části okresu — PSČ
