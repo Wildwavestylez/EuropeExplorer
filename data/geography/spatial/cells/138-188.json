@@ -1,0 +1,73 @@
+{
+  "cell_id": "138-188",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "de-balingen",
+      "name": "Balingen",
+      "route": "/places/germany/balingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2711,
+        "lon": 8.8514
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Balingen",
+        "de": "Balingen",
+        "en": "Balingen",
+        "es": "Balingen",
+        "fr": "Balingen",
+        "it": "Balingen",
+        "nl": "Balingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rottenburg-am-neckar",
+      "name": "Rottenburg am Neckar",
+      "route": "/places/germany/rottenburg-am-neckar",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.47725,
+        "lon": 8.9339
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rottenburg am Neckar",
+        "de": "Rottenburg am Neckar",
+        "en": "Rottenburg am Neckar",
+        "es": "Rottenburg am Neckar",
+        "fr": "Rottenburg am Neckar",
+        "it": "Rottenburg am Neckar",
+        "nl": "Rottenburg am Neckar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
