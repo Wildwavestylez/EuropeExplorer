@@ -34,6 +34,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/tuttlingen.js', slug: '/places/germany/tuttlingen', name: 'Tuttlingen', lat: '47.9846', lon: '8.8177', mapLat: '47.9846', mapLon: '8.8177', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/trossingen.js', slug: '/places/germany/trossingen', name: 'Trossingen', lat: '48.0742', lon: '8.6373', mapLat: '48.0742', mapLon: '8.6373', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/karlsruhe.js', slug: '/places/germany/karlsruhe', name: 'Karlsruhe', lat: '49.0094', lon: '8.4044', mapLat: '49.0094', mapLon: '8.4044', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/gaggenau.js', slug: '/places/germany/gaggenau', name: 'Gaggenau', lat: '48.8025', lon: '8.3197', mapLat: '48.8025', mapLon: '8.3197', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/gersthofen.js', slug: '/places/germany/gersthofen', name: 'Gersthofen', lat: '48.4170', lon: '10.8792', mapLat: '48.4170', mapLon: '10.8792', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'switzerland/solothurn.js', slug: '/places/switzerland/solothurn', name: 'Solothurn', lat: '47.2088', lon: '7.5370', mapLat: '47.2088', mapLon: '7.5370', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
