@@ -5,7 +5,7 @@ const SLUG='/places/germany/schramberg'
 const DESTINATION_ID='de-schramberg'
 const CENTER={lat:'48.2269',lon:'8.3842',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/1/1c/Landappbw_216871_1823_Terrassenbau_Junghans_Schramberg.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Landappbw_216871_1823_Terrassenbau_Junghans_Schramberg.jpg',author:'Martin Hahn',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Landappbw%20216871%201823%20Terrassenbau%20Junghans%20Schramberg.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Landappbw_216871_1823_Terrassenbau_Junghans_Schramberg.jpg',author:'Martin Hahn',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
