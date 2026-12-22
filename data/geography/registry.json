@@ -61009,6 +61009,59 @@
       ]
     },
     {
+      "id": "de-tuttlingen",
+      "name": "Tuttlingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tuttlingen",
+      "source_file": "seo-pages/places/germany/tuttlingen.js",
+      "coordinates": {
+        "lat": 47.9846,
+        "lon": 8.8177
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tuttlingen",
+        "de": "Tuttlingen",
+        "en": "Tuttlingen",
+        "es": "Tuttlingen",
+        "fr": "Tuttlingen",
+        "it": "Tuttlingen",
+        "nl": "Tuttlingen"
+      },
+      "aliases": [
+        "Tuttlingen, Baden-Württemberg"
+      ],
+      "sources": [
+        "https://www.tuttlingen.de/",
+        "https://www.tuttlingen.de/de/unsere-stadt/stadtgeschichte",
+        "https://www.tuttlingen.de/de/unsere-stadt/sehenswuerdigkeiten",
+        "https://commons.wikimedia.org/wiki/File:Tuttlingen_Honberg.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Tuttlingen und größte Stadt des Kreises. Historischer Stadtkern, Honberg-Festungsruine als Aussichtspunkt, junge Donau und Nähe zum Naturraum Donautal mit Felsen und Wanderwegen. International bedeutender Standort für chirurgische und medizinische Instrumente mit langer handwerklicher Entwicklung. Koordinaten Zentrum 47.9846, 8.8177, Altstadt/Honberg Zoom 15. Hero-Motiv Honberg über der Stadt, Bildautor/CC Lizenz vor Veröffentlichung verifizieren.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.tuttlingen.de/",
+        "https://www.tuttlingen.de/de/unsere-stadt/stadtgeschichte",
+        "https://www.tuttlingen.de/de/unsere-stadt/sehenswuerdigkeiten"
+      ]
+    },
+    {
       "id": "de-schramberg",
       "name": "Schramberg",
       "country_code": "DE",
