@@ -1,5 +1,5 @@
 {
-  "registry_version": 1303,
+  "registry_version": 1304,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60238,6 +60238,56 @@
       "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Tübingen a sídlo katolické diecéze Rottenburg-Stuttgart. Římské Sumelocenna bylo založeno kolem roku 85 n. l. za Domitiana a kolem poloviny 2. století se stalo hlavním sídlem Civitas Sumelocennensis. Archeologické doklady zahrnují přibližně 7 km dlouhý vodovod, lázně a 32 m dlouhou veřejnou latrínu vystavenou v Römisches Stadtmuseum Sumelocenna. Středověké město se rozvíjelo od 13. století; historické centrum tvoří Marktplatz, barokní Rathaus a Dom St. Martin se spätgotickým prolamovaným helmou věže. Rottenburg je biskupským městem a má otevřené promenádní nábřeží Neckaru; panoramatický výhled na krajinu mezi Schwarzwaldem a Schwäbischer Alb nabízí Weilerburg. Reprezentativní bod historického centra / Dom St. Martin 48.47725,8.9339, zoom 17. Hero fotografie Domkirche St. Martin: Ra Boe / Raboe001, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Rottenburg Stadtgeschichte, Visit Rottenburg Sumelocenna, Landkreis Tübingen, Wikimedia Commons.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-balingen",
+      "name": "Balingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/balingen",
+      "source_file": "seo-pages/places/germany/balingen.js",
+      "coordinates": {
+        "lat": 48.2711,
+        "lon": 8.8514
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Balingen",
+        "de": "Balingen",
+        "en": "Balingen",
+        "es": "Balingen",
+        "fr": "Balingen",
+        "it": "Balingen",
+        "nl": "Balingen"
+      },
+      "aliases": [
+        "Balingen",
+        "Balingen, Baden-Württemberg",
+        "Balingen, Germany"
+      ],
+      "sources": [
+        "https://www.balingen.de/balingen.de%2CLde/Startseite/Stadt%2B_%2BBuergerservice/Stadtteile%2Bund%2B_%2Bgeschichte.html",
+        "https://www.balingen.de/unsere-stadt/Stadtportrait/Stadtrundgang",
+        "https://www.balingen.de/leben-in-balingen/oeffentliche%20einrichtungen/stadtarchiv/stadtchronik",
+        "https://commons.wikimedia.org/wiki/File:Wehrturm_und_Zollernschloss_(Balingen).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, okresní město Zollernalbkreis na okraji Švábské Alby. Poprvé písemně doloženo 863/864, městská práva udělena hrabětem Friedrichem von Zollern roku 1255; město se stalo centrem panství Schalksburg. Opakované požáry, zejména velký požár roku 1809, vedly k přestavbě centra v klasicistním půdorysu s pravidelnými bloky. Charakteristické památky: Zollernschloss, Reiterhaus, zachovaná věž městského opevnění, evangelický pozdně gotický Stadtkirche na Marktplatz s osmibokou věží vysokou 62 m, Rathaus z roku 1811 a Marktbrunnen s figurou rytíře z roku 1550. Reprezentativní bod historického centra a Zollernschloss 48.2711,8.8514, zoom 17. Hero foto Wehrturm und Zollernschloss: Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Balingen Stadtgeschichte, Stadtrundgang, Stadtchronik, Wikimedia Commons.",
+      "created_from": "city_landing_page"
     }
   ],
   "version": 1299
