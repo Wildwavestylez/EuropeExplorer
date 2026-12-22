@@ -1,3 +1,5 @@
+import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/germany/giessen'
 const CENTER = { lat: '50.5875', lon: '8.6752', zoom: '16' }
@@ -120,10 +122,7 @@ export async function onRequestGet({ params, env }) {
       { '@type': 'ListItem', position: 3, name: 'Gießen', item: canonical }
     ]}
   ]
-  const relatedHtml = await fetch(new URL('/data/geography/relations/de-giessen.json', SITE)).then(r => r.ok ? r.json() : null).then(data => data ? renderRelated(data, lang) : '')
-  function renderRelated(data, lang) {
-    return '<section class="related"><h2>' + (lang === 'cs' ? 'Pokračujte v objevování Evropy' : lang === 'de' ? 'Europa weiter entdecken' : lang === 'en' ? 'Keep discovering Europe' : lang === 'es' ? 'Sigue descubriendo Europa' : lang === 'fr' ? 'Continuez à découvrir l’Europe' : lang === 'it' ? 'Continua a scoprire l’Europa' : 'Ontdek verder in Europa') + '</h2><div class="cards">' + (data.destinations || []).map(d => '<a class="card" href="/' + lang + '/places/' + escapeHtml(d.countrySlug) + '/' + escapeHtml(d.slug) + '"><span>' + escapeHtml(d.name[lang] || d.name.en || d.name) + '</span></a>').join('') + '</div></section>'
-  }
+  const relatedHtml = await destinationDiscoveryHtml(lang, 'de-giessen')
   const html = `<!doctype html><html lang="${lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(t.title)}</title><meta name="description" content="${escapeHtml(t.description)}">
