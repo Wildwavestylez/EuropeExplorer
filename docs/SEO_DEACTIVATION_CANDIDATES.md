@@ -15,3 +15,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Krkonoše
 - Sněžka
 - Adršpašské skály
+- Teplické skály
+- Kuks
