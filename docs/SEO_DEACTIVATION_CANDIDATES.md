@@ -96,3 +96,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Spišská Stará Ves
 - Červený Kláštor
 - Ľubovniansky hrad a skanzen (podstránka; Stará Ľubovňa samotná zůstává)
+- Lipany
+- Jaskyňa Zlá diera
+- Šarišský hrad
