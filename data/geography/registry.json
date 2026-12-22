@@ -1,5 +1,5 @@
 {
-  "registry_version": 1389,
+  "registry_version": 1390,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -58837,6 +58837,60 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-kuenzelsau",
+      "name": "Künzelsau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kuenzelsau",
+      "source_file": "seo-pages/places/germany/kuenzelsau.js",
+      "coordinates": {
+        "lat": 49.2793,
+        "lon": 9.6915
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Künzelsau",
+        "de": "Künzelsau",
+        "en": "Künzelsau",
+        "es": "Künzelsau",
+        "fr": "Künzelsau",
+        "it": "Künzelsau",
+        "nl": "Künzelsau"
+      },
+      "aliases": [
+        "Künzelsau",
+        "Kuenzelsau",
+        "Künzelsau, Hohenlohekreis",
+        "Künzelsau, Baden-Württemberg",
+        "Künzelsau, Germany"
+      ],
+      "sources": [
+        "https://www.kuenzelsau.de/stadtportrait/stadtgeschichte",
+        "https://www.kuenzelsau.de/freizeit-und-kultur/kultur/sehenswuerdigkeiten",
+        "https://www.kuenzelsau.de/freizeit-und-kultur/kultur/sehenswuerdigkeiten/schloss",
+        "https://www.hohenlohekreis.de/unser-kreis/portrait/staedte-gemeinden/kuenzelsau",
+        "https://www.hohenlohe.de/attraktion/kuenzelsau-liebenswerte-kreisstadt-cb56164603",
+        "https://commons.wikimedia.org/wiki/File:Landappbw_174404_1818_Schloss_Bartenau_K%C3%BCnzelsau.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Hohenlohekreises im Kochertal. Erste urkundliche Erwähnung um 1098, mittelalterlicher Marktort mit wechselnden Ganerben und Herrschaftsrechten. Schloss Bartenau wurde 1679–1691 anstelle einer Wasserburg als Residenz der Hohenlohe-Künzelsau errichtet; heute Schlossgymnasium mit Internat, Innenbesichtigung nicht möglich. Johanneskirche spät-11. Jh. mit Kanzel Leonhard Kern (1617) und Werken der Familie Sommer. Historische Altstadt, Altes Rathaus, Stadtmuseum im ehemaligen Patrizierhaus, Kulturangebote der Würth-Museen im Ortsteil Gaisbach, Carmen Würth Forum, Kocher-Jagst-Radweg und Standseilbahn mit Aussicht. Repräsentativer Map-Punkt 49.2793,9.6915, zoom 17. Hauptbild Schloss Bartenau: Landappbw 174404, EBIK08, CC0 1.0, verifiziert via Wikimedia Commons/LEO-BW. Quellen: Stadt Künzelsau, Hohenlohekreis, Touristikgemeinschaft Hohenlohe.",
+      "created_from": "SEO_SEQUENCE item 1677; seven-language city landing page"
     }
   ],
   "version": 1289
