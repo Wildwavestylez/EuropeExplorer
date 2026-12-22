@@ -1706,7 +1706,7 @@ První společně potvrzené destinace v pořadí výroby:
 1699. Biberach an der Riß – Kreisstadt a největší město Landkreis Biberach, historické centrum na řece Riß s gotickým kostelem sv. Martina, tržištěm a významnou regionální správní i kulturní funkcí — HOTOVO
 1700. Laupheim – druhé největší město Landkreis Biberach, historické sídlo s významnou židovskou kulturní historií, zámkem Großlaupheim a regionální hospodářskou rolí — HOTOVO
 1701. Riedlingen – třetí největší město Landkreis Biberach, historické město na Dunaji s malebným centrem, městskými branami a významnou funkcí v západní části okresu — PSČ
-1702. Friedrichshafen – Kreisstadt Bodenseekreis, největší město regionu a významné přístavní, hospodářské i kulturní centrum u Bodamského jezera
+1702. Friedrichshafen – Kreisstadt Bodenseekreis, největší město regionu a významné přístavní, hospodářské i kulturní centrum u Bodamského jezera — HOTOVO
 1703. Überlingen – druhé největší město Bodenseekreis, historické jezerní město s dochovaným starým centrem, městskými hradbami a významnou lázeňskou i turistickou tradicí
 1704. Tettnang – třetí největší město Bodenseekreis, historické centrum oblasti s barokním zámkem a dlouhou tradicí pěstování chmele — PSČ
 1705. Ravensburg – Kreisstadt Landkreis Ravensburg, největší město regionu a významné historické centrum Oberschwaben s dochovaným starým městem, věžemi a kulturní tradicí
