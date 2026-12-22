@@ -85,3 +85,7 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Spišské Podhradie
 - Spišský hrad a Spišská Kapitula (jedna SEO stránka)
 - Spišská Belá
+- Štrbské pleso
+- Lomnický štít
+- Svit
+- Hrebienok
