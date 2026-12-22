@@ -1,7 +1,7 @@
 {
-  "registry_version": 1365,
+  "registry_version": 1366,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-23T23:59:00.000Z",
+  "updated_at": "2026-12-22",
   "supported_languages": [
     "cs",
     "de",
@@ -64526,7 +64526,77 @@
         "https://commons.wikimedia.org/wiki/File:Wasserturm_Bebra_20220301_0089.jpg"
       ],
       "editorial_notes": "Druhé největší město Landkreis Hersfeld-Rotenburg, historické železniční město v údolí Fuldy. Železniční stanice otevřena roku 1848; díky centrální poloze se Bebra rozvinula v důležitý dálkový uzel. Krátce před první světovou válkou zde pracovalo asi 3 500 zaměstnanců. Nádražní přijímací budova z roku 1869 stojí mezi kolejemi jako Inselgebäude a od roku 2021 hostí stálou výstavu „Bahnhof Bebra. Knotenpunkt im Kaiserreich – Grenzstation im Kalten Krieg“. Vodárenská věž z roku 1910, městská dominanta, kdysi zásobovala parní lokomotivy vodou z Fuldy a nyní ukrývá železniční muzeum; v areálu provozují železniční nadšenci 1,6 km dlouhou 600mm úzkokolejku. Reprezentativní mapový bod historického centra/nádraží 50.9690,9.7950, zoom 16. Hero fotografie Wasserturm Bebra 20220301 0089.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Museen in Hessen, Bebra Museum, Eisenbahnfreunde Bebra, NVV, Wikimedia Commons."
+    },
+    {
+      "id": "de-kassel",
+      "name": "Kassel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kassel",
+      "source_file": "seo-pages/places/germany/kassel.js",
+      "coordinates": {
+        "lat": 51.3159,
+        "lon": 9.3936
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kassel",
+        "de": "Kassel",
+        "en": "Kassel",
+        "es": "Kassel",
+        "fr": "Cassel",
+        "it": "Kassel",
+        "nl": "Kassel"
+      },
+      "aliases": [
+        "Kassel",
+        "Kassel, Hessen",
+        "Kassel, Germany",
+        "documenta-Stadt Kassel"
+      ],
+      "sources": [
+        "https://www.kassel.de/Stadtgeschichte",
+        "https://www.kassel.de/bergpark",
+        "https://www.kassel.de/grimm-sammlung",
+        "https://www.kassel.de/buerger/kunst_und_kultur/documenta-geschichte.php",
+        "https://www.heritage-kassel.de/en/locations/bergpark-wilhelmshoehe",
+        "https://whc.unesco.org/en/list/1413",
+        "https://commons.wikimedia.org/wiki/File:Herkules-Kassel_2011.jpg"
+      ],
+      "official_sources": [
+        "https://www.kassel.de/Stadtgeschichte",
+        "https://www.kassel.de/bergpark",
+        "https://www.kassel.de/grimm-sammlung",
+        "https://www.kassel.de/buerger/kunst_und_kultur/documenta-geschichte.php",
+        "https://www.heritage-kassel.de/en/locations/bergpark-wilhelmshoehe",
+        "https://whc.unesco.org/en/list/1413"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Herkules-Kassel%202011.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Herkules-Kassel_2011.jpg",
+        "author": "Matthias Froherz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "created_from": "seo_sequence_1825",
+      "editorial_summary": "Kassel, a major city on the Fulda in Hesse, first documented in 913, combines the UNESCO-listed Bergpark Wilhelmshöhe and its Hercules monument with the Brothers Grimm’s literary legacy and documenta, the international contemporary-art exhibition founded in 1955.",
+      "editorial_notes": "Kassel, statutory city and regional centre in northern Hesse. First written evidence: two documents dated 18 February 913, in the settlement then called Chassalla/Chassella. Map focal point Bergpark Wilhelmshöhe/Herkules at 51.3159, 9.3936, zoom 16, framing Hercules, upper park and city panorama; city centre is separately explored via map. Bergpark formed over centuries; Baroque cascades and Oktogon built under Landgrave Karl 1700–1717, 8.3 m Hercules statue crowns pyramid; park with historic water displays UNESCO World Heritage since 2013. Park area official Kassel describes 560 ha; heritage authority gives core historic park around 240 ha—avoid single-size claim in page. Brothers Jacob and Wilhelm Grimm lived and worked in Kassel around 30 years; their personal hand copies of Children’s and Household Tales are UNESCO Memory of the World. documenta founded by Arnold Bode in 1955 at Fridericianum, now recurring international contemporary-art exhibition, typically every five years. Kassel heavily destroyed in WWII and rebuilt in 1950s; avoid overselling old-town intactness. Other key places include Schloss Wilhelmshöhe collections, Löwenburg (built 1793–1801 as romantic pleasure palace, not medieval fortress), Fridericianum, Friedrichsplatz/Königsplatz. Hero photo Herkules-Kassel 2011.jpg, Matthias Froherz, Wikimedia Commons CC BY-SA 3.0. Sources: Stadt Kassel city history/Bergpark/Grimm/documenta/Löwenburg/Schloss pages; Hessen Tourismus; Heritage Kassel; UNESCO WHC; documenta; Wikimedia Commons."
     }
   ],
-  "version": 1363
+  "version": 1364
 }
