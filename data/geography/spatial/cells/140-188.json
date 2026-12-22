@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-maintal",
+      "name": "Maintal",
+      "route": "/places/germany/maintal",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1508,
+        "lon": 8.8331
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maintal",
+        "de": "Maintal",
+        "en": "Maintal",
+        "es": "Maintal",
+        "fr": "Maintal",
+        "it": "Maintal",
+        "nl": "Maintal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-oberursel-taunus",
       "name": "Oberursel (Taunus)",
       "route": "/places/germany/oberursel-taunus",
