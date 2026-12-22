@@ -61007,6 +61007,65 @@
         "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
         "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt"
       ]
+    },
+    {
+      "id": "de-schramberg",
+      "name": "Schramberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schramberg",
+      "source_file": "seo-pages/places/germany/schramberg.js",
+      "coordinates": {
+        "lat": 48.2269,
+        "lon": 8.3842
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schramberg",
+        "de": "Schramberg",
+        "en": "Schramberg",
+        "es": "Schramberg",
+        "fr": "Schramberg",
+        "it": "Schramberg",
+        "nl": "Schramberg"
+      },
+      "aliases": [
+        "Schramberg",
+        "Schramberg, Baden-Württemberg",
+        "Schramberg, Germany"
+      ],
+      "sources": [
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtportrait.php",
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtteile/Talstadt.php",
+        "https://www.schramberg.de/de/stadt/kultur-sport/fasnet.php",
+        "https://www.junghans-terrassenbau-museum.de/",
+        "https://www.tourismus-rottweil.de/ort/schramberg-f418dcf026",
+        "https://commons.wikimedia.org/wiki/File:Landappbw_216871_1823_Terrassenbau_Junghans_Schramberg.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Rottweil. Schramberg leží v pěti údolích středního Schwarzwaldu, hlavní Talstadt v kotlině Schiltach; šest městských částí se rozprostírá do okolních výšin. Hodinářskou tradici zahájila továrna Erharda Junghanse založená 1861; terasová průmyslová budova Philippa Jakoba Manze vznikla 1916–1918 a nyní hostí muzeum. Zřícenina Hohenschramberg nad městem, Park der Zeiten, městské a auto-hodinářské muzeum; tradiční Fasnet a Bach-na-Fahrt. Souřadnice městského centra 48.2269, 8.3842, map zoom 16. Hero fotografie Junghans Terrassenbau, Martin Hahn, Wikimedia Commons, CC0 1.0. Zdroje: Stadt Schramberg, Junghans Terrassenbau Museum, Tourismus Rottweil, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtportrait.php",
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtteile/Talstadt.php",
+        "https://www.schramberg.de/de/stadt/kultur-sport/fasnet.php",
+        "https://www.junghans-terrassenbau-museum.de/",
+        "https://www.tourismus-rottweil.de/ort/schramberg-f418dcf026"
+      ]
     }
   ],
   "version": 1300
