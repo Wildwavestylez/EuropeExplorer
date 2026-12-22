@@ -84,6 +84,9 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Krásna Hôrka (podstránka Rožňavy; Rožňava samotná zůstává samostatnou SEO stránkou)
 - Kaštieľ Betliar (podstránka Rožňavy; Rožňava samotná zůstává samostatnou SEO stránkou)
 - Premonstrátsky klášter v Jasově (podstránka Rožňavy; Rožňava samotná zůstává samostatnou SEO stránkou)
+- Dřevěný artikulární kostel v Hronseku (podstránka Banské Bystrice; město samotné zůstává samostatnou SEO stránkou)
+- Harmanecká jeskyně (podstránka Banské Bystrice; město samotné zůstává samostatnou SEO stránkou)
+- Ľupčiansky hrad (podstránka Banské Bystrice; město samotné zůstává samostatnou SEO stránkou)
 - Slovenský raj
 - Spišské Podhradie
 - Spišský hrad a Spišská Kapitula (jedna SEO stránka)
