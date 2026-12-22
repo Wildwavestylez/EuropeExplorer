@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-waldkirch",
+      "name": "Waldkirch",
+      "route": "/places/germany/waldkirch",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.094,
+        "lon": 7.961
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waldkirch",
+        "de": "Waldkirch",
+        "en": "Waldkirch",
+        "es": "Waldkirch",
+        "fr": "Waldkirch",
+        "it": "Waldkirch",
+        "nl": "Waldkirch"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
