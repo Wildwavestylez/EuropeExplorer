@@ -1739,7 +1739,7 @@ První společně potvrzené destinace v pořadí výroby:
 1732. Offenburg – Kreisstadt Ortenaukreis a největší město okresu, historické centrum Ortenau s barokní radnicí, tradičním tržištěm a významnou regionální kulturní i hospodářskou funkcí — HOTOVO
 1733. Lahr/Schwarzwald – druhé největší město Ortenaukreis, historické město na úpatí Černého lesa známé chryzantémovým festivalem, starým centrem a regionální průmyslovou tradicí — HOTOVO
 1734. Kehl – třetí největší město Ortenaukreis, přeshraniční město na Rýně naproti Štrasburku s promenádami, zahradami a významnou evropskou dopravní i kulturní polohou — PSČ
-1735. Rottweil – Kreisstadt Landkreis Rottweil a největší město okresu, historické centrum s dochovaným středověkým jádrem, římskou minulostí a výraznou vyhlídkovou věží Thyssenkrupp Testturm
+1735. Rottweil – Kreisstadt Landkreis Rottweil a největší město okresu, historické centrum s dochovaným středověkým jádrem, římskou minulostí a výraznou vyhlídkovou věží Thyssenkrupp Testturm — HOTOVO
 1736. Schramberg – druhé největší město Landkreis Rottweil, město v údolí Černého lesa s průmyslovou historií, muzeem automobilů a hodinářství a malebnou okolní krajinou
 1737. Oberndorf am Neckar – třetí největší město Landkreis Rottweil, historické sídlo na Neckaru s kulturními památkami, přírodním okolím a průmyslovou tradicí — PSČ
 1738. Villingen-Schwenningen – Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu, dvojměstí s historickým centrem Villingen, městskými hradbami a významnou regionální kulturní i hospodářskou funkcí1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí
