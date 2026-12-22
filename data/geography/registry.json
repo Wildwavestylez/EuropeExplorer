@@ -1,5 +1,5 @@
 {
-  "registry_version": 1396,
+  "registry_version": 1397,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -46773,6 +46773,58 @@
         "https://commons.wikimedia.org/wiki/File:Schongau,_das_Ballenhaus.jpg"
       ],
       "editorial_notes": "Historické město Horního Bavorska nad Lechem, poloha na vyvýšeném Umlaufbergu řeky a obchodní trase Augsburg–Tyrolsko–Itálie. Původní sídlo v Altenstadtu, nové opevněné Schongau získalo městská práva a mincovní privilegium na přelomu 13. století; za Wittelsbachů správní centrum, vedlejší rezidence a bavorská pohraniční pevnost na švábském Lechu. Městská hradba z 13. století téměř úplná, 1 630 m, z původních 15 věží zůstalo 5 a ze tří bran dvě; průchozí Wehrgang. Pozdně gotické Ballenhaus na Marienplatz sloužilo od roku 1419 jako Warenniederlage/warehouse a městská správa; městská váha od 1407. Další body: Maxtor, Frauentor, Kasselturm, Münzgebäude, barokní Stadtpfarrkirche Mariä Himmelfahrt, Heiliggeist-Spitalkirche St. Anna, Stadtmuseum v bývalé Erasmuskirche. Mapový bod 47.8121,10.8967, zoom 16. Hero photo Ballenhaus, Dguendel, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Schongau tourism/history, Peiting tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-schorndorf",
+      "name": "Schorndorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schorndorf",
+      "source_file": "seo-pages/places/germany/schorndorf.js",
+      "coordinates": {
+        "lat": 48.8056,
+        "lon": 9.5279
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schorndorf",
+        "de": "Schorndorf",
+        "en": "Schorndorf",
+        "es": "Schorndorf",
+        "fr": "Schorndorf",
+        "it": "Schorndorf",
+        "nl": "Schorndorf"
+      },
+      "aliases": [
+        "Schorndorf",
+        "Schorndorf, Rems-Murr-Kreis",
+        "Schorndorf, Baden-Württemberg",
+        "Schorndorf, Germany"
+      ],
+      "sources": [
+        "https://www.schorndorf.de/de/freizeit-tourismus/gaesteservice/stadtportrait",
+        "https://www.schorndorf.de/de/stadt-buerger/die-daimlerstadt/stadtbild-natur/fachwerkstadt",
+        "https://www.schorndorf.de/de/stadt-buerger/die-daimlerstadt/stadtportrait/stadtchronik",
+        "https://www.schorndorf.de/de/freizeit-tourismus/kultur-events/museen-galerien/gottlieb-daimler-geburtshaus",
+        "https://www.schorndorf.de/de/stadt-buerger/die-daimlerstadt/stadtportrait/zahlen-fakten",
+        "https://commons.wikimedia.org/wiki/File:Marktplatz_in_Schorndorf.jpg"
+      ],
+      "editorial_notes": "Große Kreisstadt im Rems-Murr-Kreis, etwa 30 km östlich von Stuttgart im Remstal. Erste urkundliche Erwähnung 1235; Ausbau zur Stadt unter Graf Ulrich I. von Württemberg um 1250, befestigte Stadt ab 1262. Im 16. Jahrhundert württembergische Landesfestung mit Bastionen. 1634 während des Dreißigjährigen Krieges durch Bombardement und Brand nahezu zerstört; Ausnahmen Burgschloss, Chor der Stadtkirche und zwei Häuser. Barockes Rathaus 1726–1730; denkmalgeschützte Fachwerkaltstadt Teil der Deutschen Fachwerkstraße. Gottlieb Daimler geboren am 17. März 1834 in der Höllgasse; Geburtshaus heute Museum/Tagungsstätte. Stadtportrait berichtet 41.789 Einwohner (Februar 2025), 56,83 km², Remsbahn ab 1861, S-Bahn-Endpunkt S2. Repräsentativer Map-Mittelpunkt Marktplatz 48.8056,9.5279, Zoom 17. Hauptbild Marktplatz in Schorndorf, Oscar 0711, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Schorndorf, Stuttgart Tourismus, Wikimedia Commons."
     },
     {
       "id": "de-schrobenhausen",
