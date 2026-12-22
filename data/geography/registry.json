@@ -1,5 +1,5 @@
 {
-  "registry_version": 1393,
+  "registry_version": 1394,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59049,6 +59049,57 @@
       ],
       "editorial_notes": "Kreisstadt des Main-Tauber-Kreises, historischer Ort im Taubertal und an der Romantischen Straße. Um 735 gründete Bonifatius hier ein Frauenkloster und setzte Lioba als erste Äbtissin ein; 836 ist Biscofesheim erstmals erwähnt. Zwischen 1237 und 1245 erhielt der Ort Stadtrecht, um 1278 begannen Kurmainzisches Schloss und Stadtbefestigung. Schlossanlage mit mittelalterlichem Türmersturm (Wahrzeichen), heute Tauberfränkisches Landschaftsmuseum. Altstadt mit fränkischen Fachwerkhäusern, neugotischem Rathaus am Marktplatz, St. Martin, Peterskapelle (1180) und Fachwerkdetails wie Liebler-Haus. Bekannt für Fechtzentrum/Olympiastützpunkt und regionale Weinlandschaft. Map point 49.622756,9.663312 im Marktplatz/Altstadt, zoom 17. Hauptbild Panorama vom Höhberg mit Stadtkirche St. Martin, Kurmainzischem Schloss und Rathaus: The.JaKu, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Tauberbischofsheim, Tourist-Information, Main-Tauber-Kreis, VRN und Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 1680; seven-language city landing page"
+    },
+    {
+      "id": "de-aalen",
+      "name": "Aalen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/aalen",
+      "source_file": "seo-pages/places/germany/aalen.js",
+      "coordinates": {
+        "lat": 48.8379,
+        "lon": 10.093
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aalen",
+        "de": "Aalen",
+        "en": "Aalen",
+        "es": "Aalen",
+        "fr": "Aalen",
+        "it": "Aalen",
+        "nl": "Aalen"
+      },
+      "aliases": [
+        "Aalen",
+        "Stadt Aalen",
+        "Aalen, Ostalbkreis",
+        "Aalen, Baden-Württemberg",
+        "Aalen, Germany"
+      ],
+      "sources": [
+        "https://www.aalen.de/stadtchronik.845.25.htm",
+        "https://www.aalen.de/2-aalen-im-mittelalter.851.25.htm",
+        "https://www.limesmuseum.de/ueber-uns/profil-geschichte",
+        "https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Ostalbkreis a významné centrum Ostwürttemberska na severovýchodním okraji Schwäbische Alb v údolí horního Kocheru. Ves Alon je doložena kolem 1136; založení města přibližně 1241–1246, roku 1360 svobodné říšské město. Velký požár 1634, následná obnova; později těžba železné rudy, železnice a průmysl. Římské jezdecké kastelum 2. století na Limesu, jedno z největších severně od Alp; Limesmuseum dnes sídlí na jeho areálu a prezentuje archeologické nálezy. Mapový bod historické radnice/Marktbrunnen 48.8379,10.0930, zoom 17. Hero fotografie Aalen Historisches Rathaus.jpg, Memorino, Wikimedia Commons, CC BY-SA 3.0 DE. Zdroje: https://www.aalen.de/stadtchronik.845.25.htm ; https://www.aalen.de/2-aalen-im-mittelalter.851.25.htm ; https://www.limesmuseum.de/ueber-uns/profil-geschichte ; https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
     }
   ],
   "version": 1291
