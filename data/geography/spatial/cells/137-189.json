@@ -442,6 +442,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-friedrichshafen",
+      "name": "Friedrichshafen",
+      "route": "/places/germany/friedrichshafen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6513,
+        "lon": 9.4833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedrichshafen",
+        "de": "Friedrichshafen",
+        "en": "Friedrichshafen",
+        "es": "Friedrichshafen",
+        "fr": "Friedrichshafen",
+        "it": "Friedrichshafen",
+        "nl": "Friedrichshafen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-lindau-bodensee",
       "name": "Lindau (Bodensee)",
       "route": "/places/germany/lindau-bodensee",

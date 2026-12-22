@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-friedrichshafen",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 43
+      }
+    ],
+    "de": [
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 43
+      }
+    ],
+    "en": [
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau on Lake Constance",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 43
+      }
+    ],
+    "es": [
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago de Constanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 43
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lac de Constance)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 43
+      }
+    ],
+    "it": [
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago di Costanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 43
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 43
+      }
+    ]
+  }
+}
