@@ -1,5 +1,5 @@
 {
-  "registry_version": 1332,
+  "registry_version": 1333,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62190,6 +62190,57 @@
         "https://commons.wikimedia.org/wiki/File:Burg_Steinsberg,_Sinsheim,_Germany.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace v Rhein-Neckar-Kreis, Baden-Württemberg, v srdci Kraichgau; globální discovery scope. Sinsheim je historické tržní a správní centrum mezi Heidelbergem a Heilbronnem; David Chyträus ho roku 1561 nazval „Nabel des Kraichgaus“. Pravěké a keltské nálezy v okolí, radnice z 1712–1714 nyní Stadtmuseum, příběh Badenské revoluce 1848/49. Burg Steinsberg ve čtvrti Weiler, založená 1109 a středověká, na kopci 333 m s osmibokým bergfriedem a panoramaty Kraichgau; přezdívka Kompass des Kraichgaus. Technik Museum Sinsheim má Concorde a Tupolev Tu-144 a sbírku automobilů, Klima Arena, PreZero Arena. Mapový bod historického Rathaus/Stadtmuseum 49.2531,8.8780, zoom 16. Hero fotografie Burg Steinsberg aerial, Franz Weber, Wikimedia Commons, VRT permission, CC BY-SA 4.0. Zdroje: město Sinsheim historie, turistika a Stadtmuseum; Sinsheimer Erlebnisregion; VRN Burg Steinsberg; Technik Museum; Wikimedia Commons soubor a licence."
+    },
+    {
+      "id": "de-mosbach",
+      "name": "Mosbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mosbach",
+      "source_file": "seo-pages/places/germany/mosbach.js",
+      "coordinates": {
+        "lat": 49.352,
+        "lon": 9.1455
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mosbach",
+        "de": "Mosbach",
+        "en": "Mosbach",
+        "es": "Mosbach",
+        "fr": "Mosbach",
+        "it": "Mosbach",
+        "nl": "Mosbach"
+      },
+      "aliases": [
+        "Mosbach",
+        "Mosbach, Baden-Württemberg",
+        "Mosbach, Germany",
+        "Mosbach im Neckartal"
+      ],
+      "sources": [
+        "https://www.mosbach.de/stadt-und-verwaltung/stadtportraet/stadtgeschichte",
+        "https://www.mosbach.de/kultur-und-tourismus/tourist%2Binformation/fuehrungen%2B_%2Breiseleitungen",
+        "https://www.vrn.de/freizeit/stadtrundgang/mosbach/index.html",
+        "https://www.stadtportal-mosbach.de/die-stadt-mosbach.html",
+        "https://commons.wikimedia.org/wiki/File:201203071345_Mosbach.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, Kreisstadt a největší město Neckar-Odenwald-Kreis v severním Baden-Württemberg, globální discovery scope. Mosbach je poblíž ústí Elz do Neckaru. Klášter „mosabach“ je raně písemně zmíněn kolem 825/826; z klášterního sídla vyrostlo tržiště a správní centrum. Historická Altstadt s hrázděnými domy, Palm’sches Haus dokončeným 1610 pro Schragmüllerovy, radnicí ze 16. století, Salzhaus a Stiftskirche. Stiftskirche sdílená katolíky a protestanty od 1708. Haus Kickelhain je jedním z nejmenších samostatně stojících hrázděných domů v Německu (26 m²), dnes součást Stadtmuseum. Reprezentativní mapový bod tržiště/Palm’sches Haus 49.3520,9.1455, zoom 16. Hero fotografie Palm’sches Haus und Rosenberger Hof am Marktplatz, Hartmann Linge, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Mosbach historie a památky; VRN Stadtrundgang; Stadtportal Mosbach; Wikimedia Commons soubor a licence."
     }
   ],
   "version": 1303
