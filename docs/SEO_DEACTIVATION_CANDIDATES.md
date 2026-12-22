@@ -133,3 +133,8 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Schloss Hof (podstránka Marchegg; v PSČ vrstvě dostane podrobné turistické pokrytí)
 - Hainburg an der Donau
 - Fischamend
+- Breitenbrunn am Neusiedler See
+- Podersdorf am See
+- Mannersdorf am Leithagebirge
+- Purbach am Neusiedler See
+- Frauenkirchen
