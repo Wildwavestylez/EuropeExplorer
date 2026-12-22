@@ -1,5 +1,5 @@
 {
-  "registry_version": 1301,
+  "registry_version": 1302,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60085,6 +60085,57 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-bad-saulgau",
+      "name": "Bad Saulgau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-saulgau",
+      "source_file": "seo-pages/places/germany/bad-saulgau.js",
+      "coordinates": {
+        "lat": 48.0176,
+        "lon": 9.4997
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Saulgau",
+        "de": "Bad Saulgau",
+        "en": "Bad Saulgau",
+        "es": "Bad Saulgau",
+        "fr": "Bad Saulgau",
+        "it": "Bad Saulgau",
+        "nl": "Bad Saulgau"
+      },
+      "aliases": [
+        "Bad Saulgau",
+        "Stadt Bad Saulgau",
+        "Bad Saulgau, Landkreis Sigmaringen",
+        "Bad Saulgau, Baden-Württemberg",
+        "Bad Saulgau, Germany"
+      ],
+      "sources": [
+        "https://www.bad-saulgau-erleben.de/stadterleben/erlebbare-geschichte/",
+        "https://www.bad-saulgau.de/de/rathaus/dienstleistungen/Fremdenverkehr.php",
+        "https://www.bad-saulgau.de/de/kultur-freizeit-einkaufen/stadtmuseum/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, největší město Landkreis Sigmaringen a lázeňské i regionální centrum Horního Švábska. Sulugon a místní kostel jsou doloženy listinou z roku 819, v níž císař Ludvík Pobožný daroval majetek klášteru v Buchau. Historické tržiště a Stadtpfarrkirche St. Johannes Baptist tvoří reprezentativní jádro; turistický městský průvodce zmiňuje tržní práva z roku 1288, Röhrbrunnen, hrázděný Ecklädele z roku 1581 a další historické objekty. Bad Saulgau je státem uznané léčebné lázeňské město se Sonnenhof-Therme a rozsáhlým Kurgartenem s uměním, Kneippovými prvky a vodními cestami. Mapový bod: historické tržiště/Stadtkirche, 48.0176,9.4997, zoom 17. Hero fotografie Bad Saulgau 110-1.jpg zachycuje vstupní část městského kostela a tržiště; Dietrich Krieger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bad-saulgau-erleben.de/stadterleben/erlebbare-geschichte/ ; https://www.bad-saulgau.de/de/rathaus/dienstleistungen/Fremdenverkehr.php ; https://www.bad-saulgau.de/de/kultur-freizeit-einkaufen/stadtmuseum/ ; https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
     }
   ],
   "version": 1298
