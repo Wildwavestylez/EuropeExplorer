@@ -1,5 +1,5 @@
 {
-  "registry_version": 1323,
+  "registry_version": 1324,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61679,6 +61679,56 @@
         "https://commons.wikimedia.org/wiki/File:Freudenstadt-Marktplatz-12-2024-gje.jpg"
       ],
       "editorial_notes": "Freudenstadt, Kreisstadt Landkreis Freudenstadt, im Nordschwarzwald. Herzog Friedrich I. gründete die geplante Residenzstadt 1599; Baumeister Heinrich Schickhardt entwarf den regelmäßigen Grundriss, der an ein Mühlebrettspiel erinnert. Der zentrale Schlossbau wurde nie verwirklicht, stattdessen blieb der 219 x 216 m große Marktplatz als größter umbauter Marktplatz Deutschlands. Arkaden prägen die umliegenden Gebäude; der Platz ist in Oberer Marktplatz, Unterer Marktplatz und Postplatz geteilt. Die Stadtkirche besitzt zwei rechtwinklig angeordnete Kirchenschiffe. Freudenstadt wurde im April 1945 schwer zerstört und in Anlehnung an die historischen Pläne wiederaufgebaut. Nordschwarzwald-Tourismus, Kienberg, Friedrichsturm und Rosenweg. Representative map framing: Marktplatz/Stadtkirche, 48.4655, 8.4123, zoom 16. Hero photo: Freudenstadt-Marktplatz-12-2024-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Sources: Stadt Freudenstadt Marktplatz/Stadtgeschichte/Stadtportrait, Germany Travel, Commons file page."
+    },
+    {
+      "id": "de-horb-am-neckar",
+      "name": "Horb am Neckar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/horb-am-neckar",
+      "source_file": "seo-pages/places/germany/horb-am-neckar.js",
+      "coordinates": {
+        "lat": 48.445,
+        "lon": 8.6914
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horb am Neckar",
+        "de": "Horb am Neckar",
+        "en": "Horb am Neckar",
+        "es": "Horb am Neckar",
+        "fr": "Horb am Neckar",
+        "it": "Horb am Neckar",
+        "nl": "Horb am Neckar"
+      },
+      "aliases": [
+        "Horb",
+        "Horb am Neckar",
+        "Horb, Baden-Württemberg",
+        "Horb, Germany"
+      ],
+      "sources": [
+        "https://www.horb.de/Horb-im-Portrait",
+        "https://www.horb.de/adresse/Schurkenturm-address1687",
+        "https://www.horb.de/adresse/Stiftskirche-Heilig-Kreuz-address1705",
+        "https://commons.wikimedia.org/wiki/File:Horb_am_Neckar_mit_Stiftskirche_und_Sch%C3%BCtteberg_%282019%29.jpg"
+      ],
+      "editorial_notes": "Historische Stadt am oberen Neckar im Landkreis Freudenstadt, Baden-Württemberg. Altstadt mit Stiftskirche Heilig Kreuz (Ursprünge Mitte 13. Jh.; Wiederaufbau nach Stadtbrand 1725 im Barock), Schurkenturm (Wehrturm, wohl Mitte 14. Jh., später Gefängnis), Fachwerk, steilen Stäpfele-Gassen und Rathaus am Marktplatz mit Horber Bilderbuch. Stadtporträt nennt über 900-jährige Geschichte. Repräsentativer Punkt 48.4450,8.6914, Zoom 16. Hero: Horb am Neckar mit Stiftskirche und Schütteberg (2019), Olga Ernst, Wikimedia Commons CC BY-SA 4.0. Quellen Stadt Horb und Wikimedia Commons."
     }
   ],
   "version": 1301
