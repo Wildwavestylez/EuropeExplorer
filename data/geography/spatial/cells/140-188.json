@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-eschborn",
+      "name": "Eschborn",
+      "route": "/places/germany/eschborn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1437,
+        "lon": 8.5688
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschborn",
+        "de": "Eschborn",
+        "en": "Eschborn",
+        "es": "Eschborn",
+        "fr": "Eschborn",
+        "it": "Eschborn",
+        "nl": "Eschborn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-frankfurt-am-main",
       "name": "Frankfurt am Main",
       "route": "/places/germany/frankfurt-am-main",
