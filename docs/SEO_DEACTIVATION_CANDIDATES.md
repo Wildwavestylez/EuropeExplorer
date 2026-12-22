@@ -39,3 +39,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Budatínsky hrad (v PSČ vrstvě dostane podrobný popis, otevírací dobu a případné informace o vstupenkách)
 - Hrad Lietava (v PSČ vrstvě dostane podrobný popis, otevírací dobu a případné informace o vstupenkách)
 - Rajecké Teplice (v PSČ vrstvě dostanou podrobný popis, otevírací dobu a případné informace o vstupenkách)
+- Krásno nad Kysucou
+- Hrad Strečno
+- Turzovka
