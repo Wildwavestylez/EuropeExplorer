@@ -1733,7 +1733,7 @@ První společně potvrzené destinace v pořadí výroby:
 1726. Konstanz – Kreisstadt Landkreis Konstanz a největší město okresu, historické jezerní centrum na Bodamském jezeře s římskými kořeny, katedrálou, starým městem a významnou rolí v dějinách Kostnického koncilu — HOTOVO
 1727. Singen (Hohentwiel) – druhé největší město Landkreis Konstanz, významné hospodářské a dopravní centrum pod vulkanickým vrchem Hohentwiel s pevnostními ruinami a kulturním zázemím Hegau — HOTOVO
 1728. Radolfzell am Bodensee – třetí největší město Landkreis Konstanz, historické město na břehu Bodamského jezera s Münsterem, promenádou a přírodní rezervací Mettnau — HOTOVO
-1729. Lörrach – Kreisstadt Landkreis Lörrach a největší město okresu, významné centrum trojzemí Německa, Švýcarska a Francie s historickým centrem, zámkem Rötteln a kulturním zázemím regionu Basel
+1729. Lörrach – Kreisstadt Landkreis Lörrach a největší město okresu, významné centrum trojzemí Německa, Švýcarska a Francie s historickým centrem, zámkem Rötteln a kulturním zázemím regionu Basel — HOTOVO
 1730. Rheinfelden (Baden) – druhé největší město Landkreis Lörrach, mladší historické město na Hochrheinu s říční promenádou, starými čtvrtěmi a významnou přeshraniční vazbou na švýcarské Rheinfelden
 1731. Weil am Rhein – třetí největší město Landkreis Lörrach, nejjihozápadnější německé město známé muzeem designu Vitra, architektonickým parkem a Dreiländerbrücke spojující Německo s Francií — PSČ
 1732. Offenburg – Kreisstadt Ortenaukreis a největší město okresu, historické centrum Ortenau s barokní radnicí, tradičním tržištěm a významnou regionální kulturní i hospodářskou funkcí
