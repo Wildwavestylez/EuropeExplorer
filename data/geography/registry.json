@@ -1,5 +1,5 @@
 {
-  "registry_version": 1318,
+  "registry_version": 1319,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -38466,6 +38466,61 @@
       "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Landkreis Aichach-Friedberg v Bavorsku. Aichach je úzce spojeno s Wittelsbachy: jejich rodová pevnost Wittelsbach byla poprvé zmíněna 1115, město se rozvíjelo od počátku 13. století a Ludvík Bavorský mu udělil městská privilegia 1347. Stadtplatz sleduje starou obchodní cestu Augsburg–Regensburg, barokní radnice byla postavena 1705–1706, městské brány připomínají opevnění a Untere Tor hostí Wittelsbacher Museum. Nedaleký vodní zámek Unterwittelsbach (Sisi-Schloss) byl loveckým zámkem vévody Maxe v Bavorsku. Reprezentativní mapový bod: historická radnice, 48.459687,11.131483, zoom 16. Hero fotografie Rathaus Aichach '23.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Aichach – Geschichte, Sehenswürdigkeiten und Museen, Stadtführungen; Wikimedia Commons – Rathaus Aichach '23.jpg."
     },
     {
+      "id": "de-albstadt",
+      "name": "Albstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/albstadt",
+      "source_file": "seo-pages/places/germany/albstadt.js",
+      "coordinates": {
+        "lat": 48.2127,
+        "lon": 9.0265
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albstadt",
+        "de": "Albstadt",
+        "en": "Albstadt",
+        "es": "Albstadt",
+        "fr": "Albstadt",
+        "it": "Albstadt",
+        "nl": "Albstadt"
+      },
+      "aliases": [
+        "Albstadt",
+        "Albstadt-Ebingen",
+        "Albstadt, Baden-Württemberg",
+        "Albstadt, Germany"
+      ],
+      "sources": [
+        "https://www.albstadt.de/stadtportrait",
+        "https://www.albstadt.de/stadtgeschichte",
+        "https://www.albstadt-tourismus.de/tour/stadtspaziergang-albstadt-ebingen-78a065ab30",
+        "https://www.albstadt.de/museen",
+        "https://www.landesstelle.de/museen-in-baden-wuerttemberg/museum/maschenmuseum",
+        "https://www.albstadt-tourismus.de/attraktion/schlossfelsenturm-albstadt-ebingen-6c742e45e9",
+        "https://commons.wikimedia.org/wiki/File:Schlossfelsenturm,_Albstadt-Ebingen_(Zollernalbkreis).jpg",
+        "https://www.albstadt-tourismus.de/"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Große Kreisstadt a největší město Zollernalbkreis na Švábské Albě, přibližně 47 tisíc obyvatel a 134 km². Albstadt vznikl 1. ledna 1975 sloučením Ebingen, Tailfingen, Onstmettingen, Pfeffingen a dalších městských částí (celkem 9). Ebingen a Tailfingen byly od 19. století významnými centry textilního a pletařského průmyslu; Maschenmuseum v bývalé textilní strojírně dokumentuje vývoj od roku 1750, včetně historických strojů a textilií. Historické Ebingen reprezentují Martinskirche, Jugendstil-Rathaus z let 1912–1913, Bürgerturm a městské umělecké sbírky. Schlossfelsenturm je 24 m vysoká rozhledna nad Ebingen, otevřená roku 1899, s výhledy na údolí Schmiecha a Švábskou Albu. Prémiové pěší trasy Traufgänge sledují Albtrauf přes lesy, skalní vyhlídky a otevřené krajiny; více než 70 % území města tvoří chráněná přírodní území podle městského portrétu. Reprezentativní mapový bod Ebingen / Rathaus 48.2127,9.0265, zoom 16. Hero fotografie Schlossfelsenturm nad Ebingen: Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Albstadt Stadtportrait, Stadtgeschichte, Albstadt Tourismus Stadtspaziergang, Museen, Maschenmuseum, Schlossfelsenturm, Wikimedia Commons.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "de-altdorf-bei-nuernberg",
       "name": "Altdorf bei Nürnberg",
       "country_code": "DE",
@@ -39038,6 +39093,57 @@
       "editorial_notes": "Bad Königshofen im Grabfeld is a historic spa town in Landkreis Rhön-Grabfeld, Lower Franconia; item in SEO sequence describes it as second-largest town in district. Official municipal tourism: Marktplatz with fountains and medieval Kornstein, Schlundhaus formerly Ratsschenke, Rathaus, Stadtpfarrkirche, Brauhaus and Schranne; Fachwerk and sandstone facades, narrow lanes in regular right-angle grid; natural healing-water lake. Official town profile: Grabfeld ancient settlement area; royal manor named Chuningshaoba; foundation possibly late 7th/early 8th c. but exact date unknown; Rathaus rebuilt in 16th c after fire; tower approx 65m. Hassberge Tourism: first written mention 741, historic square, Rathaus, remnants of old wall, protected Mariä Himmelfahrt church, late Gothic tower around 62m, local mineral springs Urbani and Regius, FrankenTherme lake, Kurpark, Wandelhalle, Gradierwerk, Kneipp. Municipal historic fortification tour mentions Pulverturm, Kasematten, old arsenal, gate and historic wells. Hero photo Marktplatz and Rathaus, Tilman2007, CC BY-SA 3.0. Map focus historical market square 50.3000,10.4680 zoom 16. Editorial story focuses early mention, fortified layout, market square, late Gothic church tower, preserved fortifications and modern spa tradition."
     },
     {
+      "id": "de-bad-krozingen",
+      "name": "Bad Krozingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-krozingen",
+      "source_file": "seo-pages/places/germany/bad-krozingen.js",
+      "coordinates": {
+        "lat": 47.924,
+        "lon": 7.692
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Krozingen",
+        "de": "Bad Krozingen",
+        "en": "Bad Krozingen",
+        "es": "Bad Krozingen",
+        "fr": "Bad Krozingen",
+        "it": "Bad Krozingen",
+        "nl": "Bad Krozingen"
+      },
+      "aliases": [
+        "Bad Krozingen",
+        "Krozingen",
+        "Bad Krozingen, Baden-Württemberg",
+        "Bad Krozingen, Germany"
+      ],
+      "sources": [
+        "https://www.bad-krozingen.de/Unser-Bad-Krozingen/Historisches-Stadtarchiv",
+        "https://www.bad-krozingen.de/Unser-Bad-Krozingen/Staatlich-anerkanntes-Heilbad",
+        "https://www.bad-krozingen.de/Unser-Bad-Krozingen/Sehenswuerdigkeiten/Katholische-Pfarrkirche-St-Alban-address2277",
+        "https://www.bad-krozingen.info/en/health/mineral-thermal-water-composition",
+        "https://commons.wikimedia.org/wiki/File:Kurhaus_in_Bad_Krozingen.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Bad Krozingen v jižním Breisgau, globální discovery scope. Reprezentativní mapový bod 47.9240,7.6920, zoom 17, Kurpark/Kurhaus. Archeologické osídlení regionu od pravěku; St. Alban doložen 1144, barokní hlavní loď 18. století, boční lodě vysvěceny 1932. Termální pramen objeven při hledání ropy v noci 25.–26. 11. 1911, první lázeňský dům 1914, Bad status 1933. Hero photo Kurhaus in Bad Krozingen.jpg, Andreas Schwarzkopf, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Bad Krozingen Historisches & Stadtarchiv; offizieller Heilbad-Artikel; Pfarrkirche St. Alban; Bad Krozingen thermal-water site; Wikimedia Commons."
+    },
+    {
       "id": "de-bad-mergentheim",
       "name": "Bad Mergentheim",
       "country_code": "DE",
@@ -39246,6 +39352,111 @@
       "editorial_notes": "Samostatná historická městská destinace a alpské lázeňské město v jihovýchodním Bavorsku, Landkreis Berchtesgadener Land, v údolí Saalach mezi Berchtesgadenskými Alpami a Chiemgauskými Alpami. Solné prameny u Gruttensteinu a výroba odpařované soli jsou doloženy od raného středověku, solná výroba nejpozději roku 696. Po městském požáru 1834 nechal bavorský král Ludvík I. vystavět dnešní Alte Saline v letech 1836–1851, neorománský průmyslový komplex s čerpací budovou, kaplí a podzemními štolami; od roku 1929 byla výroba přesunuta do Neue Saline a historická zařízení slouží k čerpání léčivé solanky. Königlicher Kurgarten s Gradierhaus je lázeňské zelené centrum od 19. století. Další identita: Predigtstuhlbahn, RupertusTherme, Bad Reichenhaller AlpenSalz, Reber Mozartkugeln. Reprezentativní mapový bod historického centra/Alte Saline 47.7235,12.8787 zoom 16. Hero fotografie Alte Saline (Reichenhall).jpg, Jörg Braukmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Bad Reichenhall, Alte Saline, Germany Travel, Wikimedia Commons."
     },
     {
+      "id": "de-bad-saeckingen",
+      "name": "Bad Säckingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-saeckingen",
+      "source_file": "seo-pages/places/germany/bad-saeckingen.js",
+      "coordinates": {
+        "lat": 47.553,
+        "lon": 7.95
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Säckingen",
+        "de": "Bad Säckingen",
+        "en": "Bad Säckingen",
+        "es": "Bad Säckingen",
+        "fr": "Bad Säckingen",
+        "it": "Bad Säckingen",
+        "nl": "Bad Säckingen"
+      },
+      "aliases": [
+        "Säckingen",
+        "Bad Saeckingen",
+        "Bad Säckingen, Baden-Württemberg"
+      ],
+      "sources": [
+        "https://www.badsaeckingen.de/unsere-stadt/stadt-bad-saeckingen/stadtgeschichte",
+        "https://www.badsaeckingen.de/bad-saeckingen-erleben/rundgang-durch-die-altstadt/tour-through-the-old-town/seite-1/",
+        "https://www.badsaeckingen.de/startseite/entdecken-sie-bad-saeckingen",
+        "https://commons.wikimedia.org/wiki/File:Bad_S%C3%A4ckingen_Fridolinsm%C3%BCnster_mit_Grenzfluss.JPG"
+      ],
+      "editorial_notes": "Historische Kurstadt am Hochrhein direkt an der Schweizer Grenze. Tradition verbindet den Ursprung des Klosters auf einer Rheininsel mit St. Fridolin; Fridolinsmünster mit karolingischer Krypta und barocker Ausstattung. Stadtbild umfasst Münsterplatz, historische Gassen, Schloss Schönau und Rheinpromenade. Literarisch bekannt durch Scheffels Trompeter von Säckingen. Markantes Wahrzeichen ist die gedeckte Holzbrücke über den Rhein nach Stein AG, heutige Gestalt 1785–1803, mehr als 200 m lang. Bergsee und Aqualon-Therme ergänzen die Stadt. Kartenmittelpunkt 47.5530,7.9500, Münster/Altstadt und Brückenbereich Zoom 16. Hero: Fridolinsmünster nahe Grenzfluss, Foto Memorino, Wikimedia Commons CC BY-SA 3.0; Bildseite und Lizenz geprüft. Offizielle Quellen Stadtgeschichte, Altstadtrundgang und Tourismus Bad Säckingen.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.badsaeckingen.de/unsere-stadt/stadt-bad-saeckingen/stadtgeschichte",
+        "https://www.badsaeckingen.de/bad-saeckingen-erleben/rundgang-durch-die-altstadt/tour-through-the-old-town/seite-1/"
+      ]
+    },
+    {
+      "id": "de-bad-saulgau",
+      "name": "Bad Saulgau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-saulgau",
+      "source_file": "seo-pages/places/germany/bad-saulgau.js",
+      "coordinates": {
+        "lat": 48.0176,
+        "lon": 9.4997
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Saulgau",
+        "de": "Bad Saulgau",
+        "en": "Bad Saulgau",
+        "es": "Bad Saulgau",
+        "fr": "Bad Saulgau",
+        "it": "Bad Saulgau",
+        "nl": "Bad Saulgau"
+      },
+      "aliases": [
+        "Bad Saulgau",
+        "Stadt Bad Saulgau",
+        "Bad Saulgau, Landkreis Sigmaringen",
+        "Bad Saulgau, Baden-Württemberg",
+        "Bad Saulgau, Germany"
+      ],
+      "sources": [
+        "https://www.bad-saulgau-erleben.de/stadterleben/erlebbare-geschichte/",
+        "https://www.bad-saulgau.de/de/rathaus/dienstleistungen/Fremdenverkehr.php",
+        "https://www.bad-saulgau.de/de/kultur-freizeit-einkaufen/stadtmuseum/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, největší město Landkreis Sigmaringen a lázeňské i regionální centrum Horního Švábska. Sulugon a místní kostel jsou doloženy listinou z roku 819, v níž císař Ludvík Pobožný daroval majetek klášteru v Buchau. Historické tržiště a Stadtpfarrkirche St. Johannes Baptist tvoří reprezentativní jádro; turistický městský průvodce zmiňuje tržní práva z roku 1288, Röhrbrunnen, hrázděný Ecklädele z roku 1581 a další historické objekty. Bad Saulgau je státem uznané léčebné lázeňské město se Sonnenhof-Therme a rozsáhlým Kurgartenem s uměním, Kneippovými prvky a vodními cestami. Mapový bod: historické tržiště/Stadtkirche, 48.0176,9.4997, zoom 17. Hero fotografie Bad Saulgau 110-1.jpg zachycuje vstupní část městského kostela a tržiště; Dietrich Krieger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bad-saulgau-erleben.de/stadterleben/erlebbare-geschichte/ ; https://www.bad-saulgau.de/de/rathaus/dienstleistungen/Fremdenverkehr.php ; https://www.bad-saulgau.de/de/kultur-freizeit-einkaufen/stadtmuseum/ ; https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
+    },
+    {
       "id": "de-bad-staffelstein",
       "name": "Bad Staffelstein",
       "country_code": "DE",
@@ -39452,6 +39663,56 @@
         "https://commons.wikimedia.org/wiki/File:Bad_W%C3%B6rishofen,_Luitpold-Leusser-Platz_mit_Kurhaus_(2012-07-24).JPG"
       ],
       "editorial_notes": "Bad Wörishofen, město a Kneipp-Heilbad v bavorském Švábsku, Landkreis Unterallgäu. První listinná zmínka Werenshova 1067. Dominikánský klášter, barokní kostel 1718–1721 pod vedením Dominika Zimmermanna. Sebastian Kneipp byl od 1855 zpovědníkem kláštera a od 1881 farářem St. Justina, zde rozvíjel holistickou metodu zdraví. Obec rozhodla o lázeňském statusu 1890, Kurpark započal 1894, titul Bad 1920, městská práva a Kneipp-Heilbad 1994. Historická Wandelhalle byla postavena 1890, uchovává kazatelnu, z níž Kneipp přednášel. Kurhaus / Luitpold-Leusser-Platz mapový střed 48.0068,10.5927 zoom 16. Hlavní foto Luitpold-Leusser-Platz mit Kurhaus (2012-07-24), Lothar Spurzem, Wikimedia Commons, CC BY-SA 2.0 Germany. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
+    },
+    {
+      "id": "de-balingen",
+      "name": "Balingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/balingen",
+      "source_file": "seo-pages/places/germany/balingen.js",
+      "coordinates": {
+        "lat": 48.2711,
+        "lon": 8.8514
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Balingen",
+        "de": "Balingen",
+        "en": "Balingen",
+        "es": "Balingen",
+        "fr": "Balingen",
+        "it": "Balingen",
+        "nl": "Balingen"
+      },
+      "aliases": [
+        "Balingen",
+        "Balingen, Baden-Württemberg",
+        "Balingen, Germany"
+      ],
+      "sources": [
+        "https://www.balingen.de/balingen.de%2CLde/Startseite/Stadt%2B_%2BBuergerservice/Stadtteile%2Bund%2B_%2Bgeschichte.html",
+        "https://www.balingen.de/unsere-stadt/Stadtportrait/Stadtrundgang",
+        "https://www.balingen.de/leben-in-balingen/oeffentliche%20einrichtungen/stadtarchiv/stadtchronik",
+        "https://commons.wikimedia.org/wiki/File:Wehrturm_und_Zollernschloss_(Balingen).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, okresní město Zollernalbkreis na okraji Švábské Alby. Poprvé písemně doloženo 863/864, městská práva udělena hrabětem Friedrichem von Zollern roku 1255; město se stalo centrem panství Schalksburg. Opakované požáry, zejména velký požár roku 1809, vedly k přestavbě centra v klasicistním půdorysu s pravidelnými bloky. Charakteristické památky: Zollernschloss, Reiterhaus, zachovaná věž městského opevnění, evangelický pozdně gotický Stadtkirche na Marktplatz, jehož stavba probíhala 1443–1541, s osmibokou věží vysokou 62 m, Rathaus z roku 1811 a Marktbrunnen s figurou rytíře z roku 1550. Reprezentativní bod historického centra a Zollernschloss 48.2711,8.8514, zoom 17. Hero foto Wehrturm und Zollernschloss: Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Balingen Stadtgeschichte, Stadtrundgang, Stadtchronik, Wikimedia Commons.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "de-bamberg",
@@ -40536,6 +40797,63 @@
       "editorial_notes": "Významné středověké město v bavorských Frankách, globální scope. Osídlení spojováno s franským královským dvorem kolem 8. století, první písemná zmínka 1188. Ve středověku svobodné říšské město s obchodem a výrobou sukna; 1323 právo používat vlastní míru sukna. Münster St. Georg vznikal 1448–1499. Současné městské opevnění se budovalo od cca 1372, dochovaný okruh asi 2,5 km, čtyři městské brány a 20 věží. Bavorský král Ludwig I. v roce 1826 zakázal bourání hradeb a věží. Reprezentativní mapový bod historického centra/Weinmarkt, 49.0694,10.3197, zoom 16. Hero photo: Dinkelsbühl Münster St. Georg Chor.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský historický přehled a sights, turistický servis Dinkelsbühl, FrankenTourismus, Wikimedia Commons."
     },
     {
+      "id": "de-donaueschingen",
+      "name": "Donaueschingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/donaueschingen",
+      "source_file": "seo-pages/places/germany/donaueschingen.js",
+      "coordinates": {
+        "lat": 47.952,
+        "lon": 8.5032
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Donaueschingen",
+        "de": "Donaueschingen",
+        "en": "Donaueschingen",
+        "es": "Donaueschingen",
+        "fr": "Donaueschingen",
+        "it": "Donaueschingen",
+        "nl": "Donaueschingen"
+      },
+      "aliases": [
+        "Donaueschingen",
+        "Donaueschingen, Baden-Württemberg",
+        "Donaueschingen, Germany"
+      ],
+      "sources": [
+        "https://www.donaueschingen.de/historisches",
+        "https://www.donaueschingen.de/donauquelle",
+        "https://en.deutsche-donau.de/staedte-orte/donaueschingen/",
+        "https://lgrbwissen.lgrb-bw.de/geotourismus/quellen/karstquellen/donauquelle-donaueschingen",
+        "https://commons.wikimedia.org/wiki/File:Donaueschingen-Schloss-2003-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, druhé největší město Schwarzwald-Baar-Kreis, známé historickou Donauquelle jako symbolickým pramenem Dunaje a bývalou rezidencí Fürstenbergů. Eschingen doloženo roku 889; kníže Josef Wilhelm Ernst přesunul rezidenci ze Stühlingenu roku 1723; městská práva 1810. Donauquelle mezi kostelem St. Johann a zámkem, dnešní úprava 1875, socha Matky Baar od Adolfa Heera 1895. Breg a Brigach se spojují východně od města; Donauquelle je krasový pramen a historický symbol pramene Dunaje. Hero image Fürstenbergisches Schloss, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Mapové centrum 47.9520, 8.5032 zoom 16.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.donaueschingen.de/historisches",
+        "https://www.donaueschingen.de/donauquelle",
+        "https://en.deutsche-donau.de/staedte-orte/donaueschingen/",
+        "https://lgrbwissen.lgrb-bw.de/geotourismus/quellen/karstquellen/donauquelle-donaueschingen"
+      ]
+    },
+    {
       "id": "de-donauwoerth",
       "name": "Donauwörth",
       "country_code": "DE",
@@ -40891,6 +41209,56 @@
         "https://commons.wikimedia.org/wiki/File:Eichst%C3%A4tt_Willibaldsburg_von_NW.JPG"
       ],
       "editorial_notes": "Historická biskupská a univerzitní městská destinace v srdci Naturpark Altmühltal, globální city node (ne lokální landmark). Biskupství zde vzniklo v 8. století; historické centrum je známé barokním Residenzplatzem, katedrálou s křížovou chodbou, sakrálními muzei a architekturou bývalých knížecích biskupů. Willibaldsburg založena 1355, později přestavěna na reprezentativní rezidenci; zachovány opevnění, bastiony, Gemmingenbau, dnes Jura-Museum a muzeum pravěku/raných dějin. Bastionsgarten inspirovaný Hortus Eystettensis. Solnhofenské vápence zachovávají fosilie tropické lagunové krajiny před cca 150 miliony let; Jura-Museum vystavuje Archaeopteryx a Juravenator, mimo jiné. Eichstätt je kulturní výchozí bod Altmühltal-Panoramaweg a pěších/cyklistických tras. Mapa: historické centrum Residenzplatz, souřadnice 48.8924,11.1846 zoom 16. Hero fotografie Eichstätt Willibaldsburg von NW.JPG, Heinrich Stürzl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Eichstätt, Willibaldsburg, Jura-Museum, Franken Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-emmendingen",
+      "name": "Emmendingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/emmendingen",
+      "source_file": "seo-pages/places/germany/emmendingen.js",
+      "coordinates": {
+        "lat": 48.12022,
+        "lon": 7.84983
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Emmendingen",
+        "de": "Emmendingen",
+        "en": "Emmendingen",
+        "es": "Emmendingen",
+        "fr": "Emmendingen",
+        "it": "Emmendingen",
+        "nl": "Emmendingen"
+      },
+      "aliases": [
+        "Emmendingen",
+        "Emmendingen, Baden-Württemberg",
+        "Emmendingen, Germany"
+      ],
+      "sources": [
+        "https://www.emmendingen.de/stadt-emmendingen/geschichte/emmendinger-stadtgeschichte",
+        "https://stadtarchiv.emmendingen.de/stadtgeschichte/kurzer-abriss",
+        "https://tourismus.emmendingen.de/entdecken-erleben/insider-tipps",
+        "https://tourismus.emmendingen.de/emmendingen-region/ruine-hochburg",
+        "https://commons.wikimedia.org/wiki/File:Marktplatz_(Emmendingen)_7914.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Emmendingen, globální discovery scope. Reprezentativní mapový bod 48.12022,7.84983, zoom 17, historický Marktplatz a Altes Rathaus. První písemná zmínka 1091; tržní právo 1418, Marktplatz vznikal v polovině 15. století; stará radnice 1729 dnes hostí Deutsches Tagebucharchiv; městská práva udělil markrabě Jacob III. 1. 1. 1590. V okolí Markgrafenschloss, Stadttor, Jüdisches Museum/Mikwe a zřícenina Hochburg. Hero photo Marktplatz (Emmendingen) 7914.jpg, joergens.mi, Wikimedia Commons, CC BY-SA 3.0."
     },
     {
       "id": "de-erding",
@@ -41311,6 +41679,57 @@
       "editorial_notes": "Fraueninsel s benediktinským klášterem Frauenwörth, tradiční založení 782 vévodou Tassilem III.; první známá abatyše Irmengard (†866), patronka Chiemgau. Klášterní münster, karolinská torhalle, samostatný Campanile, rybářská vesnice a umělecká tradice; sekularizace 1803, pozdější obnova a školní tradice. Ostrov bez aut a jízdních kol, přibližně půlhodinový pěší okruh. Mapový bod 47.8730, 12.4210; zoom 16. Hero fotografie Klosteranlage Frauenwörth.jpg, Schreinermeister, Wikimedia Commons; licence ověřit v souborovém popisu. Zdroje: Frauenwörth Abbey, Chiemsee-Alpenland Tourism, Prien Tourism, Chiemsee-Schifffahrt a Wikimedia Commons.",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-freiburg-im-breisgau",
+      "name": "Freiburg im Breisgau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/freiburg-im-breisgau",
+      "source_file": "seo-pages/places/germany/freiburg-im-breisgau.js",
+      "coordinates": {
+        "lat": 47.9957,
+        "lon": 7.8529
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freiburg im Breisgau",
+        "de": "Freiburg im Breisgau",
+        "en": "Freiburg im Breisgau",
+        "es": "Friburgo de Brisgovia",
+        "fr": "Fribourg-en-Brisgau",
+        "it": "Friburgo in Brisgovia",
+        "nl": "Freiburg im Breisgau"
+      },
+      "aliases": [
+        "Freiburg",
+        "Freiburg im Breisgau",
+        "Friburgo de Brisgovia",
+        "Fribourg-en-Brisgau",
+        "Friburgo in Brisgovia"
+      ],
+      "sources": [
+        "https://visit.freiburg.de/en/freiburg-muenster-cathedral",
+        "https://visit.freiburg.de/en/discover/sightseeing/old-town",
+        "https://www.freiburg.de/pb/site/Freiburg/get/documents/freiburg/daten/bauen/stadtplanung/01%20Innenstadt.pdf",
+        "https://commons.wikimedia.org/wiki/File:Freiburg_-_M%C3%BCnsterplatz.jpg"
+      ],
+      "editorial_notes": "Významná samostatná městská destinace Freiburg im Breisgau, založená roku 1120 Konrádem II. ze Zähringenu. Freiburgský Münster byl zahájen kolem 1200 a dokončen 1513; západní věž měří 116 m a je výjimečným gotickým dílem. Městské Bächle jsou historické úzké vodní kanály, původně praktické pro přívod vody a protipožární účely. Univerzita založena 1457. Velká část centra byla zničena náletem v listopadu 1944 a obnovena podle historického půdorysu. Reprezentativní bod: Münsterplatz/katedrála, 47.9957,7.8529, zoom 17. Hero fotografie Freiburg - Münsterplatz.jpg, Sven Puth, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Freiburg tourism, městský historický přehled, Wikimedia Commons."
     },
     {
       "id": "de-freising",
@@ -42778,6 +43197,50 @@
       "editorial_notes": "Samostatná přírodní turistická destinace v Chiemgauských Alpách, nikoli město. Hlavní vrchol 1 669 m, východní vrchol 1 664 m nese 12m Chiemgaukreuz, největší železný vrcholový kříž Bavorských Alp. Dřevěný kříž z roku 1923 zničil blesk; nové železné dílo zhotovili kovář Josef Hell a truhlář Franz Schaffner, roku 1950 byly využity i součásti vyřazeného tanku, kříž požehnán v srpnu 1951. Lanovka z Aschau im Chiemgau trvá asi 15 minut na stanici přibližně 1 467 m. Místní síť panoramatických stezek, alpské pastviny a náročné skalnaté výstupy; vrcholový přístup vyžaduje jistotu kroku a některé úseky jsou exponované. Mapový bod hlavního vrcholu 47.75552, 12.36419, zoom 14. Hero foto Kampenwand mit Gipfelkreuz.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Chiemsee-Alpenland Tourismus, Kampenwandseilbahn, Aschau Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-karlsruhe",
+      "name": "Karlsruhe",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/karlsruhe",
+      "source_file": "seo-pages/places/germany/karlsruhe.js",
+      "coordinates": {
+        "lat": 49.0094,
+        "lon": 8.4044
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlsruhe",
+        "de": "Karlsruhe",
+        "en": "Karlsruhe",
+        "es": "Karlsruhe",
+        "fr": "Karlsruhe",
+        "it": "Karlsruhe",
+        "nl": "Karlsruhe"
+      },
+      "aliases": [
+        "Karlsruhe",
+        "Karlsruhe, Baden-Württemberg",
+        "Karlsruhe, Germany",
+        "Fächerstadt Karlsruhe"
+      ],
+      "editorial_notes": "Samostatná městská destinace, sídelní město Regierungsbezirk Karlsruhe a významné kulturní, vědecké a právní centrum Bádenska-Württemberska. Základní kámen nové rezidence markraběte Karla Viléma položili 17. 6. 1715; zámek tvoří střed 32 radiálních alejí vějířovitého půdorysu. Klasicistní centrum utvářel Friedrich Weinbrenner; kamenná pyramida na Marktplatz připomíná urbanistický rozvoj 19. století. ZKM sídlí v bývalé zbrojní továrně a spojuje umění, média, výzkum a digitální tvorbu. Karlsruhe se roku 2019 stalo první německou UNESCO Creative City of Media Arts. Mapa: zámek/Marktplatz 49.0094, 8.4044, zoom 16. Hero: Schloss Karlsruhe und Fächerstadt.jpg, Carsten Naber, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.karlsruhe-erleben.de/en/stadtportrait ; https://stadtgeschichte.karlsruhe.de/materialien-zur-stadtgeschichte/einstiege-in-die-stadtgeschichte/kurze-stadtgeschichte ; https://www.karlsruhe.de/kultur-freizeit/medienkunst-und-film ; https://www.cityofmediaarts.de/en/creative_cities/karlsruhe/ ; https://commons.wikimedia.org/wiki/File:Schloss_Karlsruhe_und_F%C3%A4cherstadt.jpg."
+    },
+    {
       "id": "de-karlstadt",
       "name": "Karlstadt",
       "country_code": "DE",
@@ -43298,6 +43761,58 @@
       "editorial_notes": "Významná alpská přírodní a kulturní destinace v národním parku Berchtesgaden: jezero Königssee sevřené strmými skalními stěnami, lodní přístup na poloostrov Hirschau a poutní kostel St. Bartholomä založený roku 1134, s charakteristickou barokní trojapsidou z roku 1697. Bývalý lovecký zámeček byl po připojení Berchtesgadenu k Bavorsku roku 1810 oblíbeným místem bavorských králů. Mapový bod 47.5461, 12.9656, zoom 14. Hero image Wikimedia Commons File:St. Bartholomä (Königssee).jpg; ověřit aktuální licenci/atribuci přímo na file page při případném CI audit."
     },
     {
+      "id": "de-konstanz",
+      "name": "Konstanz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/konstanz",
+      "source_file": "seo-pages/places/germany/konstanz.js",
+      "coordinates": {
+        "lat": 47.6603,
+        "lon": 9.175
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Konstanz",
+        "de": "Konstanz",
+        "en": "Konstanz",
+        "es": "Konstanz",
+        "fr": "Konstanz",
+        "it": "Konstanz",
+        "nl": "Konstanz"
+      },
+      "aliases": [
+        "Konstanz",
+        "Constance",
+        "Konstanz am Bodensee",
+        "Konstanz, Baden-Württemberg",
+        "Konstanz, Germany"
+      ],
+      "sources": [
+        "https://www.konstanz.de/leben%2Bin%2Bkonstanz/stadtportraet/stadtgeschichte",
+        "https://www.konstanz.de/imperia/",
+        "https://www.konstanz-info.com/erleben-entdecken/themenjahre/jahr-der-geschichte-2-0",
+        "https://commons.wikimedia.org/wiki/File:Konstanz_M%C3%BCnster.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Konstanz, Kreisstadt a největší město Landkreis Konstanz, global discovery scope. Mapový bod v historickém centru u Münsterplatz, 47.6603,9.1750, zoom 17. Římské opevněné sídlo na dnešním Münsterhügel; jméno Constantia. Od 6. století do 1827 biskupské sídlo. Kostnický koncil 1414–1418, volba Martina V. papežem 1417. Historické staré město a katedrála Münster. Přístavní socha Imperia od Petera Lenka z roku 1993, výška 9 m, významný symbol města. Hero photo Konstanz Münster.jpg, Wikimedia Commons, author Elektroll, CC0 1.0. Zdroje: Stadt Konstanz Stadtgeschichte, Imperia; Konstanz Info Geschichte; Wikimedia Commons file page.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "de-kronach",
       "name": "Kronach",
       "country_code": "DE",
@@ -43611,6 +44126,66 @@
       ],
       "editorial_notes": "Samostatná památková a historická destinace, nikoli městský hub. Koncentrační tábor založený nacistickým režimem v roce 1938 poblíž žulových lomů; vězni byli nuceni pracovat v nelidských podmínkách, od roku 1943 také v produkci pro zbrojní průmysl. Přibližně 100 000 vězňů prošlo komplexem, nejméně 30 000 nepřežilo. Rozsáhlý komplex zahrnoval mnoho pobočných táborů. Památník založený přeživšími v letech 1946–47 uchovává apelplatz, strážní věže, krematorium a další pozůstatky. Historické expozice představují dějiny tábora i jeho následky. Mapový bod: memorial grounds 49.7349,12.3591, zoom 16. Hero image Tal des Todes Flossenbürg 01.jpg, Kritzolina, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální KZ-Gedenkstätte Flossenbürg, Stiftung Bayerische Gedenkstätten, US Holocaust Memorial Museum.",
       "created_from": "SEO_SEQUENCE.md item 1371; seven-language memorial landing page"
+    },
+    {
+      "id": "de-lahr-schwarzwald",
+      "name": "Lahr/Schwarzwald",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lahr-schwarzwald",
+      "source_file": "seo-pages/places/germany/lahr-schwarzwald.js",
+      "coordinates": {
+        "lat": 48.3379,
+        "lon": 7.8716
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lahr/Schwarzwald",
+        "de": "Lahr/Schwarzwald",
+        "en": "Lahr/Schwarzwald",
+        "es": "Lahr/Schwarzwald",
+        "fr": "Lahr/Schwarzwald",
+        "it": "Lahr/Schwarzwald",
+        "nl": "Lahr/Schwarzwald"
+      },
+      "aliases": [
+        "Lahr",
+        "Lahr/Schwarzwald",
+        "Lahr, Baden-Württemberg",
+        "Lahr, Germany"
+      ],
+      "sources": [
+        "https://www.lahr.de/geschichte-der-stadt-lahr.1046.htm",
+        "https://www.lahr.de/storchenturm.11531.htm",
+        "https://www.lahr.de/geschichte.11677.htm",
+        "https://erlebe.lahr.de/lahr-entdecken.232373.htm",
+        "https://www.lahr.de/stadtmuseum.16266.htm",
+        "https://commons.wikimedia.org/wiki/File:Storchenturm_Lahr.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a druhé největší město Ortenaukreis. Lahr se rozvinul u hradu Geroldsecků založeného kolem 1218/20; sídlo před hradem získalo městská práva roku 1278. Storchenturm je dochovaným zbytkem hlubokého hradu a městským symbolem. Po požáru 1677 se Lahr v 18. století zvedl jako obchodní město Horního Rýna; Kaiserstraße a Urteilsplatz uchovávají kupecké a měšťanské domy. Weinbrennerovská průmyslová budova dnešní radnice připomíná počátky tabákového a kartonážního průmyslu; od 19. století Lahr vyrostl v průmyslové centrum. Město dnes spojuje historické centrum, Stadtpark, městské muzeum a každoroční Chrysanthema, květinový a kulturní festival. Mapa zaměřena na Storchenturm / Urteilsplatz, 48.3379, 7.8716, zoom 16. Hero fotografie Storchenturm Lahr.jpg, Bigbratze, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Lahr, Erlebe Lahr, Schwarzwald Tourismus, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.lahr.de/geschichte-der-stadt-lahr.1046.htm",
+        "https://www.lahr.de/storchenturm.11531.htm",
+        "https://www.lahr.de/geschichte.11677.htm",
+        "https://erlebe.lahr.de/lahr-entdecken.232373.htm",
+        "https://www.lahr.de/stadtmuseum.16266.htm"
+      ]
     },
     {
       "id": "de-landau-an-der-isar",
@@ -44082,6 +44657,57 @@
         "https://commons.wikimedia.org/wiki/File:Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace ve Westallgäu, okres Lindau, Bavorsko. Lindenberg leží na slunné výšině mezi Bodamským jezerem a Alpami, je státem uznaným Luftkurortem a regionálním centrem. Kloboučnická výroba z něj v 19. a na počátku 20. století učinila známé „Klein-Paris der Hutmode“; kolem 1900 zde fungovalo přibližně 30 továren s produkcí asi 4 milionů slaměných klobouků. Německé muzeum klobouků otevřelo v prosinci 2014 v bývalé továrně Ottmar Reich. Dominantou města je neobarokní Stadtpfarrkirche St. Peter und Paul, vysvěcená 1914, zvaná Dom des Westallgäus; starší Aureliuskirche a historický Friedhofspark připomínají předchozí centrum. Waldsee je místní rekreační moor-bathing lake, uváděný jako nejvýše položený Moorbadesee v Německu (765 m). Reprezentativní mapový bod: centrum / Stadtpfarrkirche 47.6035,9.8997, zoom 16. Hero fotografie detailu hlavního oltáře Stadtpfarrkirche St. Peter und Paul: Lindenberg_Stadtpfarrkirche_Hochaltar_Engelskonzer_links.jpg, Andreas Praefcke, Wikimedia Commons, CC BY 3.0. Zdroje: město Lindenberg, turistický prospekt, Westallgäu Tourism, Allgäu GmbH, Wikimedia Commons."
+    },
+    {
+      "id": "de-loerrach",
+      "name": "Lörrach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/loerrach",
+      "source_file": "seo-pages/places/germany/loerrach.js",
+      "coordinates": {
+        "lat": 47.6156,
+        "lon": 7.661
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lörrach",
+        "de": "Lörrach",
+        "en": "Lörrach",
+        "es": "Lörrach",
+        "fr": "Lörrach",
+        "it": "Lörrach",
+        "nl": "Lörrach"
+      },
+      "aliases": [
+        "Loerrach",
+        "Lörrach, Baden-Württemberg",
+        "Lörrach, Germany"
+      ],
+      "sources": [
+        "https://www.loerrach.de/de/Stadt-Buergerschaft/Loerrach-im-ueberblick/Stadtportraet",
+        "https://www.loerrach.de/de/Loerrach-Erleben/Tourismus/EntdeckensWert",
+        "https://www.loerrach.de/burg-roetteln",
+        "https://www.loerrach.de/de/Stadt-Buergerschaft/Loerrach-im-ueberblick/Stadtportraet/Geschichte",
+        "https://www.loerrach.de/de/Loerrach-Erleben/Tourismus/EntdeckensWert/Dreilaendermuseum",
+        "https://commons.wikimedia.org/wiki/File:L%C3%B6rrach_Burgruine_R%C3%B6tteln_01.JPG"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, Kreisstadt Landkreis Lörrach a významné kulturní i nákupní centrum trojzemí Německa, Francie a Švýcarska. Osada doložena jako Lorracho roku 1102; tržní právo 1403, městská práva 1682. Burg Rötteln, jedna z největších zřícenin jižního Badenska, postavena v 11. století, rozšířena Hachberg-Hochberg a zničena 1678 francouzskými vojsky. Dreiländermuseum věnuje hlavní expozici historii regionu tří zemí; město známé festivalem Stimmen, sochařskými trasami a street art v Open Bridge. Poloha na jižním Markgräflerlandu poblíž Basileje, Alsaska a Černého lesa. Reprezentativní mapový bod centrum Lörrach 47.6156,7.6610, zoom 16. Hero fotografie Burg Rötteln, Zairon, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Lörrach / turistika / historie / Dreiländermuseum a Wikimedia Commons."
     },
     {
       "id": "de-lohr-am-main",
@@ -45907,6 +46533,50 @@
       "created_from": "SEO_SEQUENCE item 1678; seven-language city landing page"
     },
     {
+      "id": "de-offenburg",
+      "name": "Offenburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/offenburg",
+      "source_file": "seo-pages/places/germany/offenburg.js",
+      "coordinates": {
+        "lat": 48.4694,
+        "lon": 7.943
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Offenburg",
+        "de": "Offenburg",
+        "en": "Offenburg",
+        "es": "Offenburg",
+        "fr": "Offenburg",
+        "it": "Offenburg",
+        "nl": "Offenburg"
+      },
+      "aliases": [
+        "Offenburg",
+        "Offenburg, Baden-Württemberg",
+        "Offenburg, Germany",
+        "Offenburg, Ortenau"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Ortenau u úpatí Černého lesa, známá barokním centrem, radnicí z roku 1741, Fischmarkt s Löwenbrunnen z roku 1599, kapucínským klášterem (jedinou stavbou, která přežila požár města roku 1689) a Salmenem, kde roku 1847 zaznělo 13 požadavků badenského lidu. Salmen se později stal synagogou a byl zničen během pogromu 1938; dnes je pamětním a kulturním místem. Město má významnou regionální roli, kulturní fórum, veletrhy a vinařskou tradici Ortenau. Reprezentativní bod historického centra/radnice 48.4694, 7.9430, zoom 17. Hero fotografie Rathaus und Ursulasäule, Wladyslaw Sojka, Wikimedia Commons, Free Art License (FAL), https://artlibre.org/licence/lal/en/. Zdroje: https://www.offenburg.de/en/dear-guests-welcome-to-offenburg/tourism-information/what-is-worth-seeing/ ; https://www.offenburg.de/de/zu-gast-in-offenburg/touristinfo/sehenswertes/ ; https://www.offenburg.de/de/leben-in-offenburg/kultur/freiheitsstadt-offenburg/der-salmen/ ; https://www.offenburg.de/de/zu-gast-in-offenburg/touristinfo/stadtinformation/offenburg-mitten-in-baden/ ; https://commons.wikimedia.org/wiki/File:Offenburg_-_Innenstadt_-_Rathaus_und_Ursulas%C3%A4ule.jpg"
+    },
+    {
       "id": "de-olympiapark-olympiastadion",
       "name": "Olympiapark und Olympiastadion",
       "country_code": "DE",
@@ -46372,6 +47042,56 @@
       "created_from": "SEO_SEQUENCE.md item 1173; seven-language city landing page"
     },
     {
+      "id": "de-radolfzell-am-bodensee",
+      "name": "Radolfzell am Bodensee",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/radolfzell-am-bodensee",
+      "source_file": "seo-pages/places/germany/radolfzell-am-bodensee.js",
+      "coordinates": {
+        "lat": 47.7376,
+        "lon": 8.9692
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radolfzell am Bodensee",
+        "de": "Radolfzell am Bodensee",
+        "en": "Radolfzell am Bodensee",
+        "es": "Radolfzell am Bodensee",
+        "fr": "Radolfzell am Bodensee",
+        "it": "Radolfzell am Bodensee",
+        "nl": "Radolfzell am Bodensee"
+      },
+      "aliases": [
+        "Radolfzell",
+        "Radolfzell am Bodensee",
+        "Radolfzell, Baden-Württemberg",
+        "Radolfzell, Germany"
+      ],
+      "sources": [
+        "https://www.radolfzell-tourismus.de/en/poi/detail/radolfzell-am-bodensee-c06d3d5662",
+        "https://www.radolfzell-tourismus.de/en/poi/detail/old-town-of-radolfzell-on-lake-constance-f9e4831040",
+        "https://www.radolfzell-tourismus.de/en/insights/the-mettnau",
+        "https://commons.wikimedia.org/wiki/File:Radolfzell_M%C3%BCnster_Unserer_Lieben_Frau_Turm_1.JPG"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, třetí největší město u Bodamského jezera a město Landkreis Konstanz. Radolfzell am Bodensee založil roku 826 biskup Radolf z Verony jako Cella Ratoldi na pozemcích kláštera Reichenau; tržní místo kolem 1100, městská práva 1267. Münster Unserer Lieben Frau je pozdně gotický, věž vysoká 82 m. Hausherrenfest navazuje na poutní tradici spojenou s relikviemi Theoponta, Senesia a Zena. Poloostrov Mettnau s přírodní rezervací vyhlášenou 1938 (140 ha) chrání mokřady a vodní ptactvo; dlouhá jezerní promenáda, historické centrum a lázeňské zázemí METTNAU. Mapový bod u Münsteru: 47.7376,8.9692, zoom 17. Hero photo: Radolfzell Münster Unserer Lieben Frau Turm 1.JPG, author Zairon, CC BY-SA 3.0. Zdroje: Radolfzell Tourismus, Wikimedia Commons."
+    },
+    {
       "id": "de-ravensburg",
       "name": "Ravensburg",
       "country_code": "DE",
@@ -46782,56 +47502,6 @@
       "editorial_notes": "Samostatná landmark podstránka města Ansbach, nikoli nová city page. Rezidence vyrostla ze středověkého komplexu, přestavba 1705–1730, interiéry převážně 1734–1745 pod Leopoldo Retti. 27 Prunkräume; hlavní patro se třemi oddělenými apartmány markraběte, markraběnky a hostů pro dvorské ceremonie. Festsaal s freskou Carla Carloneho, rokoko galerie, Spiegelkabinett s míšeňským porcelánem a gotická síň z 2. poloviny 16. století s ansbašskou fajánsí a porcelánem. Poslední markrabě abdikoval 1791, palác přestal být panovnickým sídlem, což přispělo k zachování interiérů. Adresa Promenade 27, 91522 Ansbach. Map center 49.30065,10.57135 zoom 17. Hero photo reused from city Ansbach: Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Sources: Bavarian Palace Administration, Ansbach tourism, Wikimedia Commons."
     },
     {
-      "id": "de-sigmaringen",
-      "name": "Sigmaringen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/sigmaringen",
-      "source_file": "seo-pages/places/germany/sigmaringen.js",
-      "coordinates": {
-        "lat": 48.085,
-        "lon": 9.2165
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sigmaringen",
-        "de": "Sigmaringen",
-        "en": "Sigmaringen",
-        "es": "Sigmaringen",
-        "fr": "Sigmaringen",
-        "it": "Sigmaringen",
-        "nl": "Sigmaringen"
-      },
-      "aliases": [
-        "Sigmaringen",
-        "Sigmaringen, Baden-Württemberg",
-        "Sigmaringen, Upper Danube",
-        "Sigmaringen, Germany"
-      ],
-      "sources": [
-        "https://www.sigmaringen.de/de/Kultur-Freizeit/Sigmaringen-entdecken/",
-        "https://hohenzollern-schloss.de/en/heritage",
-        "https://tourismus-sigmaringen.de/",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Sigmaringen_HH1.jpg"
-      ],
-      "editorial_notes": "City on the Upper Danube in Baden-Württemberg; historic castle above river developed from medieval fortress into princely residence. Official city history notes 1077 siege and liberation tied to Henry IV's return from Canossa; Hohenzollern seat from 1535. Schloss Sigmaringen includes richly furnished historic rooms and a major private arms collection. Town centre, Danube cycling route and hiking trails in the Swabian Jura / Danube valley. Map focus castle/old town, 48.0850,9.2165 zoom 17. Hero photo Schloss Sigmaringen HH1.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Sources Stadt Sigmaringen, official castle site, tourism Sigmaringen, Wikimedia Commons."
-    },
-    {
       "id": "de-reutlingen",
       "name": "Reutlingen",
       "country_code": "DE",
@@ -46881,6 +47551,57 @@
         "https://commons.wikimedia.org/wiki/File:Marienkirche_Reutlingen_a.JPG"
       ],
       "editorial_notes": "Kreisstadt Landkreis Reutlingen am Fuß der Schwäbischen Alb; historische Freie Reichsstadt, Marktrecht um 1180 von Kaiser Friedrich I. Barbarossa. Marienkirche gotische Basilika gebaut 1247–1343; 71 m Westturm mit vergoldetem Engel von 1343; nationales Kulturdenkmal seit 1988. Stadtbrand 1726 zerstörte großen Teil der Altstadt; historische Reste der Befestigung: Tübinger Tor, Gartentor, Eisturm, Stadtmauerhäuser. Marktbrunnen von 1570, Spitalhof aus 13. Jh., Spreuerhofstraße als laut Guinness World Records engste Straße der Welt; Achalm und Biosphärengebiet Schwäbische Alb als Landschaftskontext. Map focus Marienkirche/Altstadt 48.4926, 9.2076 zoom 17. Hero photo Marienkirche Reutlingen a.JPG, Manuel Ehmann, Wikimedia Commons, CC BY-SA 3.0 Germany; verified on file page. Sources: Stadt Reutlingen, StaRT City Guide, bwegt Baden-Württemberg, Wikimedia Commons."
+    },
+    {
+      "id": "de-rheinfelden-baden",
+      "name": "Rheinfelden (Baden)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rheinfelden-baden",
+      "source_file": "seo-pages/places/germany/rheinfelden-baden.js",
+      "coordinates": {
+        "lat": 47.5557,
+        "lon": 7.789
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rheinfelden (Baden)",
+        "de": "Rheinfelden (Baden)",
+        "en": "Rheinfelden (Baden)",
+        "es": "Rheinfelden (Baden)",
+        "fr": "Rheinfelden (Baden)",
+        "it": "Rheinfelden (Baden)",
+        "nl": "Rheinfelden (Baden)"
+      },
+      "aliases": [
+        "Rheinfelden Baden",
+        "Rheinfelden (Baden), Baden-Württemberg",
+        "Rheinfelden (Baden), Germany"
+      ],
+      "sources": [
+        "https://www.rheinfelden.de/Stadt-Umwelt/Rheinfelden-am-Hochrhein/Stadtgeschichte",
+        "https://www.rheinfelden.de/Stadt-Umwelt/Rheinfelden-am-Hochrhein",
+        "https://www.tourismus-rheinfelden.de/stadt/wissenswertes",
+        "https://www.tourismus-rheinfelden.de/stadt/sehenswertes",
+        "https://www.tourismus-rheinfelden.de/tschamberhoehle/info",
+        "https://commons.wikimedia.org/wiki/File:Rheinfelden_(Baden)_-_Alte_Rheinbr%C3%BCcke,_Stadtstele_von_Leonhard_Eder,_Silhouette_von_Rheinfelden_AG.jpg"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, druhá největší obec Landkreis Lörrach s 34 tisíci obyvateli, na německém břehu Hochrheinu v trojzemí Německa, Švýcarska a Francie. Dnešní centrum bylo před 1800 převážně zemědělskou krajinou; železnice Basel–Säckingen otevřela v roce 1856 zastávku Bei Rheinfelden. Průkopnická evropská říční vodní elektrárna byla dokončena a uvedena do provozu 1898, přilákala průmysl a pracovníky z Evropy. Městská práva 17. 10. 1922, jméno Rheinfelden (Baden); historické Nollingen se stalo součástí města. Starý most propojuje obě Rheinfelden přes hranici. Zajímavosti: Haus Salmegg, výstavní pavilon Kraftwerk 1898, Schloss Beuggen, Wasserturm, římské pozůstatky v Nollingen a Tschamberhöhle s přístupnými více než 500 m chodeb a vodopádem do 5 m (prohlídky/rezervace). Mapový bod starý most/centrum 47.5557,7.7890, zoom 16. Hero fotografie starý most a městská stéla, Latschari, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Rheinfelden, Tourismus Rheinfelden a Wikimedia Commons."
     },
     {
       "id": "de-roemerpark-ruffenhofen",
@@ -47143,6 +47864,114 @@
         "https://commons.wikimedia.org/wiki/File:MK58711_Rothenburg_ob_der_Tauber.jpg"
       ],
       "editorial_notes": "Významná historická městská destinace ve středních Frankách, globální scope. Hrad doložený ve 12. století; roku 1274 získalo Rothenburg status svobodného říšského města a ve 14.–15. století patřilo k významným franckým městským státům. Historické jádro si uchovalo městskou siluetu, hrázděné domy, kostely, radnici a rozsáhlé opevnění. Roku 1631 obsazeno během třicetileté války; místní tradice spojuje záchranu města s legendou Meistertrunk. V 19. století jej objevili romantici a jeho středověké panorama se stalo symbolem německého romantismu. Městská zeď obepíná staré město přibližně čtyřkilometrovým okruhem; turistický zdroj popisuje 42 historických věží. Map focus: historické centrum a Marktplatz, 49.37720,10.17960, zoom 16. Hero photo: MK58711 Rothenburg ob der Tauber.jpg by Martin Kraft, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální turistický portál města, Tourismus Nürnberg, Wikimedia Commons."
+    },
+    {
+      "id": "de-rottenburg-am-neckar",
+      "name": "Rottenburg am Neckar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rottenburg-am-neckar",
+      "source_file": "seo-pages/places/germany/rottenburg-am-neckar.js",
+      "coordinates": {
+        "lat": 48.47725,
+        "lon": 8.9339
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rottenburg am Neckar",
+        "de": "Rottenburg am Neckar",
+        "en": "Rottenburg am Neckar",
+        "es": "Rottenburg am Neckar",
+        "fr": "Rottenburg am Neckar",
+        "it": "Rottenburg am Neckar",
+        "nl": "Rottenburg am Neckar"
+      },
+      "aliases": [
+        "Rottenburg am Neckar",
+        "Rottenburg",
+        "Rottenburg, Baden-Württemberg",
+        "Rottenburg am Neckar, Germany"
+      ],
+      "sources": [
+        "https://www.rottenburg.de/stadtgeschichte.62.htm?lnav=560",
+        "https://www.visit-rottenburg.de/tourismus-freizeit/freizeit/kranz-der-kapellen-1",
+        "https://www.kreis-tuebingen.de/%2CLde_DE/landkreis_%2Blandratsamt/staedte_%2Bgemeinden/rottenburg",
+        "https://commons.wikimedia.org/wiki/File:Rottenburg_am_Neckar_2022_-Domkirche_St._Martin_-_by-RaBoe_021.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Tübingen a sídlo katolické diecéze Rottenburg-Stuttgart. Římské Sumelocenna bylo založeno kolem roku 85 n. l. za Domitiana a kolem poloviny 2. století se stalo hlavním sídlem Civitas Sumelocennensis. Archeologické doklady zahrnují přibližně 7 km dlouhý vodovod, lázně a 32 m dlouhou veřejnou latrínu vystavenou v Römisches Stadtmuseum Sumelocenna. Středověké město se rozvíjelo od 13. století; historické centrum tvoří Marktplatz, barokní Rathaus a Dom St. Martin se spätgotickým prolamovaným helmou věže. Rottenburg je biskupským městem a má otevřené promenádní nábřeží Neckaru; panoramatický výhled na krajinu mezi Schwarzwaldem a Schwäbischer Alb nabízí Weilerburg. Reprezentativní bod historického centra / Dom St. Martin 48.47725,8.9339, zoom 17. Hero fotografie Domkirche St. Martin: Ra Boe / Raboe001, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Rottenburg Stadtgeschichte, Visit Rottenburg Sumelocenna, Landkreis Tübingen, Wikimedia Commons.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "de-rottweil",
+      "name": "Rottweil",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rottweil",
+      "source_file": "seo-pages/places/germany/rottweil.js",
+      "coordinates": {
+        "lat": 48.1674,
+        "lon": 8.6273
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rottweil",
+        "de": "Rottweil",
+        "en": "Rottweil",
+        "es": "Rottweil",
+        "fr": "Rottweil",
+        "it": "Rottweil",
+        "nl": "Rottweil"
+      },
+      "aliases": [
+        "Rottweil",
+        "Rottweil, Baden-Württemberg",
+        "Rottweil, Germany"
+      ],
+      "sources": [
+        "https://www.tourismus-rottweil.de/en/the-original/romans",
+        "https://www.tourismus-rottweil.de/en/the-original/historical-town-centre",
+        "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
+        "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt",
+        "https://commons.wikimedia.org/wiki/File:ThyssenKrupp_Test_Tower,_Rottweil.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Rottweil. Římské Arae Flaviae se rozvíjelo od 1. století; status římského municipia doložen dřevěnou tabulkou z 4. 8. 186 n. l. Středověké město bylo významnou svobodnou říšskou obcí; historické centrum tvoří měšťanské domy, Schwarzes Tor, Hochturm, Kapellenturm a Heilig-Kreuz-Münster. Místní Fasnet patří ke švábské-alemanské masopustní tradici. Moderní dominanta TK Elevator Testturm měří 246 m a má veřejnou plošinu ve výšce 232 m. Mapové centrum historického jádra, 48.1674, 8.6273, zoom 16. Hero fotografie Testturm Rottweil.jpg, Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tourismus Rottweil, Stadt Rottweil, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.tourismus-rottweil.de/en/the-original/romans",
+        "https://www.tourismus-rottweil.de/en/the-original/historical-town-centre",
+        "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
+        "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt"
+      ]
     },
     {
       "id": "de-ruhpolding",
@@ -47661,6 +48490,65 @@
       "editorial_notes": "Große Kreisstadt im Rems-Murr-Kreis, etwa 30 km östlich von Stuttgart im Remstal. Erste urkundliche Erwähnung 1235; Ausbau zur Stadt unter Graf Ulrich I. von Württemberg um 1250, befestigte Stadt ab 1262. Im 16. Jahrhundert württembergische Landesfestung mit Bastionen. 1634 während des Dreißigjährigen Krieges durch Bombardement und Brand nahezu zerstört; Ausnahmen Burgschloss, Chor der Stadtkirche und zwei Häuser. Barockes Rathaus 1726–1730; denkmalgeschützte Fachwerkaltstadt Teil der Deutschen Fachwerkstraße. Gottlieb Daimler geboren am 17. März 1834 in der Höllgasse; Geburtshaus heute Museum/Tagungsstätte. Stadtportrait berichtet 41.789 Einwohner (Februar 2025), 56,83 km², Remsbahn ab 1861, S-Bahn-Endpunkt S2. Repräsentativer Map-Mittelpunkt Marktplatz 48.8056,9.5279, Zoom 17. Hauptbild Marktplatz in Schorndorf, Oscar 0711, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Schorndorf, Stuttgart Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-schramberg",
+      "name": "Schramberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schramberg",
+      "source_file": "seo-pages/places/germany/schramberg.js",
+      "coordinates": {
+        "lat": 48.2269,
+        "lon": 8.3842
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schramberg",
+        "de": "Schramberg",
+        "en": "Schramberg",
+        "es": "Schramberg",
+        "fr": "Schramberg",
+        "it": "Schramberg",
+        "nl": "Schramberg"
+      },
+      "aliases": [
+        "Schramberg",
+        "Schramberg, Baden-Württemberg",
+        "Schramberg, Germany"
+      ],
+      "sources": [
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtportrait.php",
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtteile/Talstadt.php",
+        "https://www.schramberg.de/de/stadt/kultur-sport/fasnet.php",
+        "https://www.junghans-terrassenbau-museum.de/",
+        "https://www.tourismus-rottweil.de/ort/schramberg-f418dcf026",
+        "https://commons.wikimedia.org/wiki/File:Landappbw_216871_1823_Terrassenbau_Junghans_Schramberg.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Rottweil. Schramberg leží v pěti údolích středního Schwarzwaldu, hlavní Talstadt v kotlině Schiltach; šest městských částí se rozprostírá do okolních výšin. Hodinářskou tradici zahájila továrna Erharda Junghanse založená 1861; terasová průmyslová budova Philippa Jakoba Manze vznikla 1916–1918 a nyní hostí muzeum. Zřícenina Hohenschramberg nad městem, Park der Zeiten, městské a auto-hodinářské muzeum; tradiční Fasnet a Bach-na-Fahrt. Souřadnice městského centra 48.2269, 8.3842, map zoom 16. Hero fotografie Junghans Terrassenbau, Martin Hahn, Wikimedia Commons, CC0 1.0. Zdroje: Stadt Schramberg, Junghans Terrassenbau Museum, Tourismus Rottweil, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtportrait.php",
+        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtteile/Talstadt.php",
+        "https://www.schramberg.de/de/stadt/kultur-sport/fasnet.php",
+        "https://www.junghans-terrassenbau-museum.de/",
+        "https://www.tourismus-rottweil.de/ort/schramberg-f418dcf026"
+      ]
+    },
+    {
       "id": "de-schrobenhausen",
       "name": "Schrobenhausen",
       "country_code": "DE",
@@ -47969,6 +48857,56 @@
       "editorial_notes": "Významná samostatná městská destinace a průmyslové, kulturní i správní centrum Dolních Frank. Schweinfurt leží na Mohanu; historické kořeny jako svobodné říšské město, městská obnova po zkáze roku 1554. Renesanční radnice Nikolaus Hofmann, dokončena 1570–1572; staré čtvrti Zürch a Fischerrain, Schrotturm spojený s výrobou broků. Friedrich Fischer od roku 1883 používal vlastní kuličkovou brusku k sériové výrobě přesných kalených ocelových kuliček, klíčová inovace pro ložiskový průmysl. Museum Georg Schäfer s významnou sbírkou německého malířství 1760–1930 a Kunsthalle se současným uměním. Mapa: historické centrum/Marktplatz, 50.0450,10.2340, zoom 16. Hero fotografie renesanční radnice na Marktplatz: Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Schweinfurt Tourism, FrankenTourismus, městská Standortbeschreibung, Wikimedia Commons."
     },
     {
+      "id": "de-sigmaringen",
+      "name": "Sigmaringen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sigmaringen",
+      "source_file": "seo-pages/places/germany/sigmaringen.js",
+      "coordinates": {
+        "lat": 48.085,
+        "lon": 9.2165
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sigmaringen",
+        "de": "Sigmaringen",
+        "en": "Sigmaringen",
+        "es": "Sigmaringen",
+        "fr": "Sigmaringen",
+        "it": "Sigmaringen",
+        "nl": "Sigmaringen"
+      },
+      "aliases": [
+        "Sigmaringen",
+        "Sigmaringen, Baden-Württemberg",
+        "Sigmaringen, Upper Danube",
+        "Sigmaringen, Germany"
+      ],
+      "sources": [
+        "https://www.sigmaringen.de/de/Kultur-Freizeit/Sigmaringen-entdecken/",
+        "https://hohenzollern-schloss.de/en/heritage",
+        "https://tourismus-sigmaringen.de/",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Sigmaringen_HH1.jpg"
+      ],
+      "editorial_notes": "City on the Upper Danube in Baden-Württemberg; historic castle above river developed from medieval fortress into princely residence. Official city history notes 1077 siege and liberation tied to Henry IV's return from Canossa; Hohenzollern seat from 1535. Schloss Sigmaringen includes richly furnished historic rooms and a major private arms collection. Town centre, Danube cycling route and hiking trails in the Swabian Jura / Danube valley. Map focus castle/old town, 48.0850,9.2165 zoom 17. Hero photo Schloss Sigmaringen HH1.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Sources Stadt Sigmaringen, official castle site, tourism Sigmaringen, Wikimedia Commons."
+    },
+    {
       "id": "de-sindelfingen",
       "name": "Sindelfingen",
       "country_code": "DE",
@@ -48017,6 +48955,56 @@
         "https://commons.wikimedia.org/wiki/File:Martinskirche_%28Sindelfingen%29_Ostansicht.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, globální discovery scope. Římské sídliště pod Goldberg kolem 90 n. l.; kolem 1060 založen kanovnický klášter a zahájena románská Martinskirche, dokončená 1133. Město založil hrabě Rudolf z Tübingenu roku 1263 vedle klášterního okrsku. Kanovnický klášter byl přeložen do Tübingenu 1476/77. V 19. století centrum ručního tkalcovství; manufaktura 1835 a mechanické tkalcovny kolem 1880. Roku 1915 se usadila Daimler-Motoren-Gesellschaft a město se rozvíjelo jako průmyslové centrum. Hero fotografie Martinskirche (Sindelfingen) Ostansicht.jpg, autor Moleskine, Wikimedia Commons, CC BY-SA 4.0. Mapový bod u historického centra/Martinskirche 48.7130,9.0030, zoom 17. Zdroje: Stadt Sindelfingen Stadtgeschichte; Visit Sindelfingen; Stadtgeschichtlicher Weg; Wikimedia Commons."
+    },
+    {
+      "id": "de-singen-hohentwiel",
+      "name": "Singen (Hohentwiel)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/singen-hohentwiel",
+      "source_file": "seo-pages/places/germany/singen-hohentwiel.js",
+      "coordinates": {
+        "lat": 47.7596,
+        "lon": 8.84
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Singen (Hohentwiel)",
+        "de": "Singen (Hohentwiel)",
+        "en": "Singen (Hohentwiel)",
+        "es": "Singen (Hohentwiel)",
+        "fr": "Singen (Hohentwiel)",
+        "it": "Singen (Hohentwiel)",
+        "nl": "Singen (Hohentwiel)"
+      },
+      "aliases": [
+        "Singen",
+        "Singen am Hohentwiel",
+        "Singen, Baden-Württemberg",
+        "Singen, Germany"
+      ],
+      "sources": [
+        "https://erlebe.singen.de/",
+        "https://erlebe.singen.de/entdecken-erleben/hohentwiel-erleben",
+        "https://erlebe.singen.de/entdecken-erleben/hohentwiel-erleben/unbezwingbare-festung",
+        "https://commons.wikimedia.org/wiki/File:Hohentwiel_Baden-W..jpg"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, druhé největší město Landkreis Konstanz. Singen leží mezi Bodamským jezerem a vulkanickou krajinou Hegau pod Hohentwiel (686 m). Místní turistický portál uvádí historii pevnosti od roku 914; později byla rezidencí švábských vévodů a württemberskou zemskou pevností, dnes patří k největším německým pevnostním zříceninám. Výhled z vrcholu na Hegau, Bodamské jezero a Alpy. Město je regionálním hospodářským, kulturním a dopravním centrem. Reprezentativní mapový bod: centrum Singen 47.7596,8.8400, zoom 16. Hero fotografie Hohentwiel Baden-W..jpg, autor Kauk0r, CC BY-SA 3.0. Zdroje: oficiální Singen Tourismus; Wikimedia Commons."
     },
     {
       "id": "de-sonthofen",
@@ -48588,6 +49576,163 @@
       "created_from": "SEO_SEQUENCE.md item 1205; seven-language city landing page"
     },
     {
+      "id": "de-trossingen",
+      "name": "Trossingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/trossingen",
+      "source_file": "seo-pages/places/germany/trossingen.js",
+      "coordinates": {
+        "lat": 48.0742,
+        "lon": 8.6373
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trossingen",
+        "de": "Trossingen",
+        "en": "Trossingen",
+        "es": "Trossingen",
+        "fr": "Trossingen",
+        "it": "Trossingen",
+        "nl": "Trossingen"
+      },
+      "aliases": [
+        "Trossingen, Baden-Württemberg"
+      ],
+      "sources": [
+        "https://www.trossingen.de/freizeit-gaeste/willkommen-in-trossingen",
+        "https://www.trossingen.de/freizeit-gaeste/museen/deutsches-harmonikamuseum",
+        "https://harmonika-museum.de/",
+        "https://commons.wikimedia.org/wiki/File:HOHNER_in_Trossingen.JPG"
+      ],
+      "editorial_notes": "Zweitgrößte Stadt im Landkreis Tuttlingen, Musikstadt auf der Baar. 1857 gründete Matthias Hohner seine Harmonika-Werkstatt; heute beherbergt das historische Hohner-Areal das Deutsche Harmonikamuseum mit über 25.000 Instrumenten, Katalogen und Dokumenten. Staatliche Musikhochschule, kulturelle Einrichtungen, Kesselhaus, Eisenbahnmuseum, Trossinger Bähnle und Auberlehaus. Stadtzentrum/Hohner-Areal Koordinaten 48.0742, 8.6373, Zoom 16. Hero-Foto Hohner-Firmensitz, Wikimedia Commons Gabriel Rinaldi, CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.trossingen.de/freizeit-gaeste/willkommen-in-trossingen",
+        "https://www.trossingen.de/freizeit-gaeste/museen/deutsches-harmonikamuseum",
+        "https://harmonika-museum.de/"
+      ]
+    },
+    {
+      "id": "de-tuebingen",
+      "name": "Tübingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tuebingen",
+      "source_file": "seo-pages/places/germany/tuebingen.js",
+      "coordinates": {
+        "lat": 48.5205,
+        "lon": 9.0538
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tübingen",
+        "de": "Tübingen",
+        "en": "Tübingen",
+        "es": "Tubinga",
+        "fr": "Tübingen",
+        "it": "Tubinga",
+        "nl": "Tübingen"
+      },
+      "aliases": [
+        "Tübingen",
+        "Universitätsstadt Tübingen",
+        "Tübingen, Baden-Württemberg",
+        "Tübingen, Germany"
+      ],
+      "sources": [
+        "https://www.tuebingen-info.de/de/service/presse-fotos-videos/tuebingen-das-wichtigste-in-kuerze",
+        "https://www.uni-tuebingen.de/en/255269",
+        "https://www.unimuseum.uni-tuebingen.de/en/museum-at-hohentuebingen-castle",
+        "https://commons.wikimedia.org/wiki/File:Tuebingen-neckarfront-stocherkaehne.jpg",
+        "https://www.tuebingen-info.de/de/mein-aufenthalt/in-tuebingen-bleiben/24-stunden"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Tübingen a tradiční univerzitní město v Bádensku-Württembersku. Tübingen má přes 900 let městské historie; zámek Hohentübingen stojí na místě hradu doloženého roku 1078 a dnes hostí univerzitní Muzeum Alte Kulturen s archeologickými sbírkami a originálními exponáty světového dědictví UNESCO Ice Age Art. Eberhard Karls Universität byla založena 1477, její historické budovy jsou rozptýlené po starém městě. Hölderlinturm byl domovem Friedricha Hölderlina od 1807 do jeho smrti 1843; dnes je muzeem. Neckarfront, Platanenallee (stromy vysazované od 1828) a tradiční Stocherkähne patří k charakteristickému městskému obrazu. Reprezentativní mapový bod historického centra/Marktplatz: 48.5205,9.0538, zoom 17. Hero foto Neckarfront a Stocherkähne: Tuebingen-neckarfront-stocherkaehne.jpg, Dktue, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tübingen Tourismus, Univerzita Tübingen, Muzeum Alte Kulturen, Wikimedia Commons. Oficiální turistický itinerář potvrzuje propojení Neckarfront, Hölderlinturm, Stocherkähne, Stiftskirche, Marktplatz a historického centra."
+    },
+    {
+      "id": "de-tuttlingen",
+      "name": "Tuttlingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tuttlingen",
+      "source_file": "seo-pages/places/germany/tuttlingen.js",
+      "coordinates": {
+        "lat": 47.9846,
+        "lon": 8.8177
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tuttlingen",
+        "de": "Tuttlingen",
+        "en": "Tuttlingen",
+        "es": "Tuttlingen",
+        "fr": "Tuttlingen",
+        "it": "Tuttlingen",
+        "nl": "Tuttlingen"
+      },
+      "aliases": [
+        "Tuttlingen, Baden-Württemberg"
+      ],
+      "sources": [
+        "https://www.tuttlingen.de/",
+        "https://www.tuttlingen.de/de/unsere-stadt/stadtgeschichte",
+        "https://www.tuttlingen.de/de/unsere-stadt/sehenswuerdigkeiten",
+        "https://commons.wikimedia.org/wiki/File:Tuttlingen_Honberg.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Tuttlingen und größte Stadt des Kreises. Historischer Stadtkern, Honberg-Festungsruine als Aussichtspunkt, junge Donau und Nähe zum Naturraum Donautal mit Felsen und Wanderwegen. International bedeutender Standort für chirurgische und medizinische Instrumente mit langer handwerklicher Entwicklung. Koordinaten Zentrum 47.9846, 8.8177, Altstadt/Honberg Zoom 15. Hero-Motiv Honberg über der Stadt, Bildautor/CC Lizenz vor Veröffentlichung verifizieren.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.tuttlingen.de/",
+        "https://www.tuttlingen.de/de/unsere-stadt/stadtgeschichte",
+        "https://www.tuttlingen.de/de/unsere-stadt/sehenswuerdigkeiten"
+      ]
+    },
+    {
       "id": "de-ulm",
       "name": "Ulm",
       "country_code": "DE",
@@ -48743,6 +49888,65 @@
         "https://commons.wikimedia.org/wiki/File:Basilika_Vierzehnheiligen,_Meisterwerk_des_fr%C3%A4nkischen_Barocks.jpg"
       ],
       "editorial_notes": "Samostatná poutní bazilika u Bad Staffelsteinu, součást místního landmark clusteru, nikoli globální městská destinace. Poutní tradice vychází z vidění langheimského pastýře Hermanna Leichta v letech 1445–1446; kaple na místě vznikla 1448. Základní kámen dnešní baziliky položen 23. 4. 1743 podle projektu Balthasara Neumanna; vysvěcena 14. 9. 1772 po 29 letech stavby. Gnadenaltar na místě údajného zjevení vytvořil Michael Küchel, výzdobu a štuky Johann Michael Feichtmayr, fresky Giuseppe Appiani. Titul Basilica minor získala roku 1897. Reprezentativní bod 50.115667,11.054072, zoom 17. Hero photo: Basilika Vierzehnheiligen, Meisterwerk des fränkischen Barocks.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální historie baziliky; Arcidiecéze Bamberg; Wikimedia Commons."
+    },
+    {
+      "id": "de-villingen-schwenningen",
+      "name": "Villingen-Schwenningen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/villingen-schwenningen",
+      "source_file": "seo-pages/places/germany/villingen-schwenningen.js",
+      "coordinates": {
+        "lat": 48.06,
+        "lon": 8.459
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Villingen-Schwenningen",
+        "de": "Villingen-Schwenningen",
+        "en": "Villingen-Schwenningen",
+        "es": "Villingen-Schwenningen",
+        "fr": "Villingen-Schwenningen",
+        "it": "Villingen-Schwenningen",
+        "nl": "Villingen-Schwenningen"
+      },
+      "aliases": [
+        "Villingen-Schwenningen",
+        "Villingen",
+        "Schwenningen",
+        "Villingen-Schwenningen, Baden-Württemberg",
+        "Villingen-Schwenningen, Germany"
+      ],
+      "sources": [
+        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/geschichte-villingen-schwenningen/",
+        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/",
+        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/willkommen-in-vs/highlights-in-vs/",
+        "https://www.villingen-schwenningen.de/tourismus-erleben/vs-erleben/sehenswuerdigkeiten/stadtbezirk-villingen/",
+        "https://commons.wikimedia.org/wiki/File:Villingen-Schwenningen,_Villingen,_M%C3%BCnster_--_2025_--_8248.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu. Villingen získal roku 999 od Oty III. Markt-, Münz- und Zollrecht; historické město Zähringů s téměř zachovanou středověkou městskou hradbou, branami a věžemi, Münster Unserer Lieben Frau goticky dokončen 1284. Schwenningen poprvé doloženo 817, v 19. století centrum hodinářského průmyslu, někdy prezentováno jako největší hodinářské město světa. Dvojměstí spojeno správní reformou 1972. Evropské rozvodí: Brigach směrem k Dunaji, pramen Neckaru poblíž Schwenningen; Schwenninger Moos. Hero image Villinger Münster, Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0. Mapové centrum staré Villingen 48.0603, 8.4590 zoom 16. Zdroje město Villingen-Schwenningen, městská turistika a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/geschichte-villingen-schwenningen/",
+        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/",
+        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/willkommen-in-vs/highlights-in-vs/",
+        "https://www.villingen-schwenningen.de/tourismus-erleben/vs-erleben/sehenswuerdigkeiten/stadtbezirk-villingen/"
+      ]
     },
     {
       "id": "de-vilshofen-an-der-donau",
@@ -48948,6 +50152,114 @@
         "https://commons.wikimedia.org/wiki/File:Walchensee.png"
       ],
       "editorial_notes": "Alpské jezero v Horním Bavorsku na území obce Kochel am See, přibližně 75–80 km jižně od Mnichova. Hladina kolem 799,5 m n. m., plocha přibližně 16,1–16,4 km², maximální hloubka asi 189,5–190 m. Je jedním z nejhlubších alpských jezer Německa; průzračná tyrkysová voda mu vynesla přezdívku Bavorský Karibik. Nad severním břehem Herzogstand a Jochberg, na jihu panorama Karwendelu. Oblíbený pro koupání, plachtění, windsurfing, potápění a horskou turistiku; bez motorových člunů, přírodní břehy a omezená parkovací kapacita. Od roku 1924 slouží jako zásobárna pro Walchenseekraftwerk; elektrárna leží zhruba 200 m níže u Kochelsee. Reprezentativní mapový bod 47.595,11.3194 zoom 13. Hero fotografie Walchensee.png, Joe MiGo, Wikimedia Commons, CC0 1.0. Zdroje: Munich Travel, město Mnichov, Tölzer Land, okres Bad Tölz-Wolfratshausen, Wikimedia Commons."
+    },
+    {
+      "id": "de-waldkirch",
+      "name": "Waldkirch",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/waldkirch",
+      "source_file": "seo-pages/places/germany/waldkirch.js",
+      "coordinates": {
+        "lat": 48.094,
+        "lon": 7.961
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waldkirch",
+        "de": "Waldkirch",
+        "en": "Waldkirch",
+        "es": "Waldkirch",
+        "fr": "Waldkirch",
+        "it": "Waldkirch",
+        "nl": "Waldkirch"
+      },
+      "aliases": [
+        "Waldkirch",
+        "Waldkirch, Baden-Württemberg",
+        "Waldkirch, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-waldkirch.de/start/stadtinformation%2Bund%2Btourismus/orgelstadt",
+        "https://www.stadt-waldkirch.de/start/stadtinformation%2Bund%2Btourismus/sehenswertes.html",
+        "https://www.stadt-waldkirch.de/start/stadtinformation%20und%20tourismus/waldkirch%20besuchen.html",
+        "https://www.elztalmuseum.de/%2CLen/home.html",
+        "https://www.breisgau-burgen.de/index.php/breisgau-burgen/burgen-q-z/waldkirch-kastelburg",
+        "https://commons.wikimedia.org/wiki/File:Waldkirch_-_Kastelburg.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Waldkirch, druhé největší město Landkreis Emmendingen, global discovery scope. Reprezentativní mapový bod Marktplatz / historické centrum 48.0940,7.9610, zoom 17. Waldkirch má více než 200letou tradici mechanického varhanářství, vývoj z hodin s hudebními mechanismy a export varhan, orchestrionů i flašinetů do světa v 19. století. Kastelburg postavena cca 1250–1260 na kopci nad městem; věž nabízí výhled na Elztal a okolí. Elztalmuseum dokumentuje regionální dějiny a hudební automaty. Barokní Stiftskirche St. Margarethen od 1734, historický Marktplatz a týdenní trhy. Stadtrainsee, Schwarzwaldzoo, Kandel a Silbersteig Suggental jako přírodní/rekreační zajímavosti. Hero photo Waldkirch - Kastelburg.jpg, Wikimedia Commons, CC BY-SA 4.0 (ověřit konkrétního autora přímo na file page). Zdroje: Stadt Waldkirch Orgelstadt, Highlights, Waldkirch besuchen; Elztalmuseum; Breisgau-Burgen Kastelburg; Wikimedia Commons.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-waldshut-tiengen",
+      "name": "Waldshut-Tiengen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/waldshut-tiengen",
+      "source_file": "seo-pages/places/germany/waldshut-tiengen.js",
+      "coordinates": {
+        "lat": 47.6231,
+        "lon": 8.2172
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waldshut-Tiengen",
+        "de": "Waldshut-Tiengen",
+        "en": "Waldshut-Tiengen",
+        "es": "Waldshut-Tiengen",
+        "fr": "Waldshut-Tiengen",
+        "it": "Waldshut-Tiengen",
+        "nl": "Waldshut-Tiengen"
+      },
+      "aliases": [
+        "Waldshut",
+        "Tiengen",
+        "Waldshut-Tiengen, Baden-Württemberg",
+        "Waldshut-Tiengen am Hochrhein"
+      ],
+      "sources": [
+        "https://www.waldshut-tiengen.de/unsere-stadt/stadtportrait",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/geschichtliches",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/sehenswuerdigkeiten/waldshut",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/sehenswuerdigkeiten/tiengen",
+        "https://commons.wikimedia.org/wiki/File:Waldshut_WT_Altstadt.JPG"
+      ],
+      "editorial_notes": "Dvojměstí na Hochrheinu u švýcarské hranice a jižního Černého lesa. Waldshut je historicky doložen roku 1256, tradičně spojen s Habsburky; centrum na Kaiserstraße mezi Horní a Dolní branou. Tiengen má samostatné středověké jádro, Storchenturm, zámek a barokní kostel Maria Himmelfahrt. Důležité jsou Rheinpromenade, řeka Wutach a regionální přeshraniční charakter. Mapový bod a výřez: Waldshut Altstadt, 47.6231,8.2172 zoom 16. Hero fotografie: Waldshut WT Altstadt.JPG, Badener (Lutz Fischer-Lamprecht), Wikimedia Commons, CC BY-SA 3.0; file page and license checked. Oficiální zdroje: Stadt Waldshut-Tiengen Stadtportrait, Geschichtliches, Sehenswürdigkeiten Waldshut und Tiengen.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.waldshut-tiengen.de/unsere-stadt/stadtportrait",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/geschichtliches"
+      ]
     },
     {
       "id": "de-walhalla",
@@ -49260,6 +50572,51 @@
         "https://commons.wikimedia.org/wiki/File:Alte_Akademie_1_Freising-1.jpg"
       ],
       "editorial_notes": "Samostatná landmark/district landing page Weihenstephan v lokálním landmark clusteru města Freising, nikoli nová městská stránka ani globální evropský city node. Weihenstephan je známý freisingský Ortsteil a bývalý benediktinský klášterní areál na kopci. Tradice datuje založení kláštera sv. Korbinianem do roku 725; jméno Weihenstephan doloženo roku 1003, benediktinské opatství od 1021. Pivovarské právo získal opat Arnold roku 1040, při sekularizaci 1803 klášter zrušen, státní pivovar dál fungoval. Z klášterního hospodářství vzniklo zemědělské vzdělávání a dnešní TUM School of Life Sciences / Hochschule Weihenstephan-Triesdorf campus; známé botanické a výukové zahrady, historická Alte Akademie, pivovarské budovy, art trail. Mapový bod Alte Akademie, 48.395003,11.729053 zoom17. Hero photo Alte Akademie 1 Freising-1.jpg, Rufus46, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Landkreis Freising tourism, Weihenstephan brewery official history, City Freising Weihenstephan campus, TUM history, Wikimedia Commons."
+    },
+    {
+      "id": "de-weil-am-rhein",
+      "name": "Weil am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weil-am-rhein",
+      "source_file": "seo-pages/places/germany/weil-am-rhein.js",
+      "coordinates": {
+        "lat": 47.5934,
+        "lon": 7.62
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weil am Rhein",
+        "de": "Weil am Rhein",
+        "en": "Weil am Rhein",
+        "es": "Weil am Rhein",
+        "fr": "Weil am Rhein",
+        "it": "Weil am Rhein",
+        "nl": "Weil am Rhein"
+      },
+      "aliases": [
+        "Weil am Rhein",
+        "Weil am Rhein, Baden-Württemberg",
+        "Weil am Rhein, Germany",
+        "Weil am Rhein, Dreiländereck",
+        "Weil am Rhein, Basel metropolitan area"
+      ],
+      "editorial_notes": "Samostatná městská destinace na německém jihozápadě v trojzemí Německa, Francie a Švýcarska; město je známé Vitra Campus, mezinárodní architekturou a designem, Dreiländerbrücke a historickými vinařskými čtvrtěmi. Osada Willa je doložena roku 786; městská práva a oficiální jméno Weil am Rhein získala 1929. Reprezentativní bod historického/centrálního města: 47.5934, 7.6200; mapový výřez zoom 16. Hero fotografie: Vitra Design Museum by Frank Gehry.jpg, Kotivalo, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.weil-am-rhein.de/start/stadt/stadtportrait ; https://www.weil-am-rhein.de/start/multilingual/welcome%2Bto%2Bweil%2Bam%2Brhein/town%2Bhistory ; https://www.weil-am-rhein.de/%2CLde/start/stadt/stadtportrait/architektur%2Bund%2Bdesign ; https://www.loerrach-landkreis.de/de/Leben-im-Landkreis/Staedte-Gemeinden/Weil-am-Rhein ; https://commons.wikimedia.org/wiki/File:Vitra_Design_Museum_by_Frank_Gehry.jpg"
     },
     {
       "id": "de-weilheim-in-oberbayern",
@@ -60085,1319 +61442,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-bad-saulgau",
-      "name": "Bad Saulgau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-saulgau",
-      "source_file": "seo-pages/places/germany/bad-saulgau.js",
-      "coordinates": {
-        "lat": 48.0176,
-        "lon": 9.4997
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Saulgau",
-        "de": "Bad Saulgau",
-        "en": "Bad Saulgau",
-        "es": "Bad Saulgau",
-        "fr": "Bad Saulgau",
-        "it": "Bad Saulgau",
-        "nl": "Bad Saulgau"
-      },
-      "aliases": [
-        "Bad Saulgau",
-        "Stadt Bad Saulgau",
-        "Bad Saulgau, Landkreis Sigmaringen",
-        "Bad Saulgau, Baden-Württemberg",
-        "Bad Saulgau, Germany"
-      ],
-      "sources": [
-        "https://www.bad-saulgau-erleben.de/stadterleben/erlebbare-geschichte/",
-        "https://www.bad-saulgau.de/de/rathaus/dienstleistungen/Fremdenverkehr.php",
-        "https://www.bad-saulgau.de/de/kultur-freizeit-einkaufen/stadtmuseum/",
-        "https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, největší město Landkreis Sigmaringen a lázeňské i regionální centrum Horního Švábska. Sulugon a místní kostel jsou doloženy listinou z roku 819, v níž císař Ludvík Pobožný daroval majetek klášteru v Buchau. Historické tržiště a Stadtpfarrkirche St. Johannes Baptist tvoří reprezentativní jádro; turistický městský průvodce zmiňuje tržní práva z roku 1288, Röhrbrunnen, hrázděný Ecklädele z roku 1581 a další historické objekty. Bad Saulgau je státem uznané léčebné lázeňské město se Sonnenhof-Therme a rozsáhlým Kurgartenem s uměním, Kneippovými prvky a vodními cestami. Mapový bod: historické tržiště/Stadtkirche, 48.0176,9.4997, zoom 17. Hero fotografie Bad Saulgau 110-1.jpg zachycuje vstupní část městského kostela a tržiště; Dietrich Krieger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bad-saulgau-erleben.de/stadterleben/erlebbare-geschichte/ ; https://www.bad-saulgau.de/de/rathaus/dienstleistungen/Fremdenverkehr.php ; https://www.bad-saulgau.de/de/kultur-freizeit-einkaufen/stadtmuseum/ ; https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
-    },
-    {
-      "id": "de-tuebingen",
-      "name": "Tübingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/tuebingen",
-      "source_file": "seo-pages/places/germany/tuebingen.js",
-      "coordinates": {
-        "lat": 48.5205,
-        "lon": 9.0538
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tübingen",
-        "de": "Tübingen",
-        "en": "Tübingen",
-        "es": "Tubinga",
-        "fr": "Tübingen",
-        "it": "Tubinga",
-        "nl": "Tübingen"
-      },
-      "aliases": [
-        "Tübingen",
-        "Universitätsstadt Tübingen",
-        "Tübingen, Baden-Württemberg",
-        "Tübingen, Germany"
-      ],
-      "sources": [
-        "https://www.tuebingen-info.de/de/service/presse-fotos-videos/tuebingen-das-wichtigste-in-kuerze",
-        "https://www.uni-tuebingen.de/en/255269",
-        "https://www.unimuseum.uni-tuebingen.de/en/museum-at-hohentuebingen-castle",
-        "https://commons.wikimedia.org/wiki/File:Tuebingen-neckarfront-stocherkaehne.jpg",
-        "https://www.tuebingen-info.de/de/mein-aufenthalt/in-tuebingen-bleiben/24-stunden"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Tübingen a tradiční univerzitní město v Bádensku-Württembersku. Tübingen má přes 900 let městské historie; zámek Hohentübingen stojí na místě hradu doloženého roku 1078 a dnes hostí univerzitní Muzeum Alte Kulturen s archeologickými sbírkami a originálními exponáty světového dědictví UNESCO Ice Age Art. Eberhard Karls Universität byla založena 1477, její historické budovy jsou rozptýlené po starém městě. Hölderlinturm byl domovem Friedricha Hölderlina od 1807 do jeho smrti 1843; dnes je muzeem. Neckarfront, Platanenallee (stromy vysazované od 1828) a tradiční Stocherkähne patří k charakteristickému městskému obrazu. Reprezentativní mapový bod historického centra/Marktplatz: 48.5205,9.0538, zoom 17. Hero foto Neckarfront a Stocherkähne: Tuebingen-neckarfront-stocherkaehne.jpg, Dktue, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tübingen Tourismus, Univerzita Tübingen, Muzeum Alte Kulturen, Wikimedia Commons. Oficiální turistický itinerář potvrzuje propojení Neckarfront, Hölderlinturm, Stocherkähne, Stiftskirche, Marktplatz a historického centra."
-    },
-    {
-      "id": "de-rottenburg-am-neckar",
-      "name": "Rottenburg am Neckar",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rottenburg-am-neckar",
-      "source_file": "seo-pages/places/germany/rottenburg-am-neckar.js",
-      "coordinates": {
-        "lat": 48.47725,
-        "lon": 8.9339
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rottenburg am Neckar",
-        "de": "Rottenburg am Neckar",
-        "en": "Rottenburg am Neckar",
-        "es": "Rottenburg am Neckar",
-        "fr": "Rottenburg am Neckar",
-        "it": "Rottenburg am Neckar",
-        "nl": "Rottenburg am Neckar"
-      },
-      "aliases": [
-        "Rottenburg am Neckar",
-        "Rottenburg",
-        "Rottenburg, Baden-Württemberg",
-        "Rottenburg am Neckar, Germany"
-      ],
-      "sources": [
-        "https://www.rottenburg.de/stadtgeschichte.62.htm?lnav=560",
-        "https://www.visit-rottenburg.de/tourismus-freizeit/freizeit/kranz-der-kapellen-1",
-        "https://www.kreis-tuebingen.de/%2CLde_DE/landkreis_%2Blandratsamt/staedte_%2Bgemeinden/rottenburg",
-        "https://commons.wikimedia.org/wiki/File:Rottenburg_am_Neckar_2022_-Domkirche_St._Martin_-_by-RaBoe_021.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Tübingen a sídlo katolické diecéze Rottenburg-Stuttgart. Římské Sumelocenna bylo založeno kolem roku 85 n. l. za Domitiana a kolem poloviny 2. století se stalo hlavním sídlem Civitas Sumelocennensis. Archeologické doklady zahrnují přibližně 7 km dlouhý vodovod, lázně a 32 m dlouhou veřejnou latrínu vystavenou v Römisches Stadtmuseum Sumelocenna. Středověké město se rozvíjelo od 13. století; historické centrum tvoří Marktplatz, barokní Rathaus a Dom St. Martin se spätgotickým prolamovaným helmou věže. Rottenburg je biskupským městem a má otevřené promenádní nábřeží Neckaru; panoramatický výhled na krajinu mezi Schwarzwaldem a Schwäbischer Alb nabízí Weilerburg. Reprezentativní bod historického centra / Dom St. Martin 48.47725,8.9339, zoom 17. Hero fotografie Domkirche St. Martin: Ra Boe / Raboe001, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Rottenburg Stadtgeschichte, Visit Rottenburg Sumelocenna, Landkreis Tübingen, Wikimedia Commons.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-balingen",
-      "name": "Balingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/balingen",
-      "source_file": "seo-pages/places/germany/balingen.js",
-      "coordinates": {
-        "lat": 48.2711,
-        "lon": 8.8514
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Balingen",
-        "de": "Balingen",
-        "en": "Balingen",
-        "es": "Balingen",
-        "fr": "Balingen",
-        "it": "Balingen",
-        "nl": "Balingen"
-      },
-      "aliases": [
-        "Balingen",
-        "Balingen, Baden-Württemberg",
-        "Balingen, Germany"
-      ],
-      "sources": [
-        "https://www.balingen.de/balingen.de%2CLde/Startseite/Stadt%2B_%2BBuergerservice/Stadtteile%2Bund%2B_%2Bgeschichte.html",
-        "https://www.balingen.de/unsere-stadt/Stadtportrait/Stadtrundgang",
-        "https://www.balingen.de/leben-in-balingen/oeffentliche%20einrichtungen/stadtarchiv/stadtchronik",
-        "https://commons.wikimedia.org/wiki/File:Wehrturm_und_Zollernschloss_(Balingen).jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, okresní město Zollernalbkreis na okraji Švábské Alby. Poprvé písemně doloženo 863/864, městská práva udělena hrabětem Friedrichem von Zollern roku 1255; město se stalo centrem panství Schalksburg. Opakované požáry, zejména velký požár roku 1809, vedly k přestavbě centra v klasicistním půdorysu s pravidelnými bloky. Charakteristické památky: Zollernschloss, Reiterhaus, zachovaná věž městského opevnění, evangelický pozdně gotický Stadtkirche na Marktplatz, jehož stavba probíhala 1443–1541, s osmibokou věží vysokou 62 m, Rathaus z roku 1811 a Marktbrunnen s figurou rytíře z roku 1550. Reprezentativní bod historického centra a Zollernschloss 48.2711,8.8514, zoom 17. Hero foto Wehrturm und Zollernschloss: Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Balingen Stadtgeschichte, Stadtrundgang, Stadtchronik, Wikimedia Commons.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-albstadt",
-      "name": "Albstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/albstadt",
-      "source_file": "seo-pages/places/germany/albstadt.js",
-      "coordinates": {
-        "lat": 48.2127,
-        "lon": 9.0265
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Albstadt",
-        "de": "Albstadt",
-        "en": "Albstadt",
-        "es": "Albstadt",
-        "fr": "Albstadt",
-        "it": "Albstadt",
-        "nl": "Albstadt"
-      },
-      "aliases": [
-        "Albstadt",
-        "Albstadt-Ebingen",
-        "Albstadt, Baden-Württemberg",
-        "Albstadt, Germany"
-      ],
-      "sources": [
-        "https://www.albstadt.de/stadtportrait",
-        "https://www.albstadt.de/stadtgeschichte",
-        "https://www.albstadt-tourismus.de/tour/stadtspaziergang-albstadt-ebingen-78a065ab30",
-        "https://www.albstadt.de/museen",
-        "https://www.landesstelle.de/museen-in-baden-wuerttemberg/museum/maschenmuseum",
-        "https://www.albstadt-tourismus.de/attraktion/schlossfelsenturm-albstadt-ebingen-6c742e45e9",
-        "https://commons.wikimedia.org/wiki/File:Schlossfelsenturm,_Albstadt-Ebingen_(Zollernalbkreis).jpg",
-        "https://www.albstadt-tourismus.de/"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Große Kreisstadt a největší město Zollernalbkreis na Švábské Albě, přibližně 47 tisíc obyvatel a 134 km². Albstadt vznikl 1. ledna 1975 sloučením Ebingen, Tailfingen, Onstmettingen, Pfeffingen a dalších městských částí (celkem 9). Ebingen a Tailfingen byly od 19. století významnými centry textilního a pletařského průmyslu; Maschenmuseum v bývalé textilní strojírně dokumentuje vývoj od roku 1750, včetně historických strojů a textilií. Historické Ebingen reprezentují Martinskirche, Jugendstil-Rathaus z let 1912–1913, Bürgerturm a městské umělecké sbírky. Schlossfelsenturm je 24 m vysoká rozhledna nad Ebingen, otevřená roku 1899, s výhledy na údolí Schmiecha a Švábskou Albu. Prémiové pěší trasy Traufgänge sledují Albtrauf přes lesy, skalní vyhlídky a otevřené krajiny; více než 70 % území města tvoří chráněná přírodní území podle městského portrétu. Reprezentativní mapový bod Ebingen / Rathaus 48.2127,9.0265, zoom 16. Hero fotografie Schlossfelsenturm nad Ebingen: Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Albstadt Stadtportrait, Stadtgeschichte, Albstadt Tourismus Stadtspaziergang, Museen, Maschenmuseum, Schlossfelsenturm, Wikimedia Commons.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-freiburg-im-breisgau",
-      "name": "Freiburg im Breisgau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/freiburg-im-breisgau",
-      "source_file": "seo-pages/places/germany/freiburg-im-breisgau.js",
-      "coordinates": {
-        "lat": 47.9957,
-        "lon": 7.8529
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Freiburg im Breisgau",
-        "de": "Freiburg im Breisgau",
-        "en": "Freiburg im Breisgau",
-        "es": "Friburgo de Brisgovia",
-        "fr": "Fribourg-en-Brisgau",
-        "it": "Friburgo in Brisgovia",
-        "nl": "Freiburg im Breisgau"
-      },
-      "aliases": [
-        "Freiburg",
-        "Freiburg im Breisgau",
-        "Friburgo de Brisgovia",
-        "Fribourg-en-Brisgau",
-        "Friburgo in Brisgovia"
-      ],
-      "sources": [
-        "https://visit.freiburg.de/en/freiburg-muenster-cathedral",
-        "https://visit.freiburg.de/en/discover/sightseeing/old-town",
-        "https://www.freiburg.de/pb/site/Freiburg/get/documents/freiburg/daten/bauen/stadtplanung/01%20Innenstadt.pdf",
-        "https://commons.wikimedia.org/wiki/File:Freiburg_-_M%C3%BCnsterplatz.jpg"
-      ],
-      "editorial_notes": "Významná samostatná městská destinace Freiburg im Breisgau, založená roku 1120 Konrádem II. ze Zähringenu. Freiburgský Münster byl zahájen kolem 1200 a dokončen 1513; západní věž měří 116 m a je výjimečným gotickým dílem. Městské Bächle jsou historické úzké vodní kanály, původně praktické pro přívod vody a protipožární účely. Univerzita založena 1457. Velká část centra byla zničena náletem v listopadu 1944 a obnovena podle historického půdorysu. Reprezentativní bod: Münsterplatz/katedrála, 47.9957,7.8529, zoom 17. Hero fotografie Freiburg - Münsterplatz.jpg, Sven Puth, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Freiburg tourism, městský historický přehled, Wikimedia Commons."
-    },
-    {
-      "id": "de-bad-krozingen",
-      "name": "Bad Krozingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-krozingen",
-      "source_file": "seo-pages/places/germany/bad-krozingen.js",
-      "coordinates": {
-        "lat": 47.924,
-        "lon": 7.692
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Krozingen",
-        "de": "Bad Krozingen",
-        "en": "Bad Krozingen",
-        "es": "Bad Krozingen",
-        "fr": "Bad Krozingen",
-        "it": "Bad Krozingen",
-        "nl": "Bad Krozingen"
-      },
-      "aliases": [
-        "Bad Krozingen",
-        "Krozingen",
-        "Bad Krozingen, Baden-Württemberg",
-        "Bad Krozingen, Germany"
-      ],
-      "sources": [
-        "https://www.bad-krozingen.de/Unser-Bad-Krozingen/Historisches-Stadtarchiv",
-        "https://www.bad-krozingen.de/Unser-Bad-Krozingen/Staatlich-anerkanntes-Heilbad",
-        "https://www.bad-krozingen.de/Unser-Bad-Krozingen/Sehenswuerdigkeiten/Katholische-Pfarrkirche-St-Alban-address2277",
-        "https://www.bad-krozingen.info/en/health/mineral-thermal-water-composition",
-        "https://commons.wikimedia.org/wiki/File:Kurhaus_in_Bad_Krozingen.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Bad Krozingen v jižním Breisgau, globální discovery scope. Reprezentativní mapový bod 47.9240,7.6920, zoom 17, Kurpark/Kurhaus. Archeologické osídlení regionu od pravěku; St. Alban doložen 1144, barokní hlavní loď 18. století, boční lodě vysvěceny 1932. Termální pramen objeven při hledání ropy v noci 25.–26. 11. 1911, první lázeňský dům 1914, Bad status 1933. Hero photo Kurhaus in Bad Krozingen.jpg, Andreas Schwarzkopf, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Bad Krozingen Historisches & Stadtarchiv; offizieller Heilbad-Artikel; Pfarrkirche St. Alban; Bad Krozingen thermal-water site; Wikimedia Commons."
-    },
-    {
-      "id": "de-emmendingen",
-      "name": "Emmendingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/emmendingen",
-      "source_file": "seo-pages/places/germany/emmendingen.js",
-      "coordinates": {
-        "lat": 48.12022,
-        "lon": 7.84983
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Emmendingen",
-        "de": "Emmendingen",
-        "en": "Emmendingen",
-        "es": "Emmendingen",
-        "fr": "Emmendingen",
-        "it": "Emmendingen",
-        "nl": "Emmendingen"
-      },
-      "aliases": [
-        "Emmendingen",
-        "Emmendingen, Baden-Württemberg",
-        "Emmendingen, Germany"
-      ],
-      "sources": [
-        "https://www.emmendingen.de/stadt-emmendingen/geschichte/emmendinger-stadtgeschichte",
-        "https://stadtarchiv.emmendingen.de/stadtgeschichte/kurzer-abriss",
-        "https://tourismus.emmendingen.de/entdecken-erleben/insider-tipps",
-        "https://tourismus.emmendingen.de/emmendingen-region/ruine-hochburg",
-        "https://commons.wikimedia.org/wiki/File:Marktplatz_(Emmendingen)_7914.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Emmendingen, globální discovery scope. Reprezentativní mapový bod 48.12022,7.84983, zoom 17, historický Marktplatz a Altes Rathaus. První písemná zmínka 1091; tržní právo 1418, Marktplatz vznikal v polovině 15. století; stará radnice 1729 dnes hostí Deutsches Tagebucharchiv; městská práva udělil markrabě Jacob III. 1. 1. 1590. V okolí Markgrafenschloss, Stadttor, Jüdisches Museum/Mikwe a zřícenina Hochburg. Hero photo Marktplatz (Emmendingen) 7914.jpg, joergens.mi, Wikimedia Commons, CC BY-SA 3.0."
-    },
-    {
-      "id": "de-waldkirch",
-      "name": "Waldkirch",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/waldkirch",
-      "source_file": "seo-pages/places/germany/waldkirch.js",
-      "coordinates": {
-        "lat": 48.094,
-        "lon": 7.961
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Waldkirch",
-        "de": "Waldkirch",
-        "en": "Waldkirch",
-        "es": "Waldkirch",
-        "fr": "Waldkirch",
-        "it": "Waldkirch",
-        "nl": "Waldkirch"
-      },
-      "aliases": [
-        "Waldkirch",
-        "Waldkirch, Baden-Württemberg",
-        "Waldkirch, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-waldkirch.de/start/stadtinformation%2Bund%2Btourismus/orgelstadt",
-        "https://www.stadt-waldkirch.de/start/stadtinformation%2Bund%2Btourismus/sehenswertes.html",
-        "https://www.stadt-waldkirch.de/start/stadtinformation%20und%20tourismus/waldkirch%20besuchen.html",
-        "https://www.elztalmuseum.de/%2CLen/home.html",
-        "https://www.breisgau-burgen.de/index.php/breisgau-burgen/burgen-q-z/waldkirch-kastelburg",
-        "https://commons.wikimedia.org/wiki/File:Waldkirch_-_Kastelburg.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Waldkirch, druhé největší město Landkreis Emmendingen, global discovery scope. Reprezentativní mapový bod Marktplatz / historické centrum 48.0940,7.9610, zoom 17. Waldkirch má více než 200letou tradici mechanického varhanářství, vývoj z hodin s hudebními mechanismy a export varhan, orchestrionů i flašinetů do světa v 19. století. Kastelburg postavena cca 1250–1260 na kopci nad městem; věž nabízí výhled na Elztal a okolí. Elztalmuseum dokumentuje regionální dějiny a hudební automaty. Barokní Stiftskirche St. Margarethen od 1734, historický Marktplatz a týdenní trhy. Stadtrainsee, Schwarzwaldzoo, Kandel a Silbersteig Suggental jako přírodní/rekreační zajímavosti. Hero photo Waldkirch - Kastelburg.jpg, Wikimedia Commons, CC BY-SA 4.0 (ověřit konkrétního autora přímo na file page). Zdroje: Stadt Waldkirch Orgelstadt, Highlights, Waldkirch besuchen; Elztalmuseum; Breisgau-Burgen Kastelburg; Wikimedia Commons.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-konstanz",
-      "name": "Konstanz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/konstanz",
-      "source_file": "seo-pages/places/germany/konstanz.js",
-      "coordinates": {
-        "lat": 47.6603,
-        "lon": 9.175
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Konstanz",
-        "de": "Konstanz",
-        "en": "Konstanz",
-        "es": "Konstanz",
-        "fr": "Konstanz",
-        "it": "Konstanz",
-        "nl": "Konstanz"
-      },
-      "aliases": [
-        "Konstanz",
-        "Constance",
-        "Konstanz am Bodensee",
-        "Konstanz, Baden-Württemberg",
-        "Konstanz, Germany"
-      ],
-      "sources": [
-        "https://www.konstanz.de/leben%2Bin%2Bkonstanz/stadtportraet/stadtgeschichte",
-        "https://www.konstanz.de/imperia/",
-        "https://www.konstanz-info.com/erleben-entdecken/themenjahre/jahr-der-geschichte-2-0",
-        "https://commons.wikimedia.org/wiki/File:Konstanz_M%C3%BCnster.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Konstanz, Kreisstadt a největší město Landkreis Konstanz, global discovery scope. Mapový bod v historickém centru u Münsterplatz, 47.6603,9.1750, zoom 17. Římské opevněné sídlo na dnešním Münsterhügel; jméno Constantia. Od 6. století do 1827 biskupské sídlo. Kostnický koncil 1414–1418, volba Martina V. papežem 1417. Historické staré město a katedrála Münster. Přístavní socha Imperia od Petera Lenka z roku 1993, výška 9 m, významný symbol města. Hero photo Konstanz Münster.jpg, Wikimedia Commons, author Elektroll, CC0 1.0. Zdroje: Stadt Konstanz Stadtgeschichte, Imperia; Konstanz Info Geschichte; Wikimedia Commons file page.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-singen-hohentwiel",
-      "name": "Singen (Hohentwiel)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/singen-hohentwiel",
-      "source_file": "seo-pages/places/germany/singen-hohentwiel.js",
-      "coordinates": {
-        "lat": 47.7596,
-        "lon": 8.84
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Singen (Hohentwiel)",
-        "de": "Singen (Hohentwiel)",
-        "en": "Singen (Hohentwiel)",
-        "es": "Singen (Hohentwiel)",
-        "fr": "Singen (Hohentwiel)",
-        "it": "Singen (Hohentwiel)",
-        "nl": "Singen (Hohentwiel)"
-      },
-      "aliases": [
-        "Singen",
-        "Singen am Hohentwiel",
-        "Singen, Baden-Württemberg",
-        "Singen, Germany"
-      ],
-      "sources": [
-        "https://erlebe.singen.de/",
-        "https://erlebe.singen.de/entdecken-erleben/hohentwiel-erleben",
-        "https://erlebe.singen.de/entdecken-erleben/hohentwiel-erleben/unbezwingbare-festung",
-        "https://commons.wikimedia.org/wiki/File:Hohentwiel_Baden-W..jpg"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace, druhé největší město Landkreis Konstanz. Singen leží mezi Bodamským jezerem a vulkanickou krajinou Hegau pod Hohentwiel (686 m). Místní turistický portál uvádí historii pevnosti od roku 914; později byla rezidencí švábských vévodů a württemberskou zemskou pevností, dnes patří k největším německým pevnostním zříceninám. Výhled z vrcholu na Hegau, Bodamské jezero a Alpy. Město je regionálním hospodářským, kulturním a dopravním centrem. Reprezentativní mapový bod: centrum Singen 47.7596,8.8400, zoom 16. Hero fotografie Hohentwiel Baden-W..jpg, autor Kauk0r, CC BY-SA 3.0. Zdroje: oficiální Singen Tourismus; Wikimedia Commons."
-    },
-    {
-      "id": "de-radolfzell-am-bodensee",
-      "name": "Radolfzell am Bodensee",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/radolfzell-am-bodensee",
-      "source_file": "seo-pages/places/germany/radolfzell-am-bodensee.js",
-      "coordinates": {
-        "lat": 47.7376,
-        "lon": 8.9692
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Radolfzell am Bodensee",
-        "de": "Radolfzell am Bodensee",
-        "en": "Radolfzell am Bodensee",
-        "es": "Radolfzell am Bodensee",
-        "fr": "Radolfzell am Bodensee",
-        "it": "Radolfzell am Bodensee",
-        "nl": "Radolfzell am Bodensee"
-      },
-      "aliases": [
-        "Radolfzell",
-        "Radolfzell am Bodensee",
-        "Radolfzell, Baden-Württemberg",
-        "Radolfzell, Germany"
-      ],
-      "sources": [
-        "https://www.radolfzell-tourismus.de/en/poi/detail/radolfzell-am-bodensee-c06d3d5662",
-        "https://www.radolfzell-tourismus.de/en/poi/detail/old-town-of-radolfzell-on-lake-constance-f9e4831040",
-        "https://www.radolfzell-tourismus.de/en/insights/the-mettnau",
-        "https://commons.wikimedia.org/wiki/File:Radolfzell_M%C3%BCnster_Unserer_Lieben_Frau_Turm_1.JPG"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace, třetí největší město u Bodamského jezera a město Landkreis Konstanz. Radolfzell am Bodensee založil roku 826 biskup Radolf z Verony jako Cella Ratoldi na pozemcích kláštera Reichenau; tržní místo kolem 1100, městská práva 1267. Münster Unserer Lieben Frau je pozdně gotický, věž vysoká 82 m. Hausherrenfest navazuje na poutní tradici spojenou s relikviemi Theoponta, Senesia a Zena. Poloostrov Mettnau s přírodní rezervací vyhlášenou 1938 (140 ha) chrání mokřady a vodní ptactvo; dlouhá jezerní promenáda, historické centrum a lázeňské zázemí METTNAU. Mapový bod u Münsteru: 47.7376,8.9692, zoom 17. Hero photo: Radolfzell Münster Unserer Lieben Frau Turm 1.JPG, author Zairon, CC BY-SA 3.0. Zdroje: Radolfzell Tourismus, Wikimedia Commons."
-    },
-    {
-      "id": "de-loerrach",
-      "name": "Lörrach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/loerrach",
-      "source_file": "seo-pages/places/germany/loerrach.js",
-      "coordinates": {
-        "lat": 47.6156,
-        "lon": 7.661
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lörrach",
-        "de": "Lörrach",
-        "en": "Lörrach",
-        "es": "Lörrach",
-        "fr": "Lörrach",
-        "it": "Lörrach",
-        "nl": "Lörrach"
-      },
-      "aliases": [
-        "Loerrach",
-        "Lörrach, Baden-Württemberg",
-        "Lörrach, Germany"
-      ],
-      "sources": [
-        "https://www.loerrach.de/de/Stadt-Buergerschaft/Loerrach-im-ueberblick/Stadtportraet",
-        "https://www.loerrach.de/de/Loerrach-Erleben/Tourismus/EntdeckensWert",
-        "https://www.loerrach.de/burg-roetteln",
-        "https://www.loerrach.de/de/Stadt-Buergerschaft/Loerrach-im-ueberblick/Stadtportraet/Geschichte",
-        "https://www.loerrach.de/de/Loerrach-Erleben/Tourismus/EntdeckensWert/Dreilaendermuseum",
-        "https://commons.wikimedia.org/wiki/File:L%C3%B6rrach_Burgruine_R%C3%B6tteln_01.JPG"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace, Kreisstadt Landkreis Lörrach a významné kulturní i nákupní centrum trojzemí Německa, Francie a Švýcarska. Osada doložena jako Lorracho roku 1102; tržní právo 1403, městská práva 1682. Burg Rötteln, jedna z největších zřícenin jižního Badenska, postavena v 11. století, rozšířena Hachberg-Hochberg a zničena 1678 francouzskými vojsky. Dreiländermuseum věnuje hlavní expozici historii regionu tří zemí; město známé festivalem Stimmen, sochařskými trasami a street art v Open Bridge. Poloha na jižním Markgräflerlandu poblíž Basileje, Alsaska a Černého lesa. Reprezentativní mapový bod centrum Lörrach 47.6156,7.6610, zoom 16. Hero fotografie Burg Rötteln, Zairon, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Lörrach / turistika / historie / Dreiländermuseum a Wikimedia Commons."
-    },
-    {
-      "id": "de-rheinfelden-baden",
-      "name": "Rheinfelden (Baden)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rheinfelden-baden",
-      "source_file": "seo-pages/places/germany/rheinfelden-baden.js",
-      "coordinates": {
-        "lat": 47.5557,
-        "lon": 7.789
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rheinfelden (Baden)",
-        "de": "Rheinfelden (Baden)",
-        "en": "Rheinfelden (Baden)",
-        "es": "Rheinfelden (Baden)",
-        "fr": "Rheinfelden (Baden)",
-        "it": "Rheinfelden (Baden)",
-        "nl": "Rheinfelden (Baden)"
-      },
-      "aliases": [
-        "Rheinfelden Baden",
-        "Rheinfelden (Baden), Baden-Württemberg",
-        "Rheinfelden (Baden), Germany"
-      ],
-      "sources": [
-        "https://www.rheinfelden.de/Stadt-Umwelt/Rheinfelden-am-Hochrhein/Stadtgeschichte",
-        "https://www.rheinfelden.de/Stadt-Umwelt/Rheinfelden-am-Hochrhein",
-        "https://www.tourismus-rheinfelden.de/stadt/wissenswertes",
-        "https://www.tourismus-rheinfelden.de/stadt/sehenswertes",
-        "https://www.tourismus-rheinfelden.de/tschamberhoehle/info",
-        "https://commons.wikimedia.org/wiki/File:Rheinfelden_(Baden)_-_Alte_Rheinbr%C3%BCcke,_Stadtstele_von_Leonhard_Eder,_Silhouette_von_Rheinfelden_AG.jpg"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace, druhá největší obec Landkreis Lörrach s 34 tisíci obyvateli, na německém břehu Hochrheinu v trojzemí Německa, Švýcarska a Francie. Dnešní centrum bylo před 1800 převážně zemědělskou krajinou; železnice Basel–Säckingen otevřela v roce 1856 zastávku Bei Rheinfelden. Průkopnická evropská říční vodní elektrárna byla dokončena a uvedena do provozu 1898, přilákala průmysl a pracovníky z Evropy. Městská práva 17. 10. 1922, jméno Rheinfelden (Baden); historické Nollingen se stalo součástí města. Starý most propojuje obě Rheinfelden přes hranici. Zajímavosti: Haus Salmegg, výstavní pavilon Kraftwerk 1898, Schloss Beuggen, Wasserturm, římské pozůstatky v Nollingen a Tschamberhöhle s přístupnými více než 500 m chodeb a vodopádem do 5 m (prohlídky/rezervace). Mapový bod starý most/centrum 47.5557,7.7890, zoom 16. Hero fotografie starý most a městská stéla, Latschari, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Rheinfelden, Tourismus Rheinfelden a Wikimedia Commons."
-    },
-    {
-      "id": "de-weil-am-rhein",
-      "name": "Weil am Rhein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/weil-am-rhein",
-      "source_file": "seo-pages/places/germany/weil-am-rhein.js",
-      "coordinates": {
-        "lat": 47.5934,
-        "lon": 7.62
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weil am Rhein",
-        "de": "Weil am Rhein",
-        "en": "Weil am Rhein",
-        "es": "Weil am Rhein",
-        "fr": "Weil am Rhein",
-        "it": "Weil am Rhein",
-        "nl": "Weil am Rhein"
-      },
-      "aliases": [
-        "Weil am Rhein",
-        "Weil am Rhein, Baden-Württemberg",
-        "Weil am Rhein, Germany",
-        "Weil am Rhein, Dreiländereck",
-        "Weil am Rhein, Basel metropolitan area"
-      ],
-      "editorial_notes": "Samostatná městská destinace na německém jihozápadě v trojzemí Německa, Francie a Švýcarska; město je známé Vitra Campus, mezinárodní architekturou a designem, Dreiländerbrücke a historickými vinařskými čtvrtěmi. Osada Willa je doložena roku 786; městská práva a oficiální jméno Weil am Rhein získala 1929. Reprezentativní bod historického/centrálního města: 47.5934, 7.6200; mapový výřez zoom 16. Hero fotografie: Vitra Design Museum by Frank Gehry.jpg, Kotivalo, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.weil-am-rhein.de/start/stadt/stadtportrait ; https://www.weil-am-rhein.de/start/multilingual/welcome%2Bto%2Bweil%2Bam%2Brhein/town%2Bhistory ; https://www.weil-am-rhein.de/%2CLde/start/stadt/stadtportrait/architektur%2Bund%2Bdesign ; https://www.loerrach-landkreis.de/de/Leben-im-Landkreis/Staedte-Gemeinden/Weil-am-Rhein ; https://commons.wikimedia.org/wiki/File:Vitra_Design_Museum_by_Frank_Gehry.jpg"
-    },
-    {
-      "id": "de-offenburg",
-      "name": "Offenburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/offenburg",
-      "source_file": "seo-pages/places/germany/offenburg.js",
-      "coordinates": {
-        "lat": 48.4694,
-        "lon": 7.943
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Offenburg",
-        "de": "Offenburg",
-        "en": "Offenburg",
-        "es": "Offenburg",
-        "fr": "Offenburg",
-        "it": "Offenburg",
-        "nl": "Offenburg"
-      },
-      "aliases": [
-        "Offenburg",
-        "Offenburg, Baden-Württemberg",
-        "Offenburg, Germany",
-        "Offenburg, Ortenau"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Ortenau u úpatí Černého lesa, známá barokním centrem, radnicí z roku 1741, Fischmarkt s Löwenbrunnen z roku 1599, kapucínským klášterem (jedinou stavbou, která přežila požár města roku 1689) a Salmenem, kde roku 1847 zaznělo 13 požadavků badenského lidu. Salmen se později stal synagogou a byl zničen během pogromu 1938; dnes je pamětním a kulturním místem. Město má významnou regionální roli, kulturní fórum, veletrhy a vinařskou tradici Ortenau. Reprezentativní bod historického centra/radnice 48.4694, 7.9430, zoom 17. Hero fotografie Rathaus und Ursulasäule, Wladyslaw Sojka, Wikimedia Commons, Free Art License (FAL), https://artlibre.org/licence/lal/en/. Zdroje: https://www.offenburg.de/en/dear-guests-welcome-to-offenburg/tourism-information/what-is-worth-seeing/ ; https://www.offenburg.de/de/zu-gast-in-offenburg/touristinfo/sehenswertes/ ; https://www.offenburg.de/de/leben-in-offenburg/kultur/freiheitsstadt-offenburg/der-salmen/ ; https://www.offenburg.de/de/zu-gast-in-offenburg/touristinfo/stadtinformation/offenburg-mitten-in-baden/ ; https://commons.wikimedia.org/wiki/File:Offenburg_-_Innenstadt_-_Rathaus_und_Ursulas%C3%A4ule.jpg"
-    },
-    {
-      "id": "de-lahr-schwarzwald",
-      "name": "Lahr/Schwarzwald",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lahr-schwarzwald",
-      "source_file": "seo-pages/places/germany/lahr-schwarzwald.js",
-      "coordinates": {
-        "lat": 48.3379,
-        "lon": 7.8716
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lahr/Schwarzwald",
-        "de": "Lahr/Schwarzwald",
-        "en": "Lahr/Schwarzwald",
-        "es": "Lahr/Schwarzwald",
-        "fr": "Lahr/Schwarzwald",
-        "it": "Lahr/Schwarzwald",
-        "nl": "Lahr/Schwarzwald"
-      },
-      "aliases": [
-        "Lahr",
-        "Lahr/Schwarzwald",
-        "Lahr, Baden-Württemberg",
-        "Lahr, Germany"
-      ],
-      "sources": [
-        "https://www.lahr.de/geschichte-der-stadt-lahr.1046.htm",
-        "https://www.lahr.de/storchenturm.11531.htm",
-        "https://www.lahr.de/geschichte.11677.htm",
-        "https://erlebe.lahr.de/lahr-entdecken.232373.htm",
-        "https://www.lahr.de/stadtmuseum.16266.htm",
-        "https://commons.wikimedia.org/wiki/File:Storchenturm_Lahr.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace a druhé největší město Ortenaukreis. Lahr se rozvinul u hradu Geroldsecků založeného kolem 1218/20; sídlo před hradem získalo městská práva roku 1278. Storchenturm je dochovaným zbytkem hlubokého hradu a městským symbolem. Po požáru 1677 se Lahr v 18. století zvedl jako obchodní město Horního Rýna; Kaiserstraße a Urteilsplatz uchovávají kupecké a měšťanské domy. Weinbrennerovská průmyslová budova dnešní radnice připomíná počátky tabákového a kartonážního průmyslu; od 19. století Lahr vyrostl v průmyslové centrum. Město dnes spojuje historické centrum, Stadtpark, městské muzeum a každoroční Chrysanthema, květinový a kulturní festival. Mapa zaměřena na Storchenturm / Urteilsplatz, 48.3379, 7.8716, zoom 16. Hero fotografie Storchenturm Lahr.jpg, Bigbratze, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Lahr, Erlebe Lahr, Schwarzwald Tourismus, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.lahr.de/geschichte-der-stadt-lahr.1046.htm",
-        "https://www.lahr.de/storchenturm.11531.htm",
-        "https://www.lahr.de/geschichte.11677.htm",
-        "https://erlebe.lahr.de/lahr-entdecken.232373.htm",
-        "https://www.lahr.de/stadtmuseum.16266.htm"
-      ]
-    },
-    {
-      "id": "de-rottweil",
-      "name": "Rottweil",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rottweil",
-      "source_file": "seo-pages/places/germany/rottweil.js",
-      "coordinates": {
-        "lat": 48.1674,
-        "lon": 8.6273
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rottweil",
-        "de": "Rottweil",
-        "en": "Rottweil",
-        "es": "Rottweil",
-        "fr": "Rottweil",
-        "it": "Rottweil",
-        "nl": "Rottweil"
-      },
-      "aliases": [
-        "Rottweil",
-        "Rottweil, Baden-Württemberg",
-        "Rottweil, Germany"
-      ],
-      "sources": [
-        "https://www.tourismus-rottweil.de/en/the-original/romans",
-        "https://www.tourismus-rottweil.de/en/the-original/historical-town-centre",
-        "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
-        "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt",
-        "https://commons.wikimedia.org/wiki/File:ThyssenKrupp_Test_Tower,_Rottweil.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Rottweil. Římské Arae Flaviae se rozvíjelo od 1. století; status římského municipia doložen dřevěnou tabulkou z 4. 8. 186 n. l. Středověké město bylo významnou svobodnou říšskou obcí; historické centrum tvoří měšťanské domy, Schwarzes Tor, Hochturm, Kapellenturm a Heilig-Kreuz-Münster. Místní Fasnet patří ke švábské-alemanské masopustní tradici. Moderní dominanta TK Elevator Testturm měří 246 m a má veřejnou plošinu ve výšce 232 m. Mapové centrum historického jádra, 48.1674, 8.6273, zoom 16. Hero fotografie Testturm Rottweil.jpg, Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tourismus Rottweil, Stadt Rottweil, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.tourismus-rottweil.de/en/the-original/romans",
-        "https://www.tourismus-rottweil.de/en/the-original/historical-town-centre",
-        "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
-        "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt"
-      ]
-    },
-    {
-      "id": "de-tuttlingen",
-      "name": "Tuttlingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/tuttlingen",
-      "source_file": "seo-pages/places/germany/tuttlingen.js",
-      "coordinates": {
-        "lat": 47.9846,
-        "lon": 8.8177
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tuttlingen",
-        "de": "Tuttlingen",
-        "en": "Tuttlingen",
-        "es": "Tuttlingen",
-        "fr": "Tuttlingen",
-        "it": "Tuttlingen",
-        "nl": "Tuttlingen"
-      },
-      "aliases": [
-        "Tuttlingen, Baden-Württemberg"
-      ],
-      "sources": [
-        "https://www.tuttlingen.de/",
-        "https://www.tuttlingen.de/de/unsere-stadt/stadtgeschichte",
-        "https://www.tuttlingen.de/de/unsere-stadt/sehenswuerdigkeiten",
-        "https://commons.wikimedia.org/wiki/File:Tuttlingen_Honberg.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Tuttlingen und größte Stadt des Kreises. Historischer Stadtkern, Honberg-Festungsruine als Aussichtspunkt, junge Donau und Nähe zum Naturraum Donautal mit Felsen und Wanderwegen. International bedeutender Standort für chirurgische und medizinische Instrumente mit langer handwerklicher Entwicklung. Koordinaten Zentrum 47.9846, 8.8177, Altstadt/Honberg Zoom 15. Hero-Motiv Honberg über der Stadt, Bildautor/CC Lizenz vor Veröffentlichung verifizieren.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.tuttlingen.de/",
-        "https://www.tuttlingen.de/de/unsere-stadt/stadtgeschichte",
-        "https://www.tuttlingen.de/de/unsere-stadt/sehenswuerdigkeiten"
-      ]
-    },
-    {
-      "id": "de-schramberg",
-      "name": "Schramberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schramberg",
-      "source_file": "seo-pages/places/germany/schramberg.js",
-      "coordinates": {
-        "lat": 48.2269,
-        "lon": 8.3842
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schramberg",
-        "de": "Schramberg",
-        "en": "Schramberg",
-        "es": "Schramberg",
-        "fr": "Schramberg",
-        "it": "Schramberg",
-        "nl": "Schramberg"
-      },
-      "aliases": [
-        "Schramberg",
-        "Schramberg, Baden-Württemberg",
-        "Schramberg, Germany"
-      ],
-      "sources": [
-        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtportrait.php",
-        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtteile/Talstadt.php",
-        "https://www.schramberg.de/de/stadt/kultur-sport/fasnet.php",
-        "https://www.junghans-terrassenbau-museum.de/",
-        "https://www.tourismus-rottweil.de/ort/schramberg-f418dcf026",
-        "https://commons.wikimedia.org/wiki/File:Landappbw_216871_1823_Terrassenbau_Junghans_Schramberg.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Rottweil. Schramberg leží v pěti údolích středního Schwarzwaldu, hlavní Talstadt v kotlině Schiltach; šest městských částí se rozprostírá do okolních výšin. Hodinářskou tradici zahájila továrna Erharda Junghanse založená 1861; terasová průmyslová budova Philippa Jakoba Manze vznikla 1916–1918 a nyní hostí muzeum. Zřícenina Hohenschramberg nad městem, Park der Zeiten, městské a auto-hodinářské muzeum; tradiční Fasnet a Bach-na-Fahrt. Souřadnice městského centra 48.2269, 8.3842, map zoom 16. Hero fotografie Junghans Terrassenbau, Martin Hahn, Wikimedia Commons, CC0 1.0. Zdroje: Stadt Schramberg, Junghans Terrassenbau Museum, Tourismus Rottweil, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtportrait.php",
-        "https://www.schramberg.de/de/stadt/stadtinformationen/stadtteile/Talstadt.php",
-        "https://www.schramberg.de/de/stadt/kultur-sport/fasnet.php",
-        "https://www.junghans-terrassenbau-museum.de/",
-        "https://www.tourismus-rottweil.de/ort/schramberg-f418dcf026"
-      ]
-    },
-    {
-      "id": "de-villingen-schwenningen",
-      "name": "Villingen-Schwenningen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/villingen-schwenningen",
-      "source_file": "seo-pages/places/germany/villingen-schwenningen.js",
-      "coordinates": {
-        "lat": 48.06,
-        "lon": 8.459
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Villingen-Schwenningen",
-        "de": "Villingen-Schwenningen",
-        "en": "Villingen-Schwenningen",
-        "es": "Villingen-Schwenningen",
-        "fr": "Villingen-Schwenningen",
-        "it": "Villingen-Schwenningen",
-        "nl": "Villingen-Schwenningen"
-      },
-      "aliases": [
-        "Villingen-Schwenningen",
-        "Villingen",
-        "Schwenningen",
-        "Villingen-Schwenningen, Baden-Württemberg",
-        "Villingen-Schwenningen, Germany"
-      ],
-      "sources": [
-        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/geschichte-villingen-schwenningen/",
-        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/",
-        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/willkommen-in-vs/highlights-in-vs/",
-        "https://www.villingen-schwenningen.de/tourismus-erleben/vs-erleben/sehenswuerdigkeiten/stadtbezirk-villingen/",
-        "https://commons.wikimedia.org/wiki/File:Villingen-Schwenningen,_Villingen,_M%C3%BCnster_--_2025_--_8248.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu. Villingen získal roku 999 od Oty III. Markt-, Münz- und Zollrecht; historické město Zähringů s téměř zachovanou středověkou městskou hradbou, branami a věžemi, Münster Unserer Lieben Frau goticky dokončen 1284. Schwenningen poprvé doloženo 817, v 19. století centrum hodinářského průmyslu, někdy prezentováno jako největší hodinářské město světa. Dvojměstí spojeno správní reformou 1972. Evropské rozvodí: Brigach směrem k Dunaji, pramen Neckaru poblíž Schwenningen; Schwenninger Moos. Hero image Villinger Münster, Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0. Mapové centrum staré Villingen 48.0603, 8.4590 zoom 16. Zdroje město Villingen-Schwenningen, městská turistika a Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/geschichte-villingen-schwenningen/",
-        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/historisches/",
-        "https://www.villingen-schwenningen.de/tourismus-erleben/stadtportrait/willkommen-in-vs/highlights-in-vs/",
-        "https://www.villingen-schwenningen.de/tourismus-erleben/vs-erleben/sehenswuerdigkeiten/stadtbezirk-villingen/"
-      ]
-    },
-    {
-      "id": "de-donaueschingen",
-      "name": "Donaueschingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/donaueschingen",
-      "source_file": "seo-pages/places/germany/donaueschingen.js",
-      "coordinates": {
-        "lat": 47.952,
-        "lon": 8.5032
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Donaueschingen",
-        "de": "Donaueschingen",
-        "en": "Donaueschingen",
-        "es": "Donaueschingen",
-        "fr": "Donaueschingen",
-        "it": "Donaueschingen",
-        "nl": "Donaueschingen"
-      },
-      "aliases": [
-        "Donaueschingen",
-        "Donaueschingen, Baden-Württemberg",
-        "Donaueschingen, Germany"
-      ],
-      "sources": [
-        "https://www.donaueschingen.de/historisches",
-        "https://www.donaueschingen.de/donauquelle",
-        "https://en.deutsche-donau.de/staedte-orte/donaueschingen/",
-        "https://lgrbwissen.lgrb-bw.de/geotourismus/quellen/karstquellen/donauquelle-donaueschingen",
-        "https://commons.wikimedia.org/wiki/File:Donaueschingen-Schloss-2003-gje.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, druhé největší město Schwarzwald-Baar-Kreis, známé historickou Donauquelle jako symbolickým pramenem Dunaje a bývalou rezidencí Fürstenbergů. Eschingen doloženo roku 889; kníže Josef Wilhelm Ernst přesunul rezidenci ze Stühlingenu roku 1723; městská práva 1810. Donauquelle mezi kostelem St. Johann a zámkem, dnešní úprava 1875, socha Matky Baar od Adolfa Heera 1895. Breg a Brigach se spojují východně od města; Donauquelle je krasový pramen a historický symbol pramene Dunaje. Hero image Fürstenbergisches Schloss, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Mapové centrum 47.9520, 8.5032 zoom 16.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.donaueschingen.de/historisches",
-        "https://www.donaueschingen.de/donauquelle",
-        "https://en.deutsche-donau.de/staedte-orte/donaueschingen/",
-        "https://lgrbwissen.lgrb-bw.de/geotourismus/quellen/karstquellen/donauquelle-donaueschingen"
-      ]
-    },
-    {
-      "id": "de-waldshut-tiengen",
-      "name": "Waldshut-Tiengen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/waldshut-tiengen",
-      "source_file": "seo-pages/places/germany/waldshut-tiengen.js",
-      "coordinates": {
-        "lat": 47.6231,
-        "lon": 8.2172
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Waldshut-Tiengen",
-        "de": "Waldshut-Tiengen",
-        "en": "Waldshut-Tiengen",
-        "es": "Waldshut-Tiengen",
-        "fr": "Waldshut-Tiengen",
-        "it": "Waldshut-Tiengen",
-        "nl": "Waldshut-Tiengen"
-      },
-      "aliases": [
-        "Waldshut",
-        "Tiengen",
-        "Waldshut-Tiengen, Baden-Württemberg",
-        "Waldshut-Tiengen am Hochrhein"
-      ],
-      "sources": [
-        "https://www.waldshut-tiengen.de/unsere-stadt/stadtportrait",
-        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/geschichtliches",
-        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/sehenswuerdigkeiten/waldshut",
-        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/sehenswuerdigkeiten/tiengen",
-        "https://commons.wikimedia.org/wiki/File:Waldshut_WT_Altstadt.JPG"
-      ],
-      "editorial_notes": "Dvojměstí na Hochrheinu u švýcarské hranice a jižního Černého lesa. Waldshut je historicky doložen roku 1256, tradičně spojen s Habsburky; centrum na Kaiserstraße mezi Horní a Dolní branou. Tiengen má samostatné středověké jádro, Storchenturm, zámek a barokní kostel Maria Himmelfahrt. Důležité jsou Rheinpromenade, řeka Wutach a regionální přeshraniční charakter. Mapový bod a výřez: Waldshut Altstadt, 47.6231,8.2172 zoom 16. Hero fotografie: Waldshut WT Altstadt.JPG, Badener (Lutz Fischer-Lamprecht), Wikimedia Commons, CC BY-SA 3.0; file page and license checked. Oficiální zdroje: Stadt Waldshut-Tiengen Stadtportrait, Geschichtliches, Sehenswürdigkeiten Waldshut und Tiengen.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.waldshut-tiengen.de/unsere-stadt/stadtportrait",
-        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/geschichtliches"
-      ]
-    },
-    {
-      "id": "de-bad-saeckingen",
-      "name": "Bad Säckingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-saeckingen",
-      "source_file": "seo-pages/places/germany/bad-saeckingen.js",
-      "coordinates": {
-        "lat": 47.553,
-        "lon": 7.95
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Säckingen",
-        "de": "Bad Säckingen",
-        "en": "Bad Säckingen",
-        "es": "Bad Säckingen",
-        "fr": "Bad Säckingen",
-        "it": "Bad Säckingen",
-        "nl": "Bad Säckingen"
-      },
-      "aliases": [
-        "Säckingen",
-        "Bad Saeckingen",
-        "Bad Säckingen, Baden-Württemberg"
-      ],
-      "sources": [
-        "https://www.badsaeckingen.de/unsere-stadt/stadt-bad-saeckingen/stadtgeschichte",
-        "https://www.badsaeckingen.de/bad-saeckingen-erleben/rundgang-durch-die-altstadt/tour-through-the-old-town/seite-1/",
-        "https://www.badsaeckingen.de/startseite/entdecken-sie-bad-saeckingen",
-        "https://commons.wikimedia.org/wiki/File:Bad_S%C3%A4ckingen_Fridolinsm%C3%BCnster_mit_Grenzfluss.JPG"
-      ],
-      "editorial_notes": "Historische Kurstadt am Hochrhein direkt an der Schweizer Grenze. Tradition verbindet den Ursprung des Klosters auf einer Rheininsel mit St. Fridolin; Fridolinsmünster mit karolingischer Krypta und barocker Ausstattung. Stadtbild umfasst Münsterplatz, historische Gassen, Schloss Schönau und Rheinpromenade. Literarisch bekannt durch Scheffels Trompeter von Säckingen. Markantes Wahrzeichen ist die gedeckte Holzbrücke über den Rhein nach Stein AG, heutige Gestalt 1785–1803, mehr als 200 m lang. Bergsee und Aqualon-Therme ergänzen die Stadt. Kartenmittelpunkt 47.5530,7.9500, Münster/Altstadt und Brückenbereich Zoom 16. Hero: Fridolinsmünster nahe Grenzfluss, Foto Memorino, Wikimedia Commons CC BY-SA 3.0; Bildseite und Lizenz geprüft. Offizielle Quellen Stadtgeschichte, Altstadtrundgang und Tourismus Bad Säckingen.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.badsaeckingen.de/unsere-stadt/stadt-bad-saeckingen/stadtgeschichte",
-        "https://www.badsaeckingen.de/bad-saeckingen-erleben/rundgang-durch-die-altstadt/tour-through-the-old-town/seite-1/"
-      ]
-    },
-    {
-      "id": "de-trossingen",
-      "name": "Trossingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/trossingen",
-      "source_file": "seo-pages/places/germany/trossingen.js",
-      "coordinates": {
-        "lat": 48.0742,
-        "lon": 8.6373
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trossingen",
-        "de": "Trossingen",
-        "en": "Trossingen",
-        "es": "Trossingen",
-        "fr": "Trossingen",
-        "it": "Trossingen",
-        "nl": "Trossingen"
-      },
-      "aliases": [
-        "Trossingen, Baden-Württemberg"
-      ],
-      "sources": [
-        "https://www.trossingen.de/freizeit-gaeste/willkommen-in-trossingen",
-        "https://www.trossingen.de/freizeit-gaeste/museen/deutsches-harmonikamuseum",
-        "https://harmonika-museum.de/",
-        "https://commons.wikimedia.org/wiki/File:HOHNER_in_Trossingen.JPG"
-      ],
-      "editorial_notes": "Zweitgrößte Stadt im Landkreis Tuttlingen, Musikstadt auf der Baar. 1857 gründete Matthias Hohner seine Harmonika-Werkstatt; heute beherbergt das historische Hohner-Areal das Deutsche Harmonikamuseum mit über 25.000 Instrumenten, Katalogen und Dokumenten. Staatliche Musikhochschule, kulturelle Einrichtungen, Kesselhaus, Eisenbahnmuseum, Trossinger Bähnle und Auberlehaus. Stadtzentrum/Hohner-Areal Koordinaten 48.0742, 8.6373, Zoom 16. Hero-Foto Hohner-Firmensitz, Wikimedia Commons Gabriel Rinaldi, CC BY-SA 3.0.",
-      "created_from": "SEO_SEQUENCE.md city request",
-      "official_sources": [
-        "https://www.trossingen.de/freizeit-gaeste/willkommen-in-trossingen",
-        "https://www.trossingen.de/freizeit-gaeste/museen/deutsches-harmonikamuseum",
-        "https://harmonika-museum.de/"
-      ]
     }
   ],
   "version": 1300
