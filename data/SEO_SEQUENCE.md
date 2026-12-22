@@ -1817,7 +1817,7 @@ První společně potvrzené destinace v pořadí výroby:
 1810. Wetzlar – Kreisstadt a Stadt mit Sonderstatus Lahn-Dill-Kreis, historické město na řece Lahn s malebným hrázděným starým městem, dómem, Alte Lahnbrücke a průmyslovou i optickou tradicí — HOTOVO
 1811. Dillenburg – druhé největší město Lahn-Dill-Kreis, Oranienstadt s historickým centrem, Wilhelmsturm, zámkem a významnou vazbou na rod Nassau-Oranien — HOTOVO
 1812. Herborn – třetí největší město Lahn-Dill-Kreis, malebné historické centrum s hrázděnými domy, renesanční radnicí, zámkem a tradicí univerzitního města — PSČ
-1813. Limburg an der Lahn – Kreisstadt Landkreis Limburg-Weilburg, historické město s románským dómem sv. Jiří, hrázděným starým městem a malebnou polohou nad řekou Lahn
+1813. Limburg an der Lahn – Kreisstadt Landkreis Limburg-Weilburg, historické město s románským dómem sv. Jiří, hrázděným starým městem a malebnou polohou nad řekou Lahn — HOTOVO
 1814. Bad Camberg – druhé největší město Landkreis Limburg-Weilburg, tradiční Kneippovy lázně s historickým hrázděným centrem, lázeňským parkem a dominantou Kreuzkapelle
 1815. Weilburg – třetí největší město Landkreis Limburg-Weilburg, barokní rezidenční město s impozantním zámkem, historickým centrem na skalním ostrohu a polohou v údolí řeky Lahn — PSČ
 1816. Marburg – Kreisstadt Landkreis Marburg-Biedenkopf a Stadt mit Sonderstatus, univerzitní město s mimořádně zachovalým historickým centrem, Landgrafenschloss, kostelem sv. Alžběty a malebnou polohou nad řekou Lahn
