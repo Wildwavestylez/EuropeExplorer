@@ -30,4 +30,4 @@ function render(lang){
 }
 export async function onRequest({request,params}){const lang=SUPPORTED.includes(params.lang)?params.lang:'en';return render(lang)}
 
-export async function onRequestGet({request,params={}}){const url=request?.url?request.url:'https://europe-explorer.org/'+(params.lang||'en')+SLUG;return render({url})}
+export async function onRequestGet({request,params}){return onRequest({request,params})}
