@@ -1,5 +1,32 @@
 {
-  "registry_version": 1357,
+  "r,
+    {
+      "id": "de-dillenburg",
+      "name": "Dillenburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dillenburg",
+      "source_file": "seo-pages/places/germany/dillenburg.js",
+      "coordinates": { "lat": 50.7415, "lon": 8.2865 },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": { "cs": "Dillenburg", "de": "Dillenburg", "en": "Dillenburg", "es": "Dillenburg", "fr": "Dillenburg", "it": "Dillenburg", "nl": "Dillenburg" },
+      "aliases": ["Dillenburg", "Oranienstadt Dillenburg", "Dillenburg Hessen"],
+      "sources": [
+        "https://www.dillenburg.de/kultur-tourismus/erleben/wilhelmsturm/",
+        "https://www.dillenburg.de/kultur-tourismus/aktiv/oranierroute/",
+        "https://www.dillenburg.de/kultur-tourismus/geschichte/",
+        "https://www.dillenburg.de/kultur-tourismus/schlossberg/",
+        "https://commons.wikimedia.org/wiki/File:Dillenburg_Hauptstra%C3%9Fe_Marbachstra%C3%9Fe.jpg"
+      ],
+      "editorial_notes": "Stadt und zweites größtes Zentrum im Lahn-Dill-Kreis, Oranienstadt mit historischem Fachwerkzentrum am Dilltal. Schloss erstmals um 1130 erwähnt, Stammsitz der oranischen Linie des Hauses Nassau; Stadtrechte 1344. Wilhelm I. von Oranien wurde 1533 im Schloss geboren und organisierte 1567–1572 aus Dillenburg seinen Widerstand gegen Spanien. Schloss 1760 im Siebenjährigen Krieg zerstört; Schlossberg bewahrt Befestigungsreste und große unterirdische Kasematten. Wilhelmsturm 1872–1875 als Denkmal mit deutsch-niederländischer Unterstützung errichtet; darin Oranien-Nassau-Museum. Offizieller Zusatzname Oranienstadt seit 1.11.2017. Repräsentativer Map-Punkt am Schlossberg/Altstadt: 50.7415, 8.2865, zoom 16. Hero-Foto Dillenburg Hauptstraße/Marbachstraße, Stefan Didam - Schmallenberg, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Dillenburg, Schlossberg-Museumsverein, Wikimedia Commons."
+    }egistry_version": 1357,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22T22:29:30.879Z",
   "supported_languages": [
