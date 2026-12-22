@@ -81,6 +81,9 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Zádielska tiesňava
 - Dobšiná
 - Moldava nad Bodvou (podstránka Turniansky hrad se také zařazuje mezi kandidáty na deaktivaci)
+- Hrad Krásna Hôrka (podstránka Rožňavy; Rožňava samotná zůstává samostatnou SEO stránkou)
+- Kaštieľ Betliar (podstránka Rožňavy; Rožňava samotná zůstává samostatnou SEO stránkou)
+- Premonstrátsky klášter v Jasově (podstránka Rožňavy; Rožňava samotná zůstává samostatnou SEO stránkou)
 - Slovenský raj
 - Spišské Podhradie
 - Spišský hrad a Spišská Kapitula (jedna SEO stránka)
