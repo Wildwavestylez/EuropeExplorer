@@ -22,6 +22,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/ehingen-donau.js', slug: '/places/germany/ehingen-donau', name: 'Ehingen (Donau)', lat: '48.2834', lon: '9.7275', mapLat: '48.2834', mapLon: '9.7275', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/ulm.js', slug: '/places/germany/ulm', name: 'Ulm', lat: '48.3985', lon: '9.9915', mapLat: '48.3985', mapLon: '9.9915', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/schweinfurt.js', slug: '/places/germany/schweinfurt', name: 'Schweinfurt', lat: '50.0450', lon: '10.2340', mapLat: '50.0450', mapLon: '10.2340', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/weil-am-rhein.js', slug: '/places/germany/weil-am-rhein', name: 'Weil am Rhein', lat: '47.5934', lon: '7.6200', mapLat: '47.5934', mapLon: '7.6200', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/gersthofen.js', slug: '/places/germany/gersthofen', name: 'Gersthofen', lat: '48.4170', lon: '10.8792', mapLat: '48.4170', mapLon: '10.8792', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'switzerland/solothurn.js', slug: '/places/switzerland/solothurn', name: 'Solothurn', lat: '47.2088', lon: '7.5370', mapLat: '47.2088', mapLon: '7.5370', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
@@ -762,7 +763,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'switzerland/buergenstock-felsenweg-hammetschwand.js', slug: '/places/switzerland/buergenstock-felsenweg-hammetschwand', name: 'Bürgenstock, Felsenweg and Hammetschwand Lift', lat: '47.0010', lon: '8.3961', mapLat: '47.0010', mapLon: '8.3961', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 1200 },
   { file: 'switzerland/schaffhausen.js', slug: '/places/switzerland/schaffhausen', name: 'Schaffhausen', lat: '47.6965', lon: '8.6340', mapLat: '47.6965', mapLon: '8.6340', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/wieskirche.js', slug: '/places/germany/wieskirche', name: 'Wieskirche', lat: '47.6817', lon: '10.8985', mapLat: '47.6817', mapLon: '10.8985', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 1200 },
-  { file: 'germany/weil-am-rhein.js', slug: '/places/germany/weil-am-rhein', name: 'Weil am Rhein', lat: '47.5934', lon: '7.6200', mapLat: '47.5934', mapLon: '7.6200', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ]).length
 
