@@ -1,5 +1,5 @@
 {
-  "registry_version": 1328,
+  "registry_version": 1329,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61981,6 +61981,58 @@
         "https://commons.wikimedia.org/wiki/File:Landappbw_477469_1817_Marktstra%C3%9Fe_Nagold.jpg"
       ],
       "editorial_notes": "Významné město Landkreis Calw v údolí řeky Nagold na přechodu severního Schwarzwaldu a Heckengäu. Nagold je písemně doložen roku 786 jako villa nagaltuna. Archeologické stopy na Schlossbergu a keltský knížecí mohylník Heidenbühl dokládají starší osídlení. Hrad Hohennagold se rozvíjel od 11. století; město a hrad přešly roku 1363 k Württembersku. Pevnost byla zničena roku 1645 během třicetileté války a její rozsáhlé ruiny dodnes dominují městu a nabízejí výhled na Schwarzwald i Švábskou Albu. Centrum charakterizují hrázděná Marktstraße, Alter Turm, Remigiuskirche, řeka Nagold a Stadtpark Kleb. Mapové souřadnice historického centra 48.551878, 8.722729, zoom 16. Hero fotografie Marktstraße Nagold, Martin Hahn, Wikimedia Commons, CC0. Zdroje: město Nagold – Stadtgeschichte, Nagold entdecken, Burgruine Hohennagold; Wikimedia Commons."
+    },
+    {
+      "id": "de-mannheim",
+      "name": "Mannheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mannheim",
+      "source_file": "seo-pages/places/germany/mannheim.js",
+      "coordinates": {
+        "lat": 49.4875,
+        "lon": 8.466
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mannheim",
+        "de": "Mannheim",
+        "en": "Mannheim",
+        "es": "Mannheim",
+        "fr": "Mannheim",
+        "it": "Mannheim",
+        "nl": "Mannheim"
+      },
+      "aliases": [
+        "Mannheim",
+        "Mannheim, Baden-Württemberg",
+        "Quadratestadt",
+        "Mannheim, Germany"
+      ],
+      "sources": [
+        "https://www.mannheim.de/de/tourismus-entdecken/stadtgeschichte/meilensteine-17-jahrh",
+        "https://www.visit-mannheim.de/erleben-entdecken/quadratestadt",
+        "https://www.mannheim.de/de/kultur-erleben/kulturdenkmale/wasserturm",
+        "https://www.schloss-mannheim.de/en/visitor-experience/palace",
+        "https://www.germany.travel/en/cities-culture/mannheim.html",
+        "https://commons.wikimedia.org/wiki/File:Mannheim_-_Mannheimer_Wasserturm.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na soutoku Rýna a Neckaru. Friedrich IV. položil 17. 3. 1606 základní kámen pevnosti Friedrichsburg a plánovaného města; městská privilegia následovala 1607. Charakteristická pravoúhlá síť městských bloků Quadrate tvoří 144 čtverců. V 18. století bylo Mannheim rezidencí falckých kurfiřtů a významným hudebním a vědeckým dvorem. Mannheimský barokní zámek: stavba zahájena 1720 kurfiřtem Carlem Philippem. Vodárenská věž na Friedrichsplatz byla dokončena 1889, vysoká 60 m, městský symbol. Karl Drais zde představil ranou podobu jízdního kola 1817; Carl Benz automobil 1886. Reprezentativní mapový bod historického centra/Friedrichsplatz 49.4875,8.4660, zoom 16. Hero fotografie Mannheim - Mannheimer Wasserturm.jpg; autor Fred Romero, Wikimedia Commons, CC BY 2.0; ověřená stránka souboru a licence. Zdroje: Mannheim.de městská chronika a Wasserturm; Visit Mannheim Quadratestadt; Schloss Mannheim; Germany Travel; Wikimedia Commons."
     }
   ],
   "version": 1303
