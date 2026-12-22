@@ -1688,7 +1688,7 @@ První společně potvrzené destinace v pořadí výroby:
 1681. Bad Mergentheim – největší město Main-Tauber-Kreis, známé lázeňské město s historickým centrem a zámkem řádu německých rytířů — HOTOVO
 1682. Wertheim – druhé největší město Main-Tauber-Kreis, historické centrum na soutoku Mohanu a Tauberu s výrazným hradem — PSČ
 1683. Aalen – Kreisstadt a největší město Ostalbkreis, správní a hospodářské centrum východního Württemberska s historickým jádrem a římským dědictvím — HOTOVO
-1684. Schwäbisch Gmünd – druhé největší město Ostalbkreis, historické město s významným středověkým centrem, kostely a kulturní tradicí
+1684. Schwäbisch Gmünd – druhé největší město Ostalbkreis, historické město s významným středověkým centrem, kostely a kulturní tradicí — HOTOVO
 1685. Ellwangen (Jagst) – třetí největší město Ostalbkreis, historické centrum s barokním zámkem a významným klášterním dědictvím — PSČ
 1686. Waiblingen – Kreisstadt Rems-Murr-Kreis, historické správní centrum na Remsu s zachovalým starým městem
 1687. Schorndorf – největší město Rems-Murr-Kreis, historické město s hrázděným centrem a významnou regionální funkcí
