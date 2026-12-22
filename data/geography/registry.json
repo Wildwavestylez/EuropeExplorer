@@ -1,5 +1,5 @@
 {
-  "registry_version": 1340,
+  "registry_version": 1341,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62593,7 +62593,70 @@
         "https://commons.wikimedia.org/wiki/File:R%C3%B6merberg_in_Frankfurt.jpg"
       ],
       "editorial_notes": "Frankfurt am Main, größte Stadt Hessens und eigenständige kreisfreie Stadt, global discovery destination. Königshof Franconofurd urkundlich 794; Wahlort der römisch-deutschen Könige ab 1356, Kaiserkrönungen ab 1562. Römerberg mit Römer (Rathaus seit 1405), Kaisersaal, Gerechtigkeitsbrunnen; historische Fachwerk-Ostzeile nach historischen Plänen 1986 rekonstruiert. Kaiserdom St. Bartholomäus, Paulskirche Ort Nationalversammlung 1848, Museumsufer, Eiserner Steg, Main Tower skyline. Map focus Römerberg 50.1106,8.6821 zoom 17. Hero photo Römerberg in Frankfurt.jpg, Robert von Oliva (naruciakk), Wikimedia Commons CC0 1.0. Quellen Stadt Frankfurt Geschichte/Römerberg/Römer, Visit Frankfurt attractions/discover, Wikimedia Commons."
+    },
+    {
+      "id": "de-frankfurt-altstadt",
+      "name": "Frankfurt Altstadt",
+      "country_code": "DE",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/frankfurt-altstadt",
+      "source_file": "seo-pages/places/germany/frankfurt-altstadt.js",
+      "coordinates": {
+        "lat": 50.1105,
+        "lon": 8.6842
+      },
+      "parent_id": "de-frankfurt-am-main",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "historic-areas",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankfurt Altstadt",
+        "de": "Frankfurter Altstadt",
+        "en": "Frankfurt Old Town",
+        "es": "Casco antiguo de Fráncfort",
+        "fr": "Vieille ville de Francfort",
+        "it": "Città vecchia di Francoforte",
+        "nl": "Oude binnenstad van Frankfurt"
+      },
+      "aliases": [
+        "Frankfurt Altstadt",
+        "Frankfurter Altstadt",
+        "Frankfurt Old Town",
+        "Frankfurt historic centre",
+        "Frankfurt historical center",
+        "Frankfurt Dom-Römer quarter"
+      ],
+      "created_from": "seo_sequence_1779",
+      "sources": [
+        "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/stadtteile/altstadt",
+        "https://frankfurt.de/english/discover-and-experience/sightseeing/the-new-frankfurt-old-town",
+        "https://frankfurt.de/frankfurt-entdecken-und-erleben/sehenswuerdigkeiten/fuer-historisch-interessierte/roemerberg",
+        "https://www.visitfrankfurt.travel/en/experience/attractions/new-old-town",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_New_Frankfurt_Old_Town_(2024).jpg"
+      ],
+      "official_sources": [
+        "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/stadtteile/altstadt",
+        "https://frankfurt.de/english/discover-and-experience/sightseeing/the-new-frankfurt-old-town",
+        "https://www.visitfrankfurt.travel/en/experience/attractions/new-old-town"
+      ],
+      "editorial_notes": "Historische Altstadt Frankfurt am Main als eigenständige lokale historische Destination im Cluster der Stadt Frankfurt. Fokus Römerberg/Römer, Kaiserdom, Paulskirche, Dom-Römer-Neue Altstadt und Archäologischer Garten. Stadtzentrum im März 1944 zerstört; Dom-Römer-Neubau zwischen 2012 und 2018: 35 Häuser, davon 15 originalgetreue Rekonstruktionen und 20 Neubauten. Lokale discovery-nearest-eight-Gruppe historic-areas, nicht Teil des globalen europäischen Stadt-Netzwerks.",
+      "editorial_summary": "Frankfurt Altstadt: historisches Zentrum mit Römerberg, Römer, Kaiserdom, Paulskirche, Dom-Römer-Neue Altstadt und römischen archäologischen Resten.",
+      "source_notes": "Fakten und historische Angaben aus offiziellen Stadt-Frankfurt- und Visit-Frankfurt-Seiten; Hauptfoto Neue Frankfurter Altstadt (2024), Dr. Thomas Liptak, Wikimedia Commons CC BY-SA 4.0."
     }
   ],
-  "version": 1305
+  "version": 1306
 }
