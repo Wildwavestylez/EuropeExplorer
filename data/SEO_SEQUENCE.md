@@ -1794,7 +1794,7 @@ První společně potvrzené destinace v pořadí výroby:
 1787. Gelnhausen – Kreisstadt Main-Kinzig-Kreis, Barbarossastadt s mimořádně zachovalým středověkým centrem, hrázděnými domy, císařským palácem a kostelem Marienkirche — HOTOVO
 1788. Maintal – největší město Main-Kinzig-Kreis, městské centrum na soutoku metropolitního zázemí Frankfurtu a Hanau, s polohou u řeky Mohan a zelenými říčními oblastmi — HOTOVO
 1789. Bruchköbel – třetí největší město Main-Kinzig-Kreis, historické centrum s hrázděnými domy, starou radnicí a příjemným městským prostředím v blízkosti Hanau — PSČ
-1790. Hanau – samostatné statutární město v Regierungsbezirk Darmstadt, město bratří Grimmů s historickým centrem, zámkem Philippsruhe, kulturními památkami a polohou na Mohanu
+1790. Hanau – samostatné statutární město v Regierungsbezirk Darmstadt, město bratří Grimmů s historickým centrem, zámkem Philippsruhe, kulturními památkami a polohou na Mohanu — HOTOVO
 1791. Offenbach am Main – samostatné statutární město v Regierungsbezirk Darmstadt, kreativní a průmyslové centrum s tradicí kožedělnictví, zámkem Isenburg, muzei a nábřežím Mohanu
 1792. Erbach – Kreisstadt Odenwaldkreis, historické město s barokním zámkem Erbach, zámeckým areálem a muzeem slonoviny v srdci Odenwaldu
 1793. Michelstadt – největší město Odenwaldkreis, proslulé malebným hrázděným starým městem, historickou radnicí z 15. století a tradičním trhem
