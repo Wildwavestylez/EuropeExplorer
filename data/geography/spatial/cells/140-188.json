@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-offenbach-am-main",
+      "name": "Offenbach am Main",
+      "route": "/places/germany/offenbach-am-main",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1087,
+        "lon": 8.7654
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Offenbach am Main",
+        "de": "Offenbach am Main",
+        "en": "Offenbach am Main",
+        "es": "Offenbach am Main",
+        "fr": "Offenbach-sur-le-Main",
+        "it": "Offenbach sul Meno",
+        "nl": "Offenbach am Main"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

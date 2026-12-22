@@ -27,6 +27,14 @@
         "distance_km": 24
       },
       {
+        "id": "de-offenbach-am-main",
+        "name": "Offenbach am Main",
+        "route": "/places/germany/offenbach-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-erlenbach-am-main",
         "name": "Erlenbach am Main",
         "route": "/places/germany/erlenbach-am-main",
@@ -57,14 +65,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "de-alzenau",
-        "name": "Alzenau",
-        "route": "/places/germany/alzenau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "de": [
@@ -93,67 +93,9 @@
         "distance_km": 24
       },
       {
-        "id": "de-erlenbach-am-main",
-        "name": "Erlenbach am Main",
-        "route": "/places/germany/erlenbach-am-main",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "de-gross-gerau",
-        "name": "Groß-Gerau",
-        "route": "/places/germany/gross-gerau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "de-frankfurt-am-main",
-        "name": "Frankfurt am Main",
-        "route": "/places/germany/frankfurt-am-main",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "de-hanau",
-        "name": "Hanau",
-        "route": "/places/germany/hanau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "de-alzenau",
-        "name": "Alzenau",
-        "route": "/places/germany/alzenau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      }
-    ],
-    "en": [
-      {
-        "id": "de-gross-umstadt",
-        "name": "Groß-Umstadt",
-        "route": "/places/germany/gross-umstadt",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 7
-      },
-      {
-        "id": "de-darmstadt",
-        "name": "Darmstadt",
-        "route": "/places/germany/darmstadt",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "de-aschaffenburg",
-        "name": "Aschaffenburg",
-        "route": "/places/germany/aschaffenburg",
+        "id": "de-offenbach-am-main",
+        "name": "Offenbach am Main",
+        "route": "/places/germany/offenbach-am-main",
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
@@ -189,14 +131,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
-      },
+      }
+    ],
+    "en": [
       {
-        "id": "de-alzenau",
-        "name": "Alzenau",
-        "route": "/places/germany/alzenau",
+        "id": "de-gross-umstadt",
+        "name": "Groß-Umstadt",
+        "route": "/places/germany/gross-umstadt",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 7
+      },
+      {
+        "id": "de-darmstadt",
+        "name": "Darmstadt",
+        "route": "/places/germany/darmstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-aschaffenburg",
+        "name": "Aschaffenburg",
+        "route": "/places/germany/aschaffenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-offenbach-am-main",
+        "name": "Offenbach am Main",
+        "route": "/places/germany/offenbach-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-erlenbach-am-main",
+        "name": "Erlenbach am Main",
+        "route": "/places/germany/erlenbach-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-frankfurt-am-main",
+        "name": "Frankfurt am Main",
+        "route": "/places/germany/frankfurt-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-hanau",
+        "name": "Hanau",
+        "route": "/places/germany/hanau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "es": [
@@ -220,6 +220,14 @@
         "id": "de-aschaffenburg",
         "name": "Aschaffenburg",
         "route": "/places/germany/aschaffenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-offenbach-am-main",
+        "name": "Offenbach am Main",
+        "route": "/places/germany/offenbach-am-main",
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
@@ -255,14 +263,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "de-alzenau",
-        "name": "Alzenau",
-        "route": "/places/germany/alzenau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "fr": [
@@ -286,6 +286,14 @@
         "id": "de-aschaffenburg",
         "name": "Aschaffenburg",
         "route": "/places/germany/aschaffenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-offenbach-am-main",
+        "name": "Offenbach-sur-le-Main",
+        "route": "/places/germany/offenbach-am-main",
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "de-alzenau",
-        "name": "Alzenau",
-        "route": "/places/germany/alzenau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "it": [
@@ -352,6 +352,14 @@
         "id": "de-aschaffenburg",
         "name": "Aschaffenburg",
         "route": "/places/germany/aschaffenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-offenbach-am-main",
+        "name": "Offenbach sul Meno",
+        "route": "/places/germany/offenbach-am-main",
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
@@ -387,14 +395,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "de-alzenau",
-        "name": "Alzenau",
-        "route": "/places/germany/alzenau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "nl": [
@@ -418,6 +418,14 @@
         "id": "de-aschaffenburg",
         "name": "Aschaffenburg",
         "route": "/places/germany/aschaffenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-offenbach-am-main",
+        "name": "Offenbach am Main",
+        "route": "/places/germany/offenbach-am-main",
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
@@ -453,14 +461,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "de-alzenau",
-        "name": "Alzenau",
-        "route": "/places/germany/alzenau",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
       }
     ]
   }
