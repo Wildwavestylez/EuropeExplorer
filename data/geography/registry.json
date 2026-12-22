@@ -1,5 +1,5 @@
 {
-  "registry_version": 1343,
+  "registry_version": 1344,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -39001,6 +39001,65 @@
       ]
     },
     {
+      "id": "de-bad-homburg-vor-der-hoehe",
+      "name": "Bad Homburg vor der Höhe",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-homburg-vor-der-hoehe",
+      "source_file": "seo-pages/places/germany/bad-homburg-vor-der-hoehe.js",
+      "coordinates": {
+        "lat": 50.2277,
+        "lon": 8.61
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Homburg vor der Höhe",
+        "de": "Bad Homburg vor der Höhe",
+        "en": "Bad Homburg vor der Höhe",
+        "es": "Bad Homburg vor der Höhe",
+        "fr": "Bad Homburg vor der Höhe",
+        "it": "Bad Homburg vor der Höhe",
+        "nl": "Bad Homburg vor der Höhe"
+      },
+      "aliases": [
+        "Bad Homburg",
+        "Bad Homburg v. d. Höhe",
+        "Homburg vor der Höhe"
+      ],
+      "created_from": "seo_sequence_1783",
+      "sources": [
+        "https://www.bad-homburg.de/de/erleben/entdecken/denkmaeler/bad-homburg-vor-der-hoehe~aWbAqOOE5w2",
+        "https://www.bad-homburg.de/de/erleben/entdecken/schloss",
+        "https://www.bad-homburg.de/de/erleben/entdecken/kurpark",
+        "https://www.bad-homburg.de/de/leben/ueber-unsere-stadt/stadtgeschichte",
+        "https://commons.wikimedia.org/wiki/File:BadHomburg2016-050.jpg"
+      ],
+      "official_sources": [
+        "https://www.bad-homburg.de/de/erleben/entdecken/denkmaeler/bad-homburg-vor-der-hoehe~aWbAqOOE5w2",
+        "https://www.bad-homburg.de/de/erleben/entdecken/schloss",
+        "https://www.bad-homburg.de/de/erleben/entdecken/kurpark",
+        "https://www.bad-homburg.de/de/leben/ueber-unsere-stadt/stadtgeschichte"
+      ],
+      "editorial_summary": "Bad Homburg vor der Höhe: traditionsreiche Kurstadt am Taunus mit Landgrafenschloss, mittelalterlichem Weißem Turm, über 40 Hektar großem Kurpark nach Plänen Peter Joseph Lennés, Heilquellen, Kaiser-Wilhelms-Bad und kaiserlicher Sommerresidenzgeschichte.",
+      "editorial_notes": "Historie und Sehenswürdigkeiten anhand offizieller Stadtseiten und Staatlicher Schlösser und Gärten Hessen recherchiert. Hero-Foto: Weißer Turm mit Schlosspark, VolleySteff, Wikimedia Commons, CC BY-SA 4.0. Kartenmittelpunkt am Residenzschloss/Altstadt, Zoom 16.",
+      "source_notes": "Offizielle Quellen: Stadt Bad Homburg (Geschichte, Schloss, Kurpark, Sehenswürdigkeiten) und Staatliche Schlösser und Gärten Hessen (Schlossgeschichte). Foto zeigt Weißen Turm und Schlosspark; Wikimedia Commons, VolleySteff, CC BY-SA 4.0."
+    },
+    {
       "id": "de-bad-kissingen",
       "name": "Bad Kissingen",
       "country_code": "DE",
@@ -39665,6 +39724,51 @@
       "editorial_notes": "Bad Wörishofen, město a Kneipp-Heilbad v bavorském Švábsku, Landkreis Unterallgäu. První listinná zmínka Werenshova 1067. Dominikánský klášter, barokní kostel 1718–1721 pod vedením Dominika Zimmermanna. Sebastian Kneipp byl od 1855 zpovědníkem kláštera a od 1881 farářem St. Justina, zde rozvíjel holistickou metodu zdraví. Obec rozhodla o lázeňském statusu 1890, Kurpark započal 1894, titul Bad 1920, městská práva a Kneipp-Heilbad 1994. Historická Wandelhalle byla postavena 1890, uchovává kazatelnu, z níž Kneipp přednášel. Kurhaus / Luitpold-Leusser-Platz mapový střed 48.0068,10.5927 zoom 16. Hlavní foto Luitpold-Leusser-Platz mit Kurhaus (2012-07-24), Lothar Spurzem, Wikimedia Commons, CC BY-SA 2.0 Germany. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
     },
     {
+      "id": "de-baden-baden",
+      "name": "Baden-Baden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/baden-baden",
+      "source_file": "seo-pages/places/germany/baden-baden.js",
+      "coordinates": {
+        "lat": 48.7596,
+        "lon": 8.2397
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden-Baden",
+        "de": "Baden-Baden",
+        "en": "Baden-Baden",
+        "es": "Baden-Baden",
+        "fr": "Baden-Baden",
+        "it": "Baden-Baden",
+        "nl": "Baden-Baden"
+      },
+      "aliases": [
+        "Baden-Baden",
+        "Baden-Baden, Baden-Württemberg",
+        "Baden-Baden, Germany",
+        "Aquae Aureliae"
+      ],
+      "created_from": "seo_sequence_1759",
+      "editorial_notes": "Samostatné lázeňské město Baden-Württemberg na západním okraji Černého lesa. Římské osídlení Aquae využívalo zdejší termální prameny; pozůstatky římských lázní se nacházejí pod Friedrichsbadem. V 19. století město získalo mezinárodní věhlas jako „letní metropole Evropy“, oblíbená aristokracií, umělci a intelektuály. Reprezentativní lázeňská krajina zahrnuje Kurhaus a kasino, Trinkhalle, historické lázně a Lichtentaler Allee podél řeky Oos. Od roku 2021 je součástí transnacionální sériové památky UNESCO Great Spa Towns of Europe (11 měst, 7 států). Souřadnice mapového bodu historického centra/Kurhausu 48.7596,8.2397; zoom 16. Hero fotografie Kurhaus Baden-Baden-26-2021-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.baden-baden.com/en/the-city ; https://www.baden-baden.com/en/unesco-world-heritage ; https://www.greatspatownsofeurope.eu/the-great-spa-towns/creating-a-world-heritage-site/baden-baden/ ; https://www.germany.travel/en/cities-culture/baden-baden.html ; https://commons.wikimedia.org/wiki/File:Baden-Baden-Kurhaus-26-2021-gje.jpg"
+    },
+    {
       "id": "de-balingen",
       "name": "Balingen",
       "country_code": "DE",
@@ -39917,6 +40021,58 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-bensheim",
+      "name": "Bensheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bensheim",
+      "source_file": "seo-pages/places/germany/bensheim.js",
+      "coordinates": {
+        "lat": 49.68095,
+        "lon": 8.622631
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bensheim",
+        "de": "Bensheim",
+        "en": "Bensheim",
+        "es": "Bensheim",
+        "fr": "Bensheim",
+        "it": "Bensheim",
+        "nl": "Bensheim"
+      },
+      "aliases": [
+        "Bensheim",
+        "Bensheim an der Bergstraße",
+        "Bensheim, Hessen",
+        "Bensheim, Germany"
+      ],
+      "created_from": "seo_sequence_1773",
+      "sources": [
+        "https://bensheim.de/leben-in-bensheim/stadtportrat/stadtgeschichte/",
+        "https://bensheim.de/leben-in-bensheim/stadtportrat/",
+        "https://www.schloesser-hessen.de/en/schloss-auerbach",
+        "https://www.hessen-tourismus.de/stadt-land/kleinstadtlieblinge/bensheim",
+        "https://commons.wikimedia.org/wiki/File:Bensheim,_Marktplatz_und_Blick_zur_Kirche_St._Georg.jpg"
+      ],
+      "editorial_notes": "Největší město Landkreis Bergstraße, Hessen, globální discovery destinace. Bensheim je doložen v Lorscher Codexu roku 765 jako Basinsheim, císař Otto I. udělil tržní právo 956. Historické centrum kolem Marktplatz, hrázděné domy, historické Adelshöfe a Pfarrkirche St. Georg. Bergstraße patří k nejteplejším vinařským oblastem Německa; římské stopy zahrnují Villa rustica ve vinici směrem k Heppenheimu. Nad čtvrtí Auerbach stojí hradní zřícenina Schloss Auerbach, pravděpodobně z 13. století, postavená hrabaty z Katzenelnbogen; po zničení 1674 zůstala ruina s výhledy na Rýnskou nížinu. Staatspark Fürstenlager romantický historický park s prameny. Mapový bod Marktplatz 49.68095,8.622631, zoom 16. Hero fotografie Marktplatz s kostelem St. Georg, Dguendel, Wikimedia Commons CC BY 4.0. Zdroje: Stadt Bensheim Stadtgeschichte a Stadtporträt; Staatliche Schlösser und Gärten Hessen Schloss Auerbach; Hessen Tourismus; Wikimedia Commons soubor a licence."
     },
     {
       "id": "de-berching",
@@ -40281,6 +40437,103 @@
       "editorial_notes": "Kreisstadt Landkreis Böblingen und eigenständige Stadtlandingpage, globaler Discovery-Scope. Altstadt auf Schlossberg mit Marktstraße; erste schriftliche Erwähnung um 1100, planmäßige Stadtgründung in der zweiten Hälfte des 13. Jh. unter den Pfalzgrafen von Tübingen. Stadtkirche St. Dionysius am Marktplatz ist Wahrzeichen, gotischer Chor aus dem 15. Jh. blieb trotz Zerstörung im Zweiten Weltkrieg erhalten; Wiederaufbau 1949–50. Böblingen war Schauplatz einer entscheidenden Bauernkriegsschlacht am 12. Mai 1525. Eisenbahnanschluss 1879, danach industrieller Aufschwung; heute Museumsstadt, Kongresszentrum, zwei Seen und Naherholung Schönbuch. Hero-Bild St. Dionysius Böblingen 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Map point Altstadt/Marktplatz 48.6833,9.0117, zoom 17. Quellen: Stadt Böblingen Altstadt; Stuttgart Tourismus; Stadt Böblingen Museen; Wikimedia Commons Bilddatei."
     },
     {
+      "id": "de-bruchsal",
+      "name": "Bruchsal",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bruchsal",
+      "source_file": "seo-pages/places/germany/bruchsal.js",
+      "coordinates": {
+        "lat": 49.1242,
+        "lon": 8.5984
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bruchsal",
+        "de": "Bruchsal",
+        "en": "Bruchsal",
+        "es": "Bruchsal",
+        "fr": "Bruchsal",
+        "it": "Bruchsal",
+        "nl": "Bruchsal"
+      },
+      "aliases": [
+        "Bruchsal",
+        "Bruchsal, Baden-Württemberg",
+        "Bruchsal, Germany"
+      ],
+      "created_from": "seo_sequence_1748",
+      "editorial_notes": "Kreisstadt Landkreis Karlsruhe, größte město okresu. Leží na západním okraji Kraichgau na přechodu pahorkatiny do Rýnské nížiny, asi 20 km severně od Karlsruhe. Kernstadt doložena jako Bruohsella roku 976; městské části Heidelsheim a Helmsheim jsou doloženy už v letech 769/770. Zámek Bruchsal: základní kámen položen 1722 knížecím biskupem Damianem Hugem von Schönborn; architekt Balthasar Neumann navrhl monumentální schodiště, interiéry dostaly rokokovou výzdobu v 50. letech 18. století. Rezidence byla centrem vlády speyerských knížecích biskupů asi 80 let. Bombardování 1. 3. 1945 zničilo velkou část města a poškodilo zámek; rozhodnutí o obnově v 50. letech, znovuotevření 28. 2. 1975. Dnes zámek hostí Städtisches Museum a Deutsches Musikautomaten-Museum. Bruchsal je také známý chřestem a kulturním životem. Reprezentativní mapový bod historického centra/zámku: 49.1242, 8.5984, zoom 16. Hero fotografie Schloss Bruchsal.jpg, Martin Kraft, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Schloss_Bruchsal.jpg. Zdroje: https://www.bruchsal.de/informieren/stadt-bruchsal/die%2Bstadt%2Bbruchsal ; https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel%20zur%20Bruchsaler%20Geschichte ; https://www.schloss-bruchsal.de/en ; https://www.schloss-bruchsal.de/en/visitor-experience/palace-garden/ ; https://www.bruchsal.de/-/dienstleistungen/schloss-bruchsal/vbid3339."
+    },
+    {
+      "id": "de-buchen-odenwald",
+      "name": "Buchen (Odenwald)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/buchen-odenwald",
+      "source_file": "seo-pages/places/germany/buchen-odenwald.js",
+      "coordinates": {
+        "lat": 49.5218,
+        "lon": 9.3238
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Buchen (Odenwald)",
+        "de": "Buchen (Odenwald)",
+        "en": "Buchen (Odenwald)",
+        "es": "Buchen (Odenwald)",
+        "fr": "Buchen (Odenwald)",
+        "it": "Buchen (Odenwald)",
+        "nl": "Buchen (Odenwald)"
+      },
+      "aliases": [
+        "Buchen",
+        "Buchen (Odenwald)",
+        "Buchen, Baden-Württemberg",
+        "Buchen, Germany",
+        "Buchen im Odenwald"
+      ],
+      "sources": [
+        "https://www.buchen.de/ueber-buchen.html",
+        "https://www.buchen.de/tourismus",
+        "https://en.buchen.de/town/history.html",
+        "https://www.buchen.de/tourismus/eberstadter-tropfsteinhoehle.html",
+        "https://www.buchen.de/tourismus/sehenswuerdigkeiten/stadtturm.",
+        "https://commons.wikimedia.org/wiki/File:Buchen_(Odenwald)_Stadtturm_2685.JPG"
+      ],
+      "editorial_notes": "Historische Stadt im Neckar-Odenwald-Kreis, am Übergang von Odenwald und Bauland. „Buchheim“ ist 773/774 im Lorscher Codex belegt. Mittelalterliche Zugehörigkeit zu Kurmainz und Marktstadttradition; Fachwerk-Altstadt, Altes Rathaus, St.-Oswald-Kirche und Stadtmauerreste. Stadtturm ist das frühere Mainzer Tor; Untergeschosse vermutlich um 1309, obere spätgotische Bauphase um 1490, barocke Zwiebelhaube nach dem Stadtbrand 1717 (1719). Faschenacht mit über 500-jähriger Tradition; Schützenmarkt jährlich Anfang September. Geologischer Übergang roter Buntsandstein / heller Muschelkalk; Bauland-Grünkern als regionale Spezialität. Eberstadter Tropfsteinhöhle zufällig bei Steinbruchsprengung am 13.12.1971 entdeckt, etwa 600 m Besucherweg, Höhlenalter geschätzt 3–5 Mio. Jahre. Repräsentativer Map-Punkt Altstadt/Stadtturm: 49.5218,9.3238, zoom 16. Hero-Bild Stadtturm Buchen (Odenwald) Stadtturm 2685.JPG, GFreihalter, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Buchen Tourismus, Geschichte, Stadtturm und Tropfsteinhöhle; englische Stadtgeschichte; Commons Datei und Lizenz."
+    },
+    {
       "id": "de-burg-zu-burghausen",
       "name": "Burg zu Burghausen",
       "country_code": "DE",
@@ -40381,6 +40634,58 @@
         "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Burghausen_Castle.jpg"
       ],
       "editorial_notes": "Historické město na Salzachu přímo na rakouské hranici v okrese Altötting, Horní Bavorsko. Hlavní dominanta Burg zu Burghausen má 1 051 m délky a šest nádvoří; často uváděna jako nejdelší hradní komplex světa, Guinness Book of Records ji označil za nejdelší hrad. Raný kamenný hrad vznikl od 11. století, 1180 přešel k Wittelsbachům; v letech 1255–1503 druhá rezidence dolnobavorských vévodů. Městská práva získala Burghausen roku 1235. Historické město se Salzach, Inn-Salzach architekturou, Stadtplatz, Wöhrsee pod hradem; řeka tvoří hranici s Rakouskem. Reprezentativní mapový bod 48.1561, 12.8289, zoom 15, centrum města/Salzach a hradní areál. Hero fotografie Aerial image of Burghausen Castle.jpg, Carsten Steger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Burghausen, Bavarian Palace Administration, Visit Burghausen, Wikimedia Commons."
+    },
+    {
+      "id": "de-calw",
+      "name": "Calw",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/calw",
+      "source_file": "seo-pages/places/germany/calw.js",
+      "coordinates": {
+        "lat": 48.7143,
+        "lon": 8.7385
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Calw",
+        "de": "Calw",
+        "en": "Calw",
+        "es": "Calw",
+        "fr": "Calw",
+        "it": "Calw",
+        "nl": "Calw"
+      },
+      "aliases": [
+        "Calw",
+        "Calw, Baden-Württemberg",
+        "Calw, Germany",
+        "Hermann-Hesse-Stadt Calw"
+      ],
+      "created_from": "seo_sequence_1760",
+      "sources": [
+        "https://www.calw.de/kultur/hermann-hesse",
+        "https://rathauscalw.de/stadt-calw/",
+        "https://www.calw.de/kultur/stadtgeschichte",
+        "https://www.calw.de/touren/auf-den-spuren-hermann-hesses-durch-calw-f82c095c54",
+        "https://commons.wikimedia.org/wiki/File:Calw,_Fachwerk_IMG_5202.JPG"
+      ],
+      "editorial_notes": "Calw, Kreisstadt Landkreis Calw in Baden-Württemberg, historisches Fachwerkstädtchen an der Nagold am Nordrand des Schwarzwalds. Stadtgeschichte: erstmals 1075 erwähnt; jahrhundertelang Holz- und Salzhandel sowie Tuchherstellung, im 17. Jahrhundert bedeutendes Wirtschaftszentrum Württembergs. Historische Altstadt mit zahlreichen denkmalgeschützten Fachwerkhäusern, verwinkelten Gassen, Marktplatz und Rathaus. Hermann Hesse wurde am 2. Juli 1877 in Calw geboren; er nannte seine Heimatstadt in literarischen Erzählungen Gerbersau. Marktplatz, Geburtshaus, Hermann-Hesse-Museum im Haus Schüz, Nikolausbrücke und Hesse-Orte sind zentrale Besuchspunkte. Hesse erhielt 1946 den Nobelpreis für Literatur. Repräsentativer map framing: Marktplatz / historische Altstadt, 48.7143, 8.7385, zoom 17. Hero photo: Calw, Fachwerk IMG 5202.JPG, Hedwig Storch, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Calw, Rathaus Calw/Stadtportrait, Calw Tourismus, Commons file page."
     },
     {
       "id": "de-cham",
@@ -40640,6 +40945,52 @@
       "editorial_notes": "Historické město severozápadně od Mnichova na vyvýšenině nad Amperou; první písemná zmínka 805, středověké tržní městečko a pozdější šlechtické sídlo. Dachau Palace byl v 16. století přestavěn na renesanční rezidenci Wittelsbachů, oblíbené letní sídlo; zámek a zahrada dnes tvoří výraznou dominantu historického města. Dachau se v 19. století stalo významnou uměleckou kolonií; kolem roku 1900 proslulé centrum krajinomalby, s Adolfem Hölzelem, Ludwigem Dillem a Arthurem Langhammerem. Nacistický koncentrační tábor otevřen 22. 3. 1933 na místě bývalé muniční továrny, první regulérní tábor nacistického režimu a vzor pro další; osvobozen 29. 4. 1945 americkými jednotkami. Historické město a památník jsou samostatné cíle a stránka podává vyvážený historický kontext, bez glorifikace. Souřadnice historického centra/zámku 48.2606,11.4340 zoom 16. Hero fotografie Schloss Dachau @ Stadt Dachau, Monika Döring.jpg, autor Erchana, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Dachau Tourismus, KZ-Gedenkstätte Dachau, Munich Travel, Wikimedia Commons."
     },
     {
+      "id": "de-darmstadt",
+      "name": "Darmstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/darmstadt",
+      "source_file": "seo-pages/places/germany/darmstadt.js",
+      "coordinates": {
+        "lat": 49.8728,
+        "lon": 8.6512
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Darmstadt",
+        "de": "Darmstadt",
+        "en": "Darmstadt",
+        "es": "Darmstadt",
+        "fr": "Darmstadt",
+        "it": "Darmstadt",
+        "nl": "Darmstadt"
+      },
+      "created_from": "seo_sequence_1775",
+      "sources": [
+        "https://whc.unesco.org/en/list/1614/",
+        "https://www.darmstadt-tourismus.de/en/visit/mathildenhoehe-darmstadt.html",
+        "https://www.darmstadt-tourismus.de/en/visit/darmstadt-is-culture.html",
+        "https://www.darmstadt.de/kultur/mathildenhoehe-darmstadt",
+        "https://commons.wikimedia.org/wiki/File:Mathildenh%C3%B6he,_Darmstadt.jpg"
+      ],
+      "editorial_notes": "Darmstadt, samostatné statutární město v Hesensku, globální SEO destinace. Mathildenhöhe: uměleckou kolonii založil velkovévoda Ernst Ludwig roku 1899; čtyři výstavy 1901, 1904, 1908 a 1914; soubor zahrnuje Hochzeitsturm, výstavní budovu, muzeum Künstlerkolonie, Platanenhain a umělecké domy; UNESCO World Heritage od roku 2021. Residenzschloss připomíná dvorskou minulost, Darmstadt je dnes známé jako Wissenschaftsstadt; Waldspirale navrhl Friedensreich Hundertwasser. Mapový bod centrum 49.8728, 8.6512, zoom 16. Hero fotografie Mathildenhöhe, Hochzeitsturm a Russische Kapelle, Gerda Arendt, Wikimedia Commons CC0 1.0. Zdroje: UNESCO WHC; Darmstadt Tourismus; Stadt Darmstadt; Wikimedia Commons soubor a licence."
+    },
+    {
       "id": "de-deggendorf",
       "name": "Deggendorf",
       "country_code": "DE",
@@ -40691,6 +41042,52 @@
         "https://commons.wikimedia.org/wiki/File:Deggendorf_Altes_Rathaus_02.jpg"
       ],
       "editorial_notes": "Historické okresní město v Dolním Bavorsku na Dunaji, označované jako brána Bavorského lesa. První písemná zmínka 1002, městská práva ve 13. století. Tržní ulice a historický Stadtplatz; jižní část Altes Rathaus datována 1535, gotická věž a heraldické kamenické detaily. Grabkirche St. Peter und Paul vznikla kolem 1360–1390, barokní věž od Michaela Fischera dokončena 1727. Stadtmauer ze 14. století původně obepínala město, zůstal asi 30 m úsek s dřevěným Wehrgangem; na počátku 19. století se části prodávaly pro stavební využití. Stadtpfarrkirche Mariä Himmelfahrt na starším sídelním místě má pozdně gotický chór a věž, barokní loď 1655–57 a baldachýnový hlavní oltář Matthiase Seybolda z roku 1749, původně pro Eichstätt. Město mezi Dunajem a zalesněnými svahy Bavorského lesa, výškový rozdíl v rámci městského území uváděn kolem 800 m. Mapový bod Altes Rathaus/Stadtplatz 48.8329,12.9619, zoom 16. Hero foto Deggendorf Altes Rathaus 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Deggendorf, Deggendorf Travel, Stadtpfarrei, Ostbayern Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-dieburg",
+      "name": "Dieburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dieburg",
+      "source_file": "seo-pages/places/germany/dieburg.js",
+      "coordinates": {
+        "lat": 49.8984,
+        "lon": 8.8433
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dieburg",
+        "de": "Dieburg",
+        "en": "Dieburg",
+        "es": "Dieburg",
+        "fr": "Dieburg",
+        "it": "Dieburg",
+        "nl": "Dieburg"
+      },
+      "created_from": "seo_sequence_1776",
+      "sources": [
+        "https://www.dieburg.de/leben-erleben/mein-dieburg/stadtportrait-geschichte/",
+        "https://www.dieburg.de/leben-erleben/mein-dieburg/sehenswertes-fuehrungen/",
+        "https://www.dieburg.de/rathaus-politik/verwaltungswegweiser/museum-schloss-fechenbach/",
+        "https://www.darmstadt-dieburg-entdecken.de/detail/id=5f2ba29b63033a4560d9a253",
+        "https://commons.wikimedia.org/wiki/File:Altstadt_Dieburg.jpg"
+      ],
+      "editorial_notes": "Dieburg, Kreisstadt des Landkreises Darmstadt-Dieburg in Hessen, globale SEO-Destination. Historischer rechteckiger mittelalterlicher Stadtgrundriss, Marktplatz und Gassen seit dem 12. Jahrhundert; Fachwerkhäuser und Teil der Deutschen Fachwerkstraße; Spuren der Wasserburg, Stadt-/Schlossturm, Albinisches Schloss; Museum Schloss Fechenbach mit archäologischen und römischen Sammlungen; Wallfahrtskirche mit gotischer Madonna; Schlossgarten mit barocken Partien und englischem Landschaftspark; Goethe verbrachte Silvester 1779/80 im Garten der Familie von Groschlag. Zentrum 49.8984, 8.8433, zoom 17. Foto Altstadt Dieburg.jpg, Grimes2, Wikimedia Commons CC0 1.0."
     },
     {
       "id": "de-dillingen-an-der-donau",
@@ -41420,6 +41817,50 @@
       "editorial_notes": "Standalone global city destination. First documented in 777; prospered as a trading town on the Neckar and became a Free Imperial City under Frederick Barbarossa. Old Town has more than 200 half-timbered buildings; Hafenmarkt continuous row dates 1328-1331. Old Town Hall built 1422, north facade redesigned by Heinrich Schickhardt in 1586-1589; St Dionysius Church construction c.1220-1315; Inner Bridge built 1286. Map centre at St Dionysius/market square, 48.7410,9.3040 zoom 17. Hero photo: Esslingen am Neckar - Stadtkirche St. Dionys - 20190822143841.jpg, author Ghareeb.falazi, Wikimedia Commons, CC BY-SA 3.0."
     },
     {
+      "id": "de-ettlingen",
+      "name": "Ettlingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ettlingen",
+      "source_file": "seo-pages/places/germany/ettlingen.js",
+      "coordinates": {
+        "lat": 48.9404,
+        "lon": 8.4058
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ettlingen",
+        "de": "Ettlingen",
+        "en": "Ettlingen",
+        "es": "Ettlingen",
+        "fr": "Ettlingen",
+        "it": "Ettlingen",
+        "nl": "Ettlingen"
+      },
+      "aliases": [
+        "Ettlingen",
+        "Ettlingen, Baden-Württemberg",
+        "Ettlingen, Germany"
+      ],
+      "created_from": "seo_sequence_1749",
+      "editorial_notes": "Druhé největší město Landkreis Karlsruhe, historické město na řece Alb jižně od Karlsruhe a severní vstup do Schwarzwaldu. Městská práva získalo pravděpodobně roku 1192; po převzetí města bádenskými markrabaty v roce 1219 vznikl hrad, jehož středověká věž se zachovala v dnešním zámku. Renesanční zámek kolem roku 1600 byl roku 1689 vypálen francouzskými vojsky. Markraběnka Sibylla Augusta zahájila v roce 1727 jeho barokní obnovu, kterou vedl dvorní architekt Johann Michael Ludwig Rohrer. Bývalá zámecká kaple s freskou Cosmy Damiana Asama je dnes Asamsaal, známý koncertní sál. Zámek přešel roku 1912 do vlastnictví města a hostí muzeum i kulturní program. Historické centrum zahrnuje hrázděné domy, kašny a kostel sv. Martina; 26 zastávek historické procházky. Reprezentativní mapový bod Schloss/Altstadt: 48.9404, 8.4058, zoom 16. Hero fotografie Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg. Zdroje: https://www.ettlingen.de/erleben ; https://www.ettlingen.de/erleben/kultur/museum/uebersicht+dauerausstellungen/schlossgeschichte ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten/rundgaenge/historischer+rundgang ; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg."
+    },
+    {
       "id": "de-festung-marienberg",
       "name": "Festung Marienberg",
       "country_code": "DE",
@@ -41627,6 +42068,121 @@
       "editorial_notes": "Významné okresní město Horních Frank; historické centrum s hrázděnou starou radnicí, Kaiserpfalz, městským opevněním a barokními fasádami. Forchheim má kořeny v karolinském královském dvorci a falci, písemně doložené roku 805 v kapituláři Karla Velikého. V raném středověku tu probíhala královská shromáždění. Kaiserpfalz byla ve 14. století postavena bamberskými knížecími biskupy jako rezidence; dnes sídlí v ní Pfalzmuseum s archeologickými, městskými a krojovými sbírkami. Starou radnici charakterizují bohaté řezby a hrázděné patro z 15.–16. století. Živou tradici představuje Annafest a francká pivovarská kultura, město leží u brány do Fränkische Schweiz. Reprezentativní bod historického Rathausplatz: 49.7199,11.0585, zoom 17. Hero photo Forchheim Rathaus 2012.jpg, Benreis, Wikimedia Commons, CC BY-SA 3.0. Zdroj: oficiální Stadtportrait Forchheim, městský portál a Kaiserpfalz/Pfalzmuseum; foto licence doložena na Commons."
     },
     {
+      "id": "de-frankfurt-altstadt",
+      "name": "Frankfurt Altstadt",
+      "country_code": "DE",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/frankfurt-altstadt",
+      "source_file": "seo-pages/places/germany/frankfurt-altstadt.js",
+      "coordinates": {
+        "lat": 50.1105,
+        "lon": 8.6842
+      },
+      "parent_id": "de-frankfurt-am-main",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "historic-areas",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankfurt Altstadt",
+        "de": "Frankfurter Altstadt",
+        "en": "Frankfurt Old Town",
+        "es": "Casco antiguo de Fráncfort",
+        "fr": "Vieille ville de Francfort",
+        "it": "Città vecchia di Francoforte",
+        "nl": "Oude binnenstad van Frankfurt"
+      },
+      "aliases": [
+        "Frankfurt Altstadt",
+        "Frankfurter Altstadt",
+        "Frankfurt Old Town",
+        "Frankfurt historic centre",
+        "Frankfurt historical center",
+        "Frankfurt Dom-Römer quarter"
+      ],
+      "created_from": "seo_sequence_1779",
+      "sources": [
+        "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/stadtteile/altstadt",
+        "https://frankfurt.de/english/discover-and-experience/sightseeing/the-new-frankfurt-old-town",
+        "https://frankfurt.de/frankfurt-entdecken-und-erleben/sehenswuerdigkeiten/fuer-historisch-interessierte/roemerberg",
+        "https://www.visitfrankfurt.travel/en/experience/attractions/new-old-town",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_New_Frankfurt_Old_Town_(2024).jpg"
+      ],
+      "official_sources": [
+        "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/stadtteile/altstadt",
+        "https://frankfurt.de/english/discover-and-experience/sightseeing/the-new-frankfurt-old-town",
+        "https://www.visitfrankfurt.travel/en/experience/attractions/new-old-town"
+      ],
+      "editorial_notes": "Historische Altstadt Frankfurt am Main als eigenständige lokale historische Destination im Cluster der Stadt Frankfurt. Fokus Römerberg/Römer, Kaiserdom, Paulskirche, Dom-Römer-Neue Altstadt und Archäologischer Garten. Stadtzentrum im März 1944 zerstört; Dom-Römer-Neubau zwischen 2012 und 2018: 35 Häuser, davon 15 originalgetreue Rekonstruktionen und 20 Neubauten. Lokale discovery-nearest-eight-Gruppe historic-areas, nicht Teil des globalen europäischen Stadt-Netzwerks.",
+      "editorial_summary": "Frankfurt Altstadt: historisches Zentrum mit Römerberg, Römer, Kaiserdom, Paulskirche, Dom-Römer-Neue Altstadt und römischen archäologischen Resten.",
+      "source_notes": "Fakten und historische Angaben aus offiziellen Stadt-Frankfurt- und Visit-Frankfurt-Seiten; Hauptfoto Neue Frankfurter Altstadt (2024), Dr. Thomas Liptak, Wikimedia Commons CC BY-SA 4.0."
+    },
+    {
+      "id": "de-frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/frankfurt-am-main",
+      "source_file": "seo-pages/places/germany/frankfurt-am-main.js",
+      "coordinates": {
+        "lat": 50.1106,
+        "lon": 8.6821
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankfurt nad Mohanem",
+        "de": "Frankfurt am Main",
+        "en": "Frankfurt am Main",
+        "es": "Fráncfort del Meno",
+        "fr": "Francfort-sur-le-Main",
+        "it": "Francoforte sul Meno",
+        "nl": "Frankfurt am Main"
+      },
+      "aliases": [
+        "Frankfurt",
+        "Frankfurt am Main",
+        "Frankfurt am Main, Hesse",
+        "Frankfurt am Main, Germany"
+      ],
+      "created_from": "seo_sequence_1778",
+      "sources": [
+        "https://frankfurt.de/english/discover-and-experience/about-frankfurt/history",
+        "https://frankfurt.de/english/discover-and-experience/sightseeing/historical-buildings/roemerberg",
+        "https://www.visitfrankfurt.travel/en/experience/attractions",
+        "https://www.visitfrankfurt.travel/en/experience/discover",
+        "https://commons.wikimedia.org/wiki/File:R%C3%B6merberg_in_Frankfurt.jpg"
+      ],
+      "editorial_notes": "Frankfurt am Main, größte Stadt Hessens und eigenständige kreisfreie Stadt, global discovery destination. Königshof Franconofurd urkundlich 794; Wahlort der römisch-deutschen Könige ab 1356, Kaiserkrönungen ab 1562. Römerberg mit Römer (Rathaus seit 1405), Kaisersaal, Gerechtigkeitsbrunnen; historische Fachwerk-Ostzeile nach historischen Plänen 1986 rekonstruiert. Kaiserdom St. Bartholomäus, Paulskirche Ort Nationalversammlung 1848, Museumsufer, Eiserner Steg, Main Tower skyline. Map focus Römerberg 50.1106,8.6821 zoom 17. Hero photo Römerberg in Frankfurt.jpg, Robert von Oliva (naruciakk), Wikimedia Commons CC0 1.0. Quellen Stadt Frankfurt Geschichte/Römerberg/Römer, Visit Frankfurt attractions/discover, Wikimedia Commons."
+    },
+    {
       "id": "de-fraueninsel-frauenwoerth",
       "name": "Fraueninsel und Kloster Frauenwörth",
       "country_code": "DE",
@@ -41781,6 +42337,58 @@
         "https://commons.wikimedia.org/wiki/File:Domberg_(Freising)_von_S%C3%BCden.jpg"
       ],
       "editorial_notes": "Historické biskupské město v Horním Bavorsku, jedno z nejstarších sídel v regionu, s více než 1 300letou tradicí. Agilolfingové založili na Dombergu vévodskou falc kolem roku 700; misionář Korbinian přišel kolem 720 a stal se prvním biskupem i patronem. Bonifác založil diecézi roku 739 a Domberg byl dlouhá staletí sídlem knížecích biskupů. Tržní právo získalo sídliště pod kopcem roku 996. Mariendom má románskou kryptu a slavnou Bestiensäule, interiér barokně upravili bratři Asamové v 18. století. Historické centrum kolem Marienplatz má měšťanské domy, Asamgebäude a otevřený tok Stadtmoosach. Na protějším Weihenstephaner Bergu býval benediktinský klášter; dnes je zde univerzitní kampus, pivovarské vědy, tradiční pivovar a zahrady. Freising je městem propojujícím církevní dějiny, vzdělávání, zahradnictví a pivovarskou kulturu. Reprezentativní mapový bod Domberg/Mariendom 48.3958, 11.7405, zoom 16. Hero fotografie Domberg (Freising) von Süden.jpg, Vuxi, Wikimedia Commons, CC BY 3.0. Zdroje: Stadt Freising Geschichte, Tourismus Freising Sehenswürdigkeiten/Domberg/Mariendom, Landkreis Freising, Wikimedia Commons."
+    },
+    {
+      "id": "de-freudenstadt",
+      "name": "Freudenstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/freudenstadt",
+      "source_file": "seo-pages/places/germany/freudenstadt.js",
+      "coordinates": {
+        "lat": 48.4655,
+        "lon": 8.4123
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freudenstadt",
+        "de": "Freudenstadt",
+        "en": "Freudenstadt",
+        "es": "Freudenstadt",
+        "fr": "Freudenstadt",
+        "it": "Freudenstadt",
+        "nl": "Freudenstadt"
+      },
+      "aliases": [
+        "Freudenstadt",
+        "Freudenstadt, Baden-Württemberg",
+        "Freudenstadt, Germany",
+        "Freudenstadt im Schwarzwald"
+      ],
+      "created_from": "seo_sequence_1753",
+      "sources": [
+        "https://www.freudenstadt.de/de/Tourismus/Fuer-Entdecker/Das-ist-Freudenstadt/Marktplatz",
+        "https://www.freudenstadt.de/de/Tourismus/Fuer-Entdecker/Das-ist-Freudenstadt/Stadtgeschichte",
+        "https://www.freudenstadt.de/Stadtportrait",
+        "https://www.germany.travel/en/cities-culture/freudenstadt.html",
+        "https://commons.wikimedia.org/wiki/File:Freudenstadt-Marktplatz-12-2024-gje.jpg"
+      ],
+      "editorial_notes": "Freudenstadt, Kreisstadt Landkreis Freudenstadt, im Nordschwarzwald. Herzog Friedrich I. gründete die geplante Residenzstadt 1599; Baumeister Heinrich Schickhardt entwarf den regelmäßigen Grundriss, der an ein Mühlebrettspiel erinnert. Der zentrale Schlossbau wurde nie verwirklicht, stattdessen blieb der 219 x 216 m große Marktplatz als größter umbauter Marktplatz Deutschlands. Arkaden prägen die umliegenden Gebäude; der Platz ist in Oberer Marktplatz, Unterer Marktplatz und Postplatz geteilt. Die Stadtkirche besitzt zwei rechtwinklig angeordnete Kirchenschiffe. Freudenstadt wurde im April 1945 schwer zerstört und in Anlehnung an die historischen Pläne wiederaufgebaut. Nordschwarzwald-Tourismus, Kienberg, Friedrichsturm und Rosenweg. Representative map framing: Marktplatz/Stadtkirche, 48.4655, 8.4123, zoom 16. Hero photo: Freudenstadt-Marktplatz-12-2024-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Sources: Stadt Freudenstadt Marktplatz/Stadtgeschichte/Stadtportrait, Germany Travel, Commons file page."
     },
     {
       "id": "de-freyung",
@@ -42091,6 +42699,59 @@
         "https://commons.wikimedia.org/wiki/File:F%C3%BCrth_-_F%C3%BCrther_Rathaus_%2829575390477%29.jpg"
       ],
       "editorial_notes": "Samostatné město a hlavní městské centrum Landkreis Fürth ve Středních Francích, geograficky obklopené územím okresu, administrativně nezávislé. První písemná zmínka 1007; historické centrum kolem Marktplatz/Gustavstraße s urbanistickými vrstvami po požáru 1634. Od středověku proměnlivá trojvláda bamberského biskupství, markrabat z Ansbachu a říšského Norimberku; rozvoj židovské komunity, Fürth jako „Fränkisches Jerusalem“, starý židovský hřbitov od 1607. St. Michael (počátky kolem 1100) nejstarší dochovaná stavba a přeživší požáru/ války. Adler 1835 na první německé železnici Nürnberg–Fürth. Rathaus 1840–1850 podle Friedricha Bürkleina, věž inspirovaná Palazzo Vecchio, výška 52–55 m. Map focus: Fürther Rathaus/Königstraße and historic centre, 49.477154,10.989042, zoom 16. Hero photo: Fürth - Fürther Rathaus (29575390477).jpg, Fred Romero, Wikimedia Commons, CC BY 2.0. Sources: Stadt Fürth Altstadt and history pages; Fürth Tourism Rathaus, St. Michael and Jewish history pages; VGN Fürth guide; Wikimedia Commons image page."
+    },
+    {
+      "id": "de-gaggenau",
+      "name": "Gaggenau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gaggenau",
+      "source_file": "seo-pages/places/germany/gaggenau.js",
+      "coordinates": {
+        "lat": 48.8025,
+        "lon": 8.3197
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gaggenau",
+        "de": "Gaggenau",
+        "en": "Gaggenau",
+        "es": "Gaggenau",
+        "fr": "Gaggenau",
+        "it": "Gaggenau",
+        "nl": "Gaggenau"
+      },
+      "aliases": [
+        "Gaggenau",
+        "Gaggenau im Murgtal",
+        "Gaggenau, Baden-Württemberg",
+        "Gaggenau, Germany"
+      ],
+      "sources": [
+        "https://www.gaggenau.de/stadtgeschichte.4357.htm",
+        "https://www.gaggenau.de/wandern.8861.htm",
+        "https://www.gaggenau.de/das-unimog-museum.334.htm",
+        "https://www.unimog-museum.com/unimog-welt/unimog-geschichte/",
+        "https://special.mercedes-benz-trucks.com/en/unimog/unimog-history/a-legend-meets-the-world.html",
+        "https://www.murgtal.org/kultur-tradition/orte/gaggenau",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Gaggenau_1.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Gaggenau, průmyslové centrum v údolí Murg na vstupu do severního Schwarzwaldu. První zmínka 1243; markrabě Ludwig Wilhelm pronajal nový železný hamr 1683, sklárna přemístěna do Gaggenau 1772 a pracovala do 1911. Automobilová výroba navázala na továrnu Benz; Unimog vyráběn v Gaggenau 1951–2002, za 51 let 320 748 kusů, muzeum otevřeno 2006. Město je výchozím místem dálkové trasy Murgleiter a prochází jím Tour de Murg. Reprezentativní mapový bod u centra/radnice 48.8025,8.3197, zoom 16. Hero fotografie Rathaus Gaggenau 1.jpg, autor Immanuel Giel, public domain, Wikimedia Commons. Zdroje: oficiální město Gaggenau, Unimog Museum, Mercedes-Benz Trucks, Murgtal Tourismus a Wikimedia Commons."
     },
     {
       "id": "de-garmisch-partenkirchen",
@@ -42454,6 +43115,103 @@
       "editorial_notes": "Historische Säumerstadt im Landkreis Freyung-Grafenau, Niederbayern, am Goldenen Steig (Gulden Straß), mittelalterlicher Salzhandelsroute vom oberen Innviertel über den Bayerischen Wald nach Böhmen. Grafenau erhielt 1376 durch Kaiser Karl IV. Stadtrecht; 2026 feiert es 650 Jahre Stadtgeschichte. Rechteckiger historischer Stadtplatz mit Säumerbrunnen (Joseph Michael Neustifter, 1988), Luitpoldbrunnen/Bärenbrunnen (1911), Nepomukstatue, Altem Rathaus und Resten der Stadtmauer. Ehemaliges Spital beherbergt Stadt- und Schnupftabakmuseum; lokal historische Schnupftabakproduktion und größtes Schnupftabakglas. Barocke Stadtpfarrkirche Mariä Himmelfahrt, heutiger Bau ab ca. 1734. Grafenau als Bärenstadt mit BÄREAL KurErlebnispark und Tor zum Nationalpark Bayerischer Wald, gegründet 1970 als Deutschlands ältester Nationalpark. Repräsentativer Map-Punkt Stadtplatz 48.8557,13.3967, zoom 16. Hero photo: Grafenau - Brunnen mit Säumerpferdplastik am Stadtplatz.jpg, Franzfoto, Wikimedia Commons, CC BY-SA 3.0. Quellen: grafenau.com offizielle Tourismusseite, Stadtrundgang, Stadt- und Schnupftabakmuseum, Luitpoldbrunnen; Nationalpark-FerienLand; Bayerische Denkmalliste."
     },
     {
+      "id": "de-gross-gerau",
+      "name": "Groß-Gerau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gross-gerau",
+      "source_file": "seo-pages/places/germany/gross-gerau.js",
+      "coordinates": {
+        "lat": 49.9218,
+        "lon": 8.4843
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß-Gerau",
+        "de": "Groß-Gerau",
+        "en": "Groß-Gerau",
+        "es": "Groß-Gerau",
+        "fr": "Groß-Gerau",
+        "it": "Groß-Gerau",
+        "nl": "Groß-Gerau"
+      },
+      "editorial_summary": "Groß-Gerau: hesenské okresní město s hrázděnou radnicí z roku 1578, středověkým tržištěm, římskými nálezy na Auf Esch, městským kostelem a historickým parkem Fasanerie.",
+      "sources": [
+        "https://www.gross-gerau.de/Kultur-Freizeit/Sehenswertes/Stadtrundgang/",
+        "https://www.gross-gerau.de/Stadt-Verwaltung/Kreisstadt-Gro%C3%9F-Gerau/Geschichte-und-Stadtteile.php?object=tx%2C2289.5419.1",
+        "https://www.gross-gerau.de/Kultur-Freizeit/Sehenswertes/Geschichte-Naturlandschaft/",
+        "https://www.gross-gerau.de/Freizeit-Kultur/Naherholung/Parks-Gr%C3%BCnfl%C3%A4chen/index.php",
+        "https://commons.wikimedia.org/wiki/File:Gross_Gerau_Rathaus_01.jpg"
+      ],
+      "editorial_notes": "Historical facts verified against the official Groß-Gerau city website; main photo: Armin Kübelbeck (Kuebi), Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-gross-umstadt",
+      "name": "Groß-Umstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gross-umstadt",
+      "source_file": "seo-pages/places/germany/gross-umstadt.js",
+      "coordinates": {
+        "lat": 49.8686,
+        "lon": 8.9295
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß-Umstadt",
+        "de": "Groß-Umstadt",
+        "en": "Groß-Umstadt",
+        "es": "Groß-Umstadt",
+        "fr": "Groß-Umstadt",
+        "it": "Groß-Umstadt",
+        "nl": "Groß-Umstadt"
+      },
+      "aliases": [
+        "Gross-Umstadt",
+        "Groß-Umstadt, Hesse",
+        "Groß-Umstadt, Hessen",
+        "Groß-Umstadt, Germany"
+      ],
+      "sources": [
+        "https://www.gross-umstadt.de/leben-in-gross-umstadt/stadtprofil/portrait/",
+        "https://www.gross-umstadt.de/kultur-freizeit-tourismus/geschichte/",
+        "https://www.gross-umstadt.de/stadtentwicklung-wirtschaft/",
+        "https://www.darmstadt-dieburg-entdecken.de/detail/id=5f2be4892696b80f587bdb2f",
+        "https://commons.wikimedia.org/wiki/File:Gro%C3%9F-Umstadt,_town_hall.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, nikoli rodičovská stránka pro 9 městských částí. Groß-Umstadt je označováno jako Odenwälder Weininsel, součást vinařské oblasti Hessische Bergstraße; vinařství doloženo od 775 n. l. Písemné dějiny sahají k darovací listině z roku 743 a pojmenování autmundisstat z roku 766. Historické centrum: Marktplatz, Vierröhrenbrunnen, renesanční Rathaus 1604–1605, evangelische Stadtkirche s gotickým jádrem 15. století, hrázděné domy, šlechtické dvory a menší zámky. Weinlehrpfad Herrnberg cca 2 km. Mapový bod 49.8686,8.9295 zoom 17. Hero photo: Groß-Umstadt, town hall.jpg, Schnobby, Wikimedia Commons, CC BY-SA 3.0. Zdroj oficiální Stadtprofil/Portrait, Geschichte, Stadtentwicklung & Wirtschaft, Darmstadt-Dieburg Entdecken a Wikimedia Commons."
+    },
+    {
       "id": "de-grosser-arber",
       "name": "Großer Arber",
       "country_code": "DE",
@@ -42688,6 +43446,58 @@
       "editorial_notes": "Kreisstadt des Landkreises Haßberge in Unterfranken, historisches Mainuferstädtchen zwischen Naturparks Haßberge und Steigerwald. Erste urkundliche Erwähnung 1230, Stadtrechte 1235 durch Fürstbischof Hermann von Lobdeburg. Langgestreckte historische Altstadt mit breiter Hauptstraße und zwei Stadttürmen. Spätgotische Ritterkapelle: Baubeginn 1431, Weihe 1465; dreireihiger Wappenfries am Chor mit 230 heraldischen Schilden fränkischer und schwäbischer Adelsfamilien. Historisches Rathaus aus dem 16. Jahrhundert am Marktplatz, Stadtpfarrkirche mit Holzfiguren von Tilman Riemenschneider, ehemalige fürstbischöfliche Zehntscheune seit 1988 Stadthalle; Mainpromenade. Map center Altstadt/Marktplatz 50.03156, 10.50709 zoom 17. Hero photo Altes Rathaus Haßfurt by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Haßfurt Chronik, Stadtrundgang, Ritterkapelle documentation; Haßberge Tourism; FrankenTourismus; Bayerischer geodätischer Referenzpunkt; Wikimedia Commons image file."
     },
     {
+      "id": "de-heidelberg",
+      "name": "Heidelberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heidelberg",
+      "source_file": "seo-pages/places/germany/heidelberg.js",
+      "coordinates": {
+        "lat": 49.4106,
+        "lon": 8.7063
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heidelberg",
+        "de": "Heidelberg",
+        "en": "Heidelberg",
+        "es": "Heidelberg",
+        "fr": "Heidelberg",
+        "it": "Heidelberg",
+        "nl": "Heidelberg"
+      },
+      "aliases": [
+        "Heidelberg",
+        "Heidelberg, Baden-Württemberg",
+        "Heidelberg, Germany"
+      ],
+      "sources": [
+        "https://www.heidelberg.de/english/Home/Life/The%20City.html",
+        "https://www.heidelberg.de/site/Heidelberg2021/node/412676/history.html",
+        "https://www.uni-heidelberg.de/en/university/history",
+        "https://www.schloss-heidelberg.de/en/castle",
+        "https://www.tourism-heidelberg.com/destination/history/index_eng.html",
+        "https://commons.wikimedia.org/wiki/File:View_from_schloss_heidelberg.jpg"
+      ],
+      "editorial_notes": "Samostatné univerzitní město v Bádensku-Württembersku, obklopené zalesněnými svahy údolí Neckaru. Heidelberg je písemně doložen 1196; město a hrad se rozvíjely ve 13. století, hrad byl rezidencí falckých kurfiřtů. Ruprecht I. založil univerzitu 1386, nejstarší v dnešním Německu. Po válkách konce 17. století byla historická zástavba obnovena barokně; hradní zřícenina nad Neckarem se stala symbolem romantismu. Výrazné body: Schloss Heidelberg, Alte Brücke, Altstadt/Heiliggeistkirche. Mapový bod 49.4106, 8.7063, zoom 16, vystředěný na Staré město a Starý most. Hero image View from schloss heidelberg.jpg, autor Harshiitart, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Heidelberg, Heidelberg University, Schloss Heidelberg, Heidelberg Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1764; seven-language city landing page"
+    },
+    {
       "id": "de-heidenheim-an-der-brenz",
       "name": "Heidenheim an der Brenz",
       "country_code": "DE",
@@ -42789,6 +43599,58 @@
         "https://commons.wikimedia.org/wiki/File:Heilbronn_Kilian_Church_01082010.JPG"
       ],
       "editorial_notes": "Samostatná městská destinace a centrum Landkreis Heilbronn v Bádensku-Württembersku, globální discovery scope. Heilbronn je doložen roku 741; jméno odkazuje na pramen, kolem něhož vznikl franský královský dvorec. Rudolf I. udělil městu práva roku 1281; roku 1333 získalo privilegium upravovat tok Neckaru a zřídit přístav. Kilianskirche: nejstarší části ze 13. století, osmiboká věž Hanse Schweinera dokončena 1529, raně renesanční prvky; pozdně gotický oltář Hanse Seyfera. Rathaus: gotická stavba kolem 1417, renesanční fasáda z konce 16. století, astronomické hodiny z 1579/80; část radnice byla po zničení za druhé světové války obnovena 1950–1953. Käthchenhaus je gotický měšťanský dům ze 14. století, jméno získal podle dramatu Heinricha von Kleista. Město zničeno bombardováním 4. 12. 1944 a poválečně obnoveno. Reprezentativní bod: Marktplatz/Kilianskirche 49.1402,9.2186, zoom 17. Hero fotografie: Heilbronn Kilian Church 01082010.JPG, autor Zonk43, public domain dedication. Zdroje: Stadt Heilbronn Stadtgeschichte, Kilianskirche, Rathaus, Käthchenhaus; Germany Travel; Wikimedia Commons."
+    },
+    {
+      "id": "de-heppenheim",
+      "name": "Heppenheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heppenheim",
+      "source_file": "seo-pages/places/germany/heppenheim.js",
+      "coordinates": {
+        "lat": 49.6414,
+        "lon": 8.6449
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heppenheim",
+        "de": "Heppenheim",
+        "en": "Heppenheim",
+        "es": "Heppenheim",
+        "fr": "Heppenheim",
+        "it": "Heppenheim",
+        "nl": "Heppenheim"
+      },
+      "aliases": [
+        "Heppenheim",
+        "Heppenheim an der Bergstraße",
+        "Heppenheim, Hessen",
+        "Heppenheim, Germany"
+      ],
+      "sources": [
+        "https://www.heppenheim.de/heppenheim-erleben/sehenswuerdigkeiten/altstadt/",
+        "https://www.heppenheim.de/heppenheim-erleben/tourismus/",
+        "https://www.heppenheim.de/heppenheim-erleben/stadtgeschichte/",
+        "https://www.heppenheim.de/heppenheim-erleben/sehenswuerdigkeiten/starkenburg/",
+        "https://www.heppenheim.de/heppenheim-erleben/sehenswuerdigkeiten/",
+        "https://commons.wikimedia.org/wiki/File:Heppenheim_Marktplatz.JPG"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Bergstraße, historické město na Hessische Bergstraße mezi Odenwaldem a Rýnskou nížinou, tradiční vinařské centrum. První písemná zmínka 755 v Lorscher Codex. Altstadt s hrázděným Großer Markt; Rathaus s kamenným přízemím 1551 a barokním hrázděním 1705/06, zvonkohra; St. Peter (Dom der Bergstraße) s původem církevního místa kolem 755 a stavbou 1900–1904; zbytky středověkého opevnění. Starkenburg založena 1065 na 295m Schlossbergu jako ochranný hrad majetku kláštera Lorsch. Weinbau, Bergsträßer Weinmarkt, jarní mandloňové květy; Laternenweg přes 150 Scherenschnitt motivů s hessenskými pověstmi. Mapový bod Großer Markt/Rathaus 49.6414,8.6449 zoom 17. Hero image Heppenheim Marktplatz.JPG, Marcus Schül / Marcus Raphael Bickel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Heppenheim Altstadt, Tourismus, Stadtgeschichte, Starkenburg a Sehenswürdigkeiten; Wikimedia Commons soubor a licence."
     },
     {
       "id": "de-herzogenaurach",
@@ -42948,6 +43810,56 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "bayreuth-landmarks"
+    },
+    {
+      "id": "de-horb-am-neckar",
+      "name": "Horb am Neckar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/horb-am-neckar",
+      "source_file": "seo-pages/places/germany/horb-am-neckar.js",
+      "coordinates": {
+        "lat": 48.445,
+        "lon": 8.6914
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horb am Neckar",
+        "de": "Horb am Neckar",
+        "en": "Horb am Neckar",
+        "es": "Horb am Neckar",
+        "fr": "Horb am Neckar",
+        "it": "Horb am Neckar",
+        "nl": "Horb am Neckar"
+      },
+      "aliases": [
+        "Horb",
+        "Horb am Neckar",
+        "Horb, Baden-Württemberg",
+        "Horb, Germany"
+      ],
+      "sources": [
+        "https://www.horb.de/Horb-im-Portrait",
+        "https://www.horb.de/adresse/Schurkenturm-address1687",
+        "https://www.horb.de/adresse/Stiftskirche-Heilig-Kreuz-address1705",
+        "https://commons.wikimedia.org/wiki/File:Horb_am_Neckar_mit_Stiftskirche_und_Sch%C3%BCtteberg_%282019%29.jpg"
+      ],
+      "editorial_notes": "Historische Stadt am oberen Neckar im Landkreis Freudenstadt, Baden-Württemberg. Altstadt mit Stiftskirche Heilig Kreuz (Ursprünge Mitte 13. Jh.; Wiederaufbau nach Stadtbrand 1725 im Barock), Schurkenturm (Wehrturm, wohl Mitte 14. Jh., später Gefängnis), Fachwerk, steilen Stäpfele-Gassen und Rathaus am Marktplatz mit Horber Bilderbuch. Stadtporträt nennt über 900-jährige Geschichte. Repräsentativer Punkt 48.4450,8.6914, Zoom 16. Hero: Horb am Neckar mit Stiftskirche und Schütteberg (2019), Olga Ernst, Wikimedia Commons CC BY-SA 4.0. Quellen Stadt Horb und Wikimedia Commons."
     },
     {
       "id": "de-illertissen",
@@ -44865,6 +45777,58 @@
       "editorial_notes": "Samostatná landmark landing page v lokálním clusteru Wunsiedel, nikoli globální destinace. Luisenburg-Felsenlabyrinth je rozsáhlé žulové blokové moře na severovýchodním svahu Kösseine ve Fichtelgebirge; reprezentativní bod přesně u geotopu 50.010528, 11.994479, zoom 16. Granit vznikl přibližně před 300 miliony let; krajinu formovalo zvětrávání a gravitační svahové procesy. Goethe navštívil Luisenburg roku 1785 a 1820, používal označení labyrint a rozpoznal zvětrávání jako příčinu tvarů. Oblast byla zpřístupňována od konce 18. století jako krajinářská zahrada a je spojena s historickou tradicí open-air divadla. Od 1. února 2026 je podle Bayerisches Landesamt für Umwelt národním přírodním monumentem. Hero fotografie: 1997-05-15-22 Im Felsenlabyrinth Luisenburg.jpg, Stephan van Helden, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Wunsiedel, Bayerisches Landesamt für Umwelt, DGGV, Wikimedia Commons."
     },
     {
+      "id": "de-mannheim",
+      "name": "Mannheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mannheim",
+      "source_file": "seo-pages/places/germany/mannheim.js",
+      "coordinates": {
+        "lat": 49.4875,
+        "lon": 8.466
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mannheim",
+        "de": "Mannheim",
+        "en": "Mannheim",
+        "es": "Mannheim",
+        "fr": "Mannheim",
+        "it": "Mannheim",
+        "nl": "Mannheim"
+      },
+      "aliases": [
+        "Mannheim",
+        "Mannheim, Baden-Württemberg",
+        "Quadratestadt",
+        "Mannheim, Germany"
+      ],
+      "sources": [
+        "https://www.mannheim.de/de/tourismus-entdecken/stadtgeschichte/meilensteine-17-jahrh",
+        "https://www.visit-mannheim.de/erleben-entdecken/quadratestadt",
+        "https://www.mannheim.de/de/kultur-erleben/kulturdenkmale/wasserturm",
+        "https://www.schloss-mannheim.de/en/visitor-experience/palace",
+        "https://www.germany.travel/en/cities-culture/mannheim.html",
+        "https://commons.wikimedia.org/wiki/File:Mannheim_-_Mannheimer_Wasserturm.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na soutoku Rýna a Neckaru. Friedrich IV. položil 17. 3. 1606 základní kámen pevnosti Friedrichsburg a plánovaného města; městská privilegia následovala 1607. Charakteristická pravoúhlá síť městských bloků Quadrate tvoří 144 čtverců. V 18. století bylo Mannheim rezidencí falckých kurfiřtů a významným hudebním a vědeckým dvorem. Mannheimský barokní zámek: stavba zahájena 1720 kurfiřtem Carlem Philippem. Vodárenská věž na Friedrichsplatz byla dokončena 1889, vysoká 60 m, městský symbol. Karl Drais zde představil ranou podobu jízdního kola 1817; Carl Benz automobil 1886. Reprezentativní mapový bod historického centra/Friedrichsplatz 49.4875,8.4660, zoom 16. Hero fotografie Mannheim - Mannheimer Wasserturm.jpg; autor Fred Romero, Wikimedia Commons, CC BY 2.0; ověřená stránka souboru a licence. Zdroje: Mannheim.de městská chronika a Wasserturm; Visit Mannheim Quadratestadt; Schloss Mannheim; Germany Travel; Wikimedia Commons."
+    },
+    {
       "id": "de-marienplatz-neues-rathaus",
       "name": "Marienplatz und Neues Rathaus",
       "country_code": "DE",
@@ -45387,6 +46351,57 @@
       "editorial_notes": "Historické alpské městečko v údolí Isaru v Horním Bavorsku, na staré obchodní cestě přes Alpy, poprvé písemně doložené před více než 900 lety. Bozeńský trh sem v letech 1487–1679 přilákal benátské obchodníky a přinesl rozkvět. Houslař Matthias Klotz se vyučil v Padově a vrátil se roku 1684; jeho tradice dala Mittenwaldu mezinárodní renomé ve výrobě smyčcových nástrojů. Geigenbaumuseum vystavuje přibližně 200 houslí a dalších strunných nástrojů. Obermarkt a historické domy zdobí Lüftlmalerei s biblickými, řemeslnými a tržními motivy; významnou dominantu tvoří barokní kostel St. Peter und Paul. V okolí Karwendel, Kranzberg, Dammkar, Lautersee a Ferchensee. Mapový bod Obermarkt 47.4424, 11.2611, zoom 16. Hero fotografie Neunerhaus Obermarkt 24, autor Bbb, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Alpenwelt Karwendel – Ortsgeschichte, Mittenwald, Geigenbaumuseum; Wikimedia Commons."
     },
     {
+      "id": "de-mosbach",
+      "name": "Mosbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mosbach",
+      "source_file": "seo-pages/places/germany/mosbach.js",
+      "coordinates": {
+        "lat": 49.352,
+        "lon": 9.1455
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mosbach",
+        "de": "Mosbach",
+        "en": "Mosbach",
+        "es": "Mosbach",
+        "fr": "Mosbach",
+        "it": "Mosbach",
+        "nl": "Mosbach"
+      },
+      "aliases": [
+        "Mosbach",
+        "Mosbach, Baden-Württemberg",
+        "Mosbach, Germany",
+        "Mosbach im Neckartal"
+      ],
+      "sources": [
+        "https://www.mosbach.de/stadt-und-verwaltung/stadtportraet/stadtgeschichte",
+        "https://www.mosbach.de/kultur-und-tourismus/tourist%2Binformation/fuehrungen%2B_%2Breiseleitungen",
+        "https://www.vrn.de/freizeit/stadtrundgang/mosbach/index.html",
+        "https://www.stadtportal-mosbach.de/die-stadt-mosbach.html",
+        "https://commons.wikimedia.org/wiki/File:201203071345_Mosbach.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, Kreisstadt a největší město Neckar-Odenwald-Kreis v severním Baden-Württemberg, globální discovery scope. Mosbach je poblíž ústí Elz do Neckaru. Klášter „mosabach“ je raně písemně zmíněn kolem 825/826; z klášterního sídla vyrostlo tržiště a správní centrum. Historická Altstadt s hrázděnými domy, Palm’sches Haus dokončeným 1610 pro Schragmüllerovy, radnicí ze 16. století, Salzhaus a Stiftskirche. Stiftskirche sdílená katolíky a protestanty od 1708. Haus Kickelhain je jedním z nejmenších samostatně stojících hrázděných domů v Německu (26 m²), dnes součást Stadtmuseum. Reprezentativní mapový bod tržiště/Palm’sches Haus 49.3520,9.1455, zoom 16. Hero fotografie Palm’sches Haus und Rosenberger Hof am Marktplatz, Hartmann Linge, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Mosbach historie a památky; VRN Stadtrundgang; Stadtportal Mosbach; Wikimedia Commons soubor a licence."
+    },
+    {
       "id": "de-muehldorf-am-inn",
       "name": "Mühldorf am Inn",
       "country_code": "DE",
@@ -45436,6 +46451,58 @@
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na řece Inn, poprvé písemně doložené roku 935 a jako město roku 1239. Po staletí salcburská enkláva uprostřed Bavorska; k Bavorsku se vrátilo 1802. Historický Stadtplatz zhruba 500 m, založen kolem 1300, po požáru 1640 přestavěn v Inn-Salzach stylu s barevnými měšťanskými domy a arkádami. Významné: Rathaus s mlýnským kolem, Nagelschmiedturm (Münchner Tor), Stadtpfarrkirche St. Nikolaus, Haberkasten. Mapový střed 48.2425, 12.5229, zoom 16. Hero fotografie Stadtplatz Mühldorf am Inn 01.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Mühldorf, Inn-Salzach Tourismus, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1127; seven-language city landing page"
+    },
+    {
+      "id": "de-muhlacker",
+      "name": "Mühlacker",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/muhlacker",
+      "source_file": "seo-pages/places/germany/muhlacker.js",
+      "coordinates": {
+        "lat": 48.9472,
+        "lon": 8.8358
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mühlacker",
+        "de": "Mühlacker",
+        "en": "Mühlacker",
+        "es": "Mühlacker",
+        "fr": "Mühlacker",
+        "it": "Mühlacker",
+        "nl": "Mühlacker"
+      },
+      "aliases": [
+        "Mühlacker",
+        "Muhlacker",
+        "Mühlacker, Baden-Württemberg",
+        "Mühlacker, Germany"
+      ],
+      "sources": [
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/",
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/stadtteile/muehlacker-duerrmenz.php",
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/stadtteile/lienzingen.php",
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/geschichte.php",
+        "https://www.muehlacker.de/stadt/bildung-freizeit/freizeit-tourismus/loeffelstelz.php",
+        "https://commons.wikimedia.org/wiki/File:D%C3%BCrrmenz_Enzstra%C3%9Fe.jpg"
+      ],
+      "editorial_notes": "Große Kreisstadt und größter Ort im Enzkreis, historisch gewachsene Stadt im Enztal mit den Ortsteilen Dürrmenz, Lienzingen, Enzberg, Lomersheim, Mühlhausen und Großglattbach. Dürrmenz ist 779 als Turmenz belegt, Mühlacker 1292; Bahnanschlüsse 1853 und 1863 förderten den Ausbau zur Industriestadt. 1930 wurden Dürrmenz-Mühlacker zur Stadt erhoben. Markant sind der Rundfunksender, die Burgruine Löffelstelz in Dürrmenz, die Enz und Lienzingens alter Dorfkern mit Fachwerk, historischen Scheunenhöfen und Frauenkirche. Zentrum/Map framing: 48.9472, 8.8358, zoom 16. Hero photo: Dürrmenz Enzstraße.jpg, Ikar.us, Wikimedia Commons, CC BY 3.0 Germany; Bild zeigt Enzstraße, Felswand, Sendeturm und Löffelstelz-Ruine. Fakten und Bildquelle siehe städtische Seiten und Commons file page."
     },
     {
       "id": "de-munich",
@@ -45803,6 +46870,56 @@
         "https://commons.wikimedia.org/wiki/File:Altstadt_Nabburg.jpg"
       ],
       "editorial_notes": "Historische Stadt in der Oberpfalz, urkundlich erstmals 929 erwähnt. Mittelalterliche Altstadt auf schmalem Höhenrücken über der Naab; weitgehend erhaltene Stadtmauer mit Mähntor und Obertor, Rathaus 1417, gotische Stadtpfarrkirche St. Johannes Baptist. Zwingerrundweg verläuft zwischen innerer und äußerer Befestigung und bietet Ausblicke auf das Naabtal. Repräsentative Map-Koordinaten 49.4540, 12.1800, Zoom 17. Hero-Foto Altstadt Nabburg.jpg, eigener Upload Heigeheige, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Nabburg, Tourismusverband Oberpfälzer Wald, Haus der Bayerischen Geschichte."
+    },
+    {
+      "id": "de-nagold",
+      "name": "Nagold",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/nagold",
+      "source_file": "seo-pages/places/germany/nagold.js",
+      "coordinates": {
+        "lat": 48.551878,
+        "lon": 8.722729
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nagold",
+        "de": "Nagold",
+        "en": "Nagold",
+        "es": "Nagold",
+        "fr": "Nagold",
+        "it": "Nagold",
+        "nl": "Nagold"
+      },
+      "aliases": [
+        "Nagold",
+        "Nagold, Baden-Württemberg",
+        "Nagold, Germany"
+      ],
+      "created_from": "seo_sequence_1761",
+      "sources": [
+        "https://www.nagold.de/willkommen/Unsere-Stadt/Stadtgeschichte",
+        "https://www.nagold.de/de/Freizeit-Tourismus/Nagold-entdecken",
+        "https://www.nagold.de/Burgruine",
+        "https://commons.wikimedia.org/wiki/File:Landappbw_477469_1817_Marktstra%C3%9Fe_Nagold.jpg"
+      ],
+      "editorial_notes": "Významné město Landkreis Calw v údolí řeky Nagold na přechodu severního Schwarzwaldu a Heckengäu. Nagold je písemně doložen roku 786 jako villa nagaltuna. Archeologické stopy na Schlossbergu a keltský knížecí mohylník Heidenbühl dokládají starší osídlení. Hrad Hohennagold se rozvíjel od 11. století; město a hrad přešly roku 1363 k Württembersku. Pevnost byla zničena roku 1645 během třicetileté války a její rozsáhlé ruiny dodnes dominují městu a nabízejí výhled na Schwarzwald i Švábskou Albu. Centrum charakterizují hrázděná Marktstraße, Alter Turm, Remigiuskirche, řeka Nagold a Stadtpark Kleb. Mapové souřadnice historického centra 48.551878, 8.722729, zoom 16. Hero fotografie Marktstraße Nagold, Martin Hahn, Wikimedia Commons, CC0. Zdroje: město Nagold – Stadtgeschichte, Nagold entdecken, Burgruine Hohennagold; Wikimedia Commons."
     },
     {
       "id": "de-nationalpark-berchtesgaden",
@@ -46937,6 +48054,51 @@
       "editorial_notes": "Kreisstadt des Landkreises Rottal-Inn, in die niederbayerische Hügellandschaft über sieben Hügel eingebettet. Wahrzeichen ist die doppeltürmige Marienwallfahrtskirche Gartlberg, 1661–1715 nach Plänen Domenico Zuccallis erbaut. Wallfahrtstradition entstand 1659 durch ein Marienbild des Hutmachers Wolfgang Schmierdorfer; Kreuzweg mit 15 Stationen von 1888. Stadtplatz mit historischen Fassaden, Altem Rathaus und Wimmer-Ross, dazu Ringallee auf dem Verlauf des ehemaligen Befestigungsrings. Repräsentativer Stadtzentrumspunkt 48.4321,12.9376; Karte zoom 16. Hero-Foto: Rottauen Pfarrkirchen.jpg, Edelmauswaldgeist, Wikimedia Commons, CC0 1.0. Quellen: Stadt Pfarrkirchen, Ostbayern Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-pforzheim",
+      "name": "Pforzheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pforzheim",
+      "source_file": "seo-pages/places/germany/pforzheim.js",
+      "coordinates": {
+        "lat": 48.8925,
+        "lon": 8.703
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pforzheim",
+        "de": "Pforzheim",
+        "en": "Pforzheim",
+        "es": "Pforzheim",
+        "fr": "Pforzheim",
+        "it": "Pforzheim",
+        "nl": "Pforzheim"
+      },
+      "aliases": [
+        "Pforzheim",
+        "Pforzheim, Baden-Württemberg",
+        "Pforzheim, Germany",
+        "Goldstadt Pforzheim"
+      ],
+      "created_from": "seo_sequence_1751",
+      "editorial_notes": "Samostatná významná městská destinace na soutoku Enz, Nagold a Würm, s římskou osadou Portus doloženou od 1. století n. l. Pforzheim se stal bádenskou rezidenční a obchodní lokalitou; šperkařská a hodinářská průmyslová tradice začala roku 1767 manufakturou markraběte Karla Fridricha. Město známé jako Goldstadt – Zlaté město – má Schmuckmuseum v Reuchlinhausu s přibližně 2 000 exponáty šperkařského umění z pěti tisíciletí. Spojeno s humanistou Johannesem Reuchlinem, obnovou po zničení v únoru 1945 a severním Schwarzwaldem; výchozí bod dálkových stezek Westweg, Mittelweg a Ostweg. Reprezentativní mapový bod historického centra/Schlosskirche St. Michael: 48.8925, 8.7030, zoom 16. Hero fotografie: Pforzheim church.jpg, Michael Hild, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg. Zdroje: https://www.visit-pforzheim.de/kultur-und-museen/geschichte ; https://www.visit-pforzheim.de/schmuck-und-design ; https://www.schmuckmuseum.de/en/index.html ; https://www.pforzheim.de/en/tourism.html ; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg."
+    },
+    {
       "id": "de-plassenburg-kulmbach",
       "name": "Plassenburg Kulmbach",
       "country_code": "DE",
@@ -47090,6 +48252,58 @@
         "https://commons.wikimedia.org/wiki/File:Radolfzell_M%C3%BCnster_Unserer_Lieben_Frau_Turm_1.JPG"
       ],
       "editorial_notes": "Samostatná globální městská destinace, třetí největší město u Bodamského jezera a město Landkreis Konstanz. Radolfzell am Bodensee založil roku 826 biskup Radolf z Verony jako Cella Ratoldi na pozemcích kláštera Reichenau; tržní místo kolem 1100, městská práva 1267. Münster Unserer Lieben Frau je pozdně gotický, věž vysoká 82 m. Hausherrenfest navazuje na poutní tradici spojenou s relikviemi Theoponta, Senesia a Zena. Poloostrov Mettnau s přírodní rezervací vyhlášenou 1938 (140 ha) chrání mokřady a vodní ptactvo; dlouhá jezerní promenáda, historické centrum a lázeňské zázemí METTNAU. Mapový bod u Münsteru: 47.7376,8.9692, zoom 17. Hero photo: Radolfzell Münster Unserer Lieben Frau Turm 1.JPG, author Zairon, CC BY-SA 3.0. Zdroje: Radolfzell Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-rastatt",
+      "name": "Rastatt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rastatt",
+      "source_file": "seo-pages/places/germany/rastatt.js",
+      "coordinates": {
+        "lat": 48.8585,
+        "lon": 8.2044
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rastatt",
+        "de": "Rastatt",
+        "en": "Rastatt",
+        "es": "Rastatt",
+        "fr": "Rastatt",
+        "it": "Rastatt",
+        "nl": "Rastatt"
+      },
+      "aliases": [
+        "Rastatt",
+        "Rastatt, Baden-Württemberg",
+        "Rastatt, Germany",
+        "Residenzstadt Rastatt"
+      ],
+      "created_from": "seo_sequence_1756",
+      "sources": [
+        "https://www.rastatt.de/3003457",
+        "https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/stadtmuseum/dauerausstellung%20zur%20stadtgeschichte",
+        "https://www.schloss-rastatt.de/en/palace/",
+        "https://www.schloss-rastatt.de/en/visitor-experience/the-palace-and-garden/",
+        "https://commons.wikimedia.org/wiki/File:Rastatt-Residenzschloss-18-2016-gje.jpg"
+      ],
+      "editorial_notes": "Barocke Residenzstadt im Landkreis Rastatt, Baden-Württemberg, älteste Barockresidenz am Oberrhein. Markgraf Ludwig Wilhelm von Baden-Baden ließ ab 1700 ein Jagdschloss zur Residenz ausbauen; italienischer Architekt Domenico Egidio Rossi entwarf dreiflügeliges Schloss und städtebauliche Achsen nach Vorbildern Versailles/Wien. Witwe Sibylla Augusta führte nach seinem Tod 1707 Regierung und Ausbau fort. Goldener Jupiter („Goldener Mann“) auf Dach. Rastatter Frieden 6. März 1714 im Schloss unterzeichnet; trug zur Beendigung des Spanischen Erbfolgekriegs bei. Schloss Favorite als Sommerresidenz mit Porzellansammlung, Stadtmuseum, Militärhistorisches Museum und Erinnerungsstätte für Freiheitsbewegungen. Repräsentativer map framing: Schloss und historische Innenstadt, 48.8585, 8.2044, zoom 16. Hero photo: Rastatt-Residenzschloss-18-2016-gje.jpg, Gerd Eichmann, Wikimedia Commons CC BY-SA 4.0. Quellen Stadt Rastatt, Staatliche Schlösser und Gärten Baden-Württemberg, Commons file page."
     },
     {
       "id": "de-ravensburg",
@@ -47972,6 +49186,66 @@
         "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
         "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt"
       ]
+    },
+    {
+      "id": "de-ruesselsheim-am-main",
+      "name": "Rüsselsheim am Main",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ruesselsheim-am-main",
+      "source_file": "seo-pages/places/germany/ruesselsheim-am-main.js",
+      "coordinates": {
+        "lat": 49.9949,
+        "lon": 8.4118
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rüsselsheim am Main",
+        "de": "Rüsselsheim am Main",
+        "en": "Rüsselsheim am Main",
+        "es": "Rüsselsheim am Main",
+        "fr": "Rüsselsheim am Main",
+        "it": "Rüsselsheim am Main",
+        "nl": "Rüsselsheim am Main"
+      },
+      "aliases": [
+        "Rüsselsheim",
+        "Ruesselsheim am Main",
+        "Rüsselsheim Opelstadt",
+        "Opelstadt Rüsselsheim"
+      ],
+      "editorial_summary": "Rüsselsheim am Main: průmyslové město na Mohanu spojené s Adamem Opelem, automobilovou výrobou, historickou zemskou pevností, městským a průmyslovým muzeem, Opelvilly a říčními parky.",
+      "sources": [
+        "https://www.ruesselsheim.de/stadt/ruesselsheim-am-main/geschichte/",
+        "https://www.main-ruesselsheim.de/kultur-und-events/kulturleben-und-geschichte/stadtgeschichte",
+        "https://www.ruesselsheim.de/kultur/festung-ruesselsheim/",
+        "https://www.ruesselsheim.de/kultur/museum-und-stadtarchiv/",
+        "https://www.main-ruesselsheim.de/erlebnis-und-genuss/sehenswuerdigkeiten/ein-rundgang-durch-die-innenstadt",
+        "https://commons.wikimedia.org/wiki/File:R%C3%BCsselsheimMainMarktstrOpelHauptportal.JPG"
+      ],
+      "official_sources": [
+        "https://www.ruesselsheim.de/stadt/ruesselsheim-am-main/geschichte/",
+        "https://www.ruesselsheim.de/kultur/festung-ruesselsheim/",
+        "https://www.ruesselsheim.de/kultur/museum-und-stadtarchiv/",
+        "https://www.main-ruesselsheim.de/kultur-und-events/kulturleben-und-geschichte/stadtgeschichte"
+      ],
+      "editorial_notes": "Historische und industrielle Fakten nach offiziellen Stadtseiten und Stadt- und Industriemuseum geprüft. Repräsentative Hauptaufnahme: Opel-Hauptportal in der Marktstraße, Brühl, Wikimedia Commons, Public Domain. Kartenmittelpunkt und Destination-Koordinaten am Marktplatz/Stadtkirche; Zoom 17 für Innenstadt, Festung, Opel-Altwerk und Mainufer.",
+      "source_notes": "Offizielle Stadtgeschichte nennt Adam Opels Nähmaschinenfabrik ab 1862, den ersten Motorwagen nach Lutzmann-System 1899, Festung mit frühneuzeitlicher Landesgeschichte sowie das heutige Stadt- und Industriemuseum. Foto: Brühl, Wikimedia Commons, Public Domain."
     },
     {
       "id": "de-ruhpolding",
@@ -49005,6 +50279,59 @@
         "https://commons.wikimedia.org/wiki/File:Hohentwiel_Baden-W..jpg"
       ],
       "editorial_notes": "Samostatná globální městská destinace, druhé největší město Landkreis Konstanz. Singen leží mezi Bodamským jezerem a vulkanickou krajinou Hegau pod Hohentwiel (686 m). Místní turistický portál uvádí historii pevnosti od roku 914; později byla rezidencí švábských vévodů a württemberskou zemskou pevností, dnes patří k největším německým pevnostním zříceninám. Výhled z vrcholu na Hegau, Bodamské jezero a Alpy. Město je regionálním hospodářským, kulturním a dopravním centrem. Reprezentativní mapový bod: centrum Singen 47.7596,8.8400, zoom 16. Hero fotografie Hohentwiel Baden-W..jpg, autor Kauk0r, CC BY-SA 3.0. Zdroje: oficiální Singen Tourismus; Wikimedia Commons."
+    },
+    {
+      "id": "de-sinsheim",
+      "name": "Sinsheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sinsheim",
+      "source_file": "seo-pages/places/germany/sinsheim.js",
+      "coordinates": {
+        "lat": 49.2531,
+        "lon": 8.878
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sinsheim",
+        "de": "Sinsheim",
+        "en": "Sinsheim",
+        "es": "Sinsheim",
+        "fr": "Sinsheim",
+        "it": "Sinsheim",
+        "nl": "Sinsheim"
+      },
+      "aliases": [
+        "Sinsheim",
+        "Sinsheim, Baden-Württemberg",
+        "Sinsheim, Germany",
+        "Sinsheimer Erlebnisregion"
+      ],
+      "sources": [
+        "https://www.sinsheim.de/stadt-info/stadtinfo/geschichte",
+        "https://www.sinsheim.de/freizeit-kultur/tourismus-sehenswuerdigkeiten",
+        "https://www.sinsheim.de/freizeit-kultur/stadtmuseum-sinsheim/kurzportrait",
+        "https://www.sinsheimer-erlebnisregion.de/die-region/sinsheim/uebersicht",
+        "https://www.vrn.de/freizeit/schloesser/burg-steinsberg/index.html",
+        "https://www.technik-museum.de/en/",
+        "https://commons.wikimedia.org/wiki/File:Burg_Steinsberg,_Sinsheim,_Germany.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Rhein-Neckar-Kreis, Baden-Württemberg, v srdci Kraichgau; globální discovery scope. Sinsheim je historické tržní a správní centrum mezi Heidelbergem a Heilbronnem; David Chyträus ho roku 1561 nazval „Nabel des Kraichgaus“. Pravěké a keltské nálezy v okolí, radnice z 1712–1714 nyní Stadtmuseum, příběh Badenské revoluce 1848/49. Burg Steinsberg ve čtvrti Weiler, založená 1109 a středověká, na kopci 333 m s osmibokým bergfriedem a panoramaty Kraichgau; přezdívka Kompass des Kraichgaus. Technik Museum Sinsheim má Concorde a Tupolev Tu-144 a sbírku automobilů, Klima Arena, PreZero Arena. Mapový bod historického Rathaus/Stadtmuseum 49.2531,8.8780, zoom 16. Hero fotografie Burg Steinsberg aerial, Franz Weber, Wikimedia Commons, VRT permission, CC BY-SA 4.0. Zdroje: město Sinsheim historie, turistika a Stadtmuseum; Sinsheimer Erlebnisregion; VRN Burg Steinsberg; Technik Museum; Wikimedia Commons soubor a licence."
     },
     {
       "id": "de-sonthofen",
@@ -50668,6 +51995,58 @@
         "https://commons.wikimedia.org/wiki/File:Weilheim_in_Oberbayern,_Marienplatz_mit_Mariens%C3%A4ule.jpg"
       ],
       "editorial_notes": "Historické město Horního Bavorska a centrum Pfaffenwinkelu, první písemná zmínka jako Wilhaim 1010, poprvé označeno jako město 1238. Středověké opevnění ze 14. století, dochována část hradeb. Marienplatz s mariánským sloupem z 1698 a historickými měšťanskými domy; kostel Mariä Himmelfahrt podle Hanse Krumppera 1624–1628 s raně barokními stropními malbami a Wessobrunner štukem. Weilheimer Schule jako významné centrum sakrálního umění 16.–17. století; Stadtmuseum založené 1882 v bývalé radnici s městskou historií, uměním a archeologií. Souřadnice 47.8394, 11.1418, zoom 16. Hero fotografie Marienplatz mit Mariensäule, Dguendel, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Weilheim, Weilheim Tourismus, Stadtmuseum Weilheim, Wikimedia Commons."
+    },
+    {
+      "id": "de-weinheim",
+      "name": "Weinheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weinheim",
+      "source_file": "seo-pages/places/germany/weinheim.js",
+      "coordinates": {
+        "lat": 49.5483,
+        "lon": 8.6686
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weinheim",
+        "de": "Weinheim",
+        "en": "Weinheim",
+        "es": "Weinheim",
+        "fr": "Weinheim",
+        "it": "Weinheim",
+        "nl": "Weinheim"
+      },
+      "aliases": [
+        "Weinheim",
+        "Weinheim an der Bergstraße",
+        "Weinheim, Baden-Württemberg",
+        "Weinheim, Germany"
+      ],
+      "sources": [
+        "https://www.weinheim.de/weinheim/startseite/stadtthemen/Stadtportrait.html",
+        "https://www.weinheim.de/746853.html",
+        "https://www.weinheim.de/747260.html",
+        "https://www.weinheim.de/746723.html",
+        "https://www.vrn.de/freizeit/stadtrundgang/weinheim/index.html",
+        "https://commons.wikimedia.org/wiki/File:Weinheim,_Marktplatz_1,_Rathaus_20170601_002.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na Bergstraße v Rhein-Neckar-Kreis, známá jako Zweiburgenstadt. Weinheim je doložen v Lorscher Codexu roku 755; městský portrét uvádí původ jména od franského Wina, nikoli od vína. Historické centrum má hrázděné domy, Marktplatz s Altem Rathaus, Marktbrunnen a Gerberbachviertel. Burgruine Windeck vznikla po 1100 jako ochranný hrad kláštera Lorsch a byla zničena na konci 17. století; Wachenburg byla postavena 1907–1928 jako památník a místo setkávání. Zelené cíle: Schlosspark, zahrada Hermannshof, Exotenwald s exotickými dřevinami. Reprezentativní mapový bod historického tržiště 49.5483,8.6686, zoom 16. Hero fotografie Weinheimer Rathaus na Marktplatz 1, Tilman2007, Wikimedia Commons CC BY-SA 4.0. Zdroje: Stadt Weinheim Stadtportrait, Marktplatz, Burgruine Windeck, Burgen/Schloss; VRN Stadtrundgang Weinheim; Wikimedia Commons."
     },
     {
       "id": "de-weissenburg-in-bayern",
@@ -61442,1326 +62821,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-bruchsal",
-      "name": "Bruchsal",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bruchsal",
-      "source_file": "seo-pages/places/germany/bruchsal.js",
-      "coordinates": {
-        "lat": 49.1242,
-        "lon": 8.5984
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bruchsal",
-        "de": "Bruchsal",
-        "en": "Bruchsal",
-        "es": "Bruchsal",
-        "fr": "Bruchsal",
-        "it": "Bruchsal",
-        "nl": "Bruchsal"
-      },
-      "aliases": [
-        "Bruchsal",
-        "Bruchsal, Baden-Württemberg",
-        "Bruchsal, Germany"
-      ],
-      "created_from": "seo_sequence_1748",
-      "editorial_notes": "Kreisstadt Landkreis Karlsruhe, größte město okresu. Leží na západním okraji Kraichgau na přechodu pahorkatiny do Rýnské nížiny, asi 20 km severně od Karlsruhe. Kernstadt doložena jako Bruohsella roku 976; městské části Heidelsheim a Helmsheim jsou doloženy už v letech 769/770. Zámek Bruchsal: základní kámen položen 1722 knížecím biskupem Damianem Hugem von Schönborn; architekt Balthasar Neumann navrhl monumentální schodiště, interiéry dostaly rokokovou výzdobu v 50. letech 18. století. Rezidence byla centrem vlády speyerských knížecích biskupů asi 80 let. Bombardování 1. 3. 1945 zničilo velkou část města a poškodilo zámek; rozhodnutí o obnově v 50. letech, znovuotevření 28. 2. 1975. Dnes zámek hostí Städtisches Museum a Deutsches Musikautomaten-Museum. Bruchsal je také známý chřestem a kulturním životem. Reprezentativní mapový bod historického centra/zámku: 49.1242, 8.5984, zoom 16. Hero fotografie Schloss Bruchsal.jpg, Martin Kraft, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Schloss_Bruchsal.jpg. Zdroje: https://www.bruchsal.de/informieren/stadt-bruchsal/die%2Bstadt%2Bbruchsal ; https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel%20zur%20Bruchsaler%20Geschichte ; https://www.schloss-bruchsal.de/en ; https://www.schloss-bruchsal.de/en/visitor-experience/palace-garden/ ; https://www.bruchsal.de/-/dienstleistungen/schloss-bruchsal/vbid3339."
-    },
-    {
-      "id": "de-ettlingen",
-      "name": "Ettlingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ettlingen",
-      "source_file": "seo-pages/places/germany/ettlingen.js",
-      "coordinates": {
-        "lat": 48.9404,
-        "lon": 8.4058
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ettlingen",
-        "de": "Ettlingen",
-        "en": "Ettlingen",
-        "es": "Ettlingen",
-        "fr": "Ettlingen",
-        "it": "Ettlingen",
-        "nl": "Ettlingen"
-      },
-      "aliases": [
-        "Ettlingen",
-        "Ettlingen, Baden-Württemberg",
-        "Ettlingen, Germany"
-      ],
-      "created_from": "seo_sequence_1749",
-      "editorial_notes": "Druhé největší město Landkreis Karlsruhe, historické město na řece Alb jižně od Karlsruhe a severní vstup do Schwarzwaldu. Městská práva získalo pravděpodobně roku 1192; po převzetí města bádenskými markrabaty v roce 1219 vznikl hrad, jehož středověká věž se zachovala v dnešním zámku. Renesanční zámek kolem roku 1600 byl roku 1689 vypálen francouzskými vojsky. Markraběnka Sibylla Augusta zahájila v roce 1727 jeho barokní obnovu, kterou vedl dvorní architekt Johann Michael Ludwig Rohrer. Bývalá zámecká kaple s freskou Cosmy Damiana Asama je dnes Asamsaal, známý koncertní sál. Zámek přešel roku 1912 do vlastnictví města a hostí muzeum i kulturní program. Historické centrum zahrnuje hrázděné domy, kašny a kostel sv. Martina; 26 zastávek historické procházky. Reprezentativní mapový bod Schloss/Altstadt: 48.9404, 8.4058, zoom 16. Hero fotografie Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg. Zdroje: https://www.ettlingen.de/erleben ; https://www.ettlingen.de/erleben/kultur/museum/uebersicht+dauerausstellungen/schlossgeschichte ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten/rundgaenge/historischer+rundgang ; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg."
-    },
-    {
-      "id": "de-pforzheim",
-      "name": "Pforzheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/pforzheim",
-      "source_file": "seo-pages/places/germany/pforzheim.js",
-      "coordinates": {
-        "lat": 48.8925,
-        "lon": 8.703
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pforzheim",
-        "de": "Pforzheim",
-        "en": "Pforzheim",
-        "es": "Pforzheim",
-        "fr": "Pforzheim",
-        "it": "Pforzheim",
-        "nl": "Pforzheim"
-      },
-      "aliases": [
-        "Pforzheim",
-        "Pforzheim, Baden-Württemberg",
-        "Pforzheim, Germany",
-        "Goldstadt Pforzheim"
-      ],
-      "created_from": "seo_sequence_1751",
-      "editorial_notes": "Samostatná významná městská destinace na soutoku Enz, Nagold a Würm, s římskou osadou Portus doloženou od 1. století n. l. Pforzheim se stal bádenskou rezidenční a obchodní lokalitou; šperkařská a hodinářská průmyslová tradice začala roku 1767 manufakturou markraběte Karla Fridricha. Město známé jako Goldstadt – Zlaté město – má Schmuckmuseum v Reuchlinhausu s přibližně 2 000 exponáty šperkařského umění z pěti tisíciletí. Spojeno s humanistou Johannesem Reuchlinem, obnovou po zničení v únoru 1945 a severním Schwarzwaldem; výchozí bod dálkových stezek Westweg, Mittelweg a Ostweg. Reprezentativní mapový bod historického centra/Schlosskirche St. Michael: 48.8925, 8.7030, zoom 16. Hero fotografie: Pforzheim church.jpg, Michael Hild, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg. Zdroje: https://www.visit-pforzheim.de/kultur-und-museen/geschichte ; https://www.visit-pforzheim.de/schmuck-und-design ; https://www.schmuckmuseum.de/en/index.html ; https://www.pforzheim.de/en/tourism.html ; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg."
-    },
-    {
-      "id": "de-muhlacker",
-      "name": "Mühlacker",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/muhlacker",
-      "source_file": "seo-pages/places/germany/muhlacker.js",
-      "coordinates": {
-        "lat": 48.9472,
-        "lon": 8.8358
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mühlacker",
-        "de": "Mühlacker",
-        "en": "Mühlacker",
-        "es": "Mühlacker",
-        "fr": "Mühlacker",
-        "it": "Mühlacker",
-        "nl": "Mühlacker"
-      },
-      "aliases": [
-        "Mühlacker",
-        "Muhlacker",
-        "Mühlacker, Baden-Württemberg",
-        "Mühlacker, Germany"
-      ],
-      "sources": [
-        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/",
-        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/stadtteile/muehlacker-duerrmenz.php",
-        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/stadtteile/lienzingen.php",
-        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/geschichte.php",
-        "https://www.muehlacker.de/stadt/bildung-freizeit/freizeit-tourismus/loeffelstelz.php",
-        "https://commons.wikimedia.org/wiki/File:D%C3%BCrrmenz_Enzstra%C3%9Fe.jpg"
-      ],
-      "editorial_notes": "Große Kreisstadt und größter Ort im Enzkreis, historisch gewachsene Stadt im Enztal mit den Ortsteilen Dürrmenz, Lienzingen, Enzberg, Lomersheim, Mühlhausen und Großglattbach. Dürrmenz ist 779 als Turmenz belegt, Mühlacker 1292; Bahnanschlüsse 1853 und 1863 förderten den Ausbau zur Industriestadt. 1930 wurden Dürrmenz-Mühlacker zur Stadt erhoben. Markant sind der Rundfunksender, die Burgruine Löffelstelz in Dürrmenz, die Enz und Lienzingens alter Dorfkern mit Fachwerk, historischen Scheunenhöfen und Frauenkirche. Zentrum/Map framing: 48.9472, 8.8358, zoom 16. Hero photo: Dürrmenz Enzstraße.jpg, Ikar.us, Wikimedia Commons, CC BY 3.0 Germany; Bild zeigt Enzstraße, Felswand, Sendeturm und Löffelstelz-Ruine. Fakten und Bildquelle siehe städtische Seiten und Commons file page."
-    },
-    {
-      "id": "de-calw",
-      "name": "Calw",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/calw",
-      "source_file": "seo-pages/places/germany/calw.js",
-      "coordinates": {
-        "lat": 48.7143,
-        "lon": 8.7385
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Calw",
-        "de": "Calw",
-        "en": "Calw",
-        "es": "Calw",
-        "fr": "Calw",
-        "it": "Calw",
-        "nl": "Calw"
-      },
-      "aliases": [
-        "Calw",
-        "Calw, Baden-Württemberg",
-        "Calw, Germany",
-        "Hermann-Hesse-Stadt Calw"
-      ],
-      "created_from": "seo_sequence_1760",
-      "sources": [
-        "https://www.calw.de/kultur/hermann-hesse",
-        "https://rathauscalw.de/stadt-calw/",
-        "https://www.calw.de/kultur/stadtgeschichte",
-        "https://www.calw.de/touren/auf-den-spuren-hermann-hesses-durch-calw-f82c095c54",
-        "https://commons.wikimedia.org/wiki/File:Calw,_Fachwerk_IMG_5202.JPG"
-      ],
-      "editorial_notes": "Calw, Kreisstadt Landkreis Calw in Baden-Württemberg, historisches Fachwerkstädtchen an der Nagold am Nordrand des Schwarzwalds. Stadtgeschichte: erstmals 1075 erwähnt; jahrhundertelang Holz- und Salzhandel sowie Tuchherstellung, im 17. Jahrhundert bedeutendes Wirtschaftszentrum Württembergs. Historische Altstadt mit zahlreichen denkmalgeschützten Fachwerkhäusern, verwinkelten Gassen, Marktplatz und Rathaus. Hermann Hesse wurde am 2. Juli 1877 in Calw geboren; er nannte seine Heimatstadt in literarischen Erzählungen Gerbersau. Marktplatz, Geburtshaus, Hermann-Hesse-Museum im Haus Schüz, Nikolausbrücke und Hesse-Orte sind zentrale Besuchspunkte. Hesse erhielt 1946 den Nobelpreis für Literatur. Repräsentativer map framing: Marktplatz / historische Altstadt, 48.7143, 8.7385, zoom 17. Hero photo: Calw, Fachwerk IMG 5202.JPG, Hedwig Storch, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Calw, Rathaus Calw/Stadtportrait, Calw Tourismus, Commons file page."
-    },
-    {
-      "id": "de-freudenstadt",
-      "name": "Freudenstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/freudenstadt",
-      "source_file": "seo-pages/places/germany/freudenstadt.js",
-      "coordinates": {
-        "lat": 48.4655,
-        "lon": 8.4123
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Freudenstadt",
-        "de": "Freudenstadt",
-        "en": "Freudenstadt",
-        "es": "Freudenstadt",
-        "fr": "Freudenstadt",
-        "it": "Freudenstadt",
-        "nl": "Freudenstadt"
-      },
-      "aliases": [
-        "Freudenstadt",
-        "Freudenstadt, Baden-Württemberg",
-        "Freudenstadt, Germany",
-        "Freudenstadt im Schwarzwald"
-      ],
-      "created_from": "seo_sequence_1753",
-      "sources": [
-        "https://www.freudenstadt.de/de/Tourismus/Fuer-Entdecker/Das-ist-Freudenstadt/Marktplatz",
-        "https://www.freudenstadt.de/de/Tourismus/Fuer-Entdecker/Das-ist-Freudenstadt/Stadtgeschichte",
-        "https://www.freudenstadt.de/Stadtportrait",
-        "https://www.germany.travel/en/cities-culture/freudenstadt.html",
-        "https://commons.wikimedia.org/wiki/File:Freudenstadt-Marktplatz-12-2024-gje.jpg"
-      ],
-      "editorial_notes": "Freudenstadt, Kreisstadt Landkreis Freudenstadt, im Nordschwarzwald. Herzog Friedrich I. gründete die geplante Residenzstadt 1599; Baumeister Heinrich Schickhardt entwarf den regelmäßigen Grundriss, der an ein Mühlebrettspiel erinnert. Der zentrale Schlossbau wurde nie verwirklicht, stattdessen blieb der 219 x 216 m große Marktplatz als größter umbauter Marktplatz Deutschlands. Arkaden prägen die umliegenden Gebäude; der Platz ist in Oberer Marktplatz, Unterer Marktplatz und Postplatz geteilt. Die Stadtkirche besitzt zwei rechtwinklig angeordnete Kirchenschiffe. Freudenstadt wurde im April 1945 schwer zerstört und in Anlehnung an die historischen Pläne wiederaufgebaut. Nordschwarzwald-Tourismus, Kienberg, Friedrichsturm und Rosenweg. Representative map framing: Marktplatz/Stadtkirche, 48.4655, 8.4123, zoom 16. Hero photo: Freudenstadt-Marktplatz-12-2024-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Sources: Stadt Freudenstadt Marktplatz/Stadtgeschichte/Stadtportrait, Germany Travel, Commons file page."
-    },
-    {
-      "id": "de-rastatt",
-      "name": "Rastatt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rastatt",
-      "source_file": "seo-pages/places/germany/rastatt.js",
-      "coordinates": {
-        "lat": 48.8585,
-        "lon": 8.2044
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rastatt",
-        "de": "Rastatt",
-        "en": "Rastatt",
-        "es": "Rastatt",
-        "fr": "Rastatt",
-        "it": "Rastatt",
-        "nl": "Rastatt"
-      },
-      "aliases": [
-        "Rastatt",
-        "Rastatt, Baden-Württemberg",
-        "Rastatt, Germany",
-        "Residenzstadt Rastatt"
-      ],
-      "created_from": "seo_sequence_1756",
-      "sources": [
-        "https://www.rastatt.de/3003457",
-        "https://www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/stadtmuseum/dauerausstellung%20zur%20stadtgeschichte",
-        "https://www.schloss-rastatt.de/en/palace/",
-        "https://www.schloss-rastatt.de/en/visitor-experience/the-palace-and-garden/",
-        "https://commons.wikimedia.org/wiki/File:Rastatt-Residenzschloss-18-2016-gje.jpg"
-      ],
-      "editorial_notes": "Barocke Residenzstadt im Landkreis Rastatt, Baden-Württemberg, älteste Barockresidenz am Oberrhein. Markgraf Ludwig Wilhelm von Baden-Baden ließ ab 1700 ein Jagdschloss zur Residenz ausbauen; italienischer Architekt Domenico Egidio Rossi entwarf dreiflügeliges Schloss und städtebauliche Achsen nach Vorbildern Versailles/Wien. Witwe Sibylla Augusta führte nach seinem Tod 1707 Regierung und Ausbau fort. Goldener Jupiter („Goldener Mann“) auf Dach. Rastatter Frieden 6. März 1714 im Schloss unterzeichnet; trug zur Beendigung des Spanischen Erbfolgekriegs bei. Schloss Favorite als Sommerresidenz mit Porzellansammlung, Stadtmuseum, Militärhistorisches Museum und Erinnerungsstätte für Freiheitsbewegungen. Repräsentativer map framing: Schloss und historische Innenstadt, 48.8585, 8.2044, zoom 16. Hero photo: Rastatt-Residenzschloss-18-2016-gje.jpg, Gerd Eichmann, Wikimedia Commons CC BY-SA 4.0. Quellen Stadt Rastatt, Staatliche Schlösser und Gärten Baden-Württemberg, Commons file page."
-    },
-    {
-      "id": "de-horb-am-neckar",
-      "name": "Horb am Neckar",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/horb-am-neckar",
-      "source_file": "seo-pages/places/germany/horb-am-neckar.js",
-      "coordinates": {
-        "lat": 48.445,
-        "lon": 8.6914
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Horb am Neckar",
-        "de": "Horb am Neckar",
-        "en": "Horb am Neckar",
-        "es": "Horb am Neckar",
-        "fr": "Horb am Neckar",
-        "it": "Horb am Neckar",
-        "nl": "Horb am Neckar"
-      },
-      "aliases": [
-        "Horb",
-        "Horb am Neckar",
-        "Horb, Baden-Württemberg",
-        "Horb, Germany"
-      ],
-      "sources": [
-        "https://www.horb.de/Horb-im-Portrait",
-        "https://www.horb.de/adresse/Schurkenturm-address1687",
-        "https://www.horb.de/adresse/Stiftskirche-Heilig-Kreuz-address1705",
-        "https://commons.wikimedia.org/wiki/File:Horb_am_Neckar_mit_Stiftskirche_und_Sch%C3%BCtteberg_%282019%29.jpg"
-      ],
-      "editorial_notes": "Historische Stadt am oberen Neckar im Landkreis Freudenstadt, Baden-Württemberg. Altstadt mit Stiftskirche Heilig Kreuz (Ursprünge Mitte 13. Jh.; Wiederaufbau nach Stadtbrand 1725 im Barock), Schurkenturm (Wehrturm, wohl Mitte 14. Jh., später Gefängnis), Fachwerk, steilen Stäpfele-Gassen und Rathaus am Marktplatz mit Horber Bilderbuch. Stadtporträt nennt über 900-jährige Geschichte. Repräsentativer Punkt 48.4450,8.6914, Zoom 16. Hero: Horb am Neckar mit Stiftskirche und Schütteberg (2019), Olga Ernst, Wikimedia Commons CC BY-SA 4.0. Quellen Stadt Horb und Wikimedia Commons."
-    },
-    {
-      "id": "de-gaggenau",
-      "name": "Gaggenau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/gaggenau",
-      "source_file": "seo-pages/places/germany/gaggenau.js",
-      "coordinates": {
-        "lat": 48.8025,
-        "lon": 8.3197
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gaggenau",
-        "de": "Gaggenau",
-        "en": "Gaggenau",
-        "es": "Gaggenau",
-        "fr": "Gaggenau",
-        "it": "Gaggenau",
-        "nl": "Gaggenau"
-      },
-      "aliases": [
-        "Gaggenau",
-        "Gaggenau im Murgtal",
-        "Gaggenau, Baden-Württemberg",
-        "Gaggenau, Germany"
-      ],
-      "sources": [
-        "https://www.gaggenau.de/stadtgeschichte.4357.htm",
-        "https://www.gaggenau.de/wandern.8861.htm",
-        "https://www.gaggenau.de/das-unimog-museum.334.htm",
-        "https://www.unimog-museum.com/unimog-welt/unimog-geschichte/",
-        "https://special.mercedes-benz-trucks.com/en/unimog/unimog-history/a-legend-meets-the-world.html",
-        "https://www.murgtal.org/kultur-tradition/orte/gaggenau",
-        "https://commons.wikimedia.org/wiki/File:Rathaus_Gaggenau_1.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Gaggenau, průmyslové centrum v údolí Murg na vstupu do severního Schwarzwaldu. První zmínka 1243; markrabě Ludwig Wilhelm pronajal nový železný hamr 1683, sklárna přemístěna do Gaggenau 1772 a pracovala do 1911. Automobilová výroba navázala na továrnu Benz; Unimog vyráběn v Gaggenau 1951–2002, za 51 let 320 748 kusů, muzeum otevřeno 2006. Město je výchozím místem dálkové trasy Murgleiter a prochází jím Tour de Murg. Reprezentativní mapový bod u centra/radnice 48.8025,8.3197, zoom 16. Hero fotografie Rathaus Gaggenau 1.jpg, autor Immanuel Giel, public domain, Wikimedia Commons. Zdroje: oficiální město Gaggenau, Unimog Museum, Mercedes-Benz Trucks, Murgtal Tourismus a Wikimedia Commons."
-    },
-    {
-      "id": "de-baden-baden",
-      "name": "Baden-Baden",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/baden-baden",
-      "source_file": "seo-pages/places/germany/baden-baden.js",
-      "coordinates": {
-        "lat": 48.7596,
-        "lon": 8.2397
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Baden-Baden",
-        "de": "Baden-Baden",
-        "en": "Baden-Baden",
-        "es": "Baden-Baden",
-        "fr": "Baden-Baden",
-        "it": "Baden-Baden",
-        "nl": "Baden-Baden"
-      },
-      "aliases": [
-        "Baden-Baden",
-        "Baden-Baden, Baden-Württemberg",
-        "Baden-Baden, Germany",
-        "Aquae Aureliae"
-      ],
-      "created_from": "seo_sequence_1759",
-      "editorial_notes": "Samostatné lázeňské město Baden-Württemberg na západním okraji Černého lesa. Římské osídlení Aquae využívalo zdejší termální prameny; pozůstatky římských lázní se nacházejí pod Friedrichsbadem. V 19. století město získalo mezinárodní věhlas jako „letní metropole Evropy“, oblíbená aristokracií, umělci a intelektuály. Reprezentativní lázeňská krajina zahrnuje Kurhaus a kasino, Trinkhalle, historické lázně a Lichtentaler Allee podél řeky Oos. Od roku 2021 je součástí transnacionální sériové památky UNESCO Great Spa Towns of Europe (11 měst, 7 států). Souřadnice mapového bodu historického centra/Kurhausu 48.7596,8.2397; zoom 16. Hero fotografie Kurhaus Baden-Baden-26-2021-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.baden-baden.com/en/the-city ; https://www.baden-baden.com/en/unesco-world-heritage ; https://www.greatspatownsofeurope.eu/the-great-spa-towns/creating-a-world-heritage-site/baden-baden/ ; https://www.germany.travel/en/cities-culture/baden-baden.html ; https://commons.wikimedia.org/wiki/File:Baden-Baden-Kurhaus-26-2021-gje.jpg"
-    },
-    {
-      "id": "de-nagold",
-      "name": "Nagold",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/nagold",
-      "source_file": "seo-pages/places/germany/nagold.js",
-      "coordinates": {
-        "lat": 48.551878,
-        "lon": 8.722729
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nagold",
-        "de": "Nagold",
-        "en": "Nagold",
-        "es": "Nagold",
-        "fr": "Nagold",
-        "it": "Nagold",
-        "nl": "Nagold"
-      },
-      "aliases": [
-        "Nagold",
-        "Nagold, Baden-Württemberg",
-        "Nagold, Germany"
-      ],
-      "created_from": "seo_sequence_1761",
-      "sources": [
-        "https://www.nagold.de/willkommen/Unsere-Stadt/Stadtgeschichte",
-        "https://www.nagold.de/de/Freizeit-Tourismus/Nagold-entdecken",
-        "https://www.nagold.de/Burgruine",
-        "https://commons.wikimedia.org/wiki/File:Landappbw_477469_1817_Marktstra%C3%9Fe_Nagold.jpg"
-      ],
-      "editorial_notes": "Významné město Landkreis Calw v údolí řeky Nagold na přechodu severního Schwarzwaldu a Heckengäu. Nagold je písemně doložen roku 786 jako villa nagaltuna. Archeologické stopy na Schlossbergu a keltský knížecí mohylník Heidenbühl dokládají starší osídlení. Hrad Hohennagold se rozvíjel od 11. století; město a hrad přešly roku 1363 k Württembersku. Pevnost byla zničena roku 1645 během třicetileté války a její rozsáhlé ruiny dodnes dominují městu a nabízejí výhled na Schwarzwald i Švábskou Albu. Centrum charakterizují hrázděná Marktstraße, Alter Turm, Remigiuskirche, řeka Nagold a Stadtpark Kleb. Mapové souřadnice historického centra 48.551878, 8.722729, zoom 16. Hero fotografie Marktstraße Nagold, Martin Hahn, Wikimedia Commons, CC0. Zdroje: město Nagold – Stadtgeschichte, Nagold entdecken, Burgruine Hohennagold; Wikimedia Commons."
-    },
-    {
-      "id": "de-mannheim",
-      "name": "Mannheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/mannheim",
-      "source_file": "seo-pages/places/germany/mannheim.js",
-      "coordinates": {
-        "lat": 49.4875,
-        "lon": 8.466
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mannheim",
-        "de": "Mannheim",
-        "en": "Mannheim",
-        "es": "Mannheim",
-        "fr": "Mannheim",
-        "it": "Mannheim",
-        "nl": "Mannheim"
-      },
-      "aliases": [
-        "Mannheim",
-        "Mannheim, Baden-Württemberg",
-        "Quadratestadt",
-        "Mannheim, Germany"
-      ],
-      "sources": [
-        "https://www.mannheim.de/de/tourismus-entdecken/stadtgeschichte/meilensteine-17-jahrh",
-        "https://www.visit-mannheim.de/erleben-entdecken/quadratestadt",
-        "https://www.mannheim.de/de/kultur-erleben/kulturdenkmale/wasserturm",
-        "https://www.schloss-mannheim.de/en/visitor-experience/palace",
-        "https://www.germany.travel/en/cities-culture/mannheim.html",
-        "https://commons.wikimedia.org/wiki/File:Mannheim_-_Mannheimer_Wasserturm.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace na soutoku Rýna a Neckaru. Friedrich IV. položil 17. 3. 1606 základní kámen pevnosti Friedrichsburg a plánovaného města; městská privilegia následovala 1607. Charakteristická pravoúhlá síť městských bloků Quadrate tvoří 144 čtverců. V 18. století bylo Mannheim rezidencí falckých kurfiřtů a významným hudebním a vědeckým dvorem. Mannheimský barokní zámek: stavba zahájena 1720 kurfiřtem Carlem Philippem. Vodárenská věž na Friedrichsplatz byla dokončena 1889, vysoká 60 m, městský symbol. Karl Drais zde představil ranou podobu jízdního kola 1817; Carl Benz automobil 1886. Reprezentativní mapový bod historického centra/Friedrichsplatz 49.4875,8.4660, zoom 16. Hero fotografie Mannheim - Mannheimer Wasserturm.jpg; autor Fred Romero, Wikimedia Commons, CC BY 2.0; ověřená stránka souboru a licence. Zdroje: Mannheim.de městská chronika a Wasserturm; Visit Mannheim Quadratestadt; Schloss Mannheim; Germany Travel; Wikimedia Commons."
-    },
-    {
-      "id": "de-heidelberg",
-      "name": "Heidelberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/heidelberg",
-      "source_file": "seo-pages/places/germany/heidelberg.js",
-      "coordinates": {
-        "lat": 49.4106,
-        "lon": 8.7063
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Heidelberg",
-        "de": "Heidelberg",
-        "en": "Heidelberg",
-        "es": "Heidelberg",
-        "fr": "Heidelberg",
-        "it": "Heidelberg",
-        "nl": "Heidelberg"
-      },
-      "aliases": [
-        "Heidelberg",
-        "Heidelberg, Baden-Württemberg",
-        "Heidelberg, Germany"
-      ],
-      "sources": [
-        "https://www.heidelberg.de/english/Home/Life/The%20City.html",
-        "https://www.heidelberg.de/site/Heidelberg2021/node/412676/history.html",
-        "https://www.uni-heidelberg.de/en/university/history",
-        "https://www.schloss-heidelberg.de/en/castle",
-        "https://www.tourism-heidelberg.com/destination/history/index_eng.html",
-        "https://commons.wikimedia.org/wiki/File:View_from_schloss_heidelberg.jpg"
-      ],
-      "editorial_notes": "Samostatné univerzitní město v Bádensku-Württembersku, obklopené zalesněnými svahy údolí Neckaru. Heidelberg je písemně doložen 1196; město a hrad se rozvíjely ve 13. století, hrad byl rezidencí falckých kurfiřtů. Ruprecht I. založil univerzitu 1386, nejstarší v dnešním Německu. Po válkách konce 17. století byla historická zástavba obnovena barokně; hradní zřícenina nad Neckarem se stala symbolem romantismu. Výrazné body: Schloss Heidelberg, Alte Brücke, Altstadt/Heiliggeistkirche. Mapový bod 49.4106, 8.7063, zoom 16, vystředěný na Staré město a Starý most. Hero image View from schloss heidelberg.jpg, autor Harshiitart, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Heidelberg, Heidelberg University, Schloss Heidelberg, Heidelberg Tourism, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1764; seven-language city landing page"
-    },
-    {
-      "id": "de-weinheim",
-      "name": "Weinheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/weinheim",
-      "source_file": "seo-pages/places/germany/weinheim.js",
-      "coordinates": {
-        "lat": 49.5483,
-        "lon": 8.6686
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weinheim",
-        "de": "Weinheim",
-        "en": "Weinheim",
-        "es": "Weinheim",
-        "fr": "Weinheim",
-        "it": "Weinheim",
-        "nl": "Weinheim"
-      },
-      "aliases": [
-        "Weinheim",
-        "Weinheim an der Bergstraße",
-        "Weinheim, Baden-Württemberg",
-        "Weinheim, Germany"
-      ],
-      "sources": [
-        "https://www.weinheim.de/weinheim/startseite/stadtthemen/Stadtportrait.html",
-        "https://www.weinheim.de/746853.html",
-        "https://www.weinheim.de/747260.html",
-        "https://www.weinheim.de/746723.html",
-        "https://www.vrn.de/freizeit/stadtrundgang/weinheim/index.html",
-        "https://commons.wikimedia.org/wiki/File:Weinheim,_Marktplatz_1,_Rathaus_20170601_002.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace na Bergstraße v Rhein-Neckar-Kreis, známá jako Zweiburgenstadt. Weinheim je doložen v Lorscher Codexu roku 755; městský portrét uvádí původ jména od franského Wina, nikoli od vína. Historické centrum má hrázděné domy, Marktplatz s Altem Rathaus, Marktbrunnen a Gerberbachviertel. Burgruine Windeck vznikla po 1100 jako ochranný hrad kláštera Lorsch a byla zničena na konci 17. století; Wachenburg byla postavena 1907–1928 jako památník a místo setkávání. Zelené cíle: Schlosspark, zahrada Hermannshof, Exotenwald s exotickými dřevinami. Reprezentativní mapový bod historického tržiště 49.5483,8.6686, zoom 16. Hero fotografie Weinheimer Rathaus na Marktplatz 1, Tilman2007, Wikimedia Commons CC BY-SA 4.0. Zdroje: Stadt Weinheim Stadtportrait, Marktplatz, Burgruine Windeck, Burgen/Schloss; VRN Stadtrundgang Weinheim; Wikimedia Commons."
-    },
-    {
-      "id": "de-sinsheim",
-      "name": "Sinsheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/sinsheim",
-      "source_file": "seo-pages/places/germany/sinsheim.js",
-      "coordinates": {
-        "lat": 49.2531,
-        "lon": 8.878
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sinsheim",
-        "de": "Sinsheim",
-        "en": "Sinsheim",
-        "es": "Sinsheim",
-        "fr": "Sinsheim",
-        "it": "Sinsheim",
-        "nl": "Sinsheim"
-      },
-      "aliases": [
-        "Sinsheim",
-        "Sinsheim, Baden-Württemberg",
-        "Sinsheim, Germany",
-        "Sinsheimer Erlebnisregion"
-      ],
-      "sources": [
-        "https://www.sinsheim.de/stadt-info/stadtinfo/geschichte",
-        "https://www.sinsheim.de/freizeit-kultur/tourismus-sehenswuerdigkeiten",
-        "https://www.sinsheim.de/freizeit-kultur/stadtmuseum-sinsheim/kurzportrait",
-        "https://www.sinsheimer-erlebnisregion.de/die-region/sinsheim/uebersicht",
-        "https://www.vrn.de/freizeit/schloesser/burg-steinsberg/index.html",
-        "https://www.technik-museum.de/en/",
-        "https://commons.wikimedia.org/wiki/File:Burg_Steinsberg,_Sinsheim,_Germany.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Rhein-Neckar-Kreis, Baden-Württemberg, v srdci Kraichgau; globální discovery scope. Sinsheim je historické tržní a správní centrum mezi Heidelbergem a Heilbronnem; David Chyträus ho roku 1561 nazval „Nabel des Kraichgaus“. Pravěké a keltské nálezy v okolí, radnice z 1712–1714 nyní Stadtmuseum, příběh Badenské revoluce 1848/49. Burg Steinsberg ve čtvrti Weiler, založená 1109 a středověká, na kopci 333 m s osmibokým bergfriedem a panoramaty Kraichgau; přezdívka Kompass des Kraichgaus. Technik Museum Sinsheim má Concorde a Tupolev Tu-144 a sbírku automobilů, Klima Arena, PreZero Arena. Mapový bod historického Rathaus/Stadtmuseum 49.2531,8.8780, zoom 16. Hero fotografie Burg Steinsberg aerial, Franz Weber, Wikimedia Commons, VRT permission, CC BY-SA 4.0. Zdroje: město Sinsheim historie, turistika a Stadtmuseum; Sinsheimer Erlebnisregion; VRN Burg Steinsberg; Technik Museum; Wikimedia Commons soubor a licence."
-    },
-    {
-      "id": "de-mosbach",
-      "name": "Mosbach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/mosbach",
-      "source_file": "seo-pages/places/germany/mosbach.js",
-      "coordinates": {
-        "lat": 49.352,
-        "lon": 9.1455
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mosbach",
-        "de": "Mosbach",
-        "en": "Mosbach",
-        "es": "Mosbach",
-        "fr": "Mosbach",
-        "it": "Mosbach",
-        "nl": "Mosbach"
-      },
-      "aliases": [
-        "Mosbach",
-        "Mosbach, Baden-Württemberg",
-        "Mosbach, Germany",
-        "Mosbach im Neckartal"
-      ],
-      "sources": [
-        "https://www.mosbach.de/stadt-und-verwaltung/stadtportraet/stadtgeschichte",
-        "https://www.mosbach.de/kultur-und-tourismus/tourist%2Binformation/fuehrungen%2B_%2Breiseleitungen",
-        "https://www.vrn.de/freizeit/stadtrundgang/mosbach/index.html",
-        "https://www.stadtportal-mosbach.de/die-stadt-mosbach.html",
-        "https://commons.wikimedia.org/wiki/File:201203071345_Mosbach.jpg"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace, Kreisstadt a největší město Neckar-Odenwald-Kreis v severním Baden-Württemberg, globální discovery scope. Mosbach je poblíž ústí Elz do Neckaru. Klášter „mosabach“ je raně písemně zmíněn kolem 825/826; z klášterního sídla vyrostlo tržiště a správní centrum. Historická Altstadt s hrázděnými domy, Palm’sches Haus dokončeným 1610 pro Schragmüllerovy, radnicí ze 16. století, Salzhaus a Stiftskirche. Stiftskirche sdílená katolíky a protestanty od 1708. Haus Kickelhain je jedním z nejmenších samostatně stojících hrázděných domů v Německu (26 m²), dnes součást Stadtmuseum. Reprezentativní mapový bod tržiště/Palm’sches Haus 49.3520,9.1455, zoom 16. Hero fotografie Palm’sches Haus und Rosenberger Hof am Marktplatz, Hartmann Linge, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Mosbach historie a památky; VRN Stadtrundgang; Stadtportal Mosbach; Wikimedia Commons soubor a licence."
-    },
-    {
-      "id": "de-buchen-odenwald",
-      "name": "Buchen (Odenwald)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/buchen-odenwald",
-      "source_file": "seo-pages/places/germany/buchen-odenwald.js",
-      "coordinates": {
-        "lat": 49.5218,
-        "lon": 9.3238
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Buchen (Odenwald)",
-        "de": "Buchen (Odenwald)",
-        "en": "Buchen (Odenwald)",
-        "es": "Buchen (Odenwald)",
-        "fr": "Buchen (Odenwald)",
-        "it": "Buchen (Odenwald)",
-        "nl": "Buchen (Odenwald)"
-      },
-      "aliases": [
-        "Buchen",
-        "Buchen (Odenwald)",
-        "Buchen, Baden-Württemberg",
-        "Buchen, Germany",
-        "Buchen im Odenwald"
-      ],
-      "sources": [
-        "https://www.buchen.de/ueber-buchen.html",
-        "https://www.buchen.de/tourismus",
-        "https://en.buchen.de/town/history.html",
-        "https://www.buchen.de/tourismus/eberstadter-tropfsteinhoehle.html",
-        "https://www.buchen.de/tourismus/sehenswuerdigkeiten/stadtturm.",
-        "https://commons.wikimedia.org/wiki/File:Buchen_(Odenwald)_Stadtturm_2685.JPG"
-      ],
-      "editorial_notes": "Historische Stadt im Neckar-Odenwald-Kreis, am Übergang von Odenwald und Bauland. „Buchheim“ ist 773/774 im Lorscher Codex belegt. Mittelalterliche Zugehörigkeit zu Kurmainz und Marktstadttradition; Fachwerk-Altstadt, Altes Rathaus, St.-Oswald-Kirche und Stadtmauerreste. Stadtturm ist das frühere Mainzer Tor; Untergeschosse vermutlich um 1309, obere spätgotische Bauphase um 1490, barocke Zwiebelhaube nach dem Stadtbrand 1717 (1719). Faschenacht mit über 500-jähriger Tradition; Schützenmarkt jährlich Anfang September. Geologischer Übergang roter Buntsandstein / heller Muschelkalk; Bauland-Grünkern als regionale Spezialität. Eberstadter Tropfsteinhöhle zufällig bei Steinbruchsprengung am 13.12.1971 entdeckt, etwa 600 m Besucherweg, Höhlenalter geschätzt 3–5 Mio. Jahre. Repräsentativer Map-Punkt Altstadt/Stadtturm: 49.5218,9.3238, zoom 16. Hero-Bild Stadtturm Buchen (Odenwald) Stadtturm 2685.JPG, GFreihalter, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Buchen Tourismus, Geschichte, Stadtturm und Tropfsteinhöhle; englische Stadtgeschichte; Commons Datei und Lizenz."
-    },
-    {
-      "id": "de-heppenheim",
-      "name": "Heppenheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/heppenheim",
-      "source_file": "seo-pages/places/germany/heppenheim.js",
-      "coordinates": {
-        "lat": 49.6414,
-        "lon": 8.6449
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Heppenheim",
-        "de": "Heppenheim",
-        "en": "Heppenheim",
-        "es": "Heppenheim",
-        "fr": "Heppenheim",
-        "it": "Heppenheim",
-        "nl": "Heppenheim"
-      },
-      "aliases": [
-        "Heppenheim",
-        "Heppenheim an der Bergstraße",
-        "Heppenheim, Hessen",
-        "Heppenheim, Germany"
-      ],
-      "sources": [
-        "https://www.heppenheim.de/heppenheim-erleben/sehenswuerdigkeiten/altstadt/",
-        "https://www.heppenheim.de/heppenheim-erleben/tourismus/",
-        "https://www.heppenheim.de/heppenheim-erleben/stadtgeschichte/",
-        "https://www.heppenheim.de/heppenheim-erleben/sehenswuerdigkeiten/starkenburg/",
-        "https://www.heppenheim.de/heppenheim-erleben/sehenswuerdigkeiten/",
-        "https://commons.wikimedia.org/wiki/File:Heppenheim_Marktplatz.JPG"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Bergstraße, historické město na Hessische Bergstraße mezi Odenwaldem a Rýnskou nížinou, tradiční vinařské centrum. První písemná zmínka 755 v Lorscher Codex. Altstadt s hrázděným Großer Markt; Rathaus s kamenným přízemím 1551 a barokním hrázděním 1705/06, zvonkohra; St. Peter (Dom der Bergstraße) s původem církevního místa kolem 755 a stavbou 1900–1904; zbytky středověkého opevnění. Starkenburg založena 1065 na 295m Schlossbergu jako ochranný hrad majetku kláštera Lorsch. Weinbau, Bergsträßer Weinmarkt, jarní mandloňové květy; Laternenweg přes 150 Scherenschnitt motivů s hessenskými pověstmi. Mapový bod Großer Markt/Rathaus 49.6414,8.6449 zoom 17. Hero image Heppenheim Marktplatz.JPG, Marcus Schül / Marcus Raphael Bickel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Heppenheim Altstadt, Tourismus, Stadtgeschichte, Starkenburg a Sehenswürdigkeiten; Wikimedia Commons soubor a licence."
-    },
-    {
-      "id": "de-bensheim",
-      "name": "Bensheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bensheim",
-      "source_file": "seo-pages/places/germany/bensheim.js",
-      "coordinates": {
-        "lat": 49.68095,
-        "lon": 8.622631
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bensheim",
-        "de": "Bensheim",
-        "en": "Bensheim",
-        "es": "Bensheim",
-        "fr": "Bensheim",
-        "it": "Bensheim",
-        "nl": "Bensheim"
-      },
-      "aliases": [
-        "Bensheim",
-        "Bensheim an der Bergstraße",
-        "Bensheim, Hessen",
-        "Bensheim, Germany"
-      ],
-      "created_from": "seo_sequence_1773",
-      "sources": [
-        "https://bensheim.de/leben-in-bensheim/stadtportrat/stadtgeschichte/",
-        "https://bensheim.de/leben-in-bensheim/stadtportrat/",
-        "https://www.schloesser-hessen.de/en/schloss-auerbach",
-        "https://www.hessen-tourismus.de/stadt-land/kleinstadtlieblinge/bensheim",
-        "https://commons.wikimedia.org/wiki/File:Bensheim,_Marktplatz_und_Blick_zur_Kirche_St._Georg.jpg"
-      ],
-      "editorial_notes": "Největší město Landkreis Bergstraße, Hessen, globální discovery destinace. Bensheim je doložen v Lorscher Codexu roku 765 jako Basinsheim, císař Otto I. udělil tržní právo 956. Historické centrum kolem Marktplatz, hrázděné domy, historické Adelshöfe a Pfarrkirche St. Georg. Bergstraße patří k nejteplejším vinařským oblastem Německa; římské stopy zahrnují Villa rustica ve vinici směrem k Heppenheimu. Nad čtvrtí Auerbach stojí hradní zřícenina Schloss Auerbach, pravděpodobně z 13. století, postavená hrabaty z Katzenelnbogen; po zničení 1674 zůstala ruina s výhledy na Rýnskou nížinu. Staatspark Fürstenlager romantický historický park s prameny. Mapový bod Marktplatz 49.68095,8.622631, zoom 16. Hero fotografie Marktplatz s kostelem St. Georg, Dguendel, Wikimedia Commons CC BY 4.0. Zdroje: Stadt Bensheim Stadtgeschichte a Stadtporträt; Staatliche Schlösser und Gärten Hessen Schloss Auerbach; Hessen Tourismus; Wikimedia Commons soubor a licence."
-    },
-    {
-      "id": "de-darmstadt",
-      "name": "Darmstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/darmstadt",
-      "source_file": "seo-pages/places/germany/darmstadt.js",
-      "coordinates": {
-        "lat": 49.8728,
-        "lon": 8.6512
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Darmstadt",
-        "de": "Darmstadt",
-        "en": "Darmstadt",
-        "es": "Darmstadt",
-        "fr": "Darmstadt",
-        "it": "Darmstadt",
-        "nl": "Darmstadt"
-      },
-      "created_from": "seo_sequence_1775",
-      "sources": [
-        "https://whc.unesco.org/en/list/1614/",
-        "https://www.darmstadt-tourismus.de/en/visit/mathildenhoehe-darmstadt.html",
-        "https://www.darmstadt-tourismus.de/en/visit/darmstadt-is-culture.html",
-        "https://www.darmstadt.de/kultur/mathildenhoehe-darmstadt",
-        "https://commons.wikimedia.org/wiki/File:Mathildenh%C3%B6he,_Darmstadt.jpg"
-      ],
-      "editorial_notes": "Darmstadt, samostatné statutární město v Hesensku, globální SEO destinace. Mathildenhöhe: uměleckou kolonii založil velkovévoda Ernst Ludwig roku 1899; čtyři výstavy 1901, 1904, 1908 a 1914; soubor zahrnuje Hochzeitsturm, výstavní budovu, muzeum Künstlerkolonie, Platanenhain a umělecké domy; UNESCO World Heritage od roku 2021. Residenzschloss připomíná dvorskou minulost, Darmstadt je dnes známé jako Wissenschaftsstadt; Waldspirale navrhl Friedensreich Hundertwasser. Mapový bod centrum 49.8728, 8.6512, zoom 16. Hero fotografie Mathildenhöhe, Hochzeitsturm a Russische Kapelle, Gerda Arendt, Wikimedia Commons CC0 1.0. Zdroje: UNESCO WHC; Darmstadt Tourismus; Stadt Darmstadt; Wikimedia Commons soubor a licence."
-    },
-    {
-      "id": "de-dieburg",
-      "name": "Dieburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dieburg",
-      "source_file": "seo-pages/places/germany/dieburg.js",
-      "coordinates": {
-        "lat": 49.8984,
-        "lon": 8.8433
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dieburg",
-        "de": "Dieburg",
-        "en": "Dieburg",
-        "es": "Dieburg",
-        "fr": "Dieburg",
-        "it": "Dieburg",
-        "nl": "Dieburg"
-      },
-      "created_from": "seo_sequence_1776",
-      "sources": [
-        "https://www.dieburg.de/leben-erleben/mein-dieburg/stadtportrait-geschichte/",
-        "https://www.dieburg.de/leben-erleben/mein-dieburg/sehenswertes-fuehrungen/",
-        "https://www.dieburg.de/rathaus-politik/verwaltungswegweiser/museum-schloss-fechenbach/",
-        "https://www.darmstadt-dieburg-entdecken.de/detail/id=5f2ba29b63033a4560d9a253",
-        "https://commons.wikimedia.org/wiki/File:Altstadt_Dieburg.jpg"
-      ],
-      "editorial_notes": "Dieburg, Kreisstadt des Landkreises Darmstadt-Dieburg in Hessen, globale SEO-Destination. Historischer rechteckiger mittelalterlicher Stadtgrundriss, Marktplatz und Gassen seit dem 12. Jahrhundert; Fachwerkhäuser und Teil der Deutschen Fachwerkstraße; Spuren der Wasserburg, Stadt-/Schlossturm, Albinisches Schloss; Museum Schloss Fechenbach mit archäologischen und römischen Sammlungen; Wallfahrtskirche mit gotischer Madonna; Schlossgarten mit barocken Partien und englischem Landschaftspark; Goethe verbrachte Silvester 1779/80 im Garten der Familie von Groschlag. Zentrum 49.8984, 8.8433, zoom 17. Foto Altstadt Dieburg.jpg, Grimes2, Wikimedia Commons CC0 1.0."
-    },
-    {
-      "id": "de-gross-umstadt",
-      "name": "Groß-Umstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/gross-umstadt",
-      "source_file": "seo-pages/places/germany/gross-umstadt.js",
-      "coordinates": {
-        "lat": 49.8686,
-        "lon": 8.9295
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Groß-Umstadt",
-        "de": "Groß-Umstadt",
-        "en": "Groß-Umstadt",
-        "es": "Groß-Umstadt",
-        "fr": "Groß-Umstadt",
-        "it": "Groß-Umstadt",
-        "nl": "Groß-Umstadt"
-      },
-      "aliases": [
-        "Gross-Umstadt",
-        "Groß-Umstadt, Hesse",
-        "Groß-Umstadt, Hessen",
-        "Groß-Umstadt, Germany"
-      ],
-      "sources": [
-        "https://www.gross-umstadt.de/leben-in-gross-umstadt/stadtprofil/portrait/",
-        "https://www.gross-umstadt.de/kultur-freizeit-tourismus/geschichte/",
-        "https://www.gross-umstadt.de/stadtentwicklung-wirtschaft/",
-        "https://www.darmstadt-dieburg-entdecken.de/detail/id=5f2be4892696b80f587bdb2f",
-        "https://commons.wikimedia.org/wiki/File:Gro%C3%9F-Umstadt,_town_hall.jpg"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace, nikoli rodičovská stránka pro 9 městských částí. Groß-Umstadt je označováno jako Odenwälder Weininsel, součást vinařské oblasti Hessische Bergstraße; vinařství doloženo od 775 n. l. Písemné dějiny sahají k darovací listině z roku 743 a pojmenování autmundisstat z roku 766. Historické centrum: Marktplatz, Vierröhrenbrunnen, renesanční Rathaus 1604–1605, evangelische Stadtkirche s gotickým jádrem 15. století, hrázděné domy, šlechtické dvory a menší zámky. Weinlehrpfad Herrnberg cca 2 km. Mapový bod 49.8686,8.9295 zoom 17. Hero photo: Groß-Umstadt, town hall.jpg, Schnobby, Wikimedia Commons, CC BY-SA 3.0. Zdroj oficiální Stadtprofil/Portrait, Geschichte, Stadtentwicklung & Wirtschaft, Darmstadt-Dieburg Entdecken a Wikimedia Commons."
-    },
-    {
-      "id": "de-frankfurt-am-main",
-      "name": "Frankfurt am Main",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/frankfurt-am-main",
-      "source_file": "seo-pages/places/germany/frankfurt-am-main.js",
-      "coordinates": {
-        "lat": 50.1106,
-        "lon": 8.6821
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Frankfurt nad Mohanem",
-        "de": "Frankfurt am Main",
-        "en": "Frankfurt am Main",
-        "es": "Fráncfort del Meno",
-        "fr": "Francfort-sur-le-Main",
-        "it": "Francoforte sul Meno",
-        "nl": "Frankfurt am Main"
-      },
-      "aliases": [
-        "Frankfurt",
-        "Frankfurt am Main",
-        "Frankfurt am Main, Hesse",
-        "Frankfurt am Main, Germany"
-      ],
-      "created_from": "seo_sequence_1778",
-      "sources": [
-        "https://frankfurt.de/english/discover-and-experience/about-frankfurt/history",
-        "https://frankfurt.de/english/discover-and-experience/sightseeing/historical-buildings/roemerberg",
-        "https://www.visitfrankfurt.travel/en/experience/attractions",
-        "https://www.visitfrankfurt.travel/en/experience/discover",
-        "https://commons.wikimedia.org/wiki/File:R%C3%B6merberg_in_Frankfurt.jpg"
-      ],
-      "editorial_notes": "Frankfurt am Main, größte Stadt Hessens und eigenständige kreisfreie Stadt, global discovery destination. Königshof Franconofurd urkundlich 794; Wahlort der römisch-deutschen Könige ab 1356, Kaiserkrönungen ab 1562. Römerberg mit Römer (Rathaus seit 1405), Kaisersaal, Gerechtigkeitsbrunnen; historische Fachwerk-Ostzeile nach historischen Plänen 1986 rekonstruiert. Kaiserdom St. Bartholomäus, Paulskirche Ort Nationalversammlung 1848, Museumsufer, Eiserner Steg, Main Tower skyline. Map focus Römerberg 50.1106,8.6821 zoom 17. Hero photo Römerberg in Frankfurt.jpg, Robert von Oliva (naruciakk), Wikimedia Commons CC0 1.0. Quellen Stadt Frankfurt Geschichte/Römerberg/Römer, Visit Frankfurt attractions/discover, Wikimedia Commons."
-    },
-    {
-      "id": "de-frankfurt-altstadt",
-      "name": "Frankfurt Altstadt",
-      "country_code": "DE",
-      "type": "historic_area",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/frankfurt-altstadt",
-      "source_file": "seo-pages/places/germany/frankfurt-altstadt.js",
-      "coordinates": {
-        "lat": 50.1105,
-        "lon": 8.6842
-      },
-      "parent_id": "de-frankfurt-am-main",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "historic-areas",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Frankfurt Altstadt",
-        "de": "Frankfurter Altstadt",
-        "en": "Frankfurt Old Town",
-        "es": "Casco antiguo de Fráncfort",
-        "fr": "Vieille ville de Francfort",
-        "it": "Città vecchia di Francoforte",
-        "nl": "Oude binnenstad van Frankfurt"
-      },
-      "aliases": [
-        "Frankfurt Altstadt",
-        "Frankfurter Altstadt",
-        "Frankfurt Old Town",
-        "Frankfurt historic centre",
-        "Frankfurt historical center",
-        "Frankfurt Dom-Römer quarter"
-      ],
-      "created_from": "seo_sequence_1779",
-      "sources": [
-        "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/stadtteile/altstadt",
-        "https://frankfurt.de/english/discover-and-experience/sightseeing/the-new-frankfurt-old-town",
-        "https://frankfurt.de/frankfurt-entdecken-und-erleben/sehenswuerdigkeiten/fuer-historisch-interessierte/roemerberg",
-        "https://www.visitfrankfurt.travel/en/experience/attractions/new-old-town",
-        "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_New_Frankfurt_Old_Town_(2024).jpg"
-      ],
-      "official_sources": [
-        "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/stadtteile/altstadt",
-        "https://frankfurt.de/english/discover-and-experience/sightseeing/the-new-frankfurt-old-town",
-        "https://www.visitfrankfurt.travel/en/experience/attractions/new-old-town"
-      ],
-      "editorial_notes": "Historische Altstadt Frankfurt am Main als eigenständige lokale historische Destination im Cluster der Stadt Frankfurt. Fokus Römerberg/Römer, Kaiserdom, Paulskirche, Dom-Römer-Neue Altstadt und Archäologischer Garten. Stadtzentrum im März 1944 zerstört; Dom-Römer-Neubau zwischen 2012 und 2018: 35 Häuser, davon 15 originalgetreue Rekonstruktionen und 20 Neubauten. Lokale discovery-nearest-eight-Gruppe historic-areas, nicht Teil des globalen europäischen Stadt-Netzwerks.",
-      "editorial_summary": "Frankfurt Altstadt: historisches Zentrum mit Römerberg, Römer, Kaiserdom, Paulskirche, Dom-Römer-Neue Altstadt und römischen archäologischen Resten.",
-      "source_notes": "Fakten und historische Angaben aus offiziellen Stadt-Frankfurt- und Visit-Frankfurt-Seiten; Hauptfoto Neue Frankfurter Altstadt (2024), Dr. Thomas Liptak, Wikimedia Commons CC BY-SA 4.0."
-    },
-    {
-      "id": "de-gross-gerau",
-      "name": "Groß-Gerau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/gross-gerau",
-      "source_file": "seo-pages/places/germany/gross-gerau.js",
-      "coordinates": {
-        "lat": 49.9218,
-        "lon": 8.4843
-      },
-      "parent_id": "de-hessen",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Groß-Gerau",
-        "de": "Groß-Gerau",
-        "en": "Groß-Gerau",
-        "es": "Groß-Gerau",
-        "fr": "Groß-Gerau",
-        "it": "Groß-Gerau",
-        "nl": "Groß-Gerau"
-      },
-      "editorial_summary": "Groß-Gerau: hesenské okresní město s hrázděnou radnicí z roku 1578, středověkým tržištěm, římskými nálezy na Auf Esch, městským kostelem a historickým parkem Fasanerie.",
-      "sources": [
-        "https://www.gross-gerau.de/Kultur-Freizeit/Sehenswertes/Stadtrundgang/",
-        "https://www.gross-gerau.de/Stadt-Verwaltung/Kreisstadt-Gro%C3%9F-Gerau/Geschichte-und-Stadtteile.php?object=tx%2C2289.5419.1",
-        "https://www.gross-gerau.de/Kultur-Freizeit/Sehenswertes/Geschichte-Naturlandschaft/",
-        "https://www.gross-gerau.de/Freizeit-Kultur/Naherholung/Parks-Gr%C3%BCnfl%C3%A4chen/index.php",
-        "https://commons.wikimedia.org/wiki/File:Gross_Gerau_Rathaus_01.jpg"
-      ],
-      "editorial_notes": "Historical facts verified against the official Groß-Gerau city website; main photo: Armin Kübelbeck (Kuebi), Wikimedia Commons, CC BY-SA 3.0."
-    },
-    {
-      "id": "de-ruesselsheim-am-main",
-      "name": "Rüsselsheim am Main",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ruesselsheim-am-main",
-      "source_file": "seo-pages/places/germany/ruesselsheim-am-main.js",
-      "coordinates": {
-        "lat": 49.9949,
-        "lon": 8.4118
-      },
-      "parent_id": "de-hessen",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rüsselsheim am Main",
-        "de": "Rüsselsheim am Main",
-        "en": "Rüsselsheim am Main",
-        "es": "Rüsselsheim am Main",
-        "fr": "Rüsselsheim am Main",
-        "it": "Rüsselsheim am Main",
-        "nl": "Rüsselsheim am Main"
-      },
-      "aliases": [
-        "Rüsselsheim",
-        "Ruesselsheim am Main",
-        "Rüsselsheim Opelstadt",
-        "Opelstadt Rüsselsheim"
-      ],
-      "editorial_summary": "Rüsselsheim am Main: průmyslové město na Mohanu spojené s Adamem Opelem, automobilovou výrobou, historickou zemskou pevností, městským a průmyslovým muzeem, Opelvilly a říčními parky.",
-      "sources": [
-        "https://www.ruesselsheim.de/stadt/ruesselsheim-am-main/geschichte/",
-        "https://www.main-ruesselsheim.de/kultur-und-events/kulturleben-und-geschichte/stadtgeschichte",
-        "https://www.ruesselsheim.de/kultur/festung-ruesselsheim/",
-        "https://www.ruesselsheim.de/kultur/museum-und-stadtarchiv/",
-        "https://www.main-ruesselsheim.de/erlebnis-und-genuss/sehenswuerdigkeiten/ein-rundgang-durch-die-innenstadt",
-        "https://commons.wikimedia.org/wiki/File:R%C3%BCsselsheimMainMarktstrOpelHauptportal.JPG"
-      ],
-      "official_sources": [
-        "https://www.ruesselsheim.de/stadt/ruesselsheim-am-main/geschichte/",
-        "https://www.ruesselsheim.de/kultur/festung-ruesselsheim/",
-        "https://www.ruesselsheim.de/kultur/museum-und-stadtarchiv/",
-        "https://www.main-ruesselsheim.de/kultur-und-events/kulturleben-und-geschichte/stadtgeschichte"
-      ],
-      "editorial_notes": "Historische und industrielle Fakten nach offiziellen Stadtseiten und Stadt- und Industriemuseum geprüft. Repräsentative Hauptaufnahme: Opel-Hauptportal in der Marktstraße, Brühl, Wikimedia Commons, Public Domain. Kartenmittelpunkt und Destination-Koordinaten am Marktplatz/Stadtkirche; Zoom 17 für Innenstadt, Festung, Opel-Altwerk und Mainufer.",
-      "source_notes": "Offizielle Stadtgeschichte nennt Adam Opels Nähmaschinenfabrik ab 1862, den ersten Motorwagen nach Lutzmann-System 1899, Festung mit frühneuzeitlicher Landesgeschichte sowie das heutige Stadt- und Industriemuseum. Foto: Brühl, Wikimedia Commons, Public Domain."
     }
   ],
   "version": 1307
