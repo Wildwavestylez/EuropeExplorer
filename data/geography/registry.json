@@ -1,5 +1,5 @@
 {
-  "registry_version": 1294,
+  "registry_version": 1295,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59670,7 +59670,60 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Klingenstein,_Blaustein_(Alb-Donau-Kreis).jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Blaustein v Alb-Donau-Kreis, bez parent stránky; město vzniklo sloučením Ehrenstein a Klingenstein 1. 9. 1968, později se připojily další obce; city status od 1. 10. 2014. Území u Ulmu v údolí Blau a Lauter, na rozhraní Urdonautal a Švábské Alby. Pravěká osada Ehrenstein z doby před cca 6000 lety, severní lokalita UNESCO seriálního dědictví Prehistoric Pile Dwellings around the Alps; nálezy keramika, nástroje, přes 200 unikátních Ehrensteiner Scheiben. Klingenstein hrad středověkého původu (první zmínka 1215, podle lokální tradice vznik kolem počátku 12. století), historicky vazba na Ulmskou Königspfalz. Přírodní zajímavosti: Kleines Lautertal, řeky Blau a Lauter; Villa Lindenhof, Bad Blau. Mapové centrum Schloss Klingenstein / Blautal: 48.4166,9.8982, zoom 16. Hlavní foto Schloss Klingenstein, Blaustein (Alb-Donau-Kreis).jpg, Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Blaustein, Stadt Blaubeuren, Wikimedia Commons."
+    },
+    {
+      "id": "de-biberach-an-der-riss",
+      "name": "Biberach an der Riß",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/biberach-an-der-riss",
+      "source_file": "seo-pages/places/germany/biberach-an-der-riss.js",
+      "coordinates": {
+        "lat": 48.0992,
+        "lon": 9.79
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Biberach an der Riß",
+        "de": "Biberach an der Riß",
+        "en": "Biberach an der Riß",
+        "es": "Biberach an der Riß",
+        "fr": "Biberach an der Riß",
+        "it": "Biberach an der Riß",
+        "nl": "Biberach an der Riß"
+      },
+      "aliases": [
+        "Biberach an der Riß",
+        "Biberach an der Riss",
+        "Biberach, Baden-Württemberg",
+        "Biberach, Germany"
+      ],
+      "sources": [
+        "https://www.biberach-riss.de/Stadt-und-Politik/Stadtarchiv/Stadtgeschichte/Stadtgeschichte-chronologisch/",
+        "https://www.biberach-riss.de/Tourismus-Kultur-Freizeit/Tourismus/Stadtportrait/",
+        "https://www.visitbiberach.de/en/poi/detail/st.-martins-parish-church-2030422135",
+        "https://www.visitbiberach.de/en/poi/detail/market-square-and-donkey-monument-60b4120c22",
+        "https://www.visitbiberach.de/en/poi/detail/weberberg-d3022f6231",
+        "https://www.museum-biberach.de/Museum/Collection/History-/",
+        "https://commons.wikimedia.org/wiki/File:Biberach-Riss.JPG"
+      ],
+      "editorial_notes": "Kreisstadt und größte Stadt Landkreis Biberach, Große Kreisstadt in Baden-Württemberg, nördliches Oberschwaben am Fluss Riß. Erste urkundliche Erwähnung 1083, freie Reichsstadt; Marktplatz vermutlich im 12. Jahrhundert, Haus Kleeblatt von 1363. St. Martinskirche gotischer Bau des 14. Jahrhunderts, barockisiert 1746–48 durch Johannes Zick; Simultaneum seit 1548 für katholische und evangelische Gemeinde, historische konfessionelle Parität. Weberberg mit historischen Fachwerkhäusern des Weberviertels. Handelsgeschichte mit Barchent (Leinen-Baumwollstoff), Weberei und Gerberei; Hammerwalke von 1699. Geburtsstadt Christoph Martin Wielands; kulturell bekannt für Filmfestspiele, Schützenfest und Theater. Stadtzentrum/Marktplatz: 48.0992,9.7900, zoom 16. Hauptfoto Biberach-Riss.JPG, Michael Kettel, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Biberach Stadtchronik und Stadtportrait; Visit Biberach St. Martin, Marktplatz, Weberberg; Museum Biberach; Wikimedia Commons."
     }
   ],
-  "version": 1293
+  "version": 1295
 }
