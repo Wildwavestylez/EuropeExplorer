@@ -1,5 +1,5 @@
 {
-  "registry_version": 1362,
+  "registry_version": 1363,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23T20:00:00.000Z",
   "supported_languages": [
@@ -64291,6 +64291,60 @@
       "editorial_summary": "Biedenkopf is a historic town in the upper Lahn valley, first recorded as a place in 1196 and as a town in 1254. Its Landgrafenschloss, rebuilt as a palace in the mid-15th century above the half-timbered old town, houses the Hinterland Museum, which explores regional crafts, industry, daily life and traditional costume. Wooded hills and the Sackpfeife viewpoint frame this Hesse climatic health resort.",
       "editorial_notes": "Biedenkopf, Landkreis Marburg-Biedenkopf, Hesse. Map centre 50.9102, 8.5315 zoom 16, framing Landgrafenschloss and old town. Place name recorded 1196; town documented 1254. Strategic border castle, not originally primarily a trade-market town; routes converge from Lahn, Perf, Eder and Marburg. Current castle palace built mid-15th century; excavations show 12th/13th-century predecessor structures; planned as widow seat but never occupied by landgrave family. Castle used as grain store 1577–1842; Hinterlandmuseum founded there in 1908; collection features regional costume, crafts, industry, agriculture, travel and everyday culture. Town is a Luftkurort; Sackpfeife (674 m) is highest elevation in county and panoramic hiking destination. Hero photo Biedenkopf mit Schloss.jpg by Hydro, Wikimedia Commons CC BY-SA 4.0. Sources: Stadt Biedenkopf official portrait, castle/museum and historical pages; Marburg Stadt und Land Tourism; Wikimedia Commons."
     }
+    ,{
+      "id": "de-lauterbach-hessen",
+      "name": "Lauterbach (Hessen)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lauterbach-hessen",
+      "source_file": "seo-pages/places/germany/lauterbach-hessen.js",
+      "coordinates": {
+        "lat": 50.6367,
+        "lon": 9.3965
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Lauterbach (Hessen)",
+        "de": "Lauterbach (Hessen)",
+        "en": "Lauterbach, Hesse",
+        "es": "Lauterbach (Hesse)",
+        "fr": "Lauterbach (Hesse)",
+        "it": "Lauterbach (Assia)",
+        "nl": "Lauterbach (Hessen)"
+      },
+      "aliases": ["Lauterbach", "Lauterbach Hessen", "Lauterbach Vogelsberg", "Kreisstadt Lauterbach"],
+      "sources": [
+        "https://www.lauterbach-hessen.de/unsere-stadt/kultur-geschichte/stadtgeschichte",
+        "https://www.lauterbach-hessen.de/tourismus/entdecken/stadtfuehrungen/kirchturm-fuehrung.html",
+        "https://www.lauterbach-hessen.de/tourismus/entdecken/hohhaus-museum.html",
+        "https://www.vogelsberg.info/lauterbach/",
+        "https://www.vogelsberg-touristik.de/lauterbach",
+        "https://commons.wikimedia.org/wiki/File:Lauterbach_(Hessen),_Blick_zur_Stadtkirche.jpg"
+      ],
+      "official_sources": [
+        "https://www.lauterbach-hessen.de/unsere-stadt/kultur-geschichte/stadtgeschichte",
+        "https://www.lauterbach-hessen.de/tourismus/entdecken/stadtfuehrungen/kirchturm-fuehrung.html",
+        "https://www.lauterbach-hessen.de/tourismus/entdecken/hohhaus-museum.html",
+        "https://www.vogelsberg-touristik.de/lauterbach"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lauterbach%20%28Hessen%29%2C%20Blick%20zur%20Stadtkirche.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Lauterbach_(Hessen),_Blick_zur_Stadtkirche.jpg",
+        "author": "Dguendel",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "created_from": "seo_sequence_1819",
+      "editorial_summary": "Lauterbach in the Vogelsberg district of Hesse is a historic town first recorded in 812 and granted town rights in 1266. The Lauter stream crosses its centre, where basalt-paved streets, half-timbered buildings and historic stepping stones shape the old town. Its Rococo Protestant town church (1763–1768) and baroque Hohhaus palace (1769–1773, now a regional museum) define the townscape. Lauterbach serves as a gateway to cycling the Vulkanradweg and exploring the Vulkanregion Vogelsberg nature park.",
+      "editorial_notes": "Kreisstadt Vogelsbergkreis in Hessen, situated at the transition from the Vogelsberg uplands to the Fulda basin. Place first documented 812; town rights 1266; named after the Lauter stream crossing the old town. Basalt-paved streets, Fachwerk, historic stepping stones crossing Lauter. Protestant Stadtkirche built 1763–1768 in Rococo by Georg and Georg Veit Koch; over 40 m tower, panoramic viewing platform. Hohhaus baroque town palace built 1769–1773, now regional museum. Map focus Markt/Stadtkirche/Altstadt: 50.6367, 9.3965 zoom 17. Hero photo Blick zur Stadtkirche by Dguendel, Wikimedia Commons CC BY 3.0. Sources: Stadt Lauterbach official history, church tower tour, Hohhaus museum, Vulkanregion Vogelsberg and regional tourism, Wikimedia Commons."
+    }
   ],
-  "version": 1361
+  "version": 1362
 }
