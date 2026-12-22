@@ -1,5 +1,5 @@
 {
-  "registry_version": 1400,
+  "registry_version": 1401,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59410,6 +59410,57 @@
         "https://commons.wikimedia.org/wiki/File:Neues_Schloss,_Schlossplatz,_Stuttgart.jpg"
       ],
       "editorial_notes": "Landeshauptstadt Baden-Württembergs, selbständiger Stadtkreis und bedeutendes Kultur-, Wirtschafts- und Verkehrszentrum im Neckarbecken. Stuttgart geht auf ein um 950 von Liudolf, Herzog von Schwaben, gegründetes Gestüt zurück; der Name Stuotgarten erinnert an die Pferdezucht. Schlossplatz mit barocker Gartenanlage, rund 30 m hoher Jubiläumssäule und Neuem Schloss als Residenz der württembergischen Herzöge und Könige. Stuttgart liegt in einem hügeligen Talkessel mit Neckar, Wäldern und Weinbergen. Fernsehturm auf Hoher Bopser 1956 eröffnet, 216 m hoch und weltweit erster moderner Fernsehturm aus Stahlbeton. Automobilgeschichte prägt Stadt mit Mercedes-Benz und Porsche; Weissenhofsiedlung (1927, Le Corbusier) gehört zum UNESCO-Welterbe als Teil des Werkes von Le Corbusier. Repräsentativer Map-Punkt Schlossplatz/Neues Schloss: 48.7785,9.1795, zoom 17. Hero-Foto Neues Schloss, Schlossplatz, Stuttgart.jpg von Saptarshi Pal, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Stuttgart Stadtporträt, Schlossplatz, Fernsehturm und Stadtgeschichte; Wikimedia Commons Fotodatei."
+    },
+    {
+      "id": "de-heidenheim-an-der-brenz",
+      "name": "Heidenheim an der Brenz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heidenheim-an-der-brenz",
+      "source_file": "seo-pages/places/germany/heidenheim-an-der-brenz.js",
+      "coordinates": {
+        "lat": 48.6781,
+        "lon": 10.1517
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heidenheim an der Brenz",
+        "de": "Heidenheim an der Brenz",
+        "en": "Heidenheim an der Brenz",
+        "es": "Heidenheim an der Brenz",
+        "fr": "Heidenheim an der Brenz",
+        "it": "Heidenheim an der Brenz",
+        "nl": "Heidenheim an der Brenz"
+      },
+      "aliases": [
+        "Heidenheim an der Brenz",
+        "Heidenheim",
+        "Heidenheim, Baden-Württemberg",
+        "Heidenheim an der Brenz, Germany"
+      ],
+      "sources": [
+        "https://www.heidenheim.de/leben/stadtportrait",
+        "https://www.tourismus-heidenheim.de/stadtrundgang/schloss+hellenstein",
+        "https://www.tourismus-heidenheim.de/site/Heidenheim-Tourismus/get/documents_E-2127470301/heidenheim/HDH_Tourismus_Bibliothek/Stadtrundgang/Stadtrundgang%20Vorder-%20und%20Rueckseite2023_fuer%20homepage_Deutsch.pdf",
+        "https://www.tourismus-heidenheim.de/%2CLde/schlossberg/informationen%2Bschloss%2Bhellenstein",
+        "https://commons.wikimedia.org/wiki/File:Das_Schloss_Hellenstein._Das_Torhaus.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Heidenheim, größte Stadt des Kreises, Industrie- und Kulturzentrum am nordöstlichen Rand der Schwäbischen Alb nahe Bayern. Wahrzeichen Schloss Hellenstein: ursprüngliche Stauferburg entstand zwischen 1130 und 1145; Brand 1530 zerstörte sie fast vollständig, Ruinen des Rittersaals blieben und sind Bühne der jährlichen Opernfestspiele. Herzog Friedrich I. von Württemberg ließ neben der mittelalterlichen Burg ein Renaissance-Schloss errichten. Heute Museen, Schlosskirche, wechselnde Ausstellungen und Kutschenmuseum im Fruchtkasten mit rund 80 Fahrzeugen; besonders eine Motordroschke von 1898, als ältestes Taxi Deutschlands bezeichnet. Altstadt im Brenztal; Stadtrundgang nennt Altes Rathaus 1846 aus Heidenheimer Oolith, Pauluskirche 1898, Bürgerturm/Türmle aus ca. 1400, Knöpfleswäscherin-Brunnen und moderne Rathausarchitektur von 1972. Brenzpark entstand als Fortführung des Landesgartenschaugeländes 2006, Ziel war die Brenz stärker ins Stadtbild zu holen. Industriegeschichte mit Voith und Hartmann; Naturtheater, Wildpark und Stadtwald auf dem Schlossberg. Map centre historic town/Marktplatz 48.6781,10.1517, zoom 17. Hero photo: Das Schloss Hellenstein. Das Torhaus, Holger Uwe Schmitt, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Heidenheim Stadtportrait/Stadtgeschichte; Heidenheim Tourismus Schloss Hellenstein und Stadtrundgang; Wikimedia Commons."
     }
   ],
   "version": 1291
