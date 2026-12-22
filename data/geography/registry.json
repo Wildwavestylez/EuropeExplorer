@@ -1,5 +1,5 @@
 {
-  "registry_version": 1325,
+  "registry_version": 1326,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61781,6 +61781,59 @@
         "https://commons.wikimedia.org/wiki/File:Horb_am_Neckar_mit_Stiftskirche_und_Sch%C3%BCtteberg_%282019%29.jpg"
       ],
       "editorial_notes": "Historische Stadt am oberen Neckar im Landkreis Freudenstadt, Baden-Württemberg. Altstadt mit Stiftskirche Heilig Kreuz (Ursprünge Mitte 13. Jh.; Wiederaufbau nach Stadtbrand 1725 im Barock), Schurkenturm (Wehrturm, wohl Mitte 14. Jh., später Gefängnis), Fachwerk, steilen Stäpfele-Gassen und Rathaus am Marktplatz mit Horber Bilderbuch. Stadtporträt nennt über 900-jährige Geschichte. Repräsentativer Punkt 48.4450,8.6914, Zoom 16. Hero: Horb am Neckar mit Stiftskirche und Schütteberg (2019), Olga Ernst, Wikimedia Commons CC BY-SA 4.0. Quellen Stadt Horb und Wikimedia Commons."
+    },
+    {
+      "id": "de-gaggenau",
+      "name": "Gaggenau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gaggenau",
+      "source_file": "seo-pages/places/germany/gaggenau.js",
+      "coordinates": {
+        "lat": 48.8025,
+        "lon": 8.3197
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gaggenau",
+        "de": "Gaggenau",
+        "en": "Gaggenau",
+        "es": "Gaggenau",
+        "fr": "Gaggenau",
+        "it": "Gaggenau",
+        "nl": "Gaggenau"
+      },
+      "aliases": [
+        "Gaggenau",
+        "Gaggenau im Murgtal",
+        "Gaggenau, Baden-Württemberg",
+        "Gaggenau, Germany"
+      ],
+      "sources": [
+        "https://www.gaggenau.de/stadtgeschichte.4357.htm",
+        "https://www.gaggenau.de/wandern.8861.htm",
+        "https://www.gaggenau.de/das-unimog-museum.334.htm",
+        "https://www.unimog-museum.com/unimog-welt/unimog-geschichte/",
+        "https://special.mercedes-benz-trucks.com/en/unimog/unimog-history/a-legend-meets-the-world.html",
+        "https://www.murgtal.org/kultur-tradition/orte/gaggenau",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Gaggenau_1.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Gaggenau, průmyslové centrum v údolí Murg na vstupu do severního Schwarzwaldu. První zmínka 1243; markrabě Ludwig Wilhelm pronajal nový železný hamr 1683, sklárna přemístěna do Gaggenau 1772 a pracovala do 1911. Automobilová výroba navázala na továrnu Benz; Unimog vyráběn v Gaggenau 1951–2002, za 51 let 320 748 kusů, muzeum otevřeno 2006. Město je výchozím místem dálkové trasy Murgleiter a prochází jím Tour de Murg. Reprezentativní mapový bod u centra/radnice 48.8025,8.3197, zoom 16. Hero fotografie Rathaus Gaggenau 1.jpg, autor Immanuel Giel, public domain, Wikimedia Commons. Zdroje: oficiální město Gaggenau, Unimog Museum, Mercedes-Benz Trucks, Murgtal Tourismus a Wikimedia Commons."
     }
   ],
   "version": 1302
