@@ -5,7 +5,7 @@ const SLUG='/places/germany/schwabisch-hall'
 const DESTINATION_ID='de-schwabisch-hall'
 const CENTER={lat:'49.1128',lon:'9.7391',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Schw%C3%A4bisch_Hall_Marktplatz.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch_Hall_Marktplatz.jpg","author":"Wikimedia Commons contributor","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Schw%C3%A4bisch-Hall-Rathaus.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch-Hall-Rathaus.jpg","author":"Pablogoethe","license":"CC BY-SA 3.0 Unported","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
