@@ -45,3 +45,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Vrútky
 - Turany
 - Jánošíkove diery
+- Oravský hrad
+- Drevený kostol Všetkých svätých
